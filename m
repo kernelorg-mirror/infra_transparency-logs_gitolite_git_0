@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/ras-tools
-Date: Tue, 13 Mar 2018 21:57:54 -0000
-Message-Id: <160434551417.22617.14363838777325938613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Tue, 13 Mar 2018 22:08:17 -0000
+Message-Id: <160434551425.22617.3259164947416143690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/ras-tools
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/master
-    old: 68301496e8ef826c3061279d70be832b4d8d7266
-    new: 2c2218baced104f89db8f244a9cfe8b3ff63ecec
+  - ref: refs/heads/next-ftrace
+    old: 0000000000000000000000000000000000000000
+    new: 8d79cfbfa05e3e6bfd32dc67a8072e0413f43886
