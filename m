@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
-Date: Wed, 14 Mar 2018 16:50:56 -0000
-Message-Id: <160434552692.22617.15145477888306133390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 14 Mar 2018 16:50:48 -0000
+Message-Id: <160434552700.22617.10937508169561440413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/asm-generic
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: a1fd4d70daba52940851562b5b68d598f8295fa7
-    new: 6f0b419290171f99f5d4d52d47920d24010b7744
+  - ref: refs/heads/for-next
+    old: 2e7e01ad29a2a23e7f9b43cf0560109b6ad7e852
+    new: 39f45aa126d0ed372e47e4c91b496f3fecdb41e1
