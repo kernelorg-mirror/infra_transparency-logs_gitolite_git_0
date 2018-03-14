@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 14 Mar 2018 18:34:48 -0000
-Message-Id: <160434553031.22617.14027852716851437116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Wed, 14 Mar 2018 18:48:04 -0000
+Message-Id: <160434553042.22617.484389262631162280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: bb479444d17b950bcbd84d8d4ace04b9b24061cb
-    new: bb0829a741792b56c908d7745bc0b2b540293bcc
+  - ref: refs/heads/master
+    old: 4fcb25ca3bf2fb8696ef935752a97aaeeaab2b10
+    new: 4e8f582ff71f8af895eb9ec7fc3b55b79becde14
