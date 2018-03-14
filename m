@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Wed, 14 Mar 2018 11:13:07 -0000
-Message-Id: <160434551991.22617.14180402936920328831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 14 Mar 2018 11:18:19 -0000
+Message-Id: <160434551998.22617.3712222458566986884@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-v4.17/next
-    old: edcefb96fb07f6742fd47ac60915e76c1b77768e
-    new: 5b23fceec1ff94305c5d1accde018cae27448005
+  - ref: refs/heads/irq/irqchip-next
+    old: f7510d49b36830cc0b18f1857511fbbce69bd278
+    new: 920181ce84692653094d9a3e04e05c06177edf5d
