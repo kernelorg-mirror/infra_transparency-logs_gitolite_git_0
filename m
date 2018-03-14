@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Wed, 14 Mar 2018 07:05:00 -0000
-Message-Id: <160434551669.22617.1246734977857322433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Wed, 14 Mar 2018 07:15:02 -0000
+Message-Id: <160434551679.22617.5789684418260010900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/tags/aspeed-4.17-devicetree
-    old: 0000000000000000000000000000000000000000
-    new: d05f04e24aa2ae566e24c3a65664fdfaaa2c1fc2
+  - ref: refs/heads/rdma-rc
+    old: 0533b2412c148daa2ed75488eda6f82e37149817
+    new: aa56a5293d7e4c1b27a743d45a597609d864deae
+  - ref: refs/tags/mlx-rc
+    old: 28e9091e3119933c38933cb8fc48d5618eb784c8
+    new: c2b37f76485f073f020e60b5954b6dc4e55f693c
