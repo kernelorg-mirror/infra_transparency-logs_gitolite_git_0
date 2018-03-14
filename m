@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 14 Mar 2018 17:05:39 -0000
-Message-Id: <160434552760.22617.4534420068496608096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 14 Mar 2018 17:08:22 -0000
+Message-Id: <160434552767.22617.14377777217407610332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: fecae16e696933c8ef5bf971a3fde2aadeaee613
-    new: 57adbeea6451cedfeda257fe77749512894dff29
+  - ref: refs/heads/master
+    old: ced68234b6a244355aeab07c2681bc49f695eaed
+    new: e676d81c8990f511d60698a1a8abaa438b3f9d3d
