@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Wed, 14 Mar 2018 17:23:59 -0000
-Message-Id: <160434552812.22617.2726870377456434737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Wed, 14 Mar 2018 17:25:37 -0000
+Message-Id: <160434552823.22617.10176335429745417031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/for-next
-    old: 28dd6726e7bb85add8a8fe61438ed2d483acc1f7
-    new: aefa4bb56ca8e14eba8ca9ad70aebe6b6670a765
+  - ref: refs/heads/libnvdimm-for-next
+    old: 949b93250a566cc7a578b4f829cf76b70d19a62c
+    new: a8d4bf1514e1278a4a94eb6d422481b36550859c
