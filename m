@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Wed, 14 Mar 2018 12:02:46 -0000
-Message-Id: <160434552082.22617.14477316231864002201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Wed, 14 Mar 2018 12:03:06 -0000
+Message-Id: <160434552090.22617.16829470119589194137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/master
-    old: 9cf0ec08c8fa93ff3aa1cb5f16189735909c3ac6
-    new: 4c0bf113a55975d702673e57c5542f150807ad66
+  - ref: refs/tags/linux-can-fixes-for-4.16-20180314
+    old: 0000000000000000000000000000000000000000
+    new: a744c8d2bebceab5ae632692037fd787daf3308b
