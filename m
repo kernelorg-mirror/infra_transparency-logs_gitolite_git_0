@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 14 Mar 2018 16:17:38 -0000
-Message-Id: <160434552545.22617.5189492590857427599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Wed, 14 Mar 2018 16:20:37 -0000
+Message-Id: <160434552556.22617.2973281410806819120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
-  - ref: refs/tags/v4.17-rockchip-dts32-1
-    old: 0000000000000000000000000000000000000000
-    new: 42b82c7270985c09dc19accc4d804b47a21dea95
+  - ref: refs/heads/asm-generic
+    old: a351e9b9fc24e982ec2f0e76379a49826036da12
+    new: 18fd258e74835b40a4f89f11ae933267866cc7af
