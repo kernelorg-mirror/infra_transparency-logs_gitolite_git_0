@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Wed, 14 Mar 2018 13:56:04 -0000
-Message-Id: <160434552336.22617.16760325138431898982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Wed, 14 Mar 2018 13:57:10 -0000
+Message-Id: <160434552342.22617.11374437772918313878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/for-4.16-fixes
-    old: accd4f36a7d11c2d54544007eb65e10604dcf2f5
-    new: 68f6a8054c241534f4ccb5cd031069f85a5553f2
-  - ref: refs/heads/for-next
-    old: accd4f36a7d11c2d54544007eb65e10604dcf2f5
-    new: 68f6a8054c241534f4ccb5cd031069f85a5553f2
-  - ref: refs/heads/master
-    old: c786427f57b6dc4f56f9a84da52b41216e94f125
-    new: fc6eabbbf8ef99efed778dd5afabc83c21dba585
+  - ref: refs/heads/tty-testing
+    old: 1bcda09d291081a7732fcaa9d1745312404a4e36
+    new: d366c30d19f474c23e14111ac7198cee8a69103e
