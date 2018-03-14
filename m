@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhalcrow/linux
-Date: Wed, 14 Mar 2018 20:22:58 -0000
-Message-Id: <160434553231.22617.16458326247023615211@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 14 Mar 2018 20:23:22 -0000
+Message-Id: <160434553238.22617.4713777232393976789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhalcrow
-repo: pub/scm/linux/kernel/git/mhalcrow/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/fs-verity-dev
-    old: f6db41032109a4e23996e27edb4c16d5eec2a3e1
-    new: 0d7ae4aca05ecedc7fcb1a165ad6f0be61266c59
+  - ref: refs/heads/perf/core
+    old: 3c7776d8bd7042b8aa300544b9ca5d3e6f51008a
+    new: 6b6cca5a5a4cb0531413684bf8ce1a26cc2afd39
