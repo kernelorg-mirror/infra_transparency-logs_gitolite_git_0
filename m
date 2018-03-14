@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 14 Mar 2018 07:52:29 -0000
-Message-Id: <160434551705.22617.5736170846553121581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Wed, 14 Mar 2018 08:37:21 -0000
+Message-Id: <160434551716.22617.9538956530307111662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/master
-    old: e60787e0d6682f205825a1d9a556c4def3f974d5
-    new: 696213769142f02330bf4754e2871f60403d0d89
+  - ref: refs/heads/kvm-ppc-fixes
+    old: 61bd0f66ff92d5ce765ff9850fd3cbfec773c560
+    new: a8b48a4dccea77e29462e59f1dbf0d5aa1ff167c
+  - ref: refs/tags/kvm-ppc-fixes-4.16-2
+    old: 0000000000000000000000000000000000000000
+    new: 6082e31710a591c49aecfe29df4762d2ad534059
