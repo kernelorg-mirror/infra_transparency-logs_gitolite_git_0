@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 15 Mar 2018 15:03:02 -0000
-Message-Id: <160434554435.22617.16520019480970932595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 15 Mar 2018 15:06:14 -0000
+Message-Id: <160434554446.22617.17575514863710992903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/imx/clk-driver
-    old: 0000000000000000000000000000000000000000
-    new: 1691cc375a39d13a70829cabdd87ca9116a16907
+  - ref: refs/heads/tmp.perf/annotate
+    old: c5024e3b7c622e02c9eae0f126aa442f957fb32c
+    new: 49d92ab4da865c2ca05da72397fc793aa2455620
