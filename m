@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Thu, 15 Mar 2018 23:10:09 -0000
-Message-Id: <160434555081.22617.13969316306363542948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 15 Mar 2018 23:11:03 -0000
+Message-Id: <160434555088.22617.7006327171033473191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 3edc78715ab0a2311e519fbaee273dd815a2cff4
-    new: 11dbc8c0be777aeafeb1fd2bcb04baeffa6ff43b
+  - ref: refs/heads/for-linus
+    old: 8cc07c808c9d595e81cbe5aad419b7769eb2e5c9
+    new: 95dd77580ccd66a0da96e6d4696945b8cea39431
