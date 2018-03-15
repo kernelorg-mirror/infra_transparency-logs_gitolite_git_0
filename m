@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Thu, 15 Mar 2018 08:54:20 -0000
-Message-Id: <160434553941.22617.15688882957419297636@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 15 Mar 2018 08:55:07 -0000
+Message-Id: <160434553948.22617.2464413736331500593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/sti-dt-for-v4.17-round2
-    old: 0000000000000000000000000000000000000000
-    new: 2fd5d3e28a679ea0be6c32de16a9ca0fb2641f6b
+  - ref: refs/heads/master
+    old: 9e3fa053432a9e84564853dc0ca2609078b92c5a
+    new: 969dfae9a7373dc22754e95d977993fe8564aca4
