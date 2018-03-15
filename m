@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Thu, 15 Mar 2018 10:47:43 -0000
-Message-Id: <160434554117.22617.4894197765145882657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 15 Mar 2018 10:52:18 -0000
+Message-Id: <160434554124.22617.2109527948859945896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/j1939
-    old: 28285388cafc2de1bb221d9488a44bd3d5734430
-    new: 4250918f94c8ff7fba7ef91b9e5408923e8c2834
+  - ref: refs/tags/versatile-clk-4.17
+    old: 0000000000000000000000000000000000000000
+    new: a5bf8e786c0bb0c6d8378ccc63c7331038e165f8
