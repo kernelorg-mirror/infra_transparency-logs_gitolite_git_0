@@ -1,28 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Thu, 15 Mar 2018 22:35:56 -0000
-Message-Id: <160434555043.22617.16592722779853063913@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 15 Mar 2018 22:53:12 -0000
+Message-Id: <160434555050.22617.2067850055613199950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/for-greg-3.18-15032018
+  - ref: refs/heads/master
+    old: 7fb6aefd2aaffe66e614f7f7b83e5b7ab16d4806
+    new: 0afbf6caa5b16dcfa3074982e5b48e27d452dbbb
+  - ref: refs/heads/next
+    old: 6dcf76e1189e32b367ea053200d21aa31432517e
+    new: 781580f0679f50236500c245d8d9bd6bf7afb629
+  - ref: refs/heads/pu
+    old: 9f285210645e8b1a6d66fa0b52fdede0b5582b8b
+    new: aee55174b3c9d6962dbac4b53d6892d517db922c
+  - ref: refs/tags/v2.17.0-rc0
     old: 0000000000000000000000000000000000000000
-    new: f6b9c2fd892babdbbec8dd6fdb3785a5b5de85a4
-  - ref: refs/tags/for-greg-4.14-15032018
-    old: 0000000000000000000000000000000000000000
-    new: c5b0c0f3687f12b62934a46fd6d071a33dfa9956
-  - ref: refs/tags/for-greg-4.15-15032018
-    old: 0000000000000000000000000000000000000000
-    new: a78e647632e58df38fac5c309a82b6d7a0ead066
-  - ref: refs/tags/for-greg-4.4-15032018
-    old: 0000000000000000000000000000000000000000
-    new: 31ac029bcb4b8678c23106f35843a7dbed3959c0
-  - ref: refs/tags/for-greg-4.9-15032018
-    old: 0000000000000000000000000000000000000000
-    new: 1c5c52a7fdc5f7974444613f6f8663aec51c69fa
+    new: 8548c552c627322ac6e8a221d6fe9be531c3aeb1
