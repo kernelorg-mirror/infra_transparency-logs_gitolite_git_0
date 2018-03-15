@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 15 Mar 2018 15:11:18 -0000
-Message-Id: <160434554471.22617.17754620988239674369@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 15 Mar 2018 15:14:23 -0000
+Message-Id: <160434554479.22617.3354332573734934937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: dledford
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/tags/for-4.16/dm-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: f47608ad18be6538de70feec91efe7b1a0588122
-  - ref: refs/tags/v4.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 7169c8da1f5d4497ca62c507a735ed1e5dc67af8
+  - ref: refs/heads/for-rc
+    old: c2b37f76485f073f020e60b5954b6dc4e55f693c
+    new: bd8602ca42f6d8b25392a8f2a0e7be34e1206618
+  - ref: refs/tags/for-linus
+    old: b2b2198c15d8bb99a31de631847941c4d10015c4
+    new: 1081dda9e3cb5e5dbb13d25344d0769f5605215e
