@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 15 Mar 2018 17:21:39 -0000
-Message-Id: <160434554706.22617.11899758208924589095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 15 Mar 2018 17:22:24 -0000
+Message-Id: <160434554721.22617.13401185132230770295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 474cca5fd894de99afc69274e8b25524ae62d7ee
-    new: f4d029098428da68b47eaba8094b5c0887a9edc8
+  - ref: refs/heads/master
+    old: 5d346349fbe992557530d9c4d077c18f19b941f4
+    new: 245d6a8a775123b943d07c6491475142e5037562
