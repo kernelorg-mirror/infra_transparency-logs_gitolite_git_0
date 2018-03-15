@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Thu, 15 Mar 2018 18:53:51 -0000
-Message-Id: <160434554828.22617.13252691387662776927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
+Date: Thu, 15 Mar 2018 19:03:01 -0000
+Message-Id: <160434554836.22617.16537225292331010374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
 changes:
-  - ref: refs/tags/clk-v4.17-samsung
-    old: 0000000000000000000000000000000000000000
-    new: 0bb3ab824be31d3653043817fd77a10c308262b0
+  - ref: refs/heads/master
+    old: 64e759f58f128730b97a3c3a26d283c075ad7c86
+    new: e07c99b07ae85255d5c5bc2480fbd4c4e77f71bc
