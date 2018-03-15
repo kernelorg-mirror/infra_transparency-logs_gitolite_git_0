@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 15 Mar 2018 00:24:19 -0000
-Message-Id: <160434553652.22617.1771881095485252717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Thu, 15 Mar 2018 00:48:23 -0000
+Message-Id: <160434553662.22617.8736509669030746899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/master
-    old: 6d8cb045cde681e64a5ed80a2ab70be831a7f9b0
-    new: 68de5ef4c786f63bf19b146fa009ee9208318d0b
+  - ref: refs/heads/linus
+    old: 669b9336968821c069598a51d45a0e4f42518779
+    new: 022c0f0feb13977a7379fbddbc6e937fc8b30ad2
