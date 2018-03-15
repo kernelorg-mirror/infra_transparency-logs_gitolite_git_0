@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 15 Mar 2018 17:00:50 -0000
-Message-Id: <160434554602.22617.6045464591417063705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Thu, 15 Mar 2018 17:06:26 -0000
+Message-Id: <160434554613.22617.7761789713950860076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/tags/sound-4.16-rc6
-    old: a02c7e7045cea06b8cf6dc1d944fe53635970016
-    new: 2bb5119ab987a3b0af3c257b5c494dd54f6b46c6
+  - ref: refs/tags/kvm-arm-fixes-for-v4.16-2
+    old: 0000000000000000000000000000000000000000
+    new: c2af4269e271b420aec69b763ac65e54dea56825
