@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 15 Mar 2018 16:40:46 -0000
-Message-Id: <160434554569.22617.17961139160342836844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 15 Mar 2018 16:58:08 -0000
+Message-Id: <160434554579.22617.8421477222819168329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 436e95d5996f2770c5896da10fc062a4a7186a6f
-    new: b5c2cd02986e2c4a7abf1d7b9b1a021dd937f3f6
+  - ref: refs/tags/sound-4.16-rc6
+    old: 0000000000000000000000000000000000000000
+    new: a02c7e7045cea06b8cf6dc1d944fe53635970016
