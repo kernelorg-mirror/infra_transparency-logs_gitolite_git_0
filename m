@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Thu, 15 Mar 2018 21:08:05 -0000
-Message-Id: <160434554923.22617.476988190919120905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 15 Mar 2018 21:08:55 -0000
+Message-Id: <160434554930.22617.7660790875493468335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/siginfo-next
-    old: c0f45555b82450a56c0da11866163b764aeb1a21
-    new: 266da65e9156d93e1126e185259a4aae68188d0e
+  - ref: refs/heads/for-next
+    old: ea26c6ebe1dcf05c3f05bd720e9a60d88eb32c01
+    new: 638fcdbc936b1751cc1811544c9efdce2c8f50e8
