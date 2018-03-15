@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 14 Mar 2018 23:45:18 -0000
-Message-Id: <160434553623.22617.13257776943048388839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Thu, 15 Mar 2018 00:12:10 -0000
+Message-Id: <160434553634.22617.17037500011837347015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/wip/dl-for-next
-    old: 06892cc190550807d332c95a0114c7e175584012
-    new: 2d873449a202d02e0c4d90009fb2beb7013ac575
+  - ref: refs/heads/linus
+    old: 49cdea3cea1e209e719f666f2b3e6970b0f6a742
+    new: 669b9336968821c069598a51d45a0e4f42518779
