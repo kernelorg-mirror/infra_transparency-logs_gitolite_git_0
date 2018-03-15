@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 15 Mar 2018 11:31:03 -0000
-Message-Id: <160434554183.22617.17992679415695074665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Thu, 15 Mar 2018 11:41:06 -0000
+Message-Id: <160434554193.22617.17236066647871586185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/linux-next
-    old: 661e50bc853209e41a5c14a290ca4decc43cbfd1
-    new: 0aa3fdb8b3a6df3c2e3b61dbfe079db9d30e03cd
+  - ref: refs/heads/path_connected-fix-v1
+    old: 0000000000000000000000000000000000000000
+    new: 34b22dcb3b0f5d40919a91f4cc911453472feea2
