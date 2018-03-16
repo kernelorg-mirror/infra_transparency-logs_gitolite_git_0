@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 16 Mar 2018 11:55:47 -0000
-Message-Id: <160434555391.22617.13984053989258835470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 16 Mar 2018 12:03:54 -0000
+Message-Id: <160434555401.22617.9612830107314589154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: ce380619fab99036f5e745c7a865b21c59f005f6
-    new: df09348f78dc53a14faddca4414d66bea849a749
-  - ref: refs/tags/v4.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 7169c8da1f5d4497ca62c507a735ed1e5dc67af8
+  - ref: refs/heads/idle-loop
+    old: 39209e4486d27834fb2bace2416715148f986f09
+    new: 04249a88cf12bf5e9c76b60226f8391c69f05cb3
+  - ref: refs/heads/idle-tick
+    old: e8760077d4cd5496fd1dc481a9af770776642713
+    new: db1e2319e22de4cf6b98a824a5baafd9df5e9f75
+  - ref: refs/heads/poll-idle
+    old: 2eeb33ee8cbf3b86f6ce1e492b83899f2f3d29da
+    new: a97056a6fab541e1661fed9ced0f793bda34b717
