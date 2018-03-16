@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Fri, 16 Mar 2018 10:36:52 -0000
-Message-Id: <160434555336.22617.15234724224845148678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 16 Mar 2018 10:44:05 -0000
+Message-Id: <160434555343.22617.11739968870926074050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
+  - ref: refs/heads/for-next
+    old: 644decba659df5d7931c3a4d93201567282d7333
+    new: bba558b5d864d89bc479a8afd0a30305a9b9822f
   - ref: refs/heads/master
-    old: de655fa8fb237d0eaf838e8833b464c1dec90070
-    new: 86a2b2043af79deff5cf000c5a08847faa4f2ee0
-  - ref: refs/tags/iwlwifi-for-kalle-2018-03-16
-    old: 0000000000000000000000000000000000000000
-    new: 780f6ecf6ce0f1bbc9ecfd345a4138f10ac231c9
+    old: 0c8efd610b58cb23cefdfa12015799079aef94ae
+    new: 0aa3fdb8b3a6df3c2e3b61dbfe079db9d30e03cd
+  - ref: refs/heads/v4.17-armsoc/dts32
+    old: 8dc9b9720380a3c16969932151ba92b558110b2f
+    new: 0877ef795361ed2af845f61a310fc3edbe157d55
+  - ref: refs/heads/v4.17-armsoc/dts64
+    old: 3783f1eb8a8db3747e753c4aa972124e1309db4e
+    new: e7fd48f3519d678d351c6d2117f3993bcb62fcf3
