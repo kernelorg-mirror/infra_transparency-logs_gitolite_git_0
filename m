@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 16 Mar 2018 16:30:28 -0000
-Message-Id: <160434556115.22617.15664874621330391013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 16 Mar 2018 16:33:00 -0000
+Message-Id: <160434556126.22617.3135233698092634286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/renesas-dt-for-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: f5c4b1e906872270e0cde1696596728e36df329d
+  - ref: refs/heads/usb-next
+    old: 95713fb8aa039e9cd89ff545b62bd2a860c36e39
+    new: 225b3dc92da1a3198cf687b13435fef952757a8f
