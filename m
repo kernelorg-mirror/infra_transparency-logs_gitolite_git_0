@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 16 Mar 2018 13:50:50 -0000
-Message-Id: <160434555654.22617.17034904027404887574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 16 Mar 2018 13:55:44 -0000
+Message-Id: <160434555661.22617.5866284465376481650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 650b4eca47399420a1644056c41b66735e250d35
-    new: ce3db6aade20e0aef88878ef65f3e066175bf3bc
+  - ref: refs/tags/renesas-dt-for-v4.17
+    old: 0000000000000000000000000000000000000000
+    new: e1a78ab5d24ae0436ec6269ae282a3955e764aed
