@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 16 Mar 2018 18:57:05 -0000
-Message-Id: <160434556568.22617.5303249627742189794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 16 Mar 2018 18:58:14 -0000
+Message-Id: <160434556576.22617.279152723290871185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 320bd6de79ef0de1ece7c184469a722de690ccb0
-    new: 8b7372c101a5f9f38a092ab2533a75fc85c6e52a
+  - ref: refs/heads/dev-queue
+    old: f9e92b0e6fd0558f0560820ea06baa9cf3442fe2
+    new: a79f58b93c687c5009f89ec1ccbc82e50f7118ed
