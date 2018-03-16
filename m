@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 16 Mar 2018 17:58:20 -0000
-Message-Id: <160434556335.22617.2550621989860923375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Fri, 16 Mar 2018 17:59:15 -0000
+Message-Id: <160434556346.22617.753525287845320958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 12d09f642567f1c43e72b7897723d75c7afda211
-    new: ab3c0f293bee66ba4f8bdd89433645cf09d066d0
+  - ref: refs/heads/clk-next
+    old: 576c490d5fb171b46ae0f85498b0f835c918e3f4
+    new: 61ee34c595a81c196652795453dcf40328504392
+  - ref: refs/heads/clk-samsung
+    old: 0000000000000000000000000000000000000000
+    new: 1871f0fcba5debf21d5b0475e6a064dc5c21a026
+  - ref: refs/heads/clk-tegra
+    old: 0000000000000000000000000000000000000000
+    new: 91fab9d26bcbf8614c2389ead327aa704768b639
