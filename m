@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Fri, 16 Mar 2018 08:11:03 -0000
-Message-Id: <160434555283.22617.12266912036717973580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 16 Mar 2018 08:19:48 -0000
+Message-Id: <160434555293.22617.11673911686082267407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/next
-    old: d7119224bfe6e8efbf821a52db7da9530d790f07
-    new: 3e1eba729bdeec6993598893a10aaff989ef8e79
+  - ref: refs/heads/for-next
+    old: 638fcdbc936b1751cc1811544c9efdce2c8f50e8
+    new: e83e3b9ac6f3edf41c9e0777985bfb1d2183feee
+  - ref: refs/heads/next/soc
+    old: 5e4afb945e8da6b689f1b1dd10afa3556fc6e45c
+    new: 6f28c0687e1c51123a9e503ed9bae973dafd624a
