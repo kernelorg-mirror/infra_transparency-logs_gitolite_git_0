@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Sat, 17 Mar 2018 01:47:39 -0000
-Message-Id: <160434556962.22617.4645208429133208246@gitolite.kernel.org>
+Date: Sat, 17 Mar 2018 01:47:47 -0000
+Message-Id: <160434556974.22617.16856012149863595426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jlayton
 repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/nfs-4.17
+  - ref: refs/heads/nfsd-4.17
     old: 0000000000000000000000000000000000000000
-    new: c364bc62522681fe2ffafd66562dec6543abf77b
+    new: f27d300f2791150212358e5da385d556add072f8
