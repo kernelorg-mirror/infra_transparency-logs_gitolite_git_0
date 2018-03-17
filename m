@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/pciutils/pciutils
-Date: Sat, 17 Mar 2018 15:29:41 -0000
-Message-Id: <160434557280.22617.11283200363149018893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Sat, 17 Mar 2018 16:07:54 -0000
+Message-Id: <160434557290.22617.108413904842522327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mj
-repo: pub/scm/utils/pciutils/pciutils
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/sylixos
-    old: af34f014f33e39af5f77e3bcdd66f05b3bd9aa39
-    new: 59cfe93d27db4603f5149351b9eb5d90a14f55a9
+  - ref: refs/heads/locks-4.17
+    old: a8f091a608d144236fb0ecd36ef814dd48d962c3
+    new: 8f5fd927c3a7576d57248a2d7a0861c3f2795973
