@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Sat, 17 Mar 2018 18:09:47 -0000
-Message-Id: <160434557357.22617.17421498458456967428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Sat, 17 Mar 2018 19:22:07 -0000
+Message-Id: <160434557366.22617.13315373391214203714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/master
-    old: 62f0f079b96d38b6c8a47a52477024b1197652f4
-    new: 68106869e8026f95795f677c544639109b5bcf2f
-  - ref: refs/heads/next
-    old: 62f0f079b96d38b6c8a47a52477024b1197652f4
-    new: 68106869e8026f95795f677c544639109b5bcf2f
+  - ref: refs/heads/locks-4.17
+    old: 01004000c94797451e70e7d05f429db92c1fa05b
+    new: e0b693605b3476d384d21eb7c79f7700a3f89c9e
