@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc-next
-Date: Sun, 18 Mar 2018 15:08:35 -0000
-Message-Id: <160434557847.22617.9867974534004941461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Sun, 18 Mar 2018 15:31:14 -0000
+Message-Id: <160434557858.22617.1079445718472300027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc-next
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/master
-    old: 8e44e6600caa7b96a5b71ae36c8829db753c2d70
-    new: 88fe35293446d19c4870e581b8b78d4714fc63d2
+  - ref: refs/tags/samsung-dt-4.17-2
+    old: 0000000000000000000000000000000000000000
+    new: df9e3dbed2657b072bebec49fcf4f407e073d6b1
