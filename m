@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 19 Mar 2018 15:27:34 -0000
-Message-Id: <160434559303.22617.16146631108103233616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 19 Mar 2018 15:36:48 -0000
+Message-Id: <160434559310.22617.12791823197491948660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/master
-    old: 79bcd3e421f754f6e1b446de63f52531b8164996
-    new: 050a8a24eb46445c50688282681d173d6afd4bd2
+  - ref: refs/heads/for-4.16-fixes
+    old: ca6bfcb2f6d9deab3924bf901e73622a94900473
+    new: d418ff56b8f2d2b296daafa8da151fe27689b757
+  - ref: refs/heads/for-next
+    old: 55f25963b3670f737b7e074a1fd58ef2c67d5f47
+    new: 9ba29aeda669f8d50314b01fb278d34163a2a9f8
