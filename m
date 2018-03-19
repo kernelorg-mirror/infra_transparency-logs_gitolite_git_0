@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
-Date: Mon, 19 Mar 2018 23:45:43 -0000
-Message-Id: <160434560367.22617.12937061838198185249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Mon, 19 Mar 2018 23:49:05 -0000
+Message-Id: <160434560375.22617.10383139392072253954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/bleung/chrome-platform
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/tags/v4.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 7169c8da1f5d4497ca62c507a735ed1e5dc67af8
-  - ref: refs/tags/v4.16-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 49d8069446d565d0a796edc048b273620e74bdee
+  - ref: refs/heads/v4.17/drivers
+    old: e0270c8089ae65f7e5180b56a9fe1fdc7435a326
+    new: f842c41adc044e4586dd232c6e889f9d46180fa8
