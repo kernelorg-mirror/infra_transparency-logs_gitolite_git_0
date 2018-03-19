@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Mon, 19 Mar 2018 23:36:24 -0000
-Message-Id: <160434560331.22617.1590360226319792063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 19 Mar 2018 23:37:32 -0000
+Message-Id: <160434560339.22617.14961891174943299693@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: a22ad9d922bbf8aa64fa65e05e22ee2ea8e4b537
-    new: 1a3713c7cd8c903264065a79c9b29517eec5152e
+  - ref: refs/heads/dev-queue
+    old: c4d38f23998ac8362320d801150a3840b6e9d725
+    new: 137109f7a637b1324d7a36e26c616648a42fbd51
