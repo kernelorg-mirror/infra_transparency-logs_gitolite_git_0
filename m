@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 19 Mar 2018 01:47:05 -0000
-Message-Id: <160434558222.22617.13720706568205840703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 19 Mar 2018 01:54:34 -0000
+Message-Id: <160434558229.22617.9031322755435898001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/topic/samsung
-    old: 3b84574d95c020f01410ff2ca0a38dd8fd7b644b
-    new: 4718840e76f74e5868d2001f0ca3a0e5c4292ea0
+  - ref: refs/heads/for-next
+    old: 6d06c9aa3816c26144f54d18c5b63ba9ff026fb9
+    new: 7d9a935e169b7e51a5f84caf8dfb02aad6206902
