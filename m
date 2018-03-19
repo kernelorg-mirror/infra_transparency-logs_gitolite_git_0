@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Mon, 19 Mar 2018 12:17:01 -0000
-Message-Id: <160434559043.22617.7412121305262068413@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Mon, 19 Mar 2018 13:06:40 -0000
+Message-Id: <160434559049.22617.12752141229141461565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/bpf-to-push2
-    old: 5da537e93a0fc0a7b924db3eafac43452f08ed69
-    new: f1cc9c7d804033fffece2b2f6acab82b00aecdd4
+  - ref: refs/heads/master
+    old: dcb22a598d454ed9156722d2b03330fbfee79fa4
+    new: a9cf659e0508c1f56813a7d74c64f67bbc962538
