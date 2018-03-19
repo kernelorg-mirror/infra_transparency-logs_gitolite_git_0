@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Mon, 19 Mar 2018 15:01:46 -0000
-Message-Id: <160434559223.22617.10783052042709853774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Mon, 19 Mar 2018 15:02:04 -0000
+Message-Id: <160434559230.22617.9703264032191607589@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/tags/thunderbolt-for-v4.17
-    old: b01fe93f02cabb88c41c19e0c9fcbf2326d93e84
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/queue-next
+    old: ed0f809bb09bde60d93dd7717f76dc656f7408a9
+    new: d09c87d919c51cf69e2b074e61ae30d8c6ffd060
