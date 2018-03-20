@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
-Date: Tue, 20 Mar 2018 18:33:43 -0000
-Message-Id: <160434562449.22617.15829528698401340980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 20 Mar 2018 18:36:11 -0000
+Message-Id: <160434562458.22617.14055007753157823227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/hook-test
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/notes/commits
-    old: 6527c140d975089507182f3b3480f8b7d9622feb
-    new: d7ca8e34cdf19d2b55f6131c470ea033bf26e9b4
+  - ref: refs/heads/irq/irqchip-next
+    old: 6ef6386ef7c15bea21afce06f951c87de7e2a562
+    new: 30b09f3e07b0bdc3b3dd07165be56d549847249d
