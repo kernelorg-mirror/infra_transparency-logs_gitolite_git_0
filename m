@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Tue, 20 Mar 2018 16:16:04 -0000
-Message-Id: <160434562012.22617.3171858937032789167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 20 Mar 2018 16:16:41 -0000
+Message-Id: <160434562022.22617.5649700766643887705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: c6cdd51404b7ac12dd95173ddfc548c59ecf037f
-    new: 5ba24197b94d4070d8c2a17fa4944a55cc39ef03
+  - ref: refs/heads/dev-queue
+    old: 508653a130085c3bfa5c5162adda4203c74de03a
+    new: 6d1b44dee865823374f77ef1c1caa9e0bd337304
