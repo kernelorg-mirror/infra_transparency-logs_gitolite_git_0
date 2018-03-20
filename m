@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/wsa/qemu
-Date: Tue, 20 Mar 2018 16:29:03 -0000
-Message-Id: <160434562193.22617.9444793060987739551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Tue, 20 Mar 2018 16:33:40 -0000
+Message-Id: <160434562203.22617.6878057870833555883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/virt/qemu/wsa/qemu
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/at24c
-    old: 00bbe3a9f8ae7c4834e8597a949e4d3d3f09261f
-    new: 6bdacac5a07b451932f004bb1c3b04ad5c176fd2
+  - ref: refs/heads/next-module
+    old: 0000000000000000000000000000000000000000
+    new: dd7835a3c11e78c81d6b9d616cfcd30be297fbdf
