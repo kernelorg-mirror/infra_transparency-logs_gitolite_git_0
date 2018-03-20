@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Tue, 20 Mar 2018 04:21:02 -0000
-Message-Id: <160434560881.22617.2161992156285940618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 20 Mar 2018 05:58:13 -0000
+Message-Id: <160434560891.22617.13421078314610818336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/libnvdimm-for-next
-    old: 18965869271c3dbd2a962c9293a63723178b9ad8
-    new: 0193e9e3e96ee213324b417c2f11721e9a7fc16a
+  - ref: refs/heads/for-next
+    old: 09b9ddfaa18317f463085d602cf5f60a5fa88665
+    new: ceb18f511beeb8b750f027f170eb6d901a082e9a
+  - ref: refs/heads/master
+    old: ecffcfbb377a186f0d1515292574114e36ac8e3b
+    new: 8f63195ee2fd5608eabd87930a0a2e9c3fa3fcfd
