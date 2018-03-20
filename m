@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Tue, 20 Mar 2018 23:12:39 -0000
-Message-Id: <160434562835.22617.18407387790929013018@gitolite.kernel.org>
+Date: Tue, 20 Mar 2018 23:12:54 -0000
+Message-Id: <160434562842.22617.8209058139872138909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 9b1fb9cc922dbf27959287ad75009bb388d115fe
-    new: 42b96e19dddd6fa35aba5f57f8bcc284a4c3049d
-  - ref: refs/heads/linux-4.14.y-rt
-    old: ba4f591fc7d6defdfef5cef8dca1a60d9b9879b3
-    new: 741f6e4a67b34b54bd3527323848576b322282cd
-  - ref: refs/heads/linux-4.14.y-rt-patches
-    old: 99e6f89a430ce34bdb1ebbaab31281266144a598
-    new: 9c2db17fe1e4f89efc32c497d3488b9ab4eab8b4
+  - ref: refs/heads/for-kbuild-bot/current-stable
+    old: b13ab2e8f4d0186ff6df110ce7000a67f87c56d8
+    new: 9965443f5ec109975606315b3a6e406db10d0280
+  - ref: refs/heads/for-kbuild-bot/prepare-release
+    old: b13ab2e8f4d0186ff6df110ce7000a67f87c56d8
+    new: 9965443f5ec109975606315b3a6e406db10d0280
+  - ref: refs/heads/linux-4.14.y-rt-rebase
+    old: b13ab2e8f4d0186ff6df110ce7000a67f87c56d8
+    new: 9965443f5ec109975606315b3a6e406db10d0280
