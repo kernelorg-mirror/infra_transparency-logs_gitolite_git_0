@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 20 Mar 2018 23:12:10 -0000
-Message-Id: <160434562828.22617.11529030066275862249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Tue, 20 Mar 2018 23:12:39 -0000
+Message-Id: <160434562835.22617.18407387790929013018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/for-rc
-    old: 80cf79ae4f688ead1dca8878990709c0446c3992
-    new: e8980d67d6017c8eee8f9c35f782c4bd68e004c9
-  - ref: refs/tags/for-linus
-    old: 1081dda9e3cb5e5dbb13d25344d0769f5605215e
-    new: 9ea0803bec673834c9640552f53d0cce7fbfae25
+  - ref: refs/heads/linux-4.14.y
+    old: 9b1fb9cc922dbf27959287ad75009bb388d115fe
+    new: 42b96e19dddd6fa35aba5f57f8bcc284a4c3049d
+  - ref: refs/heads/linux-4.14.y-rt
+    old: ba4f591fc7d6defdfef5cef8dca1a60d9b9879b3
+    new: 741f6e4a67b34b54bd3527323848576b322282cd
+  - ref: refs/heads/linux-4.14.y-rt-patches
+    old: 99e6f89a430ce34bdb1ebbaab31281266144a598
+    new: 9c2db17fe1e4f89efc32c497d3488b9ab4eab8b4
