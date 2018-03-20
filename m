@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 20 Mar 2018 18:40:15 -0000
-Message-Id: <160434562473.22617.1875783466574432834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
+Date: Tue, 20 Mar 2018 18:42:49 -0000
+Message-Id: <160434562479.22617.1780487227592214460@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/hook-test
 changes:
-  - ref: refs/heads/tmp.perf/annotate
-    old: 65412b68cdac3f6f04bc5584d3764bb47654ff44
-    new: 9eeb510027d849cf0c91ed27b62a83ddfc57dff7
+  - ref: refs/notes/commits
+    old: d7ca8e34cdf19d2b55f6131c470ea033bf26e9b4
+    new: 14202215a64462b4e6b0f06a977c60d20d5fedb7
