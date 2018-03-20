@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 20 Mar 2018 12:15:51 -0000
-Message-Id: <160434561503.22617.8320046544404164485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Tue, 20 Mar 2018 12:25:32 -0000
+Message-Id: <160434561511.22617.3948706368654082999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/rb.tlb
-    old: 555019d732e72d98a642532e4c9ceba2ad15d42c
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/scmi
+    old: 02f208c5c60549039445402505dea284e15f0f4f
+    new: 82c0aac2b2b313d9b6328712077f28e430dd97bf
