@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Tue, 20 Mar 2018 16:45:22 -0000
-Message-Id: <160434562275.22617.2945670950919915654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Tue, 20 Mar 2018 16:45:50 -0000
+Message-Id: <160434562283.22617.15683874106254861579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: 44caebd368a5174f8aa7b80076350385eb2c2f42
-    new: 5f2fb802eee1df0810b47ea251942fe3fd36589a
+  - ref: refs/tags/scmi-fixes-4.17
+    old: 0000000000000000000000000000000000000000
+    new: cfcc3fb78542759ce44a5975801ab1fa93b292f1
