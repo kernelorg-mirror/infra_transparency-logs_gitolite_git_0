@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 20 Mar 2018 19:12:49 -0000
-Message-Id: <160434562493.22617.8263402868528645756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Tue, 20 Mar 2018 19:37:52 -0000
+Message-Id: <160434562500.22617.5518866918627231750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: 30b09f3e07b0bdc3b3dd07165be56d549847249d
-    new: 66569052fe5328729ff696c1ec17913907d00b5f
+  - ref: refs/heads/for-next
+    old: d1ed7c558612630ce4c48e440a6fdd8d4785f6a3
+    new: 92d7ec1d71e351f11ba503369eb78225510cfcc7
