@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 20 Mar 2018 22:56:05 -0000
-Message-Id: <160434562821.22617.8872819424629594430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 20 Mar 2018 23:12:10 -0000
+Message-Id: <160434562828.22617.11529030066275862249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/tags/clk-fixes-for-linus
-    old: a7ba03e68f7b01579bcf9b8b5fa079ac16bd8943
-    new: ecf07023a139cdd7c27b0e1778fa30289c1c2681
+  - ref: refs/heads/for-rc
+    old: 80cf79ae4f688ead1dca8878990709c0446c3992
+    new: e8980d67d6017c8eee8f9c35f782c4bd68e004c9
+  - ref: refs/tags/for-linus
+    old: 1081dda9e3cb5e5dbb13d25344d0769f5605215e
+    new: 9ea0803bec673834c9640552f53d0cce7fbfae25
