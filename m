@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 20 Mar 2018 16:28:22 -0000
-Message-Id: <160434562182.22617.3503978304494160108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/qemu/wsa/qemu
+Date: Tue, 20 Mar 2018 16:29:03 -0000
+Message-Id: <160434562193.22617.9444793060987739551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: wsa
+repo: pub/scm/virt/qemu/wsa/qemu
 changes:
-  - ref: refs/heads/dev-queue
-    old: fabb2e1565ea393d48170883e425f7bc4e5f1c02
-    new: 46c9526da80d5e82f3642d1d159d9256c9839f70
+  - ref: refs/heads/at24c
+    old: 00bbe3a9f8ae7c4834e8597a949e4d3d3f09261f
+    new: 6bdacac5a07b451932f004bb1c3b04ad5c176fd2
