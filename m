@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 20 Mar 2018 20:30:11 -0000
-Message-Id: <160434562585.22617.16579997863470193171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 20 Mar 2018 20:30:20 -0000
+Message-Id: <160434562592.22617.9851416494197742378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,47 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/for-4.15/dm-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: e09f4d04da98e18186083d886338c87207d7c433
-  - ref: refs/tags/for-4.16/dm-chained-bios-fix
-    old: 0000000000000000000000000000000000000000
-    new: 4bf7a7c8e45bc51fe886fac91dcb6832522e1184
-  - ref: refs/tags/for-4.16/dm-changes
-    old: 0000000000000000000000000000000000000000
-    new: 01bfc6b2a6ec2ea1622c448e13a7feaea0e09cf4
-  - ref: refs/tags/for-4.16/dm-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: ddef1f686dcc2178a9f4c1358ffdba15fcb713d0
-  - ref: refs/tags/for-4.16/dm-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: f47608ad18be6538de70feec91efe7b1a0588122
-  - ref: refs/tags/v4.15
-    old: 0000000000000000000000000000000000000000
-    new: f5b7ec87f701326704545ebfc8fe4a2aa42086aa
-  - ref: refs/tags/v4.15-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9870bc69c9a9974f71b3063efc7d55397359d845
-  - ref: refs/tags/v4.15-rc9
-    old: 0000000000000000000000000000000000000000
-    new: 7d05020f7ea88483dde607796a072b97611c37f5
-  - ref: refs/tags/v4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 5781e793a06a17edb3616114129f664f7b73161f
-  - ref: refs/tags/v4.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 8a1eab637309319aee4caa10b196eb7327b549ae
-  - ref: refs/tags/v4.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 671e0d17675c17d89086e353935bf718e8096b29
-  - ref: refs/tags/v4.16-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 25876d753c615f7b595a8da1746fa1a8832c7fa3
-  - ref: refs/tags/v4.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 7169c8da1f5d4497ca62c507a735ed1e5dc67af8
   - ref: refs/tags/v4.16-rc6
     old: 0000000000000000000000000000000000000000
     new: 49d8069446d565d0a796edc048b273620e74bdee
