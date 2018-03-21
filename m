@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 21 Mar 2018 11:02:49 -0000
-Message-Id: <160434563365.22617.12105693116920658680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 21 Mar 2018 11:04:32 -0000
+Message-Id: <160434563375.22617.8079766711411505178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: 290f46f14d3261e1f6f33b718dd5b150c5b2c6e0
-    new: 5a9e4604e06549b9a51d0bac4911a59d40c9f2e8
+  - ref: refs/heads/driver-core-testing
+    old: 995e8695f65db7a8b465b5c27887b32e8e5bb66e
+    new: ccce305bd411f1c3a15eb8ca3b3cf827e38bd47c
