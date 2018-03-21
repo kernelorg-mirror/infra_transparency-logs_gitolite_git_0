@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 21 Mar 2018 13:45:40 -0000
-Message-Id: <160434563684.22617.16659419362478142853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Wed, 21 Mar 2018 13:45:43 -0000
+Message-Id: <160434563692.22617.18307405036090279097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/at24-4.17-updates-for-wolfram
-    old: 0000000000000000000000000000000000000000
-    new: 6bca43cd952dd524825ddacce99d4bfeac698e8e
+  - ref: refs/heads/master
+    old: 9bf26deba781ee5f7b5eacde179789fabb88bc16
+    new: 243fc8da65187a2f176b6e228dbbe0d608a3e548
