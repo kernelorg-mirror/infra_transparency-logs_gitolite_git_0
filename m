@@ -1,25 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 21 Mar 2018 12:12:33 -0000
-Message-Id: <160434563569.22617.10865812124179682268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 21 Mar 2018 12:29:44 -0000
+Message-Id: <160434563579.22617.8590135647291723118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/idle-loop-v7.1
-    old: 797299a0d4ecea4e97ec36a81fd9499a3da77074
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/idle-tick-v7.1
-    old: 7ebc9b759a5961ae7028b2e5413eb6ebeeff40f0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/idle-tick-v7.2
+  - ref: refs/heads/devel
+    old: 32abd494888e4d1b1830b469b1069bf1761a2fe5
+    new: a4c7a0ab17e67dfde1616736b1f38c1bb6bd3dce
+  - ref: refs/tags/renesas-devel-20180321-v4.16-rc6
     old: 0000000000000000000000000000000000000000
-    new: 0a73a6bc3c221c1399382907ee0b0a5109eeea3f
-  - ref: refs/heads/idle-loop-v7.2
+    new: 05d349be3cf00aea41a16a20e735299cdf897b17
+  - ref: refs/tags/v4.16-rc6
     old: 0000000000000000000000000000000000000000
-    new: 6a8fae647a135985f7a0d9d57045235ea4404b35
+    new: 49d8069446d565d0a796edc048b273620e74bdee
+  - ref: refs/tags/v4.16-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 7169c8da1f5d4497ca62c507a735ed1e5dc67af8
