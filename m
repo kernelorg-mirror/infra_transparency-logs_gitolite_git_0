@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Thu, 22 Mar 2018 16:22:55 -0000
-Message-Id: <160434565852.22617.3448970620453382547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 22 Mar 2018 16:27:48 -0000
+Message-Id: <160434565863.22617.13334650493823520701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: 191f86ca8ef27f7a492fd1c03620498c6e94f0ac
-    new: 8936ef7604c11b5d701580d779e0f5684abc7b68
+  - ref: refs/tags/omap-for-v4.16/sram-fix-signed
+    old: 0000000000000000000000000000000000000000
+    new: 6bbd7f5db6f27dff07408f2af5ff5a8e3e2cec64
