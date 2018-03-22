@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Thu, 22 Mar 2018 17:27:48 -0000
-Message-Id: <160434566134.22617.7018714838245000334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 22 Mar 2018 17:28:16 -0000
+Message-Id: <160434566140.22617.3496704798319426466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/pci/rockchip
-    old: 0000000000000000000000000000000000000000
-    new: 34c0cf574e070a1eb6b2cc8d0137493c07189e81
+  - ref: refs/heads/staging-testing
+    old: f066ac1131c58a0fcd51dcf8da9d34902c4698ee
+    new: f81746470b47d9815ecc7de5724242960a87bd2a
