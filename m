@@ -1,52 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
-Date: Thu, 22 Mar 2018 21:22:20 -0000
-Message-Id: <160434566657.22617.1747485198074530204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Thu, 22 Mar 2018 21:27:37 -0000
+Message-Id: <160434566668.22617.5475217523405070790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeyu
-repo: pub/scm/linux/kernel/git/jeyu/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/tags/modules-for-v4.16-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 1f38e3ee87fbe15ff4999ccd41cacd9d5520c9d2
-  - ref: refs/tags/v4.15
-    old: 0000000000000000000000000000000000000000
-    new: f5b7ec87f701326704545ebfc8fe4a2aa42086aa
-  - ref: refs/tags/v4.15-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 624b3b85d15a7e77a5e49f9496e42878cbb3bc8e
-  - ref: refs/tags/v4.15-rc6
-    old: 0000000000000000000000000000000000000000
-    new: dabc25ee28d36fe572d2093224db0d02e5dc8da4
-  - ref: refs/tags/v4.15-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e43ec6ccc6aa9628bf2563eec17b9ce8ba9b30f7
-  - ref: refs/tags/v4.15-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9870bc69c9a9974f71b3063efc7d55397359d845
-  - ref: refs/tags/v4.15-rc9
-    old: 0000000000000000000000000000000000000000
-    new: 7d05020f7ea88483dde607796a072b97611c37f5
-  - ref: refs/tags/v4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 5781e793a06a17edb3616114129f664f7b73161f
-  - ref: refs/tags/v4.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 8a1eab637309319aee4caa10b196eb7327b549ae
-  - ref: refs/tags/v4.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 671e0d17675c17d89086e353935bf718e8096b29
-  - ref: refs/tags/v4.16-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 25876d753c615f7b595a8da1746fa1a8832c7fa3
-  - ref: refs/tags/v4.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 7169c8da1f5d4497ca62c507a735ed1e5dc67af8
-  - ref: refs/tags/v4.16-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 49d8069446d565d0a796edc048b273620e74bdee
+  - ref: refs/heads/next-general
+    old: 7bd698b3c04e61ee9e03d4c2a55003f75df14dca
+    new: 5893ed18a26d1f56b97c0290b0cbbc2d49d6de28
