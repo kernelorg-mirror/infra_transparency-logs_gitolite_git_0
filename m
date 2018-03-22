@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 22 Mar 2018 20:54:08 -0000
-Message-Id: <160434566606.22617.12861015924196151009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Thu, 22 Mar 2018 20:57:28 -0000
+Message-Id: <160434566616.22617.11099827201325674172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: 6a4d9a9a5de3efef677be8ed34a923118ce562ac
-    new: d96f37b441b40e4b9bd2fdfa10695bc5b50da547
+  - ref: refs/heads/libnvdimm-pending
+    old: 4a07628cc017a5cfbb0484601dc6be2965e142a3
+    new: 539a95dc40837ef5397d579428e9c3ab8d711603
