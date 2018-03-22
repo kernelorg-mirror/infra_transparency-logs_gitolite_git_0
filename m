@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Thu, 22 Mar 2018 13:26:37 -0000
-Message-Id: <160434565382.22617.13021339724177572078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 22 Mar 2018 13:31:44 -0000
+Message-Id: <160434565390.22617.17382831676932768042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/rdma-next
-    old: 4456ac8274301f20a462423d21647e26dd4bb304
-    new: 1aed6cfd59d97ec0deabc7cbad557dfcd98db6e7
+  - ref: refs/heads/master
+    old: 8361784acc1fd120819822835807820c37d843b3
+    new: c44fe31c2e723774fe31e2c5d06a197f16a63688
