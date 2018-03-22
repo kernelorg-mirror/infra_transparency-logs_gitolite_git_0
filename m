@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 22 Mar 2018 23:49:06 -0000
-Message-Id: <160434566866.22617.5871719506014354809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Thu, 22 Mar 2018 23:55:30 -0000
+Message-Id: <160434566873.22617.9813832670113666172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/tags/mlx5-updates-2018-03-22
-    old: 0000000000000000000000000000000000000000
-    new: 6adcd16cfe5dc57fc06e23b9485d9154c2c1e629
+  - ref: refs/heads/queue-next
+    old: df9bb5d1a75ca21d72485b3d011462a4c53d35f0
+    new: 7d7e836c0f71c323939e5b7e4d2f5ab2231e62ab
