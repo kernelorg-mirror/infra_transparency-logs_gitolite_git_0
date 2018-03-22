@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brodo/linux
-Date: Thu, 22 Mar 2018 07:49:37 -0000
-Message-Id: <160434564703.22617.3780861856271842037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 22 Mar 2018 08:10:11 -0000
+Message-Id: <160434564710.22617.17388858607262788064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brodo
-repo: pub/scm/linux/kernel/git/brodo/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/syscalls-next
-    old: 858d337c3494c7de3f16d1cc5e00b0056162ac80
-    new: 80ef2bce9fbf5c630050ad4037f82f6117ca5767
+  - ref: refs/heads/for-linus
+    old: a8d7bde23e7130686b76624b099f3e22dd38aef7
+    new: f0ba9d699e5ca2bcd07f70185d18720c4f1b597c
+  - ref: refs/heads/master
+    old: fbc6b8487069c82f61ff7bbca28e5d39eaea6978
+    new: bfd59e6bf2c2034ea5b26a3687dad3878486f15b
