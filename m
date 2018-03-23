@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 23 Mar 2018 16:46:40 -0000
-Message-Id: <160434567820.22617.14943159247784131235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Fri, 23 Mar 2018 16:47:46 -0000
+Message-Id: <160434567828.22617.8858280617094374625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/master
-    old: ae06c70b135886d7d6252f3090146f01a3f3b80c
-    new: 639a53da7c8cea7e476fed5e9ce6b1fa1bcce05a
+  - ref: refs/heads/clk-davinci
+    old: 58e1e2d2cd89a4aa77212eae64dd4824374e83f4
+    new: fc3fcb4ff1960e9f0b72b1d4855f7e0bcf18b7f2
+  - ref: refs/heads/clk-next
+    old: 2a2795ecc5206fec9a14919b46cbf9e05ee62376
+    new: 37317e037131bb85b6fc1e15d9f28a77d05cb022
