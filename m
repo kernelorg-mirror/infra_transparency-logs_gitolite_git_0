@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brodo/linux
-Date: Fri, 23 Mar 2018 10:06:06 -0000
-Message-Id: <160434567124.22617.1383739567674109580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 23 Mar 2018 10:10:21 -0000
+Message-Id: <160434567135.22617.7175671845142957840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brodo
-repo: pub/scm/linux/kernel/git/brodo/linux
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/syscalls-WIP
-    old: 5f6c9627970685f597f28b24cbe428ea9d51b895
-    new: 2e665f9400b19d5ddad90023619ea1c974be2564
+  - ref: refs/tags/mmotm-2018-03-22-16-18
+    old: 0000000000000000000000000000000000000000
+    new: 0a5235dad003a1c22b73d2829084abe0a734568c
