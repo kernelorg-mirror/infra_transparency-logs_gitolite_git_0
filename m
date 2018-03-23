@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 23 Mar 2018 16:43:48 -0000
-Message-Id: <160434567813.22617.14858301137308091292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Fri, 23 Mar 2018 16:46:40 -0000
+Message-Id: <160434567820.22617.14943159247784131235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/clk-next
-    old: 8c4fb707b5ee73f9e81480bc6499c3fe5af4b1e0
-    new: 2a2795ecc5206fec9a14919b46cbf9e05ee62376
-  - ref: refs/heads/clk-renesas
-    old: ce33f284935e08229046b30635e6aadcbab02b53
-    new: aa584d28f3f1fed1e3f91e5c4f82448c012820f9
-  - ref: refs/heads/clk-uniphier
-    old: afeb079bc8d8331a18c5371519279682f563f4bf
-    new: c2fd8756c5c3a3187094a4e7d7a6c87aa8033901
+  - ref: refs/heads/master
+    old: ae06c70b135886d7d6252f3090146f01a3f3b80c
+    new: 639a53da7c8cea7e476fed5e9ce6b1fa1bcce05a
