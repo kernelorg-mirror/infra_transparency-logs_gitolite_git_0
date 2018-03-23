@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 23 Mar 2018 16:23:55 -0000
-Message-Id: <160434567737.22617.12437714081072174065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 23 Mar 2018 16:32:12 -0000
+Message-Id: <160434567745.22617.2628575400442902623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/tags/pinctrl-v4.16-3
+  - ref: refs/heads/kconfig-testing
     old: 0000000000000000000000000000000000000000
-    new: 0c5cd6202870083b9989724c96f565b9d30e3a6f
+    new: 6245c4e8cd5a4b136fe3d0ad512629c4a9a1289c
