@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Fri, 23 Mar 2018 15:18:39 -0000
-Message-Id: <160434567519.22617.18428021905434318252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Fri, 23 Mar 2018 15:21:11 -0000
+Message-Id: <160434567526.22617.16080076318621950957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/tags/socfpga_dts_for_v4.17
-    old: 0000000000000000000000000000000000000000
-    new: 3be2d770207626af9f2993ed9ca3889725af7f64
+  - ref: refs/heads/char-misc-testing
+    old: c50099f856bfab9449752c4796d891858f01d9f4
+    new: c84f259c8772d439fc6f014405c735d31943cf18
