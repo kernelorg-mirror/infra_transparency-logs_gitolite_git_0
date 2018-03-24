@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/pciutils/pciutils
-Date: Sat, 24 Mar 2018 15:36:02 -0000
-Message-Id: <160434568659.22617.15319675872235451370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Sat, 24 Mar 2018 15:50:50 -0000
+Message-Id: <160434568666.22617.15647104674462526894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mj
-repo: pub/scm/utils/pciutils/pciutils
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/master
-    old: 5f22f791384651789963ae20ef0b4332f5acc7fc
-    new: 0089d489b469e19e615f33cc8485c48e7f7cfebb
+  - ref: refs/heads/review-cgroup_rstat-memcg
+    old: 0000000000000000000000000000000000000000
+    new: e0210bce3467ea400a665e3367079f8e1919fbfe
