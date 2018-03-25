@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Sun, 25 Mar 2018 18:07:04 -0000
-Message-Id: <160434569426.22617.8698864085079417099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Sun, 25 Mar 2018 18:43:23 -0000
+Message-Id: <160434569437.22617.3641829175053346521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/for-next
-    old: df79b81b2e6a801c134c3e06c647715a316b4a92
-    new: 57daba216c44fe149e07bedecb4e696c47e1d0d9
+  - ref: refs/heads/softirq/common
+    old: 0000000000000000000000000000000000000000
+    new: a0d3395d8e36d062c1a77363e670e3fe24e185f3
