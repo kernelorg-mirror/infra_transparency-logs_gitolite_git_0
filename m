@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Sun, 25 Mar 2018 21:56:52 -0000
-Message-Id: <160434569585.22617.14371196216851395574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sun, 25 Mar 2018 21:59:29 -0000
+Message-Id: <160434569596.22617.1542376224846388162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/softirq/common-test
+  - ref: refs/tags/v4.17-rockchip-clk-2
     old: 0000000000000000000000000000000000000000
-    new: 5bf004b7c6e8e85a513128686a412ef828dff95f
+    new: 6e8e783b0883f7262d408a91d9c3c8f70737a8b2
