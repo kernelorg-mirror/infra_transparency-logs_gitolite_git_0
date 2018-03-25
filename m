@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Sun, 25 Mar 2018 08:53:21 -0000
-Message-Id: <160434569011.22617.14572936263590891541@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 25 Mar 2018 08:54:27 -0000
+Message-Id: <160434569018.22617.16417919571188391488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/dmaengine-fix-4.16-rc7
+  - ref: refs/heads/sched-urgent-for-linus
     old: 0000000000000000000000000000000000000000
-    new: bbb258129cf97ffbf5a3867a69381570411c678c
+    new: e9ca267096674eadd1fd479279bcb58df1486049
