@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 25 Mar 2018 20:40:38 -0000
-Message-Id: <160434569511.22617.5457329370000388417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Sun, 25 Mar 2018 20:45:02 -0000
+Message-Id: <160434569522.22617.2717281369942955480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: a8e4e5ec7e77da6a34621d68b1e4ad98a83b7236
-    new: 4b94bcbdecfc2f2ca353d7d990961c58ef5d9a03
-  - ref: refs/heads/linux-next
-    old: a8e4e5ec7e77da6a34621d68b1e4ad98a83b7236
-    new: 4b94bcbdecfc2f2ca353d7d990961c58ef5d9a03
-  - ref: refs/heads/testing
-    old: a8e4e5ec7e77da6a34621d68b1e4ad98a83b7236
-    new: 4b94bcbdecfc2f2ca353d7d990961c58ef5d9a03
+  - ref: refs/heads/fixes
+    old: a5d4b5891c2f1f865a2def1eb0030f534e77ff86
+    new: 52396500f97c53860164debc7d4f759077853423
+  - ref: refs/heads/merge
+    old: 591df1458d1ae11365938b56b25c721e64bc5ff4
+    new: 0c83c87ca1fd1a1cabee9517ad9f3622aefcf5aa
