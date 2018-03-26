@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 26 Mar 2018 20:48:10 -0000
-Message-Id: <160434570844.22617.1520213510964403040@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 26 Mar 2018 20:58:26 -0000
+Message-Id: <160434570851.22617.8852058306872854569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/tags/mlx5-updates-2018-03-22
-    old: 6adcd16cfe5dc57fc06e23b9485d9154c2c1e629
-    new: d2b2e908c25143e9078562a41f5d549f509d1757
+  - ref: refs/heads/next
+    old: 6c3b6d50839151c5d8a077610b5d8c3dc1e7e7b3
+    new: 88893cf787d3062c631cc20b875068eb11756e03
