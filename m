@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Mon, 26 Mar 2018 09:08:20 -0000
-Message-Id: <160434570104.22617.3221848643627024337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 26 Mar 2018 09:11:42 -0000
+Message-Id: <160434570115.22617.7001660006907272694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 28bf8312a983a7873997bf3faf4c2b4e62e4abc0
-    new: 996bfed118748c128ad4b6c05c09fd2f5fdfa1b4
+  - ref: refs/heads/arm64-dt-for-v4.18
+    old: 8f5803c8b3b71ba864cc9e16ca21576ec15eab43
+    new: c769cdfdb2ebf1cf12cd7d02ec72d8e84c4c05fd
+  - ref: refs/heads/devel
+    old: a4c7a0ab17e67dfde1616736b1f38c1bb6bd3dce
+    new: ea46a15b5372d97f8f7ac3ee2043196722a4aa2e
+  - ref: refs/tags/renesas-devel-20180326-v4.16-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 6b2172aee1c2fc022df9dab29d53e2b4069d5164
+  - ref: refs/tags/v4.16-rc7
+    old: 0000000000000000000000000000000000000000
+    new: a1fbb3e9a14d2073b62404ff87bf3d1c077579ea
