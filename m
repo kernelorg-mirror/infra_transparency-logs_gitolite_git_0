@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Mon, 26 Mar 2018 21:04:59 -0000
-Message-Id: <160434570871.22617.1503565918173399055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+Date: Mon, 26 Mar 2018 21:12:56 -0000
+Message-Id: <160434570878.22617.14175250069620226597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
 changes:
-  - ref: refs/heads/for-kernelci
-    old: d0ecbbbe518e1b256fcda1770ec06a5a1a058567
-    new: 9db4c0feaf87935327873d6ac453ac0de599f549
+  - ref: refs/heads/djwong-experimental
+    old: 73efd1b3983f72c866a6c466d5c496026cc2a5dc
+    new: 7792cac8a2fbce4bb7e38ea502809724f20e4c7b
+  - ref: refs/heads/djwong-wtf
+    old: 73efd1b3983f72c866a6c466d5c496026cc2a5dc
+    new: 7792cac8a2fbce4bb7e38ea502809724f20e4c7b
