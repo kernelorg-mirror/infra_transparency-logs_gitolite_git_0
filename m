@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Mon, 26 Mar 2018 21:41:55 -0000
-Message-Id: <160434571006.22617.11893128399590139723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 26 Mar 2018 22:03:15 -0000
+Message-Id: <160434571014.22617.2620257631805696795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/to-build
-    old: 0000000000000000000000000000000000000000
-    new: 38d923f2e8cd903bbdd76944f171a6725b9f58a7
+  - ref: refs/heads/pu
+    old: ba5bec9589e9eefe2446044657963e25b7c8d88e
+    new: 2b99af5477278a8de7d198a0b8d5dc1680f90d4e
