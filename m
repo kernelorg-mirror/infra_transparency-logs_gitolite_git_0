@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 26 Mar 2018 17:03:05 -0000
-Message-Id: <160434570773.22617.13760349975611701608@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 26 Mar 2018 17:09:21 -0000
+Message-Id: <160434570781.22617.16754362716943598516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/usb-core-set-isoch-delay
-    old: e88f19dfec880df163a6457b530f221ecf787bd7
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 90c00f81548e86ff92fb9f6031c2c3d70f04d50b
+    new: 02a21de90c72ba433bb9eda85bb50af2e4748c2a
