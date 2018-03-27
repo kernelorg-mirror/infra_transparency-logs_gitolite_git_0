@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 27 Mar 2018 13:26:52 -0000
-Message-Id: <160434572180.22617.16423896915917949579@gitolite.kernel.org>
+Date: Tue, 27 Mar 2018 13:27:44 -0000
+Message-Id: <160434572190.22617.17966859368832422189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/qcom/defconfig
+  - ref: refs/heads/omap/defconfig-droid4
     old: 0000000000000000000000000000000000000000
-    new: c1da37a3177366d565d16e03b89cf81d817c4689
+    new: 372bed66bfbbc867c085c655b927a4c7fdb4870c
