@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-4.1
-Date: Tue, 27 Mar 2018 20:28:01 -0000
-Message-Id: <160434573139.22617.15271613484457350260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 27 Mar 2018 20:33:05 -0000
+Message-Id: <160434573150.22617.3523117433471968588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-4.1
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/linux-4.1.y
-    old: 6f20f6d4c095967c3debdb1d4c224ebf3da85452
-    new: 2d61e08a1024d0cf15c26889285004e46c9f0b14
-  - ref: refs/heads/linux-4.1.y-queue
-    old: 9f63c2489c715b2e986517cc3c6fb9e5fcd6218e
-    new: 2d61e08a1024d0cf15c26889285004e46c9f0b14
-  - ref: refs/tags/v4.1.51
-    old: 0000000000000000000000000000000000000000
-    new: 379cf381d11003108ab5d8329e82a917469f92f2
+  - ref: refs/heads/master
+    old: 2abb5fad3a9336ea02bf832175b9e4fd5b946e47
+    new: b76354cdfefb68bc017065850a34d486887a4f7b
