@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc-utils
-Date: Tue, 27 Mar 2018 06:19:10 -0000
-Message-Id: <160434571237.22617.4131878603240359826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Tue, 27 Mar 2018 06:20:29 -0000
+Message-Id: <160434571246.22617.8329147179109720407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cjb
-repo: pub/scm/linux/kernel/git/cjb/mmc-utils
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/master
-    old: 7bcad171173fd9a9401e7ce81906605bd6f4eddc
-    new: b4fe0c8c0e57a74c01755fa9362703b60d7ee49d
+  - ref: refs/heads/pu
+    old: 2be23053b7bc35f70039015adb917b0b87d9578a
+    new: f798a68391b99cb37ae6ab7be5827f9471c76401
