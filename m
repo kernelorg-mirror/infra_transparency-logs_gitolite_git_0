@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-4.1
-Date: Tue, 27 Mar 2018 01:34:41 -0000
-Message-Id: <160434571203.22617.7886556684688551700@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Tue, 27 Mar 2018 04:42:34 -0000
+Message-Id: <160434571212.22617.17576063653636525344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-4.1
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/linux-4.1.y-queue
-    old: 2ae2efda4b14ad93415c2b9884cbac1ac9d0d794
-    new: 9f63c2489c715b2e986517cc3c6fb9e5fcd6218e
+  - ref: refs/heads/review-irq-1-cleanup
+    old: 1a205a55bae7f86ff0357c9660468551924f0fa1
+    new: 268b7d7dd7c33c9506a87bb56811612d67f1c957
