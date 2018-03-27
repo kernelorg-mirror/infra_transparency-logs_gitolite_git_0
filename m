@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Tue, 27 Mar 2018 22:44:16 -0000
-Message-Id: <160434573324.22617.1788083844743445600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Tue, 27 Mar 2018 23:05:29 -0000
+Message-Id: <160434573332.22617.16292624810872268315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
   - ref: refs/heads/for-next
-    old: 04a2d5dcdc0486e2b0c9903428a17313b8c92b7d
-    new: 8aee048310cb23a94bbee0ddd058c00e84982a55
+    old: bccaa3f917c90917a758020dfbdd9027290a7c4e
+    new: 120cc2fff40096fb99d96d8671ad7469dd44862f
