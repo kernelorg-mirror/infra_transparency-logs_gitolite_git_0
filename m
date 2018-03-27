@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 27 Mar 2018 13:55:33 -0000
-Message-Id: <160434572324.22617.8539888686439067129@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Tue, 27 Mar 2018 13:55:44 -0000
+Message-Id: <160434572331.22617.10523422222990461764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/amlogic/drivers
-    old: 0000000000000000000000000000000000000000
-    new: f842c41adc044e4586dd232c6e889f9d46180fa8
+  - ref: refs/heads/next
+    old: 9db4c0feaf87935327873d6ac453ac0de599f549
+    new: 2db48884bb51f2ad26b1b716297ceaab624a2e68
