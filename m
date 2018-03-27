@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 27 Mar 2018 12:12:05 -0000
-Message-Id: <160434571846.22617.6303419641146787972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 27 Mar 2018 12:16:08 -0000
+Message-Id: <160434571856.22617.7859448568324281248@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/next
-    old: 963803467b71011eaf65014c281f6fd50793438f
-    new: d853f94a2da8e8195fc6d196ef166a6f09a38620
-  - ref: refs/heads/topic/dw_axi
-    old: 274ce5e24170d20160d1ebc2e5e83b371646bf60
-    new: 6a28ba26f8c8557d93fe7c8a82888fb1420b81a9
-  - ref: refs/heads/topic/at
+  - ref: refs/heads/samsung/dt-2
     old: 0000000000000000000000000000000000000000
-    new: c5637476bbf9bb86c7f0413b8f4822a73d8d2d07
-  - ref: refs/heads/topic/edma
-    old: 0000000000000000000000000000000000000000
-    new: f31b323675c11e41c117a4d31be3e93a9f79a07c
-  - ref: refs/heads/topic/mtek
-    old: 0000000000000000000000000000000000000000
-    new: e10734e5a0285220f46a37e8bbdfb241acebb04b
+    new: 720b5fc3ca0f72b30452089d0510cd1e81a3df6d
