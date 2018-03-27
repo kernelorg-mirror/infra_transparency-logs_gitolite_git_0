@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Tue, 27 Mar 2018 13:09:32 -0000
-Message-Id: <160434572043.22617.16864329541569390567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 27 Mar 2018 13:10:40 -0000
+Message-Id: <160434572051.22617.7407864249175240177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/rseq/dev
-    old: 94c64c7d083647fc6e418f1571c801f346349342
-    new: 20bded256982e6728f0b31e8c1d0a32debeed30c
+  - ref: refs/heads/imx/defconfig-2
+    old: 0000000000000000000000000000000000000000
+    new: 8bc2c29b550c1c9bb923079cca13c4669572ce6a
