@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Tue, 27 Mar 2018 08:34:17 -0000
-Message-Id: <160434571464.22617.12008521017800561301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Tue, 27 Mar 2018 08:46:15 -0000
+Message-Id: <160434571472.22617.4660640701038711407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/integration-4.16
-    old: 74f81958339dcae7315e639c4dfd32c1fe87b9cd
-    new: b2cf2ed0f32797ce2863eca5d72b6738fed90950
+  - ref: refs/heads/rtc-next
+    old: 1358dd1cc91ac4097c59e5bfaaf829fa9851f8ae
+    new: 7bbd523c73c9fe0dac7938065f7f5a7167f59b5d
