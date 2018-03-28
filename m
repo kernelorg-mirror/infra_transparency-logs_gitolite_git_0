@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
-Date: Wed, 28 Mar 2018 20:19:16 -0000
-Message-Id: <160434574986.22617.12194761713653708508@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux
+Date: Wed, 28 Mar 2018 20:26:33 -0000
+Message-Id: <160434574993.22617.12117637104808039422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atull
-repo: pub/scm/linux/kernel/git/atull/linux-fpga
+user: mdf
+repo: pub/scm/linux/kernel/git/mdf/linux
 changes:
-  - ref: refs/heads/next-20171113-non-dt-support-v6+v2
-    old: a20614af3b5e1b6de2cc081156989131c24efb0e
+  - ref: refs/tags/fpga-for-greg-4.17
+    old: 4c948a7280e5382cfbd0f063a1af01b838a6181f
     new: 0000000000000000000000000000000000000000
