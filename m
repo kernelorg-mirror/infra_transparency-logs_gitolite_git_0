@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
-Date: Wed, 28 Mar 2018 19:58:32 -0000
-Message-Id: <160434574842.22617.10828947982416832511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Wed, 28 Mar 2018 19:58:33 -0000
+Message-Id: <160434574850.22617.16614575476540210944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atull
-repo: pub/scm/linux/kernel/git/atull/linux-fpga
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/for-review-next-20180327-drvdata-v3
-    old: 0000000000000000000000000000000000000000
-    new: a33977d8981c958784f57c9467ff433d99fc52e4
+  - ref: refs/heads/master
+    old: 414c591361c937cd58b29f6c541f7eed00ff5958
+    new: 378c8931342f99c5a6fce21e38ef46ac39395464
