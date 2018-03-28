@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Wed, 28 Mar 2018 15:07:18 -0000
-Message-Id: <160434574349.22617.13354406779179514107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 28 Mar 2018 15:07:45 -0000
+Message-Id: <160434574359.22617.13847771960230512100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/mips-next
-    old: 27c524d1743047258f9a6a2ad813f54d35c1f8e8
-    new: 272641206100e89656038180da12eff4f03d79d1
+  - ref: refs/heads/drivers/reset-2
+    old: 0000000000000000000000000000000000000000
+    new: 0089313d8595b76422b189b44c55556cb1004190
