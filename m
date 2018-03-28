@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 28 Mar 2018 05:57:01 -0000
-Message-Id: <160434573628.22617.11636762465885281429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Wed, 28 Mar 2018 05:58:46 -0000
+Message-Id: <160434573639.22617.13840319271296270843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: greentime
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/for-next
-    old: dfb1c1da3da783b78540baba37a22adb7ec07bdf
-    new: 4fc97ef94bbfa185d16b3e44199b7559d0668747
+  - ref: refs/heads/master
+    old: dc80695d96b9425083c17426d1d0f21e93b57c12
+    new: de6e9015e0b5909b56cb1b27d740c3fc24b21faa
