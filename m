@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Wed, 28 Mar 2018 14:13:26 -0000
-Message-Id: <160434574279.22617.13446222013857704899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Wed, 28 Mar 2018 14:20:23 -0000
+Message-Id: <160434574286.22617.5222880231043926157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/for-4.17/google-hammer
-    old: bc774b8c110f7d90d13257b95b5a22f5bb7fd71b
-    new: 7d3d88401fb75081e731d62c1c79584413525aa6
-  - ref: refs/heads/for-next
-    old: e8cf086a08c960c068463fc928c78cdb16b22c33
-    new: e221c81efb0ca8f647380523ccd77a6fa4914f9b
+  - ref: refs/heads/master
+    old: ca4b01cc04b89812ee732a37ba4dfe0d6777fdeb
+    new: 893b0610731522594e836f999f392e508e01c708
+  - ref: refs/heads/v4.17/soc
+    old: bd4f6f59ca3a9a4fe02126ce1f3fa040a976c02d
+    new: c4b2a8db4579c7ddfd08cdd291e93c8954ae438b
