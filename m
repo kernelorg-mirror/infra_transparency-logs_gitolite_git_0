@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Wed, 28 Mar 2018 14:03:25 -0000
-Message-Id: <160434574271.22617.17793602015758656024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 28 Mar 2018 14:13:26 -0000
+Message-Id: <160434574279.22617.13446222013857704899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/merge
-    old: 8c01bcedf362b44ea02f75bd59483c137dfa17b8
-    new: 0027f778859f9f7a58eec4d7858b046653420e84
-  - ref: refs/heads/next
-    old: c0b346729b5dd3c7d0232f043f5b15947ffc7978
-    new: 95dff480bb7b7b5ea534ebf00a18ff57eb897669
+  - ref: refs/heads/for-4.17/google-hammer
+    old: bc774b8c110f7d90d13257b95b5a22f5bb7fd71b
+    new: 7d3d88401fb75081e731d62c1c79584413525aa6
+  - ref: refs/heads/for-next
+    old: e8cf086a08c960c068463fc928c78cdb16b22c33
+    new: e221c81efb0ca8f647380523ccd77a6fa4914f9b
