@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 28 Mar 2018 11:34:52 -0000
-Message-Id: <160434574059.22617.5090543778973750057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 28 Mar 2018 11:35:31 -0000
+Message-Id: <160434574069.22617.18371522105320860189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/tags/v4.16-rc7
+  - ref: refs/tags/powerpc-4.16-6
     old: 0000000000000000000000000000000000000000
-    new: a1fbb3e9a14d2073b62404ff87bf3d1c077579ea
+    new: 23553f954228253ba10e0e02992da5fa4fc49497
