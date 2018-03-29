@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/iproute2/iproute2-next
-Date: Thu, 29 Mar 2018 17:51:14 -0000
-Message-Id: <160434576552.22617.12711720325549837958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Thu, 29 Mar 2018 17:57:36 -0000
+Message-Id: <160434576560.22617.7594062485190628390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/network/iproute2/iproute2-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 98453b65800f7d9edd7f5cc5be7343cf305d8fac
-    new: 8c5bf7f0e6480efe1c88c0acc01ca8a94405f9a1
+  - ref: refs/heads/linux-4.15.y
+    old: 98a6610fb36ed6f07135fc9acf55d74ef9a1a769
+    new: cfaa8b04a52648b3f18fb3d4f8a622c53ab32646
