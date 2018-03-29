@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 29 Mar 2018 07:28:12 -0000
-Message-Id: <160434575521.22617.24419268488607155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Thu, 29 Mar 2018 08:01:21 -0000
+Message-Id: <160434575528.22617.769647287544948282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/queue-rc
-    old: 32496fe090aacf6ac4f8edf82eceb6bb96ffa398
-    new: d410e746081acf166720a69c43955da58a2adbb8
+  - ref: refs/tags/davinci-for-v4.17/soc-2
+    old: 0000000000000000000000000000000000000000
+    new: 9b4eeb022048141544624924a14cd3ad6d740eea
