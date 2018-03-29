@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Thu, 29 Mar 2018 15:45:26 -0000
-Message-Id: <160434576391.22617.3961518974061509313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan-next
+Date: Thu, 29 Mar 2018 15:47:32 -0000
+Message-Id: <160434576401.22617.2665481601218949607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: sschmidt
+repo: pub/scm/linux/kernel/git/sschmidt/wpan-next
 changes:
-  - ref: refs/heads/master
-    old: 5568cdc368c349eee7b5fc48bc956234a0828d71
-    new: f03dbb06dc380274e351ca4b1ee1587ed4529e62
+  - ref: refs/heads/ieee802154-for-davem-2018-03-29
+    old: 0000000000000000000000000000000000000000
+    new: 86674a97f5055f4c7f406563408096e8cf9364ff
