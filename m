@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 29 Mar 2018 13:06:07 -0000
-Message-Id: <160434576090.22617.15549399818079780893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Thu, 29 Mar 2018 13:07:58 -0000
+Message-Id: <160434576100.22617.7735747651271337055@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/arm64/atomic-instrumentation
+  - ref: refs/tags/mac80211-next-for-davem-2018-03-29
     old: 0000000000000000000000000000000000000000
-    new: 79949229b915e2cfb6a27e552fa35734686e2d8c
+    new: 80b7c2959158b750e38c50127c51a5081ceed2c8
