@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brodo/linux
-Date: Thu, 29 Mar 2018 18:42:20 -0000
-Message-Id: <160434576656.22617.10831165077665019322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Thu, 29 Mar 2018 18:42:41 -0000
+Message-Id: <160434576663.22617.4908554490599144617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brodo
-repo: pub/scm/linux/kernel/git/brodo/linux
+user: linville
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/heads/syscalls-WIP
-    old: a5bd3e8665969e5f23acd1fd0d611d2fca7ec210
-    new: a5a8d1abdaf3edc130f3df5e91941f4477502031
+  - ref: refs/heads/master
+    old: 172d6f10021dcce940d0354b266a9f4bbfde0b94
+    new: 7984d34ea893a529330b6addb959cbf6e3ec026f
