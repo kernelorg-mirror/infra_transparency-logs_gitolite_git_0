@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brodo/linux
-Date: Thu, 29 Mar 2018 18:42:41 -0000
-Message-Id: <160434576670.22617.10147903793023877479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 29 Mar 2018 18:42:54 -0000
+Message-Id: <160434576678.22617.3200143163302900326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brodo
-repo: pub/scm/linux/kernel/git/brodo/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/syscalls-next
-    old: d797cca8ef595f8e6bcfe6eadaf43e208f4825d5
-    new: a1c38bea2a66aacb08b7df1ded0dd7c3fb9cb629
+  - ref: refs/tags/for-linus
+    old: 0e10e70a07a2ab55cce8bf6ae6bf5df0d4468604
+    new: 023d1f84594d89a9942afbbefebfe81692c75d2b
