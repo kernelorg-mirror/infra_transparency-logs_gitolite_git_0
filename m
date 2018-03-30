@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 30 Mar 2018 23:26:03 -0000
-Message-Id: <160434577690.22617.6725053765186151267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 30 Mar 2018 23:49:16 -0000
+Message-Id: <160434577698.22617.1900429834191514771@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/pci/virtualization
-    old: 1edaabffd74af3aade90177897ca66e73961a21d
-    new: 55f5c5e42aea90168811d861db9884272b9c1f5a
+  - ref: refs/tags/mlx5-updates-2018-03-30
+    old: 0000000000000000000000000000000000000000
+    new: f7fdcef1eeb8c81465eb970ff9ee911905c66657
