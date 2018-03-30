@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 30 Mar 2018 09:09:17 -0000
-Message-Id: <160434577167.22617.6534218395526801731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brodo/linux
+Date: Fri, 30 Mar 2018 09:09:03 -0000
+Message-Id: <160434577176.22617.18173452297768673424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: brodo
+repo: pub/scm/linux/kernel/git/brodo/linux
 changes:
-  - ref: refs/heads/master
-    old: e78555c64deff6fd274756e63f78af7771b19c55
-    new: fff95dc5e715c689473678e679fc951120a8265b
+  - ref: refs/heads/syscalls-WIP
+    old: 4605db6f53a5283620d25a939e6b4edb3da176b2
+    new: e27ef087a77623785578866ba122f4eb815fc11d
