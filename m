@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Sat, 31 Mar 2018 03:41:37 -0000
-Message-Id: <160434577912.22617.11368249397576218511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Sat, 31 Mar 2018 04:18:13 -0000
+Message-Id: <160434577922.22617.8129177539142510989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: 576473b3d2cd8c266299e554eb698dd052ba0b11
-    new: 404d8a5d4add50114232605937e4afc0fbdebe98
+  - ref: refs/heads/apparmor-next
+    old: 1180b4c757aab5506f1be367000364dd5cf5cd02
+    new: 588558eb6d0e0b6edfa65a67e906c2ffeba63ff1
