@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
-Date: Mon, 02 Apr 2018 06:51:53 -0000
-Message-Id: <160434579870.22617.10159486175553092583@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 02 Apr 2018 06:57:35 -0000
+Message-Id: <160434579879.22617.8690525518321935298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/asm-generic
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/arch-removal
-    old: 332a1bb8a116084c7e55a8b2fb50a7015e729f28
-    new: a96e03acb4ca75b1aca3de66b36572c86c20426c
+  - ref: refs/heads/perf-core-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 1159e09476536250c2a0173d4298d15114df7a89
