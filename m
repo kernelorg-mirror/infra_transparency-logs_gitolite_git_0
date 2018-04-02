@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Mon, 02 Apr 2018 17:52:07 -0000
-Message-Id: <160434580537.22617.4999320015738784231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 02 Apr 2018 17:56:28 -0000
+Message-Id: <160434580547.22617.764557390805157053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: 5c765bc8864e5434fa5fe12c5da2c5aa161e371c
-    new: e889452dde912e2d258cb744cae42271568e2e77
+  - ref: refs/heads/next
+    old: 88893cf787d3062c631cc20b875068eb11756e03
+    new: 6aa69043d9f3f4adc5b3817ccfcac1fddfe10ded
