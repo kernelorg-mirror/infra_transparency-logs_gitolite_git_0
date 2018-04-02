@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Mon, 02 Apr 2018 15:30:10 -0000
-Message-Id: <160434580350.22617.5087507596399130645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dash/dash
+Date: Mon, 02 Apr 2018 15:31:23 -0000
+Message-Id: <160434580361.22617.445272689651639184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: herbert
+repo: pub/scm/utils/dash/dash
 changes:
   - ref: refs/heads/master
-    old: 9d38a1dd8af8f6f5447705d042db1b05b486164b
-    new: 4df9391fe9203f468de68211e7e996677bdf52ef
+    old: c166b718b496da63c4df7a0972df2fc6cd38256b
+    new: 0f3806dd899ace97d5909f195882697ef9dd1eaa
