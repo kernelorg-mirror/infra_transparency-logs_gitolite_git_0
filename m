@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
-Date: Mon, 02 Apr 2018 17:35:41 -0000
-Message-Id: <160434580497.22617.502487821843979779@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 02 Apr 2018 17:39:57 -0000
+Message-Id: <160434580507.22617.12909593704729289881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/hook-test
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/__meta__
-    old: f3cba29806375e4b72bb8b39ff4dac717b347402
-    new: 5b7105ae0ed369b993d07a6bdfda50e4284b0a3d
+  - ref: refs/heads/dm-4.17
+    old: cf8861fdf211d6ea00d934715d94bed33dc3f61b
+    new: e26a42c55b08ddaeac284ceea951ad379453473c
