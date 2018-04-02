@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Mon, 02 Apr 2018 19:42:30 -0000
-Message-Id: <160434580846.22617.4703719110939605722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
+Date: Mon, 02 Apr 2018 19:42:48 -0000
+Message-Id: <160434580855.22617.5932130718497047624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: c410505365432ad29963b1eaedc11bc15e4c2fee
-    new: 4c47f5d7386e18c3fd3cc3caf1159ca12ac33bd1
+  - ref: refs/heads/djwong-devel
+    old: 08c5539fe0d84f9ab9b5c04a1483d674c85b75fa
+    new: 5583b7e197799182fed4779b345d26c516aaf9a8
