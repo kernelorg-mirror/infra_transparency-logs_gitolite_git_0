@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
-Date: Tue, 03 Apr 2018 17:48:44 -0000
-Message-Id: <160434583027.22617.3599567820850486066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 03 Apr 2018 17:48:55 -0000
+Message-Id: <160434583035.22617.5748842159161716786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/hook-test
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/meta/cgit
-    old: 3a5bb32d0e0c910742ebd2d4931b82caa83f73e2
-    new: a8472f9968b96aec0cf35fbbf34c684b2c657fbe
+  - ref: refs/heads/next
+    old: 2c48194d63cb31546e49832a67a5a22021eb8695
+    new: 6e6ed068f09294626d9195258017a21c46ba7d33
