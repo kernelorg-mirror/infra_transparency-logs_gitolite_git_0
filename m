@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Tue, 03 Apr 2018 16:17:56 -0000
-Message-Id: <160434582842.22617.13954255336175184430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 03 Apr 2018 16:39:27 -0000
+Message-Id: <160434582849.22617.11736566973939972376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
   - ref: refs/heads/for-next
-    old: 8aee048310cb23a94bbee0ddd058c00e84982a55
-    new: a8502cc4b7e7a9ae829df1446887d98f87a441a8
+    old: 2253fc0caa800ba7c1e380446eb3fb7958a85b93
+    new: 44016b3466407ff2766aeccb0ef2adca677c5106
