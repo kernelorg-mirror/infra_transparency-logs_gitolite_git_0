@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Tue, 03 Apr 2018 19:50:04 -0000
-Message-Id: <160434583360.22617.6430890003762282566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 03 Apr 2018 19:53:36 -0000
+Message-Id: <160434583367.22617.13840420872131438179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master
-    old: 74bd6a84699fa15662a16c484d70736a7b314107
-    new: f7f93c754dd5d5799549e5ce34de38932095414a
+  - ref: refs/heads/emulator-source
+    old: 491ecb91b16bdfcedf96eabc8863cd2a5508f897
+    new: 0000000000000000000000000000000000000000
