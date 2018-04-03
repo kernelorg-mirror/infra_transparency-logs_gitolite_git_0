@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kuba/linux
-Date: Tue, 03 Apr 2018 22:42:42 -0000
-Message-Id: <160434583740.22617.7098302151329030327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Tue, 03 Apr 2018 22:44:13 -0000
+Message-Id: <160434583751.22617.2570229245674784751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/kuba/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/for-nic
-    old: 0000000000000000000000000000000000000000
-    new: 0b6cff69e1c61750f0bee395eb807cfa9b90e358
+  - ref: refs/heads/master
+    old: e5f95d9c070036f336ddb2b904121c2c45863f7b
+    new: 11bd603a8aaeba02e76b02d762e17d834f07ed94
