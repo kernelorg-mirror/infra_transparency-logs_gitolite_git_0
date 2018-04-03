@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Tue, 03 Apr 2018 20:53:43 -0000
-Message-Id: <160434583535.22617.13742926477890300605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 03 Apr 2018 20:59:46 -0000
+Message-Id: <160434583545.22617.12706463217154358133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/audit-pr-20180403
-    old: 0000000000000000000000000000000000000000
-    new: f7be79d641ad2985089e03ef7caf610a0ba20ad7
+  - ref: refs/heads/dm-4.17
+    old: 7e3990b5e0a2ac6f980adeb030d230b600ecdc4d
+    new: a39e613506eca803cede2cf555d4d1dc485352e7
