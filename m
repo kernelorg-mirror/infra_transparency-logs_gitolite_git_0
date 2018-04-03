@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Tue, 03 Apr 2018 14:29:29 -0000
-Message-Id: <160434582652.22617.14720997932620148008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Tue, 03 Apr 2018 14:44:14 -0000
+Message-Id: <160434582661.22617.8794493805465588329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/mips-next
-    old: 272641206100e89656038180da12eff4f03d79d1
-    new: 3549a82148169a3c47b2e3f93ad7fdcd1e25f89c
+  - ref: refs/heads/rtc-next
+    old: 7bbd523c73c9fe0dac7938065f7f5a7167f59b5d
+    new: 1485991c024603b2fb4ae77beb7a0d741128a48e
