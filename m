@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 03 Apr 2018 06:37:10 -0000
-Message-Id: <160434581677.22617.3967768362416272684@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 03 Apr 2018 06:49:09 -0000
+Message-Id: <160434581684.22617.3561499215291413417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/for-linus
-    old: 903d271a3f83826ef810a4b5dbbd9842cf0465d6
-    new: a820ccbe21e8ce8e86c39cd1d3bc8c7d1cbb949b
-  - ref: refs/heads/for-next
-    old: 903d271a3f83826ef810a4b5dbbd9842cf0465d6
-    new: a820ccbe21e8ce8e86c39cd1d3bc8c7d1cbb949b
-  - ref: refs/heads/master
-    old: 9ab87d1f935a133472d74f9fd30842034dd428e6
-    new: 270d9c87cefd799291fccf4cc6c55b9617f97a9a
+  - ref: refs/heads/rdma-next
+    old: 7e108ef0aeba34807491c637ce30183f93aac239
+    new: f008b45d57e16e007b0822a29dbaeb2535530d0f
+  - ref: refs/heads/testing/rdma-next
+    old: 29f64777f4b2e6336dd1a04e3886746383f9d719
+    new: 8239111faa3b740ba2f1403e64a9457be80d6695
+  - ref: refs/heads/testing/rdma-rc
+    old: 40912c03cf6232a2ec9b5678203ead75102e2035
+    new: 05bd3bb869c759afb380ed062c3b51a37f5cce83
