@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Tue, 03 Apr 2018 19:23:50 -0000
-Message-Id: <160434583289.22617.9551010388507913583@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 03 Apr 2018 19:24:35 -0000
+Message-Id: <160434583296.22617.12505017224855253527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/for-next
-    old: 2236d4d39035b9839944603ec4b65ce71180a9ea
-    new: 4be33329d46f80e87afe7db61271d1370607260a
+  - ref: refs/heads/master
+    old: 3eb2ce825ea1ad89d20f7a3b5780df850e4be274
+    new: f2d285669aae656dfeafa0bf25e86bbbc5d22329
