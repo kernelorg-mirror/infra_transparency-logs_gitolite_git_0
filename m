@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 03 Apr 2018 20:08:43 -0000
-Message-Id: <160434583399.22617.12671370936191572584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 03 Apr 2018 20:08:55 -0000
+Message-Id: <160434583409.22617.16215284835659536348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 44016b3466407ff2766aeccb0ef2adca677c5106
-    new: ca486a3b338ea0858104bab80d86475de3575966
+  - ref: refs/tags/perf-core-for-mingo-4.17-20180403
+    old: 0000000000000000000000000000000000000000
+    new: 055af0c56cbf52f9b42157b0e9ab4b024cab53e6
