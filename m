@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 03 Apr 2018 15:25:55 -0000
-Message-Id: <160434582712.22617.1115173618789426849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc-next
+Date: Tue, 03 Apr 2018 15:26:48 -0000
+Message-Id: <160434582722.22617.15372195073991548176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc-next
 changes:
   - ref: refs/heads/master
-    old: d3ff7ad252bb6be9d1cdcc572fc7c5e9f4aa90f0
-    new: 44421dbc67a0f97db4aa5189e6b006aa2a5a1b64
+    old: 49d7006d9f01d435661d03bbea3db4c33935b3d8
+    new: d13864b68e41c11e4231de90cf358658f6ecea45
