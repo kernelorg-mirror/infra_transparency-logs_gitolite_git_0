@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Tue, 03 Apr 2018 11:39:10 -0000
-Message-Id: <160434582056.22617.3087844203963787694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Tue, 03 Apr 2018 11:42:39 -0000
+Message-Id: <160434582069.22617.4409412210602098266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/tags/edac_for_4.17
-    old: 0000000000000000000000000000000000000000
-    new: 0d851b68b010b5060f8a3cece8a239411812ac9d
+  - ref: refs/heads/pci/endpoint
+    old: 50ee106137f2947958b2931de853010582e9d719
+    new: 16b17cad0990f13cdcdfd9694cc7c41c7c76b0cf
