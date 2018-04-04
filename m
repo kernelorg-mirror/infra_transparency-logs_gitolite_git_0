@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 04 Apr 2018 06:16:08 -0000
-Message-Id: <160434584128.22617.1467048334641651604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Wed, 04 Apr 2018 06:20:16 -0000
+Message-Id: <160434584137.22617.14096113756746142860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: wagi
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/next
-    old: d853f94a2da8e8195fc6d196ef166a6f09a38620
-    new: df0517c76e89d26e3c5ecbc5212c7a56d7ef5a00
-  - ref: refs/heads/topic/renesas
-    old: 3e081628d510b2ddbe493371d9c574d9275da17e
-    new: a0b007e1ef1cb5b7f8d4be296beeb0a097af57ac
-  - ref: refs/heads/topic/stm
-    old: 2cbe23f8fc88587cc4cc10c0d6d938ccb65ec033
-    new: 9df3bd5520038225ceb3927021e6ea811c000c5b
+  - ref: refs/heads/v4.4-rt
+    old: 91db57e54eb9be1560454d6a370d67847b05735f
+    new: bdfaf62feda1231b04e01223c29771f5961012a9
+  - ref: refs/heads/v4.4-rt-rebase
+    old: ef58909962f67930fa3da2c208608372943c87e8
+    new: bec1d2b67ec26baee662add10170cb18d75b0c08
+  - ref: refs/tags/v4.4.126-rt141
+    old: 0000000000000000000000000000000000000000
+    new: 16d167c6c1f3573a6a6723466624b0ea0b194fb3
+  - ref: refs/tags/v4.4.126-rt141-rebase
+    old: 0000000000000000000000000000000000000000
+    new: aef62f8121468c751370e7edfb29c6125208396d
