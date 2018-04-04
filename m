@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 04 Apr 2018 21:38:53 -0000
-Message-Id: <160434585215.22617.16675189778996183054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
+Date: Wed, 04 Apr 2018 22:10:51 -0000
+Message-Id: <160434585225.22617.13317999234739443991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
 changes:
-  - ref: refs/heads/fscache-next
-    old: 6b9c5c9cd42ccc7da2ef5f68d54b632cd25bf2b1
-    new: 885017f1cb381f30bf1bd866f678f92f23de1d7e
-  - ref: refs/tags/fscache-next-20180404
+  - ref: refs/tags/chromeos-4.14__release/core35-2018-04-05
     old: 0000000000000000000000000000000000000000
-    new: ec262e97b8ad5de05ed8217e8a43d1e4b4afeefd
+    new: f98ea059e8779d6b054501187fab2a079b47c706
