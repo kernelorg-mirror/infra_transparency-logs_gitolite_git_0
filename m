@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Wed, 04 Apr 2018 19:52:09 -0000
-Message-Id: <160434585145.22617.13160298217293508389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Wed, 04 Apr 2018 20:00:10 -0000
+Message-Id: <160434585153.22617.14485983845144966552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 74e938c22705c7b80d4422e84eea927fc78e60a8
-    new: 8e9ba5c48ea690060a814fbac6a8c046ab935d79
+  - ref: refs/heads/sched-wake-affine-v1r1
+    old: 805a1e312bc9df7e84f5a2a2015a3b05d7e66d92
+    new: 0000000000000000000000000000000000000000
