@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Wed, 04 Apr 2018 11:46:17 -0000
-Message-Id: <160434584466.22617.13150040584669713495@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 04 Apr 2018 11:46:27 -0000
+Message-Id: <160434584474.22617.10596849041002718615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,26 +9,26 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/fix/cache
-    old: 71df179363a5a733a8932e9afb869760d7559383
+  - ref: refs/heads/topic/88pg86x
+    old: a265b03bd29a745d85237f47739d92cb43d214b9
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/core
-    old: f00e71091ab92eba52122332586c6ecaa9cd1a56
+  - ref: refs/heads/topic/core
+    old: 30966861a7a2051457be8c49466887d78cc47e97
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/i2c
-    old: 86effbe0d198aaf57459ec9ad3855e88e29ecb1c
+  - ref: refs/heads/topic/dt
+    old: 4b75291621830acad2c66a1d21d7840a7ca169d3
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/volatile
-    old: b8f9a03b741ddfdde4aa8b607fa7d88eb63a6338
+  - ref: refs/heads/topic/formatting
+    old: d3e4eccbb8ddd2bcf906a9c2a43980b00a568eb4
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bulk
-    old: fb44f3cec35c6e71865012fa281ba6d4ff50a99a
+  - ref: refs/heads/topic/gpio
+    old: 37ad490bab09b7c218e37b570069cf188f2616e7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/debugfs
-    old: 59dd2a85040103e95b1c87b1b920d357ee91dada
+  - ref: refs/heads/topic/qcom
+    old: 3cdb741efa02c5053a738d5816b70de11c4d6364
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/mmio-clk
-    old: 31895662f9ba81e8ea9ef05abf8edcb29d4b9c18
+  - ref: refs/heads/topic/qcom_smd
+    old: 6a2e3c3ea31bba91191c4c1a8a6afd7f08f9399e
     new: 0000000000000000000000000000000000000000
