@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 04 Apr 2018 11:46:27 -0000
-Message-Id: <160434584474.22617.10596849041002718615@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 04 Apr 2018 11:46:35 -0000
+Message-Id: <160434584481.22617.4650213401784334737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,26 +9,59 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/88pg86x
-    old: a265b03bd29a745d85237f47739d92cb43d214b9
+  - ref: refs/heads/fix/atmel
+    old: 9581329eff9db72ab4fbb46a594fd7fdda3c51b0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/core
-    old: 30966861a7a2051457be8c49466887d78cc47e97
+  - ref: refs/heads/fix/dma
+    old: ce99319a182fe766be67f96338386f3ec73e321c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dt
-    old: 4b75291621830acad2c66a1d21d7840a7ca169d3
+  - ref: refs/heads/fix/pxa2xx
+    old: e2b714afee32d368e0fda825c48181626979a551
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/formatting
-    old: d3e4eccbb8ddd2bcf906a9c2a43980b00a568eb4
+  - ref: refs/heads/fix/unregiser
+    old: 613bd1ea387bb48b7c9a71a0bb451ac15cfbbc01
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/atmel
+    old: 357325764d7eabc4d2169d26af079b441fd48bc5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/bcm-qspi
+    old: bc3cc75281b3c2b1c5355d88d147b66a753bb9a5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/bcm2835aux
+    old: d704afffe65c8fab424963c1ba4ec4364c2d6a82
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/dw
+    old: 721483e28889431426a15fe906f48aacd17f0999
     new: 0000000000000000000000000000000000000000
   - ref: refs/heads/topic/gpio
-    old: 37ad490bab09b7c218e37b570069cf188f2616e7
+    old: 77a060533c0468069d0b4a5d1968a42259763f08
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/qcom
-    old: 3cdb741efa02c5053a738d5816b70de11c4d6364
+  - ref: refs/heads/topic/jcore
+    old: 7c2861a6fb2c502d7b7aa85415e178f3c527a468
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/qcom_smd
-    old: 6a2e3c3ea31bba91191c4c1a8a6afd7f08f9399e
+  - ref: refs/heads/topic/kconfig
+    old: e3d001a0c29d6c9a87dd9e86bcb84fc66c2ddbe8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/orion
+    old: 5c22af7eeb265413b80eb8e03ae708e1b222728c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pxa2xx
+    old: 3cc7b0e35745ae4e153f174038df34a79a385b32
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/rspi
+    old: 768d59f5d0139a6ff09e4430ec29cdc8b436421a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/samsung
+    old: 7c43042880836b1477e3b2ae404879ecd5bd2888
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/sh-msiof
+    old: 7bb5e54515dbcef7c390506c1339bff6bf220b1c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/sprd
+    old: ac1775012058e13ef1522938e27f5973d9e3f053
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/tegra20-slink
+    old: 2172a33279bc2162656f473f5a1256618169b249
     new: 0000000000000000000000000000000000000000
