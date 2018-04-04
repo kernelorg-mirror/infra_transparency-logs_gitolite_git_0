@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 04 Apr 2018 22:33:08 -0000
-Message-Id: <160434585307.22617.14454102897357240954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 04 Apr 2018 22:44:34 -0000
+Message-Id: <160434585318.22617.15839623293298039885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/scsi-for-linus
-    old: 8edb02247ea712ff7c5662a035ad60a7f6b2bf9b
-    new: 799d590dddb61c2a891eafb3937c534977b40699
+  - ref: refs/heads/master
+    old: 680014d6d1da84e9c7860831221ec74230721907
+    new: 5b1f3dc927a2681cb339b05156f828f83bfa1b80
