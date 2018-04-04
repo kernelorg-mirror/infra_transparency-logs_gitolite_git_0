@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
-Date: Wed, 04 Apr 2018 07:11:23 -0000
-Message-Id: <160434584195.22617.8023569481869160349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 04 Apr 2018 08:08:21 -0000
+Message-Id: <160434584202.22617.9697948474273688504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/asm-generic
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: dd3b8c329aa270027fba61a02a12600972dc3983
-    new: 17dec0a949153d9ac00760ba2f5b78cb583e995f
+  - ref: refs/tags/gpio-v4.17-1
+    old: 0000000000000000000000000000000000000000
+    new: cae03e4f460ac8e3634c9f655816456884f475f6
