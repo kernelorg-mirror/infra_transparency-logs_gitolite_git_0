@@ -1,28 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 04 Apr 2018 06:22:28 -0000
-Message-Id: <160434584143.22617.13394000601014572847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 04 Apr 2018 06:34:04 -0000
+Message-Id: <160434584151.22617.17465594319304480598@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/v4.4.121-rt136
-    old: 0000000000000000000000000000000000000000
-    new: b93f850fdaaf117654c352c71a78aa7ca2bdcdae
-  - ref: refs/tags/v4.4.122-rt137
-    old: 0000000000000000000000000000000000000000
-    new: 1f1686808bff3cd60d4d7ed09fcbe9b4d10fdd64
-  - ref: refs/tags/v4.4.123-rt138
-    old: 0000000000000000000000000000000000000000
-    new: 9f91c954045635c539f0bb3340a3188ed06410d9
-  - ref: refs/tags/v4.4.124-rt139
-    old: 0000000000000000000000000000000000000000
-    new: 0e41419919f8850fbc1c89f95c6f243d020856bf
-  - ref: refs/tags/v4.4.125-rt140
-    old: 0000000000000000000000000000000000000000
-    new: 26e6231631b3fc1b3d5fee349180be7e32ec8371
+  - ref: refs/heads/master-pending
+    old: c247179e753a4aac6897af7bc25464a7600af051
+    new: 7f9b703cd1b8e1602dd41dec23d23b27f8e215b6
+  - ref: refs/heads/pending
+    old: 1d8e2f1c4846f5206b0899c4f598aeb0825bd7ed
+    new: d4880b93cecfd1142809e6a7dc0d84815f310c35
