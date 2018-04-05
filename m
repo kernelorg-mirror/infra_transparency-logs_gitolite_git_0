@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 05 Apr 2018 14:22:28 -0000
-Message-Id: <160434585946.22617.10885138888352249604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 05 Apr 2018 14:23:43 -0000
+Message-Id: <160434585956.22617.17089452291217074776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/perf/urgent
-    old: d1e7e602cd64cf61f87dbf30df07c24df9eb1d99
-    new: c0459a092509f9c2ff91cc070cd2645d38e7cf7b
+  - ref: refs/tags/armsoc-dt
+    old: c055360225dbeb0b594899b8b25a71db503655cd
+    new: c2b36e59bce463ac9910f452c5b9fddbb181660d
+  - ref: refs/tags/armsoc-soc
+    old: 4a886dc24515e601badb31d11927cd47ab4e7cdd
+    new: 64cf1f25f839169561b47ce98b62197f0dee24f9
