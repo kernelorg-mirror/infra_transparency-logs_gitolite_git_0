@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 06 Apr 2018 08:26:13 -0000
-Message-Id: <160434587033.22617.8933961008050817259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 06 Apr 2018 08:29:11 -0000
+Message-Id: <160434587040.22617.17990182123312774415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/dwc3-improve-isoc-endpoints
-    old: 8d278be27fe55d4ab28e70809138946f06cde551
-    new: 7accfc84f58c10033b08e5a686a18645e597e342
+  - ref: refs/heads/master
+    old: 235cb4cb632345c7ec3921446d733840dec26cd7
+    new: c05f13636e702a376b9ef53d38a23f2fdb41b663
