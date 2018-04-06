@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 06 Apr 2018 18:15:59 -0000
-Message-Id: <160434588041.22617.5356435950673359804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/iproute2/iproute2-next
+Date: Fri, 06 Apr 2018 18:53:10 -0000
+Message-Id: <160434588048.22617.17108755259167452711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: dsahern
+repo: pub/scm/network/iproute2/iproute2-next
 changes:
-  - ref: refs/heads/clk-next
-    old: 427af4a1876a434fc9bb8860ab2374e1a6cd6d37
-    new: 0d2f3d81c659474939599cc830ae3c19f0312426
-  - ref: refs/heads/clk-bcm
-    old: 0000000000000000000000000000000000000000
-    new: 753872373b599384ac7df809aa61ea12d1c4d5d1
+  - ref: refs/heads/master
+    old: 2c62a64d60959e96f364a289df61308655abc99f
+    new: 152594273608612604fe773a762bce2327427e32
