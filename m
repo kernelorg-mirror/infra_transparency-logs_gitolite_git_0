@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
-Date: Fri, 06 Apr 2018 13:27:22 -0000
-Message-Id: <160434587389.22617.3884951040156483167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 06 Apr 2018 13:40:48 -0000
+Message-Id: <160434587397.22617.14245836470478686761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/asm-generic
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
   - ref: refs/heads/master
-    old: 87fe2d543f817300e13f0ea683f38c122737856e
-    new: 8d14f31ec9ac3e27fd451c23c760b59559c2ad27
+    old: 147a89bc71e7db40f011454a40add7ff2d10f8d8
+    new: 38c23685b273cfb4ccf31a199feccce3bdcb5d83
