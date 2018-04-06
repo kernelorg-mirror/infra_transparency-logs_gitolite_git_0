@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 06 Apr 2018 08:43:53 -0000
-Message-Id: <160434587108.22617.4125194915565907178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 06 Apr 2018 08:57:30 -0000
+Message-Id: <160434587115.22617.8914044022314432135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/linux-4.15.y
-    old: 1c8d09b1ac263a02f26c3953ba7e2352373f7d95
-    new: 1abb272b72b7242da1c7b6bb5a57bfe7d6ac15e1
+  - ref: refs/tags/mmotm-2018-04-05-16-59
+    old: 0000000000000000000000000000000000000000
+    new: 1b1e7cd24bf7e13cba6b0449b183a51622945a79
