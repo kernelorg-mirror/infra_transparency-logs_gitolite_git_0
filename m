@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Fri, 06 Apr 2018 14:20:20 -0000
-Message-Id: <160434587507.22617.9581625774396685517@gitolite.kernel.org>
+Date: Fri, 06 Apr 2018 14:20:36 -0000
+Message-Id: <160434587518.22617.6176946341716250403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,18 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/master
-    old: 6f70eb2b00eb416146247c65003d31f4df983ce0
-    new: 38c23685b273cfb4ccf31a199feccce3bdcb5d83
-  - ref: refs/heads/versatile-drm
-    old: b2c032fb6afe8ea00d17566a5f762ded85506c89
-    new: 11ca3cce8cab90e19bbe53b58371b0f1b524f167
+  - ref: refs/tags/v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 3fb78e8be9d9428fbc4c016f8b031b01a6fdd63d
+  - ref: refs/tags/v4.16-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 25876d753c615f7b595a8da1746fa1a8832c7fa3
+  - ref: refs/tags/v4.16-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 7169c8da1f5d4497ca62c507a735ed1e5dc67af8
+  - ref: refs/tags/v4.16-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 49d8069446d565d0a796edc048b273620e74bdee
+  - ref: refs/tags/v4.16-rc7
+    old: 0000000000000000000000000000000000000000
+    new: a1fbb3e9a14d2073b62404ff87bf3d1c077579ea
