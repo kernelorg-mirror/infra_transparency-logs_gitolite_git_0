@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Sun, 08 Apr 2018 17:16:28 -0000
-Message-Id: <160434589130.22617.4469840171181713742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
+Date: Sun, 08 Apr 2018 17:21:12 -0000
+Message-Id: <160434589142.22617.8046959170035312272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: hubcap
+repo: pub/scm/linux/kernel/git/hubcap/linux
 changes:
-  - ref: refs/tags/pstore-v4.17-rc1-fix
+  - ref: refs/tags/for-linus-4.17-ofs
     old: 0000000000000000000000000000000000000000
-    new: c1d5da67e43316d799cf5ec7e95406ed51b80ee9
+    new: 9d2489e839f9ecaf28525b7134f7a8c926a33ead
