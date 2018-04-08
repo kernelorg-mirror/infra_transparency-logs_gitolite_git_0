@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Sun, 08 Apr 2018 02:54:19 -0000
-Message-Id: <160434588679.22617.17233843485304937912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Sun, 08 Apr 2018 05:57:52 -0000
+Message-Id: <160434588686.22617.18134882891811307931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
   - ref: refs/heads/master
-    old: 052c220da392c4dcbc628852d04970447a315683
-    new: f8cf2f16a7c95acce497bfafa90e7c6d8397d653
+    old: 4df9391fe9203f468de68211e7e996677bdf52ef
+    new: 3be913e85da82d9e3c368378065662865927ac7d
