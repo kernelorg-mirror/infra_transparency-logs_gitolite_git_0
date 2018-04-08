@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Sun, 08 Apr 2018 16:50:10 -0000
-Message-Id: <160434589119.22617.7884249704693818747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Sun, 08 Apr 2018 17:16:28 -0000
+Message-Id: <160434589130.22617.4469840171181713742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: 4e31a6845f673a70a63688a82051ce1451c742bc
-    new: fc56be47da8cb111add373c36230b0139139898f
+  - ref: refs/tags/pstore-v4.17-rc1-fix
+    old: 0000000000000000000000000000000000000000
+    new: c1d5da67e43316d799cf5ec7e95406ed51b80ee9
