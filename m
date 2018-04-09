@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Mon, 09 Apr 2018 15:35:00 -0000
-Message-Id: <160434589832.22617.17898342062586522456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 09 Apr 2018 15:41:26 -0000
+Message-Id: <160434589839.22617.3342637491908644109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master-pending
-    old: b1da4f56d44c1b20c8c23b684409bee9c81f81fc
-    new: e69d34cca406971c3aa1c5c7296e10000d5ec633
-  - ref: refs/heads/pending
-    old: 2dda482b570750cdbf766dc50c6a9f676f237908
-    new: 540bec0934200296c950aff572f8a2b150a96838
+  - ref: refs/tags/sound-fix-4.17-rc1
+    old: afb5bcdef893de10c3f0d503c998194c15010e7b
+    new: 3b96b8f9fc2c29e6f7c61fed1ef8c0aa099a0818
