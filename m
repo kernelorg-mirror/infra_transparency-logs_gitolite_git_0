@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 09 Apr 2018 22:12:05 -0000
-Message-Id: <160434590294.22617.296776243533836851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Mon, 09 Apr 2018 22:36:42 -0000
+Message-Id: <160434590302.22617.10100346347753980024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/for-next
-    old: d64c228ea18170596d65b01f6481b7c048b09e24
-    new: fd17ed684b6e33312cdcd9270b1fece9df266103
-  - ref: refs/heads/master
-    old: 642e7fd23353e22290e3d51719fcb658dc252342
-    new: fd3b36d275660c905da9900b078eea341847d5e4
-  - ref: refs/heads/for-4.17-fixes
-    old: 0000000000000000000000000000000000000000
-    new: fd17ed684b6e33312cdcd9270b1fece9df266103
+  - ref: refs/heads/rseq/dev
+    old: cd1e609a04a844e807e7b96eed6aa2dcccb4daf2
+    new: 6589a9a0caa8eb991b6ee0b189855d7492a014c6
