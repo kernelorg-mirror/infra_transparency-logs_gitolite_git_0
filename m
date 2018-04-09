@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Mon, 09 Apr 2018 05:12:49 -0000
-Message-Id: <160434589313.22617.17958347339708124540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
+Date: Mon, 09 Apr 2018 07:12:12 -0000
+Message-Id: <160434589323.22617.16717539519040088753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs-next
 changes:
-  - ref: refs/heads/testing
-    old: 76327a35caabd1a932e83d6a42b967aa08584e5d
-    new: 4b66af2d6356a00e94bcdea3e7fea324e8b5c6f4
+  - ref: refs/heads/master
+    old: a910d20aa007b94cf1799df59341f5e27ca60e6f
+    new: 30edf801d7ed4b5a59601265792d3256836dc127
