@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Mon, 09 Apr 2018 14:34:48 -0000
-Message-Id: <160434589717.22617.15595948075785434805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 09 Apr 2018 14:37:50 -0000
+Message-Id: <160434589727.22617.4488865719328902335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/for_next
-    old: f10685791e6fea6adc51ea05c1c5c554ad8d1b90
-    new: 54a307ba8d3cd00a3902337ffaae28f436eeb1a4
+  - ref: refs/heads/pci
+    old: 1dc61e7b37d339c42ec9bd7a7eec1ef2c22f351c
+    new: ad02334b39c8eda0fd11c32b5b94567e645e5ac1
+  - ref: refs/tags/for_autotest
+    old: 097c3255a652c51e5d0a176c7e07cb9a766304a3
+    new: dd452ffe3ed5899a1e74574aa2d70c16acd215d3
+  - ref: refs/tags/for_autotest_next
+    old: 097c3255a652c51e5d0a176c7e07cb9a766304a3
+    new: dd452ffe3ed5899a1e74574aa2d70c16acd215d3
+  - ref: refs/tags/for_upstream
+    old: 097c3255a652c51e5d0a176c7e07cb9a766304a3
+    new: dd452ffe3ed5899a1e74574aa2d70c16acd215d3
