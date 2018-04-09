@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 09 Apr 2018 12:57:03 -0000
-Message-Id: <160434589612.22617.12591638646566950888@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 09 Apr 2018 13:17:29 -0000
+Message-Id: <160434589623.22617.4603764348519758045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/v4.14-rc6
+  - ref: refs/tags/sound-fix-4.17-rc1
     old: 0000000000000000000000000000000000000000
-    new: cbbcc7e4ec6e68930eb608960dae4159d5aaa0a3
+    new: 7b1ad79c211b9ddfe549957e9960c151bc8d7913
