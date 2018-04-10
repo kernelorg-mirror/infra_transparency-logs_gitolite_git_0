@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 10 Apr 2018 07:19:17 -0000
-Message-Id: <160434590803.22617.86670307215463976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 10 Apr 2018 07:43:33 -0000
+Message-Id: <160434590814.22617.8673408214784798730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 8dcc196409b1e9bb9b76ee45ed0ac02e4f8cce46
-    new: f87e80f31dc5d3cbfce053e44383fa0e4bac8209
-  - ref: refs/heads/linux-next
-    old: 8dcc196409b1e9bb9b76ee45ed0ac02e4f8cce46
-    new: f87e80f31dc5d3cbfce053e44383fa0e4bac8209
-  - ref: refs/heads/testing
-    old: 8dcc196409b1e9bb9b76ee45ed0ac02e4f8cce46
-    new: f87e80f31dc5d3cbfce053e44383fa0e4bac8209
+  - ref: refs/heads/dwc3-improve-isoc-endpoints
+    old: c2d5e2cb6350cba6d4f4f8023350da2094e4c7e7
+    new: 6d3183d1da263b8196e45e9b5f53176ee81367ad
