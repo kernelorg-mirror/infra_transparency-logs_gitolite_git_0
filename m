@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Tue, 10 Apr 2018 09:13:32 -0000
-Message-Id: <160434590881.22617.12048480036305910411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Tue, 10 Apr 2018 09:15:48 -0000
+Message-Id: <160434590891.22617.12137431392709052024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/cpufreq/table-validation-updates
-    old: 651f495d68e8d980cc80aa2247e749504a0de9d4
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: b2b05352ae5e9b027fa9b166f47e97ae8fdf7db6
+    new: a0c27338252d24dc052ca456235b99a7fb7fee45
