@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 10 Apr 2018 07:43:33 -0000
-Message-Id: <160434590814.22617.8673408214784798730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+Date: Tue, 10 Apr 2018 08:34:11 -0000
+Message-Id: <160434590825.22617.12645600506063571413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
 changes:
-  - ref: refs/heads/dwc3-improve-isoc-endpoints
-    old: c2d5e2cb6350cba6d4f4f8023350da2094e4c7e7
-    new: 6d3183d1da263b8196e45e9b5f53176ee81367ad
+  - ref: refs/heads/master
+    old: 49cf9a63ecd0bf5ac2dbf71b3d094063109da57a
+    new: 5d804458935b62d71923bd308996e63c8694f219
