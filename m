@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 10 Apr 2018 03:23:27 -0000
-Message-Id: <160434590462.22617.15872397201678864808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 10 Apr 2018 03:43:11 -0000
+Message-Id: <160434590472.22617.8562478308509606853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
-    new: 2ffb850e23a943acfbeda62599397c863cdd854c
-  - ref: refs/heads/next
-    old: df0517c76e89d26e3c5ecbc5212c7a56d7ef5a00
-    new: 8f2a458fb4c076c2691d4356e6f9f6730dac11c3
+  - ref: refs/heads/xfs-4.17-merge
+    old: dc1baa715bbfbb1902da942d06497e79b40e7bc7
+    new: a1f69417c6f4d1c5280ffb795da7778cba1e1451
