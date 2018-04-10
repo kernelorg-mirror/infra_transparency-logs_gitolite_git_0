@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 10 Apr 2018 15:26:26 -0000
-Message-Id: <160434591537.22617.15465372275877332055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 10 Apr 2018 15:46:52 -0000
+Message-Id: <160434591544.22617.7129553945963089040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/dmaengine-4.17-rc1
-    old: 2271e026e65667926f0d406430fb61f05350a684
-    new: 607f2fb8a3f5b4576b2ecff90b331425961007ef
+  - ref: refs/heads/master
+    old: acbf42abb2c279959374c643abd4c07f4038abf9
+    new: f4c315dd799841b53b685863e5b69f4ca8d43348
