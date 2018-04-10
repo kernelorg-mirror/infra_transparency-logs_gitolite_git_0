@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Mon, 09 Apr 2018 22:36:42 -0000
-Message-Id: <160434590302.22617.10100346347753980024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 10 Apr 2018 00:12:48 -0000
+Message-Id: <160434590310.22617.3108762464273456587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/rseq/dev
-    old: cd1e609a04a844e807e7b96eed6aa2dcccb4daf2
-    new: 6589a9a0caa8eb991b6ee0b189855d7492a014c6
+  - ref: refs/heads/f26
+    old: 081eb93087d9fafd5444006a4db5b4580e356c7f
+    new: 06f3196dce7a04d9502a234892d6f18524bca745
+  - ref: refs/tags/kernel-4.15.16-200.fc26
+    old: 0000000000000000000000000000000000000000
+    new: 06f3196dce7a04d9502a234892d6f18524bca745
