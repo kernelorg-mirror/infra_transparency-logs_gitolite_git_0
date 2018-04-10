@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
-Date: Tue, 10 Apr 2018 05:33:17 -0000
-Message-Id: <160434590590.22617.16633035716934262335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Tue, 10 Apr 2018 05:41:16 -0000
+Message-Id: <160434590602.22617.5684841062824567238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/bleung/chrome-platform
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/chrome-platform-stop-being-a-platform-driver-plus-atmel_mxt_ts-for-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: 4ce2dc55416964bdc85e7cacc31c13c70fc52976
+  - ref: refs/heads/features
+    old: 92fa7a13c845c91f6a8177250474bbcab7fcf45e
+    new: 71cbbff8c4fd1467b59b8c15a06093ac03cd11c7
+  - ref: refs/heads/fixes
+    old: d3f468963cd6fd6d2aa5e26aed8b24232096d0e1
+    new: 8b09ca746a643ca452cd41a522046a96ee5a55fd
+  - ref: refs/heads/for-linus
+    old: 92fa7a13c845c91f6a8177250474bbcab7fcf45e
+    new: 8b09ca746a643ca452cd41a522046a96ee5a55fd
+  - ref: refs/heads/master
+    old: c698ca5278934c0ae32297a8725ced2e27585d7f
+    new: c18bb396d3d261ebbb4efbc05129c5d354c541e4
