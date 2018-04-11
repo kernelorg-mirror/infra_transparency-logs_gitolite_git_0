@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 11 Apr 2018 14:50:37 -0000
-Message-Id: <160434592850.22617.3986434212093035762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 11 Apr 2018 14:52:44 -0000
+Message-Id: <160434592859.22617.558550873554287813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/devel
-    old: c7153ebecd440097d893dd1a1d29ec571d063f4b
-    new: ecd7e376158b660e86dce2a2860e05e02ba5505b
+  - ref: refs/heads/master
+    old: fed56079e76461765f1e21c214bd1b614b7981e8
+    new: 7ced6c98c7ab7a1f6743931e28671b833af79b1e
