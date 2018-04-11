@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Wed, 11 Apr 2018 20:28:58 -0000
-Message-Id: <160434593200.22617.5211297269918502839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Wed, 11 Apr 2018 20:39:43 -0000
+Message-Id: <160434593211.22617.15899225576574550128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 71d577db01a5177c7807a2f3d3df9bab9d21c500
-    new: 67698287031be7c1821f9b151237ca8cdb231fd1
+  - ref: refs/heads/master
+    old: 1cc5954f44150bb70cac07c3cc5df7cf0dfb61ec
+    new: 83c1f36f9880814b24cdf6c2f91f66f61db65326
