@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Wed, 11 Apr 2018 03:51:38 -0000
-Message-Id: <160434592228.22617.7367046325484699243@gitolite.kernel.org>
+Date: Wed, 11 Apr 2018 03:52:08 -0000
+Message-Id: <160434592236.22617.4257884853010828712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,54 +11,6 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/djwong-experimental
-    old: b63c1f7d0e832d2a894fb27bf29a962ece0eea72
-    new: c8810f51c88c98a12c852ea72bb1bb935eb8f9d8
-  - ref: refs/heads/djwong-wtf
-    old: b63c1f7d0e832d2a894fb27bf29a962ece0eea72
-    new: c8810f51c88c98a12c852ea72bb1bb935eb8f9d8
-  - ref: refs/tags/v4.15
-    old: 0000000000000000000000000000000000000000
-    new: f5b7ec87f701326704545ebfc8fe4a2aa42086aa
-  - ref: refs/tags/v4.15-rc4
-    old: 0000000000000000000000000000000000000000
-    new: e0e0c107ce60c16ec503033024744889ebd8f9d5
-  - ref: refs/tags/v4.15-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 624b3b85d15a7e77a5e49f9496e42878cbb3bc8e
-  - ref: refs/tags/v4.15-rc6
-    old: 0000000000000000000000000000000000000000
-    new: dabc25ee28d36fe572d2093224db0d02e5dc8da4
-  - ref: refs/tags/v4.15-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e43ec6ccc6aa9628bf2563eec17b9ce8ba9b30f7
-  - ref: refs/tags/v4.15-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9870bc69c9a9974f71b3063efc7d55397359d845
-  - ref: refs/tags/v4.15-rc9
-    old: 0000000000000000000000000000000000000000
-    new: 7d05020f7ea88483dde607796a072b97611c37f5
-  - ref: refs/tags/v4.16
-    old: 0000000000000000000000000000000000000000
-    new: 3fb78e8be9d9428fbc4c016f8b031b01a6fdd63d
-  - ref: refs/tags/v4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 5781e793a06a17edb3616114129f664f7b73161f
-  - ref: refs/tags/v4.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 8a1eab637309319aee4caa10b196eb7327b549ae
-  - ref: refs/tags/v4.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 671e0d17675c17d89086e353935bf718e8096b29
-  - ref: refs/tags/v4.16-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 25876d753c615f7b595a8da1746fa1a8832c7fa3
-  - ref: refs/tags/v4.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 7169c8da1f5d4497ca62c507a735ed1e5dc67af8
-  - ref: refs/tags/v4.16-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 49d8069446d565d0a796edc048b273620e74bdee
-  - ref: refs/tags/v4.16-rc7
-    old: 0000000000000000000000000000000000000000
-    new: a1fbb3e9a14d2073b62404ff87bf3d1c077579ea
+  - ref: refs/heads/djwong-devel
+    old: 5583b7e197799182fed4779b345d26c516aaf9a8
+    new: 6551e6d713774575cda3328f9d7fb2288be45365
