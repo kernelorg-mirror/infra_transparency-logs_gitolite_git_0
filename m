@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Wed, 11 Apr 2018 20:24:10 -0000
-Message-Id: <160434593190.22617.7999544459980302088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 11 Apr 2018 20:28:58 -0000
+Message-Id: <160434593200.22617.5211297269918502839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/y2038-next
-    old: 0000000000000000000000000000000000000000
-    new: 3d9a4efa702a3517dd66b3ee9c4bb957bf83fa41
+  - ref: refs/heads/for-next
+    old: 71d577db01a5177c7807a2f3d3df9bab9d21c500
+    new: 67698287031be7c1821f9b151237ca8cdb231fd1
