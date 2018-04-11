@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 11 Apr 2018 13:57:07 -0000
-Message-Id: <160434592793.22617.17097491474772778753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
+Date: Wed, 11 Apr 2018 14:15:56 -0000
+Message-Id: <160434592803.22617.16262427180647613469@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: atull
+repo: pub/scm/linux/kernel/git/atull/linux-fpga
 changes:
-  - ref: refs/heads/perf/core
-    old: cdf5f7442aa06f3aaf4bac21052eba143281ec65
-    new: f7d1ecb1b30ce2ec09ec2f4f96596720b90c3cf5
+  - ref: refs/heads/next-20180327-ReST-SPDX
+    old: 0000000000000000000000000000000000000000
+    new: 2d8350eff6c391e435afd492bbb6a3557b38836a
