@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
-Date: Thu, 12 Apr 2018 15:46:46 -0000
-Message-Id: <160434594450.22617.5144715277421436208@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Thu, 12 Apr 2018 15:48:27 -0000
+Message-Id: <160434594457.22617.8982585276196707031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atull
-repo: pub/scm/linux/kernel/git/atull/linux-fpga
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/next-20180410-fpga-drvdata-v4
-    old: ebbca18cde57ed13811a260490febe7265e56f4f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/next
+    old: 4fcb25ca3bf2fb8696ef935752a97aaeeaab2b10
+    new: a178da8c95f2fda20278763e9bfea679718eec3e
