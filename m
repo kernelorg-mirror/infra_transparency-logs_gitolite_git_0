@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 12 Apr 2018 12:34:26 -0000
-Message-Id: <160434594049.22617.5597888362602608337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 12 Apr 2018 12:35:07 -0000
+Message-Id: <160434594056.22617.17281683304996482376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/perf/core
-    old: 5e5d629662da3b44187bcb21b156a6916da12403
-    new: b2e2ae50c22184fdbb64e53948911810cd7d522f
+  - ref: refs/heads/v4.17-armsoc/dts32
+    old: 0877ef795361ed2af845f61a310fc3edbe157d55
+    new: 8dc9b9720380a3c16969932151ba92b558110b2f
+  - ref: refs/heads/v4.17-armsoc/dts64
+    old: 2079a978718f2db8f180b81e1158032f74010128
+    new: 3783f1eb8a8db3747e753c4aa972124e1309db4e
