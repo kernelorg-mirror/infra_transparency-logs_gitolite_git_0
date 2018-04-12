@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
-Date: Thu, 12 Apr 2018 06:55:45 -0000
-Message-Id: <160434593545.22617.4541127525934455774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 12 Apr 2018 07:09:28 -0000
+Message-Id: <160434593555.22617.12994734330516338184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/asm-generic
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/asm-generic
-    old: 217be2294ede5af3f7e7bd57bd0a165abb7006ba
-    new: 3685c1307bfe1c80bfeeb6cc0d5ca7bab1020b39
+  - ref: refs/heads/x86/pti
+    old: 0564258fb2cfe6876738665314445bf391f450e2
+    new: 8c06c7740d191b9055cb9be920579d5ecdd26303
