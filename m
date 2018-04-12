@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Thu, 12 Apr 2018 10:05:04 -0000
-Message-Id: <160434593784.22617.7097980316169519083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 12 Apr 2018 10:30:29 -0000
+Message-Id: <160434593792.22617.992967683102203856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: 902b6cb15c0c42a57076c9173b24d25208bc953b
-    new: 16149013f8391d3bd7bcbcbe3bfd2fd06ba110e4
+  - ref: refs/heads/master
+    old: 8ec60c73a986cda45a2b02eb5296d2b1e7a64d03
+    new: ae9fd4b10c3ed09bf87ba25f3110c910453aad2c
