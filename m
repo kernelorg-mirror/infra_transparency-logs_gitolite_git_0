@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
-Date: Thu, 12 Apr 2018 20:41:15 -0000
-Message-Id: <160434594999.22617.7138665694651117675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 12 Apr 2018 20:52:35 -0000
+Message-Id: <160434595009.22617.4922755895937832952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/djwong-devel
-    old: a7703c1cdd2fc0593c72700f7166e86d34831fa3
-    new: 4eafaf3dd90fa5f442a5ad8029a039edb8ea0786
+  - ref: refs/heads/master
+    old: 5d1365940a68dd57b031b6e3c07d7d451cd69daf
+    new: 80aa76bcd3642480e17bc27811665d928c0b87d6
