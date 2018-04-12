@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Thu, 12 Apr 2018 15:36:15 -0000
-Message-Id: <160434594442.22617.7523800936180543279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
+Date: Thu, 12 Apr 2018 15:46:46 -0000
+Message-Id: <160434594450.22617.5144715277421436208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: atull
+repo: pub/scm/linux/kernel/git/atull/linux-fpga
 changes:
-  - ref: refs/heads/master
-    old: 59416da78fc66084f721163b914913dc1da37b44
-    new: 444909385fdaccf961308c4319d7029b82bf8bb1
+  - ref: refs/heads/next-20180410-fpga-drvdata-v4
+    old: ebbca18cde57ed13811a260490febe7265e56f4f
+    new: 0000000000000000000000000000000000000000
