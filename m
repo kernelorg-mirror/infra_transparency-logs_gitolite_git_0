@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Thu, 12 Apr 2018 13:10:04 -0000
-Message-Id: <160434594159.22617.5126464391096133995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Thu, 12 Apr 2018 13:16:01 -0000
+Message-Id: <160434594167.22617.75672898275224060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/tags/v1.0.1
+  - ref: refs/heads/objtool-hostcflags
     old: 0000000000000000000000000000000000000000
-    new: 2dcd1ee4ec3b831bcd672141a82a9b766ab0b8a4
+    new: ba651ed4f88619de4a0989edc33fbbcfcfaced43
