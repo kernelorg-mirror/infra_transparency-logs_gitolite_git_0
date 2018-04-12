@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 12 Apr 2018 18:24:51 -0000
-Message-Id: <160434594681.22617.14326544054172382367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 12 Apr 2018 18:26:21 -0000
+Message-Id: <160434594689.22617.14207831669336990913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/remove-weak-declarations
-    old: 7e87419fe67be15bc764ce7f71a0bf9dce5dd8cb
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/parisc-4.17-2
+    old: 0000000000000000000000000000000000000000
+    new: 67698287031be7c1821f9b151237ca8cdb231fd1
