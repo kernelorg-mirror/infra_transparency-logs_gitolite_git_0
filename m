@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 12 Apr 2018 11:50:48 -0000
-Message-Id: <160434593947.22617.11315623841545319977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Thu, 12 Apr 2018 12:03:17 -0000
+Message-Id: <160434593954.22617.17510968303101015967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/master
-    old: 46dc0687e410685f5c1ccd82ca54464d5f83032f
-    new: 40b7acf14d9d1050037510cc097c6abdbcff3434
+  - ref: refs/heads/rseq/dev
+    old: 91eb9bb10f4a18d6b726e8b36c2a49c7d82b1a9d
+    new: ade8c98a8088ae2c27771c207bd799fcf9283e92
