@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Fri, 13 Apr 2018 04:07:49 -0000
-Message-Id: <160434595397.22617.3275221584327851543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 13 Apr 2018 05:23:59 -0000
+Message-Id: <160434595404.22617.2620993648126699634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/dev-test
-    old: 75deb53db5fa5247aa6a2b640cbaa049956e7320
-    new: e3c081c33406a830208638b3d535e17e56727d13
+  - ref: refs/heads/master
+    old: 5d1365940a68dd57b031b6e3c07d7d451cd69daf
+    new: 16e205cf42da1f497b10a4a24f563e6c0d574eec
