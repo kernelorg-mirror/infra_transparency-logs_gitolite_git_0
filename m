@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Sat, 14 Apr 2018 18:40:03 -0000
-Message-Id: <160434596390.22617.8554912739161515772@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 14 Apr 2018 18:47:08 -0000
+Message-Id: <160434596400.22617.6871219743270469878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/kbuild-v4.17-2
-    old: 0000000000000000000000000000000000000000
-    new: 75bada8b83a992f14b1aec292d75baae6c357af7
+  - ref: refs/heads/lkmm-dev
+    old: 8baba83cb91855094b4d9c9b10d9a12e981e11fb
+    new: ed5aaa2f8ce23a44333dfb94d6157828b5332698
