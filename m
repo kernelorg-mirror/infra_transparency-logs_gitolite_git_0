@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
-Date: Sat, 14 Apr 2018 16:00:39 -0000
-Message-Id: <160434596334.22617.4863687016335161815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Sat, 14 Apr 2018 16:33:07 -0000
+Message-Id: <160434596345.22617.5171481831781477596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/random
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/master
-    old: 5e747dd9be54be190dd6ebeebf4a4a01ba765625
-    new: d848e5f8e1ebdb227d045db55fe4f825e82965fa
-  - ref: refs/heads/origin
-    old: 4a3928c6f8a53fa1aed28ccba227742486e8ddcb
-    new: 5e747dd9be54be190dd6ebeebf4a4a01ba765625
+  - ref: refs/heads/next
+    old: 82709e9467829e4e0dbcc6a0dd6fb01901d3f45b
+    new: abdf02078bad114e09140dbccc8425e7da156727
