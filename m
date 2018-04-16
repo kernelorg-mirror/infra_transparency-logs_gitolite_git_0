@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 16 Apr 2018 12:41:48 -0000
-Message-Id: <160434598154.22617.14949032709742098676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Mon, 16 Apr 2018 13:16:21 -0000
+Message-Id: <160434598164.22617.14084173948946375398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/sunxi/dt-for-4.18
-    old: 2c2eb261c2ad1de9ee145fe314dc56dbfdcc6f4e
-    new: 88fe315d2c0a397ef42d7639addab0e021ae911d
+  - ref: refs/heads/master
+    old: a07a0eb946c5bf461258fcccd374dc61c89566d5
+    new: 03380743ec57101d6df33e3c4f7e9875d2efdfb8
