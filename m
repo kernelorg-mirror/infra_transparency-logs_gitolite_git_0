@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 16 Apr 2018 14:15:32 -0000
-Message-Id: <160434598336.22617.18189356035353109414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 16 Apr 2018 14:16:51 -0000
+Message-Id: <160434598344.22617.7521174634456850271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/socfpga_for_next_v4.17_fixes
-    old: e75372857984ee4400db4bc864740c970b444e59
-    new: 6e8fe39989720b87439fee7817a5ca362b16d931
+  - ref: refs/heads/ib-mfd-input-rtc-4.18
+    old: 0000000000000000000000000000000000000000
+    new: 55d1d1547ab5e52269988af5e7c553796ff68e97
