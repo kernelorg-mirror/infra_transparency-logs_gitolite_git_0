@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/xfstests-dev
-Date: Mon, 16 Apr 2018 20:43:16 -0000
-Message-Id: <160434599188.22617.3849406456084870103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 16 Apr 2018 20:59:32 -0000
+Message-Id: <160434599198.22617.1263562726897869550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/xfstests-dev
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/syncfs
-    old: 0000000000000000000000000000000000000000
-    new: b3f6f558977d401b111a252229bd6b83cff43229
+  - ref: refs/heads/socfpga_for_next_v4.18_dts_v1
+    old: eebee19e52c850856e219e124fdf4de6bacef9ff
+    new: ab50a44404a53b12554005ed4c5a1b3547ac9492
