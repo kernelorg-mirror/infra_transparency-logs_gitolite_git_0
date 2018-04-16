@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Mon, 16 Apr 2018 10:27:10 -0000
-Message-Id: <160434597745.22617.3687416829186859237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
+Date: Mon, 16 Apr 2018 10:35:58 -0000
+Message-Id: <160434597756.22617.4089328761631926869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: lee
+repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/heads/topic/stream_v31
+  - ref: refs/tags/mfd-next-4.17
     old: 0000000000000000000000000000000000000000
-    new: ceb98f30563c3ee2673b128cb6391314bfdb3029
+    new: e408d8c0e635853a2f00ad298ba54fcbef93c440
