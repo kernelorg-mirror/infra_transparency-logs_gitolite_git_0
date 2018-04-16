@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Mon, 16 Apr 2018 09:21:54 -0000
-Message-Id: <160434597626.22617.5337955041763009670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Mon, 16 Apr 2018 09:22:20 -0000
+Message-Id: <160434597637.22617.8363614325300886059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/master
-    old: 700475af1bb5dd9f18daebe9d892eaa98ae8aa3f
-    new: 3a38bb98d9abdc3856f26b5ed4332803065cd7cf
+  - ref: refs/heads/pci/xgene
+    old: 1736353f17e10bee352ec690757c66b568140724
+    new: 0000000000000000000000000000000000000000
