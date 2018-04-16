@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 16 Apr 2018 15:21:40 -0000
-Message-Id: <160434598498.22617.3030285261161181532@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Mon, 16 Apr 2018 15:23:37 -0000
+Message-Id: <160434598506.22617.1455671417757010061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/socfpga_for_next_v4.18_dts_v1
-    old: d93101abe41e9596555a0f7f6f775e543b71c441
-    new: eebee19e52c850856e219e124fdf4de6bacef9ff
+  - ref: refs/heads/master
+    old: dd39e2d406b6be11aa5432311034761aff5d6ba8
+    new: c5477c6a3b3e0042b1f74414071429ca66d94c2f
