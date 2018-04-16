@@ -1,16 +1,124 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 16 Apr 2018 15:50:25 -0000
-Message-Id: <160434598614.22617.9977155302367232178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Mon, 16 Apr 2018 15:50:44 -0000
+Message-Id: <160434598624.22617.14443511654594214774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/topic/dmatest
-    old: 0000000000000000000000000000000000000000
-    new: 72ef08bf651a9fab3b315b8e6d57d19926c77e4d
+  - ref: refs/heads/clk-allwinner
+    old: 26b99db0b6e8590fce30c98af04898de59194a12
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-amlogic
+    old: 5d1c04dde0eb396aec781c825a025e69c48b67cd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-bcm
+    old: 753872373b599384ac7df809aa61ea12d1c4d5d1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-cs2000
+    old: eade4ccdb087ae6238bcce78e64587d543374ca4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-davinci
+    old: 5ced1923128470bda20d454cc6b07a8aa2f2e64d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-debugfs
+    old: fec0ef3f52735e1e9ac60f8644d4015ae21c0928
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-doc
+    old: 5bc5673c098b03e8de29b9f87187bed7643bd5c6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-fixes
+    old: 7997f3b2df751aab0b8e60149b226a32966c41ac
+    new: 60cc43fc888428bb2f18f08997432d426a243338
+  - ref: refs/heads/clk-gpio
+    old: 2e838e7f3a8979f9f323214dccb9263fde526b11
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-helpers
+    old: f5edaefee2d621f4e7628f1421c58a2361572d3a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-hi655x
+    old: 3a49afb84ca074ea4cc537e80d50ee8e5484e7cd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-hisi
+    old: c744b63b6c422776293cc526ef7887623926f33e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-imx
+    old: 8d41e6538c1a4d034cd1f4cc5efec699dd83ca5d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-imx6sll
+    old: 4a5f720b65422e168139826c0dae675336bdd706
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-mediatek
+    old: b572f6393ee54bd4173a4313da8f2fb986a11089
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-mtk2712
+    old: f72595cf441bb534e601c609b687451cc9143f13
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-must-check
+    old: 6e0d4ff4580c1272f4e4860bf22841ef31fd31ba
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-mvebu
+    old: 6a4a4595804548e173f0763a0e7274a3521c59a9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-next
+    old: b44c4ddf4a15c42a91a88aaa32b7d53cf43391cb
+    new: 60cc43fc888428bb2f18f08997432d426a243338
+  - ref: refs/heads/clk-nxp
+    old: cef7b18c3e8bd709b6b4b7bb67ceca662aa5f60e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-phase
+    old: 1f9c63e8de3d7b377c9d74e4a17524cfb60e6384
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom
+    old: 91927ff6446c281a3aa5cf8875cf7f0853a2bb55
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-rpmcc
+    old: 8bcde6582c908bc6567c9d38f7b000d199f7f009
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-renesas
+    old: aa584d28f3f1fed1e3f91e5c4f82448c012820f9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-rockchip
+    old: f6ae7c36e69f375220cb6e3de04df211258a2b7c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-samsung
+    old: 1871f0fcba5debf21d5b0475e6a064dc5c21a026
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-si544
+    old: 953cc3e8117013bd39a3b94e28361ce94ad63075
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-spreadtrum
+    old: b3316a672bfbedbe0437b21937c1d6aeacbaabe4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-stm32f
+    old: f9acf1057d5bfe56fcc0b8ee36787223ed3fc8be
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-stratix10
+    old: 07afb8db7340f9b6051a26c5c28f2ce74148f6b5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-tegra
+    old: 91fab9d26bcbf8614c2389ead327aa704768b639
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-ti
+    old: 401fd20f1f61678d3f71778d32911a941cc70f04
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-ti-flag-fix
+    old: 269bd202bc0fd04e841cb123867fd3f49e04ace9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-uniphier
+    old: 6f1aa4ef3f78cc0b42aa1b4c61e356523d88e680
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-ux500
+    old: 726fef09b8018e58f1930fc7bc0a46e8d12ed8c1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-versatile
+    old: a1d803d78b9e1ff82a0e5ef9d81202b23377f9e0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
+    new: 60cc43fc888428bb2f18f08997432d426a243338
