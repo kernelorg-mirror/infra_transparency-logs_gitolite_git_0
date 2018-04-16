@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Mon, 16 Apr 2018 22:30:22 -0000
-Message-Id: <160434599316.22617.4097260144108054798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 16 Apr 2018 22:48:03 -0000
+Message-Id: <160434599323.22617.16838916861253950623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/mips-fixes
-    old: 2c2bf522ed8cbfaac666f7dc65cfd38de2b89f0f
-    new: 8a8158c85e1e774a44fbe81106fa41138580dfd1
+  - ref: refs/heads/master
+    old: 10b19aeac1700c3ba94fb50583a766d9cdaf1e9e
+    new: 309c446cb45f6663932c8e6d0754f4ac81d1b5cd
