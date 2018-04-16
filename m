@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Mon, 16 Apr 2018 10:18:48 -0000
-Message-Id: <160434597734.22617.18439084293115339694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Mon, 16 Apr 2018 10:27:10 -0000
+Message-Id: <160434597745.22617.3687416829186859237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 changes:
-  - ref: refs/heads/next
-    old: 4430d4ee101b7b9af449b5b5a256b16ec0cc15b7
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/stream_v31
+    old: 0000000000000000000000000000000000000000
+    new: ceb98f30563c3ee2673b128cb6391314bfdb3029
