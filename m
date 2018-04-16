@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 16 Apr 2018 11:53:10 -0000
-Message-Id: <160434597894.22617.15429199762803013912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Mon, 16 Apr 2018 11:57:44 -0000
+Message-Id: <160434597904.22617.7086847380078636184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/master
-    old: 0dadc8bcf43d4ec563835df8ede2d14fb6bf4b61
-    new: 89f318625c1178abe1c886bee84ee0e25c1e5dc8
+  - ref: refs/heads/stm32-next
+    old: 938d836658174062463adace03beb1696646ac9d
+    new: 3599a8af1cce1143eb01208df27250cd5937246c
