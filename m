@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
-Date: Tue, 17 Apr 2018 12:30:29 -0000
-Message-Id: <160434600176.22617.13686941712902497447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 17 Apr 2018 12:36:31 -0000
+Message-Id: <160434600190.22617.5773382877074292244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/ostr/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-linus-4.17
-    old: de3d01fd8549ec0444fc917aab711b3f884930c5
-    new: ebf04f331fa15a966262341a7dc6b1a0efd633e4
+  - ref: refs/heads/master
+    old: 1e6145017b02df46f7843cc1d9dca49468cd4b71
+    new: 1f12811c5dc7091762bcde13a9e3bfadd657d02a
