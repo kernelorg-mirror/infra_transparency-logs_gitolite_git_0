@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 17 Apr 2018 08:25:18 -0000
-Message-Id: <160434599779.22617.10179090355185450029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Tue, 17 Apr 2018 08:30:21 -0000
+Message-Id: <160434599790.22617.10291401250005203742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/kvm-arm64/fixes-4.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 41cdac5eaeb6a975e15810ccc7fb0709adb5c8fc
+  - ref: refs/heads/master
+    old: d3ea4f41484693320153bae226c27c507afef00c
+    new: 96c524c4951c6ae8d016b7d81ec413cd465333b1
