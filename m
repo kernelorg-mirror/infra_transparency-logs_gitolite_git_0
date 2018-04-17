@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Tue, 17 Apr 2018 10:12:26 -0000
-Message-Id: <160434599870.22617.6603914147686745570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Tue, 17 Apr 2018 10:16:30 -0000
+Message-Id: <160434599877.22617.16598664795709794097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/topic/paca
-    old: 29ab6c4708a587bc27ea0c765ac36aef9c1a77c9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 16e205cf42da1f497b10a4a24f563e6c0d574eec
+    new: a27fc14219f2e3c4a46ba9177b04d9b52c875532
