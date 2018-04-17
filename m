@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 17 Apr 2018 15:48:36 -0000
-Message-Id: <160434601057.22617.12738736770019015761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 17 Apr 2018 15:56:53 -0000
+Message-Id: <160434601066.22617.11290200596696817319@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/lkmm-dev
-    old: ed5aaa2f8ce23a44333dfb94d6157828b5332698
-    new: f076f265cb70db62fd7a59104251550d5d224759
+  - ref: refs/heads/linux-4.9.y
+    old: cc0eb4dd504b8a0adab865a9488297aca63013ba
+    new: 148bd16b989355ed27e01a6480c2548d0bb795e1
