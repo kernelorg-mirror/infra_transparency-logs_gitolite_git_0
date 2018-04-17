@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 17 Apr 2018 12:48:28 -0000
-Message-Id: <160434600277.22617.8599279928666054489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 17 Apr 2018 12:49:05 -0000
+Message-Id: <160434600286.22617.8879070155968231610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 9141df69445c06b84550836e6e71328512cfed39
-    new: 9101f7c9111505d4aec457a31cca862b856c9f4b
+  - ref: refs/heads/perf/urgent
+    old: 601aa9746c9c22e45b0aea0dfbc25411258f03dd
+    new: 5b90accd1cafffbfd02ebee3771d5ce75280829c
