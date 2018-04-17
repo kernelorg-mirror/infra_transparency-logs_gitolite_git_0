@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Tue, 17 Apr 2018 05:57:30 -0000
-Message-Id: <160434599684.22617.8653224398367131332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+Date: Tue, 17 Apr 2018 06:04:08 -0000
+Message-Id: <160434599695.22617.5701665556422847791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: 0adb32858b0bddf4ada5f364a84ed60b196dbcda
-    new: 60cc43fc888428bb2f18f08997432d426a243338
-  - ref: refs/tags/v4.16
+  - ref: refs/heads/djwong-experimental
+    old: dcf7f062db9a18398b81e1e61d06ff42e0d7d647
+    new: 1f5bd0e3803af777930c94c75228a1cc6698ed22
+  - ref: refs/heads/djwong-wtf
+    old: dcf7f062db9a18398b81e1e61d06ff42e0d7d647
+    new: 1f5bd0e3803af777930c94c75228a1cc6698ed22
+  - ref: refs/tags/v4.16.0-rc1
     old: 0000000000000000000000000000000000000000
-    new: 3fb78e8be9d9428fbc4c016f8b031b01a6fdd63d
-  - ref: refs/tags/v4.16-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 49d8069446d565d0a796edc048b273620e74bdee
-  - ref: refs/tags/v4.16-rc7
-    old: 0000000000000000000000000000000000000000
-    new: a1fbb3e9a14d2073b62404ff87bf3d1c077579ea
-  - ref: refs/tags/v4.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: a79c33a10ce2764c62fb8af6cbb571752d55c1c0
+    new: 24fb8bfd1c2c40962908807dbc9c7a7d216c762a
