@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Tue, 17 Apr 2018 05:23:42 -0000
-Message-Id: <160434599546.22617.14082056585021420248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 17 Apr 2018 05:36:33 -0000
+Message-Id: <160434599557.22617.12072618301958768525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/selinux-pr-20180130
-    old: 0000000000000000000000000000000000000000
-    new: b872f94fc3e10fdab0192b70300e5c0f79afcf7f
-  - ref: refs/tags/v4.10.1
-    old: 0000000000000000000000000000000000000000
-    new: a0044ae00860a8be7c8c05e6eb1d6f5509d31191
-  - ref: refs/tags/v4.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: a79c33a10ce2764c62fb8af6cbb571752d55c1c0
+  - ref: refs/heads/for-next
+    old: 1fa350b6e1a14edaeeb4e4f84010f5b0c53d2915
+    new: 057666b69b1d51feb389a17ec73722b001aaf3d0
+  - ref: refs/heads/master
+    old: b7e1e9f702404088f1bffd9cf7d8326e6f38ff9d
+    new: 0f367085ea17862e951d0e96d7a24e234183fc1e
