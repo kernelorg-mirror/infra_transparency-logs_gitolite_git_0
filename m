@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 17 Apr 2018 13:00:36 -0000
-Message-Id: <160434600348.22617.16396039592600360570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Tue, 17 Apr 2018 13:02:49 -0000
+Message-Id: <160434600357.22617.4311116619764259452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/master
-    old: 3eb5214e4bffb35495247400d9f2fd558529572a
-    new: df1ccedb8831745c493c12ddcafec9bf4d3f7351
+  - ref: refs/heads/softirq/mask-v3
+    old: 0000000000000000000000000000000000000000
+    new: e225bb16aa5eb0ab83ddd0de423aca3057b1cfee
