@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Wed, 18 Apr 2018 04:59:14 -0000
-Message-Id: <160434601723.22617.11619373690159020545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 18 Apr 2018 05:07:30 -0000
+Message-Id: <160434601731.22617.13369294649498027107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/testing
-    old: 5e596ee171ba99f0cfb885f256c6275390e63271
-    new: cd027a5433d66734097adbd9d262c203471102a3
+  - ref: refs/heads/master
+    old: a2d481b326c98b6b67eea8a378c858d57ca5ff3d
+    new: 0565de29cbd65b378147d36f9642f93a046240dc
