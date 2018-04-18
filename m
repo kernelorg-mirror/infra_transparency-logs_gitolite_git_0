@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 18 Apr 2018 20:33:14 -0000
-Message-Id: <160434602781.22617.2732934654206015897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
+Date: Wed, 18 Apr 2018 21:10:34 -0000
+Message-Id: <160434602790.22617.1185768427074847479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: jeyu
+repo: pub/scm/linux/kernel/git/jeyu/linux
 changes:
-  - ref: refs/heads/for-next
-    old: ed754f23c36335d305e9c9b8155c61bbbf461eb2
-    new: 25cf4184380d3c572f35c45d84234e1caf2be2d9
+  - ref: refs/heads/modules-linus
+    old: 60cc43fc888428bb2f18f08997432d426a243338
+    new: be71eda5383faa663efdba9ef54a6b8255e3c7f0
