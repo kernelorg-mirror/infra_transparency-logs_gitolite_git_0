@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 18 Apr 2018 09:52:51 -0000
-Message-Id: <160434601823.22617.11718091194663540430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Wed, 18 Apr 2018 09:52:52 -0000
+Message-Id: <160434601833.22617.12313577905572437281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/topic/hs400-v4
-    old: 0000000000000000000000000000000000000000
-    new: 91c7a09a1229e536611ea5aecbedb948c9d72ddf
-  - ref: refs/heads/topic/hs400-mmc-v4
-    old: 0000000000000000000000000000000000000000
-    new: bad50f922dfffd9bc1a54e1512852e45d25b4ac7
+  - ref: refs/heads/pu
+    old: 19036118a2c250e60d5c067c40aec84bc878dd55
+    new: 99e743c50a59dac05ffde7af74ae776f5ea5333c
