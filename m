@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Wed, 18 Apr 2018 02:53:04 -0000
-Message-Id: <160434601672.22617.11745308485652753384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Wed, 18 Apr 2018 03:12:15 -0000
+Message-Id: <160434601684.22617.862644388232586791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/libxfs-4.17-sync
-    old: 0000000000000000000000000000000000000000
-    new: edc25636e9ee33ac89dcd4bfa33b793c395c3d8a
+  - ref: refs/heads/imx/soc
+    old: dee5dee2a5b285d20f55a4758d3a51349691eeea
+    new: fe1bd78bf18a7cb3eb76fceea9193534fb6619e3
