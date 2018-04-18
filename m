@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Wed, 18 Apr 2018 22:00:28 -0000
-Message-Id: <160434602839.22617.14456807448343132840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Wed, 18 Apr 2018 22:09:07 -0000
+Message-Id: <160434602846.22617.14694764851326480376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/mips-fixes
-    old: daf70d89f80c6e1772233da9e020114b1254e7e0
-    new: b3d7e55c3f886493235bfee08e1e5a4a27cbcce8
+  - ref: refs/tags/amlogic-fixes
+    old: 1fd01d2c6865352c2d9a4bcea00feb12c341ff7b
+    new: 0000000000000000000000000000000000000000
