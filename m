@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Wed, 18 Apr 2018 18:22:53 -0000
-Message-Id: <160434602732.22617.7940647849612934328@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
+Date: Wed, 18 Apr 2018 19:31:51 -0000
+Message-Id: <160434602740.22617.16747372818134845200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: jeyu
+repo: pub/scm/linux/kernel/git/jeyu/linux
 changes:
-  - ref: refs/heads/master
-    old: 8ef39f3ed3ad3e865c72338f911a72899eaa9a60
-    new: 08a1ef994a2cf418ac7e2124c5eaea5a37e1480a
+  - ref: refs/heads/modules-linus
+    old: 462c5a826eba39fad819ccef916f9943ff42bf0d
+    new: 60cc43fc888428bb2f18f08997432d426a243338
