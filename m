@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
-Date: Wed, 18 Apr 2018 15:49:23 -0000
-Message-Id: <160434602371.22617.16307635796605561022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 18 Apr 2018 15:58:46 -0000
+Message-Id: <160434602378.22617.16662316325678139768@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/pinctrl/samsung
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/for-next
-    old: 60cc43fc888428bb2f18f08997432d426a243338
-    new: 938a10bb49131f08a0b30cb26648844ec748131e
-  - ref: refs/heads/pinctrl-next
-    old: 60cc43fc888428bb2f18f08997432d426a243338
-    new: 938a10bb49131f08a0b30cb26648844ec748131e
+  - ref: refs/heads/mount-context
+    old: cc5a6ced0709b97163b4da01d4a0b74e8426832b
+    new: 345dd26141a5049f2bb00a9a9b3c4c730c4568fe
