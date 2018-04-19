@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Thu, 19 Apr 2018 22:50:38 -0000
-Message-Id: <160434605787.22617.17724179033724476833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 19 Apr 2018 22:54:18 -0000
+Message-Id: <160434605798.22617.2065670253908656352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/riscv-all
-    old: d61686b64d4f1d8a7fe8aa621eee641a8a6026a2
-    new: 318b5eaef337bd8184e6a45f10b1d57254ef8d42
+  - ref: refs/heads/omap-for-v4.17/fixes
+    old: 0000000000000000000000000000000000000000
+    new: fb289e3ab10c16834741bb02be740fa9d025fde0
