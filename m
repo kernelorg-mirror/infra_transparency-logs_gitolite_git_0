@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhalcrow/xfstests
-Date: Thu, 19 Apr 2018 20:59:22 -0000
-Message-Id: <160434605477.22617.17091732594389284431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Thu, 19 Apr 2018 21:29:09 -0000
+Message-Id: <160434605488.22617.17677397637498353967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhalcrow
-repo: pub/scm/linux/kernel/git/mhalcrow/xfstests
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
   - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: 9157237c8937720c2d60b7eb9de739c9b8fe9dee
+    old: 0adb32858b0bddf4ada5f364a84ed60b196dbcda
+    new: 60cc43fc888428bb2f18f08997432d426a243338
