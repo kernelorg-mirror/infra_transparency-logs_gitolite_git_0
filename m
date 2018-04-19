@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhalcrow/linux
-Date: Thu, 19 Apr 2018 20:16:34 -0000
-Message-Id: <160434605332.22617.3570523511698404083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 19 Apr 2018 20:30:20 -0000
+Message-Id: <160434605343.22617.8768593197840810131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhalcrow
-repo: pub/scm/linux/kernel/git/mhalcrow/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/fs-verity-dev
-    old: 76dba9f68d2f940fa7ef1435a53ef1c83bf3a40c
-    new: 4e27c4ddd10d856d4281fa48125ca410f10774f3
+  - ref: refs/heads/master
+    old: 32e43779fc019ad777c9502210221e3891fdc1bf
+    new: bda73d4ec943c4f7479603a59cad09a07c6c729a
