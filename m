@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
-Date: Thu, 19 Apr 2018 20:50:27 -0000
-Message-Id: <160434605457.22617.7431179550943019299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhalcrow/xfstests
+Date: Thu, 19 Apr 2018 20:56:12 -0000
+Message-Id: <160434605467.22617.5818968796707221634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/ostr/linux
+user: mhalcrow
+repo: pub/scm/linux/kernel/git/mhalcrow/xfstests
 changes:
-  - ref: refs/heads/for-linus-4.17
-    old: ebf04f331fa15a966262341a7dc6b1a0efd633e4
-    new: eb0b4aa89cf21b69e15168010189e9d9c7483e54
+  - ref: refs/heads/fsverity
+    old: 0000000000000000000000000000000000000000
+    new: 9157237c8937720c2d60b7eb9de739c9b8fe9dee
