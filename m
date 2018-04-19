@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Thu, 19 Apr 2018 09:11:07 -0000
-Message-Id: <160434604040.22617.15472756858092684713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 19 Apr 2018 09:13:34 -0000
+Message-Id: <160434604047.22617.10574360935953602510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/y2038-timekeeping
-    old: 0000000000000000000000000000000000000000
-    new: a1e67a3831ea523902dc2c41e7af840ed8b390e8
+  - ref: refs/heads/pu
+    old: 99e743c50a59dac05ffde7af74ae776f5ea5333c
+    new: f9f8c1f765a7126b8b65c8f007910ae3e0521f72
