@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 19 Apr 2018 15:54:41 -0000
-Message-Id: <160434604739.22617.7040259177028060531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+Date: Thu, 19 Apr 2018 15:57:02 -0000
+Message-Id: <160434604749.22617.3889049397587863401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: tyhicks
+repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
 changes:
-  - ref: refs/heads/master
-    old: 7f3249fb1231c38a005a9ccfc480c84ed4af1b71
-    new: 97e19cce05e50055dafd1df71bdcbcdc3a7894c5
+  - ref: refs/tags/ecryptfs-4.17-rc2-fixes
+    old: 0000000000000000000000000000000000000000
+    new: d4b3276ab2e859ea928a4642f156050100585774
