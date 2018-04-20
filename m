@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Fri, 20 Apr 2018 01:28:59 -0000
-Message-Id: <160434605906.22617.17219417486154916738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Fri, 20 Apr 2018 01:37:48 -0000
+Message-Id: <160434605913.22617.11208068392379108979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/for-next
-    old: b2ac3d512273d9f561142ff35292cb96bc1f91b2
-    new: a97861a4542e0a7669c2cfad04be6a927292e356
+  - ref: refs/heads/libnvdimm-pending
+    old: d610e9455b19f729b8678f4f0cebee300569e583
+    new: c5794510d7b5f210f05531ff9e82432cf7244367
