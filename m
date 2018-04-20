@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Fri, 20 Apr 2018 11:48:37 -0000
-Message-Id: <160434606516.22617.9751747618367121405@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Fri, 20 Apr 2018 12:11:19 -0000
+Message-Id: <160434606524.22617.10341761054386979642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
   - ref: refs/heads/master
-    old: 46df1fb1b211ec65b004c79b0f7adae25fb49dc3
-    new: f4eba68d89ee8d35d1f94ec8b38481a64a5395e7
+    old: bdc8e6bfd5efa8fd949f7fd29dee19f7ade990a1
+    new: 696de1b973647a871a22e2b8d4eeb0649c64de59
