@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Fri, 20 Apr 2018 19:45:20 -0000
-Message-Id: <160434607211.22617.15573414590341678632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Fri, 20 Apr 2018 19:58:07 -0000
+Message-Id: <160434607222.22617.3913382530368855462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/fix-sifive_maintainers
-    old: 0000000000000000000000000000000000000000
-    new: 3dba53f384f6e261d3624da441b68a89df8fd3a9
+  - ref: refs/heads/dm-4.18
+    old: de7ce3b540165376888bde51f7f7b6c67061e901
+    new: 3e4fda3d9a840a2f7c4453f8be733b9968839100
