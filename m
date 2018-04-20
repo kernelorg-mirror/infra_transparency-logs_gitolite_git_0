@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 20 Apr 2018 15:57:27 -0000
-Message-Id: <160434606827.22617.10063848827121936988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 20 Apr 2018 16:10:31 -0000
+Message-Id: <160434606838.22617.1647264571958111603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/kvmarm-fixes-for-4.17-1
-    old: 4838c3f417f2c35223d08769071fefc759da8cdb
-    new: 9c3fe22f8b1588e7b430d866b5f509d93e3d28ae
+  - ref: refs/heads/master
+    old: 87ef12027b9b1dd0e0b12cf311fbcb19f9d92539
+    new: 43f70c960180c11d64ee3e9e53075fe1acd43ff1
