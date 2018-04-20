@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Fri, 20 Apr 2018 10:18:37 -0000
-Message-Id: <160434606398.22617.5138283318268757887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 20 Apr 2018 10:23:30 -0000
+Message-Id: <160434606407.22617.8398192584161625370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgross
-repo: pub/scm/linux/kernel/git/xen/tip
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/tags/for-linus-4.17-rc2-tag
-    old: 0000000000000000000000000000000000000000
-    new: de26deb4989dfbea27dbfd3eedede395b665533f
+  - ref: refs/heads/wip-luks2
+    old: 9887b12d695135f9a50f83cf650feebd40bb7abe
+    new: 3b2c4373e5d7b7da6f351bbd6a72995161126c7a
