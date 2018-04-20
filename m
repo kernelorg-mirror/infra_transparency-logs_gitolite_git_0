@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 20 Apr 2018 13:26:36 -0000
-Message-Id: <160434606548.22617.1085886789300905697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 20 Apr 2018 13:29:46 -0000
+Message-Id: <160434606557.22617.15782298094525704362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/powerpc-4.17-3
-    old: 0000000000000000000000000000000000000000
-    new: 38dffc02ea51d3e4b4bc115ad08c32ea626e4901
+  - ref: refs/heads/experimental
+    old: 771378fb3a8cb2aac4270a1d47f02b7cb2e5fd0b
+    new: 7d26b1500480e10e402e5dea7b25d6673b5d8394
