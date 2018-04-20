@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Fri, 20 Apr 2018 13:51:46 -0000
-Message-Id: <160434606581.22617.7917960449088389034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 20 Apr 2018 14:15:13 -0000
+Message-Id: <160434606588.22617.14478564973932172105@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: d6181226f508a6b2996c2b6c6fa13e30b56656ec
-    new: 4941f082ca364c1536bc50f6a185bc736bea5c09
+  - ref: refs/heads/master
+    old: c922598cfcbc8b4140f2c2219b5efd09e175e5cd
+    new: f71486657a348fd11676c3fd17da0dee3d5ac551
