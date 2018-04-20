@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 20 Apr 2018 11:18:06 -0000
-Message-Id: <160434606428.22617.17053844718279885318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 20 Apr 2018 11:18:51 -0000
+Message-Id: <160434606438.22617.13904910628374960421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/perf/urgent
-    old: ca2f6779608e364443cd82d31b1efd8b76f23bf6
-    new: 15a3e845b01ce2342cf187dc123c92c44c3c8170
+  - ref: refs/heads/gpio-descriptors-regulator
+    old: ab16e3f6fc99e78ea65d3d9eaf0ded596e8f69b9
+    new: 75bc40c3aa51998e6bb631582844d9542dc11350
