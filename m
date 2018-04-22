@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Sun, 22 Apr 2018 22:44:58 -0000
-Message-Id: <160434608496.22617.7894355918910361915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sun, 22 Apr 2018 23:24:00 -0000
+Message-Id: <160434608507.22617.4956387276333407164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/dev
-    old: ca7991a0817408c852fd28806bbe091006a09788
-    new: 890527e9f54785fcd5d7520e4f2042b51530a7a2
+  - ref: refs/heads/fixes/exynos-drm-fixes-for-v4.17-rc2
+    old: 0000000000000000000000000000000000000000
+    new: ff059fcbeed9cbed7421f82d1463dd74c472636e
