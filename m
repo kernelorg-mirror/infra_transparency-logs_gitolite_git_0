@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Sun, 22 Apr 2018 04:19:48 -0000
-Message-Id: <160434607780.22617.1113517920650319577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 22 Apr 2018 04:32:33 -0000
+Message-Id: <160434607787.22617.17259996670597428523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: f4eba68d89ee8d35d1f94ec8b38481a64a5395e7
-    new: e1f139ea4900fd0324c646822b4061fec6e08321
+    old: 5e7c7806111ade52f4e198fa0f576c538fbfb0df
+    new: 285848b0f4074f04ab606f1e5dca296482033d54
