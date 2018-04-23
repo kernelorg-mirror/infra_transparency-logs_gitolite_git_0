@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 23 Apr 2018 16:50:16 -0000
-Message-Id: <160434610351.22617.3544208948700048891@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Mon, 23 Apr 2018 17:14:14 -0000
+Message-Id: <160434610362.22617.9419304546731499868@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/heads/staging-next
-    old: 7fd899fff5907dbb02089494102ef628988f2330
-    new: 7cc6f682ca6f09e4acf9182512ac37cacc51324d
+  - ref: refs/heads/master
+    old: d3715fd4e336da85b1bb08e4677d43e1d98bfc22
+    new: 6dca914f03061d8c270167f393c46e2e1dea507a
