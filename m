@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Mon, 23 Apr 2018 09:32:54 -0000
-Message-Id: <160434609156.22617.5344571995157080345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Mon, 23 Apr 2018 09:41:08 -0000
+Message-Id: <160434609164.22617.800734022503789606@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/master
-    old: aaa6452763cf944da72f16e0736554accb364703
-    new: fbcf93ebcaef7d09881ee308b52cd84f5e43c622
+  - ref: refs/heads/sched-numa-delay-scan-v1r1
+    old: 0000000000000000000000000000000000000000
+    new: 1fb77af84e9b33e9a0145d3c4332516681c3a00c
