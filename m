@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 23 Apr 2018 15:20:21 -0000
-Message-Id: <160434610055.22617.17662851445884124471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 23 Apr 2018 15:25:02 -0000
+Message-Id: <160434610064.22617.18179311642141538721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/ps3-queue
-    old: e66ed9a7993b7aeb35ebc721fb555f26cb7978d3
-    new: 35242a577dd249ae79249491f8b04b038f1ec44d
+  - ref: refs/heads/irq/level-msi
+    old: b7e4acb995d034028b7c7d02465d772325dc774c
+    new: 1c1eff8a4d6b14aae9a709570e692f5fcd837670
