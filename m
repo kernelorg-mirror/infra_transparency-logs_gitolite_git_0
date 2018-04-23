@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Mon, 23 Apr 2018 19:49:17 -0000
-Message-Id: <160434610609.22617.10824509198088538055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Mon, 23 Apr 2018 19:59:21 -0000
+Message-Id: <160434610617.22617.11426316452146783372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
   - ref: refs/heads/master
-    old: 76d2475db502b9b841bb5f01b7c00589e6664793
-    new: 396bb0c6d4bf40ca7f4061a175553fb866e8ff04
+    old: a8ae63c2df89bab092cabc4f718b615c87041cba
+    new: 474afd196c5cd4e23d282c70e7afd1e77b793339
