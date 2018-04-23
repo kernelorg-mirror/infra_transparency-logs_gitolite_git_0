@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Mon, 23 Apr 2018 20:02:38 -0000
-Message-Id: <160434610624.22617.10969904133235726380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 23 Apr 2018 20:06:29 -0000
+Message-Id: <160434610635.22617.5805471034535487888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/v3.18-rt
-    old: 5cddf2827d3b85a8d2548c1912f1c017c94a9bd5
-    new: 35651514fed4fd79232b3085990514aeef908266
-  - ref: refs/heads/v3.18-rt-rebase
-    old: f54cf9fc56220fb3e6969d56cb793ce09218898d
-    new: 8fd9a5954aa9ae6e3cc7917eecfc6550ece5158f
-  - ref: refs/tags/v3.18.104-rt101
-    old: 0000000000000000000000000000000000000000
-    new: eca5fb8adcb1910aee6720fba6d1a929beea45af
-  - ref: refs/tags/v3.18.104-rt101-rebase
-    old: 0000000000000000000000000000000000000000
-    new: ce920c8b43b05d31a2a6e645677ca6ee6d23a641
+  - ref: refs/heads/master
+    old: 396bb0c6d4bf40ca7f4061a175553fb866e8ff04
+    new: 3c99895d4357877c02a04c4ba599aca315631f41
