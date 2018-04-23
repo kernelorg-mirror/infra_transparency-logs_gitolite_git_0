@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Mon, 23 Apr 2018 14:05:46 -0000
-Message-Id: <160434609715.22617.13847745499125697745@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 23 Apr 2018 14:07:54 -0000
+Message-Id: <160434609722.22617.7975343358852118429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 48d7a07ba355c7056e66adcdd35379d12e48252b
-    new: 6163849d289be6ff2acd2fb520da303dec3219f0
+  - ref: refs/heads/usb-linus
+    old: 350f76dc063934215a877ef582206763c8a80395
+    new: be75d8f1da08db6c3ccf3bae5597628109a9e7d0
