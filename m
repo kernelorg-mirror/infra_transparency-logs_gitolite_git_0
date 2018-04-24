@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 24 Apr 2018 17:20:45 -0000
-Message-Id: <160434612266.22617.13351839769243642268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Tue, 24 Apr 2018 17:29:58 -0000
+Message-Id: <160434612277.22617.8112966698069485003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: a06ac0d67d9fda7c255476c6391032319030045d
-    new: 8c2320e84c193d4d42b8446986afa2797fb411e1
+  - ref: refs/tags/regmap-ktime-fix
+    old: 0000000000000000000000000000000000000000
+    new: bef2be026daff6c6e1be9b360aacbe874796fccf
