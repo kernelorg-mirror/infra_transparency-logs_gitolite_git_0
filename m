@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Tue, 24 Apr 2018 12:23:50 -0000
-Message-Id: <160434611689.22617.13886423254808489747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Tue, 24 Apr 2018 12:27:15 -0000
+Message-Id: <160434611698.22617.3930690761310554860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/stable/devel/v1.0.1
-    old: 0e6c2ca28adbaeb668ca35210cec546f89938bfa
-    new: 34caa080e0472cf480f2e90538aaf300f9ae487b
+  - ref: refs/heads/sunxi/dt64-for-4.18
+    old: 95beb93d70c4651fedce91af0a8f815c6346343b
+    new: 818668055c9d588c9a9d151e3b258ed1adacba0b
+  - ref: refs/heads/sunxi/for-next
+    old: 6b0015d222c4d89dcde50f2be65618cfbd9ca7bc
+    new: 16ed8624d9e7d18439801e5fdc0c4fe5f22e6d83
