@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 24 Apr 2018 07:48:35 -0000
-Message-Id: <160434611285.22617.7454112079479349853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 24 Apr 2018 07:55:38 -0000
+Message-Id: <160434611293.22617.15777365583567509078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/x86/urgent
-    old: 7010adcdd23527f7efef1e7bc0d8c458f6ec0dd2
-    new: 09e182d17e8891dd73baba961a0f5a82e9274c97
+  - ref: refs/heads/for-mfd-next
+    old: b45bf45f1b827d05e8209e2adf35f777ada0c5d4
+    new: ae0280fe1689d8990f91759fbfcdcb520e9d64a4
