@@ -1,31 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 24 Apr 2018 09:52:25 -0000
-Message-Id: <160434611388.22617.14676227074529405995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 24 Apr 2018 09:54:52 -0000
+Message-Id: <160434611397.22617.14281526686927584797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.18
-    old: cc76dd01dc032a326a79be3caadd8cb823c4f1b4
-    new: 9bfa3327969ec2ee506f6521c719d73abf794577
-  - ref: refs/heads/devel
-    old: fc594a876ca6e0652222e99d5280465246500ee9
-    new: 823d5bdcece39bba564da5331d19b1961c8c4aad
-  - ref: refs/heads/dt-for-v4.18
-    old: 50296ff060983c2a10e30507536381df65d1dfea
-    new: 09b55a87aba16ca32535bcfa7fbc3e66f566e327
-  - ref: refs/heads/next
-    old: b08944de1e87f72b2ecb01c50de46e5d843cfb71
-    new: 72979dedd0136ba2348b3ccd6f376feafee5d628
-  - ref: refs/tags/renesas-devel-20180424-v4.17-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 355deba2502ca6ae447257a6e037a44c9ba62183
-  - ref: refs/tags/renesas-next-20180424-v4.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: d4163932cac8ae787c723706a17f6046c1865e08
+  - ref: refs/heads/linux-3.18.y
+    old: 0d52b30dfccb94089a7019212d2bab4027a37238
+    new: 915b8f498b1a2dacc4f81dc949e310915c7374f2
+  - ref: refs/heads/linux-4.14.y
+    old: c6b7e0921276555df40b59366fb6bf123b5b0816
+    new: d6949f48093c2d862d9bc39a7a89f2825c55edc4
+  - ref: refs/heads/linux-4.16.y
+    old: bc36a03baa9f6a85680606030ddaf5c6495c030f
+    new: b42b71cd28f213cf4688b9891e66b57bdb6eefe8
+  - ref: refs/heads/linux-4.4.y
+    old: e41c167d1eb6919ffc3d03c06b54b5c4cd6b8c3e
+    new: 8e2def054b2b088d18d7009aecf470aa62ab360e
+  - ref: refs/heads/linux-4.9.y
+    old: 8617c15e22fdfa0451d34bc07fb3f0fc85fbb310
+    new: 5cd35f3eb5384f30d1a10d87f088bacd8839c22b
