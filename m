@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 24 Apr 2018 10:18:51 -0000
-Message-Id: <160434611548.22617.8653519051043380599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Tue, 24 Apr 2018 10:21:18 -0000
+Message-Id: <160434611556.22617.6357059162580160716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 834d804571470ca0b77a69243c54dbb9384e321d
-    new: 16b95e4b397347a682d12ba9f19c7a80c1024478
+  - ref: refs/heads/acked
+    old: 5de6850a824fdb4164e25af19ad5e53453e9f924
+    new: 767c3f709cdaa70152fc3dd5e9cd0558a39a108e
+  - ref: refs/heads/for-kishon
+    old: bdec5a6b57896da81bc47262868468717a06bb69
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/v4.17/defconfig
+    old: 60cc43fc888428bb2f18f08997432d426a243338
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/v4.17/dt
+    old: 60cc43fc888428bb2f18f08997432d426a243338
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/v4.17/soc
+    old: 60cc43fc888428bb2f18f08997432d426a243338
+    new: 0000000000000000000000000000000000000000
