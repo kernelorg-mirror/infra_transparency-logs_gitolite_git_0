@@ -1,16 +1,40 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 24 Apr 2018 10:48:10 -0000
-Message-Id: <160434611616.22617.17011671362726054611@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
+Date: Tue, 24 Apr 2018 10:54:57 -0000
+Message-Id: <160434611628.22617.3147661146915219567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/mips
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 482b8518c18b73e2ef8e24cba2017f2ed55b3dc8
-    new: c13f6e5dddc531d101769b7b25f1bb6d5876a1e8
+  - ref: refs/tags/v4.16-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 8a1eab637309319aee4caa10b196eb7327b549ae
+  - ref: refs/tags/v4.16-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 671e0d17675c17d89086e353935bf718e8096b29
+  - ref: refs/tags/v4.16-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 25876d753c615f7b595a8da1746fa1a8832c7fa3
+  - ref: refs/tags/v4.16-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 7169c8da1f5d4497ca62c507a735ed1e5dc67af8
+  - ref: refs/tags/v4.16-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 49d8069446d565d0a796edc048b273620e74bdee
+  - ref: refs/tags/v4.16-rc7
+    old: 0000000000000000000000000000000000000000
+    new: a1fbb3e9a14d2073b62404ff87bf3d1c077579ea
+  - ref: refs/tags/v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 3fb78e8be9d9428fbc4c016f8b031b01a6fdd63d
+  - ref: refs/tags/v4.17-rc1
+    old: 0000000000000000000000000000000000000000
+    new: a79c33a10ce2764c62fb8af6cbb571752d55c1c0
+  - ref: refs/tags/v4.17-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 2010cd502831cd3e64db447fd892821446d92d0a
