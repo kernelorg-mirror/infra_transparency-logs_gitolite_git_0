@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 Date: Tue, 24 Apr 2018 10:18:06 -0000
-Message-Id: <160434611533.22617.9495169773444225674@gitolite.kernel.org>
+Message-Id: <160434611541.22617.14535528807201518917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/master
-    old: 485241c0a33fcfad635d3eb7ae583bab972f30fa
-    new: 136f89ce5ed8cd159a1c56b5a775dada2363ecd3
+  - ref: refs/heads/fixes
+    old: 60cc43fc888428bb2f18f08997432d426a243338
+    new: 94a82284ad4711b7f9fd78981fdc7a1cb645030b
