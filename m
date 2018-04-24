@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 24 Apr 2018 11:52:13 -0000
-Message-Id: <160434611680.22617.9386560786792299588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
+Date: Tue, 24 Apr 2018 12:23:50 -0000
+Message-Id: <160434611689.22617.13886423254808489747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jkacur
+repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/for-linus
-    old: 1d8d6428d1da642ddd75b0be2d1bb1123ff8e017
-    new: 10412c420af9ba1f3de8483a95d360e5eb5bfc84
-  - ref: refs/heads/master
-    old: 791924cda3c5fa4354847db8d3323ab96a244f9a
-    new: e39f05e3adc8724b700bf2a070050ce305112815
+  - ref: refs/heads/stable/devel/v1.0.1
+    old: 0e6c2ca28adbaeb668ca35210cec546f89938bfa
+    new: 34caa080e0472cf480f2e90538aaf300f9ae487b
