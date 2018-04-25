@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 25 Apr 2018 21:49:13 -0000
-Message-Id: <160434614695.22617.15983695896794440613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 25 Apr 2018 22:18:38 -0000
+Message-Id: <160434614705.22617.7725842816656991006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/fast_track
-    old: 0000000000000000000000000000000000000000
-    new: d90a10e2444ba5a351fa695917258ff4c5709fa5
-  - ref: refs/tags/for_v4.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: a0935bb81f5896e19533a5289148f8ea3a518ef1
+  - ref: refs/heads/master
+    old: 3be4aaf4e2d3eb95cce7835e8df797ae65ae5ac1
+    new: 26ed24e429d89e045e5eb2d2b75215244347b7f2
