@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Wed, 25 Apr 2018 15:32:05 -0000
-Message-Id: <160434614128.22617.8738042149274611832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Wed, 25 Apr 2018 15:48:46 -0000
+Message-Id: <160434614137.22617.12987578510123734652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: 5540fbf43845868defcb599ec91c678275a20671
-    new: 1612a981b76688c598dc944bbfbe29a2b33e3973
+  - ref: refs/heads/siginfo-next
+    old: b1847463eaa37b5ee7121c4b5e354b709aeff59d
+    new: 9181010565903a2e4952a073ff29e0990b760f2e
