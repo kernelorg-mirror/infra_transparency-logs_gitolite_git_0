@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
-Date: Wed, 25 Apr 2018 17:15:35 -0000
-Message-Id: <160434614303.22617.5124368738129254601@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 25 Apr 2018 17:19:54 -0000
+Message-Id: <160434614310.22617.7569940827846981271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/riscv-linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/riscv-for-linus-4.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 6ceff01944f0f07c103f3c9e9ae79e09b22aa910
+  - ref: refs/heads/master
+    old: c749fa181bd5848be78691d23168ec61ce691b95
+    new: 0aef78aa7b39829a2a46c1c0e6e96276d744e07a
