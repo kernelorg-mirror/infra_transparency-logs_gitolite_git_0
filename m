@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 25 Apr 2018 11:20:38 -0000
-Message-Id: <160434613571.22617.5041777002272277274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 25 Apr 2018 11:28:33 -0000
+Message-Id: <160434613583.22617.7704513226546869268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/queue-next
-    old: 9dbd60989204d545f1c392793e245862253028f9
-    new: 89bb546f14995054573a47fd8683c1dd180ff663
-  - ref: refs/heads/queue-rc
-    old: ab98d016eba550c6b9e550f4ce4999b556b5760a
-    new: 2b0ed8f5a81fd65640cbaa39c03cd5767973f3fd
+  - ref: refs/heads/testing/fixes
+    old: 438fea2a6325933868aebc20279e2669c9a21207
+    new: 96bd39df29c29d348d65311e5954c0b7d3a2a790
