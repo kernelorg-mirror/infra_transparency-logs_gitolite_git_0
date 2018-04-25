@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 25 Apr 2018 13:07:35 -0000
-Message-Id: <160434613782.22617.14032955321298016068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Wed, 25 Apr 2018 13:12:29 -0000
+Message-Id: <160434613794.22617.8629194802833493308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/master
-    old: c18bb396d3d261ebbb4efbc05129c5d354c541e4
-    new: 06e22bb6fa5bd2d7d6cdd4d886aef90c3ef8f9c7
+  - ref: refs/tags/y2038-ipc
+    old: 0000000000000000000000000000000000000000
+    new: 83d74d7539fa98c50adffaeca936af984cd199f6
