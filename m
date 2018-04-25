@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Wed, 25 Apr 2018 22:55:57 -0000
-Message-Id: <160434614765.22617.8500478929988564408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Wed, 25 Apr 2018 23:42:16 -0000
+Message-Id: <160434614774.22617.9435091372251774678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/heads/for-next
-    old: 6d08b06e67cd117f6992c46611dfb4ce267cd71e
-    new: a78c0c30ec73e90d1b5d8b06f593091d9b9f76d3
+  - ref: refs/heads/riscv-all
+    old: 0c985bbb698ccc695494d3a2a6c3da519b9598d8
+    new: 1a179f90c7d83beb84fd8bf12ae73836d6b7f182
