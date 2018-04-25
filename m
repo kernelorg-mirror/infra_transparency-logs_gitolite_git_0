@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Wed, 25 Apr 2018 08:34:43 -0000
-Message-Id: <160434613221.22617.8786383169256618037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 25 Apr 2018 08:39:29 -0000
+Message-Id: <160434613233.22617.6149208300905961675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 41412fe921188a2929832ebd643e63bdbb61d326
+    new: f526afcd8f71945c23ce581d7864ace93de8a4f7
   - ref: refs/heads/master
-    old: 587c00a7cde2e3510a972be98e41b4ec3a58aef1
-    new: fda3d04c297827b1f8a1ccfacc4a699b83f4c0c3
+    old: 23f0b240e7ed3194e7dcd1095b393ef8ccf63d43
+    new: 3097bbe133bde8daba8fa80ce9aa9e83edc50bfc
