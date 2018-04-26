@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 26 Apr 2018 12:37:04 -0000
-Message-Id: <160434615629.22617.13152137042567139194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Thu, 26 Apr 2018 12:42:19 -0000
+Message-Id: <160434615639.22617.4941367000273858308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/for-4.17/upstream-fixes
-    old: 749ab300d41bcdbb8edf776d20e9a9891e79eba4
-    new: a4eb490a41a0da3b1275fc7427084cf9ae2c3c1c
-  - ref: refs/heads/for-next
-    old: 2f90b3ef6dd335687f6b1573dad41f184c98961f
-    new: 4936066ffbe91ee8ad4296b8221dd6a11d18644a
+  - ref: refs/heads/master
+    old: bd8f3fc613919b50038c949f80b3f350a166293e
+    new: d3a6f7fb97fc34a38e40cc56392e701598f99863
+  - ref: refs/tags/iwlwifi-next-for-kalle-2018-04-26
+    old: 0000000000000000000000000000000000000000
+    new: 1f382d417a7ec1f3952f6990a8b41a9991980948
