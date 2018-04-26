@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Wed, 25 Apr 2018 23:51:20 -0000
-Message-Id: <160434614815.22617.159564491290408807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 26 Apr 2018 02:11:06 -0000
+Message-Id: <160434614826.22617.8319904135388617146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/riscv-all
-    old: 1a179f90c7d83beb84fd8bf12ae73836d6b7f182
-    new: 98d9b42f35ff124df8bc9a466c3fb2b41547a94d
+  - ref: refs/heads/master
+    old: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
+    new: 6d08b06e67cd117f6992c46611dfb4ce267cd71e
