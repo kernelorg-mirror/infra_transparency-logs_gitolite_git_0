@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Thu, 26 Apr 2018 20:52:26 -0000
-Message-Id: <160434616557.22617.3799965789422285004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Thu, 26 Apr 2018 21:09:43 -0000
+Message-Id: <160434616564.22617.9102265983621364523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/master
-    old: 8812d7f2a3a719acd71e6dcd9a3ef25607cfb6ef
-    new: b359f031b3a4a24fe753c58a3dc39cd98f6d23c5
+  - ref: refs/heads/for-4.17-fixes
+    old: b5b4d3a52c8fd6e3fc6469c5a64ca0139c07229e
+    new: 184add2ca23ce5edcac0ab9c3b9be13f91e7b567
+  - ref: refs/heads/for-next
+    old: b5b4d3a52c8fd6e3fc6469c5a64ca0139c07229e
+    new: 184add2ca23ce5edcac0ab9c3b9be13f91e7b567
