@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bvanassche/linux
-Date: Fri, 27 Apr 2018 15:37:49 -0000
-Message-Id: <160434617836.22617.1774937734000399488@gitolite.kernel.org>
+Date: Fri, 27 Apr 2018 15:38:04 -0000
+Message-Id: <160434617849.22617.1439865740626613305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: bvanassche
 repo: pub/scm/linux/kernel/git/bvanassche/linux
 changes:
   - ref: refs/heads/for-next
-    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
-    new: 0adb32858b0bddf4ada5f364a84ed60b196dbcda
+    old: 0adb32858b0bddf4ada5f364a84ed60b196dbcda
+    new: a79c33a10ce2764c62fb8af6cbb571752d55c1c0
