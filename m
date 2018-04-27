@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Fri, 27 Apr 2018 04:58:06 -0000
-Message-Id: <160434616872.22617.8240702152692081321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sdw_old
+Date: Fri, 27 Apr 2018 04:58:24 -0000
+Message-Id: <160434616879.22617.2928214339633348107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,7 +9,7 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+repo: pub/scm/linux/kernel/git/vkoul/sdw_old
 changes:
   - ref: refs/heads/topic/stream_v6
     old: 0000000000000000000000000000000000000000
