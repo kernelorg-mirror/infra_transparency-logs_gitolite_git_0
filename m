@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 27 Apr 2018 15:08:10 -0000
-Message-Id: <160434617796.22617.16318279636369720792@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Fri, 27 Apr 2018 15:27:30 -0000
+Message-Id: <160434617811.22617.9413842154805515130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/x86/pti
-    old: 316d097c4cd4e7f2ef50c40cff2db266593c4ec4
-    new: 8bb2610bc4967f19672444a7b0407367f1540028
+  - ref: refs/heads/pci
+    old: fb6fd86f712c73a40fbe0c6be86d4635239b1304
+    new: fd2d916fdd82dfc91297e7a33ad4d1b1e265ea11
+  - ref: refs/tags/for_autotest
+    old: c9bee0da0bf46451b9ede17341990debdf742873
+    new: 71cfdc8c3f3791566944ac3e3579f8590f7da0a6
+  - ref: refs/tags/for_autotest_next
+    old: c9bee0da0bf46451b9ede17341990debdf742873
+    new: 71cfdc8c3f3791566944ac3e3579f8590f7da0a6
+  - ref: refs/tags/for_upstream
+    old: c9bee0da0bf46451b9ede17341990debdf742873
+    new: 71cfdc8c3f3791566944ac3e3579f8590f7da0a6
