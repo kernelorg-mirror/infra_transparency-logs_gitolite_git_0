@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 28 Apr 2018 15:18:38 -0000
-Message-Id: <160434618977.22617.6534646377563549781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Sat, 28 Apr 2018 15:34:31 -0000
+Message-Id: <160434618985.22617.14984083091826232615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/togreg
-    old: da2d54494c56339dc8ebd9093d332b23933dc2a3
-    new: 4cfcb2bfdd07b130f05a3fb39edd6bfa2a59bf7a
+  - ref: refs/heads/fixes
+    old: f4e5200fc0d7dad75c688e7ccc0652481a916df5
+    new: 8b82b66e68b32dd8e22a04db6a0494bfdd65156f
