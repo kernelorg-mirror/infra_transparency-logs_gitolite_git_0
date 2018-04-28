@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/crda
-Date: Sat, 28 Apr 2018 19:37:00 -0000
-Message-Id: <160434619048.22617.13330635064375183525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Sat, 28 Apr 2018 20:51:10 -0000
+Message-Id: <160434619055.22617.8067021345265334233@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/crda
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: 067d961a344b4a2b2c374cfba5a632f0652971e2
-    new: d0d549d1c3ca1684b56986ca7e5e73c5ff78a989
+    old: af201bab50a89aa6cf4df952b2c3bf55895c8eee
+    new: 9e8d438e8ba43a38def2890a65a26917f2233a83
