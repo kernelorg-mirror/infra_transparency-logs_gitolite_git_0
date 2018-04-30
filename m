@@ -1,16 +1,61 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Mon, 30 Apr 2018 15:57:08 -0000
-Message-Id: <160434620910.22617.12467440865761867047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 30 Apr 2018 15:57:03 -0000
+Message-Id: <160434620922.22617.13647146156313279526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/master
-    old: 081023a311297346121dbba4f7073df1a210e01c
-    new: c0dd967818a2b8106771a7c9fb7ef48d7be8a9d4
+  - ref: refs/tags/for-4.16/dm-fixes-4
+    old: 0000000000000000000000000000000000000000
+    new: 3737a9fdc3bfb017861a05cc133ec0ba96e9763e
+  - ref: refs/tags/for-4.17/block-20180402
+    old: 0000000000000000000000000000000000000000
+    new: c0c835eb7130088f1fa32e407fb1f9d0c0f53a1e
+  - ref: refs/tags/for-4.17/dm-changes
+    old: 0000000000000000000000000000000000000000
+    new: 67fea1b53eea9823a1eef1a578d43e750a95a657
+  - ref: refs/tags/for-linus-20180204
+    old: 0000000000000000000000000000000000000000
+    new: c5a3700e0817f436dbac49135aa2db476de1b563
+  - ref: refs/tags/for-linus-20180210
+    old: 0000000000000000000000000000000000000000
+    new: 88fb8cd5e2514b2d3ca3ba7094b22cf4e8a612ce
+  - ref: refs/tags/for-linus-20180217
+    old: 0000000000000000000000000000000000000000
+    new: 9a9476c6cc486a931f3a5132ac1b3db85416b519
+  - ref: refs/tags/for-linus-20180302
+    old: 0000000000000000000000000000000000000000
+    new: 2d8fe3482f2151e4e79a4f135a42fc3cff49036d
+  - ref: refs/tags/for-linus-20180309
+    old: 0000000000000000000000000000000000000000
+    new: b0c0feb4b5dbbdc1f1119a975ba56287e5389772
+  - ref: refs/tags/for-linus-20180413
+    old: 0000000000000000000000000000000000000000
+    new: 48e9d7059b88321ca13e5921d1cb9f680b7e639b
+  - ref: refs/tags/for-linus-20180425
+    old: 0000000000000000000000000000000000000000
+    new: 8a1ca5ee493bcd897c69ef984b8d71b078eb4581
+  - ref: refs/tags/next-20180404
+    old: 0000000000000000000000000000000000000000
+    new: 319fe8efad62427bb1b0cd664beb23b675ae51e4
+  - ref: refs/tags/v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 3fb78e8be9d9428fbc4c016f8b031b01a6fdd63d
+  - ref: refs/tags/v4.16-rc7
+    old: 0000000000000000000000000000000000000000
+    new: a1fbb3e9a14d2073b62404ff87bf3d1c077579ea
+  - ref: refs/tags/v4.17-rc1
+    old: 0000000000000000000000000000000000000000
+    new: a79c33a10ce2764c62fb8af6cbb571752d55c1c0
+  - ref: refs/tags/v4.17-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 2010cd502831cd3e64db447fd892821446d92d0a
+  - ref: refs/tags/v4.17-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 51b71dd7b97fb2f1605cba6277e72322fdf35d04
