@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Mon, 30 Apr 2018 21:50:09 -0000
-Message-Id: <160434621540.22617.2142551160286720334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Mon, 30 Apr 2018 21:57:53 -0000
+Message-Id: <160434621550.22617.9117823960801870776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/tags/linus-master
-    old: 92953ff38ba59b4f7b1a54ab28b84be35fafaecc
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/errseq-4.17
+    old: 0000000000000000000000000000000000000000
+    new: b4678df184b314a2bd47d2329feca2c2534aa12b
