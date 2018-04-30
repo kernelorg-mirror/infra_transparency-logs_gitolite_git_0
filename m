@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 30 Apr 2018 20:41:37 -0000
-Message-Id: <160434621453.22617.15835507820866562333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kgdb/agent-proxy
+Date: Mon, 30 Apr 2018 20:43:33 -0000
+Message-Id: <160434621461.22617.7027593141670753084@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: jwessel
+repo: pub/scm/utils/kernel/kgdb/agent-proxy
 changes:
-  - ref: refs/heads/usb-next
-    old: 890fa45d01eb89304ef26564cc310747f56b5438
-    new: 252427037a360dcf4ee4b38e3b11c85e884b6646
+  - ref: refs/heads/master
+    old: 7214f9286607b49f07c4f24dad0db5802e5e2994
+    new: 468fe4c31e6c62c9bbb328b06ba71eaf7be0b76a
