@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 30 Apr 2018 21:57:53 -0000
-Message-Id: <160434621550.22617.9117823960801870776@gitolite.kernel.org>
+Date: Mon, 30 Apr 2018 22:03:36 -0000
+Message-Id: <160434621562.22617.10724005044882953925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jlayton
 repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/errseq-4.17
+  - ref: refs/tags/errseq-v4.17
     old: 0000000000000000000000000000000000000000
-    new: b4678df184b314a2bd47d2329feca2c2534aa12b
+    new: d371a34e4b7efdd0a507dd0083ba1aa5e48712fe
