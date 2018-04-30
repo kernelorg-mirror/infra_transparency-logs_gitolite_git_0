@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 30 Apr 2018 23:11:42 -0000
-Message-Id: <160434621610.22617.2154904406916911113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 30 Apr 2018 23:25:37 -0000
+Message-Id: <160434621622.22617.16824418070003560374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/grt/allowedip_endian
+  - ref: refs/heads/dev.2018.04.27a
     old: 0000000000000000000000000000000000000000
-    new: d9a3356ab6df8f6a0e4b255365d3655653579877
+    new: c308614aaffaf93d9b41ca169cd0a5b81538619a
