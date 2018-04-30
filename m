@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 30 Apr 2018 17:53:31 -0000
-Message-Id: <160434621134.22617.6572327293341062425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.12
+Date: Mon, 30 Apr 2018 18:04:18 -0000
+Message-Id: <160434621144.22617.13121766816820312109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.12
 changes:
-  - ref: refs/tags/for-greg-4.14-30042018
+  - ref: refs/heads/master
+    old: 2d5efb7d03645805b2501de5825a574ebef18118
+    new: f53e600453da76437669d79be230d410381d676b
+  - ref: refs/tags/v4.12.23
     old: 0000000000000000000000000000000000000000
-    new: bfae9880d1bf741c5f1a16ad4e60c2c920e5277d
+    new: f53e600453da76437669d79be230d410381d676b
