@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 30 Apr 2018 15:57:54 -0000
-Message-Id: <160434620934.22617.2819935830639373730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Mon, 30 Apr 2018 16:04:55 -0000
+Message-Id: <160434620945.22617.13003123152291894395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/arm64/syscall-regs
-    old: 141180e7f2831eb08a17e5718d5dee199e041516
-    new: b9325a0928f409ef455cbd102c9ae8b094b3d442
+  - ref: refs/heads/master
+    old: 0478680962efd6c4b3254dae55b62c247aad6bf9
+    new: bcaef1ee57599da672b89198eb89a579cc028b66
