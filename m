@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Tue, 01 May 2018 10:48:35 -0000
-Message-Id: <160434622933.22617.10510426354199075563@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 01 May 2018 10:58:35 -0000
+Message-Id: <160434622944.22617.10906873851933703866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/pci/rcar
-    old: 0000000000000000000000000000000000000000
-    new: 0ee40820989b330e24926d82953ffb9e1c7a8425
+  - ref: refs/heads/vsp1/tlb-optimise
+    old: e37e3eb9b25fb3249fd1a426e049057342482c59
+    new: c482f86329d5dcca0021e341ff8a80f7a1e99e96
