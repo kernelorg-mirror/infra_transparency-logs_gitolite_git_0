@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 01 May 2018 17:27:12 -0000
-Message-Id: <160434623386.22617.15860328691257647406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 01 May 2018 17:30:29 -0000
+Message-Id: <160434623397.22617.10527023182801131208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/arm64/syscall-regs
-    old: 0eaf3eec800927a97ac59405680cc2d1f78883f7
-    new: e18ddbd1f475730d05ba6b3eaf7ce5f1b8bbcb4d
+  - ref: refs/heads/rcu/dev
+    old: 12f50162e096298ebf697ca362d4b6bc7dbe8da2
+    new: a52f3505fcdec25747b3369c4b6bb717be4ccb8f
