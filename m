@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
-Date: Wed, 02 May 2018 15:29:18 -0000
-Message-Id: <160434625136.22617.14704510765539451717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Wed, 02 May 2018 15:45:41 -0000
+Message-Id: <160434625143.22617.18205660733973528977@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: teigland
-repo: pub/scm/linux/kernel/git/teigland/linux-dlm
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/next
-    old: b09c603ca40fc6980188f9c7f419c0918a3f461e
-    new: f706d830154b6c8405c6b77595a60d135182c97e
+  - ref: refs/heads/pci/hv
+    old: 0000000000000000000000000000000000000000
+    new: 29927dfb7f69bcf2ae7fd1cda10997e646a5189c
