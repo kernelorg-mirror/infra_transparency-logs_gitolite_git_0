@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 02 May 2018 13:24:11 -0000
-Message-Id: <160434624661.22617.8159936677119851704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Wed, 02 May 2018 13:45:20 -0000
+Message-Id: <160434624670.22617.10992836367802101328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/tags/v4.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: a79c33a10ce2764c62fb8af6cbb571752d55c1c0
-  - ref: refs/tags/v4.17-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 2010cd502831cd3e64db447fd892821446d92d0a
-  - ref: refs/tags/v4.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 51b71dd7b97fb2f1605cba6277e72322fdf35d04
+  - ref: refs/heads/sunxi/fixes-for-4.17
+    old: 590b0c0cfc6162aeebbf43eaafb9753b56df1532
+    new: d89ad4f0b44dde8c5333ef7a5d5824829cc72de3
