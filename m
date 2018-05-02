@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Wed, 02 May 2018 21:47:28 -0000
-Message-Id: <160434625674.22617.10634503028992250787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 02 May 2018 21:53:33 -0000
+Message-Id: <160434625681.22617.4544590421747978748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/backports/backports
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: cca903bebb2706196bb2b5b84808a411d312547c
-    new: 2612d51d2fb0078212ec78c665805daa524f745b
+  - ref: refs/heads/rcu/dev
+    old: c81153a5a4fb8ecb6a4ba064cfa2a8de3788be02
+    new: fb6f07388d6685e8fc3db21f95533c4915295da3
