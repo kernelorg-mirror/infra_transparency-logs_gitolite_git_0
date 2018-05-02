@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Wed, 02 May 2018 14:54:27 -0000
-Message-Id: <160434624911.22617.4764690529814978095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 02 May 2018 14:56:13 -0000
+Message-Id: <160434624921.22617.18144812729023502339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/tags/v4.14.39
-    old: 0000000000000000000000000000000000000000
-    new: 1fe0c9a77f3a80779438d1bbcf7e60f31731122e
-  - ref: refs/tags/v4.16.7
-    old: 0000000000000000000000000000000000000000
-    new: ae486c8b0191a6aa2536097fd79554285718a4fc
-  - ref: refs/tags/v4.4.131
-    old: 0000000000000000000000000000000000000000
-    new: 78f4a50acffab578325586b8bd0210766707fcc5
-  - ref: refs/tags/v4.9.98
-    old: 0000000000000000000000000000000000000000
-    new: f51ec07f2da7e2d95cb1e6b01be729f0f0e1acc9
+  - ref: refs/heads/fixes-base
+    old: 8e1ceafe50ec4d1bcfae154dd70e7cb6946a6177
+    new: f5957dade4f373b04fa1f5315a489f18cc2c4cb4
