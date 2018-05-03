@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Thu, 03 May 2018 10:07:22 -0000
-Message-Id: <160434626186.22617.14011232059653478569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
+Date: Thu, 03 May 2018 10:09:56 -0000
+Message-Id: <160434626193.22617.8588888292976834175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: greentime
+repo: pub/scm/linux/kernel/git/greentime/linux
 changes:
-  - ref: refs/heads/for-testing
-    old: 0000000000000000000000000000000000000000
-    new: 6da6c0db5316275015e8cc2959f12a17584aeb64
+  - ref: refs/heads/nds32
+    old: 43da35551f20ee1eca99dab190fadf5d6f3d5c65
+    new: c8e535f60019ef372ccc9a24df6855786224caec
