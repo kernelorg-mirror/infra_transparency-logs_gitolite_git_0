@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 03 May 2018 15:30:57 -0000
-Message-Id: <160434626493.22617.17108253476522564954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Thu, 03 May 2018 15:37:35 -0000
+Message-Id: <160434626504.22617.8531308115134269894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/master
-    old: eba077996f0b0e2ea1bc22f60a584c28e7366e82
-    new: d5562cb7bdd6edb7745651b7f4370d3a6859db02
+  - ref: refs/heads/stm32-next
+    old: 163630f6a2d2e96862d626b67e3bec1c5cd316e7
+    new: c39bcd3dd7d7e2b90c41796592ebac5517f93b57
