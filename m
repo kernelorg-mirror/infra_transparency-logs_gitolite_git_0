@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 03 May 2018 12:19:50 -0000
-Message-Id: <160434626249.22617.17546040499067084173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Thu, 03 May 2018 12:24:04 -0000
+Message-Id: <160434626256.22617.12364920055132594519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/vsp1/du/interlaced
-    old: b0ddf8ddaec22555f7a25d813a7a34f76ec79991
-    new: 066b4d7eedcb56bbe584a37ce11718cce7aba688
+  - ref: refs/heads/for-testing
+    old: da9d4b79e217edf676fa4b6bacdaf0e5ab171d1b
+    new: aaf443a54fcf59c780b4851aec02aded3873001b
