@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Thu, 03 May 2018 20:57:14 -0000
-Message-Id: <160434627264.22617.12238574682505809735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 03 May 2018 21:00:28 -0000
+Message-Id: <160434627271.22617.11802924519946829732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/staging-testing
-    old: bec09bced110a0272292d0088194367d2767e0b3
-    new: 7f907bf69d590ee685c49a67a6eb47e8b2955ceb
+  - ref: refs/heads/master
+    old: 322f32295d7a18f811cce6cf0cdf965ad7e1a232
+    new: f9973a37f904047f772e0fa41f4751c07ef19a20
