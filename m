@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 03 May 2018 20:46:31 -0000
-Message-Id: <160434627244.22617.10560784575061443958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 03 May 2018 20:53:50 -0000
+Message-Id: <160434627250.22617.15075234941784437646@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 1763260578600fcf1a2129fe44d9e7b69814a0c8
-    new: 18592a08beefe7719a2da13ef2ed8deea4aa0293
+  - ref: refs/heads/usb-testing
+    old: 252427037a360dcf4ee4b38e3b11c85e884b6646
+    new: dcadfaf2127e067e87843ff688f4ae5674a8d607
