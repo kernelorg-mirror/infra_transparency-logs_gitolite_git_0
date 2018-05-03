@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 03 May 2018 17:08:25 -0000
-Message-Id: <160434626802.22617.5710040861926665115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Thu, 03 May 2018 17:10:36 -0000
+Message-Id: <160434626813.22617.12036213101381257110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/master
-    old: 9a1bea61d424104222d663ded3abc1f7dfff59d6
-    new: 41df6d23ed6816656d9655314dcf7735f1a7d3cc
+  - ref: refs/tags/efi-next
+    old: cd699cf9f111220576892d8b68162b6495e848d2
+    new: b64f127957a1ebd2331522ddbc3d4c73065c9bad
