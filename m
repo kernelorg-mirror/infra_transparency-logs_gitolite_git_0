@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Thu, 03 May 2018 18:01:16 -0000
-Message-Id: <160434626915.22617.15249369667433890375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 03 May 2018 18:03:23 -0000
+Message-Id: <160434626926.22617.13594614766337306633@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfs-linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/djwong-devel
-    old: 3a7f3c487bf3aae5959ce89f1a85707d929153cd
-    new: 78bbb41bc915bbcf9a291e718d3325255ed097fc
+  - ref: refs/heads/master
+    old: a65e5e0800682eefe060a8f690d1f242ced8fd6f
+    new: 1523ce1130ddba83e32031163417d78fd4540cbf
