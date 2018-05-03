@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 03 May 2018 18:03:23 -0000
-Message-Id: <160434626926.22617.13594614766337306633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 03 May 2018 18:08:00 -0000
+Message-Id: <160434626937.22617.8940141114294514373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: a65e5e0800682eefe060a8f690d1f242ced8fd6f
-    new: 1523ce1130ddba83e32031163417d78fd4540cbf
+  - ref: refs/heads/usb-linus
+    old: 44a182b9d17765514fa2b1cc911e4e65134eef93
+    new: 1a2f474d328f292ee706414824ec4ca690cdf5ba
