@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Thu, 03 May 2018 03:15:03 -0000
-Message-Id: <160434625940.22617.9472217584412891824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 03 May 2018 04:04:07 -0000
+Message-Id: <160434625947.22617.1983240163118899269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/perf/breakpoint
-    old: 8e2d08aed6fd8d488e02068140818feda8d8d409
-    new: be93fc1bda594c9c96600625ec01b8f9baece1c0
+  - ref: refs/heads/master
+    old: 2d618bdf71635463a4aa4ad0fe46ec852292bc0c
+    new: f4ef6a438cee86ca0c6d1b889aa53bec9c1f9de6
