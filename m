@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Fri, 04 May 2018 15:35:18 -0000
-Message-Id: <160434628163.22617.17988755059112140954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 04 May 2018 15:45:35 -0000
+Message-Id: <160434628174.22617.7892620434281323696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/tegra-for-4.17-fixes
-    old: 0000000000000000000000000000000000000000
-    new: b6a073f9ee17cf3a69261a47e687c8134998d78b
+  - ref: refs/heads/master
+    old: a7b15ab887e5b8e9803136b5a4a0008d7a3dea86
+    new: a8d7d124941973d3de9f388ead826a40929d8707
