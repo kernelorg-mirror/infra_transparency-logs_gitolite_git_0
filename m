@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Fri, 04 May 2018 12:08:45 -0000
-Message-Id: <160434627859.22617.5188738884674794103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 04 May 2018 12:09:57 -0000
+Message-Id: <160434627866.22617.1625493560825695125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master-pending
-    old: d0ade07a070f48ae33ed992ab79156c0afd5aed7
-    new: cfe9f9c9727fec945ba1a2e69e5ff97c5729a3c1
-  - ref: refs/heads/pending
-    old: b067a81da7d95780b6949a8e7c2a38dee35875f3
-    new: b4c098741eac8e713d2daad4ab78046ae94e55aa
+  - ref: refs/heads/rawhide
+    old: 08682ed21a9c984f45050778cb2cf62deca55ac1
+    new: 5a32bf1fbe3bda2d941b1d7a3c21070a96bcd9ab
+  - ref: refs/tags/kernel-4.17.0-0.rc3.git3.1.fc29
+    old: 0000000000000000000000000000000000000000
+    new: 5a32bf1fbe3bda2d941b1d7a3c21070a96bcd9ab
