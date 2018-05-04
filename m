@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 04 May 2018 16:25:05 -0000
-Message-Id: <160434628379.22617.4059918665104779124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Fri, 04 May 2018 16:25:34 -0000
+Message-Id: <160434628386.22617.16643826398070055119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/jd/endianness-trick
-    old: 0000000000000000000000000000000000000000
-    new: 536a98c12f37e6b1afaad2379ada7ab3e3b9af38
+  - ref: refs/heads/master
+    old: 8cf7259febfc5df4c167ffb04b67874d807a48d6
+    new: c8adbde2c02abd62235b77ff43f6af405daf7220
