@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Fri, 04 May 2018 12:47:51 -0000
-Message-Id: <160434627914.22617.16991498350004730823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Fri, 04 May 2018 13:00:34 -0000
+Message-Id: <160434627922.22617.7382985640418744747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/stm32-defconfig-for-v4.18
-    old: 635486161a2165e1ffb9edb7edd07abd14dc5deb
-    new: 1cddc8e396bf44072fa8400548cbd62a8f46390f
+  - ref: refs/heads/for-next
+    old: a66bdf5d11b0ba8e473ef90ba7e0e6399b5fc825
+    new: 83e548bea4e7ffd8321072c760aaae2e758ef104
