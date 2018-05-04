@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 04 May 2018 16:01:31 -0000
-Message-Id: <160434628286.22617.8112322456241430920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Fri, 04 May 2018 16:02:22 -0000
+Message-Id: <160434628295.22617.3225298677436515882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/tags/omap-for-v4.18/ti-sysc-signed
+  - ref: refs/tags/kvmarm-fixes-for-4.17-2
     old: 0000000000000000000000000000000000000000
-    new: f3378976f4d92c7130a1038ec25e07abe7bf7d2f
+    new: 11d70ea8e4af63af12c7491cb646cb9c49e6e80b
