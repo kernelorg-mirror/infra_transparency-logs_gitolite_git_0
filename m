@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux
-Date: Fri, 04 May 2018 00:31:38 -0000
-Message-Id: <160434627424.22617.3215448508369564882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Fri, 04 May 2018 00:37:00 -0000
+Message-Id: <160434627432.22617.4476758185951056055@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/20180503-fw-cleanups
+  - ref: refs/heads/kspp/kmalloc/2-factor-products
     old: 0000000000000000000000000000000000000000
-    new: 34c279457d61dbb5dc2c4f9526bb36f288231a06
+    new: e76ef50cd6727c76598caba5fdbd5ad64558fd3f
