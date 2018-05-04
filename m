@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 04 May 2018 16:58:37 -0000
-Message-Id: <160434628440.22617.7137469706309997149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Fri, 04 May 2018 16:59:39 -0000
+Message-Id: <160434628448.22617.17956663690073201900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 0669a81e80bb75bc1e1be6ee66f27aeb7b977b62
-    new: fc92c2c0026fe9eae63246b9e14e4a314d26ed3c
-  - ref: refs/heads/rcu/next
-    old: 248d0f34b437b3dfb306583c3c0421cbcb63c765
-    new: fc2244df664764ed17e39ae2a30d20a4d1124313
+  - ref: refs/heads/20180504-firmware_loader
+    old: 0000000000000000000000000000000000000000
+    new: ca1bd50da3306d92c0dbd9be92b62f4f6d4ec68c
