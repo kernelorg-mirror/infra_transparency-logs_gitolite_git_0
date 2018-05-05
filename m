@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Fri, 04 May 2018 23:36:05 -0000
-Message-Id: <160434628806.22617.6017113281435140099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Sat, 05 May 2018 00:17:20 -0000
+Message-Id: <160434628817.22617.7014467766896160804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: 587544b1e4e1c50896528e4dddbb58f141f6fb92
-    new: c7201de9ad4c52b69ad9ba6900276f820fba541f
+  - ref: refs/tags/clk-fixes-for-linus
+    old: ecf07023a139cdd7c27b0e1778fa30289c1c2681
+    new: 0f84ebf54c8a35c14b541602379650bd7ad24222
