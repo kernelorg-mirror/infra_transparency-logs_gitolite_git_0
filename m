@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Sat, 05 May 2018 09:18:59 -0000
-Message-Id: <160434629073.22617.5273965334178773522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Sat, 05 May 2018 11:17:58 -0000
+Message-Id: <160434629080.22617.4256692731177223433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 6da6c0db5316275015e8cc2959f12a17584aeb64
-    new: c1c07416cdd47161a359286021d483f449ad8c4f
+  - ref: refs/heads/rawhide
+    old: 5a32bf1fbe3bda2d941b1d7a3c21070a96bcd9ab
+    new: 0cfb8b4186718166cb1f08975c578db2c4d95859
+  - ref: refs/tags/kernel-4.17.0-0.rc3.git4.1.fc29
+    old: 0000000000000000000000000000000000000000
+    new: 0cfb8b4186718166cb1f08975c578db2c4d95859
