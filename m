@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Sat, 05 May 2018 00:17:20 -0000
-Message-Id: <160434628817.22617.7014467766896160804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Sat, 05 May 2018 00:34:33 -0000
+Message-Id: <160434628828.22617.14101219585022970656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/tags/clk-fixes-for-linus
-    old: ecf07023a139cdd7c27b0e1778fa30289c1c2681
-    new: 0f84ebf54c8a35c14b541602379650bd7ad24222
+  - ref: refs/heads/master
+    old: 71902e229188880e0965f4ae17b1634545932b96
+    new: d810e7ab451420cae4b849bda1e4b9cc4a61bd93
