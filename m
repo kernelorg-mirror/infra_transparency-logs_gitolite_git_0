@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 06 May 2018 05:59:20 -0000
-Message-Id: <160434629294.22617.1425283015210672304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 06 May 2018 07:22:43 -0000
+Message-Id: <160434629302.22617.982644129197271428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 6d08b06e67cd117f6992c46611dfb4ce267cd71e
-    new: 7408d679f9def5fd2b135ca0709606572fe749a4
+  - ref: refs/heads/irq-urgent-for-linus
+    old: a2f9e6500fc194929605a06ff985d4a47ebff489
+    new: b5c5f3959bb3c018a68f5659bcd6adf05e141a03
