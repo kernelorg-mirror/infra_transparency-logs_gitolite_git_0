@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 06 May 2018 07:52:00 -0000
-Message-Id: <160434629335.22617.11566667354455481858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Sun, 06 May 2018 08:11:34 -0000
+Message-Id: <160434629343.22617.16835876051163025030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/irq-urgent-for-linus
-    old: b5c5f3959bb3c018a68f5659bcd6adf05e141a03
-    new: 1bc2463cee92ef0e2034c813d5e511adeb58b5fd
+  - ref: refs/heads/master
+    old: 3d69c3b1347c975eb5e89e73e2c20231b15c2d27
+    new: eacbcc8499de2237c6507b6f5d12077be930a182
