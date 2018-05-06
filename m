@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Sun, 06 May 2018 18:29:06 -0000
-Message-Id: <160434629504.22617.3982659163172229537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Sun, 06 May 2018 20:24:27 -0000
+Message-Id: <160434629511.22617.2350389238680564412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/perf/breakpoint
-    old: 752b214f97e4c0c796320b07650d04615276dad9
-    new: 0a788eff09988e58708c4a3ce7b8441ce3e7df95
+  - ref: refs/heads/rtc-next
+    old: 7982df86711d06bfb88c74d9da16bf9f8e99cbaf
+    new: 22cb47c1ea2040c0424073c9d67dd0e644334a7c
