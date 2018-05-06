@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 06 May 2018 13:47:05 -0000
-Message-Id: <160434629455.22617.16904246118659837621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 06 May 2018 13:50:18 -0000
+Message-Id: <160434629464.22617.675699446641378116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 2a1feacf7515ab1ae83cfe8a4065852a4c69a5c8
-    new: 2c1276e1ea4a1b41e4c677c9f4690c1119438d44
+  - ref: refs/heads/master
+    old: 7bc26faa6b52a2035f659c90a2833a453a18bace
+    new: 00e3549c659cdc0b82adf1010dbbf4be7d9db411
