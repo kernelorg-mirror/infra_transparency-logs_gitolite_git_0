@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 07 May 2018 10:18:03 -0000
-Message-Id: <160434629826.22617.10420293758552858104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Mon, 07 May 2018 11:20:21 -0000
+Message-Id: <160434629835.22617.8419871598988927709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 8a561a13d888d9f2c3fec960973dfaeaa31fc237
-    new: fb00969a5743218929fdac7475869ede62f311fc
+  - ref: refs/heads/master
+    old: 765cca91b895c8b747bca0b5fa54d1dc85c867a7
+    new: 2f99aa31cd7a5d667f17dd2924c884c3d2c621ac
