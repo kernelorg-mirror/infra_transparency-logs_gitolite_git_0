@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 07 May 2018 20:35:51 -0000
-Message-Id: <160434630565.22617.6321422409111222282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Mon, 07 May 2018 20:54:41 -0000
+Message-Id: <160434630578.22617.8365128019795208994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/tags/mlx5-updates-2018-05-07
-    old: 0000000000000000000000000000000000000000
-    new: 4beb8e5144fd1b2eb5505be70ee469f5d4eec8bd
+  - ref: refs/heads/next-integrity
+    old: ab60368ab6a452466885ef4edf0cefd089465132
+    new: 3dea0d93d257872a571cb5accf3f1a798942630b
