@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 07 May 2018 20:57:15 -0000
-Message-Id: <160434630604.22617.18905317493694330@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Mon, 07 May 2018 21:02:10 -0000
+Message-Id: <160434630612.22617.2319413004400905969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: mricon
+repo: pub/scm/docs/kernel/website
 changes:
-  - ref: refs/heads/net-next
-    old: 73c3e39e0b6a11236f55e74251fb7d4d735f97d2
-    new: affcc004e5edc0f257a78aaef10d48bfd637c9a6
+  - ref: refs/heads/master
+    old: 088d50418a2567eb53fb3cac8842b25fccd41729
+    new: c739e62284b12cb0c30007b4f13a8fa87c4ad3cf
+  - ref: refs/tags/v2018-05-07-01
+    old: 0000000000000000000000000000000000000000
+    new: c739e62284b12cb0c30007b4f13a8fa87c4ad3cf
