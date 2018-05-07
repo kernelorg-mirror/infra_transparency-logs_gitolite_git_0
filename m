@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 07 May 2018 12:24:17 -0000
-Message-Id: <160434629923.22617.16654787252984803884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 07 May 2018 12:24:44 -0000
+Message-Id: <160434629936.22617.5710239750486466577@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/devel
-    old: 98c80b0f0672b9f23ae0189b30a9485033b11094
-    new: 5cd4de0086a2aa97b9a51d6c20ce216804624684
-  - ref: refs/tags/renesas-devel-20180507-v4.17-rc4
-    old: 0000000000000000000000000000000000000000
-    new: dd24503343cc48d2f1a778ac2741f2a78dba56cf
-  - ref: refs/tags/v4.17-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 757758d955574686dd47a12b9ff821ef496b21b8
+  - ref: refs/heads/dwc3-improve-isoc-endpoints
+    old: 6af8f4451282c0d3b4a1df65f6f614e26cc68e07
+    new: fa8e6cd8d86953dd768728a446f883186c025538
