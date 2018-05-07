@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Mon, 07 May 2018 09:57:58 -0000
-Message-Id: <160434629804.22617.10646635966721145313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 07 May 2018 10:08:38 -0000
+Message-Id: <160434629815.22617.12698007634263599288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/topic/pkey
-    old: 0000000000000000000000000000000000000000
-    new: 0d276500fc414e53563579a205dc1b58cb492c6f
+  - ref: refs/heads/master
+    old: a85da9e685776adea71911a11a0323304b9b3810
+    new: 79120e3c96ab1fd1b9a7e724a5455b2d4a75b07e
