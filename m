@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 08 May 2018 12:02:46 -0000
-Message-Id: <160434631536.22617.2289391739391925137@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Tue, 08 May 2018 12:28:49 -0000
+Message-Id: <160434631549.22617.14604912694227755892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/irq/level-msi
-    old: 51050c8d70d806d1e045fd987bb22dd6b3173d34
-    new: 0861f66578097d276094bf0c83e25c7ac0a28d2a
+  - ref: refs/tags/v4.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 757758d955574686dd47a12b9ff821ef496b21b8
