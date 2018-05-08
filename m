@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
-Date: Tue, 08 May 2018 19:43:49 -0000
-Message-Id: <160434632056.22617.7769713789939246243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 08 May 2018 19:43:59 -0000
+Message-Id: <160434632068.22617.12449484293290843473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sforshee
-repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 0802fc728cd6e9e163e5f7b635ec78f0c20a1967
-    new: 8607edfdb656872cf6df5baa847673609dc0fe16
+    old: f142f08bf7ecc41c3e71e05b765ea654047cf0c0
+    new: 036db8bd96374c66424f270f3370ddaf0adf7506
