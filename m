@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 08 May 2018 19:50:02 -0000
-Message-Id: <160434632080.22617.51852460490135691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 08 May 2018 19:52:31 -0000
+Message-Id: <160434632091.22617.4358229765150708346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/wbt-discard
-    old: 8cfce8e9f769015dca509022b2c923113e18c532
-    new: 0ce3fdc9b748bbef46c318e719017df0d6b21642
+  - ref: refs/heads/rcu/dev
+    old: 37cc05fb36c3d06f51560f0c7315e7279f0b7cf6
+    new: 58332a8555bc235d35293f2970cfcc8ccb64e190
