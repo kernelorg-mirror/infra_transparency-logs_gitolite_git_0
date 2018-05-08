@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 08 May 2018 19:23:59 -0000
-Message-Id: <160434632044.22617.11605098617150927330@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+Date: Tue, 08 May 2018 19:43:49 -0000
+Message-Id: <160434632056.22617.7769713789939246243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: sforshee
+repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
 changes:
-  - ref: refs/heads/staging-next
-    old: 7f907bf69d590ee685c49a67a6eb47e8b2955ceb
-    new: 26a5e9b834a647b9d4dfbeef8b42f201cb3293ae
+  - ref: refs/heads/master
+    old: 0802fc728cd6e9e163e5f7b635ec78f0c20a1967
+    new: 8607edfdb656872cf6df5baa847673609dc0fe16
