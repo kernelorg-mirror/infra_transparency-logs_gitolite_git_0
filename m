@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 08 May 2018 15:28:56 -0000
-Message-Id: <160434631853.22617.10106649871372924675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Tue, 08 May 2018 15:36:18 -0000
+Message-Id: <160434631863.22617.581827202572453580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/heads/arm64/atomic-instrumentation
-    old: ed13fdbecafc4850feddcef747a689abfadc2d34
-    new: 49d8f95215936bc1974fe19127b3a3f7997a0088
+  - ref: refs/heads/apparmor-next
+    old: 3107e8cb9219cff359b93dde257c030b500e74b7
+    new: 211f943f2c90a9b14c607908c4592be42e9f6023
