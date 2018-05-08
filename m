@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Tue, 08 May 2018 02:41:37 -0000
-Message-Id: <160434630830.22617.4412079600443832071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux
+Date: Tue, 08 May 2018 02:44:04 -0000
+Message-Id: <160434630841.22617.6584401766469256792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+repo: pub/scm/linux/kernel/git/mcgrof/linux
 changes:
   - ref: refs/heads/20180508-firmware_loader_for-v4.18
     old: 0000000000000000000000000000000000000000
-    new: a58fdd80461affea7f9a1b288dde219e4a054f04
+    new: 32dc7645f0db9f72f2f230ebd290996db2537ce1
