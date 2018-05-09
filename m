@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Wed, 09 May 2018 05:56:06 -0000
-Message-Id: <160434632692.22617.17041840261649127284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Wed, 09 May 2018 06:59:10 -0000
+Message-Id: <160434632703.22617.15271890250128450092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/tags/v4.17-rc2
+  - ref: refs/heads/sunxi/for-next
+    old: ed1e86a06ef083f41bd6ba3005ed62bbe76dc4e9
+    new: 8320f2341ff2b228aea933eebaf152ba422bb220
+  - ref: refs/heads/sunxi/core-for-4.18
     old: 0000000000000000000000000000000000000000
-    new: 2010cd502831cd3e64db447fd892821446d92d0a
-  - ref: refs/tags/v4.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 51b71dd7b97fb2f1605cba6277e72322fdf35d04
-  - ref: refs/tags/v4.17-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 757758d955574686dd47a12b9ff821ef496b21b8
+    new: 6961275e72a8c15cc4ebf108a81eee758480a6a2
