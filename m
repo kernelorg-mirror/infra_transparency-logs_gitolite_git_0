@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Wed, 09 May 2018 10:27:10 -0000
-Message-Id: <160434633507.22617.3827715944033397173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 09 May 2018 10:30:37 -0000
+Message-Id: <160434633520.22617.3025012641906022133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
+  - ref: refs/heads/bleeding-edge
+    old: 4bb6e91f17295f6b2e301f4bb43a19796299aa8e
+    new: c56304e35be9c1d1a97684d72e673611f1bed492
+  - ref: refs/heads/linux-next
+    old: 4bb6e91f17295f6b2e301f4bb43a19796299aa8e
+    new: 92318851dc2ff84b42c2a2c5162b48f3499986de
   - ref: refs/heads/master
-    old: c990affd5abce1f338ac52539e092dad04647fb6
-    new: 4f9fb990013c03c5d56266fb4c439816cd84e1a6
+    old: 6da6c0db5316275015e8cc2959f12a17584aeb64
+    new: 75bc37fefc4471e718ba8e651aa74673d4e0a9eb
+  - ref: refs/heads/testing
+    old: 4bb6e91f17295f6b2e301f4bb43a19796299aa8e
+    new: 92318851dc2ff84b42c2a2c5162b48f3499986de
