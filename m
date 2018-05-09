@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Wed, 09 May 2018 16:38:41 -0000
-Message-Id: <160434634355.22617.5410280728085155488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Wed, 09 May 2018 16:46:43 -0000
+Message-Id: <160434634366.22617.17903682121993999872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 61ef6827a48d61118f347378670a7c52ab3b0563
-    new: 8151f5b6656aead32807e4f4c1d87f72ec5713a9
+  - ref: refs/heads/clk-renesas
+    old: af63f71484ea1ccfa8be6fd7f78608f2c4e0dfd4
+    new: 3570a2af473789c5d5f5b9e04f72295102967824
+  - ref: refs/heads/clk-renesas-for-v4.18
+    old: af63f71484ea1ccfa8be6fd7f78608f2c4e0dfd4
+    new: 3570a2af473789c5d5f5b9e04f72295102967824
+  - ref: refs/tags/clk-renesas-for-v4.18-tag1
+    old: 96244ce676af51b2785d6688c10c92c3d6b17753
+    new: 7daebba1ba14e665039cf28af0b631b1b4381c69
