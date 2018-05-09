@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan
-Date: Wed, 09 May 2018 07:44:11 -0000
-Message-Id: <160434632780.22617.2563850727074546586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 09 May 2018 07:51:12 -0000
+Message-Id: <160434632795.22617.18233527967641304831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sschmidt
-repo: pub/scm/linux/kernel/git/sschmidt/wpan
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/v4.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: a79c33a10ce2764c62fb8af6cbb571752d55c1c0
-  - ref: refs/tags/v4.17-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 2010cd502831cd3e64db447fd892821446d92d0a
-  - ref: refs/tags/v4.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 51b71dd7b97fb2f1605cba6277e72322fdf35d04
+  - ref: refs/heads/master
+    old: 321b12a897beaaca541310c548ceb75e60a2e30a
+    new: 4d8128f769d3f8b4124ba15a707b945da2aee139
