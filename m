@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 09 May 2018 13:55:22 -0000
-Message-Id: <160434633803.22617.8611827395403108014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 09 May 2018 13:59:35 -0000
+Message-Id: <160434633815.22617.18056481709146687978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 726ca36c2a494d7b22222f35a0cedf04114cdabf
-    new: 2bc60137d357065b77545fe83c0d5d5dae0e4683
+  - ref: refs/heads/100GbE
+    old: e94d4478669357cd742170c77fc28d6db2040ce4
+    new: c7ddd5212b525fc8ed3efb5b60ebd6a9dd849787
