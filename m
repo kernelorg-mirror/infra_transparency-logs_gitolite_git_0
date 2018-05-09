@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux
-Date: Wed, 09 May 2018 01:01:24 -0000
-Message-Id: <160434632553.22617.14978739836849864084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 09 May 2018 01:59:20 -0000
+Message-Id: <160434632565.22617.5728974753913081285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/20180508-mm-PAGE_KERNEL_EXEC-find
-    old: 0000000000000000000000000000000000000000
-    new: dfba418e206b4ddd8f25a48236cf4c2792ab6326
+  - ref: refs/heads/merge
+    old: a2ce2b0004e618a2cb1d61b675411828352b982a
+    new: 7b9a44c90bec7bc498b286fb17b7a27617eb6e7a
