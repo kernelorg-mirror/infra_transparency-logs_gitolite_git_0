@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux
-Date: Wed, 09 May 2018 00:59:45 -0000
-Message-Id: <160434632543.22617.2280893020886321102@gitolite.kernel.org>
+Date: Wed, 09 May 2018 01:01:24 -0000
+Message-Id: <160434632553.22617.14978739836849864084@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mcgrof
 repo: pub/scm/linux/kernel/git/mcgrof/linux
 changes:
-  - ref: refs/heads/20180508-mm-PAGE_KERNEL_RO-generic
+  - ref: refs/heads/20180508-mm-PAGE_KERNEL_EXEC-find
     old: 0000000000000000000000000000000000000000
-    new: 678a78ffc0ce684ddba9ada756ba6400785858ed
+    new: dfba418e206b4ddd8f25a48236cf4c2792ab6326
