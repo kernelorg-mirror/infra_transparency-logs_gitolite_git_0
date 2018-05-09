@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 09 May 2018 16:31:34 -0000
-Message-Id: <160434634337.22617.9818726606913870303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Wed, 09 May 2018 16:37:28 -0000
+Message-Id: <160434634346.22617.11402084173231732895@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/for-next/juno
+  - ref: refs/tags/v4.17-rc4
     old: 0000000000000000000000000000000000000000
-    new: f32985d69ed30ef046df53b2a85919b5eba16e94
+    new: 757758d955574686dd47a12b9ff821ef496b21b8
