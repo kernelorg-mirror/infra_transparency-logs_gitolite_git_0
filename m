@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 10 May 2018 15:50:02 -0000
-Message-Id: <160434635800.22617.11590408850744258649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 10 May 2018 15:50:14 -0000
+Message-Id: <160434635808.22617.2149538697452453030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-4.18/iosched
-    old: c64904f49216627b7e953da05fc60386e79dc0f8
-    new: b48d754fe28e1a2aa230e476dbce4b855e3ba5f9
+  - ref: refs/tags/for-4.17/dm-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 7693915f77041e24f58576d6ca1a6d8db4081934
