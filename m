@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 10 May 2018 16:12:19 -0000
-Message-Id: <160434635861.22617.14967575706892029071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Thu, 10 May 2018 16:16:27 -0000
+Message-Id: <160434635875.22617.14244466769446593272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: d08a5ccfc52fd235eef746d93af84c91d52b6dff
-    new: 94f25e47b23ddeba26120de4ee3c098438fc2251
+  - ref: refs/heads/next
+    old: 75bc37fefc4471e718ba8e651aa74673d4e0a9eb
+    new: dec77e8543187437e098436837e3a93ec8d79f25
