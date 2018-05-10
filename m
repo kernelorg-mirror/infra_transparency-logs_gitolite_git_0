@@ -1,64 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Thu, 10 May 2018 21:04:50 -0000
-Message-Id: <160434636817.22617.13667540342079165519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 10 May 2018 21:23:33 -0000
+Message-Id: <160434636832.22617.8759207119832886329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: julia
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/v4.9-rt
-    old: be42cd02846a611af533103a3f4b6a7d8c592f49
-    new: bc64e52891b8b9e56b19cbb800a1b8c415df13e8
-  - ref: refs/heads/v4.9-rt-rebase
-    old: a5f1a480077c28af01bda65079fd38039e6febf1
-    new: 029c76fde7b2d53a91c319e7ee5e8ab1a75c05d0
-  - ref: refs/tags/v4.9.98-rt76-rebase
-    old: 0000000000000000000000000000000000000000
-    new: c5bb4c1037f3deea1ddfe78f1a26484fae502f0c
-  - ref: refs/tags/v4.9.85-rt63
-    old: 0000000000000000000000000000000000000000
-    new: 554274b586ed68b4994641939e3510656be05ade
-  - ref: refs/tags/v4.9.86-rt64
-    old: 0000000000000000000000000000000000000000
-    new: 424b40ac03b51f9709982abc637b842fcc6a880d
-  - ref: refs/tags/v4.9.87-rt65
-    old: 0000000000000000000000000000000000000000
-    new: a47a5811c4185d71b747123d350b74cface8adce
-  - ref: refs/tags/v4.9.88-rt66
-    old: 0000000000000000000000000000000000000000
-    new: d658f0d60219f55c8ec91fedc2dc9f57a3bad14a
-  - ref: refs/tags/v4.9.89-rt67
-    old: 0000000000000000000000000000000000000000
-    new: a5ee84b5248b268acd0bffe22eec5c9cceac01ce
-  - ref: refs/tags/v4.9.90-rt68
-    old: 0000000000000000000000000000000000000000
-    new: daeeb98eb9e6bb854cdfe1047a0acae5e86f8f98
-  - ref: refs/tags/v4.9.91-rt69
-    old: 0000000000000000000000000000000000000000
-    new: b4a1b71623919ab13040e43013ffe96be32790d1
-  - ref: refs/tags/v4.9.92-rt70
-    old: 0000000000000000000000000000000000000000
-    new: b32820ee77ded58f887f70f21e38e07a1c363f3d
-  - ref: refs/tags/v4.9.93-rt71
-    old: 0000000000000000000000000000000000000000
-    new: b84871a87c8b09d6d5e0be534a4da10aba35d387
-  - ref: refs/tags/v4.9.94-rt72
-    old: 0000000000000000000000000000000000000000
-    new: ee682f0f6b54dd143940a8ef86bf50a23aeafa2e
-  - ref: refs/tags/v4.9.95-rt73
-    old: 0000000000000000000000000000000000000000
-    new: 659b3f028001d812db40e61ef8ff8bee7a1e0481
-  - ref: refs/tags/v4.9.96-rt74
-    old: 0000000000000000000000000000000000000000
-    new: a048903ce720136173cdbcf987c899bcee5b9f63
-  - ref: refs/tags/v4.9.97-rt75
-    old: 0000000000000000000000000000000000000000
-    new: b70ad5a33ea3533e789a31c1024ea97ece7e7408
-  - ref: refs/tags/v4.9.98-rt76
-    old: 0000000000000000000000000000000000000000
-    new: 85071593d1a833cef38394676dfd8217737370bc
+  - ref: refs/heads/master
+    old: 54472edff0afa09e35828b2b81b00695a9da1c17
+    new: bfcbcb67e9611cd27da84810f09c57cbe89aa687
