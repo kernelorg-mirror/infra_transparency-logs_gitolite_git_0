@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux
-Date: Thu, 10 May 2018 17:32:19 -0000
-Message-Id: <160434636131.22617.12911547976703669381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 10 May 2018 17:45:54 -0000
+Message-Id: <160434636146.22617.14914644325744392038@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/20180510-mm-PAGE_KERNEL_fallbacks
+  - ref: refs/tags/perf-urgent-for-mingo-4.17-20180507
     old: 0000000000000000000000000000000000000000
-    new: 0c35fe5fd3dbbd70e61152077a76dab6220bcdf7
+    new: e80fea9c528ea0914790f82eaefe1da704f5eab6
