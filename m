@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Fri, 11 May 2018 12:13:09 -0000
-Message-Id: <160434637957.22617.17297642114355936314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 11 May 2018 12:33:29 -0000
+Message-Id: <160434637965.22617.15072036994450255765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/drm/du/m3n-enablement
-    old: 0000000000000000000000000000000000000000
-    new: f1dcc2b89a8ead6fe1d8fea3234c992b6b72b679
+  - ref: refs/heads/kbuild
+    old: 8b31e5b1000610bbb860dc64044edfff0208b36e
+    new: afae20e924b87d5892fc9e1c3543c09773acc647
