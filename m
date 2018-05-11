@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Fri, 11 May 2018 10:58:01 -0000
-Message-Id: <160434637940.22617.10932993082879276531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
+Date: Fri, 11 May 2018 11:25:57 -0000
+Message-Id: <160434637950.22617.2149162292601584757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: matthias.bgg
+repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
-  - ref: refs/heads/pci/endpoint
-    old: 0000000000000000000000000000000000000000
-    new: 9f96b9b7d836a71733f83ba813d9e0c658090c5d
+  - ref: refs/heads/v4.17-next/soc
+    old: f9e2f65dd5615c4b087977282356cb8096ebbce2
+    new: 621d8186b232e9e5c3c834230532c27dc0a46bf0
