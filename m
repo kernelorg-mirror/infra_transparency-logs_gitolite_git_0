@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
-Date: Fri, 11 May 2018 16:46:26 -0000
-Message-Id: <160434638548.22617.12413465991856335691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 11 May 2018 16:50:02 -0000
+Message-Id: <160434638559.22617.14059429147062989661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: matthias.bgg
-repo: pub/scm/linux/kernel/git/matthias.bgg/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-next
-    old: 46ff584797835f5cb91d8d050ba9d6e3ca3af96c
-    new: 8880819d38ecf51eaa1dded9d07f2db94fd22fea
+  - ref: refs/heads/libata-qd32
+    old: 34b000aa12922ed5513b7d7413d03b289ae7fde7
+    new: c6504ee57e2bd674924039e32448d1e51716396e
