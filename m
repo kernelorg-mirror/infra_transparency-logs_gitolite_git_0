@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Fri, 11 May 2018 09:41:00 -0000
-Message-Id: <160434637843.22617.11239296728549939210@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 11 May 2018 09:49:07 -0000
+Message-Id: <160434637852.22617.8568111293463981990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/pci/rockchip
-    old: 9df5575618452e8475541c327537ac1b5c68191c
-    new: 7304a9a99d7b15fd69b3f00f7e16206bba110b35
+  - ref: refs/heads/queue
+    old: 85232a80f15a1eaf334aa306f839e37bef9ba6cc
+    new: 714e193092ca57c6f48c8e63a82f342a2c73c459
