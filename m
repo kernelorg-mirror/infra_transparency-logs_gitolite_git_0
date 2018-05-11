@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 11 May 2018 19:50:02 -0000
-Message-Id: <160434638732.22617.269232187339478948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 11 May 2018 19:51:19 -0000
+Message-Id: <160434638739.22617.13005876203113569027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/libata-qd32
-    old: 31ee2dfdccac5ae086d0cee261f54701df62bbae
-    new: ec0a5acab9433e9d7af1611a27fe1eab786d0d37
+  - ref: refs/heads/for-linus
+    old: 51f9a893c1c2e8830ce2007b1d7df38d30ea65ef
+    new: 79f546a696bff2590169fb5684e23d65f4d9f591
