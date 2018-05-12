@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 12 May 2018 11:56:13 -0000
-Message-Id: <160434639327.22617.11115672780097481032@gitolite.kernel.org>
+Date: Sat, 12 May 2018 12:07:03 -0000
+Message-Id: <160434639339.22617.15833830298116038983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: rafael
 repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
   - ref: refs/heads/bleeding-edge
-    old: 5f6be4b3365566424e58f1c8055623deb55c4d89
-    new: 047afe03d6b798bdde82f80c31d9596c02d59fe5
+    old: 047afe03d6b798bdde82f80c31d9596c02d59fe5
+    new: 63c6719f5684251051ab061e2be639d472769207
