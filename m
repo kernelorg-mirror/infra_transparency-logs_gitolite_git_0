@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sun, 13 May 2018 16:50:02 -0000
-Message-Id: <160434640201.22617.16349702312683729937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sun, 13 May 2018 16:52:03 -0000
+Message-Id: <160434640209.22617.18322012709338319115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 3f12888dfae2a48741c4caa9214885b3aaf350f9
+    new: c8beccc19b92f5172994c0732db689c08f4f98e5
   - ref: refs/heads/master
-    old: 427fbe89261d8f11cd20b5a4ba94e977061f69d6
-    new: ccda3c4b77777f66aeb3c531352bb40d59501c59
+    old: 430d31f5496037e43f9d6ed66a5d10ee0acf146b
+    new: 6751876253bd7fbe252a3f45c499fa7d3af91d7b
