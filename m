@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Sun, 13 May 2018 05:19:30 -0000
-Message-Id: <160434639541.22617.13383835347327514752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 13 May 2018 07:14:31 -0000
+Message-Id: <160434639552.22617.7679688020029079686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/soundwire-streaming
-    old: 0000000000000000000000000000000000000000
-    new: 0e7acf1f6a57c3842d7d56ee4fac8b18c2fd720c
+  - ref: refs/heads/auto-latest
+    old: a9b6b3b055ea5f8a35809dd0521b65b0ca73176d
+    new: 7051909680c8263c65121b3a88119a216b004834
+  - ref: refs/heads/master
+    old: a1915ac7e2a14dcdd4856a461c14469bd9f0b244
+    new: 7051909680c8263c65121b3a88119a216b004834
