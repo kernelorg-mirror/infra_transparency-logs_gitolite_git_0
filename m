@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Sun, 13 May 2018 11:43:40 -0000
-Message-Id: <160434639836.22617.6329963643277324271@gitolite.kernel.org>
+Date: Sun, 13 May 2018 11:44:43 -0000
+Message-Id: <160434639845.22617.15775780615021943046@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: krzk
 repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/test/for-buildbot3
-    old: 0000000000000000000000000000000000000000
-    new: 66df44b2580a179453177ee0adf50fbf3ce2ad84
+  - ref: refs/heads/test/for-buildbot
+    old: 66df44b2580a179453177ee0adf50fbf3ce2ad84
+    new: 483d8c9fdb57c1825b4d02ee8c1740cd8bfa0bbb
