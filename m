@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 14 May 2018 15:13:49 -0000
-Message-Id: <160434641815.22617.8418539758959918546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 14 May 2018 15:15:06 -0000
+Message-Id: <160434641824.22617.13288533043866740607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/int-ll64
-    old: 8325dcf749738c8c9d59c20a152f3ea9a7fe83b7
-    new: 6c840e503cbc0c6c114c44944a2c8137283c2372
+  - ref: refs/heads/for-4.18
+    old: e2d1f8a06e8af1e1e4b339f2afb66233aeb16136
+    new: 88e10092f6a623b88808f782b6637162b5b658fb
+  - ref: refs/heads/for-next
+    old: c9d58c22a533366922ac8c9fe800f1d5e1d3c55c
+    new: 8e7d7a96ddc78726f33995ca8338eccec16a0a08
