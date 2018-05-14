@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 14 May 2018 15:37:41 -0000
-Message-Id: <160434641909.22617.634527881375857342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Mon, 14 May 2018 15:44:24 -0000
+Message-Id: <160434641922.22617.17418638963813454068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/tags/scmi-updates-4.18
+  - ref: refs/tags/sti-dt-for-v4.18-round1
     old: 0000000000000000000000000000000000000000
-    new: 21b1f78ffb92f2de5978ac4d148d8ab285140e4f
+    new: b88cbb9e33855e6d1fabaeb92dde2a3d5cb2c8da
