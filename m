@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
-Date: Mon, 14 May 2018 10:57:29 -0000
-Message-Id: <160434641050.22617.17945240766424400345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Mon, 14 May 2018 11:04:13 -0000
+Message-Id: <160434641060.22617.637432125191318482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: matthias.bgg
-repo: pub/scm/linux/kernel/git/matthias.bgg/linux
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/tags/v4.17-next-soc
-    old: 0000000000000000000000000000000000000000
-    new: a9112cbafa73f3d3f006d4f00ad644d6bc1ac586
-  - ref: refs/tags/v4.17-next-defconfig
-    old: 0000000000000000000000000000000000000000
-    new: fa1da3ed9191577574e1e9ac63cfd315fec57716
-  - ref: refs/tags/v4.17-next-dts32
-    old: 0000000000000000000000000000000000000000
-    new: 9f4effc791fd9f3cfc124b80df2ed0ccbf5b594d
-  - ref: refs/tags/v4.17-next-dts64
-    old: 0000000000000000000000000000000000000000
-    new: 22c4530972b15371f6a81055f72482c6a47fbdfb
+  - ref: refs/heads/acked
+    old: 237574bd83957580309acb8521a31fea4b27987a
+    new: c291ae21641ce038a98bcf3b929725f8e97b4123
+  - ref: refs/heads/v4.18/dt
+    old: ae62a32d6019a8225e2c32e631b8b0d039151131
+    new: 0bf7878d1c7811afd1ec5494b71e4be5abff7eca
