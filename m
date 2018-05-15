@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Tue, 15 May 2018 15:16:22 -0000
-Message-Id: <160434644265.22617.14799028637580927195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Tue, 15 May 2018 15:18:54 -0000
+Message-Id: <160434644272.22617.3383650310437128564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/pci/endpoint
-    old: 798c0441bec8c4629da9343ca1d057db99e2b895
-    new: efec70f206c0b415ed6863f7e7183cfd250922e6
+  - ref: refs/heads/fixes-base
+    old: f5957dade4f373b04fa1f5315a489f18cc2c4cb4
+    new: 7d3af7d96af7b9f51e1ef67b6f4725f545737da2
