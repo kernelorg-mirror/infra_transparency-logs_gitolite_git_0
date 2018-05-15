@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 15 May 2018 09:05:05 -0000
-Message-Id: <160434643823.22617.12074978911277231054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Tue, 15 May 2018 09:07:04 -0000
+Message-Id: <160434643834.22617.12064361785258124291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/queue
-    old: 714e193092ca57c6f48c8e63a82f342a2c73c459
-    new: 3a2936dedd207b99c64bf1507a62a9ae44114220
+  - ref: refs/heads/fixes
+    old: 9411ac07cd764be34bbd7ff09125a6b7b9175d4c
+    new: bb7298a7e87cf3430eb62be8746e5d7a07ca9d7c
+  - ref: refs/tags/davinci-fixes-for-v4.17-part-2
+    old: 0000000000000000000000000000000000000000
+    new: 135226ab808ba142cc660168245c3df366ed229c
