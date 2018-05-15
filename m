@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 15 May 2018 16:38:03 -0000
-Message-Id: <160434644344.22617.11440087966091403117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 15 May 2018 16:47:26 -0000
+Message-Id: <160434644354.22617.12436004283288988350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/arm64/syscall-regs
-    old: 919b8016867cc6cd29c2a7ee4faea2a42b187f00
-    new: d817b5aeaae6ab6a6537d8e34d68c6a984543c71
+  - ref: refs/heads/test/for-buildbot
+    old: 483d8c9fdb57c1825b4d02ee8c1740cd8bfa0bbb
+    new: 68605101460ea4c62a966b1ad3e8db90d8fbaa31
