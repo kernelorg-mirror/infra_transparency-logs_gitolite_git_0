@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 15 May 2018 04:39:41 -0000
-Message-Id: <160434643317.22617.249878540168350113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 15 May 2018 05:07:12 -0000
+Message-Id: <160434643329.22617.7688460947406614502@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
   - ref: refs/heads/master
-    old: 96faf246d07cb35e7cc2c926b4e32fefab0dd8a6
-    new: 961423f9fcbcfebee5b7a5d6cc0f1069835f25c0
+    old: 50028aa5538492984790f18c5ad2b93b2ce9c773
+    new: 3510e3a1ce8aeece40072a071af637e48388972e
+  - ref: refs/tags/ath-201805150432
+    old: 0000000000000000000000000000000000000000
+    new: 3510e3a1ce8aeece40072a071af637e48388972e
