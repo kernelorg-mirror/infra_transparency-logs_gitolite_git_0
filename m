@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Tue, 15 May 2018 18:02:33 -0000
-Message-Id: <160434644472.22617.4272434616621680365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 15 May 2018 18:05:57 -0000
+Message-Id: <160434644479.22617.379544992055125131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/syncfs-errseq
-    old: be243da86d4e04d17c98c8d5c09e0553e5cf05a7
-    new: 15b1919fe40da31a22ce8ff1df98c2735445cc4d
+  - ref: refs/heads/master
+    old: 52be69b0a05175995b24c36c7242ae2e1c41e868
+    new: c9425ecdddbaa5d2f2b10e809fede360e84f6c7b
