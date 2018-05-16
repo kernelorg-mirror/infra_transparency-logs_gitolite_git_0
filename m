@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Wed, 16 May 2018 14:14:13 -0000
-Message-Id: <160434646046.22617.13860036627232583301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Wed, 16 May 2018 14:22:11 -0000
+Message-Id: <160434646058.22617.912871652527653345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/tags/wt-2018-05-16
-    old: 0000000000000000000000000000000000000000
-    new: 9ef1436a494437833368cc1be8910123286a6f41
+  - ref: refs/heads/master
+    old: 36d149eb205da7f2ad79c53ca5c402c40652a30b
+    new: 13790bffba9b476d2a1066a41389f73ab53b8ba5
