@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Wed, 16 May 2018 10:07:03 -0000
-Message-Id: <160434645656.22617.14141398600791542030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 16 May 2018 10:12:39 -0000
+Message-Id: <160434645666.22617.11305179937929922880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/pci/dwc
-    old: 011cb23c40e99e080c506accbbc740610da4e7fb
-    new: 074df25160ff03e0e13eff058eca10f98f6197ab
+  - ref: refs/tags/renesas-arm64-dt-for-v4.18
+    old: 0000000000000000000000000000000000000000
+    new: b2da691cb9dd3f9d79687c7d76ff766a55d8c33e
