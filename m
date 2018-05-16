@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Wed, 16 May 2018 20:40:31 -0000
-Message-Id: <160434646578.22617.15378777636226841786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 16 May 2018 20:43:52 -0000
+Message-Id: <160434646584.22617.11429266498884051037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/la57/wip
-    old: 3642162434fd5ccef24ab7e0c920ef1fcc50cdb6
-    new: a8469eb9d98aa504fe7c6c5304f0238c0ebb55f1
+  - ref: refs/heads/afs-fixes
+    old: 4776cab43fd3111618112737a257dc3ef368eddd
+    new: 1fba5868eed82766fb374c7d367166706f9269d5
