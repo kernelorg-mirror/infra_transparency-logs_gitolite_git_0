@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 16 May 2018 11:56:45 -0000
-Message-Id: <160434645784.22617.15801834770601865483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 16 May 2018 12:10:05 -0000
+Message-Id: <160434645791.22617.8775709613615737871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/tags/renesas-arm64-dt-for-v4.18
-    old: 0000000000000000000000000000000000000000
-    new: ff5390501bba9a2cd9e882ad50bdbf47e149c705
+  - ref: refs/heads/master
+    old: 3d15a5e852fc0d0dca5ae11cc65476fbc526af32
+    new: aafa27c1ff835165216cfaba18581b8cda0db7cd
