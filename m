@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 16 May 2018 10:40:24 -0000
-Message-Id: <160434645731.22617.16277215783054009508@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 16 May 2018 11:00:34 -0000
+Message-Id: <160434645737.22617.4004901889676224781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/pci/oza-v16
+  - ref: refs/heads/topic/xen
     old: 0000000000000000000000000000000000000000
-    new: 107dd6477af42efe141c8620a1e73dce279218c9
+    new: 190a5f2e084a14fe7ec50c7d0ba1693645291f13
