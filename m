@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Thu, 17 May 2018 17:10:44 -0000
-Message-Id: <160434648350.22617.5332330007579031605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 17 May 2018 17:15:59 -0000
+Message-Id: <160434648361.22617.14019322569660709436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/perf/breakpoint-v2
-    old: 7dd03fdfab9a630d8dc64b2caadde7925c0ffc7c
-    new: 8f745e47e06d0b0c7615bde9745334e09556e12b
+  - ref: refs/tags/for-linus
+    old: 3bdc2b2eec7ad6d7f2c05dda60edb81232ea3f76
+    new: 0564580fc50ced7175638f4e3fab81a1e2b82306
