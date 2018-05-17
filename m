@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 17 May 2018 16:43:40 -0000
-Message-Id: <160434648144.22617.10155829041453693343@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 17 May 2018 16:50:02 -0000
+Message-Id: <160434648154.22617.2332111374073401457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-linus
-    old: c3317999e7ff5c7d3fc351d595e3ead5ef2e4fcf
-    new: f678d16b20e323958f623215c2769ff59db8480b
-  - ref: refs/heads/for-next
-    old: f69b425742b1b4d9ee43eea3e6bbe83507384043
-    new: 53329b2645ab9cf60fd413eddf020365d69085a4
+  - ref: refs/heads/nvme-4.18
+    old: 5adccecb09a9e7f6349fe4d23c4bdc6d1a90547e
+    new: fcf3512a986f308b905637ef796872a4928948d6
