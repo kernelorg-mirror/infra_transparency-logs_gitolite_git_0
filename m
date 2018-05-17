@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 17 May 2018 19:41:30 -0000
-Message-Id: <160434648611.22617.5454544179128610456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 17 May 2018 19:48:42 -0000
+Message-Id: <160434648623.22617.8155938265191490075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/syncfs-errseq
-    old: df708e066d73c46960bc0b9df3f0cb7607eecfda
-    new: b7d81685e18a32f0d2cad67186fc0b3ef153b23e
+  - ref: refs/heads/master
+    old: 9611d6d6e24cd40ff887bdbb4dfe36a2ee88d488
+    new: 10e361e1006eec2b4b369481ee1509c58004bda8
