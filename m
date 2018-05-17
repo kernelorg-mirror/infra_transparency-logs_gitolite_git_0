@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 17 May 2018 17:25:47 -0000
-Message-Id: <160434648416.22617.12704623287667043232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Thu, 17 May 2018 17:27:40 -0000
+Message-Id: <160434648422.22617.17032471980921135533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-next
-    old: f7664b31975bd893190708e76b2c424328f0c49b
-    new: 19e129618d47987618c71c4f129ba8dfa2669569
+  - ref: refs/heads/for-next/core
+    old: 24534b3511828c66215fdf1533d77a7bf2e1fdb2
+    new: 159fd7b8d3d12b27593d4fe3f6ae1d8e14ea9d0b
