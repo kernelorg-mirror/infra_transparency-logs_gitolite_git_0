@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 17 May 2018 17:23:35 -0000
-Message-Id: <160434648402.22617.13247612138398940093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Thu, 17 May 2018 17:25:40 -0000
+Message-Id: <160434648409.22617.15591200798035504983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/tags/vsp1/tlb-optimise/v10
-    old: 0000000000000000000000000000000000000000
-    new: b8a8e5dce49088a3555dd877d411fe8a8d1f7b0a
+  - ref: refs/heads/xfs-4.18-merge
+    old: f7664b31975bd893190708e76b2c424328f0c49b
+    new: 19e129618d47987618c71c4f129ba8dfa2669569
