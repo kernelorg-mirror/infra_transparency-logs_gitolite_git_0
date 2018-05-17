@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 17 May 2018 13:21:36 -0000
-Message-Id: <160434647699.22617.2866918524846053836@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/xfstests-dev
+Date: Thu, 17 May 2018 13:23:30 -0000
+Message-Id: <160434647706.22617.14227862437206650498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+repo: pub/scm/linux/kernel/git/jlayton/xfstests-dev
 changes:
-  - ref: refs/heads/syncfs-errseq
-    old: 85742a8d057a5ced1d9c4532663afc0a8f849a90
-    new: bcd72198562dacb850126968f14daa8d9c241cdc
+  - ref: refs/heads/syncfs
+    old: b3f6f558977d401b111a252229bd6b83cff43229
+    new: 39b4d796888bc4f26eefced9fb936246b467865c
