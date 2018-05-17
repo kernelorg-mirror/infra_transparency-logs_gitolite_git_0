@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Thu, 17 May 2018 16:19:08 -0000
-Message-Id: <160434648039.22617.16843153525663334265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Thu, 17 May 2018 16:30:33 -0000
+Message-Id: <160434648050.22617.4524552558648279685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/no-dma-compile-testing-v4-media
-    old: 0000000000000000000000000000000000000000
-    new: 9fd4215b490cae0bb6dd058a18a19e60dbcd3020
+  - ref: refs/heads/master
+    old: 2bc60137d357065b77545fe83c0d5d5dae0e4683
+    new: 3767fbf6aa0859e2eafcdb40f9771c404dc45f12
