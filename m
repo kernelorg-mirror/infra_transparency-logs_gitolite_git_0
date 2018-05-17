@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 17 May 2018 00:38:50 -0000
-Message-Id: <160434646776.22617.4588296455092585865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Thu, 17 May 2018 00:52:20 -0000
+Message-Id: <160434646786.22617.10530851861160568807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/syncfs-errseq
-    old: 447f0c55521028214744aff444c6d452311e4bf7
-    new: 85742a8d057a5ced1d9c4532663afc0a8f849a90
+  - ref: refs/heads/mlx5-next
+    old: a8408f4e6db775e245f20edf12b13fd58cc03a1c
+    new: 909d434406f9e7887ffb1ddaff1a7d0da50075b1
