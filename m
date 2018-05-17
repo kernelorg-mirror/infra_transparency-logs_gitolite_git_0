@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 17 May 2018 15:35:05 -0000
-Message-Id: <160434647960.22617.4075344098594009238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dash/dash
+Date: Thu, 17 May 2018 15:42:28 -0000
+Message-Id: <160434647967.22617.14871047277589559532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: herbert
+repo: pub/scm/utils/dash/dash
 changes:
   - ref: refs/heads/master
-    old: b9f672af148bf7a08a6031743156faffd58dbc7e
-    new: eeacb7166df6ed1cffa923ea04c70043285783b8
+    old: 469c5fd4f57622b1a6571172898ab29430319d4a
+    new: 294670f248df7cc6c7df0917173b39a02447c6cc
+  - ref: refs/tags/v0.5.10.2
+    old: 0000000000000000000000000000000000000000
+    new: 0e6a3d20816365821fa9ff8f8c6d7bdf915ee3c8
