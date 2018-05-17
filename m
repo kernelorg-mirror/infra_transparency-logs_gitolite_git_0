@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 17 May 2018 00:33:45 -0000
-Message-Id: <160434646765.22617.12738253703226121269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 17 May 2018 00:38:50 -0000
+Message-Id: <160434646776.22617.4588296455092585865@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/atomics/generated
-    old: f18567fcdf921f1545a4f86185b4ffd570163c7d
-    new: 3a49e09879c7d93e5a990e774e8f207e76020868
+  - ref: refs/heads/syncfs-errseq
+    old: 447f0c55521028214744aff444c6d452311e4bf7
+    new: 85742a8d057a5ced1d9c4532663afc0a8f849a90
