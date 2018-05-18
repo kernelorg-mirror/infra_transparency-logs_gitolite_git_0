@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 18 May 2018 12:37:24 -0000
-Message-Id: <160434649847.22617.14450855170690653049@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Fri, 18 May 2018 13:05:05 -0000
+Message-Id: <160434649858.22617.681861790780475687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: d0b64d109d5e656b6220ebd61cd6af54a1c1934e
-    new: ed4c74a23f7dd57e77e8047fbce5a0ef49fe7c43
+  - ref: refs/heads/vsp1/suspend-resume
+    old: 0000000000000000000000000000000000000000
+    new: 5d19d6a445125b43c84dcf8041574a9715e9b8d6
