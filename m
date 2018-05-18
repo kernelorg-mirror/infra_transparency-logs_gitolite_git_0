@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 18 May 2018 14:22:40 -0000
-Message-Id: <160434650009.22617.17289082742159947671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Fri, 18 May 2018 14:29:50 -0000
+Message-Id: <160434650017.22617.14599519354293500486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 8a922814ccfed70d35a725f47c0bf12b50fd223c
+  - ref: refs/tags/mkp-scsi-fixes
+    old: e9121dac2bfdde69bfc813b484c67ad74e62fb5d
+    new: 08e65b163f3fd5e14b4df66d5da272fbccafe620
