@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Fri, 18 May 2018 19:50:46 -0000
-Message-Id: <160434650813.22617.8370091130975143578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Fri, 18 May 2018 19:58:25 -0000
+Message-Id: <160434650823.22617.16944349720415195396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/next
-    old: 38f80590486e38a4f2aac7b1fcf9cf60cb618a1a
-    new: 5c5b8d8bebee2b4e784e67b2751934fa564b1a79
+  - ref: refs/heads/vsp1/pipe_cleanup_fix
+    old: fc6867768f0a3b474870119ab4a96689ed893935
+    new: 1969e3639e2a1bcfd104a1054b30f9d914fe5dfb
