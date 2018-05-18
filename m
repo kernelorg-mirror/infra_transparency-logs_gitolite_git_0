@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Fri, 18 May 2018 18:58:13 -0000
-Message-Id: <160434650705.22617.3685800270234468216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Fri, 18 May 2018 18:58:32 -0000
+Message-Id: <160434650713.22617.5498785004924354837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/fix-memaccess_fixup
+  - ref: refs/heads/vsp1/pipe_cleanup_fix
     old: 0000000000000000000000000000000000000000
-    new: 6977983ead49d2c08f40385352d507655bc49ad2
+    new: 811e0a3bfa956ba2e5e2bfbaefe48faa9d3ed5ec
