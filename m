@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 18 May 2018 15:40:03 -0000
-Message-Id: <160434650269.22617.9881625593697419579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Fri, 18 May 2018 15:44:02 -0000
+Message-Id: <160434650280.22617.7238182065145145172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/master
-    old: 10151339e8c9d33cb6a9e6aba22a59efa02383d1
-    new: 64a2658b58ab519dc17aa3ec5754eedcbdb68bde
+  - ref: refs/heads/pci/endpoint
+    old: ecc57efe9d0d958c8a3a43a4430bf19319e74728
+    new: ef1433f717a2c63747a519d86965d73ff9bd08b3
