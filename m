@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
-Date: Fri, 18 May 2018 15:48:29 -0000
-Message-Id: <160434650291.22617.10437305022155200510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 18 May 2018 15:52:09 -0000
+Message-Id: <160434650302.22617.1702691101093616775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/wq
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-4.18
-    old: b1b9e9eeb85bc1e5ead5ad0c39c4bce5c71272a0
-    new: 6b59808bfe482642287ddf3fe9d4cccb10756652
-  - ref: refs/heads/for-next
-    old: b1b9e9eeb85bc1e5ead5ad0c39c4bce5c71272a0
-    new: 6b59808bfe482642287ddf3fe9d4cccb10756652
+  - ref: refs/tags/for-linus-20180518
+    old: 0000000000000000000000000000000000000000
+    new: fa617b077f7d834cc00bd154e5ed375297f985e6
