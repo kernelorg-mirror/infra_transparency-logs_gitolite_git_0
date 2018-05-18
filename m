@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Fri, 18 May 2018 19:00:52 -0000
-Message-Id: <160434650720.22617.14601489238556901172@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rt-tests
+Date: Fri, 18 May 2018 19:14:41 -0000
+Message-Id: <160434650727.22617.9828543400353166823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: clrkwllms
+repo: pub/scm/linux/kernel/git/clrkwllms/rt-tests
 changes:
-  - ref: refs/heads/vsp1/pipe_cleanup_fix
-    old: 811e0a3bfa956ba2e5e2bfbaefe48faa9d3ed5ec
-    new: 19d496a962a868796fafe4221cfba378d647472f
+  - ref: refs/heads/for_jkacur
+    old: 0000000000000000000000000000000000000000
+    new: 88bf5b37cdafef48de76415898c3d073abe5c746
