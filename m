@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
-Date: Fri, 18 May 2018 14:19:06 -0000
-Message-Id: <160434649989.22617.8790924847995145662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 18 May 2018 14:22:33 -0000
+Message-Id: <160434649999.22617.4356403646849883154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/maint-scripts
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master
-    old: 8551f506a58d5c345e493f32b779ba6254eedcbf
-    new: f769ebaa60a6d74a03b5bd294e69362d31300598
+  - ref: refs/heads/for-next
+    old: 07943d6329dc32c8dcd12cf2c5efd26ca7df0ae6
+    new: 0000000000000000000000000000000000000000
