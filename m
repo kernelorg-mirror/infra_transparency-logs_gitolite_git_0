@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-4.1
-Date: Sat, 19 May 2018 19:31:36 -0000
-Message-Id: <160434651738.22617.13752686906242121664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 19 May 2018 19:37:51 -0000
+Message-Id: <160434651747.22617.3163064559571568293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-4.1
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux-4.1.y-queue
-    old: 502638a5624c993758c9ce4122e13e07c61da21f
-    new: 32e89cdc17f9c726a897708413d0068bf18d7f04
+  - ref: refs/heads/x86/hyperv
+    old: 61eeb1f6d1f2648a218855d7c8d44f16df242ef3
+    new: 2d2ccf24939cf369f7473c7e4ea309891be91848
