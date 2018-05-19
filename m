@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-4.1
-Date: Sat, 19 May 2018 15:02:16 -0000
-Message-Id: <160434651668.22617.13501433929230251781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Sat, 19 May 2018 15:15:35 -0000
+Message-Id: <160434651677.22617.14321034866065699972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-4.1
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/linux-4.1.y-queue
-    old: 2d61e08a1024d0cf15c26889285004e46c9f0b14
-    new: 502638a5624c993758c9ce4122e13e07c61da21f
+  - ref: refs/heads/for-greg/3.18
+    old: 1da3f53dceaf1a352ec8490360f10a0b7db1dc73
+    new: e3fe27a552790638c621bf7ef0de5b2a49fbd609
