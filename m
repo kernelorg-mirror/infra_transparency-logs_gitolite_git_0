@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sat, 19 May 2018 14:22:19 -0000
-Message-Id: <160434651639.22617.2215728218477557956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 19 May 2018 14:35:56 -0000
+Message-Id: <160434651646.22617.10166200355062911428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: bb8de58ca1d00ffac29c63ad783a3b18be94b34b
-    new: 60300eb6e150d1095fb01fe186f9e1bf65337905
+  - ref: refs/heads/coccinelle/xfer_no_check
+    old: 0000000000000000000000000000000000000000
+    new: b2310e05287595963fd39a60f129a3c2313e852c
