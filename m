@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Sun, 20 May 2018 13:44:23 -0000
-Message-Id: <160434652209.22617.10342314273328510894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Sun, 20 May 2018 13:52:43 -0000
+Message-Id: <160434652220.22617.12468800520994130539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/queue
-    old: dc6ed61d2f824a595033744fc1f3bf4cb98768b5
-    new: f2d1aab22d57235b58db391d318727d3e5ef1e89
+  - ref: refs/tags/imx-drivers-4.18
+    old: 0000000000000000000000000000000000000000
+    new: f02cdb05a4c67de15f70b90addadb7cc599113ae
