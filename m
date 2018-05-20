@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sun, 20 May 2018 01:16:10 -0000
-Message-Id: <160434651780.22617.15156467354667218889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Sun, 20 May 2018 02:28:10 -0000
+Message-Id: <160434651790.22617.6956411864829693799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: 30c5ee20f43fcf9cf005582efd7e371c4748c203
-    new: 28de48807dab72dae8f0b8625edc0a7cc81d8468
+  - ref: refs/tags/uniphier-dt-v4.18
+    old: 0000000000000000000000000000000000000000
+    new: a3a6e0bafd0baabcdde79805048bce1f75fa6de8
+  - ref: refs/tags/uniphier-dt64-v4.18
+    old: 0000000000000000000000000000000000000000
+    new: 68c0a301881543857f6beadc6d3cf5b911d4f9b7
