@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 21 May 2018 15:50:47 -0000
-Message-Id: <160434653266.22617.6227617007311364727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Mon, 21 May 2018 15:51:35 -0000
+Message-Id: <160434653274.22617.17043073966608918410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/for-4.18
-    old: 6282f122913e632c2415c236a2b5faa8ef368b10
-    new: d073bfa56bb74128802f5ffd444721774e03ac6d
+  - ref: refs/heads/for-next
+    old: 4152dae535284e6de7a046387124380ec0baf93b
+    new: 8552f8e5298dfd1031085e66e12a97c0de81a6fb
+  - ref: refs/heads/libxfs-4.17-sync
+    old: 1421de38cf9262d141267e468807cad5382ee47e
+    new: dee7606b90ac7b928808a258b5a89f53cc4d3f04
