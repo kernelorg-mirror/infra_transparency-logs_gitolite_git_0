@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Tue, 22 May 2018 07:36:32 -0000
-Message-Id: <160434654320.22617.3177312656735882975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Tue, 22 May 2018 07:46:43 -0000
+Message-Id: <160434654330.22617.1597853402874283387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: ea45e49291d9a7f147514eea50b368cfb65655b4
-    new: 13bf167470f5c17307a14f6885ab5680562cc006
+  - ref: refs/heads/libnvdimm-pending
+    old: 982e84ff2fae807ed73f04789878a8cdabcdf4d1
+    new: e5829e59ac05c8e3f6563a8cd95edda510a726c9
