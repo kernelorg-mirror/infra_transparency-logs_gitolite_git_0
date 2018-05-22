@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 22 May 2018 09:26:07 -0000
-Message-Id: <160434654453.22617.9191914838735392019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 22 May 2018 09:33:06 -0000
+Message-Id: <160434654463.22617.13500692909740286424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/atomics/generated
-    old: 8983e01685894b2cd0e9df4fe074706b55da8c56
-    new: 83bcc0c3941149133663df4209086a979f00ec40
+  - ref: refs/heads/master
+    old: ba8f566a5be07dae46c2e562f4243c687ba6dac9
+    new: f3a7ca64587f58686d4e2e894e9abbfbc9dffb25
