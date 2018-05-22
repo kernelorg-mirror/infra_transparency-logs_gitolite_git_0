@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Tue, 22 May 2018 07:46:43 -0000
-Message-Id: <160434654330.22617.1597853402874283387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Tue, 22 May 2018 08:11:17 -0000
+Message-Id: <160434654341.22617.1434815131070645703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: 982e84ff2fae807ed73f04789878a8cdabcdf4d1
-    new: e5829e59ac05c8e3f6563a8cd95edda510a726c9
+  - ref: refs/heads/usb-next
+    old: 1f09807ed52bc530a1139c6ae6092b9176ded45f
+    new: 7041d9c3f01b365daa50340a5d2dce84a09ea813
