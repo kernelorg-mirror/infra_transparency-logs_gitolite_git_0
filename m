@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Tue, 22 May 2018 17:40:55 -0000
-Message-Id: <160434655137.22617.4281183031059341393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 22 May 2018 17:43:08 -0000
+Message-Id: <160434655147.22617.13017449584219878417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/no-write-inode
-    old: 46ecd0d4d5ceff32f55db03233f98cb5809ad01c
-    new: 2a92d379a90524242fba279874cf0dd7e8fb8175
+  - ref: refs/heads/40GbE
+    old: 7ddae24f97f9fc8f151aae75f0371ced06a8cd99
+    new: 3f76bdb437c6a9a4621ee64f1c877b7532efa7d3
