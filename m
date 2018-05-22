@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 22 May 2018 12:36:05 -0000
-Message-Id: <160434654600.22617.11514596482258222792@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Tue, 22 May 2018 12:38:21 -0000
+Message-Id: <160434654607.22617.8347045282820030322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/for-next
-    old: 1bc9eca1aa9025d824976ece810e792d6a4202a5
-    new: 0bdd81293667e6a6ecfce96ab26b5c70fb5086ab
-  - ref: refs/heads/for-4.18/wacom
-    old: 0000000000000000000000000000000000000000
-    new: 8947b0cfdcc111722b2293f26debdab8697f4c68
+  - ref: refs/heads/master
+    old: ebd27d3317c6521a9511f779ea96dc943c4e8003
+    new: 813477aa49aac5deba04eb4956360dde58a0e807
