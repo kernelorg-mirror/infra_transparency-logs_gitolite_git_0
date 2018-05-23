@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 23 May 2018 16:41:49 -0000
-Message-Id: <160434656602.22617.10471019654527386968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 23 May 2018 17:17:34 -0000
+Message-Id: <160434656611.22617.14294972822498954199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 388f446a9dbd593ef4dd7337d5f4a237752846f5
-    new: b80cc7fc1560b4da89a870b268f9c069bbaead33
-  - ref: refs/heads/rcu/next
-    old: 3342001c38009ba003ef049f0dab4d8cc75a6b7a
-    new: cdba99bf7beed223e0fd68b6b82335e64029a852
+  - ref: refs/heads/fixes/scmi
+    old: 31c6085562a03124d3f6a5c43dd9888ac44495a5
+    new: 25f58a9e7ea0d08d1dd5177a1d571377248d1293
