@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 23 May 2018 09:55:53 -0000
-Message-Id: <160434656063.22617.526869461058915603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 23 May 2018 09:56:49 -0000
+Message-Id: <160434656070.22617.1526706799912102669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
   - ref: refs/heads/master
-    old: 49ecf6253d752214bb0da45e2a402a0186e11557
-    new: 3fb48d881dbe2ef5290d30c5e0a601e98c0be2b9
+    old: 232aa23ec354029a58280e79d815ee4746c0bbb2
+    new: bad2929733635f80f99930b252757c70372356fe
