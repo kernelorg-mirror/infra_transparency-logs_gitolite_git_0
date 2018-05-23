@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 23 May 2018 12:07:39 -0000
-Message-Id: <160434656142.22617.3024254913570043632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 23 May 2018 12:11:37 -0000
+Message-Id: <160434656150.22617.15210273452634244557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/afs-namespace
-    old: 09f13888b4c5037a7d68321a14c82a318be2b001
-    new: 5b86d4ff5dce3271dff54119e06174dc22422903
-  - ref: refs/tags/afs-namespace-20180523
+  - ref: refs/tags/mac80211-next-for-davem-2018-05-23
     old: 0000000000000000000000000000000000000000
-    new: 4e0538a40d597866fdcb552d0c0838316a3474cb
+    new: ee022c246bc7deaabf58f0b48c6299bf5a42e802
