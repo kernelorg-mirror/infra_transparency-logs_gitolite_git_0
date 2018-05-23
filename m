@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Wed, 23 May 2018 08:23:44 -0000
-Message-Id: <160434655886.22617.6120601753076717345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Wed, 23 May 2018 08:29:40 -0000
+Message-Id: <160434655896.22617.974167379807136117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/mips-next-test
-    old: f411e83907874d5bc0b67b2228cb162b0c97ce2b
-    new: 3acc88ed05aeea257f156cd9ccdbaee1f1f6796f
+  - ref: refs/heads/master
+    old: 6349398f35519d3bdc65db3efb97d3635daf8438
+    new: 9d2e3d7ad9b21209ffcadd39922cea987ed67bd8
