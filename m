@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 23 May 2018 09:40:24 -0000
-Message-Id: <160434656042.22617.5867026971097410198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 23 May 2018 09:50:01 -0000
+Message-Id: <160434656049.22617.16007951628636621135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/next
-    old: d07f1d87d03ed5cde3aec16ed2f941730dc5d929
-    new: ce8478499d39bfd3d5aa1a14e24444e198724d5d
-  - ref: refs/heads/topic/imx
-    old: 0000000000000000000000000000000000000000
-    new: ce9c28ca6c6f572c0bb6e7936e8f42cd1595b820
+  - ref: refs/heads/devel
+    old: c0136ef651e86a1a7aabe0e1735156526e5d3016
+    new: c6114f21e2a2950ced2a4601189f0b4c961d5833
