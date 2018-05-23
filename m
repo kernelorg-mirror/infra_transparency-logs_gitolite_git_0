@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Wed, 23 May 2018 04:25:39 -0000
-Message-Id: <160434655648.22617.14481856328821521697@gitolite.kernel.org>
+Date: Wed, 23 May 2018 04:26:46 -0000
+Message-Id: <160434655656.22617.15604525675104084833@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: agross
 repo: pub/scm/linux/kernel/git/agross/linux
 changes:
-  - ref: refs/heads/ci-next
-    old: 33f38d6f2e8a021967b2aa13b646588db8fb3986
-    new: 328147b448500432335e2e73cfb58b50921b3515
+  - ref: refs/tags/qcom-drivers-for-4.18
+    old: 0000000000000000000000000000000000000000
+    new: 844d288278e309f0b38e2fc266f69079a2d75466
