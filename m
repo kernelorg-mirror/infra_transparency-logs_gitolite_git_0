@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
-Date: Thu, 24 May 2018 13:44:07 -0000
-Message-Id: <160434658166.22617.17151190176351404529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 24 May 2018 13:48:03 -0000
+Message-Id: <160434658174.22617.10697189362861251853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: boqun
-repo: pub/scm/linux/kernel/git/boqun/linux
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/arr-rfc-wip
-    old: 227fbc67238fa5d1251897c6559319b1ffd027c5
-    new: a4b9135a4105ab88802cd3ef9b2531dea0c00817
+  - ref: refs/heads/master
+    old: 806276fe54faf7438a6e22959019621c5cd8b3cd
+    new: 6e473eba73c2a5cf4f5acde4af12c626bdffe996
