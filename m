@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 24 May 2018 16:02:39 -0000
-Message-Id: <160434658427.22617.13921112713883795500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 24 May 2018 16:15:44 -0000
+Message-Id: <160434658434.22617.2858203462555547464@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: e20ac8b11b0f06ebae63c56062123b62b0c64c2b
-    new: c4d2188206bafa177ea58e9a25b952baa0bf7712
+  - ref: refs/heads/usb-testing
+    old: ddf12f04dc5b284133662f81a9c4c46a72d3c6ba
+    new: 74789aed881417b56e2db9ab736ea83191d0100c
