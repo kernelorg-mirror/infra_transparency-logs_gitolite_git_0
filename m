@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Thu, 24 May 2018 15:02:30 -0000
-Message-Id: <160434658387.22617.4469822723384217934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 24 May 2018 15:10:27 -0000
+Message-Id: <160434658394.22617.8280462207713131557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: 13405468f49d4b6e014fdf376f46393f9590769d
-    new: 5c352421c83eb3b152b1da86a93061eb1bf94475
+  - ref: refs/heads/gpio-driver-h
+    old: 3f3eb02404a7eba890f4f18e2ad1a296dfcb586d
+    new: 84bf021ecee4e50b63ab5e5563a5202e69cb5623
