@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Thu, 24 May 2018 16:33:43 -0000
-Message-Id: <160434658484.22617.11417568134319330940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Thu, 24 May 2018 16:38:05 -0000
+Message-Id: <160434658491.22617.10911225017396322617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/pending-fixes
-    old: e4723e60cb656cc889e1b1dca781834af1097c6d
-    new: 527f47c4328e22bdcc7b500e917e629549a5ea67
+  - ref: refs/heads/srcu
+    old: 0000000000000000000000000000000000000000
+    new: 4a98c7e9d266004a7055121dfea9460ca1691d0b
