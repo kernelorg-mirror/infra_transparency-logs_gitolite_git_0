@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 24 May 2018 21:16:17 -0000
-Message-Id: <160434659061.22617.16497230178592461720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Thu, 24 May 2018 21:18:16 -0000
+Message-Id: <160434659072.22617.3823799963414842950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/queue-next
-    old: a8dc7b813a67c5d88818c281cd722ec9be6aead0
-    new: 29a7dd6ebc3f34cfb5a78abef28ff3155f9ad32c
+  - ref: refs/heads/for-next
+    old: 06fe86c9beafeab953952e3c146050a992052a13
+    new: 989329c984890ed81253744cd7e272e7993dbe58
