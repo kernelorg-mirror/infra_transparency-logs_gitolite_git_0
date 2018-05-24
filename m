@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 24 May 2018 16:27:45 -0000
-Message-Id: <160434658476.22617.10132187402133251921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 24 May 2018 16:33:43 -0000
+Message-Id: <160434658484.22617.11417568134319330940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: broonie
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-next
-    old: 68e38ac1d45140141b3c68bda7321c37e0d99aad
-    new: 28af97e25aed55421ab66b3d7836280f71b3182b
+  - ref: refs/heads/pending-fixes
+    old: e4723e60cb656cc889e1b1dca781834af1097c6d
+    new: 527f47c4328e22bdcc7b500e917e629549a5ea67
