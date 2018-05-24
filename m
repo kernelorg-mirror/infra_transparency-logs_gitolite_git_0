@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 24 May 2018 07:31:33 -0000
-Message-Id: <160434657675.22617.824470712206782744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jszhang/linux-berlin
+Date: Thu, 24 May 2018 07:34:34 -0000
+Message-Id: <160434657682.22617.8639626763963895142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: jszhang
+repo: pub/scm/linux/kernel/git/jszhang/linux-berlin
 changes:
-  - ref: refs/heads/master
-    old: 69d801acc76ac29df53dafa9e6fa87bb8da99ec7
-    new: 3540b56b7b0638a0e1fb68fa21ecb4096030fac2
+  - ref: refs/tags/berlin-core-for-v4.18
+    old: 0000000000000000000000000000000000000000
+    new: a8b19bdb52146106b316875d1abd13bcbf46b414
