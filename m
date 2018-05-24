@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Thu, 24 May 2018 07:57:07 -0000
-Message-Id: <160434657740.22617.11374094181975188787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
+Date: Thu, 24 May 2018 08:08:31 -0000
+Message-Id: <160434657749.22617.15496023971121586339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: ash
+repo: pub/scm/linux/kernel/git/ash/stm
 changes:
-  - ref: refs/heads/exynos-drm-next
-    old: cb5fba715babc599e82f40d53b6b956efcc8fc25
-    new: e9497dc2f3e0ead4004231b8d282cb4ecdd36463
+  - ref: refs/tags/stm-intel_th-fixes-for-greg-20180524
+    old: 0000000000000000000000000000000000000000
+    new: daaa567ccbc40398c042dadb20aa30c6c3cadeaa
