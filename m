@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Thu, 24 May 2018 21:18:16 -0000
-Message-Id: <160434659072.22617.3823799963414842950@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Thu, 24 May 2018 21:24:50 -0000
+Message-Id: <160434659082.22617.17731281217019268493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 06fe86c9beafeab953952e3c146050a992052a13
-    new: 989329c984890ed81253744cd7e272e7993dbe58
+  - ref: refs/tags/mlx5e-updates-2018-05-19
+    old: f7209f5ab42d9da29fd4dda8b3718b659c0cb5e8
+    new: d29c9a9f82c052c41c1301d5353fe76fd2748695
