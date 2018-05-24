@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 24 May 2018 21:24:50 -0000
-Message-Id: <160434659082.22617.17731281217019268493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 24 May 2018 21:44:40 -0000
+Message-Id: <160434659093.22617.8931480119981255372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/tags/mlx5e-updates-2018-05-19
-    old: f7209f5ab42d9da29fd4dda8b3718b659c0cb5e8
-    new: d29c9a9f82c052c41c1301d5353fe76fd2748695
+  - ref: refs/heads/pci/hotplug
+    old: 9645e9b38c53617a662a30fe425152c04b9ac554
+    new: 6ee97f780046791b3b5920b625225dfc0bfc16e1
