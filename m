@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Thu, 24 May 2018 12:28:50 -0000
-Message-Id: <160434658066.22617.7110958783876009324@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 24 May 2018 12:32:40 -0000
+Message-Id: <160434658074.22617.11320971975669810537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/mips-next
-    old: 8798e3921e3000a046d336920588745b6651959b
-    new: 21325631f395b1885a0979ac2eb9838ab2036526
+  - ref: refs/heads/devel
+    old: 97fe7bef56e60ef6efa186348908b954a236b2fb
+    new: 339e7730cba4ba9d599ab4e92fc0475965c757ce
+  - ref: refs/heads/gpio-driver-h
+    old: 0000000000000000000000000000000000000000
+    new: 3f3eb02404a7eba890f4f18e2ad1a296dfcb586d
