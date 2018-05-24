@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Thu, 24 May 2018 14:05:22 -0000
-Message-Id: <160434658242.22617.6882429908127327024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Thu, 24 May 2018 14:06:33 -0000
+Message-Id: <160434658253.22617.2346762280835068191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/master-pending
-    old: de7bde61eb0bce6795df77774a049e11d31a127e
-    new: 7aa61cb920e844665b97acaee928fb819fd1ba56
-  - ref: refs/heads/pending
-    old: f39910e66f150e60eaceb8a61a59e2d289e0b881
-    new: f6b089f1a2d3f6d9c14b5ee619523242800f8549
+  - ref: refs/heads/for-4.17-fixes
+    old: 136d769e0b3475d71350aa3648a116a6ee7a8f6c
+    new: 4544e403eb25552aed7f0ee181a7a506b8800403
+  - ref: refs/heads/for-next
+    old: affcf84eb06fe83d47979902b44b024362a32964
+    new: b09eb239148260bbf05ccdaf369794c04e289838
+  - ref: refs/heads/master
+    old: 008464a9360e31b14677457dcd976fbf9dd58e2e
+    new: bee797529d7c1ea4e2803fda067d20edbc00bc3d
