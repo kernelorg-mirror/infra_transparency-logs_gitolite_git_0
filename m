@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 24 May 2018 08:14:47 -0000
-Message-Id: <160434657768.22617.7038891365684143679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 24 May 2018 08:16:56 -0000
+Message-Id: <160434657778.22617.3946781661390680479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/atomics/api-cleanup
-    old: c8322e4bf4c56929ed8145fda11b5fca0d00837b
-    new: 5c84c101382004ff52a67ac54f37315178fd9961
+  - ref: refs/heads/master
+    old: d1121fbfce418046fc3777500b7fc3644f7055a1
+    new: 1d35b19f0bce99e15c7838658524d41b63804a6d
