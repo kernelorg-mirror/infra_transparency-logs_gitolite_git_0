@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 24 May 2018 08:31:50 -0000
-Message-Id: <160434657845.22617.17915189584733980260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Thu, 24 May 2018 08:36:32 -0000
+Message-Id: <160434657855.22617.7734455356520970100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/devel
-    old: 3027743f83f867d85662f5134e835c2e199cb9be
-    new: 97fe7bef56e60ef6efa186348908b954a236b2fb
+  - ref: refs/heads/atomics/api-unification
+    old: 9ef3d515a58d7e7d69cb10a5435a0dc1e3f2a374
+    new: c6b9ff2627d06776e427a7f1a7f83caeff3db536
