@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Thu, 24 May 2018 13:38:38 -0000
-Message-Id: <160434658159.22617.6028146232748063255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
+Date: Thu, 24 May 2018 13:44:07 -0000
+Message-Id: <160434658166.22617.17151190176351404529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: boqun
+repo: pub/scm/linux/kernel/git/boqun/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 3beed9bf1e3d1ca7a8c6a4f626dce447ab40d5d1
-    new: d7ab8e67aa52e27837aefdc0d67af93ae0931abc
-  - ref: refs/heads/for-4.18/upstream
-    old: 0000000000000000000000000000000000000000
-    new: a48c7709fe42712e86d2d68e1c9c4d2ce14c6a16
+  - ref: refs/heads/arr-rfc-wip
+    old: 227fbc67238fa5d1251897c6559319b1ffd027c5
+    new: a4b9135a4105ab88802cd3ef9b2531dea0c00817
