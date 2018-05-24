@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 24 May 2018 08:36:32 -0000
-Message-Id: <160434657855.22617.7734455356520970100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 24 May 2018 08:39:37 -0000
+Message-Id: <160434657866.22617.16053801069871654194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/atomics/api-unification
-    old: 9ef3d515a58d7e7d69cb10a5435a0dc1e3f2a374
-    new: c6b9ff2627d06776e427a7f1a7f83caeff3db536
+  - ref: refs/heads/master
+    old: 22ebb69a5598bf9586d3737cdabdaf010fd6e7c6
+    new: 4d325fc9cd27c1023b74fc0802288ba45c6aa528
