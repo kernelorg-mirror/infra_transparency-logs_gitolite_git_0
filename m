@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Fri, 25 May 2018 14:47:14 -0000
-Message-Id: <160434660048.22617.13455084238375204118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 25 May 2018 14:49:49 -0000
+Message-Id: <160434660055.22617.11551532019519053993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/v4.16.12
+  - ref: refs/tags/omap-for-v4.18/soc-late-signed
     old: 0000000000000000000000000000000000000000
-    new: 3342dcaf6443c78b7ce618cee82490c8384c8db7
+    new: f2f4bdd8a79a1f8ff6ce047275b633655d1b4e07
