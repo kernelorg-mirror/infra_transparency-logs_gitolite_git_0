@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 25 May 2018 20:52:37 -0000
-Message-Id: <160434660658.22617.2957612340275735833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
+Date: Fri, 25 May 2018 20:54:26 -0000
+Message-Id: <160434660667.22617.77141399665450071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: agross
+repo: pub/scm/linux/kernel/git/agross/linux
 changes:
-  - ref: refs/heads/master
-    old: a45675796a0763f5e0ffb75496c3865e961560d3
-    new: e52cde71709348c0d67bf0f213b438fa4d6cf9a9
+  - ref: refs/tags/qcom-drivers-for-4.18
+    old: 844d288278e309f0b38e2fc266f69079a2d75466
+    new: 0000000000000000000000000000000000000000
