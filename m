@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Fri, 25 May 2018 10:03:25 -0000
-Message-Id: <160434659646.22617.8988431341976036363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Fri, 25 May 2018 10:33:20 -0000
+Message-Id: <160434659657.22617.15597929753720400602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/master
-    old: d4a948c268272cf37c71be820fb02bf40e56292b
-    new: dd32f17f2f77d2e0db11271129b27e2e3ba5c1a8
+  - ref: refs/heads/thermal/cooling-dev-fixes
+    old: 9014261287918f87c5c991d2619ee66d7dcd2d93
+    new: 264124e14b966a1bbc07c364fbd89fc55aa765e6
