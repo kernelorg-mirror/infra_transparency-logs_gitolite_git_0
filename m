@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Fri, 25 May 2018 03:40:20 -0000
-Message-Id: <160434659391.22617.6593569672655313390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
+Date: Fri, 25 May 2018 03:50:29 -0000
+Message-Id: <160434659401.22617.6556888005089068388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: agross
+repo: pub/scm/linux/kernel/git/agross/linux
 changes:
-  - ref: refs/heads/ppc-toc-dead-code
-    old: 2c29a5c2a475293d6f134d2081c3bfc3b1898f78
-    new: 7c155e3c0ef24453261f9b259891c3918333ced2
+  - ref: refs/tags/qcom-fixes-for-4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 0d7b50d3f6d01418ca35632efa906ca27c3e8569
