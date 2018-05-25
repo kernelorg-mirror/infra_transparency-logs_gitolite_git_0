@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 25 May 2018 17:19:01 -0000
-Message-Id: <160434660370.22617.1381892654271932901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 25 May 2018 17:21:14 -0000
+Message-Id: <160434660378.22617.12462012296848010803@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/next
-    old: dc6ed61d2f824a595033744fc1f3bf4cb98768b5
-    new: e25028c8ded011d19f9a11164807507c94febc01
+  - ref: refs/heads/mount-context
+    old: d43237178d5f7873dd7cf57c09de50fc92a299d4
+    new: e603dd1a4c98dbf198a4b08c6a768f7de7ffb550
