@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Fri, 25 May 2018 12:39:30 -0000
-Message-Id: <160434659824.22617.7045557834827779924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Fri, 25 May 2018 12:41:37 -0000
+Message-Id: <160434659831.22617.4371833946880996267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/usb-serial-of
-    old: c1ed4021697e00d1bc28d0c522f0e36fe861672e
-    new: 43c78731e099ea805118fdcdac4b34525e722467
+  - ref: refs/heads/queue
+    old: bb0fcfc3f78c372ab3d34ec0f7f38720892d74af
+    new: e25028c8ded011d19f9a11164807507c94febc01
