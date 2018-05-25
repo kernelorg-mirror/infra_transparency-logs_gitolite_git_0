@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Fri, 25 May 2018 20:55:25 -0000
-Message-Id: <160434660678.22617.11541387811113846125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 25 May 2018 20:55:22 -0000
+Message-Id: <160434660688.22617.5569431812913463935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/qcom-drivers-for-4.18
-    old: 0000000000000000000000000000000000000000
-    new: f77a5fea6536493f585fe9fad970b5dc5ce401f4
+  - ref: refs/heads/rcu/dev
+    old: 111998e67a25dc6882d34034f7b4626ea2ac7521
+    new: b6957f097eb536527dcab858e0428f92d970105b
+  - ref: refs/heads/rcu/next
+    old: cdba99bf7beed223e0fd68b6b82335e64029a852
+    new: 111998e67a25dc6882d34034f7b4626ea2ac7521
