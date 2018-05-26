@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sat, 26 May 2018 07:05:02 -0000
-Message-Id: <160434661123.22617.18297038653362779762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sat, 26 May 2018 07:39:03 -0000
+Message-Id: <160434661134.22617.419675450135988636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/v4.4.133
-    old: 0000000000000000000000000000000000000000
-    new: 49e10b6e49f983b6ed8ea4162e8a24c786a7b2f1
+  - ref: refs/heads/for-next
+    old: e8ebf90d685e57739e53ea3668042c5729857323
+    new: ebe468f2a33ab438c2b4446ba583b179e1747bba
+  - ref: refs/heads/hch.aio
+    old: 7a074e96dee62586c935c80cecd931431bfdd0be
+    new: 89b310a2b28dafbf3958e292785d51b7017da19e
+  - ref: refs/heads/work.misc
+    old: a26e3ac0f9498d4929f4c581087e36522901afc4
+    new: 965de0ec351a580874dcc4c1eaeae78dd9d1c369
