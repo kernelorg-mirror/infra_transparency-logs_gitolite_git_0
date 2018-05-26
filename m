@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Sat, 26 May 2018 16:24:28 -0000
-Message-Id: <160434661468.22617.6756684506541698662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Sat, 26 May 2018 17:29:56 -0000
+Message-Id: <160434661476.22617.15220193550212730957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/master
-    old: 6ecc9d9ff91ff26769e58164b6216c6189cb8302
-    new: dd09f58ce0c7011f1c7d0a52779dafc7a5ba5506
+  - ref: refs/heads/tg/mpmc_ring
+    old: 5898c15c8a483f8f26054e2243811f4ec1a02608
+    new: 1f6a3e9a78da433d9a9460897a7566fa52f7e09b
