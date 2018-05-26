@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 25 May 2018 23:55:00 -0000
-Message-Id: <160434660885.22617.1052746609220399575@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Sat, 26 May 2018 00:03:32 -0000
+Message-Id: <160434660892.22617.14163274784509723183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/work.lookup
-    old: 11f17c9bd77baf341351d09b6881cd6ff92b5dd4
-    new: 5c4f5324fee80b5de0b15cd99a34e126e53696a7
+  - ref: refs/heads/dev-test
+    old: fd4a3bcfcc3a9227f3efbfa46fcec80b332af99b
+    new: dbb6caa7962e1a4e16d6797b4d635fd593dfd42d
