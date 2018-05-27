@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 27 May 2018 10:09:00 -0000
-Message-Id: <160434661667.22617.3702341151491159289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sun, 27 May 2018 10:25:35 -0000
+Message-Id: <160434661678.22617.7569796566479371367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
+  - ref: refs/heads/bleeding-edge
+    old: 6492641d59d977edea579f50e9842b7f1a3fc64e
+    new: fbdbb61380d05a04ded127f5a7986443e9ab95cc
+  - ref: refs/heads/linux-next
+    old: 83ac269dfa7490487e441ecc1bbb859597276619
+    new: c7f3608fbcb495271c88402c62942282d93317a7
   - ref: refs/heads/testing
-    old: 96c92d42e9c93b2647d55b84ad883b11baa76307
-    new: f9e82515472a83baed544979d176caabd934e60a
+    old: 83ac269dfa7490487e441ecc1bbb859597276619
+    new: c7f3608fbcb495271c88402c62942282d93317a7
