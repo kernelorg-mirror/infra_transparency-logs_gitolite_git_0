@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Mon, 28 May 2018 08:25:50 -0000
-Message-Id: <160434662312.22617.3922227340503826587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 28 May 2018 08:29:58 -0000
+Message-Id: <160434662321.22617.8808182189336103141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/bpf-for-next
-    old: 52b04f6b77011fdfe8d14986cec5c536af231c10
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 8afe1baa7dd5e864a1d1eff2f6c793dba2a3acfb
+    new: c3c6b4c905abc40d7c9c2ca8fad5252cb1057301
