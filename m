@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 28 May 2018 08:24:30 -0000
-Message-Id: <160434662295.22617.745636535341120932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
+Date: Mon, 28 May 2018 08:25:47 -0000
+Message-Id: <160434662305.22617.17308390204187745408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/bpf
 changes:
-  - ref: refs/heads/master
-    old: 428bc6f6b7dcfdff0d4576f8ed40ad6a02ba478f
-    new: 0a57e8ed39c9c34924abc26154c6ad0bc87fa713
+  - ref: refs/heads/bpf-for-next2
+    old: 58412c06c1f5fedb8228223e1a2ac2fdc7b28711
+    new: 0000000000000000000000000000000000000000
