@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/quota/quota-tools
-Date: Mon, 28 May 2018 16:14:38 -0000
-Message-Id: <160434662965.22617.16708178727702345029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 28 May 2018 16:44:36 -0000
+Message-Id: <160434662976.22617.13428336237770754627@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/utils/quota/quota-tools
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: 77440bd389425a9a79265f52783e6d39535f199f
-    new: d7694c952073bf2ebb852014d9f979b5e3e7c018
+  - ref: refs/heads/wip/jgg-for-rc
+    old: 6e04b103568983bd699fac96b80a9b96ede68118
+    new: 533d1daea8d8a389b37207ad7b50c4e750969231
