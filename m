@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 28 May 2018 09:25:03 -0000
-Message-Id: <160434662410.22617.5216473087838767575@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 28 May 2018 09:45:51 -0000
+Message-Id: <160434662421.22617.12630230747964830078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 75bc37fefc4471e718ba8e651aa74673d4e0a9eb
-    new: b04e217704b7f879c6b91222b066983a44a7a09f
-  - ref: refs/tags/v4.17-rc5
+  - ref: refs/heads/arm-defconfig-for-v4.19
     old: 0000000000000000000000000000000000000000
-    new: 2710afc17affbc818249bf9a378423da6a97adb5
-  - ref: refs/tags/v4.17-rc6
+    new: 0f9b7c23bf89e63853eda2c74159ee0530012c1c
+  - ref: refs/heads/arm-dt-for-v4.19
     old: 0000000000000000000000000000000000000000
-    new: f5a91149feade0213a7ec9dac8615f41f2f15027
-  - ref: refs/tags/v4.17-rc7
+    new: f63eea8d40144540cf7b92cad3126c5b7e150ced
+  - ref: refs/heads/arm64-defconfig-for-v4.19
     old: 0000000000000000000000000000000000000000
-    new: 0504ece5232c8e66b5c2ef6c97c485e058ec7064
+    new: 63767f2525d21a19cda2fb4fc78b22949a062136
