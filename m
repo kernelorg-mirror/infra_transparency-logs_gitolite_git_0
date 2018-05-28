@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 28 May 2018 11:36:26 -0000
-Message-Id: <160434662698.22617.15838899006252672699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 28 May 2018 11:44:29 -0000
+Message-Id: <160434662707.22617.13567948474648742493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/atomics/further-api-cleanup
-    old: baf5a9cd91c7d4de3425d602f7a14ecb04c5b71c
-    new: a666739469c9a0249230f7904b9ff58f538fca62
+  - ref: refs/heads/master
+    old: 02ec72960c26a8cb87bd08acb51c4ff87ad9df2d
+    new: a7eb42eb82e60fd5bd22d2dbb0223db74c8d982e
