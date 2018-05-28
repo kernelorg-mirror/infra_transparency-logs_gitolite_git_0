@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 28 May 2018 21:29:01 -0000
-Message-Id: <160434663104.22617.3230231350986209065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 28 May 2018 21:42:13 -0000
+Message-Id: <160434663115.22617.7681879780169444353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: fbdbb61380d05a04ded127f5a7986443e9ab95cc
-    new: c9c6b793ea2aaca46db0a5cff4fe22dfd26d7dc5
-  - ref: refs/heads/linux-next
-    old: c7f3608fbcb495271c88402c62942282d93317a7
-    new: c9c6b793ea2aaca46db0a5cff4fe22dfd26d7dc5
-  - ref: refs/heads/testing
-    old: c7f3608fbcb495271c88402c62942282d93317a7
-    new: c9c6b793ea2aaca46db0a5cff4fe22dfd26d7dc5
+  - ref: refs/heads/lkmm-dev.2018.05.17a
+    old: 0000000000000000000000000000000000000000
+    new: 2587e81f415e2bc26d64caf5bd5034fad6671e40
