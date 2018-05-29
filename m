@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 29 May 2018 16:11:35 -0000
-Message-Id: <160434664898.22617.9913244366432411759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Tue, 29 May 2018 16:17:22 -0000
+Message-Id: <160434664906.22617.13200596800567472198@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/f26
-    old: a5785538f3afd5224317f64b70a407a37393c1f6
-    new: 471889ccc748392cd4846ecffdb86c4899446ec6
-  - ref: refs/tags/kernel-4.16.12-100.fc26
-    old: 0000000000000000000000000000000000000000
-    new: 471889ccc748392cd4846ecffdb86c4899446ec6
+  - ref: refs/heads/master
+    old: 3f7ca13abd59957f9f19bd9fb6e1f7fc11b259ec
+    new: af719caa78e145248cbd77daa2c8ab2c46d388d8
