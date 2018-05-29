@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Tue, 29 May 2018 23:35:45 -0000
-Message-Id: <160434665492.22617.14887614013245653009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 29 May 2018 23:38:04 -0000
+Message-Id: <160434665501.22617.11826132890645020392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
   - ref: refs/heads/master
-    old: ca1cd36cef00260db6b35b32d863e0c580c0488d
-    new: cbd606ec9feff7c428cfec9b4a90a6b5e6744c31
-  - ref: refs/heads/next
-    old: ca1cd36cef00260db6b35b32d863e0c580c0488d
-    new: cbd606ec9feff7c428cfec9b4a90a6b5e6744c31
+    old: 2828d08693fbfe0945fdfbb2bb5d73cbfb2257b6
+    new: d74d8f4482584faaa6f6c8df0f26e62814d9d2ff
