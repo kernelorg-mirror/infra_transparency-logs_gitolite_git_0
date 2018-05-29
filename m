@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 29 May 2018 16:30:30 -0000
-Message-Id: <160434664968.22617.3845937572678500274@gitolite.kernel.org>
+Date: Tue, 29 May 2018 16:38:05 -0000
+Message-Id: <160434664980.22617.13332141754309634986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: kdave
 repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
   - ref: refs/heads/for-next
-    old: 2a5f1dd6fff0b521a3a60c6ddf61442a738e57d0
-    new: 4d7c56eac73d3f94f29efd6247ddbd010e67c010
+    old: 4d7c56eac73d3f94f29efd6247ddbd010e67c010
+    new: 64371d59833b7f9d957e5b6a3b6ee06bd7e73ca6
