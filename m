@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 29 May 2018 14:47:31 -0000
-Message-Id: <160434664486.22617.13217230298514600701@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Tue, 29 May 2018 14:49:46 -0000
+Message-Id: <160434664494.22617.8361975731010184779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/debugfs_cleanup_2
-    old: ce623cd02e995f681ae4a38b011d093a4f7a8f04
-    new: 2ad1f10f2b965e883620756d0aca46b36182fd05
+  - ref: refs/heads/kconfig
+    old: 694c49a7c01cc87194be40cb26404b58b68c291c
+    new: 421f693ebfe26e1cebe6529af20f6c007c534c42
