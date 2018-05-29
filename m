@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
-Date: Tue, 29 May 2018 12:24:38 -0000
-Message-Id: <160434664007.22617.14551199755205137003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 29 May 2018 12:30:46 -0000
+Message-Id: <160434664018.22617.2443939799188842726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/tags/vfio-ccw-20180529
-    old: 0000000000000000000000000000000000000000
-    new: 4f7ae43eea7fae452ff3cd3d09451062d17a6530
+  - ref: refs/heads/ftrace/core
+    old: 539ed079adeb1a7547bbc435ea9c9d07e6ed5fb9
+    new: 086d713d2535b389de1893d2f3874e9cfb6dbdf3
