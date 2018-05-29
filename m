@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 29 May 2018 05:03:06 -0000
-Message-Id: <160434663378.22617.852394180299308527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 29 May 2018 05:19:33 -0000
+Message-Id: <160434663389.22617.1136384593260176021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/next
-    old: ce8478499d39bfd3d5aa1a14e24444e198724d5d
-    new: cece9f043feb7f608f23e0423eca6895ea7bfe3a
-  - ref: refs/heads/topic/sprd
-    old: fd8d26adc9a909c0c099265cb62d5e5ec2a87e7e
-    new: ca1b7d3daff43a269fb7a0479055ac5b741638d8
+  - ref: refs/heads/for-next
+    old: f25ecf8f987d51be388e53de7b9e0e5815acc10b
+    new: 011ae2bf06690c9fd6209537b4775855122f5c86
+  - ref: refs/heads/master
+    old: 39c38f4aca4b8a6d2d3ca5bb9b3e8311631b6b49
+    new: d5eaf71c32eb31724b6e5bbc678a3ca01ed2481f
