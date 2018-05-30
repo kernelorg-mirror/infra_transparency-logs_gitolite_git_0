@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
-Date: Wed, 30 May 2018 19:16:41 -0000
-Message-Id: <160434667173.22617.16705925575471261603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Wed, 30 May 2018 19:21:05 -0000
+Message-Id: <160434667182.22617.10786865974239724917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/bleung/chrome-platform
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
   - ref: refs/heads/master
-    old: 60cc43fc888428bb2f18f08997432d426a243338
-    new: b04e217704b7f879c6b91222b066983a44a7a09f
+    old: 06895b1627fe36f0bea49d4c9fd0e27f0f7498b1
+    new: 480daa9cb62c14bbd1b87a01cd9bc10cc56dbf32
