@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-cip
-Date: Wed, 30 May 2018 19:57:18 -0000
-Message-Id: <160434667323.22617.15925505768052973095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 30 May 2018 20:06:02 -0000
+Message-Id: <160434667334.22617.9465960333284170170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-cip
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/linux-4.4.y-cip
-    old: 0e2bac5e452b8f6eb02117505e165f26780736b0
-    new: a5352ac4687e70aab8e541fa2b77a1ebda5236bc
   - ref: refs/heads/master
-    old: 0e2bac5e452b8f6eb02117505e165f26780736b0
-    new: a5352ac4687e70aab8e541fa2b77a1ebda5236bc
+    old: 226cd2cc85cbc289df54a129ee6319f58b3f5aab
+    new: 09234832ac40f203cec875965a6359940174bd9e
