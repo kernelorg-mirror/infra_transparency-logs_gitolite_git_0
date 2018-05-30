@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 30 May 2018 06:36:16 -0000
-Message-Id: <160434666037.22617.16333526991047776932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Wed, 30 May 2018 06:37:22 -0000
+Message-Id: <160434666048.22617.3236189317419304744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/todo
-    old: 7a516be37f6880caa6a4ed8fe2fe4e8ed51e8cd0
-    new: 1869796879c4e40ef9a43b1e5224f82fb8014e05
+  - ref: refs/heads/ipsec-next-xfrmi3
+    old: 65e1be2f85f66c40ed420ffd4387da316cff2d1b
+    new: 5a7b455b23f6e49ff65fe802a7a4e792fff79e71
