@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 30 May 2018 13:09:27 -0000
-Message-Id: <160434666628.22617.9721431980330590537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 30 May 2018 13:11:04 -0000
+Message-Id: <160434666635.22617.15208339220991635045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/dm-4.18-writecache-wip
-    old: 0000000000000000000000000000000000000000
-    new: 20a7c123271741cb7260154b68730942417e803a
+  - ref: refs/heads/rcu/dev
+    old: 3b46bd8383acf12ad584352b3416c703a39d63a2
+    new: d5be6423e99b87a129adb84b6b84747b64876127
