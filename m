@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Wed, 30 May 2018 16:21:47 -0000
-Message-Id: <160434666916.22617.13745211074222580728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 30 May 2018 16:22:41 -0000
+Message-Id: <160434666923.22617.13506155922908249347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: dd09f58ce0c7011f1c7d0a52779dafc7a5ba5506
-    new: b268b3506d9910ca8238e92cb1dc51340574b2f2
+  - ref: refs/heads/rcu/dev
+    old: d5be6423e99b87a129adb84b6b84747b64876127
+    new: d83ca07b17a1b615ff094fad99f191781075032b
