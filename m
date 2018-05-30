@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Wed, 30 May 2018 13:37:41 -0000
-Message-Id: <160434666657.22617.17127912084656800344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Wed, 30 May 2018 13:42:58 -0000
+Message-Id: <160434666667.22617.2257632550261988785@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/atomics/generated
-    old: 5ed02b26ef399559a36e2cad1bac3969ecfde536
-    new: 0edef87da2667e32197100f40cb0d6b7ac05d9fc
+  - ref: refs/heads/for-greg/4.16
+    old: d62ef786ef42cd66be93d7d18d1a6a0196968826
+    new: ce92640f81b29ba4d66bdeb215c4d82a30c54982
