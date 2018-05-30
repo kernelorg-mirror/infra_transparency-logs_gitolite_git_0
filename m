@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Wed, 30 May 2018 04:39:12 -0000
-Message-Id: <160434665779.22617.16386518401071214923@gitolite.kernel.org>
+Date: Wed, 30 May 2018 05:19:43 -0000
+Message-Id: <160434665789.22617.11265697126962181923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: tytso
 repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
   - ref: refs/heads/fsverity
-    old: 1a96f6eee4094764886183b852c8789e28e1c212
-    new: 6005e66c110c2d7a353fd77f4a5a24daa88b5647
+    old: 6005e66c110c2d7a353fd77f4a5a24daa88b5647
+    new: 9eca2992eccf2f675fb25ac617cc15702552c582
