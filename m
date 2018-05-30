@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 30 May 2018 19:11:15 -0000
-Message-Id: <160434667158.22617.4788914944694362378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
+Date: Wed, 30 May 2018 19:12:23 -0000
+Message-Id: <160434667166.22617.13425472149599489650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: bleung
+repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
-  - ref: refs/heads/syncfs-errseq
-    old: 7262f008647a4da252a9428cefdcd4c0b3b786d0
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 683b647309fc8b4d9d176d2df994efc03f9f8073
+    new: 79a3d60300fc28def9b58dc30d86274b47052422
