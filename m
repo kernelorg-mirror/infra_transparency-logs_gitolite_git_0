@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Wed, 30 May 2018 14:37:23 -0000
-Message-Id: <160434666739.22617.12579583498364072566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 30 May 2018 14:38:07 -0000
+Message-Id: <160434666749.22617.13201231515445603770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/topic/kbuild
-    old: 023eff0e59052c52bc4f077e66e82d68be486d7f
-    new: cfff26c2dc7a18a4d10366896a68fb0ef9c793cb
+  - ref: refs/heads/kconfig
+    old: 421f693ebfe26e1cebe6529af20f6c007c534c42
+    new: 163be51f0a91f24e05762a8945b712b671f06e4a
