@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 31 May 2018 17:33:31 -0000
-Message-Id: <160434669138.22617.12388728654147917804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Thu, 31 May 2018 17:47:50 -0000
+Message-Id: <160434669149.22617.12754351149377348069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/arm64/smccc-cleanup
-    old: d5037544351fa2e189d5175eb7f4f22d387b7637
-    new: 2555e429d77616abf95f94b9fbb0739c9181e77c
+  - ref: refs/heads/for-next/core
+    old: 5d81f7dc9bca4f4963092433e27b508cbe524a32
+    new: cb877710e58f7266215fbf2d51516c9fc6993019
