@@ -1,64 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Thu, 31 May 2018 20:18:19 -0000
-Message-Id: <160434669457.22617.12233697713233135020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 31 May 2018 20:34:30 -0000
+Message-Id: <160434669465.22617.7889936937145717346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/mips/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/mips-fixes-3.16
-    old: 0000000000000000000000000000000000000000
-    new: 2fbdc08afcb7ec7d4825c3c7aaa2f1f9afffbe28
-  - ref: refs/tags/mips_4.11
-    old: 0000000000000000000000000000000000000000
-    new: 95dd70106373ee4244f293c13da4cdeeb2468bdd
-  - ref: refs/tags/mips_4.15
-    old: 0000000000000000000000000000000000000000
-    new: 8bb3cd8f738ea48f55d8bfac24a4e341695c4365
-  - ref: refs/tags/mips_4.16
-    old: 0000000000000000000000000000000000000000
-    new: dd8d98d8220a288af39a4d1ce1e4075f0b3db848
-  - ref: refs/tags/mips_4.16_2
-    old: 0000000000000000000000000000000000000000
-    new: b62d75f1f11a20eb13e7f33371df0cfed927ded0
-  - ref: refs/tags/mips_4.17
-    old: 0000000000000000000000000000000000000000
-    new: 77c200d387cfae139a1d2d5afa307b4112e03fba
-  - ref: refs/tags/mips_fixes_4.10
-    old: 0000000000000000000000000000000000000000
-    new: 3d62916835ee0dc5b4386beab4d31172c5614151
-  - ref: refs/tags/mips_fixes_4.14
-    old: 0000000000000000000000000000000000000000
-    new: 17af29f499e0a3b9c68b0bd53a215676f8a502c6
-  - ref: refs/tags/mips_fixes_4.14_2
-    old: 0000000000000000000000000000000000000000
-    new: 021dea5d3380084698d9a75fdee27d7d6d38cfbc
-  - ref: refs/tags/mips_fixes_4.15_2
-    old: 0000000000000000000000000000000000000000
-    new: 44eb5973f88e7812bdcb8343d9a7ff62f04f464a
-  - ref: refs/tags/mips_fixes_4.16_1
-    old: 0000000000000000000000000000000000000000
-    new: 0a001f53f2ea4a7a64ecb96660c1be407824ddfe
-  - ref: refs/tags/mips_fixes_4.16_2
-    old: 0000000000000000000000000000000000000000
-    new: 450c9e7bc8903959248967d488117a49f84166e6
-  - ref: refs/tags/mips_fixes_4.16_3
-    old: 0000000000000000000000000000000000000000
-    new: 3b74747bd76442b7edd4b6bad9d49e906b032b95
-  - ref: refs/tags/mips_fixes_4.16_4
-    old: 0000000000000000000000000000000000000000
-    new: 878de3d4396ca883227cfc2be18778c5ac15bb5b
-  - ref: refs/tags/mips_fixes_4.16_5
-    old: 0000000000000000000000000000000000000000
-    new: 035c37a0f17277cd461c4af3c76185a1234a3711
-  - ref: refs/tags/mips_fixes_4.17_1
-    old: 0000000000000000000000000000000000000000
-    new: 09275d61f4c631df9fd21d1179180e3cfb151e26
-  - ref: refs/tags/mips_fixes_4.17_2
-    old: 0000000000000000000000000000000000000000
-    new: bff941e62c08e444fcae6f30f51c517ca28da143
+  - ref: refs/heads/for-next
+    old: 0d5bcfc9974ad8ce0fc77a95a53ab704faa0dfb7
+    new: 9ee92f5355f8264de20c8337823aff918c717aee
+  - ref: refs/heads/master
+    old: 576d4a3246eefe9ae365c15ed5007e2aeb868346
+    new: 7f86ae4e7509efb2e78ff5f605f014d8a9aae070
