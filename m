@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 31 May 2018 21:22:47 -0000
-Message-Id: <160434669505.22617.5229664596659002179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Thu, 31 May 2018 21:23:23 -0000
+Message-Id: <160434669512.22617.9711067271486959848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jhogan
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: bbfc642934a7e1e0e63474c6fbfa2de8e0eed8c1
-    new: 1840b5ac656f50c5b4936d459d4468d19067e357
+  - ref: refs/heads/mips-fixes
+    old: 32795631e67e16141aa5e065c28ba03bf17abb90
+    new: c7e814628df65f424fe197dde73bfc67e4a244d7
