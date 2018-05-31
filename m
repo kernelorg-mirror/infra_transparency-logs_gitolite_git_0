@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Thu, 31 May 2018 19:11:16 -0000
-Message-Id: <160434669258.22617.13752077076871825406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 31 May 2018 19:19:05 -0000
+Message-Id: <160434669271.22617.4818518184811847882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-next
-    old: fc52865c480556966b1c869c4f32338c8a60be5f
-    new: a023e1af046c190c9782b2ecd814cd28bcdb4e39
+  - ref: refs/heads/master
+    old: 26de0b76d9ba3200f09c6cb9d9618bda338be5f7
+    new: 8258d2da9f9f521dce7019e018360c28d116354e
