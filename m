@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
-Date: Thu, 31 May 2018 15:01:16 -0000
-Message-Id: <160434668703.22617.12187399358423190307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 31 May 2018 15:05:36 -0000
+Message-Id: <160434668715.22617.2549016158771690565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sforshee
-repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: b2e02c0fece1966af8d2877be814b6a168bfcec0
-    new: c995827a794de8391d98639d6c6896cfb17f3b53
-  - ref: refs/tags/master-2018-05-31
-    old: 0000000000000000000000000000000000000000
-    new: a220cde02f294d48f294dbff00e402b2f6484af4
+    old: 88a867653065dc14b0fdeeb626efb8d7ebe39be5
+    new: dd52cb879063ca5470d5a093c32180ba74fa528e
