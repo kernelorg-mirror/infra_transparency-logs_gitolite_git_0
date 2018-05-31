@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Thu, 31 May 2018 07:15:56 -0000
-Message-Id: <160434667983.22617.1852053741499762320@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Thu, 31 May 2018 07:16:18 -0000
+Message-Id: <160434667993.22617.17348005656359883250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/docs/kernel/ksmap
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/master
-    old: de6e9015e0b5909b56cb1b27d740c3fc24b21faa
-    new: 7b1e17556a0fbacca35c5387ce88af5d90b7c091
+  - ref: refs/heads/for-usb-next
+    old: e15f48624a710244e2f6e9bed36d245d3a5ed781
+    new: 964f1ba079e247f38cceaadcbefd40842dc367c3
