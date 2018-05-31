@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 31 May 2018 15:50:02 -0000
-Message-Id: <160434668770.22617.1969362101139868506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 31 May 2018 15:52:31 -0000
+Message-Id: <160434668783.22617.4578762525916514500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-4.18/block
-    old: 04c4950d5b373ba712d928592e05e73510785bca
-    new: f6c3ca0e58446e8de6c6f1a2a73f037fb900c372
-  - ref: refs/heads/for-next
-    old: da97b25360f3850e525e8e92117974b28ccfb9c7
-    new: 6cd76cb05d5ed728905490bfa3fb5f73b5903a76
+  - ref: refs/heads/usb-testing
+    old: bc9832c4a1921a662870d51f81a699ec8c18545f
+    new: 5ef12cb4a3a78ffb331c03a795a15eea4ae35155
