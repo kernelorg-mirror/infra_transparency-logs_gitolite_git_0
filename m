@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 01 Jun 2018 18:16:53 -0000
-Message-Id: <160434671994.22617.10028780896072050544@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/asterisk-aastra
+Date: Fri, 01 Jun 2018 18:39:05 -0000
+Message-Id: <160434672002.22617.11293297905853698050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/asterisk-aastra
 changes:
-  - ref: refs/heads/staging-testing
-    old: 8a10ef4e60ff7f2746cba5d6ce20a0d012614e91
-    new: 3b93c0f4b6accb8105152900d7e414593a8b0c79
+  - ref: refs/heads/master
+    old: 724b9fc1ebd24a99658bfd71c13e526e3bfdbfc1
+    new: 7591fb8b002ef8a077d21b7f28b0755772d05b5b
