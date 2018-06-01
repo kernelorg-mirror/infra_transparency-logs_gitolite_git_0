@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Fri, 01 Jun 2018 11:23:47 -0000
-Message-Id: <160434671253.22617.1890644599637228879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Fri, 01 Jun 2018 11:27:27 -0000
+Message-Id: <160434671263.22617.1504868463100474304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/for-next
-    old: 1f140ff467081212562327da6561edb6b3b3ed10
-    new: c42812da1395bf57a6f7b5934b5339a3a42c2c7d
+  - ref: refs/heads/master
+    old: 2f99aa31cd7a5d667f17dd2924c884c3d2c621ac
+    new: 312564269535892cc082bc80592150cd1f5e8ec3
