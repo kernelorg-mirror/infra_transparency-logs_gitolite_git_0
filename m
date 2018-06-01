@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Fri, 01 Jun 2018 16:49:54 -0000
-Message-Id: <160434671798.22617.6970694649462797935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Fri, 01 Jun 2018 16:52:17 -0000
+Message-Id: <160434671809.22617.1784623954868123429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/master
-    old: 002a5978f015a77ecc48487006b1030f9dbe1394
-    new: 7d4815f84cba133ee7439db5348ce554779f8342
+  - ref: refs/heads/fsinfo
+    old: 0000000000000000000000000000000000000000
+    new: 4112971e27ef6852399a5f75e6585f2b3668d1bf
