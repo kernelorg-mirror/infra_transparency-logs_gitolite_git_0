@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 01 Jun 2018 10:52:49 -0000
-Message-Id: <160434671194.22617.14594651264737215773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 01 Jun 2018 11:05:43 -0000
+Message-Id: <160434671201.22617.8985138529007188912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 924ecf2632cc5477820b4404d893cb2bc460a42b
-    new: b5376b2a280083d972e596eba2015a8a44e4f543
-  - ref: refs/tags/next-20180601
-    old: 0000000000000000000000000000000000000000
-    new: 4e481e2b3fe7281023ec387c31023f1e825e1e98
+  - ref: refs/heads/for-4.18
+    old: f9e0b4afd4e9b19e95158962d81b5b776d57ca06
+    new: 0e725b483bbed3c6178c3928fd9b62dadc2eb240
