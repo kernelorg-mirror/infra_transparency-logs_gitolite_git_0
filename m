@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Sat, 02 Jun 2018 04:54:12 -0000
-Message-Id: <160434672428.22617.14244688430874756303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Sat, 02 Jun 2018 04:57:09 -0000
+Message-Id: <160434672439.22617.13619083002604684974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/tags/verbs_flow_counters
-    old: 0000000000000000000000000000000000000000
-    new: 2b75dc2a466464a857622d01230bd798b137d939
+  - ref: refs/heads/mlx5-next
+    old: ab741b2eed3e456cebd2240d4c9c6be003d5ae72
+    new: d2fb9855b53343d43f6e15a80db0dbdfcd9c56d9
