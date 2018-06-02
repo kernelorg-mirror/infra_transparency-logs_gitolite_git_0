@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sat, 02 Jun 2018 05:37:32 -0000
-Message-Id: <160434672476.22617.7567715990502658154@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Sat, 02 Jun 2018 05:46:40 -0000
+Message-Id: <160434672484.22617.10206276966025065608@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/mount-fixes2
-    old: 0000000000000000000000000000000000000000
-    new: d606115808a08da8617919c084e96110621f4aef
+  - ref: refs/heads/pci/hotplug
+    old: b5c1bdd886be433991c246c521bb85f475851c73
+    new: 5d6cc1e1187ced1d63b5a6c6d5283336a64f0fc3
