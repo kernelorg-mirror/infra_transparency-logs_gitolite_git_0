@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/website
-Date: Sat, 02 Jun 2018 21:36:56 -0000
-Message-Id: <160434673010.22617.13228937479088131829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sat, 02 Jun 2018 22:11:48 -0000
+Message-Id: <160434673019.22617.494719803520408704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/kernel/website
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: ac843f1c8e74e677fc702e4e560f16ab73ef6277
-    new: 5f6e1f9b952f13123d2034fe2d205cea5b8347e7
-  - ref: refs/tags/v2018-06-02-05
-    old: 0000000000000000000000000000000000000000
-    new: 5f6e1f9b952f13123d2034fe2d205cea5b8347e7
+  - ref: refs/heads/fixes
+    old: 9b8a76714b3df884a42052e10555a7c1b1db0085
+    new: b1b94fcbd39936d4e544792fb6fd13e6a5b2efc0
+  - ref: refs/heads/for-next
+    old: 91b40218dbd437811f4e070ec6a843649f1bf270
+    new: 461460edaa8da14fb08090ee93c63342785d05dd
+  - ref: refs/heads/mount-fixes2
+    old: 55a0c4447827fd7e93d591a2d09428c9c7071a47
+    new: 38ff547f62c2c8e80e1ee53ee9248609a9df064b
