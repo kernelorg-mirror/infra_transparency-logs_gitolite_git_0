@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Mon, 04 Jun 2018 15:02:13 -0000
-Message-Id: <160434674868.22617.11356389808245694183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 04 Jun 2018 15:07:47 -0000
+Message-Id: <160434674876.22617.12654642681239441762@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/mount-context
-    old: 7fd80729d393a9c8b0b2b7dd3ebde6565b87ade9
-    new: 9e9bff232fa54408cd91ad0f1d045d50870a18d8
+  - ref: refs/heads/x86-cleanups-for-linus
+    old: 9b9a51354cae933f5640b5bb73bbcd32f989122f
+    new: 844ea8f62619ac2a5e47d13e3449ac197067b414
