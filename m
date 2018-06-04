@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 04 Jun 2018 11:18:57 -0000
-Message-Id: <160434674428.22617.7334872205576378651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 04 Jun 2018 11:53:07 -0000
+Message-Id: <160434674438.22617.17882867359044687817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/iomap-write
-    old: 4e39d8009dfe36ef05e94e807f313ab78b0864c3
-    new: e4be248c08047f55b25695c5a3c54ee8ce77feaf
+  - ref: refs/heads/for-linus
+    old: cdbc653a04ee692a7105a96e8dd6055d9971d45c
+    new: 7a6fc28b162bc0e48d8cef72be8226e11300317b
+  - ref: refs/heads/for-next
+    old: cdbc653a04ee692a7105a96e8dd6055d9971d45c
+    new: 7a6fc28b162bc0e48d8cef72be8226e11300317b
+  - ref: refs/heads/master
+    old: c3aceb3905b1abf98b5a026332c6e903710d6a9b
+    new: 020d249dd959f743e5d9a3b9a0f64354bda30931
