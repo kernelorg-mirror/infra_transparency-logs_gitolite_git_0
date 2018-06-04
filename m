@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 04 Jun 2018 08:50:20 -0000
-Message-Id: <160434674146.22617.12133526439002924921@gitolite.kernel.org>
+Date: Mon, 04 Jun 2018 08:53:50 -0000
+Message-Id: <160434674157.22617.5490752909035851160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/efi-core-for-linus
-    old: 03781e40890c18bdea40092355b61431d0073c1d
-    new: 83f0a7c7b265a56d757f7e3a80622e5b0b7ebc46
+  - ref: refs/heads/locking-core-for-linus
+    old: 19193bcad8dced863f2f720b1a76110bda07c970
+    new: 1b22fc609cecd1b16c4a015e1a6b3c9717484e3a
