@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Mon, 04 Jun 2018 10:22:44 -0000
-Message-Id: <160434674336.22617.14039238174952826054@gitolite.kernel.org>
+Date: Mon, 04 Jun 2018 10:28:33 -0000
+Message-Id: <160434674348.22617.6040350432246246915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: bigeasy
 repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
   - ref: refs/heads/refcount_t_irqsave
-    old: ef89e496fac61ec44e4be620596bf5f84cc73e46
-    new: 005c183250c8dadfb6d4ece9dd0b59515ec638bb
+    old: 005c183250c8dadfb6d4ece9dd0b59515ec638bb
+    new: 1d81cc14bdc4ce46385e20533fdd36615851530d
