@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 04 Jun 2018 10:16:38 -0000
-Message-Id: <160434674301.22617.17308280088323713385@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 04 Jun 2018 10:17:14 -0000
+Message-Id: <160434674312.22617.15673508411571497609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/iomap-write
-    old: e7d7feb8453953dc3e700cb6a5ef31baa126640c
-    new: 80b45a351210f418229a4a99a89c3143287c773a
+  - ref: refs/heads/master
+    old: 918fe1b3157978ada4267468008c5f89ef101e7d
+    new: 29dcea88779c856c7dc92040a0c01233263101d4
