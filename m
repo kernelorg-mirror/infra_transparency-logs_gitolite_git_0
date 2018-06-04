@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Mon, 04 Jun 2018 20:30:56 -0000
-Message-Id: <160434675736.22617.8864202692851072807@gitolite.kernel.org>
+Date: Mon, 04 Jun 2018 20:33:39 -0000
+Message-Id: <160434675744.22617.16652999929149415128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: palmer
 repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/fix-mcount_ftrace
-    old: 0000000000000000000000000000000000000000
-    new: e026498134017f3c23a6aa693137d935315de3d9
+  - ref: refs/heads/fix-memaccess_fixup
+    old: 6977983ead49d2c08f40385352d507655bc49ad2
+    new: 12eee80b764bf26cbdd40b97fed75736b603cc3e
