@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Mon, 04 Jun 2018 23:05:59 -0000
-Message-Id: <160434676037.22617.13578321560308752500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 04 Jun 2018 23:11:14 -0000
+Message-Id: <160434676048.22617.1129753764369651484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 4e1f687e302835e45e2f296392f21cfeb5671303
-    new: 34ea38ca27991466a8fff849514b4181b42ae2eb
+  - ref: refs/heads/rawhide
+    old: 7bb0d7ac593b4923dab5d5f650ecaaae517b55c7
+    new: 8e1f3c2beffa40bc19b774582db58ae3f4993a0a
+  - ref: refs/tags/kernel-4.17.0-1.fc29
+    old: 0000000000000000000000000000000000000000
+    new: 8e1f3c2beffa40bc19b774582db58ae3f4993a0a
