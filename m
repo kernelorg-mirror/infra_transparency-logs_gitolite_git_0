@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 04 Jun 2018 16:52:50 -0000
-Message-Id: <160434675150.22617.3695609586468981905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Mon, 04 Jun 2018 16:57:31 -0000
+Message-Id: <160434675160.22617.9857094357829890196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/x86-dax-for-linus
+  - ref: refs/heads/ch/git-2-18-0-rc1
     old: 0000000000000000000000000000000000000000
-    new: 8780356ef630aa577fd4daa49e49b79674711fae
+    new: 779a3a2b1ec8a255f5618719d36de8f450aeefbb
