@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 04 Jun 2018 17:43:50 -0000
-Message-Id: <160434675300.22617.179673483613029477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
+Date: Mon, 04 Jun 2018 17:44:18 -0000
+Message-Id: <160434675309.22617.15758764744359401680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: teigland
+repo: pub/scm/linux/kernel/git/teigland/linux-dlm
 changes:
-  - ref: refs/heads/fsinfo
-    old: aec5d3921ae3ddb5ca997185551620f6930cb858
-    new: 7deb844502a12bf5927f515c7eedf002af51e641
+  - ref: refs/tags/dlm-4.18
+    old: 0000000000000000000000000000000000000000
+    new: becb613f2d367ec6005f7348b4bebd1a84631658
