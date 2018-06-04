@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Mon, 04 Jun 2018 20:45:08 -0000
-Message-Id: <160434675796.22617.1015604011269235559@gitolite.kernel.org>
+Date: Mon, 04 Jun 2018 20:48:42 -0000
+Message-Id: <160434675806.22617.12663878613733056666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: palmer
 repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/fix-no_pie
-    old: 785c091d05e2201f70f9f8d2c2bd57b868c0aef6
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix-sifive_maintainers
+    old: 3dba53f384f6e261d3624da441b68a89df8fd3a9
+    new: 9c5217640e381294c76f5256933a113386971b7c
