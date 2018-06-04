@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 04 Jun 2018 14:12:45 -0000
-Message-Id: <160434674818.22617.9241709459805924617@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 04 Jun 2018 14:15:05 -0000
+Message-Id: <160434674825.22617.14147511271246598848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/affs-for-4.18-tag
-    old: 0000000000000000000000000000000000000000
-    new: 155f531b65306c951fd4e501701496e33d201dfb
+  - ref: refs/heads/master
+    old: 8284fd4cb85577eecca024fe1e7a35b39ed0f3f5
+    new: cfed0a2c98d798bed970fd450eb4d7854705b3e1
