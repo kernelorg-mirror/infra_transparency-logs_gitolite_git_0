@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 04 Jun 2018 12:17:59 -0000
-Message-Id: <160434674492.22617.14390759351983260050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 04 Jun 2018 12:18:39 -0000
+Message-Id: <160434674500.22617.214885453501472373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/iomap-write
-    old: e4be248c08047f55b25695c5a3c54ee8ce77feaf
-    new: 0a0ad5a794c331e1cba1dc9778f81c52041fbdd7
+  - ref: refs/heads/x86-asm-for-linus
+    old: 16c5055a5ff5e1ff13c5211e44514a2b1d2c1dae
+    new: 6469a0ee0a06b2ea1f5afbb1d5a3feed017d4c7a
