@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Mon, 04 Jun 2018 13:51:53 -0000
-Message-Id: <160434674662.22617.1628030232309405490@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Mon, 04 Jun 2018 13:52:19 -0000
+Message-Id: <160434674669.22617.2487139729021912064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/topic/sof-rpi-v4.14
-    old: f04523fd912ded955aea7a8d82ad0d97829a53b8
-    new: 290340e4ef9d01c92a378bf8841cbdad9e6b9c9c
+  - ref: refs/tags/edac_for_4.18
+    old: 0000000000000000000000000000000000000000
+    new: 2b9533d19eea5df5fd18786ee45858f4689a5875
