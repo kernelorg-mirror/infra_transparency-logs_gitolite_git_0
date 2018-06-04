@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 04 Jun 2018 16:59:37 -0000
-Message-Id: <160434675181.22617.12807606946841867472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Mon, 04 Jun 2018 17:03:39 -0000
+Message-Id: <160434675192.22617.10667579408684280081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: e0f86328977f07d9a0ed9b0f23f0b6fcb7f8bd03
-    new: b0a024051e17ad3bdd5f6b1e52f5c67fb6087cb9
+  - ref: refs/heads/pci/host/mobiveil
+    old: 18eb4158c840484e0a017faa8ac37db6127bc639
+    new: 1e913e58335fbc7a8da9662746dd54d6091488b8
