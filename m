@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 05 Jun 2018 18:34:04 -0000
-Message-Id: <160434678080.22617.9765442197505514724@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Tue, 05 Jun 2018 18:38:50 -0000
+Message-Id: <160434678091.22617.14835527437536495587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/tags/char-misc-4.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 01ba9fbb1328957c42b733d3548a7355dc046d75
+  - ref: refs/heads/master
+    old: 2b1f6a04f52b426158362f05eec24f6456d5fea7
+    new: 1c1ff29da6c86864e73b05d4301a2df1d161f2da
