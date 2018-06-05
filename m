@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 05 Jun 2018 06:13:34 -0000
-Message-Id: <160434676491.22617.1592934424735941688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Tue, 05 Jun 2018 06:42:00 -0000
+Message-Id: <160434676503.22617.5111992616839533429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/master
-    old: bf63e80c7bb12c64fb30f7cfb39f4b176c89be5e
-    new: 74cb53d391ed3e26db462dc19e1da12662f305e9
+  - ref: refs/tags/mmc-v4.18
+    old: 0000000000000000000000000000000000000000
+    new: 11a19d091cefe899faa946db52a7c8be73f8d2d6
