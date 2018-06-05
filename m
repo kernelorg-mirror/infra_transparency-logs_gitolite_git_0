@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Tue, 05 Jun 2018 19:08:43 -0000
-Message-Id: <160434678156.22617.11220009610286388724@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Tue, 05 Jun 2018 19:09:17 -0000
+Message-Id: <160434678165.22617.12069642076851623194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/for-4.18
-    old: 6d9d7b5d773a255a039ddc8ff85b11ec15417d28
-    new: 88e10092f6a623b88808f782b6637162b5b658fb
-  - ref: refs/heads/test-merge-for-4.18
-    old: 5691c503fe56b39dc2e7a3fcbb81364f213dbc38
-    new: a34de0875e7dd10fec1b28f67e6a5abda7742129
+  - ref: refs/heads/usb
+    old: 4ae6647fd7931a7984b2a9e7ed3c2e98dbaad107
+    new: 9d87973a3de527238b9eb1955da36132b27b02bf
