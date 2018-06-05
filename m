@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 05 Jun 2018 11:24:49 -0000
-Message-Id: <160434676978.22617.3881760371477340990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 05 Jun 2018 11:25:43 -0000
+Message-Id: <160434676991.22617.9939181552382614556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/rawhide
-    old: 8e1f3c2beffa40bc19b774582db58ae3f4993a0a
-    new: 68c6ef5b347d3b3fb238783b4f082f7ff4731e0a
-  - ref: refs/tags/kernel-4.18.0-0.rc0.git1.1.fc29
-    old: 0000000000000000000000000000000000000000
-    new: 68c6ef5b347d3b3fb238783b4f082f7ff4731e0a
+  - ref: refs/heads/for-viro
+    old: 8acda16fcd19d423f576a3eacf44be0e086ba612
+    new: c03e30790cadcaa8e88f15017a93ab4b2787cdb6
