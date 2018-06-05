@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 05 Jun 2018 09:55:38 -0000
-Message-Id: <160434676841.22617.7054051552273409905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 05 Jun 2018 10:15:56 -0000
+Message-Id: <160434676848.22617.12418574829227916728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/wip/bpf-loop-detection
-    old: f3c98ca5d9808071eafe63939837c50c04377f15
-    new: 1e9465d5c4f327593ebf385d25b19088af5b4d16
+  - ref: refs/heads/ib-mfd-gpio-pinctrl-4.19
+    old: 0000000000000000000000000000000000000000
+    new: aca429ff9d14f0f55f6d319d6bb1dfc2bbee09fe
