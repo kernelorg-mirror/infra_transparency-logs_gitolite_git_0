@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Tue, 05 Jun 2018 01:18:04 -0000
-Message-Id: <160434676137.22617.8253744625783328628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 05 Jun 2018 01:38:56 -0000
+Message-Id: <160434676146.22617.9889681751810972302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/fix-checkflags
+  - ref: refs/heads/for-next
+    old: 9d359ba7a91c4d133d11565567b7d8fa1167210c
+    new: 0f4b36a33fa9285e434c316bdd4e0d45decd3a68
+  - ref: refs/heads/xfs-4.18-merge
+    old: 9d359ba7a91c4d133d11565567b7d8fa1167210c
+    new: 0f4b36a33fa9285e434c316bdd4e0d45decd3a68
+  - ref: refs/tags/xfs-4.18-merge-6
     old: 0000000000000000000000000000000000000000
-    new: 3b15f4473302f71e8d052c879e180deab1a8d6f7
+    new: c8cdfea94b7ed02636fa0a409e4d68f67c4239cb
