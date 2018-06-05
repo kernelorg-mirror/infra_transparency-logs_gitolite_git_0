@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 05 Jun 2018 10:16:03 -0000
-Message-Id: <160434676856.22617.128764828909742389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 05 Jun 2018 10:20:58 -0000
+Message-Id: <160434676868.22617.18172418896492183339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/ib-mfd-gpio-pinctrl-v4.19
-    old: 0000000000000000000000000000000000000000
-    new: 7bf87b9db6d2d230a47fd5e8ee8e527e69668e25
+  - ref: refs/heads/master
+    old: 88c7462c52c6541fc8d0e3de792bd901388f5173
+    new: 91cf523d92136e9217384b8a366b7507f780f6e8
