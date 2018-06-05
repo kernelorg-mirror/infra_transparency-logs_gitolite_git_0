@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Tue, 05 Jun 2018 03:37:05 -0000
-Message-Id: <160434676318.22617.10182698210224299497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 05 Jun 2018 04:04:38 -0000
+Message-Id: <160434676329.22617.17446567754788752505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next
-    old: 0f4b36a33fa9285e434c316bdd4e0d45decd3a68
-    new: 829bc787c1a0403e4d886296dd4d90c5f9c1744a
-  - ref: refs/heads/xfs-4.18-merge
-    old: 0f4b36a33fa9285e434c316bdd4e0d45decd3a68
-    new: 829bc787c1a0403e4d886296dd4d90c5f9c1744a
+  - ref: refs/heads/master
+    old: 1f3f8ae01e24242e195b488e9adb8c28d1852aa5
+    new: 0d4dd4ccdb33cc42a240b5128bd7304b5257a76f
