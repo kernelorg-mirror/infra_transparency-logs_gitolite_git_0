@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 06 Jun 2018 14:05:47 -0000
-Message-Id: <160434679519.22617.14998672466225633355@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Wed, 06 Jun 2018 14:14:41 -0000
+Message-Id: <160434679529.22617.991094450176934287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/master
-    old: 641af90dce51926d0fdb6f3635296a9a12d986b6
-    new: 2c4d86abdadab19be76abecb156da7f7dc284d81
+  - ref: refs/tags/devicetree-for-4.18
+    old: 0000000000000000000000000000000000000000
+    new: 7e7ba6548e857e425ecbbcfffcd850cd05126fdc
