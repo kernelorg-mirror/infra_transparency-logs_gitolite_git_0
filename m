@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Wed, 06 Jun 2018 16:02:25 -0000
-Message-Id: <160434679770.22617.9043124671830276225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 06 Jun 2018 16:07:20 -0000
+Message-Id: <160434679780.22617.5835351652570682836@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: c0046c43348b10130ff028cc81bf9ec1fae7da7d
-    new: a44518e404c69d737767ce63e9aec9a4aa8c4dd7
+  - ref: refs/heads/master
+    old: af6c5d5e01ad9f2c9ca38cccaae6b5d67ddd241f
+    new: 135c5504a600ff9b06e321694fbcac78a9530cd4
