@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 06 Jun 2018 08:41:52 -0000
-Message-Id: <160434678959.22617.7577427601058240146@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 06 Jun 2018 08:42:13 -0000
+Message-Id: <160434678967.22617.11323779983175582017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/tags/v4.17
-    old: 0000000000000000000000000000000000000000
-    new: 42308afa917ad74c85ad01bad5ffbe04e7cc6f76
-  - ref: refs/tags/v4.17-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 757758d955574686dd47a12b9ff821ef496b21b8
-  - ref: refs/tags/v4.17-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 2710afc17affbc818249bf9a378423da6a97adb5
-  - ref: refs/tags/v4.17-rc6
-    old: 0000000000000000000000000000000000000000
-    new: f5a91149feade0213a7ec9dac8615f41f2f15027
-  - ref: refs/tags/v4.17-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 0504ece5232c8e66b5c2ef6c97c485e058ec7064
+  - ref: refs/tags/driver-core-4.18-rc1
+    old: 8c3d9bad12e3c3c3d7b1c64027fe5151227d936d
+    new: 0000000000000000000000000000000000000000
