@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Wed, 06 Jun 2018 21:15:38 -0000
-Message-Id: <160434680127.22617.10304308608159457938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Wed, 06 Jun 2018 21:18:12 -0000
+Message-Id: <160434680137.22617.15881247225112348809@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/usb
-    old: 9d87973a3de527238b9eb1955da36132b27b02bf
-    new: 78a80d26816784493a9baf4557f59d701910885b
+  - ref: refs/heads/for-next
+    old: 89c2e71123badc1e75316ccd969ee8a5c6fd921a
+    new: 4bb8b65a04273c5acd6d1e08e08b757b4e6f4913
