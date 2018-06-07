@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 07 Jun 2018 17:56:46 -0000
-Message-Id: <160434681339.22617.6149195133343144152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Thu, 07 Jun 2018 17:59:31 -0000
+Message-Id: <160434681347.22617.2104500472725200321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/master
-    old: 1c8c5a9d38f607c0b6fd12c91cbe1a4418762a21
-    new: c90fca951e90ba470a3dc6087667edffcf8db21b
+  - ref: refs/heads/usb
+    old: eefa3ef8dfad3fa8c1709effc597f54d0b29a4ca
+    new: a3e7f0e2cf295ef6429b08b0432c899b39a5eb24
