@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/linux
-Date: Thu, 07 Jun 2018 14:11:04 -0000
-Message-Id: <160434681066.22617.13876024311609168209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Thu, 07 Jun 2018 14:13:11 -0000
+Message-Id: <160434681078.22617.7734555013452161066@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/4.19/scsi-work
-    old: 0000000000000000000000000000000000000000
-    new: 00f13b512da0a2603d9905718cb16a47fa392cde
+  - ref: refs/heads/master
+    old: 885892fb378dc096693557ba4f2b875188619b36
+    new: 1c8c5a9d38f607c0b6fd12c91cbe1a4418762a21
