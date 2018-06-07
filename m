@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Thu, 07 Jun 2018 09:14:28 -0000
-Message-Id: <160434680720.22617.6305243214690392478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Thu, 07 Jun 2018 09:47:48 -0000
+Message-Id: <160434680733.22617.6021504912258423187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/tags/dmaengine-4.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: ee17026721f36dfb14037155ceb7db69c434574c
+  - ref: refs/heads/next
+    old: 6317ac75b865e62067d305733e8cf660de3b2db4
+    new: 3c660a3ec524b52c6f51fb4ffe2b2388c2b0f845
