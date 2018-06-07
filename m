@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
-Date: Thu, 07 Jun 2018 13:55:29 -0000
-Message-Id: <160434681033.22617.14192026323989441505@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+Date: Thu, 07 Jun 2018 14:04:01 -0000
+Message-Id: <160434681045.22617.15902402204263508666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/random
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
 changes:
+  - ref: refs/heads/linux-3.16.y-rc
+    old: d83f23906c09c504a393d0f86469923183bd3956
+    new: cae5edde7dde460bfab4c29ee999456df027c9e5
   - ref: refs/heads/master
-    old: 702e45cbb06dd3d4abe4672cde8ece89f130efaf
-    new: bfe80ed3d7c7697878c88d8e3cf6a23113690ab1
+    old: e6a2ab837b00f1f0ccbc920537ca9fb653591dfd
+    new: cae5edde7dde460bfab4c29ee999456df027c9e5
