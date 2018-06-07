@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Thu, 07 Jun 2018 08:55:58 -0000
-Message-Id: <160434680697.22617.4809884153989943026@gitolite.kernel.org>
+Date: Thu, 07 Jun 2018 08:56:38 -0000
+Message-Id: <160434680708.22617.14177051438229702730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: brgl
 repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/v1.0.x
-    old: 3e73e6503471341e6fc7d60a5e4b8be4a7c85aa4
-    new: ca0c70e0a9ef838b234e3331f5abd6d3ab8aed92
+  - ref: refs/tags/v1.0.2
+    old: 0000000000000000000000000000000000000000
+    new: 26e8929fcc7addcb625dbfe4c5e89865244c70d5
