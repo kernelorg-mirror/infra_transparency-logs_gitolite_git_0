@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 07 Jun 2018 14:58:37 -0000
-Message-Id: <160434681181.22617.16719086011580709978@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Thu, 07 Jun 2018 14:59:00 -0000
+Message-Id: <160434681189.22617.9058847005446563223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/tags/fsnotify_for_v4.18-rc1
+  - ref: refs/tags/v4.17-rc1
     old: 0000000000000000000000000000000000000000
-    new: 25c3dc318905475f30bc8b02f8ea3f2476966755
+    new: e4e840bef61954c255adf848501c2e568fc094a7
