@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hawk/net-next-xdp
-Date: Thu, 07 Jun 2018 13:17:12 -0000
-Message-Id: <160434680949.22617.11312739469058644414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Thu, 07 Jun 2018 13:27:01 -0000
+Message-Id: <160434680956.22617.1386568741887547759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hawk
-repo: pub/scm/linux/kernel/git/hawk/net-next-xdp
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 60e8d3e11645a1b9c4197d9786df3894332c1685
-    new: 7170e6045a6a8b33f4fa5753589dc77b16198e2d
+  - ref: refs/heads/for-4.18
+    old: 87c9fc1352a6121dc1524cfb28e62fb35e321cdd
+    new: d1eda91660f86fba96c04a305c4cb017c2d04f45
