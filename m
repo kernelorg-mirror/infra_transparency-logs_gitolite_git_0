@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Thu, 07 Jun 2018 19:56:23 -0000
-Message-Id: <160434681511.22617.13027015776187700300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 07 Jun 2018 20:13:40 -0000
+Message-Id: <160434681524.22617.2976916998728415126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/libxfs-4.18-sync
-    old: 0000000000000000000000000000000000000000
-    new: e05de95096511e8d63dd0648435d88265a2231c3
+  - ref: refs/heads/master
+    old: d715486525e9e877ecf838e5c5d81b027b61aad8
+    new: 665e9c9a0bf74b3ced3566614438aebd75c1672b
