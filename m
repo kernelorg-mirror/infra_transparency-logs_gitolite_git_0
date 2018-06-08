@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/xfsprogs-dev
-Date: Thu, 07 Jun 2018 23:47:39 -0000
-Message-Id: <160434681783.22617.16779214193376515979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 08 Jun 2018 00:59:07 -0000
+Message-Id: <160434681795.22617.13219918355972857613@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/xfsprogs-dev
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/20180607-own-parser-v5
-    old: 0000000000000000000000000000000000000000
-    new: 02b382b37380ca749f76de664c1cb299ca37b6e8
+  - ref: refs/heads/master
+    old: 6e242acddb8c70e33824757c6ceb7f4056dda234
+    new: e4bc7149c335d7ede216a3104e5f1749c690f7d6
