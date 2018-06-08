@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 08 Jun 2018 19:42:03 -0000
-Message-Id: <160434682813.22617.18007888383114269646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Fri, 08 Jun 2018 19:46:04 -0000
+Message-Id: <160434682823.22617.11987859141792392167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/jn/mpmc-wip
-    old: b3fbf6e60b2d157d2a298abe81394649309a5a03
-    new: d142a02a5f5ceafb5a5fc637e13ac1de8eef1ddf
+  - ref: refs/heads/master
+    old: f7225172f25aaf0dfd9ad65f05be8da5d6108b12
+    new: 3a979e8c07e3ee9933016368db0a55943b00a089
