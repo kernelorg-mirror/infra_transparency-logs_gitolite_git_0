@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 08 Jun 2018 15:58:44 -0000
-Message-Id: <160434682609.22617.981678384502242735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 08 Jun 2018 16:00:04 -0000
+Message-Id: <160434682616.22617.3712003531830343372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/dm-4.18-writecache-wip
-    old: f22b357348209cdf4a6226b88c0f38bf35c96829
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/dm-4.18
+    old: 1be8d9c3da01a08d1d92064abb91e4610115db11
+    new: 946d458636832ad00b557d351c55a0a120057714
