@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
-Date: Sat, 09 Jun 2018 02:07:20 -0000
-Message-Id: <160434683303.22617.3790958347592742116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/xfstests-dev
+Date: Sat, 09 Jun 2018 02:10:37 -0000
+Message-Id: <160434683313.22617.166366161447373234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/random
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/xfstests-dev
 changes:
-  - ref: refs/heads/master
-    old: bfe80ed3d7c7697878c88d8e3cf6a23113690ab1
-    new: b6d5b6ae026dc78f79c99aef48e4f6789f191b88
+  - ref: refs/heads/spdx-tags
+    old: 0000000000000000000000000000000000000000
+    new: 3805d7e97a9e62993bd6229cc73a50ec7b5fc84b
