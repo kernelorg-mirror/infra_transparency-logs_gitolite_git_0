@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Sun, 10 Jun 2018 11:25:22 -0000
-Message-Id: <160434684193.22617.4905322524910473686@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 10 Jun 2018 12:37:05 -0000
+Message-Id: <160434684201.22617.12247659137294629267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/queue-next
-    old: 4786d2a2474a9c0a5ae173fb61c11477b715df1b
-    new: cbc1905f64d3a9a76d338621c784cfa3be3959f6
-  - ref: refs/heads/queue-rc
-    old: 1d3be1dd5892ec4f37fc879eeb117d8335901ae8
-    new: fa5f6b74ea28afd38d2de6cc7a83c1fd2ddffcc7
+  - ref: refs/heads/testing
+    old: f95264115a42a16fb0bbcee228023dc3799f0477
+    new: a591525f43e7d17dc5f94f314d30f6e4da753d7b
