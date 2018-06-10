@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Sun, 10 Jun 2018 10:04:45 -0000
-Message-Id: <160434684164.22617.2680217449297883255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sun, 10 Jun 2018 11:21:27 -0000
+Message-Id: <160434684174.22617.5836188716800079711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: b04e217704b7f879c6b91222b066983a44a7a09f
-    new: 29dcea88779c856c7dc92040a0c01233263101d4
-  - ref: refs/heads/queue-next
-    old: cfec1f6be6dc88c4c337bc96e1694cffc7f15bb6
-    new: 4786d2a2474a9c0a5ae173fb61c11477b715df1b
-  - ref: refs/heads/queue-rc
-    old: ca9bb00593ad62a886b5eb33183f43b4ec2492e5
-    new: 1d3be1dd5892ec4f37fc879eeb117d8335901ae8
+  - ref: refs/heads/bleeding-edge
+    old: b5cc5facb0754dfe1f0d2efe6bd5a442f362650f
+    new: a3c0a7a79d57184a6b73ba01cab870753a241325
+  - ref: refs/heads/linux-next
+    old: 44ea343ac64872d1a3f4f365456dc139294c5d7c
+    new: a3c0a7a79d57184a6b73ba01cab870753a241325
