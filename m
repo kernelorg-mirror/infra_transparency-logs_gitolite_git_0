@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 10 Jun 2018 11:21:27 -0000
-Message-Id: <160434684174.22617.5836188716800079711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Sun, 10 Jun 2018 11:25:12 -0000
+Message-Id: <160434684182.22617.11404101049951081454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: b5cc5facb0754dfe1f0d2efe6bd5a442f362650f
-    new: a3c0a7a79d57184a6b73ba01cab870753a241325
-  - ref: refs/heads/linux-next
-    old: 44ea343ac64872d1a3f4f365456dc139294c5d7c
-    new: a3c0a7a79d57184a6b73ba01cab870753a241325
+  - ref: refs/heads/rdma-next
+    old: 704d0b5f316c2828a9d88df0678905f26df9c06f
+    new: 29b2681c4e3237505a45937b959fbba230ca03a0
+  - ref: refs/heads/testing/rdma-next
+    old: a9ac909d2c5b134ecbde2d03cb29defb3781dfae
+    new: 2fc918f973ed19e83bb1f745bce2ddd1409d98e3
