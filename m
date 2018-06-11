@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 11 Jun 2018 16:39:42 -0000
-Message-Id: <160434685388.22617.14676640394861606917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 11 Jun 2018 17:11:24 -0000
+Message-Id: <160434685399.22617.3327212441971463783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/tags/f2fs-for-4.18
-    old: 0000000000000000000000000000000000000000
-    new: 5554577439ee6d76ac79b822bcff9dd28fda5910
+  - ref: refs/heads/wip/jgg-for-rc
+    old: ec50248b11fa0fe1470e2149141bccbd8db8889e
+    new: 0000000000000000000000000000000000000000
