@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Mon, 11 Jun 2018 05:31:01 -0000
-Message-Id: <160434684665.22617.12480751846919432043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 11 Jun 2018 06:18:50 -0000
+Message-Id: <160434684673.22617.1555979490276870418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/for-next
-    old: 7ce1b53b1b5d5326389eb04b906cd63a25eaaa37
-    new: 3cedc8797b9c0f2222fd45a01f849c57c088828b
+  - ref: refs/heads/master
+    old: 74cb53d391ed3e26db462dc19e1da12662f305e9
+    new: e09f15090d035fcfaa52da80e24374c4f983e495
