@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Mon, 11 Jun 2018 19:02:26 -0000
-Message-Id: <160434685645.22617.11433053767697918364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 11 Jun 2018 19:21:15 -0000
+Message-Id: <160434685654.22617.11282922150356415537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 3e5524907b43337e82a24afbc822078daf7a868f
-    new: 6f333ff2fb28add6d54e9526b8dfdf47bc2b7a9a
-  - ref: refs/heads/next
-    old: 61856ae69a2ceb241a90e47953e18f218e4d5f2f
-    new: cf134e6275fb00cef961da8ad3e4022f63b9a0c4
-  - ref: refs/heads/pu
-    old: fc16284eae5b5a7c4786612ba2c254f3f23b1086
-    new: b1162ec3c3995a671c1153f9d02dee4efdb8b50b
+  - ref: refs/heads/pci
+    old: 25b1d45a1975fd8624c37b5bf42e8502ccf53460
+    new: 11c39b5cd966ddc067a1ca0c5392ec9b666c45b7
+  - ref: refs/tags/for_autotest
+    old: f65ec7608b9b07cae0f3e3ce4ebcd156d952a695
+    new: 6a8eaa7d447c9b56e633cde141d3f40f318bfe08
+  - ref: refs/tags/for_autotest_next
+    old: f65ec7608b9b07cae0f3e3ce4ebcd156d952a695
+    new: 6a8eaa7d447c9b56e633cde141d3f40f318bfe08
+  - ref: refs/tags/for_upstream
+    old: f65ec7608b9b07cae0f3e3ce4ebcd156d952a695
+    new: 6a8eaa7d447c9b56e633cde141d3f40f318bfe08
