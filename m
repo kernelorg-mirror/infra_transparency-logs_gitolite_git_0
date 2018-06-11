@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 11 Jun 2018 14:32:41 -0000
-Message-Id: <160434685151.22617.110459934686377072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 11 Jun 2018 14:38:32 -0000
+Message-Id: <160434685160.22617.18425806227962065014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/erp-noupstream
+  - ref: refs/heads/renesas/spdx
     old: 0000000000000000000000000000000000000000
-    new: 9d92714640f9b0d8547d43eaa0dde3045cf250e3
+    new: bff6d3c69799f2ae8d663eb15e3af081a5ef3022
