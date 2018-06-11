@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 11 Jun 2018 17:30:52 -0000
-Message-Id: <160434685428.22617.14726422320117999985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djiang/linux
+Date: Mon, 11 Jun 2018 17:31:59 -0000
+Message-Id: <160434685436.22617.13598864856331525999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: djiang
+repo: pub/scm/linux/kernel/git/djiang/linux
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo-4.18-20180611
+  - ref: refs/heads/djiang5/ntb-github
     old: 0000000000000000000000000000000000000000
-    new: a846c1359b5d297c243a4606784c42091daf0105
+    new: 0cb50f3cc40ebb8ee7ed42ace17f08fbd2804b1e
