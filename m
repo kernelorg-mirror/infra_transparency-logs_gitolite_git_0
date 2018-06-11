@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Mon, 11 Jun 2018 13:25:50 -0000
-Message-Id: <160434685015.22617.16084403946658078372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 11 Jun 2018 13:27:20 -0000
+Message-Id: <160434685022.22617.8035724287690008986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/v4.17-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 2010cd502831cd3e64db447fd892821446d92d0a
-  - ref: refs/tags/v4.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 51b71dd7b97fb2f1605cba6277e72322fdf35d04
-  - ref: refs/tags/v4.17-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 757758d955574686dd47a12b9ff821ef496b21b8
-  - ref: refs/tags/v4.17-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 2710afc17affbc818249bf9a378423da6a97adb5
-  - ref: refs/tags/v4.17-rc6
-    old: 0000000000000000000000000000000000000000
-    new: f5a91149feade0213a7ec9dac8615f41f2f15027
+  - ref: refs/heads/for-linus
+    old: d4d5a1cd298e67cb68cca8dc7dd1ea3942cce3ff
+    new: 6d531e7b972cb62ded011c2dfcc2d9f72ea6c421
+  - ref: refs/heads/for-next
+    old: d4d5a1cd298e67cb68cca8dc7dd1ea3942cce3ff
+    new: 6d531e7b972cb62ded011c2dfcc2d9f72ea6c421
+  - ref: refs/heads/master
+    old: 3248e54292f93e1bf7b9ff084918d79dd6f655f8
+    new: 12a315743127efab3fe7b0d19752cbce55a0a9e1
