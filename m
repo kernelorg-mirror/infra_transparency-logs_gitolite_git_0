@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Mon, 11 Jun 2018 14:56:05 -0000
-Message-Id: <160434685216.22617.14682870601979945339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Mon, 11 Jun 2018 14:59:16 -0000
+Message-Id: <160434685225.22617.6450691070339743194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/mktme/wip
-    old: 97cecf237a74775db0b76f6edb3055cd90b941d3
-    new: d10f4fbba635cf0c128cf9cdf22ac7599c35dc5e
+  - ref: refs/heads/signal
+    old: af57dd6afc7af1ef8c9a57920473ea8c12a4e67e
+    new: 0000000000000000000000000000000000000000
