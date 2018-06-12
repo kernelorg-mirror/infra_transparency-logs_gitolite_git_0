@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
-Date: Tue, 12 Jun 2018 07:43:27 -0000
-Message-Id: <160434686138.22617.15602074391303592466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Tue, 12 Jun 2018 08:10:50 -0000
+Message-Id: <160434686147.22617.849030652879291381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/perf-aux-sampling
-    old: a0b045da4e6f9557dd0315074cf30e9e520e2477
-    new: 6ba9b9fd41f66ea2cc18abb488bdb895567373a8
+  - ref: refs/heads/usb
+    old: caf592c551387738a4be475edfa14ede0ea8c98a
+    new: 8cf6e84e2a6bb529bc26c393610e5fdbb8db75dd
