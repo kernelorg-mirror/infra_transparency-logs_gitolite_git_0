@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Tue, 12 Jun 2018 16:44:05 -0000
-Message-Id: <160434686998.22617.8717179191232752067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 12 Jun 2018 16:44:31 -0000
+Message-Id: <160434687011.22617.15135215096699489958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/mkfs-config
-    old: 0000000000000000000000000000000000000000
-    new: 0aa49031214b367f38c8dafef5f50d02c0fc4731
+  - ref: refs/heads/linux-4.9.y
+    old: 3c3d05fc6e6653bdf9f7fb3fb6922b199c7ba3ec
+    new: 07523fbb2706be61278e5c35222c305023dd771d
