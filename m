@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Tue, 12 Jun 2018 16:14:23 -0000
-Message-Id: <160434686927.22617.4096335995728407733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 12 Jun 2018 16:18:22 -0000
+Message-Id: <160434686941.22617.14400103490623079919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/pwm/for-4.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 57efcdc2c600b264e6a5957c408070cc4eb0def5
+  - ref: refs/heads/master
+    old: e6d488dc61d477b5265fc5229ea454b58cd43666
+    new: 5f06a322bc42cc7531b10398834454ace2a6f264
