@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 12 Jun 2018 21:54:27 -0000
-Message-Id: <160434687273.22617.17612833432765554260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Tue, 12 Jun 2018 22:00:25 -0000
+Message-Id: <160434687285.22617.7452150385673231696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/timers/urgent
-    old: c60c32a5775615d5456a09527aaa12e4a109c3da
-    new: a26ed66c20f080c510fcf5bd448bce204f2c19d7
+  - ref: refs/heads/usb
+    old: 8cf6e84e2a6bb529bc26c393610e5fdbb8db75dd
+    new: bba408bc90639e8931c1527444d811b5510e1993
