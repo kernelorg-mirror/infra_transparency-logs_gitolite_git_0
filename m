@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Tue, 12 Jun 2018 14:16:08 -0000
-Message-Id: <160434686636.22617.9293712962025310557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hawk/net-next-xdp
+Date: Tue, 12 Jun 2018 14:29:51 -0000
+Message-Id: <160434686646.22617.2152229860958575505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: hawk
+repo: pub/scm/linux/kernel/git/hawk/net-next-xdp
 changes:
-  - ref: refs/heads/rdma-next
-    old: a12a3e3db0f2d80ce8cee2d41ac3448d7102d72b
-    new: d44c85899028ecee6c7c2417c9d175c30b994f72
+  - ref: refs/heads/xdp_paper01
+    old: 5be3ebfdfa2636a0f190f79ed86cc04dfc48a2e7
+    new: 8b314e06b52b811171d26cf67e64ac16105596f1
