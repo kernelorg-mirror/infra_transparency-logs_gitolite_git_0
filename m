@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Tue, 12 Jun 2018 20:32:14 -0000
-Message-Id: <160434687200.22617.10591530810108053674@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 12 Jun 2018 20:33:20 -0000
+Message-Id: <160434687211.22617.9962983776305546422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/topic/sof-upstream
-    old: 2e88276c0dbb6b165be8ad057faed35a40822174
-    new: e3b74daa5c19026da58f9cf68fdd3400ecc47220
+  - ref: refs/heads/master
+    old: 763f96944c954ce0e00a10a7bdfe29adbe4f92eb
+    new: 19785cf93b6c4252981894394f2dbd35c5e5d1ec
