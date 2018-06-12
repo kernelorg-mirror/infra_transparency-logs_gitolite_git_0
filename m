@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
-Date: Tue, 12 Jun 2018 10:29:49 -0000
-Message-Id: <160434686296.22617.16500220623980058682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 12 Jun 2018 10:35:11 -0000
+Message-Id: <160434686307.22617.17486070817163950271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/linux-stk
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/ipsec-next-xfrmi3
-    old: 59bd2f099a9d0f396c3652870de2944c171230e2
-    new: 3a3d5899374f3d4b7e8bb43b3600f30475e5342a
+  - ref: refs/heads/master
+    old: b92f7c976d9dc17baf328ddb249ff59e01c5ee39
+    new: 1673822151c3c59ee77df1dc05f5b419ccc84c5c
