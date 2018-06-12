@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/xfsprogs-dev
-Date: Tue, 12 Jun 2018 00:28:58 -0000
-Message-Id: <160434685978.22617.6339080430272887038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 12 Jun 2018 00:32:53 -0000
+Message-Id: <160434685986.22617.3553998312759005860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/xfsprogs-dev
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/20180611-own-parser-v6
-    old: 0000000000000000000000000000000000000000
-    new: 3447899a81f3c56171ae2a6e9bf387455ed98620
+  - ref: refs/heads/master
+    old: 3f2d67b6bd24c615cfe3a6d793613bb2838dd9b9
+    new: 93ba168ad4c771b9b37bd28230fc5e7f285ccff9
