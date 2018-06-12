@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 12 Jun 2018 15:19:03 -0000
-Message-Id: <160434686860.22617.5643795382618276032@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Tue, 12 Jun 2018 15:18:19 -0000
+Message-Id: <160434686870.22617.1924584555884985832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/timers/urgent
-    old: 5596fe34495cf0f645f417eb928ef224df3e3cb4
-    new: c60c32a5775615d5456a09527aaa12e4a109c3da
+  - ref: refs/heads/linux-4.9.y
+    old: 0000000000000000000000000000000000000000
+    new: 3c3d05fc6e6653bdf9f7fb3fb6922b199c7ba3ec
