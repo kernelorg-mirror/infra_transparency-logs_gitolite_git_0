@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 13 Jun 2018 10:51:46 -0000
-Message-Id: <160434687850.22617.8813920864613258615@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 13 Jun 2018 11:01:19 -0000
+Message-Id: <160434687858.22617.10048278067011107621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/linux-next
-    old: 8efcf34a263965e471e3999904f94d1f6799d42a
-    new: f5b7769eb0400ec5217a47e41148a9f816ca1f9f
+  - ref: refs/heads/fixes-for-v4.18
+    old: 977d5ba4507dfe5b1346597ee57750262d8d2b19
+    new: 0000000000000000000000000000000000000000
