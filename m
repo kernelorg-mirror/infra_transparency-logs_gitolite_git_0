@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 13 Jun 2018 10:19:09 -0000
-Message-Id: <160434687816.22617.8179054972343538009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Wed, 13 Jun 2018 10:39:57 -0000
+Message-Id: <160434687823.22617.4111404355476153188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/wip-luks2
-    old: e436e5db9ff8284ac323854d0bcdecad1c3e828c
-    new: cc9950629b52aef77f53e04107f54138203ce911
+  - ref: refs/heads/rdma-next
+    old: 74723ee87a4f7faafbda0844a2585359b989c374
+    new: a48b7139f548c0904696f4dae92de18dbb614b85
