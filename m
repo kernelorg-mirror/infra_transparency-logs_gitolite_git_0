@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 13 Jun 2018 13:39:57 -0000
-Message-Id: <160434688035.22617.1676215743809723185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hawk/net-next-xdp
+Date: Wed, 13 Jun 2018 13:39:59 -0000
+Message-Id: <160434688048.22617.1262341649362108711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: hawk
+repo: pub/scm/linux/kernel/git/hawk/net-next-xdp
 changes:
-  - ref: refs/heads/master
-    old: dfc0e0a6f4ae386cd5ad516356355e4fc790e60e
-    new: 7008a457a411e99a693cd326cd0bf0f712fcf45d
+  - ref: refs/heads/xdp_paper01
+    old: 8b314e06b52b811171d26cf67e64ac16105596f1
+    new: e641995a1e18f12fa3ffa4aac405dd8e9135e0e9
