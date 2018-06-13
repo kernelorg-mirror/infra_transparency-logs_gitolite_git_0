@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Wed, 13 Jun 2018 11:17:34 -0000
-Message-Id: <160434687865.22617.6430106288207690364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 13 Jun 2018 11:19:20 -0000
+Message-Id: <160434687871.22617.7932691997597453806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/apparmor-pr-2018-06-13
+  - ref: refs/heads/fixes-for-v4.18
     old: 0000000000000000000000000000000000000000
-    new: 227d54dc0dc233b831709bfab473716978916085
+    new: 977d5ba4507dfe5b1346597ee57750262d8d2b19
