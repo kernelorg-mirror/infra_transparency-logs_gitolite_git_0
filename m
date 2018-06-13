@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Wed, 13 Jun 2018 13:44:05 -0000
-Message-Id: <160434688057.22617.10966273498831511119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 13 Jun 2018 13:45:11 -0000
+Message-Id: <160434688068.22617.5083260831788923295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/for-4.18/upstream-fixes
-    old: 059d2516fbedbd15494dfa0b7c02c511c5c569b1
-    new: 8f4ec1289a2ff21843623fb4de4e476904213fc7
+  - ref: refs/heads/master
+    old: 7008a457a411e99a693cd326cd0bf0f712fcf45d
+    new: 116927b834f96df49a4e4cf8346639964ec790e7
