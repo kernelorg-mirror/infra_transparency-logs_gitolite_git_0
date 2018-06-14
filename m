@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Thu, 14 Jun 2018 09:05:13 -0000
-Message-Id: <160434689252.22617.1756019635675468876@gitolite.kernel.org>
+Date: Thu, 14 Jun 2018 09:06:52 -0000
+Message-Id: <160434689263.22617.14423603759573301328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,147 +11,483 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/tags/v4.14.1
+  - ref: refs/tags/backport/v4.14.40/adv7511-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 62b0ea074a9aeec15ea2217a97273070101bf185
-  - ref: refs/tags/v4.14.10
+    new: e5e4bae4183c429362304ec9c6782e2f808c71a7
+  - ref: refs/tags/backport/v4.14.40/adv7511-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 8d61da012df4d24863991725a154177cef4598d9
-  - ref: refs/tags/v4.14.11
+    new: e5e4bae4183c429362304ec9c6782e2f808c71a7
+  - ref: refs/tags/backport/v4.14.40/ak4642-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: bba771cd01574dcb72718c299744af65bca326d6
-  - ref: refs/tags/v4.14.12
+    new: fc72a4171174dd6b7ddefe5eeaa12cec9a162704
+  - ref: refs/tags/backport/v4.14.40/ak4642-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 363006cb13d1e725363670e1ce96060c925a6ac8
-  - ref: refs/tags/v4.14.13
+    new: fc72a4171174dd6b7ddefe5eeaa12cec9a162704
+  - ref: refs/tags/backport/v4.14.40/arch-timer-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 85190b5c24f0b42b46c35fd4cd98c6739a5106e8
-  - ref: refs/tags/v4.14.14
+    new: 3780b0a69b86a731933cd2d55eba747609fc31e2
+  - ref: refs/tags/backport/v4.14.40/at24-to-v4.16
     old: 0000000000000000000000000000000000000000
-    new: 6b1034b3017f30b506344322cddc0d4acac752dd
-  - ref: refs/tags/v4.14.15
+    new: bfbbcd34a9ac89f963408a5b484cfbc1315f8529
+  - ref: refs/tags/backport/v4.14.40/at24-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 6d5639ea271e421975daff84821cadcfa6042852
-  - ref: refs/tags/v4.14.16
+    new: 71f5751852d96b90a14df9910397aa2ac125eba5
+  - ref: refs/tags/backport/v4.14.40/cpg-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: e47d989b56c34789f62591ce264e57b4bf04278e
-  - ref: refs/tags/v4.14.17
+    new: 29028a75c1f2e150ba0e0c949634c43c222a61ea
+  - ref: refs/tags/backport/v4.14.40/cpg-to-v4.16
     old: 0000000000000000000000000000000000000000
-    new: d8acf0314ed3903984c306b0f7723ba3c7f991a9
-  - ref: refs/tags/v4.14.18
+    new: 2f631b7d5a59ebd7282ffdba9b4a9b8d26a36536
+  - ref: refs/tags/backport/v4.14.40/cpg-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 5d1cb774b1cfbf7866fafc1e73fe71280d2206c4
-  - ref: refs/tags/v4.14.19
+    new: c72a47ab1f3b802fc9cc50afd2002ae9af3d39a2
+  - ref: refs/tags/backport/v4.14.40/drm-tilcdc-compat-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 1339a5670c76db0f4591d6443817399b0cd0fbc5
-  - ref: refs/tags/v4.14.2
+    new: f0d8d4615a15eb2bc5548f5a217ed1d02f252490
+  - ref: refs/tags/backport/v4.14.40/dw-hdmi-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 8292fd8d726105abc01dae26d0a2cddcf53d4e0f
-  - ref: refs/tags/v4.14.20
+    new: 55f576fb5bd79f80e76919ed561307db2e5b16b9
+  - ref: refs/tags/backport/v4.14.40/dw-hdmi-to-v4.16
     old: 0000000000000000000000000000000000000000
-    new: 32d9109a8ea5fe27f9ead5a27da133d915aee20f
-  - ref: refs/tags/v4.14.21
+    new: 466dbf0f2356f3f5fd2c5a016811ffc9124d77d9
+  - ref: refs/tags/backport/v4.14.40/dw-hdmi-to-v4.17
     old: 0000000000000000000000000000000000000000
-    new: 79d5512ab55d5941248db9ad8c65607057831fa2
-  - ref: refs/tags/v4.14.22
+    new: 270721614d13fed9cbe0e4cae3e1ad54d02c2e31
+  - ref: refs/tags/backport/v4.14.40/dw-hdmi-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 8d22ce12f6a75e57f58bf0247b76c3bf5063d717
-  - ref: refs/tags/v4.14.23
+    new: 99d6d8596204e83137c4f33cd13fcd969eb1ad49
+  - ref: refs/tags/backport/v4.14.40/fsi-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 6edf6f0927c40fc2e54658ddb824d286d015365a
-  - ref: refs/tags/v4.14.24
+    new: 3d864e5c1d9e0b9a75c6ec1e7cd59d5029238105
+  - ref: refs/tags/backport/v4.14.40/fsi-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 8c78ae02e96fe4193b585b957c79cbd26e668fec
-  - ref: refs/tags/v4.14.25
+    new: 3d864e5c1d9e0b9a75c6ec1e7cd59d5029238105
+  - ref: refs/tags/backport/v4.14.40/gen3-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 27ce2a5395bd742c7bc2366c4195ada2f47e8a04
-  - ref: refs/tags/v4.14.26
+    new: 5c4b51ae519a4e15ffd1f89b9f44894f563fc608
+  - ref: refs/tags/backport/v4.14.40/gen3-to-v4.16
     old: 0000000000000000000000000000000000000000
-    new: 9d760dedb949debdbc7c810196932da570e83139
-  - ref: refs/tags/v4.14.27
+    new: 0989966ddd5ccb30bc7fccf1c42ba4025ea24bc0
+  - ref: refs/tags/backport/v4.14.40/gen3-to-v4.17
     old: 0000000000000000000000000000000000000000
-    new: 8b91e6d6442abb1b79f37e0e367f193a8e479a53
-  - ref: refs/tags/v4.14.28
+    new: a354f272b1f4279592064da4e49ab73a5e34915d
+  - ref: refs/tags/backport/v4.14.40/gpio-em-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: a3b0bc84f22ac46708f9b121993fbf74c4a8b329
-  - ref: refs/tags/v4.14.29
+    new: 195797012053f99dff3f640c4c40a1d44d99c580
+  - ref: refs/tags/backport/v4.14.40/gpio-em-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 30eee1319dbfaf3b158ced1c8ad2ed36f9f01fbe
-  - ref: refs/tags/v4.14.3
+    new: 0ff347d79e1c39939ad9ad6a2874d8b198a09f9b
+  - ref: refs/tags/backport/v4.14.40/gpio-keys-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: cbdb1ecddf8a00971c99fc929b82c2c7b3c59721
-  - ref: refs/tags/v4.14.30
+    new: f090ef5fc4b41452b67bfdf206d4d926c766fdc7
+  - ref: refs/tags/backport/v4.14.40/gpio-keys-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 740ac5b34209066456c69eb79f42b2b440417ee3
-  - ref: refs/tags/v4.14.31
+    new: 0a1d3ba40cca4f804ec162367b451300a677b991
+  - ref: refs/tags/backport/v4.14.40/gpio-rcar-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: a77e5c541e8d37d9dec7bd4cd4620502eca67bda
-  - ref: refs/tags/v4.14.32
+    new: a2ae5ecb4565ecbfa4d2270c3ebc50385f5ca6ca
+  - ref: refs/tags/backport/v4.14.40/gpio-rcar-to-v4.16
     old: 0000000000000000000000000000000000000000
-    new: fe253eca3592385fd8872edf6ee4d170971a7be6
-  - ref: refs/tags/v4.14.33
+    new: 83e21d7836412fdf8bab45529a23ce3da1133e38
+  - ref: refs/tags/backport/v4.14.40/gpio-rcar-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 62e7534b7933d68639a233b09b238d9e4b27d303
-  - ref: refs/tags/v4.14.34
+    new: 8ee50f690ad737d1f12d71e8754c88175e39fb64
+  - ref: refs/tags/backport/v4.14.40/gpio-regulator-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: acdaec7baa3d66c29387082148cd7ab451f2fc5c
-  - ref: refs/tags/v4.14.35
+    new: 540d044191e20ea240b13e7df7e323fd297c1c58
+  - ref: refs/tags/backport/v4.14.40/i2c-rcar-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 49feb14589298cca49fe1e43ee6c21108abf4289
-  - ref: refs/tags/v4.14.36
+    new: 8c941b366ba5199ee2eb58ac91193a46fe27633e
+  - ref: refs/tags/backport/v4.14.40/i2c-rcar-to-v4.16
     old: 0000000000000000000000000000000000000000
-    new: b5f52c171bdaac026fe36c876a1c8f53ce6c896a
-  - ref: refs/tags/v4.14.37
+    new: e711350428a431a5e8ac7ed2ea8257ac36b77b88
+  - ref: refs/tags/backport/v4.14.40/i2c-rcar-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 4ae7982a78155145903e126711b5aa28413dccf7
-  - ref: refs/tags/v4.14.38
+    new: d8e6533f4215c16230b4d4d81f173ce54ac5eaa3
+  - ref: refs/tags/backport/v4.14.40/i2c-riic-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: af266cac71d289a4c320a342094fc6d7a350aa73
-  - ref: refs/tags/v4.14.39
+    new: 32bb54ae9697880a4e4afb0eb73ccefc142480b7
+  - ref: refs/tags/backport/v4.14.40/i2c-sh-mobile-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 1fe0c9a77f3a80779438d1bbcf7e60f31731122e
-  - ref: refs/tags/v4.14.4
+    new: 54ebd434985d2f8b293a9070e9ec57d5e782d1c6
+  - ref: refs/tags/backport/v4.14.40/i2c-sh-mobile-to-v4.16
     old: 0000000000000000000000000000000000000000
-    new: 1de470731b3d354b8950e814a1025405f1325c2b
-  - ref: refs/tags/v4.14.40
+    new: 550b220d88976da640a8fa05657495191ead69f4
+  - ref: refs/tags/backport/v4.14.40/i2c-sh-mobile-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 60d29d88de295f9526da360a7fa041eeb99c8c0c
-  - ref: refs/tags/v4.14.41
+    new: 6045c00251bc6128c717ba98dbdcc873d6772481
+  - ref: refs/tags/backport/v4.14.40/ipmmu-vmsa-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 61bfcb754d844e5a3c7a22d8a96bca57e65364af
-  - ref: refs/tags/v4.14.42
+    new: 6897b56b4aa0220987f1ce149474f27708333e13
+  - ref: refs/tags/backport/v4.14.40/ipmmu-vmsa-to-v4.16
     old: 0000000000000000000000000000000000000000
-    new: b59b83a048eea9497992faf6f4c6cd2134e1b65a
-  - ref: refs/tags/v4.14.43
+    new: 276bbcee982788adb49c3d261e791f39ae808aa1
+  - ref: refs/tags/backport/v4.14.40/ipmmu-vmsa-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 7bb479f12beaf5406360f7520ccbdfe7f602cb05
-  - ref: refs/tags/v4.14.44
+    new: b132be48f33e589726fd6011e1a92dbcc23885ec
+  - ref: refs/tags/backport/v4.14.40/irq-gic-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 4b329883694c389b55b7b4718ea4aeae781086ca
-  - ref: refs/tags/v4.14.45
+    new: f0d538df41f53e0d8164aca5c8eef1739f9520a3
+  - ref: refs/tags/backport/v4.14.40/irq-gic-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 30fc6e793be660f9ab2a558356faf2dbe3eb1990
-  - ref: refs/tags/v4.14.46
+    new: e63c10575c830f4989bcd826dbc8ea2318b5d3be
+  - ref: refs/tags/backport/v4.14.40/irq-renesas-intc-irqpin-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: d3a5499bde99e48db14a1f75dc041891d638a904
-  - ref: refs/tags/v4.14.47
+    new: cecc4515bc09ae9aa8131a4561c0b37ff05b0e65
+  - ref: refs/tags/backport/v4.14.40/irq-renesas-intc-irqpin-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 66b360bb57fa84f062a00424402ac2f3b6343b8e
-  - ref: refs/tags/v4.14.48
+    new: bdbd09b4e23c27ae6a19940fdd5b7a15a2d8dc67
+  - ref: refs/tags/backport/v4.14.40/irq-renesas-irqc-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: a254a4c6cf985a4c48bcdeac8a43ae749737cbd2
-  - ref: refs/tags/v4.14.5
+    new: 2d88ebd11f64266205a141291f4c6e6fa202888e
+  - ref: refs/tags/backport/v4.14.40/irq-renesas-irqc-to-v4.16
     old: 0000000000000000000000000000000000000000
-    new: 4bfdf6ac076bea470e265a4beb1b03c10579617d
-  - ref: refs/tags/v4.14.6
+    new: c90a297593625121cd401b65ae0820ac1271bbce
+  - ref: refs/tags/backport/v4.14.40/irq-renesas-irqc-to-v4.17-rc7
     old: 0000000000000000000000000000000000000000
-    new: 5ff979c9642ecbf9b677014288a0ff8fb7721d6f
-  - ref: refs/tags/v4.14.7
+    new: efce2565dda6b527f797ed7722cd274238836022
+  - ref: refs/tags/backport/v4.14.40/m25p80-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 9c0170133be3b3fa97f4c46df64d1e81a4323b4d
-  - ref: refs/tags/v4.14.8
+    new: 6da80f10a287ae766883dd7952e92515a30f8615
+  - ref: refs/tags/backport/v4.14.40/m25p80-to-v4.16
     old: 0000000000000000000000000000000000000000
-    new: d74fe19a757dbda96e5c92e5bf16286719fff144
-  - ref: refs/tags/v4.14.9
+    new: 034792ab7801f621f01953570da9fb1b45a17eaf
+  - ref: refs/tags/backport/v4.14.40/mach-shmobile-to-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 868a56d129195ab464cfd3f880be5b663043bf4f
+    new: e6ef49e4c9fce43d7e8459080876e3fe47f0e736
+  - ref: refs/tags/backport/v4.14.40/mach-shmobile-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: ff566620904c0423dc4c461845983702d893f686
+  - ref: refs/tags/backport/v4.14.40/mach-shmobile-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: e84fbf6ed41bf75f15e038611e6efa897e249864
+  - ref: refs/tags/backport/v4.14.40/of-overlay-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: ce039561be812fabfc133b565c4752d6017fe123
+  - ref: refs/tags/backport/v4.14.40/of-overlay-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 0a5ac5f322d966ab2bb2c5f1b381a986d403bd4e
+  - ref: refs/tags/backport/v4.14.40/of-overlay-to-v4.17
+    old: 0000000000000000000000000000000000000000
+    new: 23c9e5fd93b759c9f1bff380c0764890e6959278
+  - ref: refs/tags/backport/v4.14.40/pci-rcar-gen2-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 9e5fca68760a08dcea9792e22fa909c06f2c0f97
+  - ref: refs/tags/backport/v4.14.40/pci-rcar-gen2-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 9e5fca68760a08dcea9792e22fa909c06f2c0f97
+  - ref: refs/tags/backport/v4.14.40/pci-rcar-gen2-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 11edc64f1872e6af9bc847c57572b27d289c518d
+  - ref: refs/tags/backport/v4.14.40/pcie-rcar-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 0dee27477e6c4ffaf2b33ab063aa459c5b482bea
+  - ref: refs/tags/backport/v4.14.40/pcie-rcar-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: e0c69d0ad1ef6c2992e2aca519544831f5c7171f
+  - ref: refs/tags/backport/v4.14.40/pcie-rcar-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 768426a03335f7ea0a14ddb9279cf8104626a404
+  - ref: refs/tags/backport/v4.14.40/phy-micrel-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 5a1ad67850215b99ddc4b572356140868ef35d61
+  - ref: refs/tags/backport/v4.14.40/phy-micrel-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: cfefd594ed0e2c7f66dc4696b7186f1173fef9f9
+  - ref: refs/tags/backport/v4.14.40/phy-micrel-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 9e8e6e5e7ebebe393ccd19106a762d2ff65978a2
+  - ref: refs/tags/backport/v4.14.40/phy-rcar-gen2-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 7fcaf8302f87a6c67354abe8ce9dd601f5d4c70f
+  - ref: refs/tags/backport/v4.14.40/phy-rcar-gen2-usb-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: db15e343c2de3bc4a1c7f5e0bc26548103259665
+  - ref: refs/tags/backport/v4.14.40/phy-rcar-gen3-usb2-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 8cf7bb40ed79a7747f4acf5ddc404f2a2e83d630
+  - ref: refs/tags/backport/v4.14.40/phy-rcar-gen3-usb2-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: ef801daed2290e286b394ded705cea61d29fc370
+  - ref: refs/tags/backport/v4.14.40/pwm-rcar-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: fbb7e6c0b110da2a4b8e1654043ac6010d3ba365
+  - ref: refs/tags/backport/v4.14.40/pwm-rcar-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 9ef3bb9b37d8f85a19917cf8097eb8ae7f374ddf
+  - ref: refs/tags/backport/v4.14.40/pwm-renesas-tpu-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 9c5387c4b3ebadba80c77a54b7984ffb92a6de36
+  - ref: refs/tags/backport/v4.14.40/ravb-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: aafd3946b0b8266cdba85cc0199c8fa90c0567a0
+  - ref: refs/tags/backport/v4.14.40/ravb-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: d86cf60e3a3b0d8343618b47f62356e1e3a9f2a6
+  - ref: refs/tags/backport/v4.14.40/ravb-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 138f86c77b9292bc17cd8b55182dbb07126df1c3
+  - ref: refs/tags/backport/v4.14.40/rcar-can-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 75ca7b7d247e4a7734c2c314b09244b6efb35c1b
+  - ref: refs/tags/backport/v4.14.40/rcar-canfd-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: f5a6986f1a634bb89a80775457004f6d16fbd218
+  - ref: refs/tags/backport/v4.14.40/rcar-dmac-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 885c97fddee2bb2daa6b9f2622bacdd03b65fe2b
+  - ref: refs/tags/backport/v4.14.40/rcar-dmac-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 03d835dc6024e523f670306ff4cfdbf0413ab50c
+  - ref: refs/tags/backport/v4.14.40/rcar-du-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 40d329e291e79459de5aa8dca05780c7fa82a03b
+  - ref: refs/tags/backport/v4.14.40/rcar-du-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 7a4356dbda326b5fdb13ee83882bd22f9ddbb790
+  - ref: refs/tags/backport/v4.14.40/rcar-du-to-v4.17
+    old: 0000000000000000000000000000000000000000
+    new: 2b355edd971cc37ff1905897d2dc127e51434c76
+  - ref: refs/tags/backport/v4.14.40/rcar-fdp1-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 0ab82fa0c925c88bf3cedb639d51ed93891c2654
+  - ref: refs/tags/backport/v4.14.40/rcar-gen3-thermal-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: c8911d25fde64b7ad4e93d65e3ff5d042f331c3a
+  - ref: refs/tags/backport/v4.14.40/rcar-gyroadc-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 3fb18cd1db83348032b750598186faa75218f9a2
+  - ref: refs/tags/backport/v4.14.40/rcar-jpu-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 52b3e95cdd58da5c0be43597505c6e18cc441f37
+  - ref: refs/tags/backport/v4.14.40/rcar-rst-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: a75fb8ea122c8005c64bcde966e148f2c2c0b80e
+  - ref: refs/tags/backport/v4.14.40/rcar-rst-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 699eb94cbc32d30511fbe53017e934ff75ec90d9
+  - ref: refs/tags/backport/v4.14.40/rcar-snd-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: c20a1422792888d46a1070c2259fb711784bc8b2
+  - ref: refs/tags/backport/v4.14.40/rcar-snd-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 1a55c5adc60c6d89064b851d64a63cce7adfce85
+  - ref: refs/tags/backport/v4.14.40/rcar-snd-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: cfe7c03dc49a01d9f54a3a6644a26dc17a58f5cd
+  - ref: refs/tags/backport/v4.14.40/rcar-thermal-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 90fbe4df6c8681db4dad35a0c9abded517663a7e
+  - ref: refs/tags/backport/v4.14.40/rcar-vin-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 08d3f4d322cb620b43705387080884bcf01f2ff2
+  - ref: refs/tags/backport/v4.14.40/rcar-vin-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 08d3f4d322cb620b43705387080884bcf01f2ff2
+  - ref: refs/tags/backport/v4.14.40/rcar-vin-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 8707929d9785c28985e6a3694244b9b01d54eef4
+  - ref: refs/tags/backport/v4.14.40/renesas-ceu-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 38247299b4a1d2e712169769f6ca741a56d1abbb
+  - ref: refs/tags/backport/v4.14.40/renesas-sdhi-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 7e1f2b5ca493a4a6921a037a59d632f8309f7a35
+  - ref: refs/tags/backport/v4.14.40/renesas-sdhi-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 0aa706f4a66f1fca0a7fe2ecf5766b517337382d
+  - ref: refs/tags/backport/v4.14.40/renesas-sdhi-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: caaecba1038f6477e872dd4f5f30c02f7aa5a34c
+  - ref: refs/tags/backport/v4.14.40/renesas-soc-id-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 8e6d44b55c7dc18ca8dd350b7472d5aa6c064915
+  - ref: refs/tags/backport/v4.14.40/renesas-soc-id-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 6c3615cd5de279ed231c215d31b6480fb2d75f6c
+  - ref: refs/tags/backport/v4.14.40/renesas-soc-id-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 9820df4e8b21497ef4c4b8f202de3c059307b2c6
+  - ref: refs/tags/backport/v4.14.40/rspi-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 3ccdd33f111291a4d1a9b2c1cccd325e3a2c1482
+  - ref: refs/tags/backport/v4.14.40/rspi-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 12926bc9601d174ac057b80aab4c706c40b2abd9
+  - ref: refs/tags/backport/v4.14.40/rza1-pinctrl-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 00c4e72369252ba88b11b45490c825d9be02836a
+  - ref: refs/tags/backport/v4.14.40/sata-rcar-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: f7d4897d667510f62ff39e279db42c64e2e0d999
+  - ref: refs/tags/backport/v4.14.40/sata-rcar-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 82ea7d665b074d8c6d48eef9d989dfc9c946bb9f
+  - ref: refs/tags/backport/v4.14.40/serial8250-em-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 4cd9541f3faed3acc84a96c82ea139d6dec7df1d
+  - ref: refs/tags/backport/v4.14.40/sh-cmt-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 42086a9c6a584fbb996422f90f583031b6b7358a
+  - ref: refs/tags/backport/v4.14.40/sh-drivers-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 6a8fc7711158b3349a06ac76209b9ee34b1cf399
+  - ref: refs/tags/backport/v4.14.40/sh-drivers-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: c107a065f5f35ca536c94fbe939b5b39e352675f
+  - ref: refs/tags/backport/v4.14.40/sh-eth-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 694a0676f8c4aa0751cbfebf11450992c47e45d7
+  - ref: refs/tags/backport/v4.14.40/sh-eth-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 1078bacdd1163cd17db8e4799b26c4d921992383
+  - ref: refs/tags/backport/v4.14.40/sh-eth-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 73349de62d2c20ed83236d892ba40c9ca6ee427a
+  - ref: refs/tags/backport/v4.14.40/sh-flctl-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 8f13d55a2e51e901ebfeb4f4092b3201b834e585
+  - ref: refs/tags/backport/v4.14.40/sh-flctl-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 8f13d55a2e51e901ebfeb4f4092b3201b834e585
+  - ref: refs/tags/backport/v4.14.40/sh-flctl-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 8f13d55a2e51e901ebfeb4f4092b3201b834e585
+  - ref: refs/tags/backport/v4.14.40/sh-mmcif-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 800627aa5bd058baabccc728bbdc00c271e6dde5
+  - ref: refs/tags/backport/v4.14.40/sh-mmcif-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: a93c1d6fe6a7e527671a240e72000a9128235adb
+  - ref: refs/tags/backport/v4.14.40/sh-mobile-ceu-camera-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: fc72a4171174dd6b7ddefe5eeaa12cec9a162704
+  - ref: refs/tags/backport/v4.14.40/sh-mobile-ceu-camera-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 57abc68b6a3a7e2d7bd1c621f19849c7d63d7f0e
+  - ref: refs/tags/backport/v4.14.40/sh-msiof-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: a9e787410583ea71c770f3c74d18a633b154ad29
+  - ref: refs/tags/backport/v4.14.40/sh-msiof-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: a9e787410583ea71c770f3c74d18a633b154ad29
+  - ref: refs/tags/backport/v4.14.40/sh-msiof-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 3ced1f075118a42633ca109f62a686f250ce2200
+  - ref: refs/tags/backport/v4.14.40/sh-pfc-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 50bb70d84fb304c69ace8090a5434c87a2639c18
+  - ref: refs/tags/backport/v4.14.40/sh-pfc-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: d2d370813d6eb9d91d354bab07984190a7f887d0
+  - ref: refs/tags/backport/v4.14.40/sh-pfc-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: b84dc9115e4e3b1cc9bb05d58a7608b10ae38ebc
+  - ref: refs/tags/backport/v4.14.40/sh-rtc-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: fc72a4171174dd6b7ddefe5eeaa12cec9a162704
+  - ref: refs/tags/backport/v4.14.40/sh-sci-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 919e8fa5ef0000b6b113efa70ad604e920abd9ff
+  - ref: refs/tags/backport/v4.14.40/sh-sci-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: f820026b8e0727d1891f3f326feee4450301cdce
+  - ref: refs/tags/backport/v4.14.40/sh-sci-to-v4.17
+    old: 0000000000000000000000000000000000000000
+    new: c2d5b83d5af1f6fa813eea2f857bd38eaef8c3d8
+  - ref: refs/tags/backport/v4.14.40/sh-timers-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: c6557250e917d7e0782e86b3bf6a30371e5ed86d
+  - ref: refs/tags/backport/v4.14.40/smsc911x-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 197e63aad527adf24b43b8bff87882310a92b37d
+  - ref: refs/tags/backport/v4.14.40/snapshot-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: adb2951bb70b714a787c140018b73096f30e0dfc
+  - ref: refs/tags/backport/v4.14.40/snapshot-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 129f738f7f4e8d57844be71b651bbbe8c900bbe7
+  - ref: refs/tags/backport/v4.14.40/snapshot-to-v4.17
+    old: 0000000000000000000000000000000000000000
+    new: 06c37c9ee942fd4b7b6ff461291e1c4cfc2eb07a
+  - ref: refs/tags/backport/v4.14.40/st1232-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 3819f6a1e4998322bf509f2d1017c3a98e3189ec
+  - ref: refs/tags/backport/v4.14.40/sysc-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 272131a36bf2b2b987585f88cda63300d522e6d7
+  - ref: refs/tags/backport/v4.14.40/sysc-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 81dcb5f7c311640b1708afb8ea6d9b757f025d78
+  - ref: refs/tags/backport/v4.14.40/sysc-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: a7923e1a54935134aa915727218fe924feaaa8bf
+  - ref: refs/tags/backport/v4.14.40/usb3-peri-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: d9780daa83d778fb48c9c402dce199680580ad17
+  - ref: refs/tags/backport/v4.14.40/usb3-peri-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 688f5c42b1bf60890b54df78923b8df2d80d5709
+  - ref: refs/tags/backport/v4.14.40/usbhs-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: e91ac649a9d9bf5f9d4dba9f9e0f6b26c03fa567
+  - ref: refs/tags/backport/v4.14.40/usbhs-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 6b1a9220999532fbfa991535422440539ae2ea92
+  - ref: refs/tags/backport/v4.14.40/usdhi6rol0-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 2fe4128c1306e01ac2c516c8a76d93bcd9e6942a
+  - ref: refs/tags/backport/v4.14.40/vsp1-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 7ffaaeb5f5b23a98aada8d224e1ea60c85786244
+  - ref: refs/tags/backport/v4.14.40/vsp1-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: d472eed039444e80417094fe315b9f9f07e56110
+  - ref: refs/tags/backport/v4.14.40/vsp1-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: f6a4149d41fc3df514456d1434522cedb713f8cb
+  - ref: refs/tags/backport/v4.14.40/watchdog-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 8070014b9caf83d48c0f8500e335409a958b1781
+  - ref: refs/tags/backport/v4.14.40/watchdog-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 4616758485961d7fdc2b51d818e8031b542dffe5
+  - ref: refs/tags/backport/v4.14.40/wm8978-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 23c9e5fd93b759c9f1bff380c0764890e6959278
+  - ref: refs/tags/backport/v4.14.40/xhci-plat-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 313e2a1946e7103d5a45c621b0e3f4381826e3c9
+  - ref: refs/tags/backport/v4.14.40/xhci-plat-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: dfb09e67e83c7832980f882ac6d51e3fa4b750f2
+  - ref: refs/tags/backport/v4.14.40/xhci-plat-to-v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: e70980334ae7b774e7b18103af9d9866f5bf21ff
+  - ref: refs/tags/backport/v4.14.40/xhci-rcar-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 313e2a1946e7103d5a45c621b0e3f4381826e3c9
+  - ref: refs/tags/backport/v4.14.40/xhci-rcar-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 313e2a1946e7103d5a45c621b0e3f4381826e3c9
+  - ref: refs/tags/backport/v4.14.42/snapshot-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 92937844dc3e471af2330fe8ca902e241943010b
+  - ref: refs/tags/backport/v4.14.48/snapshot-to-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: cde57b5bc0c74d58cc64e496cc2d2bf73a78b24c
+  - ref: refs/tags/backport/v4.14.48/snapshot-to-v4.15-flattened
+    old: 0000000000000000000000000000000000000000
+    new: f9654115f16c9a604b07dc77d3c5017b1516438c
+  - ref: refs/tags/backport/v4.14.48/snapshot-to-v4.16
+    old: 0000000000000000000000000000000000000000
+    new: 55255b02907e02187f604eac08f452166f5edc8b
+  - ref: refs/tags/backport/v4.14.48/snapshot-to-v4.16-flattened
+    old: 0000000000000000000000000000000000000000
+    new: 7cb1c74e6523165c466ca6c3dd20d5c8184a8a10
+  - ref: refs/tags/backport/v4.14.48/snapshot-to-v4.17
+    old: 0000000000000000000000000000000000000000
+    new: a1cbd4142a4d13f0fa4341229474f38062b7ba02
+  - ref: refs/tags/backport/v4.14.48/snapshot-to-v4.17-flattened
+    old: 0000000000000000000000000000000000000000
+    new: 7b08ed3690f47e6166cd54b547954d8774d2d087
