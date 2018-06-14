@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
-Date: Thu, 14 Jun 2018 10:10:26 -0000
-Message-Id: <160434689399.22617.3051957636144230935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 14 Jun 2018 10:59:55 -0000
+Message-Id: <160434689410.22617.14324163929347367178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/hda-emu
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: ac8d6166144d80ffc639dcdb7d08fe558a0c2abe
-    new: b1362c3b6916b10596e422de251591cee88ee8ef
+  - ref: refs/heads/for-next/vexpress
+    old: 4922be08d160739b0b5ea8e5e337a0a6d812d633
+    new: c4fe09d695dc2272488b611f0350fdb69deb39fe
