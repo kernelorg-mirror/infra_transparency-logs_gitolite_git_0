@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 14 Jun 2018 07:40:26 -0000
-Message-Id: <160434689135.22617.10595224390023259891@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 14 Jun 2018 07:40:51 -0000
+Message-Id: <160434689147.22617.15058842866661841822@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.19
-    old: 9bc7f2e26e22daa472dfe9f9013f4d7eed3f0dd4
-    new: 9a6f2707d3f13d9ede8b6463afb245fa2aa1ff13
-  - ref: refs/heads/devel
-    old: d746e35a5764bb4083146e2adac6583c17182639
-    new: 444ba82e6bb1f80a6f218a88f503af29b0fe4038
+  - ref: refs/heads/master
+    old: 050e9baa9dc9fbd9ce2b27f0056990fc9e0a08a0
+    new: 2837461dbe6f4a9acc0d86f88825888109211c99
