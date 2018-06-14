@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 14 Jun 2018 11:38:46 -0000
-Message-Id: <160434689441.22617.4500815820292199945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 14 Jun 2018 11:38:52 -0000
+Message-Id: <160434689451.22617.1304043882075923289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/locks-next
-    old: 716a685fdb89942a50c4138141027e38336a895f
-    new: 1cf8e5de4055f85383405a21a0a7c3c4348bf2ed
+  - ref: refs/heads/master
+    old: 1b52f6888ef20276fe048733a5eebdffe0722acb
+    new: 1edcd63fef978e7cae1371924e238d167c5f19f3
