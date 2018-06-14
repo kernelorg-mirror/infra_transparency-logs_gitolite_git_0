@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Thu, 14 Jun 2018 18:58:52 -0000
-Message-Id: <160434689968.22617.2804476882081893688@gitolite.kernel.org>
+Date: Thu, 14 Jun 2018 19:01:43 -0000
+Message-Id: <160434689976.22617.13421309658452803360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,15 @@ service: git-receive-pack
 user: wagi
 repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/v4.4-rt
-    old: 3f39cdf309d8915d1286609cdc20837d3e565e5a
-    new: 74e9e457a9fce5f4d6723ad7f5331ab0951d485a
-  - ref: refs/heads/v4.4-rt-rebase
-    old: ecf71088d3fd4a7c90ffa79644b1e9a519bf1816
-    new: 2fc5208d582d8afaa2c4cbaadc12e389dd739a74
-  - ref: refs/tags/v4.4.137-rt154
+  - ref: refs/tags/v4.4.133-rt150
     old: 0000000000000000000000000000000000000000
-    new: 878e4ce978a99986e8c991dfb4c6397298268869
-  - ref: refs/tags/v4.4.137-rt154-rebase
+    new: 09e2c1c7d29e0c982959dfe9ef7513dd7d337ae9
+  - ref: refs/tags/v4.4.134-rt151
     old: 0000000000000000000000000000000000000000
-    new: fafded56dbafe6eb953387439772d8476bbbeb02
+    new: c69f4cc9149cecb575a52e1ec019567b96bf9024
+  - ref: refs/tags/v4.4.135-rt152
+    old: 0000000000000000000000000000000000000000
+    new: f755927300f455d19bc19d3b7a7d2db61c7cac50
+  - ref: refs/tags/v4.4.136-rt153
+    old: 0000000000000000000000000000000000000000
+    new: 9e2df63bc6b10616c1541c02b3a7f6f9519d418e
