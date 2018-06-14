@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 14 Jun 2018 14:33:27 -0000
-Message-Id: <160434689830.22617.1383908777709828558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Thu, 14 Jun 2018 14:33:33 -0000
+Message-Id: <160434689838.22617.9443177444671386391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,7 +9,7 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
   - ref: refs/tags/v4.17
     old: 0000000000000000000000000000000000000000
