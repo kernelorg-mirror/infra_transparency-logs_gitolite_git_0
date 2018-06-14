@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 14 Jun 2018 16:04:54 -0000
-Message-Id: <160434689915.22617.11344470281620855680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 14 Jun 2018 16:53:35 -0000
+Message-Id: <160434689922.22617.15027281921194571072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-linus
-    old: d9d5ed1ad5d8a256c8c3f6b7736d9dad10232637
-    new: ad6baae6238136d9380ba95aa1646ab8b2fa52f5
-  - ref: refs/heads/for-next
-    old: d9d5ed1ad5d8a256c8c3f6b7736d9dad10232637
-    new: ad6baae6238136d9380ba95aa1646ab8b2fa52f5
-  - ref: refs/heads/master
-    old: dcd28630c86f4c418429fb8c15ab6937705e23cf
-    new: 3f64833e3f453110c70b258ddaa0d4e6f551e249
+  - ref: refs/tags/for-linus
+    old: 72f009ebc6e8d2451e6fc6f3c89e21a9852a8b99
+    new: efc4b468511f34f6130c7b04ff8e9d7db4bfb5dd
+  - ref: refs/tags/tags/kvm-4.18-2
+    old: 0000000000000000000000000000000000000000
+    new: efc4b468511f34f6130c7b04ff8e9d7db4bfb5dd
