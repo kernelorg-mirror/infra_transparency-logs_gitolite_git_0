@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Fri, 15 Jun 2018 19:34:19 -0000
-Message-Id: <160434691325.22617.11610966394057701331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Fri, 15 Jun 2018 19:37:10 -0000
+Message-Id: <160434691336.22617.10755631801604730832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/master-pending
-    old: 731eb38718d93923056fe433bef3b54c68b6ac02
-    new: 759dc51568d0859838fd660ece7a5ad3c9ccf07a
-  - ref: refs/heads/pending
-    old: 51743b06488c0437c952eab67b9746f77525a7f7
-    new: fe2326f674101c3ed6f47bb5f51ea537a9272d5c
+  - ref: refs/heads/tg/mpmc_testing
+    old: 0000000000000000000000000000000000000000
+    new: 3961eefbe89b2bf0f2346dda5053c56f8928962b
