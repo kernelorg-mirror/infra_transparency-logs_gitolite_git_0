@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Fri, 15 Jun 2018 15:29:59 -0000
-Message-Id: <160434691167.22617.11018535399430503227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Fri, 15 Jun 2018 15:37:09 -0000
+Message-Id: <160434691174.22617.15852262612144750921@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/ultra96
-    old: fbc30d831fb3c282e331bb4aad5bc2532edbf76d
-    new: 27803f286226e1b5b5893aabfd55feec08b73bae
+  - ref: refs/heads/usb
+    old: 8d826a8cbb9536f30342f29fb4f61989e0618853
+    new: fa05993a2dea55934fad9b5f78b8af4834ab8879
