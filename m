@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Sun, 17 Jun 2018 07:40:30 -0000
-Message-Id: <160434692658.22617.18398178416486072397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sun, 17 Jun 2018 07:46:48 -0000
+Message-Id: <160434692666.22617.14106464749777856511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/backport/v4.14.40/wm8978-to-v4.17-rc7
-    old: 23c9e5fd93b759c9f1bff380c0764890e6959278
-    new: 60d29d88de295f9526da360a7fa041eeb99c8c0c
+  - ref: refs/heads/master
+    old: 3a979e8c07e3ee9933016368db0a55943b00a089
+    new: f0dc7f9c6dd99891611fca5849cbc4c6965b690e
