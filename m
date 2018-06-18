@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Mon, 18 Jun 2018 17:59:08 -0000
-Message-Id: <160434694989.22617.635311397577798997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 18 Jun 2018 18:04:48 -0000
+Message-Id: <160434694996.22617.8283200436560479848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/next
-    old: 7c9a09f56a91c4ee5636703d3a95c72710917718
-    new: 29dcea88779c856c7dc92040a0c01233263101d4
+  - ref: refs/heads/master
+    old: 716a685fdb89942a50c4138141027e38336a895f
+    new: 9ffc59d57228d74809700be6f7ecb1db10292f05
+  - ref: refs/heads/for-4.18-fixes
+    old: 0000000000000000000000000000000000000000
+    new: fae2a63737e5973f1426bc139935a0f42e232844
+  - ref: refs/heads/for-4.19
+    old: 0000000000000000000000000000000000000000
+    new: aece27a2f01be4bb7683790f69cd1bed3a0929a2
