@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Mon, 18 Jun 2018 19:59:32 -0000
-Message-Id: <160434695201.22617.5147421970687807148@gitolite.kernel.org>
+Date: Mon, 18 Jun 2018 20:01:31 -0000
+Message-Id: <160434695209.22617.13961324961448096938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: zx2c4
 repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/ch/for-jason
-    old: c2f08267b1226e3454489a791270850658b50647
-    new: d105ad42ea50edc30c8ba03870df2d12952e2e78
+  - ref: refs/heads/ch/inline-readme
+    old: 352a1f89126af6b09ee26f68f94430bb35b85ae4
+    new: 0000000000000000000000000000000000000000
