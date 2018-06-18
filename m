@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 18 Jun 2018 15:39:15 -0000
-Message-Id: <160434694807.22617.7529635320926453521@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 18 Jun 2018 15:40:19 -0000
+Message-Id: <160434694819.22617.17310095998287283456@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-later
-    old: c4599dad873d60d896b394b2245785ecf26476a4
-    new: e120240bd7815237688504674fd39efa5c2c0715
+  - ref: refs/heads/perf/urgent
+    old: 4e58ca6b2f79bfd7a0445cc59a4bfae00c8fde03
+    new: 94b729aaccf74eb2ae3ea219f2c31c14a14bdf02
