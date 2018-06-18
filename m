@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Mon, 18 Jun 2018 07:44:48 -0000
-Message-Id: <160434693608.22617.16141463706970699236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Mon, 18 Jun 2018 07:53:40 -0000
+Message-Id: <160434693619.22617.13956038114866047038@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
   - ref: refs/heads/master
-    old: ab1068d6866e28bf6427ceaea681a381e5870a4a
-    new: ce397d215ccd07b8ae3f71db689aedb85d56ab40
+    old: 7579d009c4a1e01d0c21e72ee9c4dbf0832f83f3
+    new: 1f008cfec5d529b30ca8da1a1f5fbbd457c10382
