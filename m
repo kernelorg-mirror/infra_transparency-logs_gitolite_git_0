@@ -1,19 +1,58 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 18 Jun 2018 19:38:43 -0000
-Message-Id: <160434695158.22617.6813925087623049306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
+Date: Mon, 18 Jun 2018 19:41:09 -0000
+Message-Id: <160434695167.22617.10980929208403670522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/audit
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 9a41e38a467c06a0c48369970ce5a9f790edd64d
-    new: 33023fb85a42b53bf778bc025f9667b582282be4
-  - ref: refs/heads/wip/jgg-for-rc
+  - ref: refs/tags/v3.16.57
     old: 0000000000000000000000000000000000000000
-    new: 375dc53d032fc11e98036b5f228ad13f7c5933f5
+    new: d7ef4c9cc74ea3aa47af5ec3fea3ee83d6340b05
+  - ref: refs/tags/v3.18.113
+    old: 0000000000000000000000000000000000000000
+    new: 567a42931954d0aba43dad3fad73c9285432e975
+  - ref: refs/tags/v4.14.49
+    old: 0000000000000000000000000000000000000000
+    new: 43b64952cb09c330ac406d012ae209b9a659d732
+  - ref: refs/tags/v4.14.50
+    old: 0000000000000000000000000000000000000000
+    new: f4b5084d7bab5a856112968138b3cefd71e37164
+  - ref: refs/tags/v4.16.15
+    old: 0000000000000000000000000000000000000000
+    new: b154ee9ab603bf94e592d1313434178af665bfe2
+  - ref: refs/tags/v4.16.16
+    old: 0000000000000000000000000000000000000000
+    new: f8b31ee05e46001eeed01c96f602860d6b0a0af2
+  - ref: refs/tags/v4.17.1
+    old: 0000000000000000000000000000000000000000
+    new: 2509b7099c5fadfaad024fcfc589607469a93cb1
+  - ref: refs/tags/v4.17.2
+    old: 0000000000000000000000000000000000000000
+    new: 414ce68b5e1f23f4efced0ef9db1ea414cb94707
+  - ref: refs/tags/v4.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 7f40f7193eaee45287374eed75ecfd5ba893f709
+  - ref: refs/tags/v4.4.136
+    old: 0000000000000000000000000000000000000000
+    new: 5a0cb7e65211db39ecf5cfda699cfdc85f350c69
+  - ref: refs/tags/v4.4.137
+    old: 0000000000000000000000000000000000000000
+    new: 981358f36d7ecb335240380465729ed215625932
+  - ref: refs/tags/v4.4.138
+    old: 0000000000000000000000000000000000000000
+    new: a1c1c16306f9e95e1ea54672b6949d05d0e7b8be
+  - ref: refs/tags/v4.9.107
+    old: 0000000000000000000000000000000000000000
+    new: 641deb68b81bec4e3a8ee24db0f2b7c867a4b19b
+  - ref: refs/tags/v4.9.108
+    old: 0000000000000000000000000000000000000000
+    new: 84349d60254b14e5b998c6394a3f44208d765db2
+  - ref: refs/tags/v4.9.109
+    old: 0000000000000000000000000000000000000000
+    new: 96d2bf02aa0de1424c3abf134537c1c532137b34
