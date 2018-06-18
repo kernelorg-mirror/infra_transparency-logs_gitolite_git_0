@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Mon, 18 Jun 2018 14:12:46 -0000
-Message-Id: <160434694644.22617.10682946428232547802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 18 Jun 2018 14:25:49 -0000
+Message-Id: <160434694655.22617.9934982450124984426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/fixes
-    old: 6d08b06e67cd117f6992c46611dfb4ce267cd71e
-    new: ce397d215ccd07b8ae3f71db689aedb85d56ab40
+  - ref: refs/heads/master
+    old: 5818659952513d19b06625de8345948af9bd336a
+    new: 32339501a1258ddba1ccec6d4e313d02c41b6eea
