@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Mon, 18 Jun 2018 20:51:40 -0000
-Message-Id: <160434695248.22617.8003755013932730416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Mon, 18 Jun 2018 20:58:55 -0000
+Message-Id: <160434695257.22617.11248972404993139826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: jhogan
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/master
-    old: 29dcea88779c856c7dc92040a0c01233263101d4
-    new: 040f0a86aba4ea4f0283092c9135994e796a5293
+  - ref: refs/heads/mips-fixes
+    old: a157fb736dd1bbf68178a406c879fb16ba5241fb
+    new: 0d31cecc8fbd3200a69303fda9e46144bc89dece
