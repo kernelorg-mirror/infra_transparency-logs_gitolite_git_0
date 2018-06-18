@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 18 Jun 2018 18:31:51 -0000
-Message-Id: <160434695046.22617.5903706842513302610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 18 Jun 2018 18:45:30 -0000
+Message-Id: <160434695056.22617.10601917792725701678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/for-next
-    old: ed058253618efe5555e95189236d1adcaeff72a7
-    new: 03def2fa3e3e6211801a34ff4593b908a0206d78
+  - ref: refs/heads/master
+    old: 0913f1c8c45954e78f48806fe3d570b053fecd38
+    new: 83c06904bcfa89feb798b601f0de6082c32d83be
