@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 18 Jun 2018 21:33:09 -0000
-Message-Id: <160434695338.22617.4776181214719298241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vapier/blackfin
+Date: Mon, 18 Jun 2018 22:12:22 -0000
+Message-Id: <160434695346.22617.8852146505916490290@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: vapier
+repo: pub/scm/linux/kernel/git/vapier/blackfin
 changes:
-  - ref: refs/tags/v4.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 7f40f7193eaee45287374eed75ecfd5ba893f709
+  - ref: refs/heads/master
+    old: 68abbe729567cef128b2c2141f2ed2567f3b8372
+    new: 9ffc59d57228d74809700be6f7ecb1db10292f05
