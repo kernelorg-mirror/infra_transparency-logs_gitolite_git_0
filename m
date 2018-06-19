@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Tue, 19 Jun 2018 15:51:19 -0000
-Message-Id: <160434696391.22617.11419603055446608909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Tue, 19 Jun 2018 16:00:34 -0000
+Message-Id: <160434696400.22617.3328490307198390826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: julia
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/tags/latest
-    old: a2b9c1f6208126e6df6c02428c501f8853685812
+  - ref: refs/tags/v
+    old: 5d647d0329d1d2a0b55212572ec643560999d1d8
     new: 0000000000000000000000000000000000000000
