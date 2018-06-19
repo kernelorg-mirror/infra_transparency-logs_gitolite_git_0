@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 19 Jun 2018 00:39:29 -0000
-Message-Id: <160434695417.22617.12559965877342142087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
+Date: Tue, 19 Jun 2018 00:49:26 -0000
+Message-Id: <160434695425.22617.10082647375432440582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: gerg
+repo: pub/scm/linux/kernel/git/gerg/m68knommu
 changes:
-  - ref: refs/heads/imx/soc
-    old: 9235d1f85eb7628005aa86b17d7a311d53ae6967
-    new: 22021948c98c5d86a7b44d2c610bf610dcea4a81
+  - ref: refs/heads/for-next
+    old: 2086e19c7118e73cdf2a4617575052a6df1417da
+    new: 4067b4a40c3d967e56f8783a94d3e84459341eaf
