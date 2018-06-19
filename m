@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 19 Jun 2018 12:27:31 -0000
-Message-Id: <160434696057.22617.774476003801967821@gitolite.kernel.org>
+Date: Tue, 19 Jun 2018 12:32:06 -0000
+Message-Id: <160434696068.22617.10357004754708108962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,9 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: aec6994ffdee1336d7cdc369502251bb8cccc342
-    new: 1701b93b3553a2b42b95e6d779102904acc75849
-  - ref: refs/tags/renesas-drivers-2018-06-19-v4.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: f553abddf2078b929b8c823444306c46c4aa6e34
-  - ref: refs/tags/renesas-devel-20180618-v4.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: ef9d0a4fed2d71664afb13d6f902ed397f7c3dc1
-  - ref: refs/tags/v4.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 7f40f7193eaee45287374eed75ecfd5ba893f709
+  - ref: refs/heads/clk-renesas
+    old: b6ab979d984cbf0f88d0f4c71be882eb8910250d
+    new: 46f3bb5fb944089aaa8130a80f5b7df877c58554
+  - ref: refs/heads/sh-pfc
+    old: 14dc0b0743e2ad6c8338abf7fe7c8015d44ba349
+    new: d9b66ac968208998bf9455569584880e514d8ac5
