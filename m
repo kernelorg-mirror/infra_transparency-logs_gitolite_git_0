@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Tue, 19 Jun 2018 21:27:55 -0000
-Message-Id: <160434697002.22617.13796452000716567459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Tue, 19 Jun 2018 21:41:33 -0000
+Message-Id: <160434697009.22617.17764294611796872072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/at91-dt
-    old: eed58755c79885625e323c75f31b867f3e73d616
-    new: 0ae47c4c60ef63b7cd6a371c9318d98eadb8f2d3
+  - ref: refs/heads/usb
+    old: 0074569a1ec2e6ffe473e8bb9ad5073dd63aaa71
+    new: 2fe02eb8f8f81dcd053193921d7956ca07ee02b8
