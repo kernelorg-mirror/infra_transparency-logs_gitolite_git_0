@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 19 Jun 2018 11:29:21 -0000
-Message-Id: <160434695958.22617.16792890389040963845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 19 Jun 2018 11:30:20 -0000
+Message-Id: <160434695970.22617.7272536361281414714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/arm64/syscall-regs
-    old: a2fc071ffcbd73ba4240bbb79d0ce66418d30db1
-    new: e1ed3a1b559ddfd7eccfeca6b7d591e5b32a940c
+  - ref: refs/heads/f28
+    old: b87119877c0d397ec0bf564855d8b8c298ee6118
+    new: 6c511b56c475dfd16536184a4513ad7f80c73809
+  - ref: refs/tags/kernel-4.17.2-200.fc28
+    old: 0000000000000000000000000000000000000000
+    new: 6c511b56c475dfd16536184a4513ad7f80c73809
