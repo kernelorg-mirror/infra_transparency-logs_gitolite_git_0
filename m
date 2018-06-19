@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 19 Jun 2018 11:57:39 -0000
-Message-Id: <160434696017.22617.15853876778169832303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Tue, 19 Jun 2018 12:13:03 -0000
+Message-Id: <160434696025.22617.9210010280965929426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
   - ref: refs/heads/master
-    old: 4c5e8fc62d6a63065eeae80808c498d1dcfea4f4
-    new: ba4dbdedd3edc2798659bcd8b1a184ea8bdd04dc
-  - ref: refs/tags/v4.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 7f40f7193eaee45287374eed75ecfd5ba893f709
+    old: 9a0069409a54db96e24bd2bb6a39a7ab673fd4be
+    new: 41d773e2070aabd3c4ff20c059f45c3e9a0f9d20
