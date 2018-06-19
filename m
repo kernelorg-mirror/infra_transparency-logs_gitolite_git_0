@@ -1,148 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 19 Jun 2018 20:13:50 -0000
-Message-Id: <160434696847.22617.5799362725459059250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 19 Jun 2018 20:15:11 -0000
+Message-Id: <160434696858.22617.9422231267671559148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/clk-actions
-    old: d85d20053e1954ede2c731f3abaf507fdaa4911a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-allwinner
-    old: f40cc01ec9e850336ef2d6899b48b0a888483751
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-aspeed
-    old: e76e56823a318ca580be4cfc5a6a9269bc70abea
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-aspeed-24
-    old: 67b6e5cfdb1fb2607a20e1e002719f01b025b197
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-at91-recalc
-    old: a982e45dc150da3a08907b6dd676b735391704b4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-bcm-stingray
-    old: 5afa881c6635427e68c73861a2c22d8cac00b984
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-berlin
-    old: 3504395f610fa654dca7b2f37ff08a7ae2cb7a7e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-core
-    old: a597043304a13defc646bb1f16514e4903b36c3c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-davinci
-    old: 4eff0bebf4ed5ed6d1a4dffe7dfd420b270c229a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-davinci-psc-da830
-    old: a714dceb721407c2a5d2887938f37e34ed00669c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-debugfs-simple
-    old: d75d50c016a4eff96e004921402128dc2bc3d65b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-fixes
-    old: 9a160601f3fb6ffa196b87d1b5643646be486405
-    new: ce397d215ccd07b8ae3f71db689aedb85d56ab40
-  - ref: refs/heads/clk-hisi-stub
-    old: 7b873e4b5a9358f9da3f101da8273314dd6e27e1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-hisi-usb
-    old: 80820a7bc8eb92bee8dab36668dfc567062b0ccf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx6
-    old: 60cc43fc888428bb2f18f08997432d426a243338
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx6-epit
-    old: b1569380a60ff4145898721e4f17b045a7cacc34
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx6sx
-    old: f82368dd696e8287970b2f6e2d1fbaad3f81e9df
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx6ul
-    old: a43e86833b8754bfdbf9640c6c5616f27df8486f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx6ul-ccosr
-    old: f5a4670de96678be275c7dd7f469a9d98938d68a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx7d
-    old: b4f5e1ffcc47bf894bfb66294a6c0497ccd57aac
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx7d-enet
-    old: 64f929d8246abf76f1e69b49c048b106038512bc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ingenic
-    old: 6ee3d385c263248ce0ab2fcd679835082530445d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-match-string
-    old: d6347445c49637237c5316fd76833be1d0ffa695
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-meson
-    old: 2180cdf49a440a02fed689f0802a568843348169
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mtk-hdmi
-    old: bf61099a21f5a4da3b0551a88d7b3551fa4fff08
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mtk-mali
-    old: a11ca689695118b367f59cc837f78c8fb414951d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mvebu
-    old: 00c5a926af12a9f0236928dab3dc9faf621406a1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-npcm7xx
-    old: 1646337b866753681148db3a8878c4a062b484c5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-of-parent-count
-    old: 10e3a88b29eeb839eeb38bb96ebd43866ba87e73
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-8996-halt
-    old: 12d807cd34b8620a531f7871979242834039a5dd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-mmagic
-    old: 7705bb7176b9d12c1e8649b9b91eaaa0e95f5a34
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-msm8998
-    old: b5f5f525c547e05fad3ecb4c8d6ceef9cdb14ac3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-rcg-fix
-    old: c7d2a0eb6c028ba064bfe92d7667977418142c7c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-sdm845
-    old: a3dcdc7e5417a369f59214f67cd642c95017cf3b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-renesas
-    old: 402b0042071194d62132d2c69c0ddecbb5b08c84
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-rockchip
-    old: 533dfd6050356b5c341ec058058c94301e837f45
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-samsung
-    old: 5c5e4fe37db02ff90e436c342e922212b6f79f37
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-si544-round-fix
-    old: 4d3f36c5e9ca0f947eed71660239c529c501141a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-silent-bulk
-    old: 329470f2d5447f76088250d7b7fbc1f9b175ccfc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-spear
-    old: 1af897dff60aff3f421f12c5b9a3ebadc9e2d8a3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-stm32mp1
-    old: 823b68ea43d8b8641e06ef5db49b164aa10d3901
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-stratix10
-    old: a61315473a93e2d36bca276f9b03738936d94a1c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-tegra
-    old: 70b7e55a19b2e05e33d7f0534f06755da9c490d9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-uniphier-mpeg
-    old: c5fc9cf244b175af63ac40a7e6d236cba64067c8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/master
-    old: 60cc43fc888428bb2f18f08997432d426a243338
-    new: ce397d215ccd07b8ae3f71db689aedb85d56ab40
+  - ref: refs/heads/overlayfs-next
+    old: c03e30790cadcaa8e88f15017a93ab4b2787cdb6
+    new: 46311f3ec53c10912f88c79ce81e16d49e3a47e4
