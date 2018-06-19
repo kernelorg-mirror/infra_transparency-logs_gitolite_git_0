@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-cip
-Date: Tue, 19 Jun 2018 20:09:19 -0000
-Message-Id: <160434696808.22617.17879279545967167998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Tue, 19 Jun 2018 20:11:00 -0000
+Message-Id: <160434696815.22617.7370094273294526541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-cip
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/linux-4.4.y-cip
-    old: a5352ac4687e70aab8e541fa2b77a1ebda5236bc
-    new: 31e672f83ef8d2bd2e390a94a2b5904c17d053f6
   - ref: refs/heads/master
-    old: a5352ac4687e70aab8e541fa2b77a1ebda5236bc
-    new: 31e672f83ef8d2bd2e390a94a2b5904c17d053f6
-  - ref: refs/tags/v4.4.130-cip24
-    old: 0000000000000000000000000000000000000000
-    new: a4632c2d6d84e66cf49b754789fe6d10228737be
-  - ref: refs/tags/v4.4.138-cip25
-    old: 0000000000000000000000000000000000000000
-    new: 10e98910bfa27f38ed745d56bb3abd9ac228c1ab
+    old: 242ba98e44d8314fb184d240939614a3c9b424db
+    new: 1fb9df724833b0d0dffaefc6886ac60247c67a0c
+  - ref: refs/heads/next
+    old: bc9c50bdf60868ed40cbc0564f532ce4092e3b67
+    new: 5e1ab4e7003fb2f829c9b936f0574d529bd3250b
+  - ref: refs/heads/pu
+    old: 77161152f69663314305d306bed820af2330ccac
+    new: 0ebef7f6bec8da6e01d35833fc2d7ab7316e0591
