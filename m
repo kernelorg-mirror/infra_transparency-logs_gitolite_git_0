@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Tue, 19 Jun 2018 15:32:26 -0000
-Message-Id: <160434696364.22617.17009897744919305152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Tue, 19 Jun 2018 15:35:17 -0000
+Message-Id: <160434696372.22617.6662121904638743609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/rseq/dev
-    old: 8fb1e4f8451bc2ed4ee0faf1d5456d8aab524873
-    new: 7f0dfa0385b127f32a568bb2a5db01e394ab048d
+  - ref: refs/heads/master
+    old: 7acd257ae67b4ca94f8c23cb8bda0ee0709b9216
+    new: c3f043241a866a7af9117396634dfcb20f0fd9cb
