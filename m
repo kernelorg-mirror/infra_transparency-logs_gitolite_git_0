@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 19 Jun 2018 13:01:16 -0000
-Message-Id: <160434696131.22617.9588050078166286877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Tue, 19 Jun 2018 13:19:43 -0000
+Message-Id: <160434696139.22617.13287302215280908212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgross
-repo: pub/scm/linux/kernel/git/xen/tip
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: 7f47e1c52d0c850cbd24aab763ce6bab11bdb4b2
-    new: 7c63ca24c878e0051c91904b72174029320ef4bd
+  - ref: refs/heads/for-next/fixes
+    old: 839033b85ef7062625bc7f21031bc66e6ea8744c
+    new: b154886f7892499d0d3054026e19dfb9a731df61
