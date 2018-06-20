@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 20 Jun 2018 10:36:48 -0000
-Message-Id: <160434697761.22617.14331730547985519605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 20 Jun 2018 10:39:15 -0000
+Message-Id: <160434697769.22617.3054518688369401115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/numa_cpu_topology_update
-    old: 124f543a3d02ffcb41ff102bfac353ff2771ff65
-    new: 29e311d0e23f8bb5f1f039912c853b24e8658401
+  - ref: refs/heads/rawhide
+    old: 1016c3a543447787d4e9f88bc94cdaa10ae22065
+    new: e144c6932a19b6355d5cd0758b924f1ecc35a377
+  - ref: refs/tags/kernel-4.18.0-0.rc1.git1.1.fc29
+    old: 0000000000000000000000000000000000000000
+    new: e144c6932a19b6355d5cd0758b924f1ecc35a377
