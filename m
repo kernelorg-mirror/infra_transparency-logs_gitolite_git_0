@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 20 Jun 2018 09:51:44 -0000
-Message-Id: <160434697745.22617.16389099184737850343@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Wed, 20 Jun 2018 09:52:34 -0000
+Message-Id: <160434697753.22617.14855130708028997313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 3ed79c57082d006b5ec1de910753363c371b02be
-    new: 62896abe98859c57bfd9fc02c4b0b48bba21257a
+  - ref: refs/heads/at91-dt
+    old: 0ae47c4c60ef63b7cd6a371c9318d98eadb8f2d3
+    new: 59ef2671a84732c96cb08a5060b7fcceaa44f4d9
