@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Wed, 20 Jun 2018 01:41:12 -0000
-Message-Id: <160434697279.22617.16933275529391026934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 20 Jun 2018 02:01:14 -0000
+Message-Id: <160434697287.22617.9586437428668119508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfs-linux
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/djwong-devel
-    old: 636f78420631fa2ce9651cac4c0dce6bd8377788
-    new: ce6367b5bb8c2bc2e66e91b908efb787c3874c05
+  - ref: refs/tags/mkp-scsi-fixes
+    old: 625160e1280c1da8a7764174cc15795f9b879f07
+    new: 3b0109fc185f4c3c0abb9faa738e4c532c92c7c2
