@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 20 Jun 2018 03:58:31 -0000
-Message-Id: <160434697474.22617.15944827617789799354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Wed, 20 Jun 2018 04:10:26 -0000
+Message-Id: <160434697480.22617.8720124458143569828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 878069c8fc37dfc7fbdae551bdb225371ceb3d96
-    new: 7a54669cc62dfb304ebd05758e6b02f3d9f28540
-  - ref: refs/heads/rcu/test
-    old: 61fd207485aef9d68d743f8cf29ad8b768f4461a
-    new: 3cd13336a519d3c8173f6c19e1d9d10da5891509
+  - ref: refs/heads/mips-fixes
+    old: 18f3e95b90b28318ef35910d21c39908de672331
+    new: f80cb5a20cbe04f176fe3d14458d0dfbc77ae576
