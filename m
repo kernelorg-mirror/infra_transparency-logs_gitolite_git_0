@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 21 Jun 2018 18:15:42 -0000
-Message-Id: <160434699449.22617.13358290384090345263@gitolite.kernel.org>
+Date: Thu, 21 Jun 2018 18:15:58 -0000
+Message-Id: <160434699457.22617.8855901600162495155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: saeed
 repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/net-mlx5
-    old: 221b8ac2b229c1470af580ade236bc37dca682e1
-    new: 2e26b8414cc2f58ac499ebb856b6834450109089
+  - ref: refs/heads/net
+    old: 7ba7a3127757fed0a412a1602cb391065a0ef907
+    new: d523b55939565465c9630cb5be610d8c881a64cc
