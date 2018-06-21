@@ -1,28 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Thu, 21 Jun 2018 12:57:28 -0000
-Message-Id: <160434699123.22617.6441679195585696675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 21 Jun 2018 13:04:29 -0000
+Message-Id: <160434699134.22617.13702204681899810760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/linux-3.16.55
+  - ref: refs/heads/acpi
+    old: 674455326ee397bc8334920533f71090b61fa594
+    new: e50f182c9094f95ecfd52a7f33e7e7320e85eb49
+  - ref: refs/heads/pm
+    old: 6a900f884e3e864d13501e63357990bc472f940c
+    new: b51e001385f1c861445af3efeab766811ee8db29
+  - ref: refs/tags/pm-4.18-rc2
     old: 0000000000000000000000000000000000000000
-    new: fd625e96c95bc63639c0857444258b84d057a6f3
-  - ref: refs/tags/linux-3.16.56
+    new: 87b44221a8b37c2ec7b663d5c0f78c9be3295130
+  - ref: refs/tags/acpi-4.18-rc2
     old: 0000000000000000000000000000000000000000
-    new: 580984ae54c6c38e82065159b5e4559b8e40bc5a
-  - ref: refs/tags/linux-3.16.57
-    old: 0000000000000000000000000000000000000000
-    new: 6c195a3cf935c9acec70c7b69debc513b3cbf6b8
-  - ref: refs/tags/linux-4.14.51
-    old: 0000000000000000000000000000000000000000
-    new: d5ccca245e29ad403177996c09d347f2cc728f04
-  - ref: refs/tags/linux-4.16.17
-    old: 0000000000000000000000000000000000000000
-    new: 3159062c66f846e22405efdb95f28abd75648bbe
+    new: 8a4927dc37f851bd1ebec61a5b5c690be0756d49
