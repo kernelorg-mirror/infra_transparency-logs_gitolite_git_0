@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Thu, 21 Jun 2018 16:07:22 -0000
-Message-Id: <160434699329.22617.8006025004891753643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Thu, 21 Jun 2018 16:31:21 -0000
+Message-Id: <160434699336.22617.9037125010588267131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/for-curr
-    old: 2f24ef7413a4d91657ef04e77c27ce0b313e6c95
-    new: 76053854f7d10ca4fa492495f65798e3d48a64c4
+  - ref: refs/heads/master
+    old: 47a91b7232fa25abc7e0b7fc1c69ae4f81061594
+    new: 37b65db85f9b2fc98267eee4a18d7506492e6e8c
