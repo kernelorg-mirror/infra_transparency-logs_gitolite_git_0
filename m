@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Fri, 22 Jun 2018 17:37:24 -0000
-Message-Id: <160434700838.22617.7570645755247788548@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Fri, 22 Jun 2018 17:41:55 -0000
+Message-Id: <160434700845.22617.7314587084352089326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/kbuild
+  - ref: refs/heads/fix-device-init
     old: 0000000000000000000000000000000000000000
-    new: 77a9595f27620c22552693d22b754e9b012fde3b
+    new: 3ea1465974315d7a8269a17a57942fca2763ce33
