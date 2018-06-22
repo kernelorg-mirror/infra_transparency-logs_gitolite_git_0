@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Fri, 22 Jun 2018 01:16:26 -0000
-Message-Id: <160434699812.22617.17526860824145241310@gitolite.kernel.org>
+Date: Fri, 22 Jun 2018 01:17:01 -0000
+Message-Id: <160434699820.22617.12549743273519146563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,45 +11,24 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/iomap-4.10-directio
-    old: acdda3aae146d9b69d30e9d8a32a8d8937055523
+  - ref: refs/heads/xfs-4.11-fixes
+    old: bf9216f922612d2db7666aae01e65064da2ffb3a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-extent-lookup
-    old: 0e8d630ba039d9976d250eedb82c3a423ad15447
+  - ref: refs/heads/xfs-4.11-merge
+    old: 8d242e932fb7660c24b3a534197e69c241067e0d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-libxfs-cleanups
-    old: bec9d48d7a303a5bb95c05961ff07ec7eeb59058
+  - ref: refs/heads/xfs-4.12-fixes
+    old: eb5e248d502bec191bd99f04cae8b49992b3abde
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-misc-fixes-1
-    old: 98efe8af1c9ffac47e842b7a75ded903e2f028da
+  - ref: refs/heads/xfs-4.12-merge
+    old: 161f55efba5ddccc690139fae9373cafc3447a97
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-misc-fixes-2
-    old: f782088c9e5d08e9494c63e68b4e85716df3e5f8
+  - ref: refs/heads/xfs-4.13-fixes
+    old: 77aff8c76425c8f49b50d0b9009915066739e7d2
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-misc-fixes-3
-    old: 6031e73a5b3f85ec45cac08ef90995b2d3f941c7
+  - ref: refs/heads/xfs-4.13-merge
+    old: d6ab17f261919d212ec0a9e33d01f46df0ec1fde
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-misc-fixes-4
-    old: 9875258ca7ab238a08bb9ad17e0c9b9984eac7df
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-misc-fixes-5
-    old: ff97f2399edac1e0fb3fa7851d5fbcbdf04717cf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-misc-fixes-6
-    old: 7e910b61a0429e991834365f788a4ad3d181c590
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-misc-fixes-7
-    old: 84a4620cfe97c9d57e39b2369bfb77faff55063d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-misc-fixes-8
-    old: 0a417b8dc1f10b03e8f558b8a831f07ec4c23795
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-rc5-fixes
-    old: fd29f7af75b7adf250beccffa63746c6a88e2b74
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-rc6-fixes
-    old: e0d76fa4475ef2cf4b52d18588b8ce95153d021b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xfs-4.10-rc7-fixes
-    old: 2a43fc408bb2992b049139d87e701fe5bbff941d
+  - ref: refs/heads/xfs-washme
+    old: b3fb0d90e449ba2468750cbc721433e03b45c582
     new: 0000000000000000000000000000000000000000
