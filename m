@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 22 Jun 2018 12:38:49 -0000
-Message-Id: <160434700439.22617.7292256420569736833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Fri, 22 Jun 2018 12:39:41 -0000
+Message-Id: <160434700450.22617.11038647637343899002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/ras/urgent
-    old: 4c5717da1d021cf368eabb3cb1adcaead56c0d1e
-    new: 40c36e2741d7fe1e66d6ec55477ba5fd19c9c5d2
+  - ref: refs/tags/kvmarm-fixes-for-4.18-1
+    old: 0000000000000000000000000000000000000000
+    new: 47d3636d0ff0701757e6a170ec90b84fe1742073
