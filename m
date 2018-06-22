@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 22 Jun 2018 05:01:29 -0000
-Message-Id: <160434699996.22617.12586913563243637111@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Fri, 22 Jun 2018 05:59:35 -0000
+Message-Id: <160434700006.22617.1653530552882228317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: 8439c34f07a3f58245e933ca2703239417288363
-    new: 2e6381681ec48ed6dd455473a657d8a393518aa6
-  - ref: refs/tags/next-20180622
-    old: 0000000000000000000000000000000000000000
-    new: 04108d2bcedc8cd3825473f302354eccc6d3bdda
+  - ref: refs/heads/for-greg/4.17
+    old: bb66f9bc8e98aa9206d7354dca1e8120670301df
+    new: 1d9642efa8ad572d7811733bd4d88dfbba1061cd
