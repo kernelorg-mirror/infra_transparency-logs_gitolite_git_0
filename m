@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Fri, 22 Jun 2018 07:03:07 -0000
-Message-Id: <160434700074.22617.1742973516971411899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Fri, 22 Jun 2018 07:04:39 -0000
+Message-Id: <160434700080.22617.2701193927190086383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/for-next
-    old: f39a4d363335c006465dca24da7c34b12ec33958
-    new: 1bff3202648752e2ca11cbaaf3e44acfe6776f54
+  - ref: refs/tags/stm32-next-for-v4.18
+    old: 1f505551468e2c55c04ef7af534f6d6d1afc4cc1
+    new: 0000000000000000000000000000000000000000
