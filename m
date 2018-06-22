@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Fri, 22 Jun 2018 00:56:40 -0000
-Message-Id: <160434699767.22617.16652864075850316534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 22 Jun 2018 01:01:27 -0000
+Message-Id: <160434699775.22617.2351235094111115728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-greg/4.17
-    old: 21f050b49875324d7c2d04d51c08ee07f91830d9
-    new: bd811fed314e54f532c92f86b0a8cb72a16b8c7b
+  - ref: refs/heads/master
+    old: 9ffc59d57228d74809700be6f7ecb1db10292f05
+    new: 27db64f65f1be2f2ee741a1bf20d8d13d62c167f
