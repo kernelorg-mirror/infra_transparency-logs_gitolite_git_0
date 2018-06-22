@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Fri, 22 Jun 2018 07:11:05 -0000
-Message-Id: <160434700094.22617.2611426324322596645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Fri, 22 Jun 2018 07:43:42 -0000
+Message-Id: <160434700100.22617.8160945228673603948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/stm32-next
-    old: c39bcd3dd7d7e2b90c41796592ebac5517f93b57
-    new: ce397d215ccd07b8ae3f71db689aedb85d56ab40
+  - ref: refs/heads/sunxi/dt64-for-4.19
+    old: 1f1f5183981d70bf0950f8467772851a05eb9148
+    new: edb24ffe14d3bc309cc0c9e20d3b928e1147f30d
+  - ref: refs/heads/sunxi/for-next
+    old: 9c2cc863c256f0b4dbe3ae65532dcf03e2e768bb
+    new: fee1cb47d6c47a19c2237d58324d19a61e16fa49
