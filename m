@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Fri, 22 Jun 2018 13:58:20 -0000
-Message-Id: <160434700569.22617.16876707524273847290@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 22 Jun 2018 13:59:34 -0000
+Message-Id: <160434700580.22617.8896744722905912918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/linux-kselftest-4.18-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 5515a46716c5077817417d28ae0ceac47244af7d
+  - ref: refs/heads/dev-queue
+    old: 33cb3e9de4c29ae27bce032497f0ea417366d4cf
+    new: acfc645c4606dd915b0f29175cdecd7d9bdeec31
