@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 22 Jun 2018 23:24:08 -0000
-Message-Id: <160434701302.22617.6560536513610151269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 23 Jun 2018 01:05:14 -0000
+Message-Id: <160434701312.22617.5369614341757129106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/add-iters
+  - ref: refs/heads/dev.2018.06.20a
     old: 0000000000000000000000000000000000000000
-    new: 6c6753d21dfea5823d8252599167681481d746b4
+    new: 02c203feaa0bfe7d10d5ea68ba7bc368247cefda
