@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Sun, 24 Jun 2018 03:12:04 -0000
-Message-Id: <160434701971.22617.14484109662656271349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sun, 24 Jun 2018 03:33:27 -0000
+Message-Id: <160434701978.22617.10458066360607215411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/maint
-    old: 32b8802aa5d867a0497cd6135c5f48039b0ba71c
-    new: ac3256fd31d47ec75fababa7c1cd5d679750ed6f
-  - ref: refs/heads/master
-    old: 32b8802aa5d867a0497cd6135c5f48039b0ba71c
-    new: ac3256fd31d47ec75fababa7c1cd5d679750ed6f
-  - ref: refs/heads/next
-    old: 32b8802aa5d867a0497cd6135c5f48039b0ba71c
-    new: ac3256fd31d47ec75fababa7c1cd5d679750ed6f
+  - ref: refs/heads/lkmm-dev
+    old: b772618385f399a9a4f156db6be54649f8c81359
+    new: 5ed4c3c88319d2f4dc5226460ba2c0ff2a94bd15
