@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Sun, 24 Jun 2018 16:21:14 -0000
-Message-Id: <160434702534.22617.762105392034937033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sun, 24 Jun 2018 16:22:58 -0000
+Message-Id: <160434702542.22617.1014474246002229780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/latest
-    old: a2b9c1f6208126e6df6c02428c501f8853685812
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/work.lookup
+    old: d85b399b64e85a311c09205c675d4ae1c5af6246
+    new: e85b50ef8f2c44e41b3c3c1842a78a611b7d21f0
