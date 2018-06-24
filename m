@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 24 Jun 2018 21:02:36 -0000
-Message-Id: <160434702790.22617.8257098242208736125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sun, 24 Jun 2018 22:24:56 -0000
+Message-Id: <160434702798.22617.14066079506284274089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: de3e0f659e0db20f0984e80e5487b6320d72cfe8
-    new: 7456f7bfcaa2a74304fb5b61248d7bf1938f124a
-  - ref: refs/heads/linux-next
-    old: de3e0f659e0db20f0984e80e5487b6320d72cfe8
-    new: 7daf201d7fe8334e2d2364d4e8ed3394ec9af819
+  - ref: refs/heads/for-linus
+    old: 01f7e67a053f7f5696fbdefe2b066303469b6db5
+    new: dd6bee81c942c0ea01030da9356026afb88f9d18
   - ref: refs/heads/master
-    old: ce397d215ccd07b8ae3f71db689aedb85d56ab40
-    new: 7daf201d7fe8334e2d2364d4e8ed3394ec9af819
-  - ref: refs/heads/testing
-    old: de3e0f659e0db20f0984e80e5487b6320d72cfe8
-    new: 7daf201d7fe8334e2d2364d4e8ed3394ec9af819
+    old: 5aff29efbec020f0997e5cdbefce0ff383518986
+    new: 3a658f23fb689107d9dd4801f3042978723b0e8c
+  - ref: refs/heads/next
+    old: 5aff29efbec020f0997e5cdbefce0ff383518986
+    new: 3a658f23fb689107d9dd4801f3042978723b0e8c
