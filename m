@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Sun, 24 Jun 2018 17:00:57 -0000
-Message-Id: <160434702562.22617.15046205883332124335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Sun, 24 Jun 2018 17:02:34 -0000
+Message-Id: <160434702572.22617.16490383066122844763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/mips-fixes
-    old: 4337aac1e1c97cfda56fbec4077fbc0e37b867c0
-    new: 033234fc7bbb64de54ba464c3674a5fc2dc80620
+  - ref: refs/heads/master
+    old: 755abd247a3da273af3b90d1dd31bc61794ae7d7
+    new: 92963318a255fd5df94159767cd4750e55d98cb0
