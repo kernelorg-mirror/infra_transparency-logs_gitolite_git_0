@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 25 Jun 2018 17:10:25 -0000
-Message-Id: <160434706398.22617.17452401890004964161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 25 Jun 2018 17:25:09 -0000
+Message-Id: <160434706408.22617.9509958715479188345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/sunxi/dt64-for-4.19
-    old: edb24ffe14d3bc309cc0c9e20d3b928e1147f30d
-    new: 48f3e7bf38db6603bf88ef889ade8df408d81cc4
-  - ref: refs/heads/sunxi/for-next
-    old: fee1cb47d6c47a19c2237d58324d19a61e16fa49
-    new: 0b353fbe915d0cc962dc74614d6f07bc695f9ddc
+  - ref: refs/heads/jd/android-suspend-xmit
+    old: 0000000000000000000000000000000000000000
+    new: e336e49df3e63ff6ff0e101a4803bf6c0f9a3e02
