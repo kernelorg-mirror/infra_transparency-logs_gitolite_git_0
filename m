@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Mon, 25 Jun 2018 10:45:11 -0000
-Message-Id: <160434705319.22617.2419682263447893464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Mon, 25 Jun 2018 10:56:00 -0000
+Message-Id: <160434705328.22617.16779903974380490244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/sched-numa-fast-crossnode-v1r12
-    old: 0000000000000000000000000000000000000000
-    new: a30bcc888ad27b9e524b8459d0a4d8dfbb281aec
+  - ref: refs/heads/atomics/generated
+    old: a0bfd7c78d498aa95ae3969b468935fac6fcaaaf
+    new: 0a05869d9c1c0ba1b7b87cfc504eb57a69464dac
