@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 25 Jun 2018 14:22:37 -0000
-Message-Id: <160434706012.22617.9766193169303568018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Mon, 25 Jun 2018 14:28:58 -0000
+Message-Id: <160434706021.22617.2924432120164951148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/for-next
-    old: 356ddcece32ef04ebd20d5251b1be319dc541fcc
-    new: d3e381c554cb65f2f66ffe2e1702626585ca093b
+  - ref: refs/heads/master
+    old: dd55c4ea9e6ba957083f985f33f994c23b405e9e
+    new: f203b76d78092faf248db3f851840fbecf80b40e
