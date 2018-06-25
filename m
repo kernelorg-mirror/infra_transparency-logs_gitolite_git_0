@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Mon, 25 Jun 2018 16:15:26 -0000
-Message-Id: <160434706257.22617.17471016560843357277@gitolite.kernel.org>
+Date: Mon, 25 Jun 2018 16:16:44 -0000
+Message-Id: <160434706265.22617.12076502125752489286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: palmer
 repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/wip-gemgxl_clock_driver
-    old: e26e3fbe3dd632ccdae90a850f60fc6413b95a5a
-    new: 13317fd60728d24988fb8f5682bfaafe401b3a15
+  - ref: refs/heads/wip-irq-3-plic
+    old: 9a01982b176ca01492d23f6d489b568922ab8827
+    new: 09aa57906f04e500f66a6fa58a7e3cdee268cf94
