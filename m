@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Mon, 25 Jun 2018 14:58:16 -0000
-Message-Id: <160434706095.22617.10830977483728013605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Mon, 25 Jun 2018 15:07:48 -0000
+Message-Id: <160434706105.22617.7900206124684706217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/tags/v1.44.3-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 86a60e99c716d3233b4248192d00ca3a36417aba
+  - ref: refs/heads/devel
+    old: e462c79e4c63682f86c05fc77d78a754c9e84eac
+    new: 98e9ed67c17df8c9b6bbd38f2b77b8d228124975
