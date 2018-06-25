@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Mon, 25 Jun 2018 21:36:45 -0000
-Message-Id: <160434706602.22617.3600220580586683434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 25 Jun 2018 22:05:08 -0000
+Message-Id: <160434706610.22617.3456594351967554447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 040f0a86aba4ea4f0283092c9135994e796a5293
-    new: bca8c7669a2abe395dad498bcea4c422099f7bf8
+  - ref: refs/heads/perf/fixes_11
+    old: 0000000000000000000000000000000000000000
+    new: dbdf49e1f2e26c0508fe7811271d9e73cfbd87f3
