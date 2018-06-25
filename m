@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 25 Jun 2018 13:55:00 -0000
-Message-Id: <160434705724.22617.11452731856967788594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Mon, 25 Jun 2018 13:56:50 -0000
+Message-Id: <160434705734.22617.9074876361907139683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/tags/renesas-arm-soc-for-v4.19
-    old: 0000000000000000000000000000000000000000
-    new: fc16e0c8e182d0da14cc9a0e0eb43f9a4f2ad5e8
+  - ref: refs/heads/stm32-next
+    old: 1e726a40e067948ecf90b8ea876bb6038c0c495f
+    new: 41cc73c5568f148f9f7d3a1a53fb68c7da6086eb
