@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 25 Jun 2018 16:25:27 -0000
-Message-Id: <160434706316.22617.3831121156812304380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 25 Jun 2018 16:25:48 -0000
+Message-Id: <160434706327.22617.4967733164392149300@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/arm64/pstate-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 8d5919d8b8caa481036046c57e7f82e04fb1a2e1
+  - ref: refs/heads/next
+    old: ce397d215ccd07b8ae3f71db689aedb85d56ab40
+    new: 7daf201d7fe8334e2d2364d4e8ed3394ec9af819
