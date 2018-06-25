@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 25 Jun 2018 09:11:06 -0000
-Message-Id: <160434705132.22617.1508737558631388974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 25 Jun 2018 09:11:18 -0000
+Message-Id: <160434705140.22617.2661479971658186740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/grt/gro
-    old: f76e672dd1e7ba62a777bfccfc9ea4d9e17c7aee
-    new: 392e237c20aa026ff5d5b5e2e1982a9977684845
+  - ref: refs/heads/exynos-drm-next-todo
+    old: 654d46a0cae32032e49b8b5ee8cb75af3f97753c
+    new: 2121150fa075920ade5054fcdb4523f7a9f0bc6d
