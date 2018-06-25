@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 25 Jun 2018 13:28:48 -0000
-Message-Id: <160434705581.22617.12185631389775052659@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 25 Jun 2018 13:29:47 -0000
+Message-Id: <160434705592.22617.10623506484096793905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/iomap-readpage
-    old: 139c0e386f8679c83dc388468001418bb5a6cf1c
-    new: bb5de0930a98d40fc6b9dc9ed54dce3100de2e97
+  - ref: refs/heads/for-4.18/upstream-fixes_v2
+    old: d471b6b22d37bf9928c6d0202bdaaf76583b8b61
+    new: 8f732850df1b2b4d8d719f7e606dfb3050e7ea11
+  - ref: refs/heads/for-next
+    old: 1519d49960daaf1823cb55735e20b96f65e67275
+    new: 5686cd09f441d0dd9f83b57a6ce2ef86263cd917
