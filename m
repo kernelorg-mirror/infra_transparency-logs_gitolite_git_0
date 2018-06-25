@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 25 Jun 2018 06:13:42 -0000
-Message-Id: <160434704869.22617.1767231843219342018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 25 Jun 2018 06:29:35 -0000
+Message-Id: <160434704877.22617.9364444269144716818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/for-greg/4.17
-    old: 530ea9e23a027c1ab8f6d6e8d160216c7285865d
-    new: bf652c047862d2b5bfdd8193b95c2532e23cf89e
+  - ref: refs/heads/tg/mpmc-benchmark
+    old: 903df655527e4d1c9a530de28e648fa2b71fb39c
+    new: 9ced23773059b0e96daba64dd12ac60327d0d14e
