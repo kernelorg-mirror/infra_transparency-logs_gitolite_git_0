@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 25 Jun 2018 05:47:05 -0000
-Message-Id: <160434704862.22617.16179487845407980815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Mon, 25 Jun 2018 06:13:42 -0000
+Message-Id: <160434704869.22617.1767231843219342018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/next
-    old: 5006256ee1f9225665856a272e04a3866868c89d
-    new: 78a4d3dbef12abf6cf065f6debda06bd4528ec5a
+  - ref: refs/heads/for-greg/4.17
+    old: 530ea9e23a027c1ab8f6d6e8d160216c7285865d
+    new: bf652c047862d2b5bfdd8193b95c2532e23cf89e
