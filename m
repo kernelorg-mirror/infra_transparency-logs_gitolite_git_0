@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Tue, 26 Jun 2018 15:48:48 -0000
-Message-Id: <160434707844.22617.2899094105545663957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 26 Jun 2018 16:07:49 -0000
+Message-Id: <160434707852.22617.10388338395780126437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/bpf-test
-    old: d044b1a95d8d9ab3f62476f7f45179e70abca5c7
-    new: 5d1a22263c8934c06bbc692dffe1f6ccb800d8d5
+  - ref: refs/heads/for-next
+    old: efe557320ab6cea12205794fd4062e6e850b7e1c
+    new: 0e6995e3b37bac69b4a815a116f9992d31a7bba0
+  - ref: refs/heads/master
+    old: dd8880df027da569dce91279990860fd5965d92a
+    new: 70c74f863ed9742db37efd3066a01f97c31bdc69
