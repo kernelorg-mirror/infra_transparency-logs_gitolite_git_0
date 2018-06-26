@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Tue, 26 Jun 2018 23:22:43 -0000
-Message-Id: <160434708507.22617.7653796216520198473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Tue, 26 Jun 2018 23:39:50 -0000
+Message-Id: <160434708515.22617.12774906277905356888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: dd6bee81c942c0ea01030da9356026afb88f9d18
-    new: 03ae3a9caf4a59edd32b65c89c375a98ce3ea1ef
+  - ref: refs/tags/mlx5-fixes-2018-06-26
+    old: 0000000000000000000000000000000000000000
+    new: a53f6b18df51147cac82f692c321cf6213bca0e7
