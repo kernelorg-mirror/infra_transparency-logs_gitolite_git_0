@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Tue, 26 Jun 2018 05:47:10 -0000
-Message-Id: <160434707134.22617.4918484312861054915@gitolite.kernel.org>
+Date: Tue, 26 Jun 2018 06:11:04 -0000
+Message-Id: <160434707145.22617.18226685893371835927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,15 @@ service: git-receive-pack
 user: ralf
 repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/tags/linux-4.14.52
-    old: 0000000000000000000000000000000000000000
-    new: b405de2f610b6cf61b0c7f1a4595b677e774c773
-  - ref: refs/tags/linux-4.16.18
-    old: 0000000000000000000000000000000000000000
-    new: 9c6a6642371601a8b2ae5befeb60a1851639e751
-  - ref: refs/tags/linux-4.17.3
-    old: 0000000000000000000000000000000000000000
-    new: 2e0525b1224535639050dc577b1b99dc007fa0d1
-  - ref: refs/tags/linux-4.9.110
-    old: 0000000000000000000000000000000000000000
-    new: cb35d973f0014f461ccf7f32653c67381dec9bb1
+  - ref: refs/heads/linux-4.14-stable
+    old: d522d17453315a3e53d1a65b290e79c6e52282da
+    new: 238dd1f4dee74d02d3aaeaffc3d260ae47b4ac4e
+  - ref: refs/heads/linux-4.16-stable
+    old: 876f54c86492c58d0335de629550ec283d00892e
+    new: 05957bcc2b44dbbc4bddd338aa38a7efa65856e2
+  - ref: refs/heads/linux-4.17-stable
+    old: 50ed5f3b5061ff13344cb76abcd4591c97d65de1
+    new: ca3af67525cb30339b72e06763cc54577cc451fa
+  - ref: refs/heads/linux-4.9-stable
+    old: 95c887588d4ff90e1b98b2dd157a9cb0df1e5a08
+    new: 1c10c4d6de775c329eed647d7548ca9e28a06fde
