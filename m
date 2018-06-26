@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Tue, 26 Jun 2018 08:58:23 -0000
-Message-Id: <160434707249.22617.17148194003596244307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 26 Jun 2018 09:00:58 -0000
+Message-Id: <160434707256.22617.8765972747596011640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/stm32-next
-    old: 757da7ccfa54b7c8b11afcd98f15a734f2cf4d8e
-    new: e2bd70804de7f3634a6d8d4a7d9853a4b001e11c
+  - ref: refs/heads/master
+    old: 6f0d349d922ba44e4348a17a78ea51b7135965b1
+    new: 0ee1f4734967af8321ecebaf9c74221ace34f2d5
