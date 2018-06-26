@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 26 Jun 2018 17:09:22 -0000
-Message-Id: <160434707933.22617.3636769382190570912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Tue, 26 Jun 2018 17:09:41 -0000
+Message-Id: <160434707940.22617.13129853034525866575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/for-linus
-    old: 7e6f632e49363cecce9f39b9121cb39cd72f513e
-    new: 6543f3393a8d13de425789063d0cf6b5473a7866
+  - ref: refs/heads/next
+    old: fb5d812c3cb33d0410cb6d3beebca670b3af097d
+    new: 6511bb383f45b6d7f38503d703a1287fbf11d0b6
