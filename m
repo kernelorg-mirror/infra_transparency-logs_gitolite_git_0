@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 26 Jun 2018 17:12:03 -0000
-Message-Id: <160434707946.22617.12515550127387368283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 26 Jun 2018 17:43:04 -0000
+Message-Id: <160434707953.22617.10860539584452008283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
+  - ref: refs/heads/fixes
+    old: 0fff9001840c314fa4473dee256976b1e4535e73
+    new: fd28b4b5fb811cb39b6dc77e3e63169dbf4819b9
   - ref: refs/heads/for-next
-    old: 5ad83924179c12cb9fe39ed966059a10bde371d1
-    new: 34ebbfa8958ba7e958472ca41f62c89fe4737ba2
+    old: dde097c0429bf0ba90dc12daa11835a030a842f6
+    new: 87e85b3238525a62f9f6e04a678ea468ed5b9fe7
