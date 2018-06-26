@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Tue, 26 Jun 2018 18:18:33 -0000
-Message-Id: <160434708046.22617.1990006284169148166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 26 Jun 2018 18:17:48 -0000
+Message-Id: <160434708053.22617.5092712259641271586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/net-next-mlx5
-    old: ec6c34e93bd09980e970e48b0b9ca85e7d521687
-    new: f38bcfa94dd6f1f057d3e178e885e433a99d99c6
+  - ref: refs/heads/relative-special-sections-v9
+    old: b48e7dfbe8d963d91ca3281373d5f14a897a5738
+    new: df2bb3379a11f2757e2c8f831f2524c9dfc96ed7
