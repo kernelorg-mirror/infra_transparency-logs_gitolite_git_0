@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Tue, 26 Jun 2018 17:08:26 -0000
-Message-Id: <160434707913.22617.11417165559641615144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Tue, 26 Jun 2018 17:09:02 -0000
+Message-Id: <160434707924.22617.8538526850748942280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/tags/v4.17
+  - ref: refs/heads/for_4.19/drivers-soc
     old: 0000000000000000000000000000000000000000
-    new: 42308afa917ad74c85ad01bad5ffbe04e7cc6f76
-  - ref: refs/tags/v4.18-rc1
+    new: 38853979e6dce8466a1f611cadebc0f00adb901b
+  - ref: refs/heads/for_4.19/keystone-config
     old: 0000000000000000000000000000000000000000
-    new: 7f40f7193eaee45287374eed75ecfd5ba893f709
-  - ref: refs/tags/v4.18-rc2
+    new: 598831e6838d6808899926ca5ecbeeb519716fb5
+  - ref: refs/heads/for_4.19/keystone-dts
     old: 0000000000000000000000000000000000000000
-    new: fb87fcb6b1ae28324b266e48281eed938d6f9f42
+    new: bf5ebea4812f01ef3aa73cdb8a01ca115797f43c
