@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Tue, 26 Jun 2018 02:19:45 -0000
-Message-Id: <160434706989.22617.17403775817569037064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Tue, 26 Jun 2018 02:28:58 -0000
+Message-Id: <160434706997.22617.3096623628815178840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/ci-for-usb-next
-    old: 8bcf4c0bd7fbff64ec3fc70b5ecb0d1285e71eca
-    new: ba0ab35a81de1da15e1691142834eefd34e34a0e
+  - ref: refs/heads/libnvdimm-for-next
+    old: d95363c957059e87e012597cc756c1a97b537738
+    new: 7daf201d7fe8334e2d2364d4e8ed3394ec9af819
