@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 26 Jun 2018 18:51:52 -0000
-Message-Id: <160434708097.22617.8171273101780645305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
+Date: Tue, 26 Jun 2018 19:00:36 -0000
+Message-Id: <160434708106.22617.5771103687567382752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/bpf
 changes:
-  - ref: refs/heads/topic/hda-core-intel
-    old: 0000000000000000000000000000000000000000
-    new: 21b51c0d69680da7cdf4c83d274edef2fe4f27bc
+  - ref: refs/heads/bpf-test
+    old: 5d1a22263c8934c06bbc692dffe1f6ccb800d8d5
+    new: dc6a0209f099f484a3b54f84a79c2da955257606
