@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Wed, 27 Jun 2018 14:57:25 -0000
-Message-Id: <160434709317.22617.4466517920205212584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 27 Jun 2018 15:00:38 -0000
+Message-Id: <160434709324.22617.16717320361157098392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
   - ref: refs/heads/for-4.19
-    old: 9e75cbb80ce47fb654f356265bccd88397e2b982
-    new: 63842c21347ecf4685d6ec008e667e61b0ead6e5
+    old: 7bd0c7ba62e8a9840f15fc4ff0122b29fe1b6413
+    new: ffdc4984100050d0c8e2f11f76a15ca36f5d9e37
