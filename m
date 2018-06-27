@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Wed, 27 Jun 2018 16:38:26 -0000
-Message-Id: <160434709505.22617.917295285992894572@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 27 Jun 2018 16:43:07 -0000
+Message-Id: <160434709515.22617.4428980181407256656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/jd/zx2c4-deployment
-    old: a96df06aa6a2f940958dd035d982e4a98047c457
-    new: 56741d8ae169d6b864f3bcf46417c4e3d58760ba
+  - ref: refs/heads/fixes
+    old: fac47fba4b306e8dffc702ee4f380957634d1a7e
+    new: bcb3726a6034ba10eb9f31c2406d6fcf7a48afd6
