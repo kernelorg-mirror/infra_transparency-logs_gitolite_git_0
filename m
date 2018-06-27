@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 27 Jun 2018 18:43:06 -0000
-Message-Id: <160434709688.22617.7868176594350239652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 27 Jun 2018 19:21:19 -0000
+Message-Id: <160434709696.22617.2752440566375018516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/dev
-    old: 938ea6387ba751575f4bc11a8fa506fa1ac125b1
-    new: 69c3435068cba92b27b80d228bc7a956d3df3c21
+  - ref: refs/heads/master
+    old: 1d40c6cee7de38c5b45eabfff27c5bd9450af769
+    new: 4ed30ff661700b69408af78c89bbddead975e9f2
