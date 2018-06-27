@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Wed, 27 Jun 2018 17:14:04 -0000
-Message-Id: <160434709557.22617.6616311371898185059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 27 Jun 2018 17:14:05 -0000
+Message-Id: <160434709568.22617.8350118619252689183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/pci/aardvark
-    old: 0000000000000000000000000000000000000000
-    new: 6df6ba974a55678a2c7d9a0c06eb15cde0c4b184
+  - ref: refs/heads/master
+    old: debd52a0506147c0ce8370ee82f5a3b79efa2f26
+    new: 59ec39fe38264d9f61d9ea2dbe32cb681069b54d
