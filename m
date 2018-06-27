@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Wed, 27 Jun 2018 14:39:24 -0000
-Message-Id: <160434709285.22617.7247011595675317567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 27 Jun 2018 14:45:11 -0000
+Message-Id: <160434709292.22617.14148009788971429701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/blk-iolatency-v6
-    old: 0000000000000000000000000000000000000000
-    new: 43ca65ad7b011ed14b7e125991158bf4edbae8f6
+  - ref: refs/heads/master
+    old: 29dcea88779c856c7dc92040a0c01233263101d4
+    new: 813835028e9ae1f18cd11bb0ec591d0f0577d96a
