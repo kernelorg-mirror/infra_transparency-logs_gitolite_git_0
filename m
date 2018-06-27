@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Wed, 27 Jun 2018 13:40:58 -0000
-Message-Id: <160434709197.22617.13118405096734875274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 27 Jun 2018 13:44:12 -0000
+Message-Id: <160434709204.22617.18432554958431570123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frankja
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/hlp_vsie
-    old: f34fae78e10d56f1a3f0f6285818ebd241ca84a2
-    new: cd280d0d0fc489a875589725fded18bbde0b85df
+  - ref: refs/heads/topic/trace
+    old: 211b4415ecb254e167837206756dea123342689c
+    new: 0000000000000000000000000000000000000000
