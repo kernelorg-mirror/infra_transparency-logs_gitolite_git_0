@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Thu, 28 Jun 2018 16:59:51 -0000
-Message-Id: <160434711229.22617.14070533998305042408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 28 Jun 2018 17:46:28 -0000
+Message-Id: <160434711237.22617.2923748649054201783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/master
-    old: 803503c2cb5ee54b5349cb1c4bc0e6590f8a22f5
-    new: 0821de47b419e6a2ed0e8a2c64fd26a93c398093
+  - ref: refs/heads/next-integrity
+    old: 5ad6f747c236d2446ef927528ef0803951a04ec3
+    new: ac14e8eb48908ca5b7dbd7fa84c0ae3ee3b27afb
