@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Thu, 28 Jun 2018 06:38:29 -0000
-Message-Id: <160434710407.22617.14552466731837625943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Thu, 28 Jun 2018 06:50:02 -0000
+Message-Id: <160434710417.22617.7850421134752081841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: axboe
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/fixes
-    old: 356073bcf6dbcc15cd8fb22d10cf8f35f4525271
-    new: c4c2b7644cc9a41f17a8cc8904efe3f66ae4c7ed
-  - ref: refs/heads/topic/renesas
-    old: eb9fe6029ad49469b072a09a7fbfab34661e171a
-    new: 9203dbec90a68103644ad9bf3ccf16461d67fcac
+  - ref: refs/heads/for-linus
+    old: 2334b1ac1235934fc196f2d25bae7f348d3bf42e
+    new: ecd685580c8feb9a91c758257a66355a673594d9
