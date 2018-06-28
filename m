@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 28 Jun 2018 06:36:46 -0000
-Message-Id: <160434710396.22617.3565874114660386716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Thu, 28 Jun 2018 06:38:29 -0000
+Message-Id: <160434710407.22617.14552466731837625943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/devel
-    old: 90b39402e9f31c4aab48dc1a43d85a724065793f
-    new: 3a358e22844d4a88d872891c77d7eee4fbca5f37
-  - ref: refs/heads/gpio-driver-h
-    old: a23c7125aea8a6184b0e98654b7166be57e3085e
-    new: 915c04be5ba60b3e285f361a38c2c85f10d934d9
+  - ref: refs/heads/fixes
+    old: 356073bcf6dbcc15cd8fb22d10cf8f35f4525271
+    new: c4c2b7644cc9a41f17a8cc8904efe3f66ae4c7ed
+  - ref: refs/heads/topic/renesas
+    old: eb9fe6029ad49469b072a09a7fbfab34661e171a
+    new: 9203dbec90a68103644ad9bf3ccf16461d67fcac
