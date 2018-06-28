@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Wed, 27 Jun 2018 23:53:40 -0000
-Message-Id: <160434710160.22617.6931470028009866713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 28 Jun 2018 00:37:34 -0000
+Message-Id: <160434710171.22617.10207322178749098229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/v4.18/integ
-    old: 17b8d5620c909c38a1aae26e85355d23c2c0cdd3
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 5446389d32d41c7705d06add85c133e1f8b3b5af
+    new: 48b7ed1e47b33ddaf7c72143d8365490e0fd539c
