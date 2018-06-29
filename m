@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Fri, 29 Jun 2018 06:13:19 -0000
-Message-Id: <160434711861.22617.8592877566393542532@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 29 Jun 2018 06:26:41 -0000
+Message-Id: <160434711868.22617.5301381200748303782@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/opp/genpd/required-opps
-    old: 557d3344c91286d9182c9638592de75d397540bd
-    new: b7843b9941743f1b3462ada4b485a5f94038da09
+  - ref: refs/heads/i2c/for-current-fixed
+    old: 0000000000000000000000000000000000000000
+    new: 12b731dd46d9ee646318e6e9dc587314a3908a46
