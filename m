@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Fri, 29 Jun 2018 06:37:07 -0000
-Message-Id: <160434711891.22617.17055183880309651812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Fri, 29 Jun 2018 06:47:58 -0000
+Message-Id: <160434711898.22617.7324197763943885644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/master
-    old: 763695cc8c48e5e726f8efe09c50864b95ce9a69
-    new: 1f1f27bd25f767f1bcc96c8a36bc368d0366ecd6
+  - ref: refs/heads/ch/warmcat
+    old: 0000000000000000000000000000000000000000
+    new: 1e866dc8cdc5f39541830e53e94e0a9ad9fc5cfb
