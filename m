@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 29 Jun 2018 14:25:07 -0000
-Message-Id: <160434712250.22617.13233676274230186375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Fri, 29 Jun 2018 14:43:45 -0000
+Message-Id: <160434712258.22617.4556901262553153098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
   - ref: refs/heads/master
-    old: 2cd3ae2129736f9019130064d09713a375870941
-    new: cd993fc4316d5268f42ab991e9a2c8a6e6cd8dc1
+    old: c3f043241a866a7af9117396634dfcb20f0fd9cb
+    new: ca4823aa2fc28e00400e65473caeede5cadd0da0
