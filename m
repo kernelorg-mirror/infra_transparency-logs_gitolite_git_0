@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Fri, 29 Jun 2018 08:50:45 -0000
-Message-Id: <160434711973.22617.18085435026547284907@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Fri, 29 Jun 2018 09:09:19 -0000
+Message-Id: <160434711981.22617.12293614233359782150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/next
-    old: 8681b037e05aadc7256a86b3e8a2c60dbeb9047c
-    new: 4a56ff7ceb165e17fc9e91ec4f2b400af01bfa13
-  - ref: refs/heads/topic/xilinx
+  - ref: refs/heads/pci/controller-fixes
     old: 0000000000000000000000000000000000000000
-    new: 0894aa28aece680a81e28906e2f328084a3d55c3
+    new: b6239b42ca2af2f57571f8219410274f12fe1d8e
