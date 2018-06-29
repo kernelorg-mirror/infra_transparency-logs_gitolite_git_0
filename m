@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 29 Jun 2018 12:52:33 -0000
-Message-Id: <160434712156.22617.2924998166331955782@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 29 Jun 2018 12:52:50 -0000
+Message-Id: <160434712164.22617.9498096669997011251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
   - ref: refs/heads/devel
-    old: c969cb2f70aedf2159bc64073d012618506ef18f
-    new: e6800d2601fafb51f5feb3c216c884c2efb4c77d
-  - ref: refs/heads/fixes
-    old: 5f591543a937310e48baf0ee23680be09cdedfb8
-    new: 72f46998430f7a190b0483d7a1133b71c54139b1
+    old: 3a358e22844d4a88d872891c77d7eee4fbca5f37
+    new: dbec421909bb0dc44c4f0e120fddb96c9aca1d55
+  - ref: refs/heads/gpio-driver-h
+    old: 8299dd0313d9749d6169a19e5190f2e678f99373
+    new: 2e518f9f10e1800ea75a9e4062489f5d3cb9d100
