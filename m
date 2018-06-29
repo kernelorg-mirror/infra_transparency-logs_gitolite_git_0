@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Fri, 29 Jun 2018 15:11:34 -0000
-Message-Id: <160434712313.22617.16184824033724269274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 29 Jun 2018 15:27:30 -0000
+Message-Id: <160434712320.22617.813205225864748052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/latest
-    old: a2b9c1f6208126e6df6c02428c501f8853685812
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 63ba82c0e63f1dd400d84e12f2142c2cb691aec1
+    new: 24b6c22504a27210a8377e54d24d425ae414f2c1
