@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-Date: Fri, 29 Jun 2018 14:11:35 -0000
-Message-Id: <160434712242.22617.2257085719017689349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 29 Jun 2018 14:25:07 -0000
+Message-Id: <160434712250.22617.13233676274230186375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: cb19d668964ac0dc36be23ab0a2e1ed0cf749f61
-    new: baf70b97ca02400e19b5e4599a114acd607254b2
+    old: 2cd3ae2129736f9019130064d09713a375870941
+    new: cd993fc4316d5268f42ab991e9a2c8a6e6cd8dc1
