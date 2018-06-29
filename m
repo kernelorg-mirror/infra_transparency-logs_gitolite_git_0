@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Fri, 29 Jun 2018 19:04:03 -0000
-Message-Id: <160434712525.22617.16091201644612307262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 29 Jun 2018 19:10:55 -0000
+Message-Id: <160434712536.22617.1770492263662285160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/selinux-pr-20180629
+  - ref: refs/heads/parisc-4.18-1
     old: 0000000000000000000000000000000000000000
-    new: 96b1e49b267b9ce77356bfe436d7acfac9fc61f6
+    new: 24b6c22504a27210a8377e54d24d425ae414f2c1
