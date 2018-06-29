@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 29 Jun 2018 08:12:49 -0000
-Message-Id: <160434711966.22617.7127701314334506301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Fri, 29 Jun 2018 08:50:45 -0000
+Message-Id: <160434711973.22617.18085435026547284907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/pm
-    old: b51e001385f1c861445af3efeab766811ee8db29
-    new: e27b4d4a7b987ffa93a5a1249dd83dcb69f8d040
-  - ref: refs/tags/pm-4.18-rc3
+  - ref: refs/heads/next
+    old: 8681b037e05aadc7256a86b3e8a2c60dbeb9047c
+    new: 4a56ff7ceb165e17fc9e91ec4f2b400af01bfa13
+  - ref: refs/heads/topic/xilinx
     old: 0000000000000000000000000000000000000000
-    new: c21d4a2319c33d4adab03e9074ea2fa75fd038f8
+    new: 0894aa28aece680a81e28906e2f328084a3d55c3
