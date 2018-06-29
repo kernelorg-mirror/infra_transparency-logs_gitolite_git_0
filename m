@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 29 Jun 2018 11:57:22 -0000
-Message-Id: <160434712072.22617.9671468039540327337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 29 Jun 2018 11:58:15 -0000
+Message-Id: <160434712082.22617.12959464041832233730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/mac80211-next-for-davem-2018-06-29
-    old: 0000000000000000000000000000000000000000
-    new: 0014f3a426c4d84d3f4df9778cc385a244d5a77a
+  - ref: refs/heads/master
+    old: 2ddc649810133fcf8e5282eea898ee7ececf161e
+    new: 6f0d349d922ba44e4348a17a78ea51b7135965b1
+  - ref: refs/heads/next
+    old: ce397d215ccd07b8ae3f71db689aedb85d56ab40
+    new: 6f0d349d922ba44e4348a17a78ea51b7135965b1
