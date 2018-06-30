@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Sat, 30 Jun 2018 01:14:06 -0000
-Message-Id: <160434712795.22617.9319820929002012038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Sat, 30 Jun 2018 01:39:09 -0000
+Message-Id: <160434712807.22617.4943210984165800639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/pci/06-14-christian-rebar
-    old: dfd209025eba8bb644e0adcd572f95f88ac0b72f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/powerpc-4.18-3
+    old: 0000000000000000000000000000000000000000
+    new: 21adc50f2ec9839a4e6e08b9ea822673ffe187da
