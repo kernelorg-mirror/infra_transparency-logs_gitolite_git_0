@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-Date: Sat, 30 Jun 2018 00:44:37 -0000
-Message-Id: <160434712770.22617.8209632780704933722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Sat, 30 Jun 2018 00:55:21 -0000
+Message-Id: <160434712777.22617.670150967610401688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: baf70b97ca02400e19b5e4599a114acd607254b2
-    new: 8763f3c14fb82bb910c99c3db5e46ebc42526315
+  - ref: refs/heads/pci/resource
+    old: 93c9a7f8793175fdad5c472af5af07f994116a04
+    new: b1277a226d8c519b8c33e23fe68b4e1658f15963
