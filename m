@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Sat, 30 Jun 2018 13:23:00 -0000
-Message-Id: <160434713102.22617.980658617312659511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sat, 30 Jun 2018 14:09:15 -0000
+Message-Id: <160434713112.22617.8880572292602372023@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: 1f1f27bd25f767f1bcc96c8a36bc368d0366ecd6
-    new: d0ab78545f6adcf2bfed376f459c37accd7110cc
+  - ref: refs/tags/kbuild-fixes-v4.18
+    old: 0000000000000000000000000000000000000000
+    new: 2906b8e0c8a9e9aa299cebd822fbb6a351cc4a35
+  - ref: refs/tags/v4.18-rc2
+    old: 0000000000000000000000000000000000000000
+    new: fb87fcb6b1ae28324b266e48281eed938d6f9f42
