@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 01 Jul 2018 13:06:18 -0000
-Message-Id: <160434714674.22617.9033104666827409144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Sun, 01 Jul 2018 13:09:19 -0000
+Message-Id: <160434714683.22617.16716845332563377618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/master
-    old: 6ab53c6c6825c16d8a7ed38660a000bd6511bec6
-    new: 42b851446ff1f433dd3848eac90cbe212bdb67f3
+  - ref: refs/heads/rdma-next
+    old: 59e9e82d82c2779ce3df27883a6ab0849ca72303
+    new: 76a2dd669e9d826d39881f7d79632a39a6522074
