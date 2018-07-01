@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 01 Jul 2018 02:40:34 -0000
-Message-Id: <160434714306.22617.3042959862201657587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Sun, 01 Jul 2018 03:21:55 -0000
+Message-Id: <160434714314.22617.15885388694644502478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/erofs
-    old: 0f4d4f9b74b1baf4800f3b71a19f50f00efbb248
-    new: 316c2ae7ab5942ed0cdd5d306ed7245befc03731
+  - ref: refs/heads/imx/dt
+    old: eecd78bc7805964527acdaba5f2b91d7b317aeea
+    new: ba72b5a49957d92bfa7101a67e2414e166847291
+  - ref: refs/heads/imx/fixes
+    old: 1bcfe0564044be578841744faea1c2f46adc8178
+    new: 06d793b114e9d922c03aa077ac6c5c51fdda2722
