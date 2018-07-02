@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 02 Jul 2018 06:54:41 -0000
-Message-Id: <160434715405.22617.11548648007814708294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 02 Jul 2018 07:01:19 -0000
+Message-Id: <160434715412.22617.12129754312554204882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: d3bc0e67f8525760479e88a51e87bb0c026e40f3
-    new: 021c91791a5e7e85c567452f1be3e4c2c6cb6063
+  - ref: refs/heads/staging-testing
+    old: 7f5d8f711687fb6ad39ece9dd8e76dc6b196ac5c
+    new: ee55fe552fcd8dcdafc52155ba515548c6538647
