@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 02 Jul 2018 16:18:35 -0000
-Message-Id: <160434716315.22617.3885386963256654676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 02 Jul 2018 16:24:15 -0000
+Message-Id: <160434716324.22617.2137981109346830618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/dev
-    old: 952a57d9e3d4c5a122345ce6e26c003bc39ab84e
-    new: be479e3aaaed4fe37431bc066ef7ee5577283aa4
+  - ref: refs/heads/wip-luks2
+    old: 340daf1242140c3cc434c38f58170f4aee190bd9
+    new: 21774cc53905e66cc82062a38aea3315db1fa786
