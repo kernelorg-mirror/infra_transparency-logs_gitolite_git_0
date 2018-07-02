@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Mon, 02 Jul 2018 12:45:04 -0000
-Message-Id: <160434715782.22617.10407301372600186752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 02 Jul 2018 12:54:08 -0000
+Message-Id: <160434715790.22617.5085961470207592449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/attempts/oom-vs-mmu-notifiers
+  - ref: refs/heads/omap-for-v4.19/omap1
     old: 0000000000000000000000000000000000000000
-    new: ec9a7241bf422b908532c4c33953b0da2655ad05
+    new: 7500335c95f32e3ff07f25ae94942ba0cebe8aeb
