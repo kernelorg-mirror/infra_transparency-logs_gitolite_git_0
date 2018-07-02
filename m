@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Mon, 02 Jul 2018 14:35:58 -0000
-Message-Id: <160434716081.22617.1669146862165297292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 02 Jul 2018 14:38:48 -0000
+Message-Id: <160434716089.22617.1405547918583680407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/fixes
-    old: ce397d215ccd07b8ae3f71db689aedb85d56ab40
-    new: 25a98edd5795719c5187e16ea271e8de86e02809
+  - ref: refs/heads/master
+    old: 056d707b3d06b245fd440ea8a69663052202fb69
+    new: 525ac583562056618273b0f079fed6fd8170da11
+  - ref: refs/tags/ath-201807021432
+    old: 0000000000000000000000000000000000000000
+    new: 525ac583562056618273b0f079fed6fd8170da11
