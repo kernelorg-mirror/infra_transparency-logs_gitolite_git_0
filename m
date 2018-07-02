@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Mon, 02 Jul 2018 13:56:58 -0000
-Message-Id: <160434715969.22617.3301136562248197587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 02 Jul 2018 13:57:20 -0000
+Message-Id: <160434715976.22617.15686277334675789337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: b2a82de4712c7cb9d32f782b78c5dd336693a5d2
-    new: 5e0ee95a23fdff87fa9e34ceae2ed973879e4ec4
+  - ref: refs/tags/socfpga_updates_for_v4.19_part1
+    old: 0000000000000000000000000000000000000000
+    new: ac65498ddb383b920fa450c5105f9866dadf135e
