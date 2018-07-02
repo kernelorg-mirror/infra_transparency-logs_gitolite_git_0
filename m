@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Mon, 02 Jul 2018 14:00:45 -0000
-Message-Id: <160434715992.22617.7461413353818684430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 02 Jul 2018 14:01:18 -0000
+Message-Id: <160434715999.22617.13278805898261411354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 39f99260cbb04db31d773c2a360199b1d18badbb
-    new: a033baf24be32dbc9f75d84b5dd90600ab65f2c4
+  - ref: refs/heads/master
+    old: 9ffc59d57228d74809700be6f7ecb1db10292f05
+    new: 021c91791a5e7e85c567452f1be3e4c2c6cb6063
