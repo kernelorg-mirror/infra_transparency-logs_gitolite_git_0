@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 03 Jul 2018 22:17:39 -0000
-Message-Id: <160434718218.22617.15721542977251360819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 03 Jul 2018 22:31:52 -0000
+Message-Id: <160434718226.22617.17415264233559258123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/mount-context
-    old: 56b65bb45f3641a25b1fa51c1595f11919d32886
-    new: ee12a8e0dfcd34069fe1781f2e9d0d8c5fd4e1db
-  - ref: refs/tags/mount-api-20180703
-    old: 0000000000000000000000000000000000000000
-    new: ba892b22b9d198b70e20ddb264f50123701cdd90
+  - ref: refs/heads/dev
+    old: ba05e0ed4d87aeaa351e4400e1659c8bd627b7a7
+    new: 8065527327920500ae0f4d27a28a77b02051906e
