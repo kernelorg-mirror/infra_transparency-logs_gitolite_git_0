@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 03 Jul 2018 19:24:41 -0000
-Message-Id: <160434718062.22617.9519199900856217991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 03 Jul 2018 20:04:58 -0000
+Message-Id: <160434718069.22617.15047658912337924553@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/iomap-inline
-    old: 0000000000000000000000000000000000000000
-    new: 273a13febf64c7ec70ee0827ef85c1fd7261f368
+  - ref: refs/heads/for-next
+    old: 5e62d5ff1b9a6573d0d6b411893b1c17ccc21ce7
+    new: 1c77483e4c50339b0306572167ccbff6b55d051b
