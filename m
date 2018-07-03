@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Tue, 03 Jul 2018 12:31:21 -0000
-Message-Id: <160434717410.22617.13050357796540330397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Tue, 03 Jul 2018 12:54:43 -0000
+Message-Id: <160434717418.22617.10756314595911065071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/vgic-group-fixes-v2
-    old: 1e8c3fdcdf86afa89195e2a68c39c0c8d943a2f5
-    new: c25bad75e8df47a38cc81d45082fd11c10c2b44e
+  - ref: refs/heads/fixes
+    old: 883c9ab9eb595f8542d01e55d29a346c8d96862e
+    new: 021c91791a5e7e85c567452f1be3e4c2c6cb6063
