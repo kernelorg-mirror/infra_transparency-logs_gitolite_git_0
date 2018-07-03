@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Tue, 03 Jul 2018 12:20:25 -0000
-Message-Id: <160434717390.22617.7252348185332148073@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 03 Jul 2018 12:31:17 -0000
+Message-Id: <160434717401.22617.6920873963342335523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/vgic-group-fixes-v2
-    old: d707eb74087f41ed0d0aea63bdb4096462c82314
-    new: 1e8c3fdcdf86afa89195e2a68c39c0c8d943a2f5
+  - ref: refs/heads/omap-for-v4.18/fixes
+    old: 0000000000000000000000000000000000000000
+    new: 0144eb204cdcdf09a76794b4a294291388e739bc
