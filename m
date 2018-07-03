@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Tue, 03 Jul 2018 10:05:17 -0000
-Message-Id: <160434717242.22617.14641477424415903668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 03 Jul 2018 10:09:03 -0000
+Message-Id: <160434717250.22617.1294682346524438372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/tags/v3.18.114
+  - ref: refs/heads/for-next
+    old: b480a70c8108a3de0711b967fd60b6dedb5f437f
+    new: b2aec0bc9ca76b9ce0fa1bb413a9b82b62877108
+  - ref: refs/heads/master
+    old: fdea70d26a471e002f2afc3a48821323b699f1e6
+    new: 81e97f01371f4e1701feeafe484665112cd9ddc2
+  - ref: refs/heads/for-4.19/wacom
     old: 0000000000000000000000000000000000000000
-    new: 56bbecc3bde9ea988cec8c00f3dec05b71808e7f
-  - ref: refs/tags/v4.14.53
-    old: 0000000000000000000000000000000000000000
-    new: 323239dcd702dca74923bf99d20910a3143e6ed7
-  - ref: refs/tags/v4.17.4
-    old: 0000000000000000000000000000000000000000
-    new: d5534f6947ee3a8c4271de94eb0bb0684ea51596
-  - ref: refs/tags/v4.4.139
-    old: 0000000000000000000000000000000000000000
-    new: 0073f6b705b762a5a82e75123f6425c692332c9f
-  - ref: refs/tags/v4.9.111
-    old: 0000000000000000000000000000000000000000
-    new: 82432628c3e59ce8bef81c00a8062cbdc6c6a67e
+    new: 418b573b431310306db31e445594317ba62f5508
