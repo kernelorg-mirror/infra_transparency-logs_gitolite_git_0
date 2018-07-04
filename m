@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 04 Jul 2018 06:38:13 -0000
-Message-Id: <160434718487.22617.4152419114000374119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 04 Jul 2018 06:48:06 -0000
+Message-Id: <160434718496.22617.7726922781368717322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: 0b9e3d543f9fa6a8abdac04f974176ee02312860
-    new: 2bdea157b99903c8d344dbae44fedf033db4e2c2
-  - ref: refs/tags/v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b976618f9aab4783db47d1ab6d40201807e388e8
+  - ref: refs/heads/next
+    old: aafbca2da4e29d907a257c2dea973a6dd917e2e5
+    new: 8f23ee4280ded76e320076e9bf8e41d650a5f625
+  - ref: refs/heads/topic/fsl
+    old: b25608252b8386c36bf8d94ef758f1ca4e1fede5
+    new: 7565699b2d213fad7723685fdddf86ac681eb34f
