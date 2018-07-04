@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Wed, 04 Jul 2018 01:14:54 -0000
-Message-Id: <160434718302.22617.2963370508518746147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 04 Jul 2018 01:27:01 -0000
+Message-Id: <160434718310.22617.9767738597732507330@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-next
-    old: 32ec15da5ece76327f13f9d5082a90bf378027c8
-    new: ded4f3765b20db3c0416c02c5dff3213fe2bbc8d
+  - ref: refs/heads/dev
+    old: 8065527327920500ae0f4d27a28a77b02051906e
+    new: 4059d578e5d3d345a3a56222474679e1b39542a9
