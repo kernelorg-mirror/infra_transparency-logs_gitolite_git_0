@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Wed, 04 Jul 2018 13:45:59 -0000
-Message-Id: <160434718944.22617.6523832545075654968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Wed, 04 Jul 2018 13:56:40 -0000
+Message-Id: <160434718954.22617.8729075193533653099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/usb-linus
-    old: 021c91791a5e7e85c567452f1be3e4c2c6cb6063
-    new: 367b160fe4717c14a2a978b6f9ffb75a7762d3ed
+  - ref: refs/heads/maint
+    old: 74430052bc5b3fffff3330f054849ca829fe24dc
+    new: a3f2d976575dc336cf9d86bb602226313d34e8bc
+  - ref: refs/heads/master
+    old: 74430052bc5b3fffff3330f054849ca829fe24dc
+    new: a3f2d976575dc336cf9d86bb602226313d34e8bc
+  - ref: refs/heads/next
+    old: 74430052bc5b3fffff3330f054849ca829fe24dc
+    new: a3f2d976575dc336cf9d86bb602226313d34e8bc
