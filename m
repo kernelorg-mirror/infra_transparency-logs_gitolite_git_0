@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 04 Jul 2018 16:10:14 -0000
-Message-Id: <160434719145.22617.1941139504318703757@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 04 Jul 2018 16:11:16 -0000
+Message-Id: <160434719156.22617.7621035963915909392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/numa_cpu_topology_update
-    old: e1ecdb3e7b93035936154565ce74d716901a5479
-    new: e6f90f08dfefa6e15e90f15af8bd9a30fcbbbb5c
+  - ref: refs/heads/x86/urgent
+    old: 5e6f19db2deca9e7eaa378447c77616b35693399
+    new: d0a8d9378d16eb3c69bd8e6d23779fbdbee3a8c7
