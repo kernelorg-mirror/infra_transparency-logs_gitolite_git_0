@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Wed, 04 Jul 2018 15:38:31 -0000
-Message-Id: <160434719135.22617.678783196145473594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 04 Jul 2018 16:10:14 -0000
+Message-Id: <160434719145.22617.1941139504318703757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 2e0e887bfe377005752823501f6738179e4b56d1
-    new: 7afe2445edffac40a6b6bf608cde8443efb0dcee
+  - ref: refs/heads/numa_cpu_topology_update
+    old: e1ecdb3e7b93035936154565ce74d716901a5479
+    new: e6f90f08dfefa6e15e90f15af8bd9a30fcbbbb5c
