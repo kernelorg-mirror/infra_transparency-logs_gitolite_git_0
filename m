@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Wed, 04 Jul 2018 11:02:49 -0000
-Message-Id: <160434718719.22617.4827991516353967632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 04 Jul 2018 11:37:57 -0000
+Message-Id: <160434718730.22617.2255285020385626705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/akpm/for-next
-    old: 76ff07492a3a8d89e6c73b209b8d8eb089c4b540
-    new: acd6e6b7071663a082ecbff3f0824d0e86884a27
+  - ref: refs/heads/master
+    old: 805400c7303c2914ec533b278c16a7454d19706d
+    new: 7a287e63b903c05b53fd7bd0ddc4e80a7ac4bc49
