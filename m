@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 05 Jul 2018 13:55:35 -0000
-Message-Id: <160434719958.22617.15147177604897031605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 05 Jul 2018 13:55:52 -0000
+Message-Id: <160434719969.22617.2885113615160182505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/arm64/pstate-fixes
-    old: 8d5919d8b8caa481036046c57e7f82e04fb1a2e1
-    new: d636bf91e2c06d236280b0a0ad6b52d75afec98f
+  - ref: refs/heads/master
+    old: 021c91791a5e7e85c567452f1be3e4c2c6cb6063
+    new: fc36def997cfd6cbff3eda4f82853a5c311c5466
