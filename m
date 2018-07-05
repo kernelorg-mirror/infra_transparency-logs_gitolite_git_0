@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan
-Date: Thu, 05 Jul 2018 09:56:04 -0000
-Message-Id: <160434719703.22617.8080916619397363288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 05 Jul 2018 10:04:10 -0000
+Message-Id: <160434719713.22617.7691001535842709895@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sschmidt
-repo: pub/scm/linux/kernel/git/sschmidt/wpan
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 3148dedfe79e422f448a10250d3e2cdf8b7ee617
-    new: b30c122c0bbb0a1dc413085e177ea09467e65fdb
+    old: 6ccb58a5b6bb684f5a20a5f32822bb8b118d4100
+    new: 058ff2f06da45f12c5d71bf3d55a44c9c2244e7a
