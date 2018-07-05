@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Thu, 05 Jul 2018 03:20:52 -0000
-Message-Id: <160434719512.22617.8216502258290892022@gitolite.kernel.org>
+Date: Thu, 05 Jul 2018 03:21:05 -0000
+Message-Id: <160434719523.22617.13138750125606277534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ssantosh
 repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/for_4.19/drivers-soc
-    old: 38853979e6dce8466a1f611cadebc0f00adb901b
-    new: ec93b62fec9c7138d2b75334d192ecc12376f885
+  - ref: refs/heads/next
+    old: 43d473dce2e7243a1f47d4ed66539dd3fa1c5b3d
+    new: 6205cde6f48f23d007adb8ae5ebf361729be4fd0
