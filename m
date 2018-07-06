@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 06 Jul 2018 08:57:43 -0000
-Message-Id: <160434721090.22617.11927083991642164517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Fri, 06 Jul 2018 09:19:08 -0000
+Message-Id: <160434721101.22617.8694349644625679203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/atomics/generated
-    old: 21ba4994348fe1a0c415246620a4f8bcd5537a82
-    new: 1220567fe70a24252f4cab377a2adc5fdf431c35
+  - ref: refs/heads/master
+    old: f265cb67dc0b5d7b28952bcf4b9bee4e174c31b4
+    new: bc01f822de732d85d4bfc77bae44c6bd4abe43d7
