@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Fri, 06 Jul 2018 19:25:43 -0000
-Message-Id: <160434721909.22617.17384697130922166603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 06 Jul 2018 19:29:52 -0000
+Message-Id: <160434721918.22617.11554146430397833994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/rseq/dev
-    old: ab6cbdd5c94d74678f8c52f64f160b5f6e007eee
-    new: 5045608adb4af1107a662c31c4fa25b1550ce0bf
+  - ref: refs/heads/dev
+    old: ca08b8faa003a1fbe3ecf79a33a7543808cde0e3
+    new: 6deda86f947250f8456127a4c9a4835a59c61992
