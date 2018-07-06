@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Fri, 06 Jul 2018 13:45:53 -0000
-Message-Id: <160434721326.22617.14411958250797891596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Fri, 06 Jul 2018 13:57:33 -0000
+Message-Id: <160434721336.22617.11861519849965636906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frankja
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/hlp_vsie
-    old: cd280d0d0fc489a875589725fded18bbde0b85df
-    new: ebf37ff2b03b4a5682e8702abdf129be9b214c2f
+  - ref: refs/heads/for-next
+    old: f68b883e8fad23ed0ac4756d91594809d78678ed
+    new: e6a578e2890dcedf1b5722d5bead9cad2e0d9195
