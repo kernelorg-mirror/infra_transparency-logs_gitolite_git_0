@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 06 Jul 2018 21:03:27 -0000
-Message-Id: <160434722012.22617.12231935225176636460@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Fri, 06 Jul 2018 21:09:15 -0000
+Message-Id: <160434722022.22617.936580941984739851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/clk-next
-    old: 4a54712b433a42396fd99c80d994e19eb4a6d145
-    new: 9693e47e2c76dc24728061278a02b1fddbbe5a14
-  - ref: refs/heads/clk-imx6sll-gpio
+  - ref: refs/tags/keystone_config_for_4.19
     old: 0000000000000000000000000000000000000000
-    new: 9d8108f9f3cb996a9677223fcd1feeb1f3e05566
+    new: b03fffb987255cba63ecb51a93b38a0c5594d1b8
+  - ref: refs/tags/keystone_dts_for_4.19
+    old: 0000000000000000000000000000000000000000
+    new: 8257874807e87afa40a7c5957821e0932acaa70f
+  - ref: refs/tags/soc_drivers_for_4.19
+    old: 0000000000000000000000000000000000000000
+    new: e6c0cc406f4c540cb136372843e34c7121e498a1
