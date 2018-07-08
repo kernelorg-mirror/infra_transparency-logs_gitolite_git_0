@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Sun, 08 Jul 2018 06:05:34 -0000
-Message-Id: <160434722891.22617.568876042258783575@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Sun, 08 Jul 2018 06:07:17 -0000
+Message-Id: <160434722898.22617.16695094699690812933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/master
-    old: d8d7218ad842e18fc6976b87c08ed749e8d56313
-    new: 7f93d1295131c9a8b6ff5eec13eef094f0d42921
+  - ref: refs/heads/f2fs-dev
+    old: 4f3163b5647b3eb8b1cd56542b46fc5dce090367
+    new: 4ad534a528879b8dbddc7896d08a75f846f5f445
