@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Mon, 09 Jul 2018 19:47:26 -0000
-Message-Id: <160434724697.22617.3865242523611761608@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Mon, 09 Jul 2018 19:52:50 -0000
+Message-Id: <160434724708.22617.967849272054812989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/tags/latest
-    old: a2b9c1f6208126e6df6c02428c501f8853685812
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/fsinfo.1
+    old: 0000000000000000000000000000000000000000
+    new: 7158f59859670afe7f84afd6a432b3353d3e22b7
