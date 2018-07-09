@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 09 Jul 2018 11:48:37 -0000
-Message-Id: <160434724143.22617.8296391613419319348@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 09 Jul 2018 12:27:25 -0000
+Message-Id: <160434724152.22617.11133346574390522601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/next
-    old: 2078305949ee33ec34902a8257ce8eda0259782d
-    new: 50286d6cb44930e386bc09d115b73e529639c936
-  - ref: refs/heads/topic/pl330
-    old: 0000000000000000000000000000000000000000
-    new: 3d18893a3c0d683cfbb05b2c1e224668ad3e6756
-  - ref: refs/heads/topic/nbpfaxi
-    old: 0000000000000000000000000000000000000000
-    new: 38fce264b12bab641f22cef59db5d5b0b0cd841f
+  - ref: refs/heads/for-4.18/upstream-fixes_v2
+    old: 3b8d573586d1b9dee33edf6cb6f2ca05f4bca568
+    new: ef6eaf27274c0351f7059163918f3795da13199c
+  - ref: refs/heads/for-next
+    old: 0bd89960cb033522d02e16b87cd1cce8612f1663
+    new: fd1eacd2a11f7d392bc36a9959334b6480a9bbc3
