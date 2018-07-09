@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sun, 08 Jul 2018 23:59:35 -0000
-Message-Id: <160434723544.22617.12390421297255373408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
+Date: Mon, 09 Jul 2018 00:41:22 -0000
+Message-Id: <160434723551.22617.9877877199113940136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: bleung
+repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
-  - ref: refs/heads/work.misc
-    old: cf85ec88701610f0de2e959ac447d9613462fbc7
-    new: 69448867abcb231afaa7891ff9d9fd04b2b94a0d
+  - ref: refs/heads/ib-platform-chrome-mfd-move-cros-ec-transport-for-4.19
+    old: 0000000000000000000000000000000000000000
+    new: 413c94469a9db26ac4e1d16bf8de0248de93e2d8
