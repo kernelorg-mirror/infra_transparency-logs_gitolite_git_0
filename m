@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Mon, 09 Jul 2018 17:08:50 -0000
-Message-Id: <160434724504.22617.1020309551715820592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 09 Jul 2018 17:13:31 -0000
+Message-Id: <160434724511.22617.7676691112672184391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 414c52b7899aa9097c2fa8444654a866e1df4a0c
-    new: c99d64d8322043a3a67f62bb03f6b70ef99138c9
+  - ref: refs/heads/dev-queue
+    old: 538561eca1a00307a5dd16bac54587be1642375a
+    new: ebde1a3c100949fe9bd743591f381c5fee509f10
