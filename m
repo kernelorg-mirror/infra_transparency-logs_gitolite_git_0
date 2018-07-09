@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 09 Jul 2018 19:26:02 -0000
-Message-Id: <160434724626.22617.3640559029482174895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Mon, 09 Jul 2018 19:31:58 -0000
+Message-Id: <160434724636.22617.1870517287565379520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/for-next
-    old: 422e3d37ed7ea8b421208a44913c420055334976
-    new: e3f1ed1f5ade66620ea727bdbd5a5e0091108a92
+  - ref: refs/heads/rseq/dev
+    old: 8ac92067dc0b092536eafb5570c287927eec702b
+    new: 6f76ff3a8b3af42904506676f71bff26a13f7080
