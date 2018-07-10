@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Tue, 10 Jul 2018 04:55:36 -0000
-Message-Id: <160434725115.22617.7979590103128920408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Tue, 10 Jul 2018 05:46:13 -0000
+Message-Id: <160434725127.22617.4053269006977634687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/pu
-    old: 47c15605a0ef447b3294ffb934060de9bdc41d70
-    new: 5204788c3d32cd04cf539eb4c9b496b7c8a19c32
+  - ref: refs/heads/maint
+    old: a3f2d976575dc336cf9d86bb602226313d34e8bc
+    new: 85e53f42f98d5334914de01e972e9ed44bccd0a5
+  - ref: refs/heads/master
+    old: a3f2d976575dc336cf9d86bb602226313d34e8bc
+    new: 85e53f42f98d5334914de01e972e9ed44bccd0a5
+  - ref: refs/heads/next
+    old: a3f2d976575dc336cf9d86bb602226313d34e8bc
+    new: 85e53f42f98d5334914de01e972e9ed44bccd0a5
