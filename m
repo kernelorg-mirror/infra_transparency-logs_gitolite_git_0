@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 10 Jul 2018 11:00:04 -0000
-Message-Id: <160434725449.22617.14625892498824054961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 10 Jul 2018 11:03:27 -0000
+Message-Id: <160434725459.22617.9151953794492960192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/queue-next
-    old: bd6862b85922ce011b0cfca84fbb4f7f0453925b
-    new: a416d2f28cbf0dee70ca2bc1cb802ec283cb5d8f
-  - ref: refs/heads/queue-rc
-    old: 996307d21b806d19b29d5a6641878f8e4b6d84a4
-    new: e6d6b3ec672b04141b07523df52d70e221a2a6c7
+  - ref: refs/heads/omap-for-v4.19/ti-sysc-v2
+    old: 0000000000000000000000000000000000000000
+    new: 596e7955692b5d8b042fca500b7a83c25dfcf936
