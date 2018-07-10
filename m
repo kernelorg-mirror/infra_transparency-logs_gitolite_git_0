@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Tue, 10 Jul 2018 15:35:48 -0000
-Message-Id: <160434725977.22617.15764116143003800523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Tue, 10 Jul 2018 15:42:04 -0000
+Message-Id: <160434725988.22617.1438439940503300087@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: 259e8362daa84c285e6c2325434d330df71ef346
-    new: 201b764cf69d26dcc23307ecae1cc8411077afe4
+  - ref: refs/heads/next
+    old: c07746aaee96510adbe5ec0a90bf7f64bc8b1dc8
+    new: 443b3707bb4693f5bd4e6cbbbe7619104376af90
+  - ref: refs/heads/topic/renesas
+    old: e919417bd6468b7f1b2899200a78f1ad078757d3
+    new: 538603c6026ce769eec633bb79349f5f287519c7
+  - ref: refs/heads/topic/intel
+    old: 0000000000000000000000000000000000000000
+    new: bbacb8e78a3b29ebdbb6af7d54fcf25d3f1c248f
