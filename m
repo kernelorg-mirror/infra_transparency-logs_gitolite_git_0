@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Tue, 10 Jul 2018 17:47:07 -0000
-Message-Id: <160434726260.22617.3324449213933448617@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Tue, 10 Jul 2018 17:49:19 -0000
+Message-Id: <160434726268.22617.3118812691147868312@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/for-next/core
-    old: e189624916961c735c18e3c75acc478661403830
-    new: 54501ac150fed82b256e6a9bd4e2201bc3b21b22
+  - ref: refs/heads/for-next/perf
+    old: 1201a5a25cf0f7d8019d106a81c64f3a7397d17c
+    new: c13207905340d85eaddd85b6d2868218f324b180
+  - ref: refs/heads/perf/updates
+    old: 1201a5a25cf0f7d8019d106a81c64f3a7397d17c
+    new: c13207905340d85eaddd85b6d2868218f324b180
