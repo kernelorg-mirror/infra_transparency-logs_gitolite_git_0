@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 10 Jul 2018 07:40:14 -0000
-Message-Id: <160434725251.22617.2989142419303007043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/ndiv
+Date: Tue, 10 Jul 2018 07:42:58 -0000
+Message-Id: <160434725259.22617.6963460030766649894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: wtarreau
+repo: pub/scm/linux/kernel/git/wtarreau/ndiv
 changes:
-  - ref: refs/heads/master
-    old: e6dfbd70ea43529770fc03bf16dea5e1cd47d76e
-    new: 46e972354da574620a531f9bd686644620cacc0e
+  - ref: refs/tags/v4.14.54
+    old: 0000000000000000000000000000000000000000
+    new: 7c0df4bf469a295372466409ac1aaf95f2ba8bfa
