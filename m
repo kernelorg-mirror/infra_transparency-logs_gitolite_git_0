@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/ndiv
-Date: Tue, 10 Jul 2018 06:13:34 -0000
-Message-Id: <160434725157.22617.12741181867135938924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 10 Jul 2018 06:46:12 -0000
+Message-Id: <160434725170.22617.10531754238020038903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wtarreau
-repo: pub/scm/linux/kernel/git/wtarreau/ndiv
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/v6-4.14-xdp-ndiv-ixgbe-slhttpd
+  - ref: refs/heads/omap-for-v4.19/ti-sysc
     old: 0000000000000000000000000000000000000000
-    new: 62890c223c6342146c0b405d25988dacf9b166b8
+    new: c22ddce35beaa7c43f1beda31f5d93c4e445bffa
