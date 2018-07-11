@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Wed, 11 Jul 2018 21:49:58 -0000
-Message-Id: <160434728596.22617.3748934818594446815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
+Date: Wed, 11 Jul 2018 22:06:46 -0000
+Message-Id: <160434728604.22617.14401468371374160592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djiang
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: bleung
+repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
-  - ref: refs/tags/libnvdimm-fixes-4.18-rc5
-    old: 462123e328898eb4030ce934baf9e9dbbeebd59a
-    new: 2640ab4a4ed518440aab0916b9e0fd2d93f799b2
+  - ref: refs/heads/for-next
+    old: c474e9f2be9992861d926eea3e5d4fb393cd6e2a
+    new: 40291fb75123816b35ba06696e56b9cf2d96bf90
