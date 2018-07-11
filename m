@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Wed, 11 Jul 2018 09:25:52 -0000
-Message-Id: <160434727230.22617.1445756771383805908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Wed, 11 Jul 2018 09:27:59 -0000
+Message-Id: <160434727240.22617.1575527693460145660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/tags/efi-next
-    old: 4c6ba38c5b0fd7ea7f86dd2dcd526c2a75b7c96c
-    new: 8f06fa1f7c28a6712b6ce8e89f335226e77e1d54
+  - ref: refs/heads/sunxi/drivers-for-4.19
+    old: 8818e865aa35493baf7326f9335b8ec6b7d77df7
+    new: 5fdec16b69da273d5654c2c3be01246a59e1bcba
+  - ref: refs/heads/sunxi/dt-for-4.19
+    old: 75ab939394fd0b262ad4b5625a55c2895a73c065
+    new: 626e6ee210fba380dd652e332493a9b10925f70b
+  - ref: refs/heads/sunxi/for-next
+    old: 40dfebc4e9438af17daac23552256caf00c60804
+    new: 3061b277089d2abc5a9bf9ef80cf865c96d9f613
