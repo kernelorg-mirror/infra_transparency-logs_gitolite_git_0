@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Wed, 11 Jul 2018 08:52:59 -0000
-Message-Id: <160434727117.22617.6481734216697129133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Wed, 11 Jul 2018 08:54:06 -0000
+Message-Id: <160434727127.22617.9303651598695278422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/urgent
-    old: a0cd672b41518ee04e4fc8934b44717207712b8d
-    new: d7f2e972e702d329fe11d6956df99dfc31211c25
+  - ref: refs/tags/imx-maintainer-4.19
+    old: 0000000000000000000000000000000000000000
+    new: 3bed503c8c7b043b264aa0d8811cead79dec9f10
