@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 11 Jul 2018 03:14:21 -0000
-Message-Id: <160434726914.22617.17771564467214044958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 11 Jul 2018 03:30:42 -0000
+Message-Id: <160434726925.22617.6001563376398259557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/wip/for-testing
-    old: 8e4968eb9ef8f235af31669ec3f836d6c43867c3
-    new: 2d09d4482958ac4191737728274b5b36496cb8b2
+  - ref: refs/heads/work.open2
+    old: 3d9f261d038ba3b520a71b53423fbf16aa77085a
+    new: 3fe6a39e4287de1a68296796683db84371d0843f
