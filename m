@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 11 Jul 2018 22:29:54 -0000
-Message-Id: <160434728672.22617.625002639825692341@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 11 Jul 2018 22:34:07 -0000
+Message-Id: <160434728680.22617.1492501084904266209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: d125230bfdad2c0e60b54cc9aef82f711a28f01c
-    new: 9ff2e59e40334a5f0ba78eb221e6619eb78d3c1c
+  - ref: refs/heads/work.open3
+    old: c94be0673577f7373cf67bba317cef2db9094530
+    new: f204c62da82de48ce28c88ef08194993396d493a
