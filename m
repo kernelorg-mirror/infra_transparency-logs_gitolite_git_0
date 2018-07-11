@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 11 Jul 2018 09:21:03 -0000
-Message-Id: <160434727201.22617.11183433885422760426@gitolite.kernel.org>
+Date: Wed, 11 Jul 2018 09:22:49 -0000
+Message-Id: <160434727209.22617.3922880482163008382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,15 @@ service: git-receive-pack
 user: rafael
 repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/acpi
-    old: df958569dbaa398f525057729717e44809ac4306
-    new: fa85015c0d95884c8dc42f38e2f2d6137d436b67
-  - ref: refs/tags/acpi-4.18-rc5
+  - ref: refs/heads/bleeding-edge
+    old: dd565bc903c92b300c47e9cdb5b4f02e4b25a71a
+    new: e903c11a4c1e57aa1de6bf56e749c12c8ba3f9c8
+  - ref: refs/heads/linux-next
+    old: e82f2de439fbcaf71186f6e2602d1e217fbec4f9
+    new: e903c11a4c1e57aa1de6bf56e749c12c8ba3f9c8
+  - ref: refs/heads/testing
+    old: e82f2de439fbcaf71186f6e2602d1e217fbec4f9
+    new: e903c11a4c1e57aa1de6bf56e749c12c8ba3f9c8
+  - ref: refs/heads/pm-core
     old: 0000000000000000000000000000000000000000
-    new: b80ae594131f01ace3d108222a5e9f6963f57b0a
+    new: 1689cac5b32a6db6f812e8063ea418a7cf023d03
