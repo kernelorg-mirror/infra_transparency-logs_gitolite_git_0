@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Wed, 11 Jul 2018 19:24:28 -0000
-Message-Id: <160434728302.22617.13268559978941816699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 11 Jul 2018 19:47:12 -0000
+Message-Id: <160434728314.22617.8022264025654890510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/vgic-group-fixes-v3
-    old: e2aad6c2289c6ff8c146b351e4d283ebc63aa041
-    new: 3e86550f24691e76c671edc071ed3df4b9666bfe
+  - ref: refs/heads/master
+    old: a74aa9676c0256eac05efb2c8e3127e0835e66e5
+    new: 86125df731cb260f425b852ec0c672ac12449d31
