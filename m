@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Wed, 11 Jul 2018 16:32:35 -0000
-Message-Id: <160434728181.22617.14514812547478487588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 11 Jul 2018 16:41:37 -0000
+Message-Id: <160434728188.22617.965880257320931270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 0cfc43e42865343996f683ee4a13afd3f9334bc1
-    new: f29cfb31cf001f132cfbb9822054a2ea4e17e601
-  - ref: refs/heads/for-4.19/firmware
+  - ref: refs/heads/clk-fixes
+    old: 61c40f35f5cd6f67ccbd7319a1722eb78c815989
+    new: 565b9937f44d5ab7956339b6c105c03471ce3243
+  - ref: refs/heads/clk-next
+    old: 0a0621f58d84254945f783d2f4215b14efe76d11
+    new: 1b7bb7e42356e29919322a637aa2e9227599b638
+  - ref: refs/heads/clk-imx-init-array-cleanup
     old: 0000000000000000000000000000000000000000
-    new: 4ea7bdc6b5b33427bbd3f41c333e21c1825462a3
+    new: 566f5b67fc0c3bffec03a963334eb7c1df30204d
