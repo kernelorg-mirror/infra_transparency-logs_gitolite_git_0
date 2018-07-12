@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Thu, 12 Jul 2018 07:04:47 -0000
-Message-Id: <160434728994.22617.3706147760189003753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 12 Jul 2018 07:18:33 -0000
+Message-Id: <160434729003.22617.17975342035591567904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-next
-    old: c99d64d8322043a3a67f62bb03f6b70ef99138c9
-    new: 19ad2b75c6436eb7a5233a68cca13ceb17041ec8
+  - ref: refs/heads/master
+    old: d0c694fc7b01a500741d4085d26ed78df5aa6c7a
+    new: f1fbeada1bc07e710d972657ac083fca8db206dc
