@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Thu, 12 Jul 2018 16:02:17 -0000
-Message-Id: <160434729667.22617.8611001217077629326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Thu, 12 Jul 2018 16:38:35 -0000
+Message-Id: <160434729674.22617.10352046500293483635@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/next
-    old: 6a3524a55f16437d210f61bbb53c7c099b18babe
-    new: 1ca7bfe20d203375273892c2f9a31760f9a9645d
+  - ref: refs/tags/samsung-dt-4.19
+    old: 0000000000000000000000000000000000000000
+    new: 3d276121020e6df83bece9ac7acfb97ba1b68e68
+  - ref: refs/tags/samsung-defconfig-4.19
+    old: 0000000000000000000000000000000000000000
+    new: 5ac1e273880ac361fa7c32a8b5748bca358e07b8
+  - ref: refs/tags/samsung-dt64-4.19
+    old: 0000000000000000000000000000000000000000
+    new: aa7613c47d7390602e56897f987a89a1c9f2e417
