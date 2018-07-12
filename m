@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Thu, 12 Jul 2018 15:50:19 -0000
-Message-Id: <160434729638.22617.10162165491151404674@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Thu, 12 Jul 2018 15:53:25 -0000
+Message-Id: <160434729645.22617.12626587567604839840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/for-overlayfs
-    old: c50c5708e327bcb7feba617f4d9d9a9392950134
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/ovl-candidate
-    old: 0000000000000000000000000000000000000000
-    new: c50c5708e327bcb7feba617f4d9d9a9392950134
+  - ref: refs/heads/pci/cadence
+    old: 5fea1c6722820dbef509ee41ce451bb933c83497
+    new: 0ae7383e83c6b1cea1e31173e362765dc24068c7
