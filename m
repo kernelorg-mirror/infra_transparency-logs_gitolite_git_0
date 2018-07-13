@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 13 Jul 2018 06:35:36 -0000
-Message-Id: <160434730346.22617.3206073915447160052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 13 Jul 2018 06:59:48 -0000
+Message-Id: <160434730354.22617.12529095157168721165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: 3ee15ba60e6b81268f3e5f2196d566919db7967f
-    new: 483d835c8189f0566a4cbbe47e74ffa314430e98
-  - ref: refs/tags/next-20180713
-    old: 0000000000000000000000000000000000000000
-    new: af11d9085b6d0910af821a9aef75b813ff425d7b
+    old: ee167b1a43fe440905edb29cd839d217a7ff9ae0
+    new: 6244b4d00f93dbe966a010737c6aaec4221db74c
+  - ref: refs/heads/wip-luks2
+    old: 6ab764154fe10d8d6305774aaa13a10e54dd4e67
+    new: 2449348091ccc87115e47c26143d270b2a337661
