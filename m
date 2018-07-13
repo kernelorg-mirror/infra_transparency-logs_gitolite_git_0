@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Fri, 13 Jul 2018 20:00:34 -0000
-Message-Id: <160434731502.22617.8938986970836517557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
+Date: Fri, 13 Jul 2018 20:02:35 -0000
+Message-Id: <160434731514.22617.16414909499015675791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/hook-test
 changes:
-  - ref: refs/heads/v4.19/dt64
-    old: 0000000000000000000000000000000000000000
-    new: f51b3da8f18d509068970b996408b8d61d55b75c
+  - ref: refs/notes/signatures/tar
+    old: 203af291523bbe11c0f6224e0b4f46dd56c7bbb1
+    new: 792e180f0a98cebc5c2e8adac0b5a871732ec330
