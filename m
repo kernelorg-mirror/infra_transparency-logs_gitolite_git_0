@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Fri, 13 Jul 2018 14:09:24 -0000
-Message-Id: <160434731064.22617.382202476479521996@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 13 Jul 2018 14:20:25 -0000
+Message-Id: <160434731075.22617.244697789095783744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/pci/cadence
-    old: 0ae7383e83c6b1cea1e31173e362765dc24068c7
-    new: eb1e39f784e83321353314da1b2e8cbb2fceaba9
+  - ref: refs/heads/for-next
+    old: be33610ac55fe9cf348217b585019b7aa1ee92f3
+    new: d166d33c1862de91012b5dcb5689efbab0973e8f
