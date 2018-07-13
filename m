@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Fri, 13 Jul 2018 07:45:26 -0000
-Message-Id: <160434730413.22617.6884994375038549340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Fri, 13 Jul 2018 07:46:00 -0000
+Message-Id: <160434730421.22617.17840340421784847442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/tags/ib-mfd-i915-media-platform-v4.19
-    old: 0000000000000000000000000000000000000000
-    new: 787fef1d3062d969c05c8cd8be8d4a78409202bd
+  - ref: refs/heads/next
+    old: 1ca7bfe20d203375273892c2f9a31760f9a9645d
+    new: 82d94db740bb1536b20efb733a78af8ec24ec40f
