@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 13 Jul 2018 18:28:43 -0000
-Message-Id: <160434731372.22617.12754212666679497456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
+Date: Fri, 13 Jul 2018 18:40:17 -0000
+Message-Id: <160434731383.22617.8654382303987031372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/hook-test
 changes:
-  - ref: refs/heads/master
-    old: 9c48b1d116cd0ab44f1a4a55be84b2b3d4a11b9b
-    new: b058ea41fb57d1b5470203fdfec7cf057fe18af0
+  - ref: refs/tags/v0.1.1
+    old: 0000000000000000000000000000000000000000
+    new: a8d310d4c1308eecaf05388e686c4852feb294ce
