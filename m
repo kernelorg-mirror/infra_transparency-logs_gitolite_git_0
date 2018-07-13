@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Fri, 13 Jul 2018 06:23:50 -0000
-Message-Id: <160434730325.22617.3546378556952759102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Fri, 13 Jul 2018 06:27:13 -0000
+Message-Id: <160434730332.22617.77096817522455491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgross
-repo: pub/scm/linux/kernel/git/xen/tip
+user: frankja
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: e69b5d308da72cbf4e7911c3979f9a46d28532af
-    new: 0ce0bba4e5e0eb9b753bb821785de5d23c494392
+  - ref: refs/heads/hlp_vsie
+    old: ebf37ff2b03b4a5682e8702abdf129be9b214c2f
+    new: db269151b2a6ba062a9b67105ef1a8f8d3c7f0f8
