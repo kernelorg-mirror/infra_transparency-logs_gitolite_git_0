@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Sat, 14 Jul 2018 09:57:58 -0000
-Message-Id: <160434732019.22617.9359742950189639491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Sat, 14 Jul 2018 10:42:34 -0000
+Message-Id: <160434732026.22617.12499305578629460781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/fsinfo
-    old: 0c14a7730a19fa8da871a8861581c9eb467ba18e
-    new: 87e1bbf45fd9dfdf7db5217253e1def3b8fc05ab
+  - ref: refs/heads/for-next
+    old: 65b82d5ae2f7ed8eb7b3fabe90bedac9b4a86935
+    new: d7b7022eb7dfe3cf92d2c7f412cc0a6da9b7eedc
+  - ref: refs/heads/master
+    old: ce397d215ccd07b8ae3f71db689aedb85d56ab40
+    new: 2db39a2f491a48ec740e0214a7dd584eefc2137d
+  - ref: refs/heads/test
+    old: 0000000000000000000000000000000000000000
+    new: cf4c39742975ad2c33ea933176375d1bdae04e3d
