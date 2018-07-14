@@ -1,16 +1,130 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Sat, 14 Jul 2018 20:46:20 -0000
-Message-Id: <160434732205.22617.10903843076451952833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Sat, 14 Jul 2018 22:08:25 -0000
+Message-Id: <160434732213.22617.2513343476097820536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/rtc-4.18-2
+  - ref: refs/heads/for-next
+    old: 5628f09076e683a5ba6cf1df9ae5bf62491b2293
+    new: 98bebbbab4d2aff458aab7692885d0bffd3ac0cb
+  - ref: refs/heads/next/defconfig
+    old: 2d74fac5acd5b612b70216a77f248d8ab1165294
+    new: 6783a9e0b41756d8d3db87b4a6e6711a6dbcd4b7
+  - ref: refs/heads/next/drivers
+    old: 872d6d96cd050e534a1cd479cff72e7e34a4ba61
+    new: 472624550507d80828d6c620be734329ad49280e
+  - ref: refs/heads/next/dt
+    old: df054c15440d42148ca74ed46956ee5a2c8a7770
+    new: ba62dc1126e85d408db02b91679bc3a780ec5ef0
+  - ref: refs/heads/next/soc
+    old: a67de8820943661edbb4e0a498f64c3c2785e176
+    new: 1ae42ef6a1191815e8babb1f766659880163f052
+  - ref: refs/heads/broadcom/defconfig
     old: 0000000000000000000000000000000000000000
-    new: 04cadae4297af0b59d7f94f434740e880c71e9e7
+    new: b0ba9fad81e419f85829c2a6925110d9714dd708
+  - ref: refs/heads/broadcom/defconfig64
+    old: 0000000000000000000000000000000000000000
+    new: 163efb68d110d392b54e078ca041f24a4ea7d022
+  - ref: refs/heads/broadcom/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 5773898b3b32f0e66059031afca5406702e89f9d
+  - ref: refs/heads/broadcom/dt
+    old: 0000000000000000000000000000000000000000
+    new: 3be77fe8c3f138cbab68d9c745c2038607286b24
+  - ref: refs/heads/broadcom/dt64
+    old: 0000000000000000000000000000000000000000
+    new: e28e681630079204d6d2cb3da1e2c067d21eff64
+  - ref: refs/heads/broadcom/soc
+    old: 0000000000000000000000000000000000000000
+    new: f3f49e42c119f6fc7cd06ddae495915cf9f65654
+  - ref: refs/heads/davinci/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 17b98aadcedc823312bdc3641deae873027063bf
+  - ref: refs/heads/davinci/dt
+    old: 0000000000000000000000000000000000000000
+    new: 3117c17301edce7583843bdee513e201bb69c37c
+  - ref: refs/heads/davinci/soc
+    old: 0000000000000000000000000000000000000000
+    new: 7f69ae7fadd9dbebe563bfc28b993a2bc9c8acf9
+  - ref: refs/heads/depends/davinci-clk
+    old: 0000000000000000000000000000000000000000
+    new: f917ff75ac55b6d829c9d1142e83913064565d5b
+  - ref: refs/heads/drivers/scmi
+    old: 0000000000000000000000000000000000000000
+    new: 23cae492b4ed8cb2eb741f21a48bfd712960e87f
+  - ref: refs/heads/drivers/vexpress
+    old: 0000000000000000000000000000000000000000
+    new: cc4aecc5b724b47df65ef3e218ac7d73d2ee4e09
+  - ref: refs/heads/imx/maintainer
+    old: 0000000000000000000000000000000000000000
+    new: be9d6446c38c8bcd6a0307780f75eed723843907
+  - ref: refs/heads/mvebu/dt
+    old: 0000000000000000000000000000000000000000
+    new: 96487173aaf69216fe4d7f8241ef42a539969789
+  - ref: refs/heads/mvebu/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 4436a3711e3249840e0679e92d3c951bcaf25515
+  - ref: refs/heads/omap/dt-mcan
+    old: 0000000000000000000000000000000000000000
+    new: 0adbe832f21ac8478f33aa64627c92fd3225b944
+  - ref: refs/heads/omap/dt2
+    old: 0000000000000000000000000000000000000000
+    new: 792f98677d7f777a4f58e567b5b0578191cb986a
+  - ref: refs/heads/omap/omap1
+    old: 0000000000000000000000000000000000000000
+    new: d08605a64e67944eaecfb0e6340f633e01376951
+  - ref: refs/heads/omap/soc
+    old: 0000000000000000000000000000000000000000
+    new: 8c5a916f4c8815196cc8a86b9582ca89422aac25
+  - ref: refs/heads/omap/ti-sysc
+    old: 0000000000000000000000000000000000000000
+    new: 596e7955692b5d8b042fca500b7a83c25dfcf936
+  - ref: refs/heads/pxa/devel
+    old: 0000000000000000000000000000000000000000
+    new: 0d0b16b8e008825834684163799ab944920aabce
+  - ref: refs/heads/pxa/dt
+    old: 0000000000000000000000000000000000000000
+    new: 49e414c32053554736c421b1ac5b645f5c73e879
+  - ref: refs/heads/rockchip/dts32
+    old: 0000000000000000000000000000000000000000
+    new: f999d76a0011abfd814c8513a5e60a7eb9b9dac0
+  - ref: refs/heads/rockchip/dts64
+    old: 0000000000000000000000000000000000000000
+    new: d0414fdd58eb51ffd6528280fd66705123663964
+  - ref: refs/heads/samsung/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 24ede29d026a9f00aa3f4e7a5531803af4810734
+  - ref: refs/heads/samsung/dt
+    old: 0000000000000000000000000000000000000000
+    new: 57f4e8bc1c3ebbd06a278107edeb6af95b53e5bf
+  - ref: refs/heads/samsung/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 17aa1530f1ff89ca4e21765e5f4d9e6bcd464eb2
+  - ref: refs/heads/stm32/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 1b8a8589a3e10997fa8f43e7da874c4903f33ac7
+  - ref: refs/heads/stm32/dt
+    old: 0000000000000000000000000000000000000000
+    new: c2888cc2e2b8fc16164de0cca806763831a36f6f
+  - ref: refs/heads/tegra/dt
+    old: 0000000000000000000000000000000000000000
+    new: 5def854e370ff5c52172fb185932fdbffbf15692
+  - ref: refs/heads/tegra/dt-bindings
+    old: 0000000000000000000000000000000000000000
+    new: 29aa59efc6bf91cfa5bfba8375fd730150a19d3f
+  - ref: refs/heads/tegra/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 7780a03495e13cd2bef704bcbf8c727de9f65232
+  - ref: refs/heads/tegra/firmware
+    old: 0000000000000000000000000000000000000000
+    new: 4ea7bdc6b5b33427bbd3f41c333e21c1825462a3
+  - ref: refs/heads/tegra/memory
+    old: 0000000000000000000000000000000000000000
+    new: 1662dd641f596e5517c7b7a23e4f8ddf36741b5f
