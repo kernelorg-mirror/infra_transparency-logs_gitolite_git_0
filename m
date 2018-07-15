@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Sun, 15 Jul 2018 21:23:07 -0000
-Message-Id: <160434732790.22617.10556165132894123022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Sun, 15 Jul 2018 21:25:10 -0000
+Message-Id: <160434732798.22617.9576487466430829076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/master
-    old: f40b415a7707f6dd710a4e3a84101fe11519d952
-    new: 3eb194b115bd155aa25f481fdfcf98f2695fdc66
+  - ref: refs/heads/jd/file-auth
+    old: bdf9af957cffd0b720d9700657b1e9d8b26fa388
+    new: 3e3f0c9ce0ee00a687f2ebebd347f8c00f61479a
