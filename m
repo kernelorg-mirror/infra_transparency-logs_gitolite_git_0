@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/iproute2/iproute2-next
-Date: Sun, 15 Jul 2018 20:10:52 -0000
-Message-Id: <160434732759.22617.13893064880403810465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 15 Jul 2018 20:55:32 -0000
+Message-Id: <160434732770.22617.16706459537940264401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/network/iproute2/iproute2-next
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
   - ref: refs/heads/master
-    old: 5910422d2136e1dd87593ca4e33e5f7cecb049cd
-    new: da083b5a483bfd52dfe72912f62a3bc16d775b87
+    old: bc1bc2fbc25c72207488a3412c9dd97bf2444c8d
+    new: 8e3089f9c5ac1392ad747e74590a8e99740dff35
+  - ref: refs/tags/v4.18-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 1383782787b75342dcbc1b0c67b510a0ac1c1c11
