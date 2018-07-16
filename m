@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 16 Jul 2018 10:46:13 -0000
-Message-Id: <160434733444.22617.3111784654344425539@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 16 Jul 2018 10:48:53 -0000
+Message-Id: <160434733452.22617.10120896267885116031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/master
-    old: 8cb138ef806c5e195ff823052733f2b12c27f0c7
-    new: c7d98ecaa4797ed3e2f41decd28cc12cb247a254
+  - ref: refs/heads/char-misc-testing
+    old: 8d62fe9499b8eb027837892aad8fb52d83a52a41
+    new: d9995a0fab40af333b08902ad43a387843ca0e17
