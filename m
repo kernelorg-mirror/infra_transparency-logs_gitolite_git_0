@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Mon, 16 Jul 2018 12:16:18 -0000
-Message-Id: <160434733600.22617.5625999778350371609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Mon, 16 Jul 2018 12:21:12 -0000
+Message-Id: <160434733611.22617.1256247842639605099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/for-linus
-    old: 28501bd2bcda319a58baa055277e7c48947a7ed6
-    new: 6f88a6439da5d94de334a341503bc2c7f4a7ea7f
+  - ref: refs/heads/usb-linus
+    old: 794744abfffef8b1f3c0c8a4896177d6d13d653d
+    new: 9d3cce1e8b8561fed5f383d22a4d6949db4eadbe
