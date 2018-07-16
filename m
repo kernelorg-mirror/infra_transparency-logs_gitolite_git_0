@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
-Date: Mon, 16 Jul 2018 18:36:29 -0000
-Message-Id: <160434734425.22617.3510554723338169133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 16 Jul 2018 18:36:50 -0000
+Message-Id: <160434734432.22617.6810401308306250360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/hook-test
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/notes/signatures/tar
-    old: 792e180f0a98cebc5c2e8adac0b5a871732ec330
-    new: 696bed7b2f779408f85cdfc8452026673acea3ae
+  - ref: refs/heads/jn/napi
+    old: 117c0b99dcdbf8e335aa59c89391ef61842366c4
+    new: 0ff53748f3d5f092478ee03807ec7138a5496db5
