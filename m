@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Mon, 16 Jul 2018 18:01:30 -0000
-Message-Id: <160434734387.22617.13612630224063728870@gitolite.kernel.org>
+Date: Mon, 16 Jul 2018 18:16:56 -0000
+Message-Id: <160434734395.22617.5171879532999623788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: kbingham
 repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
   - ref: refs/heads/vsp1/du/interlaced
-    old: af9fab1e69451cf912c28eaffdd983bb5d51ed2d
-    new: 1ae7c683c8b891679986b357f3274b7bcdb0be70
+    old: 0bad0c3a858b9ebd8f7097494379d5f0825acbef
+    new: 8e6adc084771a379d7d5c75dad6efd40fdc936ac
