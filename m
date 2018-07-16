@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Mon, 16 Jul 2018 19:41:29 -0000
-Message-Id: <160434734588.22617.18397009229069772485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Mon, 16 Jul 2018 19:58:01 -0000
+Message-Id: <160434734599.22617.4633330289642509121@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: 5bc6410f78252e1b8455ed1b6c9a4b81ad78a3d1
-    new: 7fc9307fbb8577d73ddb375845630df1cedade4b
+  - ref: refs/heads/next-general
+    old: 57b54d74dd5c559bd35f2affaf11d8828aaf5733
+    new: 4f0496d8ffa3ed5956a2ddee5d84f0246977799d
