@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Tue, 17 Jul 2018 11:21:50 -0000
-Message-Id: <160434735475.22617.145538759895275692@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Tue, 17 Jul 2018 11:27:31 -0000
+Message-Id: <160434735486.22617.5075885425377321040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/mktme/wip
-    old: 9a7a7b521fbf02e0e0809366a0f34566e4531049
-    new: cde1b41ba5d4c8358135b8daec6168df6df191c2
+  - ref: refs/heads/fixes
+    old: 22db552b50fa11d8c1d171de908a1f9ef62172b7
+    new: 941d810725ad48cc21948f4cff8cf70fa2a67cf9
+  - ref: refs/heads/merge
+    old: b9967c48b85ba5ee77abce6daca3254a5498261b
+    new: 6ae937436a32bc3f01e9c66c65fbfdf32f575c7d
