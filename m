@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Tue, 17 Jul 2018 12:49:03 -0000
-Message-Id: <160434735607.22617.7412049705112276960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Tue, 17 Jul 2018 13:03:43 -0000
+Message-Id: <160434735619.22617.2749584399324390564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/for-next
-    old: 44ce5c2e921fe267685195f760ebc65850b3c772
-    new: 2095e6d591c3ead4388a76df3f49d88865351d4f
+  - ref: refs/heads/pci/controller-fixes
+    old: 73865aef455626c712f14c63b0c2c0d5604a944b
+    new: 9e9c6411ac108d2789a91ab18b3ca53892a52111
