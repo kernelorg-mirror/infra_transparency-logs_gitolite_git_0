@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djiang/linux
-Date: Tue, 17 Jul 2018 23:33:04 -0000
-Message-Id: <160434736522.22617.3793275036077501046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Tue, 17 Jul 2018 23:54:08 -0000
+Message-Id: <160434736529.22617.14670719352397140745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djiang
-repo: pub/scm/linux/kernel/git/djiang/linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/nvdimm-security
-    old: 0000000000000000000000000000000000000000
-    new: 837ea0d9b970ce15dacbc3e8c4675dc6b5c65e74
+  - ref: refs/heads/master
+    old: 06c2d227c85ab2b80e38d999b3dce4b96e6f0060
+    new: 8cf44499d19ce710e0e432af86041e1369204f9f
