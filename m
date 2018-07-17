@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Tue, 17 Jul 2018 15:53:10 -0000
-Message-Id: <160434736098.22617.14325795960234693198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 17 Jul 2018 15:56:43 -0000
+Message-Id: <160434736104.22617.399025836299688357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 46c537bb83735b7fd02a01af1c1558f05982bc71
-    new: 7fac8cb660c9eb74b3ea33f7c1c5b80612d31a5a
+  - ref: refs/heads/x86/urgent
+    old: fd4054b31af283af9ec44895e561bbb3449ad81d
+    new: fbdb328c6bae0a7c78d75734a738b66b86dffc96
