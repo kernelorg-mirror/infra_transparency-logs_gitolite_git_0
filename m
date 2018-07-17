@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 17 Jul 2018 09:12:20 -0000
-Message-Id: <160434735239.22617.3007372260286200128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 17 Jul 2018 09:36:33 -0000
+Message-Id: <160434735245.22617.15308711529043148781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/topic/vga_switcheroo
-    old: 0000000000000000000000000000000000000000
-    new: 4aaf448fa9754e2d5ee188d32327b24ffc15ca4d
+  - ref: refs/heads/master
+    old: c7d98ecaa4797ed3e2f41decd28cc12cb247a254
+    new: 190309830edef645fcb393820bed73e2ad6fcdee
