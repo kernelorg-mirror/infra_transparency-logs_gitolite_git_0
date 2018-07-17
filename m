@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Tue, 17 Jul 2018 09:40:18 -0000
-Message-Id: <160434735333.22617.18300218701240367500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
+Date: Tue, 17 Jul 2018 09:41:06 -0000
+Message-Id: <160434735343.22617.5983958732376707190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: matthias.bgg
+repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
-  - ref: refs/tags/v4.14.56
-    old: 0000000000000000000000000000000000000000
-    new: 78718716763d284609ee0abf0d84e74fe486251f
+  - ref: refs/heads/for-next
+    old: f8373667190877e25aeca15f3b153b3a52eb601d
+    new: 4d42d1310018e57175dc651eb13c87ee0e4db454
