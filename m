@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Tue, 17 Jul 2018 23:18:24 -0000
-Message-Id: <160434736515.22617.10552811211824666528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djiang/linux
+Date: Tue, 17 Jul 2018 23:33:04 -0000
+Message-Id: <160434736522.22617.3793275036077501046@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: djiang
+repo: pub/scm/linux/kernel/git/djiang/linux
 changes:
-  - ref: refs/heads/next
-    old: 9ddcbc934c9e2eacb01635e28548897766b5654c
-    new: ea6854bfead2a7ac7e44274a5dbc69a567cf3e73
+  - ref: refs/heads/nvdimm-security
+    old: 0000000000000000000000000000000000000000
+    new: 837ea0d9b970ce15dacbc3e8c4675dc6b5c65e74
