@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
-Date: Tue, 17 Jul 2018 14:29:59 -0000
-Message-Id: <160434735880.22617.9267303825393830545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Tue, 17 Jul 2018 14:36:06 -0000
+Message-Id: <160434735890.22617.13291347976187714440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/hook-test
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/notes/signatures/tar
-    old: 57f304ffd7368ff25b33f07f9708eda3e38be003
-    new: ed0445b79a9c34b1948c354a5c1ff38ef2247e0e
+  - ref: refs/heads/master
+    old: a0fe6397d37cfef4124ab0d281b582fee422dbab
+    new: ecc08c8fd4064206848f5bf5132ea9baaa308db0
