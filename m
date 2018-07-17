@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 17 Jul 2018 15:33:39 -0000
-Message-Id: <160434735995.22617.5089859084505805228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Tue, 17 Jul 2018 15:39:11 -0000
+Message-Id: <160434736003.22617.9854148609324095715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/topic/rawmidi-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 39675f7a7c7e7702f7d5341f1e0d01db746543a0
+  - ref: refs/heads/v4.19/dt64
+    old: d8fb2981f33baca87ac134c04eb4bc5c7e91f93a
+    new: 6a4c2246a2ecb84ce578d23752fa9f8fc7f832fd
