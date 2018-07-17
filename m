@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 17 Jul 2018 17:56:58 -0000
-Message-Id: <160434736317.22617.16904194392342631577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 17 Jul 2018 17:57:30 -0000
+Message-Id: <160434736324.22617.17051142597913085814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/dev.2018.07.12b
+  - ref: refs/heads/for-v4.19/exynos5440-removal-drivers
     old: 0000000000000000000000000000000000000000
-    new: 33c188a122e0f150ff7d835c887a432cfd358504
+    new: 0eaac33a378ec650d6b8195092ce36d1b34a3fa5
