@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
-Date: Tue, 17 Jul 2018 06:45:47 -0000
-Message-Id: <160434735072.22617.17014602260499852441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 17 Jul 2018 07:16:01 -0000
+Message-Id: <160434735079.22617.16576300479844268097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/bcache-patches
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: ea3bb0c654a08f48a7467b030577e6c15d2e76eb
-    new: 128bda24a7ef12f28e14515f23b44a7cb3b4d9a6
+  - ref: refs/heads/testing/fixes
+    old: 6cb828ba48265d332d990b633eb1c2ee7fdea3a5
+    new: eec24f2a0d4dc3b1d95a3ccd2feb523ede3ba775
