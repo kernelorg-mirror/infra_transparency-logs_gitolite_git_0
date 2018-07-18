@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 18 Jul 2018 10:07:26 -0000
-Message-Id: <160434737048.22617.6966016082867333098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 18 Jul 2018 10:15:56 -0000
+Message-Id: <160434737059.22617.13261077261958680756@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: b60e856087db77abbc5aa62a7f980e62b8b75029
-    new: b2a1728201291e03b1ca028e1878e80613728e45
-  - ref: refs/heads/wip-luks2
-    old: 7928ee9c28ed5f6286c6750b0642274b7b019eb9
-    new: f30dd32bd3543a40ab91e27d38f8fc3df7b86a03
+    old: a4c02b28db1a221046e1f8ea99b0e235a6ae54ce
+    new: 9df7ef85b6501475d9c8dfdebbe42860c7e317c3
