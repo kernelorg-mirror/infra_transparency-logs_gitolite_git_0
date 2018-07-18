@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Wed, 18 Jul 2018 15:31:48 -0000
-Message-Id: <160434737688.22617.18153855530748786332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 18 Jul 2018 15:32:12 -0000
+Message-Id: <160434737698.22617.1513499399737460253@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/tags/v4.18-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 1383782787b75342dcbc1b0c67b510a0ac1c1c11
+  - ref: refs/heads/jd/remove-per-peer-queues
+    old: 19551bee135caaf9bb908b081a4846726a7056d4
+    new: 5e175dd9b647a9f56c3da5269daa1b65cd3fe018
