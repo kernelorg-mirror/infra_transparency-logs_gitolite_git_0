@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 18 Jul 2018 14:55:07 -0000
-Message-Id: <160434737547.22617.6450434079443188250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
+Date: Wed, 18 Jul 2018 15:01:56 -0000
+Message-Id: <160434737557.22617.3687197789909901243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: matthias.bgg
+repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
-  - ref: refs/heads/next/soc
-    old: ce8403d455430afb2317757bb755a0f27a2799db
-    new: 380d685923515ce75e90697539ee6b24b35350c0
+  - ref: refs/heads/v4.18-next/dts64
+    old: 2b519747ae4859e886c37834d766fe0c7d8d82e2
+    new: 50fa3cd33f9ddcd870dd367381c514a2ef038444
