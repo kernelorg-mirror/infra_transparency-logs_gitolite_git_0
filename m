@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Wed, 18 Jul 2018 22:02:24 -0000
-Message-Id: <160434738173.22617.13688660609532576771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 18 Jul 2018 22:02:49 -0000
+Message-Id: <160434738180.22617.6738906455847454773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 636c2286c5168c94868557521c52bc385be8b307
-    new: c9cbe52ecdc30d3b9949b883dc35e75aafd8778e
+  - ref: refs/heads/for-linus
+    old: 27a6c9ebf29b7226c72b56621ce29a4bb1b665e9
+    new: 270ed733e68955049b693bea8f4a1efb293a96ae
