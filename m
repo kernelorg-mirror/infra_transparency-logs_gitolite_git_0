@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 18 Jul 2018 12:25:06 -0000
-Message-Id: <160434737245.22617.10260948062430604588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 18 Jul 2018 12:27:12 -0000
+Message-Id: <160434737255.22617.8861440999263796384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/for-4.19
-    old: 19e023e3befb4cb64b4a81b47a92a0c687672661
-    new: 7713a70034f2cb54168d134ac523fdfcdda92a13
+  - ref: refs/heads/git-series/vsp1/du/interlaced
+    old: bd2eb66d11f8094114941107dbc78dc02c9c7fdd
+    new: 6efe8ff8efecd736e2aab039b2cf34d43e849939
