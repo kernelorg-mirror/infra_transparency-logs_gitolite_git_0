@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 18 Jul 2018 15:28:52 -0000
-Message-Id: <160434737655.22617.17472258703346839795@gitolite.kernel.org>
+Date: Wed, 18 Jul 2018 15:31:11 -0000
+Message-Id: <160434737666.22617.8109269375258738052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: zx2c4
 repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/jd/remove-per-peer-queues
-    old: 0000000000000000000000000000000000000000
-    new: 19551bee135caaf9bb908b081a4846726a7056d4
+  - ref: refs/heads/master
+    old: 81a2e7ec7c0175d642f82565946a04a70f0da2cd
+    new: e863f4061630fa9bc06f625d6c63ce0366a73f83
