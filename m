@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Wed, 18 Jul 2018 10:26:16 -0000
-Message-Id: <160434737088.22617.10876411243499213208@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Wed, 18 Jul 2018 10:42:15 -0000
+Message-Id: <160434737096.22617.16316461593500579841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/at91-next
-    old: 069514e2f628d8c161d21e891e552f29536bfdc6
-    new: 072b30559769af7d54b1ec80e5fb6c3bb574d7f6
+  - ref: refs/heads/master
+    old: 1caaeaae1ecbaadf69e3ac90d77a5da5a9d250b1
+    new: e331e06a3910ef3fe6837f3e93a48123a7cc822b
