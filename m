@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Wed, 18 Jul 2018 10:57:16 -0000
-Message-Id: <160434737137.22617.708549223222867999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Wed, 18 Jul 2018 10:58:23 -0000
+Message-Id: <160434737146.22617.16530147586992223585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/m68k-queue
-    old: ea8d93b5f1d10c008129e4d6452dc09903a152e9
-    new: 0fbf08470f1faa001497ea8a23d53d76b4d93f3b
+  - ref: refs/heads/master
+    old: 9b0e4fe26093cf3846868543b24b874990ec76e1
+    new: 3fe0eeda0b7f275cd01f29773d2ad6b8888d6701
