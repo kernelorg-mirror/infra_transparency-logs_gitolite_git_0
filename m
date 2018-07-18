@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Wed, 18 Jul 2018 09:27:23 -0000
-Message-Id: <160434736962.22617.6808762760258172083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 18 Jul 2018 09:31:46 -0000
+Message-Id: <160434736970.22617.4740837363118915080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: 3a25699b92f74a70bc59d6c76bc442585582e229
-    new: 24c458c485c87eef97e91d2e180f222555528b11
+  - ref: refs/tags/for-linus
+    old: 37b0d931cd36be146dc3fac8480130c56110e346
+    new: 9615efd558090e8592f6c4e4213f9987a2cf9b1a
