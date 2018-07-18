@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 17 Jul 2018 23:54:08 -0000
-Message-Id: <160434736529.22617.14670719352397140745@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 18 Jul 2018 00:01:29 -0000
+Message-Id: <160434736539.22617.4927766543249893497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 06c2d227c85ab2b80e38d999b3dce4b96e6f0060
-    new: 8cf44499d19ce710e0e432af86041e1369204f9f
+    old: 30b06abfb92bfd5f9b63ea6a2ffb0bd905d1a6da
+    new: 3c53776e29f81719efcf8f7a6e30cdf753bee94d
