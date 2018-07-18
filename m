@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 18 Jul 2018 14:51:57 -0000
-Message-Id: <160434737536.22617.2609869109117005296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 18 Jul 2018 14:55:07 -0000
+Message-Id: <160434737547.22617.6450434079443188250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 6fdc043612e2b178179b611b7e0000c8bfaee877
-    new: 2b2bbe24c1eb80041bb5a1a9bf0d3459a50b2b5d
+  - ref: refs/heads/next/soc
+    old: ce8403d455430afb2317757bb755a0f27a2799db
+    new: 380d685923515ce75e90697539ee6b24b35350c0
