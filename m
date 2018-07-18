@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 18 Jul 2018 15:48:34 -0000
-Message-Id: <160434737746.22617.6298533531506391301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
+Date: Wed, 18 Jul 2018 15:50:59 -0000
+Message-Id: <160434737753.22617.6202647212101577868@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/audit
 changes:
-  - ref: refs/heads/for-next
-    old: b5eacce3cc552a2c1d27da3c370af30ba95616af
-    new: bfff23ea2518bcf7d53ae3b79daa233a73d7331a
+  - ref: refs/heads/next
+    old: 290e44b7dd116cc61cf37b7ca0be13313bb11e37
+    new: baa2a4fdd525c8c4b0f704d20457195b29437839
