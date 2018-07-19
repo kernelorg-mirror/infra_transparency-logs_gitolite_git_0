@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 19 Jul 2018 22:30:53 -0000
-Message-Id: <160434739643.22617.5243956702839262998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 19 Jul 2018 22:47:12 -0000
+Message-Id: <160434739650.22617.15166365551253131201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/pci/hotplug
-    old: 6c9c6bd4e2c8cd45476d8e99f2d5796f7e7aaa34
-    new: 9bb3bb1b6688cf16691f98a422aaa47a0f38507f
+  - ref: refs/heads/dev
+    old: 61e1834ceaf5d797b24ef339c9013fa6a5a43ef3
+    new: a227ec54c0398126fea7ec112f8c0271cef124b6
