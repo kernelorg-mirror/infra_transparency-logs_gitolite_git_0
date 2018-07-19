@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 19 Jul 2018 15:18:03 -0000
-Message-Id: <160434739039.22617.15073645069563970191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 19 Jul 2018 15:37:00 -0000
+Message-Id: <160434739046.22617.9585295105514987854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/tags/irqchip-4.18-3
-    old: 0000000000000000000000000000000000000000
-    new: 7eb18682c75a5accefef96b31b5b47028b5c21ce
+  - ref: refs/heads/master
+    old: c37146d403f435a0167a26e57d98d283b68ef84f
+    new: 438af4aebcf6d40ef4499db8235de634a8ca2a1e
