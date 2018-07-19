@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 19 Jul 2018 14:47:11 -0000
-Message-Id: <160434738969.22617.10982625955187762035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Thu, 19 Jul 2018 14:51:18 -0000
+Message-Id: <160434738978.22617.5664975334068131252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/x86/debug
-    old: 4dba072cd097f35fa8f77c49d909ada2b079a4c4
-    new: 8e974b3b8eddd42a8c43a18e8ea66a3e7b803a0d
+  - ref: refs/heads/sunxi/dt64-for-4.19
+    old: 22f3d86f0d87bfe1d9a38f7650af620f0b4f953d
+    new: ecbd611882a18cc5e720e752cae92d1198b198ec
+  - ref: refs/heads/sunxi/for-next
+    old: dbbda1040eeec1570572225b8a169fa0713810b8
+    new: 51c756fe7803401e874c8b433b68e9fd34dbf56e
