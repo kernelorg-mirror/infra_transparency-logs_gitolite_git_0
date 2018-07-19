@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Thu, 19 Jul 2018 10:59:55 -0000
-Message-Id: <160434738724.22617.16764420636672961661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Thu, 19 Jul 2018 11:22:06 -0000
+Message-Id: <160434738733.22617.7922366460487275257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/next
-    old: ef1b5e4eb619cabc121f8accaf8a6caf95db3a9e
-    new: a3da7b4a3be51f37f434f14e11e60491f098b6ea
+  - ref: refs/heads/net-mlx4
+    old: 9d9c8a1ec8340668ca8f145634303d365d251daa
+    new: 329078d796622418d4af29f8b7f5cce1b34a6a6c
