@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 19 Jul 2018 18:24:03 -0000
-Message-Id: <160434739470.22617.9186154456966647104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 19 Jul 2018 18:49:26 -0000
+Message-Id: <160434739479.22617.10327711952769442065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/pci-v4.18-fixes-3
+  - ref: refs/heads/topic/drm_audio_component
     old: 0000000000000000000000000000000000000000
-    new: 55fe07966b57f0c167a847ac3255089484196f84
+    new: a57942bfdd61b46df94021c9c33b8faaae5b65e1
