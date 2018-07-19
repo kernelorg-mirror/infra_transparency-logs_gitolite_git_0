@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 19 Jul 2018 00:02:22 -0000
-Message-Id: <160434738386.22617.16943970661201483031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Thu, 19 Jul 2018 00:09:11 -0000
+Message-Id: <160434738396.22617.4613939796310490473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/net-next-mlx5
-    old: 8cec548671964b580d122ffefceada29b0459296
-    new: 85d287a74f333ea2626e38a53c82bdf8c49d2ba8
+  - ref: refs/tags/extcon-next-for-4.19
+    old: 0000000000000000000000000000000000000000
+    new: 62225f8ec4deda9aee5a14a40c0ec80e8ffc789f
