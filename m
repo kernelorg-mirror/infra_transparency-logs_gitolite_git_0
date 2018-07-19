@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 19 Jul 2018 17:24:21 -0000
-Message-Id: <160434739354.22617.1240174068725931880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Thu, 19 Jul 2018 17:25:28 -0000
+Message-Id: <160434739365.22617.6168297325020893230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/master
-    old: abe507152939612e661da3a04dbcfe1346890445
-    new: cfd9f3c8736361c1336dc00c416cbe15a03d2e2f
+  - ref: refs/heads/delayed-refs-rsv-clean
+    old: 46b77be9339e40b66c6607b4b0cd70ea4a6b2590
+    new: 101e0af4f34591913071f45679354fa9e7805222
