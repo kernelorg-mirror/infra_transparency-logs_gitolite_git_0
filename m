@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Fri, 20 Jul 2018 18:26:20 -0000
-Message-Id: <160434741025.22617.11410152382634634157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Fri, 20 Jul 2018 18:27:31 -0000
+Message-Id: <160434741033.22617.13956431808062410177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: djiang
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/tags/arc-4.17-rc6
-    old: 91a1915406c915ccf60338d9427b4046f451bed2
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/libnvdimm-for-4.19/dax-memory-failure
+    old: 0000000000000000000000000000000000000000
+    new: 20bda10971e2bafa3929d4f8fe71892bab9a024c
