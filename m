@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 20 Jul 2018 09:42:22 -0000
-Message-Id: <160434740201.22617.6166433668524894298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 20 Jul 2018 09:45:20 -0000
+Message-Id: <160434740208.22617.8389468806114344091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/arm64/ssbd-4.9
-    old: cf82912ce24701ba6ceea3dd1c7784980986d02c
-    new: 4cbe597431808913cfbe8cc7caf4ed4d2befbb69
+  - ref: refs/tags/renesas-arm-soc2-for-v4.19
+    old: 0000000000000000000000000000000000000000
+    new: 0d815f67f068a88a19a69eb1d1977c7944c88677
