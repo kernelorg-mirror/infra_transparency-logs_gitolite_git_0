@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 20 Jul 2018 21:52:50 -0000
-Message-Id: <160434741272.22617.18394410977375102719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 20 Jul 2018 21:58:42 -0000
+Message-Id: <160434741279.22617.10607329756672056130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/i2c/smbus_xfer_unlock-immutable
-    old: 0000000000000000000000000000000000000000
-    new: eef5ba1aa148ca5e6deb1e0aa1de797fa4e12cb7
+  - ref: refs/heads/kbuild
+    old: f92d19e0ef9bbbb2984845682e740934ad45473b
+    new: bb81955fd4a49fffdd86d50afd0c1f2eea044c05
