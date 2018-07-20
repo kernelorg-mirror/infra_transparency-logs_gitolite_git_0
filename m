@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 20 Jul 2018 10:05:34 -0000
-Message-Id: <160434740271.22617.9044305406986554984@gitolite.kernel.org>
+Date: Fri, 20 Jul 2018 10:05:40 -0000
+Message-Id: <160434740280.22617.4306487619848432797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jolsa
 repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
   - ref: refs/heads/perf/fixes
-    old: 1fee6a8f0893ed844551d84cba76972086a5f366
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: d894fc90d759ade995a8484e4b53b520752576d1
