@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Fri, 20 Jul 2018 08:38:45 -0000
-Message-Id: <160434740123.22617.12562647499914820842@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 20 Jul 2018 08:40:28 -0000
+Message-Id: <160434740131.22617.15428860125768948255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/v1.1.x
-    old: 7048859a311f548284f33d609fd6c5728ab18bbb
-    new: f3a77f5574d46cb4a484bcebd97b01fd268c4b7e
+  - ref: refs/tags/renesas-arm-defconfig-for-v4.19
+    old: cd58437f47499384bb9388c4d5183f3ce75117f8
+    new: cc56d8338c3281da70a67bf110d1b89580a9496e
