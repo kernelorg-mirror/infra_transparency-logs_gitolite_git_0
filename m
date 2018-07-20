@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Fri, 20 Jul 2018 16:27:56 -0000
-Message-Id: <160434740905.22617.15104280562817880141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 20 Jul 2018 16:42:53 -0000
+Message-Id: <160434740912.22617.15404327849227751621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/usb-next
-    old: 5edb65a33710bbf10f38b42e0d497b35ec1ed908
-    new: c8acfe0aadbeb78f65826959891be15cc0a709a3
+  - ref: refs/heads/for-4.19
+    old: 2ec42486358f63c4a426514c395d13f4b9de5da8
+    new: a8e43c21a8a32a3af4abc605b6ebcab039f28e00
