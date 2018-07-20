@@ -1,64 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 20 Jul 2018 13:55:58 -0000
-Message-Id: <160434740651.22617.787011926845732841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Fri, 20 Jul 2018 13:56:29 -0000
+Message-Id: <160434740659.22617.11263929270675144758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/tags/experimental-0.0.20160630
-    old: 7b8e2ad9ad0d98df27fd7876bdc4ad376acea02b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20160708
-    old: 57baf8bacfa34fdc4451d8cb403e386f25d3dafe
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20160708.1
-    old: e9cbf5e4c931afa87342a3f045c2c1fd71a44a6e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20160711
-    old: ce9df51365b05bc29324bdfd8a28d5b8f98d0c68
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20160721
-    old: 2b0b7df2a0907aa9b92fccda9e273bc95c000d4e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20160722
-    old: 674fa2143e8f3125bc23a6c1b0120922a407e493
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20160808
-    old: 2f7962795cd8db6c5c21ebdb3d1061e5275914ae
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20161001
-    old: 8b7709a45dd3dde5b6238121b2f192711fbee23e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20161014
-    old: 0a620f970863e9ebd0cd4d5ff71b653611af757a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20161025
-    old: 08aa51352600794d575d388459ca149113fd0f74
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20161102
-    old: 5db020e855557d25084c8b03f182a6f505610edc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20161103
-    old: c206b71a6bcbca9d75d0444d61ed3df35a552ae5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20161105
-    old: 37e7f78e611aa8df680f091e53f144e1e3c8fc66
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20161110
-    old: aaa308f6b3c87f03f40b5d6de44daadd956cc1c6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20161116
-    old: 188fd2fb7ac5d9dc68f23dff29158f98b43c1be2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20161116.1
-    old: 7bdf30cb3cda7fef5c09cc74be7e250e7d9b1bbf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/experimental-0.0.20161129
-    old: 5d69f705b168e06f524c3194cd9d78e549606ded
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/imx-dt-clkdep-4.19
+    old: 0000000000000000000000000000000000000000
+    new: 7a60de72dae2a668e6e5bd8e9f215f754ea10cec
