@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 20 Jul 2018 12:48:42 -0000
-Message-Id: <160434740586.22617.12793198753722314306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Fri, 20 Jul 2018 13:19:36 -0000
+Message-Id: <160434740596.22617.4116912549472491009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/irq/gicv3-kdump
-    old: 95f0da6a793470bd01068c8e7b2aa7afa50b621f
-    new: 668818ac267dc6930737b2beea7643e35a5602bc
+  - ref: refs/tags/imx-soc-4.19
+    old: 0000000000000000000000000000000000000000
+    new: 7ee84ca4015500862ac7945558ee48a01811db1d
