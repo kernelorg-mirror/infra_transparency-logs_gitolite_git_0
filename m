@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Fri, 20 Jul 2018 14:34:29 -0000
-Message-Id: <160434740687.22617.10474883414841561877@gitolite.kernel.org>
+Date: Fri, 20 Jul 2018 14:40:11 -0000
+Message-Id: <160434740694.22617.200809195964650461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,18 +11,21 @@ service: git-receive-pack
 user: joro
 repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/arm/renesas
-    old: bc24f62bf8763660110f915cead86dd13840ed26
-    new: 2ae86955703e9e6a119af4bbe27f6b6dd7a43131
-  - ref: refs/heads/iommu/fixes
-    old: 40fa84e10134ef5c892b628e02382349b5db3e0c
-    new: 2db1581e1f432ac6b4efe152c57fdfb4de85c154
-  - ref: refs/heads/next
-    old: 9494874609c387d3fc2041507165ecfa59ca9ba4
-    new: a8cfa7c8491cd899c30d48582e7a5cd0e496bec2
-  - ref: refs/heads/x86/amd
-    old: 90fcffd9cf5e7cc593169f529799f3e3c5437e75
-    new: f1a066fcc9725960a73c00267afe7e346cc9fc6f
-  - ref: refs/heads/x86/vt-d
-    old: 3e781fcafedb6d364f93caa44128d63e975daa6d
-    new: d9737953d85131436b09668b5e8d3389c37c1f28
+  - ref: refs/tags/iommu-fixes-v4.18-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 639caec6e032ac80d3b676c124e3595a827dc0c1
+  - ref: refs/tags/v4.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 7f40f7193eaee45287374eed75ecfd5ba893f709
+  - ref: refs/tags/v4.18-rc2
+    old: 0000000000000000000000000000000000000000
+    new: fb87fcb6b1ae28324b266e48281eed938d6f9f42
+  - ref: refs/tags/v4.18-rc3
+    old: 0000000000000000000000000000000000000000
+    new: b976618f9aab4783db47d1ab6d40201807e388e8
+  - ref: refs/tags/v4.18-rc4
+    old: 0000000000000000000000000000000000000000
+    new: a4246a64e18f55e7dced22acf8a71f3b8401bd18
+  - ref: refs/tags/v4.18-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 1383782787b75342dcbc1b0c67b510a0ac1c1c11
