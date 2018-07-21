@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Sat, 21 Jul 2018 05:18:43 -0000
-Message-Id: <160434741481.22617.17903696164572086449@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Sat, 21 Jul 2018 05:21:32 -0000
+Message-Id: <160434741488.22617.14649078272441649697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-4.18-rc5
-    old: 665d4953cde6d9e75c62a07ec8f4f8fd7d396ade
-    new: bd3599a0e142cd73edd3b6801068ac3f48ac771a
+  - ref: refs/heads/omap-for-v4.19/dt-sysc-v2
+    old: 0000000000000000000000000000000000000000
+    new: 770368961767aa8116ca44a9bd3f90c11ca4c30b
