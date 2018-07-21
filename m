@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 21 Jul 2018 15:02:02 -0000
-Message-Id: <160434741878.22617.7864153255629121450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Sat, 21 Jul 2018 15:03:26 -0000
+Message-Id: <160434741885.22617.4239672937803089601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 9899ebb1d303a160668dd5954a60f9e79bed9ce3
-    new: ee4eea0c752ddd904ffdf9e41ddd7759d7edb3a7
+  - ref: refs/heads/queue
+    old: a2a2e6bcc7ed8a9bdd8fa9f4475b084f3045bea3
+    new: b0960b9569db6b2fe8a75967d47b9dcdeb44016b
