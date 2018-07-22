@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sun, 22 Jul 2018 13:57:44 -0000
-Message-Id: <160434742473.22617.1456130530089481455@gitolite.kernel.org>
+Date: Sun, 22 Jul 2018 13:57:54 -0000
+Message-Id: <160434742483.22617.671349285388220672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,18 +11,18 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: 0f93d806d57efe425867d357b340cd5511359fbc
-    new: 7612025fbc7a5ab54bf71f48b99b0b6a15fc7b06
-  - ref: refs/heads/linux-4.14.y
-    old: ec86d5e19e14ae1ee40cf8f41c4b960472bccf89
-    new: ecc160ece609498c946e73710e5c7c54c62b966a
-  - ref: refs/heads/linux-4.17.y
-    old: 8055764ff6b0c0f7e1b363542c7ffab1af1e498b
-    new: 339d95b9a7a4e1c911ed3627307c7ba1e8675228
-  - ref: refs/heads/linux-4.4.y
-    old: 6c3754d773f4d9c27b2409bae852f83530314d29
-    new: a8ea6276d00555387deaaa5eaeb380cd5c17bdc9
-  - ref: refs/heads/linux-4.9.y
-    old: 97637db053bf8323a8b81dfbc2d32b9111c65377
-    new: 19e5f4da1240dcc32cda9b9022308c1b4c72e1f1
+  - ref: refs/tags/v3.18.116
+    old: 0000000000000000000000000000000000000000
+    new: bdf745306b4a388eb59b340cc038c96fabc264f7
+  - ref: refs/tags/v4.14.57
+    old: 0000000000000000000000000000000000000000
+    new: 36eddf31971e875ac9b4fb840e62c18bac70b85d
+  - ref: refs/tags/v4.17.9
+    old: 0000000000000000000000000000000000000000
+    new: 28093709dc1766ea12f619906452d66a371c1597
+  - ref: refs/tags/v4.4.143
+    old: 0000000000000000000000000000000000000000
+    new: b4f75c2fc24cc39b94f02e942068c5aeeef48e23
+  - ref: refs/tags/v4.9.114
+    old: 0000000000000000000000000000000000000000
+    new: 8e8208a9903e49db06633b60932696d431ebd909
