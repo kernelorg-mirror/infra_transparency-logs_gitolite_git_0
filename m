@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Mon, 23 Jul 2018 09:31:46 -0000
-Message-Id: <160434743142.22617.15292804669587186993@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 23 Jul 2018 09:35:56 -0000
+Message-Id: <160434743149.22617.9179332102350570643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: 24c458c485c87eef97e91d2e180f222555528b11
-    new: 0a78c3803d1924845ded22a379b66f897ba647a3
+  - ref: refs/heads/for-next
+    old: 57194b03594239c17a713d8f5a986da0e6bb1ff7
+    new: 4e9544262a939abc48473a1287767dcbe6830806
+  - ref: refs/heads/for-4.19/cougar
+    old: 0000000000000000000000000000000000000000
+    new: b8e759b8f6dab1c473c30ac12709095d0b81078e
