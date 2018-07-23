@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 23 Jul 2018 16:52:27 -0000
-Message-Id: <160434744101.22617.14137098309020612002@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Mon, 23 Jul 2018 16:57:21 -0000
+Message-Id: <160434744111.22617.13426647378589892316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/jn/rhashtable
-    old: cfd047715b5b05e2367a9bfecd8b5ce201bc53e2
-    new: bc923cc30848eb3fec2124916f89aa132e0b2a35
+  - ref: refs/heads/for-next
+    old: 685dbcaa25becfba864b72ec3f03470833b7f692
+    new: 08edaaa6d6fa5f6ac9be2adcc71f80b4083b6494
