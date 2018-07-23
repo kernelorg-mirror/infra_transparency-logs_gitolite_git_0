@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Mon, 23 Jul 2018 19:22:38 -0000
-Message-Id: <160434744687.22617.14441321751903488299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 23 Jul 2018 19:34:10 -0000
+Message-Id: <160434744698.22617.10270624075196730179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfs-linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 7daf201d7fe8334e2d2364d4e8ed3394ec9af819
-    new: d72e90f33aa4709ebecc5005562f52335e106a60
-  - ref: refs/tags/v4.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 8734478edfd20d9ee223ea24afb38187d2a8c939
+    old: 3dd1c9a1270736029ffca670e9bd0265f4120600
+    new: 1a4f14bab1868b443f0dd3c55b689a478f82e72e
