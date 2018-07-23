@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 23 Jul 2018 18:20:22 -0000
-Message-Id: <160434744471.22617.7537455411871066185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Mon, 23 Jul 2018 18:22:02 -0000
+Message-Id: <160434744479.22617.2648299175104872059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/i2c/quirk-no-zero-len
-    old: 0000000000000000000000000000000000000000
-    new: b1052e2ce40234d736fc5c2bba55e1d4c77d9a4d
+  - ref: refs/heads/testing
+    old: 45db2be7479876e9dfbff0ddc1ca5f64c989f71d
+    new: ffc0d638c838ff670fee2eb43d3884d05cb86faa
