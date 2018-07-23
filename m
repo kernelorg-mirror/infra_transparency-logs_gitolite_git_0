@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 23 Jul 2018 15:59:48 -0000
-Message-Id: <160434743976.22617.10832593162892619372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Mon, 23 Jul 2018 15:59:51 -0000
+Message-Id: <160434743982.22617.13243974649068004699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
+  - ref: refs/heads/jd/skb_memzero_explicit
+    old: 791ec117c15f110ff530f1083aff26da48ee5088
+    new: 8d01fe84bba73d2a73c70e4adedfe02e2ff1a158
   - ref: refs/heads/master
-    old: 9d3cce1e8b8561fed5f383d22a4d6949db4eadbe
-    new: d72e90f33aa4709ebecc5005562f52335e106a60
-  - ref: refs/heads/queue-next
-    old: f08e4b92c29487cc427b8d859a84b8ba6f5146ac
-    new: bb5f273cd3a48be78142f9ec83beed99431a7617
-  - ref: refs/heads/queue-rc
-    old: 2b17acee88166baf99913e14ca3dad48c4f5f445
-    new: 38a256c29d2e4b6b54e1fc9a145a304588014954
+    old: 28c20cc73b9cc4288c86c2a3fc62af4087de4b19
+    new: 791ec117c15f110ff530f1083aff26da48ee5088
