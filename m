@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Mon, 23 Jul 2018 12:40:44 -0000
-Message-Id: <160434743412.22617.4670059980011412637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Mon, 23 Jul 2018 12:44:24 -0000
+Message-Id: <160434743423.22617.9770898095108367989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/tags/linux-can-fixes-for-4.18-20180723
-    old: 0000000000000000000000000000000000000000
-    new: fd0ab20f300232f9ad2397cfb393fb26cbd46d13
+  - ref: refs/heads/rdma-next
+    old: 643ca93ccfd3872e4aa767f88c8dde830c58dbc6
+    new: 4406a597b606d58b9906a5cf7f24a99502e2e905
+  - ref: refs/heads/testing/rdma-next
+    old: 6ae0c4f69900776f7ede634722376967caa7e243
+    new: 46e0bf3a1475959701494c8b5dc7b4dc9bc62c4f
+  - ref: refs/heads/testing/rdma-rc
+    old: 3f74f1c7b72724f3e60b3064356d505989f1b2f1
+    new: 6cd75916ee484a24e13fae50488339930bbba8d5
