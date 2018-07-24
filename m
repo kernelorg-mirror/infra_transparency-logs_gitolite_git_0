@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Tue, 24 Jul 2018 01:32:16 -0000
-Message-Id: <160434745016.22617.10470981599222206841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 24 Jul 2018 02:41:04 -0000
+Message-Id: <160434745023.22617.14173796876702401685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/mips-next
-    old: c6ea7e9747318e5a6774995f4f8e3e0f7c0fa8ba
-    new: 97ab1bb4901cb5e1e43f6f7effd44e03d0e7427d
+  - ref: refs/heads/x86/pti
+    old: 8313fb59a0bde0d36c6560de42c3f15fb07cceba
+    new: d21a2cbed2ff1d04a1bc55fb2b42c2ea69cab954
