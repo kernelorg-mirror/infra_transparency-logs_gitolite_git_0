@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Tue, 24 Jul 2018 12:22:06 -0000
-Message-Id: <160434745625.22617.11191576737865505274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Tue, 24 Jul 2018 12:23:45 -0000
+Message-Id: <160434745635.22617.16000606158067303819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/master
-    old: 63f04777162181798399a2c4e5436d0d0c16291b
-    new: d72e90f33aa4709ebecc5005562f52335e106a60
+  - ref: refs/heads/v1.1.x
+    old: f3a77f5574d46cb4a484bcebd97b01fd268c4b7e
+    new: c81ba1e2191c3f685921917a882d04c063c39bc8
