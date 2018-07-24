@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Tue, 24 Jul 2018 17:17:38 -0000
-Message-Id: <160434746382.22617.14565968524043265382@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 24 Jul 2018 17:24:02 -0000
+Message-Id: <160434746390.22617.1047082078160484279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/testing
-    old: ffc0d638c838ff670fee2eb43d3884d05cb86faa
-    new: c5b974bee9d2ceae4c441ae5a01e498c2674e100
+  - ref: refs/heads/master
+    old: 3730cf4dd70b6a36e48d58a862120311411b77f5
+    new: c4ef85da7818e2027f8b6e885e364bb9defcc488
