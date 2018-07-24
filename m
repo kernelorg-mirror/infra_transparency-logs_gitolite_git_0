@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 24 Jul 2018 05:43:40 -0000
-Message-Id: <160434745111.22617.3023787044506063161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Tue, 24 Jul 2018 05:55:32 -0000
+Message-Id: <160434745119.22617.12601949156488155967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/tags/phy-for-4.19
-    old: 0000000000000000000000000000000000000000
-    new: 0e6d1a89bf1b749525894553f915735dfd6fc0e3
+  - ref: refs/heads/mlx5-next
+    old: 048f31437ac5da336cf08e13f5fdc8add6a9bb16
+    new: 664000b6bb4352295dc774108a1fc87c4a1ad0e3
