@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 30 Jul 2018 09:14:32 -0000
-Message-Id: <160434755221.22617.8656124665033893082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 24 Jul 2018 12:26:35 -0000
+Message-Id: <160434755231.22617.8072787566010501381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/staging-testing
-    old: 8f0edc1125dd49a0af27d8a42406226f3effb18a
-    new: 1c58e9cc5b56d43b6121792c4b7f81b8dc4463cc
+  - ref: refs/heads/devel
+    old: 0e630adb05d443a20ca4f14ae80c9b6c6b4a18e5
+    new: c4477504327640b882199c372869ed78fa4c8c5e
+  - ref: refs/tags/renesas-devel-20180724-v4.18-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 92d6fea3a791020005b9d1a02f5ed05bb6b4949d
+  - ref: refs/heads/arm-defconfig-for-v4.20
+    old: 0000000000000000000000000000000000000000
+    new: 1322da90e0e182e11506fd82c82075117f2c5978
+  - ref: refs/heads/arm64-dt-for-v4.20
+    old: 0000000000000000000000000000000000000000
+    new: ef7f854ab0449c6f7c0660e20d909e44dbf233d3
+  - ref: refs/heads/arm-dt-for-v4.20
+    old: 0000000000000000000000000000000000000000
+    new: b6d146bc2716a489d0822a1cfc1bb1ac07154f20
