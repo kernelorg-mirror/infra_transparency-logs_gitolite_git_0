@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Tue, 24 Jul 2018 07:13:40 -0000
-Message-Id: <160434745185.22617.16351579965594159353@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Tue, 24 Jul 2018 07:14:11 -0000
+Message-Id: <160434745192.22617.2810328710086033406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
   - ref: refs/heads/master
-    old: 5cf3006cc81d9aa09a10aa781fc065546b12919d
-    new: e31f6456c01c76f154e1b25cd54df97809a49edb
+    old: 4a026da91caaa36004a53a844dd00959370ea8fc
+    new: 144fe2bfd236dc814eae587aea7e2af03dbdd755
