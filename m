@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 25 Jul 2018 16:03:34 -0000
-Message-Id: <160434747880.22617.13106196120619620118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Wed, 25 Jul 2018 16:16:44 -0000
+Message-Id: <160434747887.22617.6622736185008285180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/tags/renesas-devel-20180724-v4.18-rc6
+  - ref: refs/tags/samsung-soc-4.19
     old: 0000000000000000000000000000000000000000
-    new: 92d6fea3a791020005b9d1a02f5ed05bb6b4949d
-  - ref: refs/heads/devel
+    new: 5d820128a324a27f1fa7ce77c35b452bb96539ab
+  - ref: refs/tags/samsung-drivers-exynos5440-4.19
     old: 0000000000000000000000000000000000000000
-    new: c4477504327640b882199c372869ed78fa4c8c5e
-  - ref: refs/heads/arm-defconfig-for-v4.19
+    new: 5dd84f3a49d2a711677ebf4d6f7bec39119dc7df
+  - ref: refs/tags/samsung-soc-4.19-2
     old: 0000000000000000000000000000000000000000
-    new: b036e6420b9aed3498cbd0429f12300139cc5a28
-  - ref: refs/heads/arm64-dt-for-v4.20
-    old: 0000000000000000000000000000000000000000
-    new: ef7f854ab0449c6f7c0660e20d909e44dbf233d3
-  - ref: refs/heads/arm-dt-for-v4.20
-    old: 0000000000000000000000000000000000000000
-    new: b6d146bc2716a489d0822a1cfc1bb1ac07154f20
+    new: 8adc3364aa9a9d624b1046551235ff99e3fe766b
