@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Wed, 25 Jul 2018 15:59:54 -0000
-Message-Id: <160434747841.22617.14813533928009279374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
+Date: Wed, 25 Jul 2018 16:00:42 -0000
+Message-Id: <160434747852.22617.11162515812913506156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/pinctrl/samsung
 changes:
-  - ref: refs/heads/for-next/core
-    old: b965746306bcb058a6876d3a61b502d3dbb9fe91
-    new: 2c870e61132c082a03769d2ac0a2849ba33c10e3
+  - ref: refs/tags/samsung-pinctrl-4.19
+    old: 0000000000000000000000000000000000000000
+    new: b3597ed6ba141550d7a64b225e342e045aa436fd
