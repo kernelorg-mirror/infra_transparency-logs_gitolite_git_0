@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Wed, 25 Jul 2018 14:53:06 -0000
-Message-Id: <160434747728.22617.3753186707559490990@gitolite.kernel.org>
+Date: Wed, 25 Jul 2018 14:54:30 -0000
+Message-Id: <160434747738.22617.6063304962110255787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,225 +11,39 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/tags/backport/v4.14.40/adv7511-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 6aff85d9b41a1d307e7010522b63e413ea9229b0
-  - ref: refs/tags/backport/v4.14.40/cpg-to-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: 55cab4c939283786edeb2771eb8a5a33333e504b
-  - ref: refs/tags/backport/v4.14.40/cpg-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 25128df4607440a0705a21bd14c7b9ee3094c875
-  - ref: refs/tags/backport/v4.14.40/dw-hdmi-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 88138f6131eca3234b84ca9b67b8cbe4675fba4b
-  - ref: refs/tags/backport/v4.14.40/fsi-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: f5a5b6974acf437fe3868077e76323956f46690f
-  - ref: refs/tags/backport/v4.14.40/gen3-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b7d275ec4b1dbc4b89706569cecaa2725c4b7695
-  - ref: refs/tags/backport/v4.14.40/gpio-rcar-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 5b0f5ec229ca1409c18b8651716fc9832085b7a9
-  - ref: refs/tags/backport/v4.14.40/gpio-regulator-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 540d044191e20ea240b13e7df7e323fd297c1c58
-  - ref: refs/tags/backport/v4.14.40/i2c-emev2-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fc72a4171174dd6b7ddefe5eeaa12cec9a162704
-  - ref: refs/tags/backport/v4.14.40/i2c-gpio-selected-to-v4.15
-    old: 0000000000000000000000000000000000000000
-    new: 745d1e3033cf4495a9b1296d47d37d57ed31ca61
-  - ref: refs/tags/backport/v4.14.40/i2c-gpio-selected-to-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: dffb71b22159728563a527f2711d97c9478f50fc
-  - ref: refs/tags/backport/v4.14.40/i2c-gpio-selected-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 23f469a1d1d081e531bd5e4cf068ba38edb03a3c
-  - ref: refs/tags/backport/v4.14.40/i2c-rcar-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 4118bb069bf826fd3b5059ef95bc9acc67debd8b
-  - ref: refs/tags/backport/v4.14.40/i2c-riic-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 32bb54ae9697880a4e4afb0eb73ccefc142480b7
-  - ref: refs/tags/backport/v4.14.40/i2c-sh-mobile-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b00efac40907d9d78dd9b102623b73dc1244dfd2
-  - ref: refs/tags/backport/v4.14.40/intc-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fc72a4171174dd6b7ddefe5eeaa12cec9a162704
-  - ref: refs/tags/backport/v4.14.40/irq-renesas-intc-irqpin-to-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: 9582f915b1df9aa9659b9daf1646fda45714b1e4
-  - ref: refs/tags/backport/v4.14.40/irq-renesas-irqc-to-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: f1e6e80120ed77e4d0cdd01450e26ee8525fae2e
-  - ref: refs/tags/backport/v4.14.40/lcdc-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 112546fbc08fd83c4235fabbdbea4c279040a6b5
-  - ref: refs/tags/backport/v4.14.40/lib-dma-selected-to-v4.15
-    old: 0000000000000000000000000000000000000000
-    new: a16a7a23e969b44af22f42df28c13d5874f28524
-  - ref: refs/tags/backport/v4.14.40/m25p80-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 5cddb922c433ddfafb39c604d9a0a9176bcdf5d2
-  - ref: refs/tags/backport/v4.14.40/mach-shmobile-to-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: 66268e16bcc5e8991f588009d3e13dd841ab3bd9
-  - ref: refs/tags/backport/v4.14.40/mach-shmobile-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 2114a3ba32b211176412d8fe8f57344e37a10964
-  - ref: refs/tags/backport/v4.14.40/net-phy-selected-to-v4.16
-    old: 0000000000000000000000000000000000000000
-    new: b0f2f986accca40fc7caa221eebaa3f749150ab3
-  - ref: refs/tags/backport/v4.14.40/pci-of-selected-to-v4.16
-    old: 0000000000000000000000000000000000000000
-    new: 795650ab884d96eed20ae4cce4030baeeaed68f9
-  - ref: refs/tags/backport/v4.14.40/pci-rcar-gen2-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 11edc64f1872e6af9bc847c57572b27d289c518d
-  - ref: refs/tags/backport/v4.14.40/pcie-rcar-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 3ea941338c46931693d40d6071cdfcf26704ddf3
-  - ref: refs/tags/backport/v4.14.40/pcie-rcar-to-v4.18-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 25d4ecea07e8b3aa52c81c9139c71e0334ce9703
-  - ref: refs/tags/backport/v4.14.40/phy-micrel-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 9e8e6e5e7ebebe393ccd19106a762d2ff65978a2
-  - ref: refs/tags/backport/v4.14.40/pm-domains-selected-to-v4.15
-    old: 0000000000000000000000000000000000000000
-    new: 4482a182282bfaad7d20724d2ad9f11813e754cf
-  - ref: refs/tags/backport/v4.14.40/pm-wakeup-selected-to-v4.16
-    old: 0000000000000000000000000000000000000000
-    new: 1101ee927a8aaeb1f0418125b115ba1ce28a3c49
-  - ref: refs/tags/backport/v4.14.40/pwm-rcar-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 9ef3bb9b37d8f85a19917cf8097eb8ae7f374ddf
-  - ref: refs/tags/backport/v4.14.40/ravb-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 60b3cb65039a54e102288862ef0449ae3cce788f
-  - ref: refs/tags/backport/v4.14.40/ravb-to-v4.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 087d00ffc9e149ba625a0a40f4bb7048af6eb23e
-  - ref: refs/tags/backport/v4.14.40/rcar-dmac-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 9b4d279eeda040bfdfa801e3dcb0053e2da96232
-  - ref: refs/tags/backport/v4.14.40/rcar-dmac-to-v4.18-rc6+fixes
-    old: 0000000000000000000000000000000000000000
-    new: 5dfe527e207a88178c546fa2da1ce77596b52c97
-  - ref: refs/tags/backport/v4.14.40/rcar-du-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 371e70641fc582a0f9845c3c9234c4e3793c9647
-  - ref: refs/tags/backport/v4.14.40/rcar-gen3-thermal-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 5b25b28e990e63022745ba602b1f67720f388bb0
-  - ref: refs/tags/backport/v4.14.40/rcar-jpu-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: ff62a56af33d09bc87ecd593f9345db1d6bb1942
-  - ref: refs/tags/backport/v4.14.40/rcar-rst-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 32e29693fd7b588a963e7b4d249d54a468ecc0e9
-  - ref: refs/tags/backport/v4.14.40/rcar-snd-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: e2d425b0058031d882ba70ace6c80fef72f98067
-  - ref: refs/tags/backport/v4.14.40/rcar-thermal-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: a17902140f4f5c8c62f31af0edec1252477dbe16
-  - ref: refs/tags/backport/v4.14.40/rcar-vin-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 085896776da24d6912a235c60f68cd39240f6b55
-  - ref: refs/tags/backport/v4.14.40/renesas-ceu-to-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: fafb303399bef0933d2ade79467cadfaaa142130
-  - ref: refs/tags/backport/v4.14.40/renesas-ceu-to-v4.18-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a7066ccc212ad6f5b393214f4bcf9007b70d53aa
-  - ref: refs/tags/backport/v4.14.40/renesas-sdhi-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 2b3147ecf4ef00ea2991182a15f9bc8098307ad9
-  - ref: refs/tags/backport/v4.14.40/renesas-sdhi-to-v4.18-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 406e387abb4e7d1e3e8aee23e0230833d92855dd
-  - ref: refs/tags/backport/v4.14.40/renesas-soc-id-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b701e1a98671e9e0bcd1ee36aba8546b4f3fac71
-  - ref: refs/tags/backport/v4.14.40/sh-cmt-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 06d5fda1d53c3167c78103e37eca596e19a1d6b1
-  - ref: refs/tags/backport/v4.14.40/sh-dma-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 5b2ee9c3fa76784062abd71203b93c16f50c26ed
-  - ref: refs/tags/backport/v4.14.40/sh-drivers-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: c107a065f5f35ca536c94fbe939b5b39e352675f
-  - ref: refs/tags/backport/v4.14.40/sh-eth-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: e8b6750a8decdb513416b48b86461ecd5dca4b9a
-  - ref: refs/tags/backport/v4.14.40/sh-eth-to-v4.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: e28931f3ddca1191e83a5f4b85a5da36c6b8667f
-  - ref: refs/tags/backport/v4.14.40/sh-mobile-ceu-camera-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 57abc68b6a3a7e2d7bd1c621f19849c7d63d7f0e
-  - ref: refs/tags/backport/v4.14.40/sh-msiof-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 360b86fef4cd6e6ec59214b926d5333fdb37cdfe
-  - ref: refs/tags/backport/v4.14.40/sh-mtu2-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fc72a4171174dd6b7ddefe5eeaa12cec9a162704
-  - ref: refs/tags/backport/v4.14.40/sh-pfc-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 68281235985107771d789a466a19dff870cca5c8
-  - ref: refs/tags/backport/v4.14.40/sh-pfc-to-v4.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 26e47ad435765c806417e5715d1ca612926b72fb
-  - ref: refs/tags/backport/v4.14.40/sh-rtc-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: ed841222049ffb735241792b492a3dab14d81ac7
-  - ref: refs/tags/backport/v4.14.40/sh-sci-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 4774d155b828d43d3889a97e7b7605ea9ac15c06
-  - ref: refs/tags/backport/v4.14.40/sh-timers-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 3a90a665382f5a081101f7c2140985378c9be2e7
-  - ref: refs/tags/backport/v4.14.40/sh-tmu-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fc72a4171174dd6b7ddefe5eeaa12cec9a162704
-  - ref: refs/tags/backport/v4.14.40/shdma-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fc72a4171174dd6b7ddefe5eeaa12cec9a162704
-  - ref: refs/tags/backport/v4.14.40/simple-scu-card-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fc72a4171174dd6b7ddefe5eeaa12cec9a162704
-  - ref: refs/tags/backport/v4.14.40/slab-selected-to-v4.15
-    old: 0000000000000000000000000000000000000000
-    new: 20f463a92e9154ec7f7d74790ca1382cb8e34332
-  - ref: refs/tags/backport/v4.14.40/staging-board-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 9bc2e85409af310d201e222f4abf78c2bfa989af
-  - ref: refs/tags/backport/v4.14.40/sysc-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: effe4a0d053bb9cd37063e61255f77264e4f8667
-  - ref: refs/tags/backport/v4.14.40/usb3-peri-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b58bb47a6f9809036cc8d31bd68ffbb626be36f7
-  - ref: refs/tags/backport/v4.14.40/usbhs-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 9e528b58067c78d0246c8589c9e8f043ac9c91a3
-  - ref: refs/tags/backport/v4.14.40/v4l-async-selected-to-v4.15
-    old: 0000000000000000000000000000000000000000
-    new: e30bbb04ce12c4536286a91e54d493cb67181e92
-  - ref: refs/tags/backport/v4.14.40/vsp1-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 444651f2fc7073b91e01d64241d26ea089432148
-  - ref: refs/tags/backport/v4.14.40/watchdog-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: e4417280b634484ade86c039263d8923392a8fe6
-  - ref: refs/tags/backport/v4.14.40/xhci-plat-to-v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 31c4cbfd16e2925d4a206db9f853eb51f9ac022a
-  - ref: refs/tags/backport/v4.14.40/xhci-plat-to-v4.18-rc5
-    old: 0000000000000000000000000000000000000000
-    new: c473059dffb79a4de0368b791741750250cb7025
+  - ref: refs/tags/backport/v4.14.40/cpg-to-v4.16
+    old: 2f631b7d5a59ebd7282ffdba9b4a9b8d26a36536
+    new: 51e1df45558777908933b771c7c42419e61cf9a1
+  - ref: refs/tags/backport/v4.14.40/dw-hdmi-to-v4.17
+    old: 270721614d13fed9cbe0e4cae3e1ad54d02c2e31
+    new: f40eb591c1032c32c20d0f4a2aeb4db64b5c92cc
+  - ref: refs/tags/backport/v4.14.40/gen3-to-v4.16
+    old: 0989966ddd5ccb30bc7fccf1c42ba4025ea24bc0
+    new: 68ef78cad2a9cf178437b1fb52aee12b3935af32
+  - ref: refs/tags/backport/v4.14.40/gen3-to-v4.17
+    old: a354f272b1f4279592064da4e49ab73a5e34915d
+    new: 30bd1afa08b66f95fe5737c4537679b02b3b5604
+  - ref: refs/tags/backport/v4.14.40/gpio-rcar-to-v4.16
+    old: 83e21d7836412fdf8bab45529a23ce3da1133e38
+    new: 4f7b21e11ee18faccabb7a0b468b3e4e83fdf159
+  - ref: refs/tags/backport/v4.14.40/gpio-rcar-to-v4.17-rc7
+    old: 8ee50f690ad737d1f12d71e8754c88175e39fb64
+    new: d7b4f3f9d1b41a5ee27825c4f00fba712643a98c
+  - ref: refs/tags/backport/v4.14.40/mach-shmobile-to-v4.15
+    old: e6ef49e4c9fce43d7e8459080876e3fe47f0e736
+    new: db784e72be9791bfd3fd3dd91853a45441f84b85
+  - ref: refs/tags/backport/v4.14.40/mach-shmobile-to-v4.16
+    old: ff566620904c0423dc4c461845983702d893f686
+    new: 04020c8c55c51962df049c958c5b5a81c0dfaa68
+  - ref: refs/tags/backport/v4.14.40/rcar-du-to-v4.17
+    old: 2b355edd971cc37ff1905897d2dc127e51434c76
+    new: 1212eac75fcbe6bb212dd8102d15662255cb6493
+  - ref: refs/tags/backport/v4.14.40/sysc-to-v4.16
+    old: 81dcb5f7c311640b1708afb8ea6d9b757f025d78
+    new: f8e2bbdba6ea20f84200eaf9dfd18d93e5803bca
+  - ref: refs/tags/backport/v4.14.40/sysc-to-v4.17-rc7
+    old: a7923e1a54935134aa915727218fe924feaaa8bf
+    new: 9c065f4dcbc330c3027dedce3ccc03fe017ecea4
+  - ref: refs/tags/backport/v4.14.40/wm8978-to-v4.17-rc7
+    old: 60d29d88de295f9526da360a7fa041eeb99c8c0c
+    new: 23c9e5fd93b759c9f1bff380c0764890e6959278
