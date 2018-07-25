@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 25 Jul 2018 11:43:35 -0000
-Message-Id: <160434747548.22617.17616956567224933275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 25 Jul 2018 12:01:05 -0000
+Message-Id: <160434747556.22617.17313476386924743237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 6012bb618f9338fe4c469ca5f4bb1ddfcf6f7783
-    new: 7834f284205aeda2bc84c4a67dac280e774b022b
-  - ref: refs/heads/linux-next
-    old: 6012bb618f9338fe4c469ca5f4bb1ddfcf6f7783
-    new: 46bc14fd2c9bf98148f64b872557e3c558c666f9
+  - ref: refs/heads/testing
+    old: 25982701dfe59801d7c87b87dce693e2f89e96d2
+    new: 03f8b182b8a4cea34508404120a94543eebe2e41
