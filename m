@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 25 Jul 2018 03:52:14 -0000
-Message-Id: <160434746933.22617.2270897242247264819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Wed, 25 Jul 2018 03:56:22 -0000
+Message-Id: <160434746944.22617.8728877536537106697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: holtmann
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/dev
-    old: 8e32ecb4a9573fe124743d6b56b78c6f29484436
-    new: 895a7094fcf03dedc44871075b31ef97af906877
+  - ref: refs/heads/master
+    old: 89a98cf399ac5fb8f2574da9b0daf75d73efc4c3
+    new: 3f71c33eb42a371193a0e5e77f340f1aafcf091c
