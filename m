@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
-Date: Thu, 26 Jul 2018 07:54:06 -0000
-Message-Id: <160434748881.22617.13582738650483825433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 26 Jul 2018 07:58:31 -0000
+Message-Id: <160434748889.22617.10849419958635490799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: matthias.bgg
-repo: pub/scm/linux/kernel/git/matthias.bgg/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/v4.18-next-soc
-    old: 0000000000000000000000000000000000000000
-    new: 5aac87429828300c5e70c037fc9269f04a7dc55f
+  - ref: refs/heads/testing/next
+    old: 47265c067c0d129f3a0e94bc221293a780af9d78
+    new: d72e90f33aa4709ebecc5005562f52335e106a60
