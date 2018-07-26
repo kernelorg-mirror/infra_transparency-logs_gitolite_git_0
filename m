@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Thu, 26 Jul 2018 02:53:03 -0000
-Message-Id: <160434748687.22617.16497192295046732730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 26 Jul 2018 03:13:39 -0000
+Message-Id: <160434748695.22617.8679492685425849439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/turbostat
-    old: 9d83601a9cc1884d1b5706ee2acc661d558c6838
-    new: bc162b0a5cfed2516abd0f6a8e5499e3329dd8b8
+  - ref: refs/heads/wip/jgg-for-next
+    old: 22fa27fbc64d01cbbe1e4da751e64cc22d24a6e4
+    new: 6a0b6174d35a141dfa30a32c848a3903e2d7f495
