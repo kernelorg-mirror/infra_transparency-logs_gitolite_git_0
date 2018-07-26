@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
-Date: Thu, 26 Jul 2018 16:01:24 -0000
-Message-Id: <160434749605.22617.7808440634930738131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 26 Jul 2018 16:04:54 -0000
+Message-Id: <160434749615.22617.12554181030620083619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/linux-bcache
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/tags/alsa-add-snd-sgbuf-aligned-pages
     old: 0000000000000000000000000000000000000000
-    new: 6c7d840b3b5b4bab24f74aa72b135c251457de5f
+    new: dada59b0539719c79084f97621eb089c2a9e84ff
