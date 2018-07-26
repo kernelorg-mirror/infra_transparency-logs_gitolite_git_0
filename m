@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 26 Jul 2018 17:40:39 -0000
-Message-Id: <160434749802.22617.1429309001291517728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Thu, 26 Jul 2018 17:47:55 -0000
+Message-Id: <160434749810.22617.2807854062932979933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 5d85a822fae2b484f26ddb09815063a88962a0cb
-    new: 7cfcc71eb0e50f191983d714223c169c47437021
-  - ref: refs/heads/wip/jgg-for-rc
-    old: 0000000000000000000000000000000000000000
-    new: addb8a6559f0f8b5a37582b7ca698358445a55bf
+  - ref: refs/heads/master
+    old: 40e8d8314f10a578765e20a4eb574b2603d292df
+    new: a871240086ca6bdc52f79d7459ed283c5a359299
