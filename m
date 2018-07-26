@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 26 Jul 2018 16:13:38 -0000
-Message-Id: <160434749638.22617.3111872692780591557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 26 Jul 2018 16:13:56 -0000
+Message-Id: <160434749645.22617.7173764814172558569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 91d1b1b9b16ad1990385f1cf594ab430da55adc9
+    new: 7adbdeaee174dfd58ccf303456975666ce1181bf
   - ref: refs/heads/for-next
-    old: 63623646a06358833766016d8c1fe14d6576b3d0
-    new: d6b340d7cb33c816ef4abe8143764ec5ab14a5cc
-  - ref: refs/heads/master
-    old: 39bb27f747d15e6fa7944f04376acfd01b2a5765
-    new: 2c5822d738ffa0ecb3071275e58aa58f729a6927
+    old: a20bc1bf858b35e703804276d470a080a7d378fa
+    new: 75fca014051b452df269390ffd54f90869db89d4
