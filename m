@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
-Date: Fri, 27 Jul 2018 16:35:55 -0000
-Message-Id: <160434751380.22617.13451669989245245094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 27 Jul 2018 16:37:34 -0000
+Message-Id: <160434751387.22617.10287749134295228759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/bcache-patches
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: c028543fc61118ef135b5c8eeae1a58bb3ccc196
-    new: 3a814ba29512c0f34544b9a9d864e85380dc5353
+    old: 101f0cd4f2216d32f1b8a75a2154cf3997484ee2
+    new: d0fdb366b6936f1ddfb4de2631484d58967a7efd
