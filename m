@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Fri, 27 Jul 2018 15:11:18 -0000
-Message-Id: <160434751234.22617.3803325790081661488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Fri, 27 Jul 2018 15:12:01 -0000
+Message-Id: <160434751241.22617.4420942838075276237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: c8d69033d069c5a44ae6e0f4719f953449bd8595
-    new: 3fcf221a7fbc317052802776613b8f021195179b
+  - ref: refs/heads/for-greg/4.9
+    old: f76250dfda05f49fe691a754d869e3426738b859
+    new: 2eded4870a527a848762f3e244dfda87ef9e6eb0
