@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Fri, 27 Jul 2018 01:13:44 -0000
-Message-Id: <160434750424.22617.17188213383301961356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Fri, 27 Jul 2018 01:17:49 -0000
+Message-Id: <160434750435.22617.15514086828842388048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/kvm-ppc-next
-    old: 1e175d2e07c71d9574f5b1c74523abca54e2654f
-    new: b5c6f7607b908b1445f2556c8d2f3b1ec5fc5aa8
+  - ref: refs/heads/master
+    old: 9c0b517e3761714112eb5ce167a66b341bbc7fe9
+    new: 4d66ceaf5d9ae2eb2986b191e5ee2d62ec421725
