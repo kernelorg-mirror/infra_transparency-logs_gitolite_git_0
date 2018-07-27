@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 27 Jul 2018 00:12:21 -0000
-Message-Id: <160434750403.22617.385058621366013243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Fri, 27 Jul 2018 01:09:03 -0000
+Message-Id: <160434750413.22617.9637729336957736129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/for-next/gcc-plugins
-    old: e5d6b23a9c809a0f43fffa9b7a87b5e98081ebd9
-    new: b1310d137bc578f0032b6b990628a366d5f0910e
+  - ref: refs/tags/aspeed-4.19-devicetree-no-fsi
+    old: 0000000000000000000000000000000000000000
+    new: 95798bddb65f238246044b857e39353ce44d3e82
