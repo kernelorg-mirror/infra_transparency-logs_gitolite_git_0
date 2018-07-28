@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sat, 28 Jul 2018 00:46:14 -0000
-Message-Id: <160434751978.22617.9121843757033265987@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sat, 28 Jul 2018 01:32:47 -0000
+Message-Id: <160434751986.22617.9432399701028119975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/dev.2018.07.23a
+  - ref: refs/heads/kconfig2
     old: 0000000000000000000000000000000000000000
-    new: 11865ce9616866bd0e1d1b5913e1aec8db4cbcd3
+    new: 0e83fd903bc85173711186755591b61405647cf3
