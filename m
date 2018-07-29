@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 29 Jul 2018 06:06:17 -0000
-Message-Id: <160434753070.22617.13146611416875865261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Sun, 29 Jul 2018 06:10:35 -0000
+Message-Id: <160434753077.22617.9028890761573491907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/staging-testing
-    old: 6d4abf1c0e265d8e99c155b91c1cf44e37793e53
-    new: bb8a14a3d8203f3af45f84c6169cc09ef56156a3
+  - ref: refs/heads/dev-test
+    old: df73be3516f2f8c86a7d8f6c865e0fa6de79036e
+    new: ad745fb49de77b73501fd7d04f18792fb907e757
