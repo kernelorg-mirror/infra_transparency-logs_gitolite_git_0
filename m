@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Sun, 29 Jul 2018 08:59:22 -0000
-Message-Id: <160434753216.22617.3991645438839087369@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sun, 29 Jul 2018 10:24:39 -0000
+Message-Id: <160434753224.22617.3951024446004314475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-next
-    old: cd629147324c7bd1441214f89bd567bdb610286f
-    new: 71a896687b851477bfe2e7022cd4b597ab4f900d
-  - ref: refs/heads/for-v4.19
-    old: cd629147324c7bd1441214f89bd567bdb610286f
-    new: 71a896687b851477bfe2e7022cd4b597ab4f900d
-  - ref: refs/heads/m68k-queue
-    old: 05c321ab2c615aa284c166f7f936b55e7cc48782
-    new: 574ad6a259125ca98e3d220d7cc35366db779ed1
+  - ref: refs/heads/bleeding-edge
+    old: a7abcc623f0af280f88420f4733375d7f12958f9
+    new: 27966fb1005124320dcbc6b19b4f5c95963bd86f
+  - ref: refs/heads/linux-next
+    old: dd625721ced51261e473306c864861f08a4360eb
+    new: 27966fb1005124320dcbc6b19b4f5c95963bd86f
+  - ref: refs/heads/testing
+    old: dd625721ced51261e473306c864861f08a4360eb
+    new: 27966fb1005124320dcbc6b19b4f5c95963bd86f
