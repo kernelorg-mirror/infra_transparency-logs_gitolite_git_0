@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sun, 29 Jul 2018 07:35:00 -0000
-Message-Id: <160434753116.22617.7446911433277087958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Sun, 29 Jul 2018 07:56:39 -0000
+Message-Id: <160434753123.22617.10344213818136894322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/topic/hda-acomp
-    old: 8f9408b47345948166bd81fb298403b380e3d1b6
-    new: 23e0ee4ea3bc3bed6381d8171779d9295a729e1d
+  - ref: refs/heads/pending
+    old: 37ff256cc9c2c9eecfa38a8b21d3fc783e219628
+    new: fb8587cdb34b00270689725ad271aacb8e2b9a94
