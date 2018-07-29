@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 29 Jul 2018 16:12:34 -0000
-Message-Id: <160434753358.22617.15822082296183229823@gitolite.kernel.org>
+Date: Sun, 29 Jul 2018 16:12:37 -0000
+Message-Id: <160434753368.22617.5249939365135887716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/branches/core/iommu
+  - ref: refs/branches/core/lib
     old: 0000000000000000000000000000000000000000
     new: 0000000000000000000000000000000000000000
