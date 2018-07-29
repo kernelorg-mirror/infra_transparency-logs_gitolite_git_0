@@ -1,16 +1,349 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Sun, 29 Jul 2018 15:33:43 -0000
-Message-Id: <160434753291.22617.7584521311837020559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 29 Jul 2018 16:07:46 -0000
+Message-Id: <160434753300.22617.8259950427635520445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 5ae42de56b5328eed5cf58eeb39c662a903d252d
-    new: 4be90c79d6de941216fdaeb0e76647c48877ffd5
+  - ref: refs/heads/arm64/efi
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/documentation
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/efi
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/iommu
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/lib
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/locking2
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/memblock
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/mutex
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/mutexes
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/resources
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/signals
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/smp
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/stackprotector
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/types
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/core/watchdog
+    old: 0000000000000000000000000000000000000000
+    new: 0b62bf862dc93a05fea97b6ca6ffca072e2f30c1
+  - ref: refs/heads/irq/for-arm
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/irq/for-block
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/irq/for-gpio
+    old: 0000000000000000000000000000000000000000
+    new: 495c38d3001fd226cf91df1d031320f349bcaf35
+  - ref: refs/heads/locking/arch
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/locking/arch-atomic
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/locking/rwsem
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/mm/kasan
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/mm/pat
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/mm/pkeys
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/mm/readonly
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/mm/urgent
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/numa/base
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/numa/core
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/numa/misc
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/perf/bench
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/perf/fast
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/perf/hw-branch-sampling
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/perf/hw_breakpoints
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/perf/jump-labels
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/perf/kprobes
+    old: 0000000000000000000000000000000000000000
+    new: a443026a48ad7a8b1b966b00fb5d7111b81a219b
+  - ref: refs/heads/perf/timer
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/perf/uprobes
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/perf/watchdog
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/perf/x86
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/perf/x86-ibs
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/queue/irq/arm
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/queue/irq/gpio
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/queue/x86/asm
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/queue/x86/cpu
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/rcu/urgent
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/rfc/perf
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/sched/arch
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/sched/hrtimers
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/sched/idle
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/sched/locking
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/sched/mm
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/sched/numa
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/smp/for-block
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/smp/testing
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/smp/threadalloc
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/test/test
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/timers/for-arm
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86-mm-for-xen
+    old: 0000000000000000000000000000000000000000
+    new: 7f75540ff2ca84dbac26cf9deeb620cbf5646f5e
+  - ref: refs/heads/x86/acpi
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/amba
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/apic-picks
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/asmlinkage
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/atomic
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/autoprobe
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/bsp-hotplug
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/cpufeature
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/efi
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/efi-kexec
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/efi-mixed
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/efi2
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/eficross
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/espfix
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/extable
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/fb
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/for-kvm
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/for-xen
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/ftrace
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/geode
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/hash
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/headers
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/idle
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/intel-mid
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/iommu
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/jumplabel
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/kdump
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/ld-fix
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/mce
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/mm2
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/mpx
+    old: 0000000000000000000000000000000000000000
+    new: 516fb7f2e73dcc303fb97fc3593209fcacf2d982
+  - ref: refs/heads/x86/nuke-platforms
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/nuke386
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/paravirt
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/pkeys
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/pmem
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/process
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/rdrand
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/reboot
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/seccomp
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/smap
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/spinlocks
+    old: 0000000000000000000000000000000000000000
+    new: c455fd9235b6bd2802db86109cfa0ec105992f68
+  - ref: refs/heads/x86/stackprotector
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/syscall
+    old: 0000000000000000000000000000000000000000
+    new: cf7de27ab35172a9240f079477cae3146a182998
+  - ref: refs/heads/x86/threadinfo
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/trace
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/tracing
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/trampoline
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/uaccess
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/uapi
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/uv
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/vdso-old
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/x32
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/x86/xsave
+    old: 0000000000000000000000000000000000000000
+    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
