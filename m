@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 30 Jul 2018 17:26:28 -0000
-Message-Id: <160434756025.22617.14720179920474580465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Mon, 30 Jul 2018 17:28:05 -0000
+Message-Id: <160434756035.22617.8016819943427548520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/arm64-gcm-2x
-    old: 0000000000000000000000000000000000000000
-    new: 4b513d0fcd899df292dc8d9ea908a3e1e2276c99
+  - ref: refs/heads/mips-next
+    old: a999933db9ed44f8501e0241f7f1fbdf36554396
+    new: 0211d49e5200554eb836c9a12a247d4c11fe571c
