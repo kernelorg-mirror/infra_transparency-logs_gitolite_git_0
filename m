@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 30 Jul 2018 08:33:00 -0000
-Message-Id: <160434755070.22617.18404172135972139446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Mon, 30 Jul 2018 08:44:59 -0000
+Message-Id: <160434755079.22617.14775173672040637126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/testing/fixes
-    old: eec24f2a0d4dc3b1d95a3ccd2feb523ede3ba775
-    new: acb1872577b346bd15ab3a3f8dff780d6cca4b70
+  - ref: refs/heads/master
+    old: 55a12055c511979be0a471d0d7c24c040b830887
+    new: be98291cafa1080ed18a976c6452ae2be1c7c747
