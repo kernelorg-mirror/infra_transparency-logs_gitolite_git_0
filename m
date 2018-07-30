@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Mon, 30 Jul 2018 16:31:40 -0000
-Message-Id: <160434755910.22617.8114510667367568927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 30 Jul 2018 16:40:42 -0000
+Message-Id: <160434755919.22617.6815729866828473064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/next-testing
-    old: f98b52429135ae4fc811ed339843c8dd14dc3df3
-    new: b68b40ae3c8b499579e6b83bc5beb1690088d79d
+  - ref: refs/heads/master
+    old: 25432eba9cd8f2ef5afef55be811b010a004b5fa
+    new: 822fb18a82abaf4ee7058793d95d340f5dab7bfc
