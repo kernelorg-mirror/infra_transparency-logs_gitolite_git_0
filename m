@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Tue, 31 Jul 2018 19:41:39 -0000
-Message-Id: <160434758704.22617.4653698533339434235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 31 Jul 2018 20:09:02 -0000
+Message-Id: <160434758714.22617.4709550319129536629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/audit-pr-20180731
-    old: 0000000000000000000000000000000000000000
-    new: b27bb42d852236a2f3bb4a57de2801fae7fd5103
+  - ref: refs/heads/timers/urgent
+    old: 5e18e412973d6bb1804de1d4d30a891c774b006e
+    new: 80d20d35af1edd632a5e7a3b9c0ab7ceff92769e
