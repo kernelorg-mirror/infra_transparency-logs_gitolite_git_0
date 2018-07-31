@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Tue, 31 Jul 2018 02:16:39 -0000
-Message-Id: <160434756743.22617.2095604975821954719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rzhang/linux
+Date: Tue, 31 Jul 2018 02:20:29 -0000
+Message-Id: <160434756750.22617.8390596846774359888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: rzhang
+repo: pub/scm/linux/kernel/git/rzhang/linux
 changes:
-  - ref: refs/tags/zinc
-    old: 3f59f996863b8a3fb4901e4268ab230e05712c1b
-    new: fc449d912ed4c22f8d4f3dcf3867e620ee115c7f
+  - ref: refs/heads/next
+    old: 54c5848c214922e2c3bf07df6c5789767ff93893
+    new: 5043f06ecec66410ba708e29ae0ab5333d2f15cb
