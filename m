@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 31 Jul 2018 04:53:58 -0000
-Message-Id: <160434757146.22617.12346878144235279064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 31 Jul 2018 05:03:56 -0000
+Message-Id: <160434757157.22617.17572921289010489031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/next
-    old: 7a5947db8edc091a75d92676b06a570622066eba
-    new: fe2309127e8c46a963fed1f2de3887751b95fb19
-  - ref: refs/heads/topic/renesas
-    old: 8115ce745fa26ccffe7d1a542ab4322acf4a682d
-    new: 218c21043d0037f616bd8af406de55a01e3fa381
+  - ref: refs/heads/master
+    old: 153c9f601b2d191797e2be76224a9112cdd4d9cb
+    new: d4aca117f8908d6154d1f69695e240f452293f27
