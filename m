@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rzhang/linux
-Date: Tue, 31 Jul 2018 00:34:31 -0000
-Message-Id: <160434756652.22617.13275563746536899087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 31 Jul 2018 00:42:39 -0000
+Message-Id: <160434756663.22617.42475938025702031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rzhang
-repo: pub/scm/linux/kernel/git/rzhang/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 771c577c23bac90597c685971d7297ea00f99d11
-    new: d72e90f33aa4709ebecc5005562f52335e106a60
-  - ref: refs/heads/next
-    old: e9ed3ee61aa62ce280aadeeea1ec959f0c66a290
-    new: 54c5848c214922e2c3bf07df6c5789767ff93893
+  - ref: refs/heads/rawhide
+    old: b43ab517b2b9bd7bfac8046d84860ea4d5338c6d
+    new: 586ae4225a94729de388ff66cbe38b9e920f6d4c
+  - ref: refs/tags/kernel-4.18.0-0.rc7.git0.1.fc29
+    old: 0000000000000000000000000000000000000000
+    new: 586ae4225a94729de388ff66cbe38b9e920f6d4c
