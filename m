@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 01 Aug 2018 14:23:41 -0000
-Message-Id: <160434760749.22617.795667321884160087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 01 Aug 2018 14:36:37 -0000
+Message-Id: <160434760760.22617.11323587555433364501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: c154475f2fff452ff508f40b8899f6ffe8e7609d
-    new: 4960988418672a0997d7f0d0869c7a3901fe121b
+  - ref: refs/heads/socfpga_for_next_v4.19_dts_v3
+    old: 94e731f18bafa52fc72e6affdfaaa5fdb1d764ed
+    new: 735a430285d5e115aa165359ae46d64143c197cd
