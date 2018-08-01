@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Wed, 01 Aug 2018 23:17:25 -0000
-Message-Id: <160434762347.22617.1246507814854046021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Wed, 01 Aug 2018 23:35:20 -0000
+Message-Id: <160434762355.22617.11970828096281894879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/tg/skb_memzero
-    old: 71c193a70c00f2dd0b1ff5a2364c81a21d029f1d
-    new: e63ff868de134a663038f566fef34f3bd7063034
+  - ref: refs/heads/net-next-mlx5
+    old: 983aec6916786b4a16bdb16a5b73a49517b3355c
+    new: 08346c195595f5e3e9be06b204c256a11cf0c743
