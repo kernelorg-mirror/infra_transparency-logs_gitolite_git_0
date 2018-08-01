@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Wed, 01 Aug 2018 04:35:40 -0000
-Message-Id: <160434760231.22617.10602466979844447610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Wed, 01 Aug 2018 04:43:33 -0000
+Message-Id: <160434760242.22617.14295717975910744747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/tags/wireguard
-    old: 5f593cb171917da0656bc529b2526fa0b779ef47
-    new: 9a72121a2163d4f3e41f34d4fdeb43e5bdb11b23
+  - ref: refs/heads/pending
+    old: 98f60fc1c5c25457098587eea86ddbcdd8037e6c
+    new: 705f3a8288a6801426052dc460d2ca1b04c0d719
