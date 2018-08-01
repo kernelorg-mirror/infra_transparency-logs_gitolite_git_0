@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 01 Aug 2018 16:13:58 -0000
-Message-Id: <160434761156.22617.11482236796291658009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Wed, 01 Aug 2018 16:15:37 -0000
+Message-Id: <160434761164.22617.7708946312512275871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: zanussi
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/for-next
-    old: d36455a38ed82e7d1e6807573935874f0b279f45
-    new: 5a6cd13d4faef48bdcb7ae9c1e98175332ced7cd
-  - ref: refs/heads/master
-    old: 1ef187d1ae183c45e4b7a7ee2ff54f186c66c179
-    new: def6fb167dce969bc607666f62e3e4f0422161bd
+  - ref: refs/heads/v3.18-rt
+    old: 9a2c730f9c85583e9896151831a2be0f8d8e041e
+    new: e6a7a51bc0c7f124d97e412fdda291ce2ca96a28
+  - ref: refs/heads/v3.18-rt-rebase
+    old: 17712f644c880f59b15ea0d443a762b0a196a4f1
+    new: cc724a4224d343f9e5ae1e7040995af997077f87
+  - ref: refs/tags/v3.18.117-rt104
+    old: 0000000000000000000000000000000000000000
+    new: 9fa77279df81ef82a9ce6980d1b82875dffea13c
+  - ref: refs/tags/v3.18.117-rt104-rebase
+    old: 0000000000000000000000000000000000000000
+    new: b4857a7fbc1a532120614f319201b4279cf1b3cc
