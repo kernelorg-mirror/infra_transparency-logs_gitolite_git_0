@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 01 Aug 2018 07:56:07 -0000
-Message-Id: <160434760405.22617.10482057669642360302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Wed, 01 Aug 2018 09:07:00 -0000
+Message-Id: <160434760416.22617.16706944828408163783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 85eac382fa06ac72adf891d04bf4d08fb09d80fa
-    new: d9bd94c0bcaa42d9cace337590718afd22c47bcc
-  - ref: refs/tags/next-20180801
+  - ref: refs/heads/devfreq-test-rk3399
     old: 0000000000000000000000000000000000000000
-    new: bb7a4ce84e128ad1eed6df19a0783b7e3e50737d
+    new: 442be839a9122fc0be14cb04d398835dd3183bfa
