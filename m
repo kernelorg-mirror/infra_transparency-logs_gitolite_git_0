@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Wed, 01 Aug 2018 21:11:46 -0000
-Message-Id: <160434762107.22617.12893037233918427199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 01 Aug 2018 21:11:55 -0000
+Message-Id: <160434762115.22617.14252861310498708788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: b69ab96ab13ddaa28a506a2433ae5b12669615e8
-    new: db57dc7c7a5c42bb653425a01b6d73c49514b5db
+  - ref: refs/heads/for-next
+    old: 854633165164d19832225ece148370bb9f3b0034
+    new: 26e551c5aec572442c4ad7109ff4350f427cd39d
