@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 02 Aug 2018 08:55:19 -0000
-Message-Id: <160434762885.22617.14166446462103221167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 02 Aug 2018 08:55:27 -0000
+Message-Id: <160434762896.22617.1094331545495104345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/mount-api
-    old: 9ec3ee9ad48f82257f96e4092b8b944d625882ae
-    new: 45cbf05b9beecc7240da80f51b22f8fbb8d1ff23
+  - ref: refs/heads/staging-next
+    old: 548b9f03f007ae654055644cff844b2b4fd2b5d2
+    new: 84d979bc89e3a982940b85014aab357b25d32882
