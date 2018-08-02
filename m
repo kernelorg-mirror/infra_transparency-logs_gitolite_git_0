@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Thu, 02 Aug 2018 10:08:51 -0000
-Message-Id: <160434762990.22617.14831228603922998866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 02 Aug 2018 10:10:09 -0000
+Message-Id: <160434763000.22617.2877150064290137664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 9d3cce1e8b8561fed5f383d22a4d6949db4eadbe
-    new: acb1872577b346bd15ab3a3f8dff780d6cca4b70
-  - ref: refs/tags/v4.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 8734478edfd20d9ee223ea24afb38187d2a8c939
-  - ref: refs/tags/v4.18-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 71257c9661c8053cc071fcd7eb2d14549161509c
+  - ref: refs/heads/for-4.19
+    old: 9fb4c2bf130b922c77c16a8368732699799c40de
+    new: fdec79c18b08c68cfa079f2d3ee23c5a120a2eda
