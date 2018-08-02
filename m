@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 02 Aug 2018 11:56:49 -0000
-Message-Id: <160434763137.22617.7045820564291674020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 02 Aug 2018 12:00:06 -0000
+Message-Id: <160434763147.22617.14137739623911324883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/v4.19-armsoc/dts64
-    old: 122744f8df3642c63b7d5b879c79f8dc57013445
-    new: e6ca7490e83a89468de9e067eba06d88aaa87f99
+  - ref: refs/heads/next
+    old: 6f0d349d922ba44e4348a17a78ea51b7135965b1
+    new: 85eae57bbb0612387201635659be543aaac2109e
