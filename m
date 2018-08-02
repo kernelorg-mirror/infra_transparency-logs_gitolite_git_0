@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Thu, 02 Aug 2018 06:04:26 -0000
-Message-Id: <160434762590.22617.8847411643765863709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 02 Aug 2018 06:09:33 -0000
+Message-Id: <160434762598.22617.17879247638273011330@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/wireguard
-    old: 5507622de4db186fc4f4f06242845ee18e3388bc
-    new: 0a1a273494544e85a7a935dc392e2d66a30dc501
+  - ref: refs/heads/staging-testing
+    old: 799d8a8e0500ec782fb9fe8c95ded67e80ad4346
+    new: c0f460ffeb9545267c981895814af157e5dfc554
