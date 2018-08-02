@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Thu, 02 Aug 2018 14:34:17 -0000
-Message-Id: <160434763370.22617.2721623218704131851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Thu, 02 Aug 2018 14:37:26 -0000
+Message-Id: <160434763381.22617.3175688719456863126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/master
-    old: be98291cafa1080ed18a976c6452ae2be1c7c747
-    new: 99df3d22be14690260371311086a439c83fdc6b4
+  - ref: refs/heads/erofs-dev
+    old: 805c6a1e223ebc854c0d3c9d7fd755de35649e8c
+    new: 9f3a2194615de701c55e47c509ef7626926ed119
