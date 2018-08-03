@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 03 Aug 2018 06:26:17 -0000
-Message-Id: <160434764592.22617.10847067834779315399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Fri, 03 Aug 2018 07:40:04 -0000
+Message-Id: <160434764604.22617.15916297101433133506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/tags/v4.14.60
-    old: 0000000000000000000000000000000000000000
-    new: 84f9c8703bd0438df6bf679be564355f4eb268d2
-  - ref: refs/tags/v4.17.12
-    old: 0000000000000000000000000000000000000000
-    new: 64b35edd53a7db678a875dedf7a53cb8279bd224
-  - ref: refs/tags/v4.18-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 71257c9661c8053cc071fcd7eb2d14549161509c
-  - ref: refs/tags/v4.9.117
-    old: 0000000000000000000000000000000000000000
-    new: e688c6a3d0cbcf5240c2ed92b7225f5bba38b8c9
+  - ref: refs/heads/linux-4.16.y-rt
+    old: 8a5f172fa07b08a536d56410efb0a8cb349f854b
+    new: 21f17fa5abf82ac473d25c1cca156c5512d80ff5
+  - ref: refs/heads/linux-4.16.y-rt-patches
+    old: 30255b10d2525de53ec1e348b0525a9176ebabd9
+    new: 4b3ce7fa614d094486109e64cd40550dd8172c2f
