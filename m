@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Fri, 03 Aug 2018 09:54:22 -0000
-Message-Id: <160434764822.22617.6533257021097728011@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 03 Aug 2018 10:14:34 -0000
+Message-Id: <160434764830.22617.6532418784292395922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/testing
-    old: 25432eba9cd8f2ef5afef55be811b010a004b5fa
-    new: 07bf7908950a8b14e81aa1807e3c667eab39287a
+  - ref: refs/heads/irq/core
+    old: 246b6472b7dafd839c8fc9d4484f00a0ba5ec4dc
+    new: 4f7799d96e6621ce584df60739e1480a6fd89f0a
