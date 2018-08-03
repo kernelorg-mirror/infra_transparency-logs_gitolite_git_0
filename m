@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Fri, 03 Aug 2018 13:57:20 -0000
-Message-Id: <160434765125.22617.16029219973776044491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 03 Aug 2018 14:11:04 -0000
+Message-Id: <160434765135.22617.14369425095781876687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: a4789089937941959be6c18fa53e1fc0189257fd
-    new: a94bfd5f50ddf114594f5c7f99686f1cfa2b7a76
+  - ref: refs/heads/for-next
+    old: 13a01635823c409a0911304ee50987cb851317da
+    new: 9038820cef3c3824cdd846d69894746a73c053db
