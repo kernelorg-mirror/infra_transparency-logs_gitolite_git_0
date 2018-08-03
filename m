@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 03 Aug 2018 19:27:14 -0000
-Message-Id: <160434765679.22617.11054413381890248095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Fri, 03 Aug 2018 19:37:16 -0000
+Message-Id: <160434765687.22617.12200770342129734765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 723a00436adc2ab474a2501c18a8e72ea1fc73f1
-    new: 3424b700225c2f76d599abc8e5ea03064790618b
+  - ref: refs/heads/linux-4.9.y
+    old: ddd28fff50ddc10604e420ca30fe11affbc17567
+    new: ec1ead3344b15f56aaff1ce8a45ff78d70fcb697
