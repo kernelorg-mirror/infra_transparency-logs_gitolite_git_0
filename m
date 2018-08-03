@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Fri, 03 Aug 2018 18:32:42 -0000
-Message-Id: <160434765640.22617.8873087327251677452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Fri, 03 Aug 2018 18:55:24 -0000
+Message-Id: <160434765650.22617.6800462544728338516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/master
-    old: 201b764cf69d26dcc23307ecae1cc8411077afe4
-    new: a31baa1a8ca193555b7222d546f5a64dbca95ca6
+  - ref: refs/heads/wip-sifive_serial
+    old: 6f1c41357974f377c4707a9b77125dd9cc9c2873
+    new: 462255fa8a132a2ed78a405c7bfc67c57c089aac
