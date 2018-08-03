@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/qrwlock-rmem
-Date: Fri, 03 Aug 2018 12:49:55 -0000
-Message-Id: <160434765034.22617.6302879782345405519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Fri, 03 Aug 2018 12:52:22 -0000
+Message-Id: <160434765042.22617.18392179426212678921@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/qrwlock-rmem
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/qspinlock
+  - ref: refs/tags/vsp1/du/interlaced/v6
     old: 0000000000000000000000000000000000000000
-    new: 622361c317c0183bc202ecfdd7d610484c38884a
+    new: 0f577cb70843db00eb62b790c807bfdab59951ea
