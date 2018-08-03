@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 03 Aug 2018 13:21:47 -0000
-Message-Id: <160434765062.22617.13927520573509262831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Fri, 03 Aug 2018 13:23:55 -0000
+Message-Id: <160434765072.22617.15980128553325778793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/irq/urgent
-    old: bed9df97b39e73a4607189f2c4b9fb89cc3f7f59
-    new: d1f0301b3333eef5efbfa1fe0f0edbea01863d5d
+  - ref: refs/heads/git-series/vsp1/du/interlaced
+    old: 6efe8ff8efecd736e2aab039b2cf34d43e849939
+    new: 7e4241408f077710d96e0cc06e039d1022fb0c8c
