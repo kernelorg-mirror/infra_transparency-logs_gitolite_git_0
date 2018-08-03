@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Fri, 03 Aug 2018 16:35:41 -0000
-Message-Id: <160434765348.22617.5432221003157079007@gitolite.kernel.org>
+Date: Fri, 03 Aug 2018 16:36:03 -0000
+Message-Id: <160434765359.22617.17417108645395167465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/tags/iomap-4.19-merge-1
-    old: 0000000000000000000000000000000000000000
-    new: 630992ddded343b196b3815815272d4d462cce8b
-  - ref: refs/tags/xfs-4.19-merge-4
-    old: 0000000000000000000000000000000000000000
-    new: 790eccb7826bcdab88d8003849cc6660709d5170
+  - ref: refs/heads/xfs-4.19-merge
+    old: e666aa37f4330cb93a5004a89b7a938312e74e36
+    new: a0e336ba3e3d1c7ec0f738a2e2e203434c00b08e
