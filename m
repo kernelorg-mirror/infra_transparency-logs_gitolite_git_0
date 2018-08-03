@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
-Date: Fri, 03 Aug 2018 17:52:38 -0000
-Message-Id: <160434765577.22617.7308891641229686978@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Fri, 03 Aug 2018 18:02:42 -0000
+Message-Id: <160434765588.22617.7350277481227194352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: 25b594522ad0b002272f9b00dcc278b766456d22
+  - ref: refs/tags/mkp-scsi-fixes
+    old: bfb5f3e7d20bb9ebff09c023cb51b5ec83605df7
+    new: 8316dd6228d36d38e5e2ba768748d38ad595670d
