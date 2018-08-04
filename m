@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Sat, 04 Aug 2018 13:19:07 -0000
-Message-Id: <160434766331.22617.7238447528282881370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sat, 04 Aug 2018 13:24:32 -0000
+Message-Id: <160434766342.22617.17889599530187135950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/master
-    old: b003c4e93d6e1ce0cae32901dc7b5d425453800d
-    new: 0ec6308c2e5544e6a1afcb648894208ed52c5140
+  - ref: refs/heads/for-next
+    old: 0b509c2e1f6c1978f4d48a60179aa4b5ebbf9612
+    new: 64d9fce7dc9143f102c50806a6c07c69e16b6121
+  - ref: refs/heads/v4.19-armsoc/dts64
+    old: bd5ea4d6b28303af6d59585ca0cb5f3690c2f07c
+    new: 504705e0c2113776d5836035667977a6d2fc0789
