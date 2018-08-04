@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Sat, 04 Aug 2018 00:52:48 -0000
-Message-Id: <160434765971.22617.13495009053364072081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Sat, 04 Aug 2018 01:22:45 -0000
+Message-Id: <160434765981.22617.697009345692060661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/heads/master
-    old: 1c20691041fd1c616727c43ea318dbc6fb4acfa9
-    new: 4e9f356023c3dcce65a68946f1a11238ed61239c
+  - ref: refs/heads/for-next
+    old: acb1872577b346bd15ab3a3f8dff780d6cca4b70
+    new: 3080bbd4e5b294d32adab7996c715ac3395a470a
