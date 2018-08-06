@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 06 Aug 2018 17:26:21 -0000
-Message-Id: <160434768150.22617.8440383940292885806@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Mon, 06 Aug 2018 17:29:59 -0000
+Message-Id: <160434768160.22617.11850227429041961806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/for-4.19
-    old: 11c291461b6ea8d1195a96d6bba6673a94aacebc
-    new: 96b954895470fa1f64232fd9b1e31f445b8a3c35
-  - ref: refs/heads/for-next
-    old: ac41b3f0cec073524deea3ebb0eee6f85ed6af09
-    new: 8cc1cf0a8f90059cd66d43b41ffd42f2e76a7840
+  - ref: refs/heads/master
+    old: ce4a2721866f898243ebe6ed9aa2d97b0d15a4d0
+    new: 957132b1c3b98bd6e70f8c6e437b71c6b8bd883a
