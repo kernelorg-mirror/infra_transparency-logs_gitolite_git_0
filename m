@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 06 Aug 2018 08:17:03 -0000
-Message-Id: <160434767308.22617.4404842453017391952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 06 Aug 2018 08:19:16 -0000
+Message-Id: <160434767316.22617.6246434757057232489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: 30800b3a1fb14c6f143db5616a4aaea9fef94af3
-    new: a8db74564b0c634667e1722264bde303d296f566
+  - ref: refs/heads/for-next
+    old: 64d9fce7dc9143f102c50806a6c07c69e16b6121
+    new: 1e85cac36b2227b2f0fc3dc24311d3a4652422ea
