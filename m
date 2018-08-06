@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Mon, 06 Aug 2018 17:08:31 -0000
-Message-Id: <160434768106.22617.3750656976129719647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Mon, 06 Aug 2018 17:13:59 -0000
+Message-Id: <160434768113.22617.1619583375348747383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/queue
-    old: 81781b6884bdc2fe47d5779916020e4581c8d348
-    new: fd8ca6dac9b45db8503cf508880edd63e039e2f2
+  - ref: refs/heads/master
+    old: acb1872577b346bd15ab3a3f8dff780d6cca4b70
+    new: 1ffaddd029c867d134a1dde39f540dcc8c52e274
