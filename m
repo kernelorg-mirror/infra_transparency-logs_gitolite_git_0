@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Mon, 06 Aug 2018 14:23:54 -0000
-Message-Id: <160434767869.22617.13031075092375245483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Mon, 06 Aug 2018 14:24:32 -0000
+Message-Id: <160434767881.22617.13072783038953379077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/tags/v4.9.118
-    old: 0000000000000000000000000000000000000000
-    new: 0bdd10465a96223118b883df22fafaf2421f1224
+  - ref: refs/heads/for-linus-4.19
+    old: c3aa84ec1c58581917583cabbb5459f0e5d625f0
+    new: 0000000000000000000000000000000000000000
