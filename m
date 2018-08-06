@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Mon, 06 Aug 2018 21:55:49 -0000
-Message-Id: <160434768572.22617.1399146257689076545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Mon, 06 Aug 2018 22:23:27 -0000
+Message-Id: <160434768582.22617.3130029465420690615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/next
-    old: 81781b6884bdc2fe47d5779916020e4581c8d348
-    new: fd8ca6dac9b45db8503cf508880edd63e039e2f2
+  - ref: refs/heads/hpolyc-v1
+    old: 0000000000000000000000000000000000000000
+    new: 6471d4d25462122303fc107dedb259c5fc0dc0bd
