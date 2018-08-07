@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan
-Date: Tue, 07 Aug 2018 07:36:59 -0000
-Message-Id: <160434768888.22617.13530107704364368665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wens/linux
+Date: Tue, 07 Aug 2018 07:37:52 -0000
+Message-Id: <160434768895.22617.803308502849951536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sschmidt
-repo: pub/scm/linux/kernel/git/sschmidt/wpan
+user: wens
+repo: pub/scm/linux/kernel/git/wens/linux
 changes:
-  - ref: refs/heads/master
-    old: 58e9683d14752debc6f22daf6b23e031787df31f
-    new: 4576cd469d980317c4edd9173f8b694aa71ea3a3
+  - ref: refs/heads/sunxi/h3-h5-for-4.20
+    old: 0000000000000000000000000000000000000000
+    new: c4e1a802d4155f5b588f6a2c0f28ca1ad080e30c
+  - ref: refs/heads/sunxi/dt-for-4.20
+    old: 0000000000000000000000000000000000000000
+    new: c50d11c598b7ffc12a858e47796f2e9b2ed92dc1
