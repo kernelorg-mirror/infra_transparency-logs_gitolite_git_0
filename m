@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 07 Aug 2018 09:06:46 -0000
-Message-Id: <160434769014.22617.1053265024537963904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 07 Aug 2018 09:18:08 -0000
+Message-Id: <160434769024.22617.15656889713285734504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: 41f22ff389aecc477ca3a3f7d6482f1b00d09b33
-    new: f2538b6a86579008870494906bcd75acd2d44a65
+  - ref: refs/heads/gmsl/v2
+    old: c37b898fb43c569f8baf559acf139166f0ca51ae
+    new: 03a5762eae27723354fc3a89494be37f7a2d4ee3
