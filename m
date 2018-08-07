@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wens/linux
-Date: Tue, 07 Aug 2018 07:37:52 -0000
-Message-Id: <160434768895.22617.803308502849951536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Tue, 07 Aug 2018 07:38:02 -0000
+Message-Id: <160434768902.22617.12596107969089376061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/wens/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/sunxi/h3-h5-for-4.20
-    old: 0000000000000000000000000000000000000000
-    new: c4e1a802d4155f5b588f6a2c0f28ca1ad080e30c
-  - ref: refs/heads/sunxi/dt-for-4.20
-    old: 0000000000000000000000000000000000000000
-    new: c50d11c598b7ffc12a858e47796f2e9b2ed92dc1
+  - ref: refs/heads/net-next-mlx5
+    old: 8b3ebb62f2b4256d57f1baa84f3a8e26dbacddab
+    new: 38e54fd8ca6e3336921ac81d2b30aefd65820b22
