@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-lora
-Date: Tue, 07 Aug 2018 22:10:58 -0000
-Message-Id: <160434770357.22617.9341865813991697738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Tue, 07 Aug 2018 22:18:26 -0000
+Message-Id: <160434770367.22617.13973360082887378913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-lora
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/lora-next
-    old: c5205eebbb8b25b693f8dc6109f1725f77c3cf26
-    new: e38fde23ddac5d76b5c10400a74018edf9c5ebb3
+  - ref: refs/heads/master
+    old: 8102b33634da0b9e9a600fd5a85de7c02fce22a1
+    new: ff197edfc453bb9e65a1f456eb6ad4fc0adcae62
