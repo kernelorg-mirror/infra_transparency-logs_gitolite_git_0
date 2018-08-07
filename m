@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Tue, 07 Aug 2018 10:39:54 -0000
-Message-Id: <160434769109.22617.2986393437217389506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 07 Aug 2018 10:48:53 -0000
+Message-Id: <160434769119.22617.12963369033109363057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/net-next
-    old: 94a6876812354f8dbfbad0c83befafc657f9f580
-    new: 1f7ef05cb2bdf907382c0fd04f3686b622a51041
+  - ref: refs/heads/kvm-arm64/vgic-sgi-g0
+    old: c08455eaa17dfe23fc7437b66fab8db211701f52
+    new: c4a02f5f0d6dae8ce91aee2c5a1755a937f7222b
