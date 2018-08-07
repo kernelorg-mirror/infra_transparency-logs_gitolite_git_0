@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 07 Aug 2018 19:36:57 -0000
-Message-Id: <160434770075.22617.7437641069763397282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 07 Aug 2018 19:37:37 -0000
+Message-Id: <160434770085.22617.3673710055518781113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 9ca6163005e6abdf2a39eb581abc6060f677a2d7
-    new: 3789cabaab1a939eb56edd76bbde2c2e49f081da
+    old: e4cc5a1873ac1297615962185f94adbbfaf6456b
+    new: 7d2eb6de6e6315ad5b93b848ba14360b2370ac4d
