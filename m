@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 07 Aug 2018 07:15:42 -0000
-Message-Id: <160434768866.22617.11017413205254530497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 07 Aug 2018 07:36:55 -0000
+Message-Id: <160434768873.22617.3701480805673215820@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/hack/kevin-4.18
-    old: 793ed8a1e183675b228920307e26c5df77bae6aa
-    new: d1aabee29c464b5325340c63ad4c3df4c0b183d9
+  - ref: refs/heads/upstream
+    old: d72e90f33aa4709ebecc5005562f52335e106a60
+    new: 1236568ee3cbb0d3ac62d0074a29b97ecf34cbbc
