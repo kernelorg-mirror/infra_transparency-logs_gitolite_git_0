@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 08 Aug 2018 15:52:23 -0000
-Message-Id: <160434771444.22617.16597803252419346781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
+Date: Wed, 08 Aug 2018 16:14:26 -0000
+Message-Id: <160434771454.22617.1478068714549659379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: atull
+repo: pub/scm/linux/kernel/git/atull/linux-fpga
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 58796e67d5d529e2010f6985fae7a5cef02f19a8
-    new: 0dfe452241f4904de497aef01ad2f609ccb9be90
+  - ref: refs/heads/testing
+    old: 0000000000000000000000000000000000000000
+    new: c5abf6b3ed4d25b30caa47cf6ae7e0a4643d58f7
