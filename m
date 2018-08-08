@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 08 Aug 2018 19:53:35 -0000
-Message-Id: <160434771894.22617.10359899179038534269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Wed, 08 Aug 2018 19:58:05 -0000
+Message-Id: <160434771902.22617.521220273331109087@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/master
-    old: 26f6d1cb10b138dfa4ad4fd613b4333a0f63aa32
-    new: 5b5a64361f93c17f4af6e673a2df5245fb1322b3
-  - ref: refs/heads/wip-luks2
-    old: fee59b92ade44c17a760c5e61be0ee4472d2877f
-    new: 93295c8f1e0d092dc53d4fad4d70bbb01e850527
+  - ref: refs/heads/for-next
+    old: f5580d0f8bf60993a5fbc73ee04678070ffbba57
+    new: a88339cd9d40d1f634d61d2f1732b2a76f1def11
