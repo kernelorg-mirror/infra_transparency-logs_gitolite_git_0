@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
-Date: Wed, 08 Aug 2018 16:14:26 -0000
-Message-Id: <160434771454.22617.1478068714549659379@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Wed, 08 Aug 2018 16:23:58 -0000
+Message-Id: <160434771464.22617.14654180035698073734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atull
-repo: pub/scm/linux/kernel/git/atull/linux-fpga
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 changes:
-  - ref: refs/heads/testing
+  - ref: refs/tags/soundwire-4.19-rc1
     old: 0000000000000000000000000000000000000000
-    new: c5abf6b3ed4d25b30caa47cf6ae7e0a4643d58f7
+    new: a9fee9086a026b7f1989cd3b4e6ee11441fd480f
