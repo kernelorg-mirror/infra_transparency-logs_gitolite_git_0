@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 09 Aug 2018 11:48:00 -0000
-Message-Id: <160434772904.22617.17818276550702601157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 09 Aug 2018 11:54:48 -0000
+Message-Id: <160434772912.22617.5042448813999029233@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/arm64/smccc-1.1-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 78d273b106668018b59d5c8263c42586981db7f0
+  - ref: refs/heads/master
+    old: 69a844c654d7cce30238f35cddded76121f6cff5
+    new: 0270fc66a17667f21b28b8aa2eecdac5b419af4e
