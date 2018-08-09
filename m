@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Thu, 09 Aug 2018 16:50:39 -0000
-Message-Id: <160434773776.22617.16142945762827811870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Thu, 09 Aug 2018 17:05:36 -0000
+Message-Id: <160434773787.22617.9211414383970960111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/random/kill-it
-    old: 0000000000000000000000000000000000000000
-    new: b3c1d5c6939ad10073b61042318eced9d8ae45d7
+  - ref: refs/heads/for-greg/3.18
+    old: de1201bd4b1fad023b6d5730dcd8dea84c54f7af
+    new: 3ee02fbcdda812011ebb1f48caf7a0f90430dec3
