@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 09 Aug 2018 19:08:41 -0000
-Message-Id: <160434773998.22617.12863397528454771138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Thu, 09 Aug 2018 19:44:56 -0000
+Message-Id: <160434774006.22617.17887706376733188869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/master
-    old: 6d2ac026e8dcaa45584f1b745707a1596140687b
-    new: 4167f63f525f43c835d29fc709433ed70edb9955
+  - ref: refs/heads/for-next
+    old: 59ed2e2a47ea950984c4b6457d1ab1c4e14c16a9
+    new: 4917b5a4c1d71b886ed5070fdb7ee42a6da0fd53
