@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Thu, 09 Aug 2018 14:57:42 -0000
-Message-Id: <160434773393.22617.12596407410028879401@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Thu, 09 Aug 2018 14:58:14 -0000
+Message-Id: <160434773406.22617.13555983384090007785@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/misc
-    old: dc0aa99258813b1e8b567e20bb50ed4a931a848a
-    new: 51372570ac3c919b036e760f4ca449e81cf8e995
+  - ref: refs/heads/META
+    old: b9699ee3a0f277c62275fced4bfe43c61466b913
+    new: 446e710931931ca941c55f395b1dadc514e33e73
