@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Thu, 09 Aug 2018 21:50:41 -0000
-Message-Id: <160434774350.22617.14872936342312688056@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Thu, 09 Aug 2018 21:50:57 -0000
+Message-Id: <160434774358.22617.14281623810839217262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
   - ref: refs/heads/master
-    old: e8deae266aefd497828c598f79f73dfbbab4dc33
-    new: 10b832edec31d48adf414709dec9327354310f52
-  - ref: refs/tags/v160
-    old: 0000000000000000000000000000000000000000
-    new: 10b832edec31d48adf414709dec9327354310f52
+    old: 53dd315f89891833f4f04a3f6bf9961dbd982703
+    new: 406a98fc2e8e50a7d10b9a5b927d9ef0b1b93b51
