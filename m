@@ -1,16 +1,52 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 10 Aug 2018 09:14:53 -0000
-Message-Id: <160434774719.22617.2818521960429283165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 10 Aug 2018 09:27:30 -0000
+Message-Id: <160434774727.22617.13273561086244694284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/arm64/trap-wfi
+  - ref: refs/tags/v4.14.49
     old: 0000000000000000000000000000000000000000
-    new: f15f38b8231189e6fa19fefc4d1f8f57107a6de2
+    new: 43b64952cb09c330ac406d012ae209b9a659d732
+  - ref: refs/tags/v4.14.50
+    old: 0000000000000000000000000000000000000000
+    new: f4b5084d7bab5a856112968138b3cefd71e37164
+  - ref: refs/tags/v4.14.51
+    old: 0000000000000000000000000000000000000000
+    new: 59f6be400e1f72d10c05574b84dbaf1a4c93939b
+  - ref: refs/tags/v4.14.52
+    old: 0000000000000000000000000000000000000000
+    new: 2fe2de91d864c69ef7b93b166bda9a522e03256e
+  - ref: refs/tags/v4.14.53
+    old: 0000000000000000000000000000000000000000
+    new: 323239dcd702dca74923bf99d20910a3143e6ed7
+  - ref: refs/tags/v4.14.54
+    old: 0000000000000000000000000000000000000000
+    new: 7c0df4bf469a295372466409ac1aaf95f2ba8bfa
+  - ref: refs/tags/v4.14.55
+    old: 0000000000000000000000000000000000000000
+    new: 69edfdebe97fbe04ea77b20b1cd8aceb8614b463
+  - ref: refs/tags/v4.14.56
+    old: 0000000000000000000000000000000000000000
+    new: 78718716763d284609ee0abf0d84e74fe486251f
+  - ref: refs/tags/v4.14.57
+    old: 0000000000000000000000000000000000000000
+    new: 36eddf31971e875ac9b4fb840e62c18bac70b85d
+  - ref: refs/tags/v4.14.58
+    old: 0000000000000000000000000000000000000000
+    new: 5c4255beb7198382d5fefa5230571513d6367706
+  - ref: refs/tags/v4.14.59
+    old: 0000000000000000000000000000000000000000
+    new: 4b94562d32d189e7cb9ac086ec9537a125929f18
+  - ref: refs/tags/v4.14.60
+    old: 0000000000000000000000000000000000000000
+    new: 84f9c8703bd0438df6bf679be564355f4eb268d2
+  - ref: refs/tags/v4.14.61
+    old: 0000000000000000000000000000000000000000
+    new: 55278abaab459bcea3649b8082238e721be6f15d
