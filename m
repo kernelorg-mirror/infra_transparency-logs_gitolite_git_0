@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 10 Aug 2018 16:40:15 -0000
-Message-Id: <160434775056.22617.16379688135858669384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wens/linux
+Date: Fri, 10 Aug 2018 16:48:33 -0000
+Message-Id: <160434775064.22617.14782570217332178137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: wens
+repo: pub/scm/linux/kernel/git/wens/linux
 changes:
-  - ref: refs/heads/random/kill-it
-    old: b3c1d5c6939ad10073b61042318eced9d8ae45d7
-    new: f49d6ecda4585392da5e3738811adc34e1f85617
+  - ref: refs/heads/sunxi/clk-for-4.20
+    old: 0000000000000000000000000000000000000000
+    new: 473959a9c8addd5b5b7cab7a75671ff8a8f3c6de
