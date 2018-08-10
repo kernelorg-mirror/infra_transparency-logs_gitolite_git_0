@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Fri, 10 Aug 2018 22:17:21 -0000
-Message-Id: <160434776561.22617.7600677976507956795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 10 Aug 2018 22:17:39 -0000
+Message-Id: <160434776569.22617.6582512079628428574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfs-linux
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/djwong-devel
-    old: c4ccb4ec163028a2b78b29d2585bacdc9af59570
-    new: 94ad9623be331faaf33f033933be1332300c0a0c
+  - ref: refs/tags/boards-3.12-2
+    old: 19780a535ab6aec23c51826fdc5de31b885adf1b
+    new: 0000000000000000000000000000000000000000
