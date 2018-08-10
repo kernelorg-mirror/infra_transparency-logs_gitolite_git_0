@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/kernel-tla
-Date: Fri, 10 Aug 2018 16:48:36 -0000
-Message-Id: <160434775075.22617.17304748529905279845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 10 Aug 2018 16:50:06 -0000
+Message-Id: <160434775086.22617.11362719667766345875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/kernel-tla
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: b99340f3d7540986e7e646c5a7a5a39393b34c1e
-    new: 0b67a9ad08dfc2b55ef2201ba2094360ff914562
+  - ref: refs/heads/wip/jgg-for-next
+    old: 61b717d041b1976530f68f8b539b2e3a7dd8e39c
+    new: 922983c2a1a2f679cd576eb7162f413c15a4e979
