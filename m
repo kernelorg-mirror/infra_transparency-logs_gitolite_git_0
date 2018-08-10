@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Fri, 10 Aug 2018 21:31:51 -0000
-Message-Id: <160434775766.22617.3907783700920229105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 10 Aug 2018 21:32:02 -0000
+Message-Id: <160434775777.22617.8665229456259591924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/master
-    old: 441b2904cf8df5b600b7eccd617ffaa01d573239
-    new: 7e32c1de0c18d1633f9f67f9d99b34fa570f2f46
+  - ref: refs/tags/arm-soc-imx-move
+    old: d2c58ce7b769aafe4aa84664ab66d61b901d4a9e
+    new: 0000000000000000000000000000000000000000
