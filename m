@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 10 Aug 2018 21:40:22 -0000
-Message-Id: <160434775921.22617.2741318691670219943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 10 Aug 2018 21:40:41 -0000
+Message-Id: <160434775933.22617.17615515908731904175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/master
-    old: 0d86caff06363151df21603eb1f4e3207ea91bd2
-    new: 0f5c6c30a0f8c629b92ecdaef61b315c43fde10a
+  - ref: refs/tags/armsoc-for-rc3
+    old: c3d57d432ce34521926895a07f38bdba108ec2e8
+    new: 0000000000000000000000000000000000000000
