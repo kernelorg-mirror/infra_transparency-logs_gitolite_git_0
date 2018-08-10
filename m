@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 10 Aug 2018 21:29:58 -0000
-Message-Id: <160434775718.22617.467849070823115296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 10 Aug 2018 21:29:59 -0000
+Message-Id: <160434775729.22617.16088648425314265570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/devel
-    old: cb85d2b04b408ba8328eb5fa1e184cc538ba8c6a
-    new: c2944a9a09a21b917fa86858f078e77115ca9d22
+  - ref: refs/tags/arm-soc-fixes
+    old: ca26714f3b666b4600ba7e0c3b9fbb471a6c8386
+    new: 0000000000000000000000000000000000000000
