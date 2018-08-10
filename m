@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Fri, 10 Aug 2018 21:07:50 -0000
-Message-Id: <160434775463.22617.12078738836088187283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 10 Aug 2018 21:12:55 -0000
+Message-Id: <160434775475.22617.12763389845953457299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/to-build
-    old: b4a2f821c4a1097cfd28433320eb058eb793f9bf
-    new: 6f400d80d2f62f976741ca1c1cf0fd7b920b2719
+  - ref: refs/tags/3.5-rc6
+    old: c4218ce7db9a68191f7edf29e742f6130edd997a
+    new: 0000000000000000000000000000000000000000
