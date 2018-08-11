@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 02:12:35 -0000
-Message-Id: <160434779907.22617.14372135431228099307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Sat, 11 Aug 2018 02:12:55 -0000
+Message-Id: <160434779918.22617.16267883826868230397@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/mmc-fixes-for-3.5-rc5
-    old: 0be4c2e34a334d180b3715f76ae04ae3d546c4cd
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 0520344cdb1efa7c6404168b66f8dd0b1fe5face
+    new: 8605212a7c37b5d786544263bae5e697c1aaaa16
