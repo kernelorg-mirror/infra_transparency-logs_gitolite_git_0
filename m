@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 09:05:00 -0000
-Message-Id: <160434785955.22617.12798670674532726609@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 09:05:43 -0000
+Message-Id: <160434785967.22617.7345451331499796340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/s5p-cleanup-v2
-    old: fec301881130cdb391b2fd447801fca3aa254410
+  - ref: refs/tags/s5pv210-dt
+    old: 7060c5ac4652133be92e9fea147cfcc2ff933320
     new: 0000000000000000000000000000000000000000
