@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 10:29:57 -0000
-Message-Id: <160434787164.22617.16910502143171708857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Sat, 11 Aug 2018 10:30:04 -0000
+Message-Id: <160434787171.22617.4243251791785014264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/tip-x86-mce-2008-05-12-10-09-30
-    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/kernel-4.18.0-0.rc8.git2.1.fc29
+    old: 0000000000000000000000000000000000000000
+    new: c60c0fedeeb73e488c428a74af2ae4703d926c1d
