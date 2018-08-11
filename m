@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 11 Aug 2018 07:29:46 -0000
-Message-Id: <160434784430.22617.6738264996761993683@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Sat, 11 Aug 2018 07:29:51 -0000
+Message-Id: <160434784437.22617.1376147942334638318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/locking-core-for-linus
-    old: 1b22fc609cecd1b16c4a015e1a6b3c9717484e3a
-    new: fd2efaa4eb5317c3a86357a83a7d456a1b86a0ac
+  - ref: refs/tags/pinctrl-for-v3.9
+    old: ac9d49af63b3d8ddf8843e5174ad35d261f479e9
+    new: 0000000000000000000000000000000000000000
