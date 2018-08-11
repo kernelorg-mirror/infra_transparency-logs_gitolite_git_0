@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 07:45:50 -0000
-Message-Id: <160434784839.22617.8677380190104132033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 11 Aug 2018 07:45:55 -0000
+Message-Id: <160434784846.22617.730081199638408353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/pm+acpi-3.11-rc3
-    old: f9de8ebcf1faaa44a336beeca177623e85ed383b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-timers-for-linus
+    old: ea89c065482179b2bf9f9b6788b06a6e0c68a73b
+    new: 1088c6eef261939bda8346ec35b513790a2111d5
