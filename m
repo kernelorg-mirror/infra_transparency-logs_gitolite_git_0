@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 10:09:39 -0000
-Message-Id: <160434786889.22617.15610437398738152390@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 10:10:20 -0000
+Message-Id: <160434786897.22617.2588639465974925936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/staging-3.4-rc4
-    old: 38baeca496e13262bb129c8615a0d4b891168295
+  - ref: refs/tags/staging-3.5-rc1
+    old: 2ba8134059d9508e087253b03ebe39175b279574
     new: 0000000000000000000000000000000000000000
