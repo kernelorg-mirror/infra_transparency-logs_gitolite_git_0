@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 11 Aug 2018 07:37:47 -0000
-Message-Id: <160434784614.22617.17984622168994175594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Sat, 11 Aug 2018 07:37:51 -0000
+Message-Id: <160434784624.22617.7430912573725344514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/x86-boot-for-linus
-    old: e4e961e36f063484c48bed919013c106d178995d
-    new: 216a37202f10b7d78f2f98e26a6681f367165f05
+  - ref: refs/tags/pinctrl-v3.16-1
+    old: 254f114aa05868573c76dc20da2f5638e0e12ae4
+    new: 0000000000000000000000000000000000000000
