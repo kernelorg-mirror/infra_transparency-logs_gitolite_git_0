@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 06:28:18 -0000
-Message-Id: <160434783577.22617.10927210560830795486@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 06:28:58 -0000
+Message-Id: <160434783587.22617.5707125021693184239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/omap-for-v3.9/multiplatform-enable-signed-v2
-    old: 781181590449dc62fe9bc754aba63fb855f199a6
+  - ref: refs/tags/omap-for-v3.9/multiplatform-signed-v2
+    old: 74c1dbadd1701356ba08946db41118e4112bcfc8
     new: 0000000000000000000000000000000000000000
