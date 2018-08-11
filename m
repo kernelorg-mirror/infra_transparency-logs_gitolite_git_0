@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 05:50:51 -0000
-Message-Id: <160434783044.22617.1055391432791335051@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 05:51:31 -0000
+Message-Id: <160434783051.22617.14830035715112424846@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/omap-for-v3.19/gpmc-move-v2
-    old: fc8371aa3d17f61841c3ec753be0c87007ece6ed
+  - ref: refs/tags/omap-for-v3.19/gpmc-timings
+    old: 0b0c584288070fcf1f312aab15d6c33a47cba4ef
     new: 0000000000000000000000000000000000000000
