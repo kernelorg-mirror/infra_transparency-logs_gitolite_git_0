@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 07:48:29 -0000
-Message-Id: <160434784904.22617.7992443096770310734@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 07:49:10 -0000
+Message-Id: <160434784915.22617.1586739842718739741@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/pm+acpi-3.12-rc1
-    old: 9031aa2b0be8a07d02449772b9fb39651a5a7471
+  - ref: refs/tags/pm+acpi-3.12-rc2
+    old: 69f7f8ebc45efafd56c621b9c4353878559523bb
     new: 0000000000000000000000000000000000000000
