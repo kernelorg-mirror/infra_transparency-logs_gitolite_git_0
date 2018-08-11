@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 03:44:42 -0000
-Message-Id: <160434781188.22617.14565379468412343947@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 03:45:23 -0000
+Message-Id: <160434781197.22617.14317800427082411357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/mvebu-soc-3.15-2
-    old: 5dc93143ea05ace66d974c2d49892df7ee7cb660
+  - ref: refs/tags/mvebu-soc-3.15-3
+    old: 482eb37fcdaa79c807fa5a765e6dbbc12190356d
     new: 0000000000000000000000000000000000000000
