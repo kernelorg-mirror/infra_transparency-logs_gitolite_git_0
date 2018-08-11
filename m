@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 11 Aug 2018 07:30:43 -0000
-Message-Id: <160434784452.22617.10790753935929372334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Sat, 11 Aug 2018 07:31:12 -0000
+Message-Id: <160434784459.22617.1876925177005253272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/perf-core-for-linus
-    old: 9aae1780e7e81e54edfb70ba33ead5b0b48be009
-    new: ec2cb7a526d49b65576301e183448fb51ee543a6
+  - ref: refs/tags/pinctrl-v3.12-1
+    old: 6c37c60df820060a9747f917bb3abae90f471215
+    new: 0000000000000000000000000000000000000000
