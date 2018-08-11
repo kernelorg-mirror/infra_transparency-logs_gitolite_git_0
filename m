@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 00:39:06 -0000
-Message-Id: <160434778534.22617.684130075223134796@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 00:39:46 -0000
+Message-Id: <160434778542.22617.182072292446408356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/gpio-for-grant-v3.8
-    old: de94355ba3f0ba7bcb5033e4517693a124c2309c
+  - ref: refs/tags/gpio-for-linus
+    old: 7f8bc71dae7818dcedb104639a7930979532eea1
     new: 0000000000000000000000000000000000000000
