@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 01:49:20 -0000
-Message-Id: <160434779589.22617.7274268607224858080@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 01:50:00 -0000
+Message-Id: <160434779599.22617.12702090652186246448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/kvm-arm64/for-3.13-1
-    old: 753f1f046406e9c77b2732124006197f63f8900b
+  - ref: refs/tags/kvm-arm64/next-3.14-1
+    old: 78d9144f9c41f4ecda3ac98da72e122871006f13
     new: 0000000000000000000000000000000000000000
