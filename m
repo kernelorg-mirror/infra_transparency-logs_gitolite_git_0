@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 04:59:53 -0000
-Message-Id: <160434782328.22617.16575075747948783703@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 05:00:34 -0000
+Message-Id: <160434782339.22617.11866493247496232355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/omap-for-v3.12/dra7xx
-    old: 45a5207e859f878eda0e017a9c5ae7a154d8495c
+  - ref: refs/tags/omap-for-v3.12/dra7xx-prcm
+    old: cf2be9b7f3734ce1704dbcf881f48e1003648c40
     new: 0000000000000000000000000000000000000000
