@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Sat, 11 Aug 2018 18:29:54 -0000
-Message-Id: <160434787892.22617.7887904264713668632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 11 Aug 2018 18:53:37 -0000
+Message-Id: <160434787903.22617.13930655438161501996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: d331e7589753f02f93db350910e4bcbbecf6f726
-    new: 8a8a894ebbc23f52669b80c2ca5bf62d75267324
+    old: f313b43be461f157755a57c1156f86abe10588de
+    new: ec0c96714e7ddeda4eccaa077f5646a0fd6e371f
