@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 02:24:34 -0000
-Message-Id: <160434780082.22617.1220178508013108918@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 02:25:14 -0000
+Message-Id: <160434780089.22617.145373550307707170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/mmc-updates-for-3.8-rc1
-    old: 70b3d1d5ebd4fc666731c0ec9841b86083d2f89f
+  - ref: refs/tags/mmc-updates-for-3.9-rc1
+    old: 12b6b40f8420d320ffcfefc1d9213935b92cc249
     new: 0000000000000000000000000000000000000000
