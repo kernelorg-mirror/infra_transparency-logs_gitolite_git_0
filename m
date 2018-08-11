@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Sat, 11 Aug 2018 01:07:05 -0000
-Message-Id: <160434778908.22617.4223400968473794900@gitolite.kernel.org>
+Date: Sat, 11 Aug 2018 01:07:44 -0000
+Message-Id: <160434778919.22617.3913606448310544915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pcmoore
 repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/irqchip-3.10
-    old: 6500df8ed990948ad4f944275e79e48f0252f98b
+  - ref: refs/tags/irqchip-3.16
+    old: 977cb84abec44bce7bc187e5e2cbe68486ae3e27
     new: 0000000000000000000000000000000000000000
