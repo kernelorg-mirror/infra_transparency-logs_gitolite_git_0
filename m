@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 11 Aug 2018 07:32:01 -0000
-Message-Id: <160434784481.22617.12506285129231138321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Sat, 11 Aug 2018 07:32:32 -0000
+Message-Id: <160434784491.22617.1247929185502355735@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/sched-core-for-linus
-    old: 2539fc82aa9b07d968cf9ba1ffeec3e0416ac721
-    new: 1b6266ebe3da8198e9a02fbad77bbb56e2f7ce2e
+  - ref: refs/tags/pinctrl-v3.13-2
+    old: 4890c209c7952c87a14dbe3d954c96ff655bf047
+    new: 0000000000000000000000000000000000000000
