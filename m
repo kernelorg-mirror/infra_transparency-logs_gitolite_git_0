@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-lora
-Date: Sun, 12 Aug 2018 16:20:21 -0000
-Message-Id: <160434788382.22617.15524866748838877331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Sun, 12 Aug 2018 16:53:14 -0000
+Message-Id: <160434788393.22617.17941411196390091533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-lora
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/lora-next
-    old: ae913ea782e904b91b3627d76e3ee49a762f576d
-    new: fc884a00f4991f6a50158b30cf07ae0afd5bff62
+  - ref: refs/heads/tty-testing
+    old: 60ab0fafc4b652fcaf7cbc3bb8555a0cf1149c28
+    new: 09c46f3f2f82df132e97ee21702e7a31d6143ed6
