@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 13 Aug 2018 12:22:52 -0000
-Message-Id: <160434789000.22617.10171234644715898855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+Date: Mon, 13 Aug 2018 12:37:44 -0000
+Message-Id: <160434789010.22617.11141659703563282725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: sforshee
+repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
 changes:
   - ref: refs/heads/master
-    old: 1f6583930b1061c5e79e09a9f2e80caaf9eeb405
-    new: ba1e20349753efb4a6d255f4fe2f6ebdda590ed9
+    old: c995827a794de8391d98639d6c6896cfb17f3b53
+    new: 541fb16d097afdd1210789232d9e45b7ed548464
