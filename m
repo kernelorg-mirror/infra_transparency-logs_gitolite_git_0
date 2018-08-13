@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
-Date: Mon, 13 Aug 2018 19:36:56 -0000
-Message-Id: <160434789688.22617.3460752129011375307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 13 Aug 2018 19:40:44 -0000
+Message-Id: <160434789698.22617.7064660144438154514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/riscv-linux
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-linus
-    old: 9a6a51154f8be90a76f6a8ea8809115c11cec9dd
-    new: 627672cf431b0379c07cc8d146f907cda6797222
+  - ref: refs/heads/master
+    old: 330ad75f6a79d46f11f7bf8937852ebb4673b1d5
+    new: 42c625a486f367ad57d4257de6d9459daf9484a0
