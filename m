@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-4.12.y
-Date: Mon, 13 Aug 2018 14:35:01 -0000
-Message-Id: <160434789199.22617.223109840994865340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Mon, 13 Aug 2018 14:35:58 -0000
+Message-Id: <160434789210.22617.10347899722822351629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux-4.12.y
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/linux-4.12.y
-    old: ba0b2e6cbb82c1f0d1c43f6c074df97fc2cf255f
-    new: f4fd7580487df529f82a9baa4b69cde7a90bcace
+  - ref: refs/heads/next
+    old: 062a585ec21ea478be4826be7ddddb5b3ac49789
+    new: 976d34e2dab10ece5ea8fe7090b7692913f89084
