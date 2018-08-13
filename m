@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 13 Aug 2018 09:27:11 -0000
-Message-Id: <160434788838.22617.12025402069952295252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 13 Aug 2018 09:39:40 -0000
+Message-Id: <160434788847.22617.5783606848557211337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
   - ref: refs/heads/master
-    old: 4110b42356f3f8e237659eb85b0ec1f479044cdf
-    new: 5ed5da74de9ee17c3b0d3fe993cb6a625f334cc1
-  - ref: refs/tags/next-20180813
-    old: 0000000000000000000000000000000000000000
-    new: 63602dac24c11fa0662b3a07133d193f768be41a
-  - ref: refs/tags/v4.18
-    old: 0000000000000000000000000000000000000000
-    new: 85262cb1fbc5cc267b3c86bc162a02dedd219548
+    old: 1ffaddd029c867d134a1dde39f540dcc8c52e274
+    new: 94710cac0ef4ee177a63b5227664b38c95bbf703
