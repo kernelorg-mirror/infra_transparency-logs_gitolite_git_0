@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Mon, 13 Aug 2018 15:03:05 -0000
-Message-Id: <160434789274.22617.14979533575512460494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 13 Aug 2018 15:20:37 -0000
+Message-Id: <160434789286.22617.7683567572304467621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/devicetree-for-4.19
-    old: 0000000000000000000000000000000000000000
-    new: a783f6572272713c8c7e92cbea25adf36e72257b
+  - ref: refs/heads/irq/irqchip-next
+    old: 4096165d55218a6f58b6c2ebc5d2428aa0aa70e4
+    new: f3b28362b683d8763e40ec9beee2f1d3bc616b8b
