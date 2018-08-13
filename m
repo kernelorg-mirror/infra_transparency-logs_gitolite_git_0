@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Mon, 13 Aug 2018 16:09:30 -0000
-Message-Id: <160434789354.22617.15603532651107839503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Mon, 13 Aug 2018 16:10:15 -0000
+Message-Id: <160434789365.22617.15391732807984292680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/master
-    old: a1a85b0135b63d478cc6b45a1b55882f2a2bf42e
-    new: 9ff0e8f6ef05ddc275a17574803aff6245e68886
+  - ref: refs/heads/ps3-queue-v4.18
+    old: 0000000000000000000000000000000000000000
+    new: 0d448cd37a6d4d20659d9cb1076ba7066c4e05df
