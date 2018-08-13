@@ -1,31 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 13 Aug 2018 10:02:38 -0000
-Message-Id: <160434788947.22617.5697355547748990934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 13 Aug 2018 10:17:03 -0000
+Message-Id: <160434788957.22617.4536838842779164984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/v4.18-armsoc/defconfig64
-    old: 214f2c319a140f8a0121f362ad8e73ea1576d5ad
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.18-armsoc/drivers
-    old: 9bdf401bf49eddba98ae36f7243b888d43496bd6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.18-armsoc/dts32
-    old: 08624814cbec12b1ce877bf80f6990ad2b9cdcd7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.18-armsoc/dts32-fixes
-    old: cddb86833615d9550d7b3a1b65b71071784dae70
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.18-armsoc/dts64
-    old: 17bd0737948aa841b76278a601217b914aa5f18e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.18-clk/next
-    old: 1d646229f28d2c413572905f03f71af33b903cc5
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-linus
+    old: 73b383141d296c55bfbc0ce336a4a946627e7780
+    new: f5b6c1fcb42fe7d6f2f6eb2220512e2a5f875133
+  - ref: refs/heads/for-next
+    old: 73b383141d296c55bfbc0ce336a4a946627e7780
+    new: f5b6c1fcb42fe7d6f2f6eb2220512e2a5f875133
+  - ref: refs/heads/master
+    old: 137cea784652b719aa52a3507c7d93795e54ee16
+    new: 61246d6076e109d1e0335fd97ffec3a4fc7d2914
+  - ref: refs/heads/upstream
+    old: 1236568ee3cbb0d3ac62d0074a29b97ecf34cbbc
+    new: 94710cac0ef4ee177a63b5227664b38c95bbf703
