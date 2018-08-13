@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 13 Aug 2018 15:20:37 -0000
-Message-Id: <160434789286.22617.7683567572304467621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 13 Aug 2018 15:41:27 -0000
+Message-Id: <160434789298.22617.2789343429544160215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: 4096165d55218a6f58b6c2ebc5d2428aa0aa70e4
-    new: f3b28362b683d8763e40ec9beee2f1d3bc616b8b
+  - ref: refs/heads/master
+    old: 78cbac647e61fb20ad615075949ea77cedf74e0c
+    new: 8f78004442202b4ee28657513d78e6bb937e877c
