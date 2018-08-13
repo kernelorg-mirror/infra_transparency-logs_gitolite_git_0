@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Mon, 13 Aug 2018 19:31:14 -0000
-Message-Id: <160434789641.22617.3192976931072567178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Mon, 13 Aug 2018 19:31:29 -0000
+Message-Id: <160434789648.22617.4084754974725848016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,59 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/tags/next-20180515
-    old: 0000000000000000000000000000000000000000
-    new: 65a1edee35bbeb723ebc00e010d775e4e4f0e1c0
-  - ref: refs/tags/riscv-for-linus-4.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 6ceff01944f0f07c103f3c9e9ae79e09b22aa910
-  - ref: refs/tags/riscv-for-linus-4.18-merge_window
-    old: 0000000000000000000000000000000000000000
-    new: a6ca19edb0b7e16d13d2f55d0c245f97c51e6193
-  - ref: refs/tags/riscv-for-linus-4.18-rc4
-    old: 0000000000000000000000000000000000000000
-    new: ebf608b39ee40a496b063aaccc5bb1d9c9bb4fec
   - ref: refs/tags/riscv-for-linus-4.19-mw0
     old: 0000000000000000000000000000000000000000
     new: 1a21f73dbcfcec3f9135823047e401400f95d542
-  - ref: refs/tags/v4.17
-    old: 0000000000000000000000000000000000000000
-    new: 42308afa917ad74c85ad01bad5ffbe04e7cc6f76
-  - ref: refs/tags/v4.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: a79c33a10ce2764c62fb8af6cbb571752d55c1c0
-  - ref: refs/tags/v4.17-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 2010cd502831cd3e64db447fd892821446d92d0a
-  - ref: refs/tags/v4.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 51b71dd7b97fb2f1605cba6277e72322fdf35d04
-  - ref: refs/tags/v4.17-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 757758d955574686dd47a12b9ff821ef496b21b8
-  - ref: refs/tags/v4.17-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 2710afc17affbc818249bf9a378423da6a97adb5
-  - ref: refs/tags/v4.17-rc6
-    old: 0000000000000000000000000000000000000000
-    new: f5a91149feade0213a7ec9dac8615f41f2f15027
-  - ref: refs/tags/v4.17-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 0504ece5232c8e66b5c2ef6c97c485e058ec7064
   - ref: refs/tags/v4.18
     old: 0000000000000000000000000000000000000000
     new: 85262cb1fbc5cc267b3c86bc162a02dedd219548
-  - ref: refs/tags/v4.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 7f40f7193eaee45287374eed75ecfd5ba893f709
-  - ref: refs/tags/v4.18-rc2
-    old: 0000000000000000000000000000000000000000
-    new: fb87fcb6b1ae28324b266e48281eed938d6f9f42
-  - ref: refs/tags/v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b976618f9aab4783db47d1ab6d40201807e388e8
   - ref: refs/tags/v4.18-rc4
     old: 0000000000000000000000000000000000000000
     new: a4246a64e18f55e7dced22acf8a71f3b8401bd18
