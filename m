@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Mon, 13 Aug 2018 17:05:48 -0000
-Message-Id: <160434789445.22617.7502333013179891805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 13 Aug 2018 17:12:55 -0000
+Message-Id: <160434789456.22617.16040071707750037479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/mips_4.19
-    old: 0000000000000000000000000000000000000000
-    new: 4f2a051bc6bf3cf4f6e20ef1729eafacba625f72
+  - ref: refs/heads/master
+    old: 838500767090a3eddaef93f31b0cfc1046e7c3a2
+    new: 00b5453c9f7dadb90e2aabf045c166273d7f48ae
