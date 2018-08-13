@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 13 Aug 2018 16:15:56 -0000
-Message-Id: <160434789376.22617.8986806385668348750@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 13 Aug 2018 16:38:37 -0000
+Message-Id: <160434789387.22617.1643349567745653286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
   - ref: refs/heads/master
-    old: 75cc262afc873fa00e74a46f452d66548ebb2693
-    new: 7d657234fedc3aa5695e87bec2c3f0a975cc27ab
+    old: 68bd4ad98c2f9c38608f156d387786f29d66c23e
+    new: a1268155568b1a458a1564e2695a2434ddc818f2
