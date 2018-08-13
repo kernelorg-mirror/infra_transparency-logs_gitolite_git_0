@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Mon, 13 Aug 2018 14:47:20 -0000
-Message-Id: <160434789251.22617.6853358596520810494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 13 Aug 2018 14:51:46 -0000
+Message-Id: <160434789263.22617.18181652218113665867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/kvmarm-for-v4.19
-    old: 0000000000000000000000000000000000000000
-    new: 86cb8873827d620ea1d9c0969ff4cca6165f6000
+  - ref: refs/heads/for-upstream
+    old: aa12af77aae05008b3e637b85944dcd512f75eba
+    new: 330ad75f6a79d46f11f7bf8937852ebb4673b1d5
