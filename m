@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Tue, 14 Aug 2018 12:22:16 -0000
-Message-Id: <160434791137.22617.4429950386260935196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Tue, 14 Aug 2018 12:24:42 -0000
+Message-Id: <160434791145.22617.13753501485121650673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
   - ref: refs/heads/master
-    old: bb75d16521a9d76ccedbf06f3a6239efbbca77d7
-    new: f9c8b3112aee5216a6bb5a42fb46146f6f228854
+    old: 877ccce7cbe8409256616f5e6bdedb08ce2e82db
+    new: 22240df7ac6d76a271197571a7be45addef2ba15
