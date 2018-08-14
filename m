@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Tue, 14 Aug 2018 16:23:31 -0000
-Message-Id: <160434791626.22617.17913467380751548881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
+Date: Tue, 14 Aug 2018 16:24:53 -0000
+Message-Id: <160434791633.22617.11066908219367494059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/ethtool
 changes:
-  - ref: refs/heads/for-greg/4.4
-    old: 7ba94e4df78cbc876080d34f422b2cea9cbc3e31
-    new: 393a288e68a86c3a6385dd084b926fc717a88185
+  - ref: refs/heads/master
+    old: 63dd9d435b51a922fcb51dc82fabc08896d8c949
+    new: 07ccd50827f5c944fbd5ec1c10254c6b02018812
