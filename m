@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 14 Aug 2018 22:21:03 -0000
-Message-Id: <160434792322.22617.9046988001424812799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 14 Aug 2018 22:42:14 -0000
+Message-Id: <160434792333.22617.14713297655540201514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 2c7e83a0c2766cd57f43936b661b9e4067445425
-    new: b4e1f9b34d09be8cc75a617160bbdf7349bcacd1
+  - ref: refs/heads/wip/jgg-for-next
+    old: 0625b4ba1a5d4703c7fb01c497bd6c156908af00
+    new: 40b173ddce0fc6653a859889d1a90b5f5817061b
