@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 14 Aug 2018 13:35:52 -0000
-Message-Id: <160434791220.22617.6894769431027495964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Tue, 14 Aug 2018 14:00:43 -0000
+Message-Id: <160434791229.22617.4897083120759545150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 536ac0c9f190cd000fa2bef7ba47ab82835f84c7
-    new: 042456a34aebb941982ea2870efa9e8f2885a18f
+  - ref: refs/tags/printk-for-4.19
+    old: 0000000000000000000000000000000000000000
+    new: c82663452c1f29a9d33ae50170b00aa2996dca68
