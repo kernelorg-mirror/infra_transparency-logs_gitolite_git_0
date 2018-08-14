@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Tue, 14 Aug 2018 12:20:43 -0000
-Message-Id: <160434791129.22617.18384726273698271446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Tue, 14 Aug 2018 12:22:16 -0000
+Message-Id: <160434791137.22617.4429950386260935196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/for-linus
-    old: 122adc022f7bd82d4d3eed42319f45bf1f659d59
-    new: 9f68cb579115faa211ae067b4628cf11162783fb
+  - ref: refs/heads/master
+    old: bb75d16521a9d76ccedbf06f3a6239efbbca77d7
+    new: f9c8b3112aee5216a6bb5a42fb46146f6f228854
