@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Tue, 14 Aug 2018 16:32:09 -0000
-Message-Id: <160434791694.22617.2069113345434031990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-tools
+Date: Tue, 14 Aug 2018 16:36:27 -0000
+Message-Id: <160434791705.22617.18001917936242141167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-tools
 changes:
-  - ref: refs/heads/master
-    old: d572281caedef357c392a7c9aa65a3b21a18cfdb
-    new: 54ac7a3a5df9a1c405210ff00226b8ae415f891b
+  - ref: refs/heads/for-next
+    old: a73679b22c333763597d39c72112ef5a53f55419
+    new: 0000000000000000000000000000000000000000
