@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 14 Aug 2018 06:26:44 -0000
-Message-Id: <160434790759.22617.10359624253489470571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 14 Aug 2018 07:12:09 -0000
+Message-Id: <160434790770.22617.17589325406539737218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 5c43a53f9f56bca2cbab1123a99e4acded596bd2
-    new: 572c2033e304fd89ff705d2c2823bd8f594e6dbc
+    old: 94710cac0ef4ee177a63b5227664b38c95bbf703
+    new: 10f3e23f07cb0c20f9bcb77a5b5a7eb2a1b2a2fe
