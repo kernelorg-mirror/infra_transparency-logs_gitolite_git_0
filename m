@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Tue, 14 Aug 2018 19:11:03 -0000
-Message-Id: <160434792072.22617.11235155374155119380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Tue, 14 Aug 2018 19:15:52 -0000
+Message-Id: <160434792083.22617.11606444828553109358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/locks-next
-    old: 10f3e23f07cb0c20f9bcb77a5b5a7eb2a1b2a2fe
-    new: 34918f7307687170c634da7f1b68181b9d268ded
+  - ref: refs/heads/for-linus-4.19
+    old: 3596924a233e45aa918c961a902170fc4916461b
+    new: 9af6fb710d70ea610a41668f595aebe4d456da69
