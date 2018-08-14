@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Tue, 14 Aug 2018 20:17:06 -0000
-Message-Id: <160434792155.22617.3625921671277959002@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Tue, 14 Aug 2018 20:19:28 -0000
+Message-Id: <160434792162.22617.9083253423295567332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/audit-pr-20180814
+  - ref: refs/tags/selinux-pr-20180814
     old: 0000000000000000000000000000000000000000
-    new: 8cd55f27fd30ce7b8b6ee8453884bbd3a4d99bba
+    new: 16ea4b8aad3de160a4a72aa5a49511881ae427ca
