@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Wed, 15 Aug 2018 19:12:00 -0000
-Message-Id: <160434793686.22617.2026140207637655630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 15 Aug 2018 19:32:57 -0000
+Message-Id: <160434793694.22617.4264531038784650270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: 299b0d063ab011b056a853541c537885ba274bb8
-    new: 636e3735aa36cde4ac18e9d88e738b627a3c8663
+  - ref: refs/heads/for-next
+    old: 4ce719f846a4177f2631e4149503e3baf3dce87b
+    new: 40b173ddce0fc6653a859889d1a90b5f5817061b
