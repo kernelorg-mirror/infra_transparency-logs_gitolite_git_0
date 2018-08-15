@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 15 Aug 2018 05:32:04 -0000
-Message-Id: <160434792445.22617.15544770689906269488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 15 Aug 2018 05:45:14 -0000
+Message-Id: <160434792454.22617.5785874186816577922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/dwc3-isochronous-fixes-for-gwebcam
-    old: 5371d8fdd149f92380ea35c90e43b8adfc2170a5
-    new: d2338cc2c0ffc24ad125a3420c6962a98815d7a6
+  - ref: refs/heads/master
+    old: 119c5c7d78cfb392d8a7dd98b32d183ad3750cef
+    new: 25112731c8931cfb3c68f03a1584285e14c235e0
