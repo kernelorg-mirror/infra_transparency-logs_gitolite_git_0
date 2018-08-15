@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 15 Aug 2018 21:11:15 -0000
-Message-Id: <160434793839.22617.17512538594934955639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 15 Aug 2018 21:11:27 -0000
+Message-Id: <160434793849.22617.14506685310660829942@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: ec0c96714e7ddeda4eccaa077f5646a0fd6e371f
-    new: 0a957467c5fd46142bc9c52758ffc552d4c5e2f7
+  - ref: refs/heads/wip/jgg-for-next
+    old: 40b173ddce0fc6653a859889d1a90b5f5817061b
+    new: a1ceeca679dccc492235f0f629d9e9f7b3d51ca8
