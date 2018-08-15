@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Wed, 15 Aug 2018 05:15:22 -0000
-Message-Id: <160434792411.22617.3188467803082985308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
+Date: Wed, 15 Aug 2018 05:25:11 -0000
+Message-Id: <160434792422.22617.2522892359242246357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: greentime
+repo: pub/scm/linux/kernel/git/greentime/linux
 changes:
-  - ref: refs/heads/kvm-ppc-next
-    old: b5c6f7607b908b1445f2556c8d2f3b1ec5fc5aa8
-    new: c066fafc595eef5ae3c83ae3a8305956b8c3ef15
+  - ref: refs/heads/next
+    old: fd4ba6228146286a5b54e111c455cb27c7512184
+    new: efd00fbeec820d263f1434921b4c35b6ae759504
