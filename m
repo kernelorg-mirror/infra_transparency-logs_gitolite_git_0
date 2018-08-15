@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 15 Aug 2018 18:57:40 -0000
-Message-Id: <160434793678.22617.1191603264945830163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Wed, 15 Aug 2018 19:12:00 -0000
+Message-Id: <160434793686.22617.2026140207637655630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/tags/scsi-misc
-    old: 5f281a6d2a9f67252d90320f4773882d5ba0e291
-    new: 9d5b225677f59e39b8ff679471ba49f7d7b7deb6
+  - ref: refs/heads/master
+    old: 299b0d063ab011b056a853541c537885ba274bb8
+    new: 636e3735aa36cde4ac18e9d88e738b627a3c8663
