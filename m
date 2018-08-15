@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 15 Aug 2018 14:56:13 -0000
-Message-Id: <160434793061.22617.2617706686725216236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 15 Aug 2018 15:12:52 -0000
+Message-Id: <160434793073.22617.5327510108854406749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 1c359c13943eee1026d1f905798a734f40702fd7
-    new: ba095ffc93247e4dec9df9d1e64b4d866a080b58
-  - ref: refs/heads/for-next
-    old: 99b21b202fcdea1deef4eb65f208ac3fe290fb20
-    new: 1545281d92f0bdeb871d975df0cda22f1071d2fc
+  - ref: refs/heads/socfpga_for_next_v4.20_dts_v1
+    old: 0000000000000000000000000000000000000000
+    new: 76b1f9679a3b9e91eb82dce263ba3b4ee704e6f6
