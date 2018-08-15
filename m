@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 15 Aug 2018 17:28:24 -0000
-Message-Id: <160434793537.22617.14000029390827313807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 15 Aug 2018 17:30:33 -0000
+Message-Id: <160434793545.22617.787864444518353175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/timers/cntfrq-trap
-    old: 550a1ce1eebfc70c3f00c43d414fa9f316ceb13c
-    new: 218e5328bd6789b2f6a45f87630903f57aca3c22
+  - ref: refs/heads/f27
+    old: 986f11caa9f43bbea58a4aa8ad686e62508430d8
+    new: a68f586a8c8cdd2b5fe62cf9dee07ba7c7b9bdd2
+  - ref: refs/tags/kernel-4.17.14-102.fc27
+    old: 0000000000000000000000000000000000000000
+    new: a68f586a8c8cdd2b5fe62cf9dee07ba7c7b9bdd2
