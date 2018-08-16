@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Thu, 16 Aug 2018 21:28:23 -0000
-Message-Id: <160434795451.22617.5337006251931535226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
+Date: Thu, 16 Aug 2018 21:28:29 -0000
+Message-Id: <160434795458.22617.6654041750177499585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+repo: pub/scm/linux/kernel/git/at91/linux
 changes:
-  - ref: refs/heads/at91-drivers
-    old: ce397d215ccd07b8ae3f71db689aedb85d56ab40
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/at91-ab-4.17-soc
+    old: 0000000000000000000000000000000000000000
+    new: d5124157b941eba0db46186771c9c313b587ad9b
