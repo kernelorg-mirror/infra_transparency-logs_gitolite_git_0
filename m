@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 16 Aug 2018 13:48:14 -0000
-Message-Id: <160434794513.22617.14064618344842585639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Thu, 16 Aug 2018 13:54:05 -0000
+Message-Id: <160434794520.22617.7182377432014139412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
   - ref: refs/heads/master
-    old: 26b6525a51af3eb41db5c4a38ff5fb3398ea4f3e
-    new: 2c37ca7c4b766d08ed604eac17fea42e86916c2d
+    old: 7818af53f64a26db44489d777f1638afb1d4fbf0
+    new: 9eda5e8163cea11bb912478fc1fa135708fddd47
