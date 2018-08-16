@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Thu, 16 Aug 2018 21:22:06 -0000
-Message-Id: <160434795237.22617.15259372494857135522@gitolite.kernel.org>
+Date: Thu, 16 Aug 2018 21:22:28 -0000
+Message-Id: <160434795244.22617.16199377837958635703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: abelloni
 repo: pub/scm/linux/kernel/git/at91/linux
 changes:
-  - ref: refs/tags/at91-ab-4.11-defconfig
+  - ref: refs/tags/at91-ab-4.11-drivers
     old: 0000000000000000000000000000000000000000
-    new: 97185f7c6e4d6ec72d0bd39038ebb666569e1ea0
+    new: 0523c28635961239a539a064f03f8da0274bbe22
