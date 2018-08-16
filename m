@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 16 Aug 2018 18:16:56 -0000
-Message-Id: <160434794946.22617.14616109017432177930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Thu, 16 Aug 2018 18:30:09 -0000
+Message-Id: <160434794953.22617.3476778851246538205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: linville
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/heads/for-linus
-    old: ed9800100f1a70154c11cfa0ccc0b9ff51e3436a
-    new: 13fe7056bebb4015c6231a07a1be4d3aebbfe979
+  - ref: refs/heads/master
+    old: 07ccd50827f5c944fbd5ec1c10254c6b02018812
+    new: 36a69c795ab7b6c1dbc23a7deb24c5599ce62dfa
