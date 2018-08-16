@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 16 Aug 2018 23:42:07 -0000
-Message-Id: <160434795747.22617.3928628273334357380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Thu, 16 Aug 2018 23:43:41 -0000
+Message-Id: <160434795759.22617.10916535639778584122@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/tags/vla-leftovers-v4.19-rc1
+  - ref: refs/tags/v1.4.7
     old: 0000000000000000000000000000000000000000
-    new: a0e2c5fac75b60bd07b99163c1966fd721e2cf6a
+    new: 0ad2e3a7798d70be04aaddf45df0c284d7793b9a
