@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 17 Aug 2018 17:18:25 -0000
-Message-Id: <160434796367.22617.14123200280064692376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 17 Aug 2018 17:47:59 -0000
+Message-Id: <160434796376.22617.2936925691059651120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/for-linus
-    old: f6b2045a7b5f8f37773870d9b04db1f463584880
-    new: 960fe9061552b56333d4bd7c59442e4b25065088
-  - ref: refs/tags/tags/kvm-4.19-1
-    old: f6b2045a7b5f8f37773870d9b04db1f463584880
-    new: 960fe9061552b56333d4bd7c59442e4b25065088
+  - ref: refs/heads/net-endian.chelsio
+    old: f138d13115f8a9ff6a5d93d1aa37428ddba05121
+    new: 04e3509dd351491432ad0d985ac0a175177cdf21
