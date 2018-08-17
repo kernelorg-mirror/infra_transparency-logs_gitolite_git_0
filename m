@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Fri, 17 Aug 2018 09:37:50 -0000
-Message-Id: <160434796073.22617.11865047094720434422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 17 Aug 2018 09:39:13 -0000
+Message-Id: <160434796081.22617.2228332234498992095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/for_next_testing
-    old: 8a0cdef1619ead670a2cba876a3cb97e41aa5e83
-    new: fe2c32545bfc281122cb8b66572949a366ad747e
-  - ref: refs/tags/for_v4.19-rc1
+  - ref: refs/tags/backport/v4.14.61/snapshot-to-v4.18-rc8+fixes-flattened
     old: 0000000000000000000000000000000000000000
-    new: 910a83464b11d2055013481e78fbbf29de15b1b0
+    new: aa1500c376f8fbc487d3836028efe4c1aa5911bd
+  - ref: refs/tags/backport/v4.14.61/snapshot-to-v4.18-rc8+fixes
+    old: 0000000000000000000000000000000000000000
+    new: 001281be125d82f83fa079afc8c80f285bf40726
