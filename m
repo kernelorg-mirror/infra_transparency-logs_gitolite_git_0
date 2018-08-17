@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 17 Aug 2018 00:35:11 -0000
-Message-Id: <160434795781.22617.8147439335576880797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 17 Aug 2018 01:13:04 -0000
+Message-Id: <160434795791.22617.5797801963975250020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/net-endian.chelsio
-    old: 0000000000000000000000000000000000000000
-    new: f138d13115f8a9ff6a5d93d1aa37428ddba05121
+  - ref: refs/heads/master
+    old: 9d3cce1e8b8561fed5f383d22a4d6949db4eadbe
+    new: 5c60a7389d795e001c8748b458eb76e3a5b6008c
