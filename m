@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 17 Aug 2018 01:21:09 -0000
-Message-Id: <160434795833.22617.2526295227844132783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Fri, 17 Aug 2018 01:28:00 -0000
+Message-Id: <160434795843.22617.5412587714264136991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 398611d1f75cd128a5b67a128bb39bdbd9821a04
-    new: bb730b5833b5bddf5cb226865e5f4496770d00b0
+  - ref: refs/heads/for-next/gcc-plugin/structleak
+    old: e353ca9524e0a9d60ab63edb94000412620e62e0
+    new: 0000000000000000000000000000000000000000
