@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 19 Aug 2018 11:08:35 -0000
-Message-Id: <160434797977.22617.16796389890199821604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 19 Aug 2018 11:50:18 -0000
+Message-Id: <160434797988.22617.12125496782212984441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/testing
-    old: 75de3b570b1c80f185df5289cb781e453fd64502
-    new: 7c14947e4d3d8585cc047b132cd1a4ac3167928c
+  - ref: refs/heads/master
+    old: 5c60a7389d795e001c8748b458eb76e3a5b6008c
+    new: 08b5fa819970c318e58ab638f497633c25971813
