@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Mon, 20 Aug 2018 16:29:34 -0000
-Message-Id: <160434798899.22617.15852170198884607030@gitolite.kernel.org>
+Date: Mon, 20 Aug 2018 16:34:21 -0000
+Message-Id: <160434798910.22617.15152531240995128880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,8 @@ user: jikos
 repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
   - ref: refs/heads/for-linus
-    old: a48c7709fe42712e86d2d68e1c9c4d2ce14c6a16
-    new: 308aa523f53708399d9367e9a9fc82a94864e67f
+    old: 308aa523f53708399d9367e9a9fc82a94864e67f
+    new: badf58a272132c7bb953666b65ef816c1ef9efff
+  - ref: refs/heads/master
+    old: 41e3bef52e42c03cb7234f2d8419352478c92926
+    new: 9eb86c75494ee6a5f789bc6c11b43feff2ccfeb6
