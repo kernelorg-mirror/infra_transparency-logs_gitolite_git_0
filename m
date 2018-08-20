@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Mon, 20 Aug 2018 19:35:48 -0000
-Message-Id: <160434799408.22617.11616248639602707790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Mon, 20 Aug 2018 19:39:41 -0000
+Message-Id: <160434799415.22617.13530346200623066068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/wip-irq-3-plic
-    old: 09aa57906f04e500f66a6fa58a7e3cdee268cf94
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/next
+    old: 2ad0d52699700a91660a406a4046017a2d7f246a
+    new: 152395fd03d4ce1e535a75cdbf58105e50587611
