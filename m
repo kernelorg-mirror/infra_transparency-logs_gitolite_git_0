@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 20 Aug 2018 09:28:02 -0000
-Message-Id: <160434798476.22617.11875332004649862524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Mon, 20 Aug 2018 09:40:45 -0000
+Message-Id: <160434798484.22617.12077858108673791696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: fa4b5c46cddba75c1be85706be377e3765e4ea21
-    new: 2a884d067d69aa5125792e141a4f3c18c69dbebd
-  - ref: refs/heads/linux-next
-    old: fa4b5c46cddba75c1be85706be377e3765e4ea21
-    new: 2a884d067d69aa5125792e141a4f3c18c69dbebd
+  - ref: refs/heads/for-next
+    old: 19ad2b75c6436eb7a5233a68cca13ceb17041ec8
+    new: 8cdc43afbb2cb58692c49fab0b13e2d9439c0642
