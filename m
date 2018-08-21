@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Tue, 21 Aug 2018 19:34:50 -0000
-Message-Id: <160434801702.22617.3830825131887656810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Tue, 21 Aug 2018 19:41:17 -0000
+Message-Id: <160434801709.22617.5195382458312896191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/tags/fsverity_2018-08-21
-    old: 0000000000000000000000000000000000000000
-    new: 1d3b2bd77242391d3eedc4a4848023dc88b4b471
+  - ref: refs/heads/master
+    old: c1d61e7fe3760851319138550efb732273ab2e57
+    new: c84ca616b1260949782f408271336f0eda056c61
