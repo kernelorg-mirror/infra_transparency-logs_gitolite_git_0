@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Tue, 21 Aug 2018 06:38:57 -0000
-Message-Id: <160434800172.22617.17953338416547974045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Tue, 21 Aug 2018 07:32:09 -0000
+Message-Id: <160434800181.22617.16052101339298885901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: 7318413077a5141a50a753b1fab687b7907eef16
-    new: 778a33959a8ad4cb1ea2f4c5119f9e1e8b9f9d9b
+  - ref: refs/heads/fsverity-wip
+    old: 508d2ab0f4cbe2243632ae0d5e172fd62c60c55c
+    new: 3ad59926721d0c24cec9c5c7dd71f2e70fd432d6
