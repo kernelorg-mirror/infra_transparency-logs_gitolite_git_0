@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Tue, 21 Aug 2018 09:57:37 -0000
-Message-Id: <160434800257.22617.1058320524438766479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Tue, 21 Aug 2018 10:23:51 -0000
+Message-Id: <160434800265.22617.10801998051794965796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/pci-probe-rework
-    old: 0000000000000000000000000000000000000000
-    new: 874cf97d797685037475e2462732c1efb601c8df
+  - ref: refs/heads/features
+    old: 904ebc7dad01167ac7005be641f066315266128b
+    new: 9c8b69040b9bbeca4672008d64443fc0bd2bc3d0
+  - ref: refs/heads/for-linus
+    old: 904ebc7dad01167ac7005be641f066315266128b
+    new: 9c8b69040b9bbeca4672008d64443fc0bd2bc3d0
