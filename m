@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 21 Aug 2018 18:48:45 -0000
-Message-Id: <160434801599.22617.9250485414092046905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
+Date: Tue, 21 Aug 2018 18:49:19 -0000
+Message-Id: <160434801607.22617.11105690508969592151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
 changes:
-  - ref: refs/heads/all-dtbs
-    old: b641b114f8a7bdb40e830bdc6c3c6c5957f35108
-    new: 8d0b881e43a02ae3833c2174729d8c5999bc35e7
+  - ref: refs/heads/chromeos-3.8__release/core38-78
+    old: 0000000000000000000000000000000000000000
+    new: 729a3b34b34e0af216a263d7e8334d73c946a68b
+  - ref: refs/heads/chromeos-3.14__release/core38-78
+    old: 0000000000000000000000000000000000000000
+    new: f36dc19e0b1229e2b61c0bebba2c255218a9443f
+  - ref: refs/heads/chromeos-3.18__release/core38-78
+    old: 0000000000000000000000000000000000000000
+    new: 395b9076a6f7e1b079089eaf153543c1786ab81d
+  - ref: refs/heads/chromeos-4.4__release/core38-78
+    old: 0000000000000000000000000000000000000000
+    new: 852f428b756e1a33789460cbc95d4546a996d8bc
+  - ref: refs/heads/chromeos-4.14__release/core38-78
+    old: 0000000000000000000000000000000000000000
+    new: ba09bc9e4d7eea6f7557da8dcb427e3db86e2ac4
