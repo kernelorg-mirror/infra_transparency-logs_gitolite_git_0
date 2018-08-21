@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
-Date: Tue, 21 Aug 2018 22:56:45 -0000
-Message-Id: <160434801881.22617.13179881709799389448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Tue, 21 Aug 2018 22:57:02 -0000
+Message-Id: <160434801889.22617.763897761336033354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/keyutils
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/pkey
-    old: 134d367f8c3fb0eb9addc0d83dff9dacfba70723
-    new: cf1b27fb30dcbe8495976b2a58cfbf2c324c9684
+  - ref: refs/heads/jd/wireguard
+    old: 3a24dd6dda5470c5790c5d322e303a967d564de6
+    new: 0d2cbcf25805915e207affdde5f93e046ce571cc
+  - ref: refs/tags/wireguard
+    old: 3a24dd6dda5470c5790c5d322e303a967d564de6
+    new: 0d2cbcf25805915e207affdde5f93e046ce571cc
