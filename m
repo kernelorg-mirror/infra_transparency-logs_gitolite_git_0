@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 22 Aug 2018 15:23:25 -0000
-Message-Id: <160434803246.22617.5716734084508446849@gitolite.kernel.org>
+Date: Wed, 22 Aug 2018 15:23:41 -0000
+Message-Id: <160434803259.22617.7439634890417744515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: dinguyen
 repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/socfpga-4.14-ltsi_v2
+  - ref: refs/tags/socfpga_for_v4.14_v2
     old: 0000000000000000000000000000000000000000
-    new: 1b0569af759d63a706650a869e53c7b6bfd0d93b
+    new: 9c8953a6dce2ffdf6929cde2b681f24db5779d63
