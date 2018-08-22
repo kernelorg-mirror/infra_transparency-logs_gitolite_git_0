@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 22 Aug 2018 15:23:41 -0000
-Message-Id: <160434803259.22617.7439634890417744515@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Wed, 22 Aug 2018 15:26:30 -0000
+Message-Id: <160434803273.22617.4834689611563649419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/tags/socfpga_for_v4.14_v2
-    old: 0000000000000000000000000000000000000000
-    new: 9c8953a6dce2ffdf6929cde2b681f24db5779d63
+  - ref: refs/heads/net-next-mlx5
+    old: bcff26756d57431f140ec6068b550438636595a5
+    new: c2572dcaa1468050ec0770655d014f54d29470a6
