@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Wed, 22 Aug 2018 15:02:39 -0000
-Message-Id: <160434803192.22617.1480702724028347803@gitolite.kernel.org>
+Date: Wed, 22 Aug 2018 15:06:18 -0000
+Message-Id: <160434803205.22617.1410726998697620411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: mel
 repo: pub/scm/linux/kernel/git/mel/linux
 changes:
   - ref: refs/heads/mm-pagealloc-irqpvec-v1r13
-    old: 0000000000000000000000000000000000000000
-    new: 7494723e8b1401f329e9675efc52fae0d7aabe63
+    old: 7494723e8b1401f329e9675efc52fae0d7aabe63
+    new: 0000000000000000000000000000000000000000
