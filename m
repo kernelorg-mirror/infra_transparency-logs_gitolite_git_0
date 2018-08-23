@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 23 Aug 2018 10:50:44 -0000
-Message-Id: <160434804514.22617.5764004043611826321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Thu, 23 Aug 2018 10:51:23 -0000
+Message-Id: <160434804522.22617.13811084801480742947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/debugfs_cleanup
-    old: b277abd14c47b829b4070f013f0ec0ee9b29f2b5
-    new: 55642a51c4e2faf530e9818667d9014ec42d9a48
+  - ref: refs/heads/master
+    old: ad1d69735878a6bf797705b5d2a20316d35e1113
+    new: 815f0ddb346c196018d4d8f8f55c12b83da1de3f
