@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 23 Aug 2018 14:24:23 -0000
-Message-Id: <160434804702.22617.3792510969069648422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Thu, 23 Aug 2018 14:26:04 -0000
+Message-Id: <160434804712.22617.16162833063342688390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/vsp1/2018q3
-    old: 06ce908707372c55b38da26fc4b22e82d99ebdb4
-    new: 926b8a08aa4571f4188aa0b17f3f281962863a75
+  - ref: refs/heads/master
+    old: 78c452fe70681c6e6383916a264e0bf010e98058
+    new: 0d092f06faa46b95a8e07b9bb5737b7c0f1176ee
