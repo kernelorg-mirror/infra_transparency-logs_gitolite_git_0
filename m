@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 23 Aug 2018 03:30:45 -0000
-Message-Id: <160434804000.22617.15683796258006253963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 23 Aug 2018 04:30:15 -0000
+Message-Id: <160434804010.22617.15620921966145023829@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: cc3d190b12b37a6cff0d31ce8fa3607d35784170
-    new: 455fb5ec1df106fb572dc7ad1d5c25ad4a43c842
-  - ref: refs/tags/next-20180823
-    old: 0000000000000000000000000000000000000000
-    new: 3526036ef7d5f9f3d0b8591d17ce3c5cfedca23c
+  - ref: refs/tags/armsoc-defconfig
+    old: 61f4062b9898f6f3727a41dcedeaafe1472cc0ea
+    new: e4e80219b3cb804709a0a7e393f958b7cc399078
+  - ref: refs/tags/armsoc-drivers
+    old: 3b76752d36cde8a19f4a9ff65190b5b3af4d8a7b
+    new: f644a5f477b9f489f39bc94f7a00640c232599f2
+  - ref: refs/tags/armsoc-dt
+    old: 742e959399425784deffd356d7940eb5e89817de
+    new: 955d410c05a8587695d15e1b42f9936e35a371f5
+  - ref: refs/tags/armsoc-soc
+    old: 132b90c2748330637a1915768d4bde9365edf13d
+    new: 5dcf7995a3cebd2b395d2d1c578f749d30e5a0ed
