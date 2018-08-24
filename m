@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/libs/ell/ell
-Date: Fri, 24 Aug 2018 18:06:39 -0000
-Message-Id: <160434806512.22617.2726630030703264697@gitolite.kernel.org>
+Date: Fri, 24 Aug 2018 18:06:43 -0000
+Message-Id: <160434806523.22617.668163027143941616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: holtmann
 repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/master
-    old: 5b4ab42803754c6b2e7c87a5d260bcc22b15f08b
-    new: 075666895e11d19fc4c2d71b5d63b8aa1c15caac
+  - ref: refs/tags/0.9
+    old: 0000000000000000000000000000000000000000
+    new: 86ec4684194dd61e8f9473b23f92f42ac2e577ab
