@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 24 Aug 2018 12:40:16 -0000
-Message-Id: <160434806177.22617.17092276875711027353@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Fri, 24 Aug 2018 12:49:50 -0000
+Message-Id: <160434806184.22617.6244837370211205160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/i2c/for-4.19
-    old: 19358d4488db7e6a04e940730cc75909d7d1e0d8
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master-pending
+    old: 243bedebc730743fdb1e1d91f81214cbb877b504
+    new: 290e8d89ca32a51c27c59cd9186ea505745098d9
+  - ref: refs/heads/pending
+    old: b08d0fee321ae39f3490fc66c73ad23d60b5d9a1
+    new: 9bf2356413bc7e5f5bece0ee6bf8d7320a864ecb
