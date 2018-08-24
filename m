@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 24 Aug 2018 21:16:43 -0000
-Message-Id: <160434806706.22617.10083294680545621411@gitolite.kernel.org>
+Date: Fri, 24 Aug 2018 21:17:27 -0000
+Message-Id: <160434806717.22617.9416375567185784165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,12 @@ service: git-receive-pack
 user: jwboyer
 repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/rawhide
-    old: fc62f6f43222d91b98f32c0bcc8540923ce09edc
-    new: 23f49c7a1d8f197390a76be9ba96403f6db20386
-  - ref: refs/tags/kernel-4.19.0-0.rc0.git9.1.fc30
+  - ref: refs/heads/f27
+    old: b50cb139de77c18976002b7aa50b73849d5849ba
+    new: 8878c9f5204abc8e1593f88294e7caf5dc52bfe1
+  - ref: refs/tags/kernel-4.17.18-100.fc27
     old: 0000000000000000000000000000000000000000
-    new: 7369cd8752dd88b7784f0cd6271319c45e87b063
-  - ref: refs/tags/kernel-4.19.0-0.rc0.git10.1.fc30
+    new: 74c8f36a33cffff2925093fe5b191eaadd215144
+  - ref: refs/tags/kernel-4.17.19-100.fc27
     old: 0000000000000000000000000000000000000000
-    new: 87dc92726fe24f5630f947df8a4d39f216043477
-  - ref: refs/tags/kernel-4.19.0-0.rc0.git11.1.fc30
-    old: 0000000000000000000000000000000000000000
-    new: 23f49c7a1d8f197390a76be9ba96403f6db20386
+    new: 8878c9f5204abc8e1593f88294e7caf5dc52bfe1
