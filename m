@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 25 Aug 2018 11:23:15 -0000
-Message-Id: <160434806904.22617.12994234475100992354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Sat, 25 Aug 2018 13:24:46 -0000
+Message-Id: <160434806913.22617.5953216368721986465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: d34c7d64e3728e777f90bb350cf324c09805084d
-    new: 501b192d02998e968046ea0f0768a798b21f3dd0
-  - ref: refs/heads/linux-next
-    old: d34c7d64e3728e777f90bb350cf324c09805084d
-    new: 501b192d02998e968046ea0f0768a798b21f3dd0
+  - ref: refs/heads/master
+    old: 22240df7ac6d76a271197571a7be45addef2ba15
+    new: 3d7c82060d1fe65bde4023aac41a0b1bd7718e07
