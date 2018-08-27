@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 27 Aug 2018 06:42:27 -0000
-Message-Id: <160434808036.22617.3580333142833739986@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 27 Aug 2018 07:17:20 -0000
+Message-Id: <160434808043.22617.6647251182205426673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/tty-testing
-    old: 815f0ddb346c196018d4d8f8f55c12b83da1de3f
-    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+  - ref: refs/heads/sunxi/dt64-for-4.20
+    old: bc9fcf27bd28ad7a6c42f8612eff9f3a3966e8b6
+    new: 57ee325c0d587e2e8ad25d434957f3b49db8f3aa
