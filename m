@@ -1,28 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 27 Aug 2018 10:03:16 -0000
-Message-Id: <160434808455.22617.2838197977583276527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Mon, 27 Aug 2018 10:06:48 -0000
+Message-Id: <160434808466.22617.11758258454770292737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/fixes
-    old: acb1872577b346bd15ab3a3f8dff780d6cca4b70
-    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
   - ref: refs/heads/next
-    old: 4ea438da76f4277627347147f6f7004affae07b9
-    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
-  - ref: refs/heads/testing/fixes
-    old: acb1872577b346bd15ab3a3f8dff780d6cca4b70
-    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
-  - ref: refs/heads/testing/next
-    old: 4ea438da76f4277627347147f6f7004affae07b9
-    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+    old: d2332f887ddfba50fee93b8e1736376517c2df0c
+    new: e62ddb6a7ee776a6eac89ee89eedc9c32a646f16
   - ref: refs/tags/v4.19-rc1
     old: 0000000000000000000000000000000000000000
     new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
