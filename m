@@ -1,28 +1,46 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 27 Aug 2018 02:59:10 -0000
-Message-Id: <160434807632.22617.1401743635913111427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
+Date: Mon, 27 Aug 2018 03:03:19 -0000
+Message-Id: <160434807640.22617.13164737810163442598@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: gerg
+repo: pub/scm/linux/kernel/git/gerg/m68knommu
 changes:
-  - ref: refs/heads/sunxi/clk-for-4.19
-    old: 0195156340d365540c7dfa239232065826904f59
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/sunxi/drivers-for-4.19
-    old: 7377330a1ed2e9bb5a97758bdadcdb37e2201b2a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/sunxi/dt-for-4.19
-    old: c0476a31fb381e02637549bfe45632a4140dd201
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/sunxi/dt64-for-4.19
-    old: ecbd611882a18cc5e720e752cae92d1198b198ec
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/sunxi/h3-h5-for-4.19
-    old: 8fb147322a8fdec96852d537affe9623d307edfb
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/armnommu
+    old: b655ef5fe45eea365990af0aeb0b24ebda1895b8
+    new: 83e25de9918120bbf5eb987b6953fba4f28d2899
+  - ref: refs/heads/cf
+    old: acb1872577b346bd15ab3a3f8dff780d6cca4b70
+    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+  - ref: refs/heads/cfmmu
+    old: acb1872577b346bd15ab3a3f8dff780d6cca4b70
+    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+  - ref: refs/heads/for-linus
+    old: acb1872577b346bd15ab3a3f8dff780d6cca4b70
+    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+  - ref: refs/heads/for-next
+    old: 58064e1f46b174e108c11323c2b1011064fd3efe
+    new: 08df5c54356b34a7c622cc7438994dcf6e2fdcba
+  - ref: refs/heads/master
+    old: acb1872577b346bd15ab3a3f8dff780d6cca4b70
+    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+  - ref: refs/remotes/origin/HEAD
+    old: acb1872577b346bd15ab3a3f8dff780d6cca4b70
+    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+  - ref: refs/remotes/origin/master
+    old: acb1872577b346bd15ab3a3f8dff780d6cca4b70
+    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+  - ref: refs/tags/v4.18
+    old: 0000000000000000000000000000000000000000
+    new: 85262cb1fbc5cc267b3c86bc162a02dedd219548
+  - ref: refs/tags/v4.18-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 9331534f9b0bc629c3e77677439636736447cf84
+  - ref: refs/tags/v4.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
