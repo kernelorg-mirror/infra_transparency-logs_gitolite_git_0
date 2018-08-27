@@ -1,40 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 27 Aug 2018 04:18:29 -0000
-Message-Id: <160434807703.22617.2271376242401707288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Mon, 27 Aug 2018 04:19:22 -0000
+Message-Id: <160434807710.22617.7496327046515944931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/tags/v4.18
-    old: 0000000000000000000000000000000000000000
-    new: 85262cb1fbc5cc267b3c86bc162a02dedd219548
-  - ref: refs/tags/v4.18-rc2
-    old: 0000000000000000000000000000000000000000
-    new: fb87fcb6b1ae28324b266e48281eed938d6f9f42
-  - ref: refs/tags/v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b976618f9aab4783db47d1ab6d40201807e388e8
-  - ref: refs/tags/v4.18-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a4246a64e18f55e7dced22acf8a71f3b8401bd18
-  - ref: refs/tags/v4.18-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 1383782787b75342dcbc1b0c67b510a0ac1c1c11
-  - ref: refs/tags/v4.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 8734478edfd20d9ee223ea24afb38187d2a8c939
-  - ref: refs/tags/v4.18-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 71257c9661c8053cc071fcd7eb2d14549161509c
-  - ref: refs/tags/v4.18-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9331534f9b0bc629c3e77677439636736447cf84
-  - ref: refs/tags/v4.19-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
+  - ref: refs/heads/for-next
+    old: 190bd6e98afc512fb16d4a471acd488e36141637
+    new: 8960de4a5ca7980ed1e19e7ca5a774d3b7a55c38
