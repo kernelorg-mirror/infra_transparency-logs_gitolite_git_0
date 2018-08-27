@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 27 Aug 2018 07:29:45 -0000
-Message-Id: <160434808120.22617.9844354556524015977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Mon, 27 Aug 2018 07:34:47 -0000
+Message-Id: <160434808129.22617.15908020813016980220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/sunxi/for-next
-    old: 51c756fe7803401e874c8b433b68e9fd34dbf56e
-    new: 805af4e1b7e3764666e93591b9eda5677bb02dce
+  - ref: refs/heads/usb-linus
+    old: 9d3cce1e8b8561fed5f383d22a4d6949db4eadbe
+    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
