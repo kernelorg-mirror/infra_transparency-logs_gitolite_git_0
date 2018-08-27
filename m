@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Mon, 27 Aug 2018 10:51:55 -0000
-Message-Id: <160434808519.22617.76257954607243310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 27 Aug 2018 11:31:37 -0000
+Message-Id: <160434808529.22617.16798207335970004281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 94710cac0ef4ee177a63b5227664b38c95bbf703
-    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+  - ref: refs/heads/perf/urgent
+    old: ce03b6d2b610b70bb527d14d82c2394adb235e5d
+    new: 66e5db4a1ccc64f278653bc69dc406d184dc750a
