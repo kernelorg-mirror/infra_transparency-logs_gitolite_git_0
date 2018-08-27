@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 27 Aug 2018 07:46:19 -0000
-Message-Id: <160434808169.22617.5699991263553287821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 27 Aug 2018 07:51:13 -0000
+Message-Id: <160434808177.22617.9524146885316247945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/sunxi/for-next
-    old: 805af4e1b7e3764666e93591b9eda5677bb02dce
-    new: bb107114d2900ce6b4e1327fa61ec41ad8cb037e
+  - ref: refs/heads/topic/memalloc-uc
+    old: 60536b3cf982b76787f90507b96ff90742d6097c
+    new: ba3bc48a4d80261b19b4489f28ef52d2da236acb
