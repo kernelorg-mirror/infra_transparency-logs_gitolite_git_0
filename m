@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 28 Aug 2018 18:15:22 -0000
-Message-Id: <160434811225.22617.7727932866084237480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 28 Aug 2018 18:19:30 -0000
+Message-Id: <160434811237.22617.16519308406023987636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/renesas/wdt-suppress-attr
-    old: 51fd9ca107e3facfbb1cc528b3dc62ae6aeb6961
-    new: 65c10f7fcc1c2b34a60147c9b6b552b54f9adcd9
+  - ref: refs/heads/100GbE
+    old: 0a3e92de1be42b5dbed4b81f835740d3f58c5430
+    new: 9ea47d81a7f17c6b77211ab75fbca2127719ad39
