@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 28 Aug 2018 18:46:00 -0000
-Message-Id: <160434811277.22617.9680696807190473889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 28 Aug 2018 18:58:59 -0000
+Message-Id: <160434811284.22617.11259292987154174975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 339c12228b6d63e131aea815e13117c5aa5cd1c8
-    new: 70ddde8239c461ab7e03975cc20352d5d9fc765c
+  - ref: refs/heads/renesas/wdt-suppress-attr
+    old: 65c10f7fcc1c2b34a60147c9b6b552b54f9adcd9
+    new: d2f9b50ef7deb6d3d109a3767369d1777332ce90
