@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Tue, 28 Aug 2018 15:48:56 -0000
-Message-Id: <160434810953.22617.16577496244718039105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Tue, 28 Aug 2018 15:53:25 -0000
+Message-Id: <160434810963.22617.3254882434679674794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/ssbs
-    old: 0000000000000000000000000000000000000000
-    new: 158523210e8e4a1b15779ade40dcedcd03b665d9
+  - ref: refs/heads/erofs-dev
+    old: c0f5a68610432cc666c533160730e0040dbeaa78
+    new: 22feddbcc34789a0bc75da92700ac0a516a76c3f
