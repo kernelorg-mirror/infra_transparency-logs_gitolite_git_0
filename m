@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Tue, 28 Aug 2018 05:16:08 -0000
-Message-Id: <160434809926.22617.5166205461428010486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 28 Aug 2018 05:21:07 -0000
+Message-Id: <160434809936.22617.18322326672133538123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/jd/wireguard
-    old: 89b60ad738949d03a1c32e4beefbd83dc1badc93
-    new: e01494acc6da85843fa722327c13755983f771ab
-  - ref: refs/tags/wireguard
-    old: 89b60ad738949d03a1c32e4beefbd83dc1badc93
-    new: e01494acc6da85843fa722327c13755983f771ab
+  - ref: refs/heads/master
+    old: 5b8adcf246e389b7c7209f7c9a6f996ff8907d62
+    new: efb9713152d9a28e025641c79838f8523f1c3aa9
