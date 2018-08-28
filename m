@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 28 Aug 2018 07:10:12 -0000
-Message-Id: <160434810185.22617.14835396592381174206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Tue, 28 Aug 2018 07:50:53 -0000
+Message-Id: <160434810198.22617.4301907599279652132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: 9a76aba02a37718242d7cdc294f0a3901928aa57
-    new: 050cdc6c9501abcd64720b8cc3e7941efee9547d
-  - ref: refs/tags/v4.19-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
+  - ref: refs/heads/fixes-base
+    old: b4146c4929ef61d5afca011474d59d0918a0cd82
+    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
