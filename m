@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Tue, 28 Aug 2018 08:54:59 -0000
-Message-Id: <160434810277.22617.840017369616051855@gitolite.kernel.org>
+Date: Tue, 28 Aug 2018 08:55:07 -0000
+Message-Id: <160434810293.22617.1611129424576648862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: lpieralisi
 repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/pci/controller/misc
-    old: 34dbc9c6584d28d307690e13af882d159562581f
+  - ref: refs/heads/pci/dwc
+    old: 15c972dfb3954569e7d17ebadf1b10d0a0c3baa3
     new: 0000000000000000000000000000000000000000
