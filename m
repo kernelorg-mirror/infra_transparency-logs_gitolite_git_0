@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Tue, 28 Aug 2018 20:01:25 -0000
-Message-Id: <160434811396.22617.15270716947374094974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Tue, 28 Aug 2018 20:02:13 -0000
+Message-Id: <160434811405.22617.4193210974764578604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/heads/master
-    old: 2eb2c79116190cc1907eb779e0ac12f0385972dd
-    new: 9b290b45a7d69029757f6554103a3275849554a8
+  - ref: refs/tags/riscv-for-linus-4.19-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 3465787024b8719ec7f232944b9f4d81cd0f1a59
+  - ref: refs/tags/v4.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
