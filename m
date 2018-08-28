@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
-Date: Tue, 28 Aug 2018 21:47:15 -0000
-Message-Id: <160434811695.22617.10048622196079999213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Tue, 28 Aug 2018 22:10:50 -0000
+Message-Id: <160434811706.22617.16976200613783335897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/cpupower
-    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
-    new: 8a7e2d2ea080d10a189a1d611344b0330468ebc3
+  - ref: refs/heads/for-linus-4.19b
+    old: e245190bbf94d77b84546cc847362c8c9fd3da91
+    new: 6d3c8ce012cefbdd73a3bba3c7f9a44af1c6a0bb
