@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 29 Aug 2018 11:04:42 -0000
-Message-Id: <160434812521.22617.7679149717933735364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 29 Aug 2018 11:09:50 -0000
+Message-Id: <160434812529.22617.15863200699053462062@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/for_linus
-    old: 6c1e4d06a3808dc67dbce2d631f4c12574567dd5
-    new: ee4af50ca94f58afc3532662779b9cf80bbe27c8
-  - ref: refs/tags/for_v4.19-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 342de0f6a8b7823515a7f6dc21d187a52b345ff9
+  - ref: refs/heads/for-linus
+    old: 5223c9c1cbfc0cd4d0a1b50758e0949af3290fa1
+    new: 90835427398f25cb4bb29bc5a53221ef65b690e3
+  - ref: refs/heads/for-next
+    old: 864822235f1897219409ec1f0af076fcc9057c57
+    new: ac36dba065b5a0edc6fce4d9654cf651088a551b
