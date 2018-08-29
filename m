@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Wed, 29 Aug 2018 02:03:18 -0000
-Message-Id: <160434811898.22617.14563834664031971376@gitolite.kernel.org>
+Date: Wed, 29 Aug 2018 02:10:22 -0000
+Message-Id: <160434811910.22617.6055823711527136866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,6 @@ service: git-receive-pack
 user: mzx
 repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/tags/v4.18
-    old: 0000000000000000000000000000000000000000
-    new: 85262cb1fbc5cc267b3c86bc162a02dedd219548
-  - ref: refs/tags/v4.18-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9331534f9b0bc629c3e77677439636736447cf84
-  - ref: refs/tags/v4.19-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
+  - ref: refs/heads/for-next
+    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+    new: 032b30207c52f6b6df7214ff2dcef76b97a9affd
