@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 30 Aug 2018 12:28:31 -0000
-Message-Id: <160434814267.22617.4782595312849236676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Thu, 30 Aug 2018 12:29:05 -0000
+Message-Id: <160434814280.22617.8144248999888949411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/x86/urgent
-    old: a644cf538b1125410421584c68b2013fdbecbd79
-    new: 3c76014d27e97bd641202007744fb37c18743adf
+  - ref: refs/heads/next
+    old: 3c864d35603479c1caf2bd01cf2b1d8f449f6bef
+    new: 7336bd9060b51cedee9b71698c81dc620d56d1f3
