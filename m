@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Thu, 30 Aug 2018 13:46:52 -0000
-Message-Id: <160434814346.22617.737509321305529307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Thu, 30 Aug 2018 13:53:49 -0000
+Message-Id: <160434814358.22617.4081845040213982176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/socfpga_for_next_v4.20_dts_v1
-    old: 45553a59b4ad086898a743da8e7db29317be084b
-    new: 202eb5481421040e115526b75317b5ca72584806
+  - ref: refs/heads/delayed-refs-rsv-v2
+    old: b7bbefe21c02012169afb42c515de365e4ba4132
+    new: 2456e702d0e3401ac655c4e56429ca688c7c94f5
