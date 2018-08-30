@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 30 Aug 2018 12:24:44 -0000
-Message-Id: <160434814257.22617.8512383175346175366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 30 Aug 2018 12:28:31 -0000
+Message-Id: <160434814267.22617.4782595312849236676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 234dbe3dc1db002076bb593c1f6dc5f3ebc46b21
-    new: 56b48c6a6008d9d5d023b7dd002913c8715dc3a0
+  - ref: refs/heads/x86/urgent
+    old: a644cf538b1125410421584c68b2013fdbecbd79
+    new: 3c76014d27e97bd641202007744fb37c18743adf
