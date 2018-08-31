@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 31 Aug 2018 15:55:45 -0000
-Message-Id: <160434815768.22617.411109282369390364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Fri, 31 Aug 2018 15:55:56 -0000
+Message-Id: <160434815775.22617.8047682487338881007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/for-linus
-    old: 823f18f8b860526fc099c222619a126d57d2ad8c
-    new: ef394f3fbecbe61d69450ad8cf0fa8f713c8ce8f
-  - ref: refs/heads/for-next
-    old: af9f7220fddc7dce5acd665cc2f2a9e93de36bfe
-    new: 0f6c50c90aafbcd75545209e2a470fefee30c6ac
+  - ref: refs/heads/master
+    old: 9cac6a9b629739537d7792898cc0d401ae020205
+    new: ac5d5b3f199ed93e089754bf5d2a0a1ae6671d6d
