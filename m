@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Fri, 31 Aug 2018 13:28:30 -0000
-Message-Id: <160434815584.22617.2410686660100366069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Fri, 31 Aug 2018 13:45:13 -0000
+Message-Id: <160434815592.22617.1038899893516491979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/tags/m68k-for-v4.19-tag2
-    old: 0000000000000000000000000000000000000000
-    new: 6f3ea12cb159769ca78748ae45ef9d6ca3131118
+  - ref: refs/heads/devel
+    old: 5624bf9635436bdf35eb69ef4d8196ea0e19336b
+    new: 2e38b882b9b051d4262c0f5edd4f9063db377edf
