@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Fri, 31 Aug 2018 07:39:14 -0000
-Message-Id: <160434815331.22617.2722594641753941038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 31 Aug 2018 08:05:00 -0000
+Message-Id: <160434815340.22617.16287027581837445678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/fixes-v4.19
+  - ref: refs/heads/for-next
+    old: 01489c481858a7c3cada5b4cf7b32c47c3735221
+    new: fcabb76ac322efecb6f00394334cc6b7aa9ceecb
+  - ref: refs/heads/v4.20-clk/next
     old: 0000000000000000000000000000000000000000
-    new: 0986b16ab49b18063d29a9e02e9c7fab1928bc8e
+    new: c14d28e86d3c70720622e1d517968c1721f23214
