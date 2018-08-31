@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Fri, 31 Aug 2018 08:42:28 -0000
-Message-Id: <160434815357.22617.11167954813683230395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Fri, 31 Aug 2018 08:52:24 -0000
+Message-Id: <160434815366.22617.9267646088791287014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/master
-    old: 209b43759d65b2cc99ce7757249aacc82b03c4e2
-    new: ab27926d9e4ae23df4f4d98e31f067c8b486bb4f
-  - ref: refs/tags/iwlwifi-next-for-kalle-2018-08-31
-    old: 0000000000000000000000000000000000000000
-    new: 649097633e6bc88d3c4d20ca5ebc7e0cb81370c2
+  - ref: refs/heads/ux500-mcde
+    old: 1c2cef2895c1f98796d3f43b4fe8b40efe9ae694
+    new: af339a053aea8da8335ca6c5382dd3f53588f6f0
