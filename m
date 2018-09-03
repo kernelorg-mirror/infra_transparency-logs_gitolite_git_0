@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Mon, 03 Sep 2018 12:02:03 -0000
-Message-Id: <160434819178.22617.4951457546503512197@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Mon, 03 Sep 2018 12:13:56 -0000
+Message-Id: <160434819190.22617.13662991461968329995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/for_testing
-    old: 20a653d458c346553fe0a3bba802702d3ba41bff
-    new: 75281a2f7abfba07add25001276b15bdf3baa703
+  - ref: refs/tags/mac80211-for-davem-2018-09-03
+    old: 0000000000000000000000000000000000000000
+    new: 3c040ab975fe8902d382a3011320a2ddc756f01b
