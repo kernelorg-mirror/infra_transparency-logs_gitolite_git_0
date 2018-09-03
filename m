@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 03 Sep 2018 09:20:21 -0000
-Message-Id: <160434819045.22617.14415064293057691346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 03 Sep 2018 09:21:16 -0000
+Message-Id: <160434819055.22617.13252870966533150467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/renesas/sdhi-internal-dma-fixes
-    old: 6591379ee5c33efd1899512b766a5eed675f2cf2
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 132c5b452ed825b22509f5f4f9bcd0659b061399
+    new: cce8854f2145757db76551b085b02e8dae9be53e
