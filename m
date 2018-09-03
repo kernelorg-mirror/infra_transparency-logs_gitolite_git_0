@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 03 Sep 2018 02:55:21 -0000
-Message-Id: <160434818666.22617.10496623394787548155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 03 Sep 2018 03:08:39 -0000
+Message-Id: <160434818677.22617.13887478634478343709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: a880148cb2affc40b146ded651d1d38ae0d58da6
-    new: dceb9092b16b5e12b40d595b196a4e1232dfc4cd
-  - ref: refs/tags/next-20180903
-    old: 0000000000000000000000000000000000000000
-    new: 91fedba9cb8db23328313ae9da1c6166979354b8
-  - ref: refs/tags/v4.19-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f703a4f77147a05a73d889992bd6b02a152d84d6
+  - ref: refs/heads/sunxi/dt64-for-4.20
+    old: 3e9429efb7f22e780b96a8afe82bac4e87f69e50
+    new: 1b6ff1cb7e67ca262b7e6448aea9b7b14e3def94
+  - ref: refs/heads/sunxi/for-next
+    old: bb107114d2900ce6b4e1327fa61ec41ad8cb037e
+    new: 0565855d71dba6fbd56020a383b4149703d05309
+  - ref: refs/heads/sunxi/h3-h5-for-4.20
+    old: 4cd1543e1772f012a795d8de945eede48674ce98
+    new: 51e23b1e1b58ff6985383aef3bb9392cdf7b61dc
