@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Tue, 04 Sep 2018 13:44:32 -0000
-Message-Id: <160434820706.22617.5960135757285641553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Tue, 04 Sep 2018 13:47:22 -0000
+Message-Id: <160434820717.22617.13839252681253242129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: jwboyer
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/ibpb-stibp
-    old: c7c73efcb3698eb63dd0958d24bfaea947031158
-    new: 82aa5c18dd0c6daae539d8c3ed20e019e98e3e3b
+  - ref: refs/heads/master
+    old: fea76a04f25fd0a217c0d566ff5ff8f23ad3e648
+    new: 85c5d90fc155d78531efa5d2b02e92aaef7e4b88
