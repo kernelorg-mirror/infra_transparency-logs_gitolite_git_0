@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 04 Sep 2018 03:36:03 -0000
-Message-Id: <160434820224.22617.11357343589542886244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Tue, 04 Sep 2018 04:13:38 -0000
+Message-Id: <160434820235.22617.13146780030010493399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/fixes
-    old: ad5003300b077bf1af15e667097b3b1f73288177
-    new: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+  - ref: refs/heads/master
+    old: 22240df7ac6d76a271197571a7be45addef2ba15
+    new: 3d7c82060d1fe65bde4023aac41a0b1bd7718e07
