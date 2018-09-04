@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Tue, 04 Sep 2018 08:27:59 -0000
-Message-Id: <160434820454.22617.13370280278452036994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
+Date: Tue, 04 Sep 2018 08:28:16 -0000
+Message-Id: <160434820461.22617.13918139765296972536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: greentime
+repo: pub/scm/linux/kernel/git/greentime/linux
 changes:
-  - ref: refs/heads/testing
-    old: 215ab0f021c9fea3c18b75e7d522400ee6a49990
-    new: 782710e333a526780d65918d669cb96646983ba2
+  - ref: refs/heads/nds32
+    old: 5655f8492a2550142530ab4ac6b56ff37d6f1312
+    new: 2c9d30cc16f0c0b346ad6e3ad8b5da6c0f018c2a
