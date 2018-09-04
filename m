@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 04 Sep 2018 15:25:44 -0000
-Message-Id: <160434820869.22617.9387562318116375055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 04 Sep 2018 15:26:01 -0000
+Message-Id: <160434820877.22617.9078805354353035271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/next
-    old: 57361846b52bc686112da6ca5368d11210796804
-    new: d18f2b18628d3b5abd8a6a781f3e7d9ccc071832
+  - ref: refs/heads/for-next
+    old: 43323993e68adf32894189c57245a13c2bc2ff91
+    new: e4b069e0945fa14c71cf8b5b89f8b1b2aa68dbc2
