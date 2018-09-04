@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 04 Sep 2018 18:24:36 -0000
-Message-Id: <160434821387.22617.4721250731667871825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Tue, 04 Sep 2018 18:41:21 -0000
+Message-Id: <160434821393.22617.14056729772427224307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/topic/rawmidi-fixes
-    old: 5a7b44a8df822e0667fc76ed7130252523993bda
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/v4.19-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f703a4f77147a05a73d889992bd6b02a152d84d6
