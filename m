@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 04 Sep 2018 21:28:08 -0000
-Message-Id: <160434821724.22617.8890061645420958185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Tue, 04 Sep 2018 21:30:52 -0000
+Message-Id: <160434821734.22617.6370506584787681908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/f28
-    old: ad9f429fa019a41a21466f6bec7b101c729d238f
-    new: ad1ba8ab3a2de31b6a0ebc2673df3f92be8514e4
-  - ref: refs/tags/kernel-4.18.5-200.fc28
-    old: 0000000000000000000000000000000000000000
-    new: ad1ba8ab3a2de31b6a0ebc2673df3f92be8514e4
+  - ref: refs/heads/v4.19/fixes
+    old: 1caa378e092f22d02e8a46216cbf1c8e8101163a
+    new: 0000000000000000000000000000000000000000
