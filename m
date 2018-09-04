@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 04 Sep 2018 17:37:09 -0000
-Message-Id: <160434821223.22617.3891684743960974657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Tue, 04 Sep 2018 17:37:23 -0000
+Message-Id: <160434821234.22617.7707120832463750759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 16f739917dc7952ad1071602e6ac60b13fd2cc84
-    new: 9261be54c7395732c0eb3f52b9503f7db7aaa60b
-  - ref: refs/heads/next/dt
-    old: 0000000000000000000000000000000000000000
-    new: 7adb6bab284627050b778d2f2014ea5857fe8a4b
-  - ref: refs/heads/socfgpa/updates
-    old: 0000000000000000000000000000000000000000
-    new: 202eb5481421040e115526b75317b5ca72584806
+  - ref: refs/heads/jd/wireguard
+    old: 7694353455ec8f634b2a872729f4dc1a22ec250f
+    new: 78226745269c24503285b0a8629ed1a8c429eb8d
+  - ref: refs/tags/wireguard
+    old: 7694353455ec8f634b2a872729f4dc1a22ec250f
+    new: 78226745269c24503285b0a8629ed1a8c429eb8d
+  - ref: refs/tags/zinc
+    old: ed0709ae0d8770948bd00b3bf9b2618202c89527
+    new: 560172bd8966c4664418a72378234f6b4fe57651
