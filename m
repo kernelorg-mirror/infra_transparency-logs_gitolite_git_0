@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 05 Sep 2018 21:15:48 -0000
-Message-Id: <160434823500.22617.17059341388758828954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
+Date: Wed, 05 Sep 2018 21:17:17 -0000
+Message-Id: <160434823511.22617.6390545820176095563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: atull
+repo: pub/scm/linux/kernel/git/atull/linux-fpga
 changes:
-  - ref: refs/tags/perf-core-for-mingo-4.20-20180905
+  - ref: refs/heads/test20180905
     old: 0000000000000000000000000000000000000000
-    new: 7af2f571cfb9773cbfe3cfebfb1c69786200e0fb
+    new: 38e4a0170324ce22fba4f58e7e82be8def24fd34
