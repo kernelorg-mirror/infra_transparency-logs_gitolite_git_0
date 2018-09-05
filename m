@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Wed, 05 Sep 2018 14:12:48 -0000
-Message-Id: <160434823093.22617.16858340239568807118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 05 Sep 2018 14:25:57 -0000
+Message-Id: <160434823102.22617.15118758074655119683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/next
-    old: c31d02d1290e1e82a08015199e408228e152991f
-    new: b2d35fa5fc80c27e868e393dcab4c94a0d71737f
+  - ref: refs/heads/usb-linus
+    old: 6e22e3af7bb3a7b9dc53cb4687659f6e63fca427
+    new: d8c3916023d438a40cf16b284ee6ae7acab57b64
