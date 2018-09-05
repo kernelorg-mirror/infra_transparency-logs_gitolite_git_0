@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 05 Sep 2018 21:13:41 -0000
-Message-Id: <160434823491.22617.6386739097198755034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 05 Sep 2018 21:15:48 -0000
+Message-Id: <160434823500.22617.17059341388758828954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/next
-    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
-    new: 3ea7a150795ef7e172a8573ed225222750533b10
+  - ref: refs/tags/perf-core-for-mingo-4.20-20180905
+    old: 0000000000000000000000000000000000000000
+    new: 7af2f571cfb9773cbfe3cfebfb1c69786200e0fb
