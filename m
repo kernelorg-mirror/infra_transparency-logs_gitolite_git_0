@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Wed, 05 Sep 2018 14:00:24 -0000
-Message-Id: <160434823083.22617.7521843410018441793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Wed, 05 Sep 2018 14:12:48 -0000
+Message-Id: <160434823093.22617.16858340239568807118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/tags/usb-serial-4.19-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 625a1734bd8815fcd80709bcb73b83d233414c3b
+  - ref: refs/heads/next
+    old: c31d02d1290e1e82a08015199e408228e152991f
+    new: b2d35fa5fc80c27e868e393dcab4c94a0d71737f
