@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 05 Sep 2018 08:20:34 -0000
-Message-Id: <160434822703.22617.8734492789044012977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 05 Sep 2018 08:20:38 -0000
+Message-Id: <160434822713.22617.12411474226733982733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/for-next-base
-    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
-    new: b9eb3b14f1dbf16bf27b6c1ffe6b8c00ec945c9b
+  - ref: refs/heads/for-next
+    old: 6b1ac81aba9490729cdd4f377cadfe57198c5516
+    new: cffe5eba4fe0d916e7d46f35a645fcfbd40f14e9
+  - ref: refs/heads/for-4.20/microsoft
+    old: 0000000000000000000000000000000000000000
+    new: 73c5b254c36529c84c9d19e07905f7103bb32e79
