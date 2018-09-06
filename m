@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
-Date: Thu, 06 Sep 2018 09:19:49 -0000
-Message-Id: <160434824094.22617.709148450394104559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 06 Sep 2018 09:22:32 -0000
+Message-Id: <160434824103.22617.262125206484770737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/linux/kernel/git/mbroz/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: ec0c96714e7ddeda4eccaa077f5646a0fd6e371f
-    new: b36fdc6853a38a6f8749897a33435635019e0647
+  - ref: refs/heads/usb-linus
+    old: d8c3916023d438a40cf16b284ee6ae7acab57b64
+    new: bfa150f37f80fc65ac23dc457faf8eb2cd6232d0
