@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 06 Sep 2018 16:40:08 -0000
-Message-Id: <160434824804.22617.16528488865291621878@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 06 Sep 2018 16:44:22 -0000
+Message-Id: <160434824812.22617.9719520400181506794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/ftrace/remove-mcount
-    old: d73c71166de7c5fd410a06ac5fd05605b6d2f083
-    new: bda0c3d805335d2d37d896381fca1f0a3cd1fef2
+  - ref: refs/heads/master
+    old: 7e394c1f096da107250bbb33f032f8cb299537e8
+    new: 55dbf290bc3c38d0060462fb6968a80f9b885d67
+  - ref: refs/tags/ath-201809061619
+    old: 0000000000000000000000000000000000000000
+    new: 55dbf290bc3c38d0060462fb6968a80f9b885d67
