@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 06 Sep 2018 18:20:25 -0000
-Message-Id: <160434824967.22617.8211485760999499077@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Thu, 06 Sep 2018 18:25:27 -0000
+Message-Id: <160434824974.22617.53775095142226381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/auto-latest
-    old: a3866dde4d7820011e3ce9ee1cf4011309adfd1a
-    new: 31b2c4162b91971152bd8fb97f7661293cd71287
+  - ref: refs/heads/next
+    old: 4d85af102a66ee6aeefa596f273169e77fb2b48e
+    new: 7035c568999d6774ff35459a0280eb33e0207168
