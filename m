@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 06 Sep 2018 23:23:44 -0000
-Message-Id: <160434825507.22617.56960007977528216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 06 Sep 2018 23:53:02 -0000
+Message-Id: <160434825517.22617.5286240393983323043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 397bf9c0bd92bc573af46e8c606f7d20e13f4196
-    new: 958bd1262442cd7d5595fd24a1eafe8f73933df1
+  - ref: refs/heads/exynos-drm-fixes
+    old: 93aaae5fce0d8a20b1e12e63461a3fd1813ae12c
+    new: 106b242a597f9b8526e3d25dca360d6581666335
