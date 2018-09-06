@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 06 Sep 2018 05:55:00 -0000
-Message-Id: <160434824027.22617.13271681394640296884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Thu, 06 Sep 2018 06:34:10 -0000
+Message-Id: <160434824034.22617.11722116237072860023@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: a9c676bc8fc58d00eea9836fb14ee43c0346416a
-    new: e94d351ff390614c1819b6c745bf1345f7814913
+  - ref: refs/tags/sunxi-fixes-for-4.19
+    old: 0000000000000000000000000000000000000000
+    new: 21016d6aa8b6acdf40a2b62783795cf686ce310c
