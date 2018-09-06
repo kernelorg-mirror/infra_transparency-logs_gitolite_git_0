@@ -1,19 +1,76 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 06 Sep 2018 08:54:27 -0000
-Message-Id: <160434824079.22617.18056009205559331755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Thu, 06 Sep 2018 09:10:39 -0000
+Message-Id: <160434824086.22617.5233086180058545230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/queue-next
-    old: 7c4324ff8a9b877e047e4754c4d5c5cdacc2529a
-    new: ccb3c25cbb5eefdcd40c758988764c51e4408d33
-  - ref: refs/heads/queue-rc
-    old: 9a76999afb47772c40377b9ca42c3f7de9a3b5a3
-    new: 808ed140bf1304b809237d49af0f7df769dd5648
+  - ref: refs/heads/uapi-check
+    old: 85a13843725884ce4dd370f0bf8f9aaf09d24312
+    new: 9da1dae425d039632c47e2ad087153403d4d948d
+  - ref: refs/remotes/linus/master
+    old: 87ef12027b9b1dd0e0b12cf311fbcb19f9d92539
+    new: b36fdc6853a38a6f8749897a33435635019e0647
+  - ref: refs/remotes/linus/proc-cmdline
+    old: 0000000000000000000000000000000000000000
+    new: 5ab8271899658042fabc5ae7e6a99066a210bc0e
+  - ref: refs/tags/v4.17
+    old: 0000000000000000000000000000000000000000
+    new: 42308afa917ad74c85ad01bad5ffbe04e7cc6f76
+  - ref: refs/tags/v4.17-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 2010cd502831cd3e64db447fd892821446d92d0a
+  - ref: refs/tags/v4.17-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 51b71dd7b97fb2f1605cba6277e72322fdf35d04
+  - ref: refs/tags/v4.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 757758d955574686dd47a12b9ff821ef496b21b8
+  - ref: refs/tags/v4.17-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 2710afc17affbc818249bf9a378423da6a97adb5
+  - ref: refs/tags/v4.17-rc6
+    old: 0000000000000000000000000000000000000000
+    new: f5a91149feade0213a7ec9dac8615f41f2f15027
+  - ref: refs/tags/v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 0504ece5232c8e66b5c2ef6c97c485e058ec7064
+  - ref: refs/tags/v4.18
+    old: 0000000000000000000000000000000000000000
+    new: 85262cb1fbc5cc267b3c86bc162a02dedd219548
+  - ref: refs/tags/v4.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 7f40f7193eaee45287374eed75ecfd5ba893f709
+  - ref: refs/tags/v4.18-rc2
+    old: 0000000000000000000000000000000000000000
+    new: fb87fcb6b1ae28324b266e48281eed938d6f9f42
+  - ref: refs/tags/v4.18-rc3
+    old: 0000000000000000000000000000000000000000
+    new: b976618f9aab4783db47d1ab6d40201807e388e8
+  - ref: refs/tags/v4.18-rc4
+    old: 0000000000000000000000000000000000000000
+    new: a4246a64e18f55e7dced22acf8a71f3b8401bd18
+  - ref: refs/tags/v4.18-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 1383782787b75342dcbc1b0c67b510a0ac1c1c11
+  - ref: refs/tags/v4.18-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 8734478edfd20d9ee223ea24afb38187d2a8c939
+  - ref: refs/tags/v4.18-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 71257c9661c8053cc071fcd7eb2d14549161509c
+  - ref: refs/tags/v4.18-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 9331534f9b0bc629c3e77677439636736447cf84
+  - ref: refs/tags/v4.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
+  - ref: refs/tags/v4.19-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f703a4f77147a05a73d889992bd6b02a152d84d6
