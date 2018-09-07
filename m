@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Fri, 07 Sep 2018 19:21:02 -0000
-Message-Id: <160434826716.22617.14061020647701107380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Fri, 07 Sep 2018 19:22:16 -0000
+Message-Id: <160434826725.22617.5445287272260951435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/tags/arc-4.19-rc3
-    old: 805101964b43fd43ea525c141afa464de05ff317
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: c9d33e981d15caa1d5609ccdd4ce01f2850f4b40
+    new: bfdc28f0bfcefe7b5991595c8e028df544e53073
