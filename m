@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 07 Sep 2018 12:57:57 -0000
-Message-Id: <160434826125.22617.9170894960440931464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Fri, 07 Sep 2018 13:08:16 -0000
+Message-Id: <160434826136.22617.2611252825839814094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: d9782a26843561379ed863902373144e632f5b41
-    new: 6dcb23e3ac395ead950e4b53d2ff1b1402d8c68d
+  - ref: refs/tags/kvm-arm-fixes-for-v4.19-v2
+    old: 0000000000000000000000000000000000000000
+    new: c6e03cba1eae86cd8f7ce2d9bcfc0f22a7b4971c
