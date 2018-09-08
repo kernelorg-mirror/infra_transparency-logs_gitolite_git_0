@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Sat, 08 Sep 2018 19:26:54 -0000
-Message-Id: <160434827294.22617.15163251485311396339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sat, 08 Sep 2018 19:32:32 -0000
+Message-Id: <160434827305.22617.11649787196865183983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
+  - ref: refs/heads/topic/vc04
     old: 0000000000000000000000000000000000000000
-    new: 8c67abc3f5cfa8310dae21e5db464fd990cb71a2
+    new: 3b725e25663f136da795fdaea040306367f0fded
