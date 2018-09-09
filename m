@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Sun, 09 Sep 2018 20:34:43 -0000
-Message-Id: <160434828093.22617.11387201873206010592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sun, 09 Sep 2018 21:51:25 -0000
+Message-Id: <160434828104.22617.4694778320331042728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 40ec3cd68b0f057ee816f239582593c7c5f741fb
-    new: 43648017a375412870a40b5938a1e8d7516fac60
+    old: 52ea992cfac357b73180d5c051dca43bc8d20c2a
+    new: 5d407b071dc369c26a38398326ee2be53651cfe4
