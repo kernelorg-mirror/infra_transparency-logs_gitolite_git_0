@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 10 Sep 2018 09:06:49 -0000
-Message-Id: <160434828636.22617.7025658452806012533@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 10 Sep 2018 09:07:54 -0000
+Message-Id: <160434828645.22617.9063254811552597153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/linux-next
-    old: 28619527b8a712590c93d0a9e24b4425b9376a8c
-    new: 11da3a7f84f19c26da6f86af878298694ede0804
+  - ref: refs/heads/next
+    old: 9be08a27a1588d0b0143486f96c7a08f8cfadae8
+    new: 53706a1168631fa5bf2e6d47de4647ea7e69f270
