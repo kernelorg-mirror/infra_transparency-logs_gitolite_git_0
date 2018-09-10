@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 10 Sep 2018 17:14:43 -0000
-Message-Id: <160434829709.22617.7343170626020868762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 10 Sep 2018 17:17:03 -0000
+Message-Id: <160434829719.22617.17836302698058785016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/work.termios
-    old: 96202dddde4673cfd686b9812e5ab0790f907cd0
-    new: a3318f219be23141d4784902d201e4d8e8d6d0d2
+  - ref: refs/heads/for-next
+    old: aed6b9a5edcc6a6b5b353bff4c45b31344a5d7f1
+    new: 04e66fbe49843183885b674a420dcf7656f98a05
+  - ref: refs/heads/v4.20-armsoc/dts64
+    old: 707fa9e37f8ef2ff3d42505924f76d7d50c52abb
+    new: 78f26da3ffbce0ea3692a89fe3f5487cb8dda068
