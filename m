@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 10 Sep 2018 15:13:18 -0000
-Message-Id: <160434829256.22617.10163983660856201747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 10 Sep 2018 15:15:49 -0000
+Message-Id: <160434829265.22617.3044844421841208618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/staging-testing
-    old: 639bcec974dc41f131d8d7e4292d2b93e85fb0f5
-    new: d5c69c96798f908679bccc453547a65870bcf709
+  - ref: refs/tags/ib-mfd-spi-tty-v4.20
+    old: ce2243fb3985ba6a601676f92adc9b9bfd47cd71
+    new: 0000000000000000000000000000000000000000
