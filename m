@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 10 Sep 2018 15:04:30 -0000
-Message-Id: <160434829202.22617.2395078391675861374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 10 Sep 2018 15:11:15 -0000
+Message-Id: <160434829213.22617.12091549748425809641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/arria10_timer_reset
-    old: 2fc5a444ef06f93468c4d3bc93ca41d2f912a495
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ib-mfd-spi-tty-4.20
+    old: 0000000000000000000000000000000000000000
+    new: ad86f84f70e0eea4488226886069425d91f0ede0
