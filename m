@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Mon, 10 Sep 2018 10:24:30 -0000
-Message-Id: <160434828736.22617.4519381984696931944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Mon, 10 Sep 2018 10:42:24 -0000
+Message-Id: <160434828745.22617.15414743516380933405@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 0000000000000000000000000000000000000000
-    new: c230a6a5b420dacb37fc439026c6900f53b27920
+  - ref: refs/heads/overlayfs-next
+    old: b833a3660394876541d2513ce2736debc7c6797a
+    new: c933ade378223a516f821012875a3c3423d5b3e3
