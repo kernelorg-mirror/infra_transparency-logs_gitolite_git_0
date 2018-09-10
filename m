@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-lora
-Date: Mon, 10 Sep 2018 02:10:42 -0000
-Message-Id: <160434828235.22617.5048589063252535036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 10 Sep 2018 02:31:46 -0000
+Message-Id: <160434828245.22617.13412755054811707289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-lora
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/lora-next
-    old: 4edcf8d426ae50e4351cb45ff599e4fe8c6d7d91
-    new: 51325f8cd6dd80cba7ac6e881fe523ad0475c927
+  - ref: refs/heads/work.termios
+    old: b4da531823481e3b1f1907b2873fc91a97cfa9a1
+    new: eaba8d8b076db2f3c2418f0535dbd4101a437ac1
