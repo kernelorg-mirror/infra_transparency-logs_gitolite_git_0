@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Tue, 11 Sep 2018 09:10:08 -0000
-Message-Id: <160434830575.22617.10037390638144604424@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Tue, 11 Sep 2018 09:10:23 -0000
+Message-Id: <160434830585.22617.6774776379957161385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/sunxi/dt-for-4.20
-    old: 666907a3f9bdd48a3b30f80a2ee2811c625efe22
-    new: 8992566bfc047555fc75f746f2f8f4ec59a724b3
-  - ref: refs/heads/sunxi/for-next
-    old: 84344295689a35938f1f69cf14b49948149e1233
-    new: dc0c0ba284bd950619ab2edcc79b43faec714ddf
-  - ref: refs/heads/sunxi/h3-h5-for-4.20
-    old: 51e23b1e1b58ff6985383aef3bb9392cdf7b61dc
-    new: fbc169430294e611120e4469007646011abddd06
-  - ref: refs/heads/sunxi/clk-fixes-for-4.20
-    old: 0000000000000000000000000000000000000000
-    new: 80a6ec7d5e1653208eb53f6738620dab98f6f50e
+  - ref: refs/heads/linux-4.18.y
+    old: 96158f3a9e7027056a2e35cff5212434294b3b34
+    new: 8ea7eadbef2f7103d5871016f03fc38b3adeaddb
+  - ref: refs/heads/linux-4.18.y-rt
+    old: ac0f534deae8c78f7b4180be4764db74a0d4d347
+    new: a7abcd43f6a7c19e916e35bb26e0abb60327b998
+  - ref: refs/heads/linux-4.18.y-rt-patches
+    old: 001d9dc1753bc7e44dd69e94ce9af9e8dcb74668
+    new: 90219467126d0db69d146b589cf9e1f3cf02b3ad
