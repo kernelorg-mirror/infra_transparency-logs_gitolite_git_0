@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 11 Sep 2018 15:30:11 -0000
-Message-Id: <160434831216.22617.15044119383188169710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Tue, 11 Sep 2018 15:30:14 -0000
+Message-Id: <160434831227.22617.8353565075050303277@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/locking/core
-    old: 84818af26350c245c8e1994493b7459c0822be5b
-    new: f1b2f6eccf99fc457221cc84c7550a8e3b17d4df
-  - ref: refs/heads/x86/paravirt
-    old: b7a5eb6aafa95fce45fc4dcbc195cb232fa1b76d
-    new: 3637897b6c9bc2f12f38956d64724a6d0bbb56fd
+  - ref: refs/heads/master
+    old: bd59e5b1517b09b6f26d59f38fe6077d953c2396
+    new: b85076cd74e77538918d35992b1a9cd17ff86af8
