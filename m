@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rkuo/linux-hexagon-kernel
-Date: Tue, 11 Sep 2018 00:43:34 -0000
-Message-Id: <160434830204.22617.3867939409064962849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 11 Sep 2018 00:48:19 -0000
+Message-Id: <160434830212.22617.13259623219594717499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rkuo
-repo: pub/scm/linux/kernel/git/rkuo/linux-hexagon-kernel
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 5c41aaad409c097cf1ef74f2c649fed994744ef5
+  - ref: refs/heads/master
+    old: 7789701ee2ca6afabe044632d030bfcf883eaa12
+    new: ac2844954f63ca852d2c0eac8c42b085a183720a
