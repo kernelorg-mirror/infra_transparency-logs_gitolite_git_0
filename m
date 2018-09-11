@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 11 Sep 2018 11:43:39 -0000
-Message-Id: <160434830850.22617.16043558160988159068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 11 Sep 2018 11:50:56 -0000
+Message-Id: <160434830857.22617.7392654685375093848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: da6392177d8dc23653d02df801ab67b46ebd9f9a
-    new: 1a6f970363418d29a3e4251e36a0c63ae2256bfa
+  - ref: refs/heads/ib-request-own-desc
+    old: 1cc49a6f111ef94e86ad191c9a7fe4a76d6a4917
+    new: c6cc977f07250097e06fc02bbd590ad148f0abc9
