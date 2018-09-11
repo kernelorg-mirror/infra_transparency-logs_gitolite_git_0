@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 11 Sep 2018 15:41:05 -0000
-Message-Id: <160434831263.22617.2009668351554477178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Tue, 11 Sep 2018 15:44:04 -0000
+Message-Id: <160434831273.22617.906981779851506493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/tags/ib-mfd-rtc-v4.20
-    old: 0000000000000000000000000000000000000000
-    new: 68aa81099e1f49d255579b086caa202423673bb7
+  - ref: refs/heads/all-dtbs
+    old: f12f50b834dc22d0cc4611c7c1ebaa09b0a4980d
+    new: ba567c958b75b179128d2274efa852de731047a7
