@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 11 Sep 2018 10:41:38 -0000
-Message-Id: <160434830761.22617.17978360672583931291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 11 Sep 2018 10:47:54 -0000
+Message-Id: <160434830770.22617.18195385902208865812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/for-next/juno
-    old: fe2d30aba997ba708009a6a48051a0dd28286974
-    new: 79daf2a4089f6a817e5e0202362cdc764b535561
+  - ref: refs/tags/ib-mfd-spi-tty-v4.20-1
+    old: 0000000000000000000000000000000000000000
+    new: 9b27528c6efc1ed84e4b42401f48326427a0141f
