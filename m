@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 11 Sep 2018 10:47:54 -0000
-Message-Id: <160434830770.22617.18195385902208865812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 11 Sep 2018 10:48:02 -0000
+Message-Id: <160434830781.22617.3065411783285366166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/tags/ib-mfd-spi-tty-v4.20-1
-    old: 0000000000000000000000000000000000000000
-    new: 9b27528c6efc1ed84e4b42401f48326427a0141f
+  - ref: refs/heads/master
+    old: 137599ebe152ae10ff6fa492956a65f173623f04
+    new: da6392177d8dc23653d02df801ab67b46ebd9f9a
