@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 11 Sep 2018 07:55:11 -0000
-Message-Id: <160434830423.22617.4081011716809412998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/sbc
+Date: Tue, 11 Sep 2018 08:09:58 -0000
+Message-Id: <160434830432.22617.16117105385766394187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: vudentz
+repo: pub/scm/bluetooth/sbc
 changes:
   - ref: refs/heads/master
-    old: f1a7cfcb1d487c19c27287fe5136c46f3b7de1ab
-    new: 137599ebe152ae10ff6fa492956a65f173623f04
+    old: 24812c660036a693f8770766aa6fdea667de05d0
+    new: f7412ee508a154ed7b882dfd32a37b583f6341ef
