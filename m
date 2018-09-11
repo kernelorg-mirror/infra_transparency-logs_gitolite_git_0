@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 11 Sep 2018 15:58:59 -0000
-Message-Id: <160434831357.22617.1118511058610851156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 11 Sep 2018 16:10:59 -0000
+Message-Id: <160434831368.22617.10159767736742053406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: b1fa43efa7dbe81fa68a5521207a383a3d1f2620
-    new: 92d6ba4ff7000a0e19c714178883c03de2aea61b
+  - ref: refs/heads/renesas/sdhi/set_max_seg
+    old: 0000000000000000000000000000000000000000
+    new: da55065dfce9d27f95280b0025252f5299973677
