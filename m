@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 12 Sep 2018 12:11:28 -0000
-Message-Id: <160434834436.22617.4343397165626186004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Wed, 12 Sep 2018 12:30:50 -0000
+Message-Id: <160434834445.22617.11545114773526671843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/pci/misc
-    old: 3e5c795caa32b18a123169c0c7021f95406b60f9
-    new: 7b3f46442f9fe4743e60017c9a71f0b3171e541c
+  - ref: refs/heads/v4.14.69-ltsi-rc1-wip-flattened
+    old: 0000000000000000000000000000000000000000
+    new: f02dd0e961089446ae72d00d1d0eb1085df5e413
+  - ref: refs/heads/v4.14.69-ltsi-rc1-wip
+    old: 0000000000000000000000000000000000000000
+    new: 0092e1c7a0b3ab8894ea778de78a06d31cb9e567
