@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Wed, 12 Sep 2018 19:40:38 -0000
-Message-Id: <160434835172.22617.10743698708403408738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 12 Sep 2018 19:41:05 -0000
+Message-Id: <160434835180.22617.2260255372662131857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/backports/backports
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 1b481348b4564970e3cfa04023f1cc22ce2b6931
-    new: 0795d050c62e04c7c4fd7fcb554756e6adb4ec64
+    old: 3dac224c432f8b4408d03f02f3e78a4ed0087cee
+    new: fe709bf452e420d15fdcb6bffe97824eea66f40d
