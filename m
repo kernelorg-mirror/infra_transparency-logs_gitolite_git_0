@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 12 Sep 2018 02:48:02 -0000
-Message-Id: <160434832065.22617.16337063124692579292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Wed, 12 Sep 2018 02:54:26 -0000
+Message-Id: <160434832076.22617.571862502202580722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/for-linus
-    old: 34fb6bf9b13aef4ca14224f2175ecd189e98160b
-    new: 9d27e39d309c93025ae6aa97236af15bef2a5f1f
+  - ref: refs/heads/master
+    old: d7402a0062a5e9424070c617fcdb994ad4b66037
+    new: 18d96191775fb9b9c2e5e68ff3c5ec602bdfa81c
