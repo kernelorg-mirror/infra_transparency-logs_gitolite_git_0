@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Wed, 12 Sep 2018 17:16:33 -0000
-Message-Id: <160434834861.22617.4848392912545102914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 12 Sep 2018 17:38:34 -0000
+Message-Id: <160434834872.22617.5447022297614644754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/jd/wireguard
-    old: 0ce0ce3375ecf43938ba250aa009549a77668f13
-    new: 3cee4c3f5524935185773f0c8b6a902bc6271d3d
-  - ref: refs/tags/wireguard
-    old: 0ce0ce3375ecf43938ba250aa009549a77668f13
-    new: 3cee4c3f5524935185773f0c8b6a902bc6271d3d
+  - ref: refs/heads/work.tty-ioctl
+    old: e6393662fa4777443110d1522114b45ff3d3d60e
+    new: adc9d6a3a236a042b6d0b2e600a804554ca50b7d
