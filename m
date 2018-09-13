@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 13 Sep 2018 16:48:42 -0000
-Message-Id: <160434836993.22617.16359988000116918070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Thu, 13 Sep 2018 16:55:35 -0000
+Message-Id: <160434837002.22617.1395753408463932423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/heads/wip/dl-for-next
-    old: 0e9d2c19bff1d351005afb2f990a913e395ba6d4
-    new: f6350da41dc728da5a27044bde6f770525ba97d6
+  - ref: refs/heads/apparmor-next
+    old: 5f997580e8b12b9f585e34cc16304925d26ce49e
+    new: 1f8266ff58840d698a1e96d2274189de1bdf7969
