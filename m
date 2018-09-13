@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 13 Sep 2018 07:39:33 -0000
-Message-Id: <160434836000.22617.1249712984363491684@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Thu, 13 Sep 2018 07:47:08 -0000
+Message-Id: <160434836011.22617.14723029219193559683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/tags/renesas-arm-dt-for-v4.20
-    old: 0000000000000000000000000000000000000000
-    new: 9e938084147dfc2be4829794bb5da92a5e761bc1
+  - ref: refs/heads/opp/qcom-fix
+    old: e570c000d1f81e380c9b8919fd84e215471f6cb9
+    new: fb863e388b9d7200b0cf1a852c48a8d1ef621d2a
