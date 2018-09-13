@@ -1,46 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Thu, 13 Sep 2018 10:37:26 -0000
-Message-Id: <160434836209.22617.3620634014866718204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 13 Sep 2018 10:45:47 -0000
+Message-Id: <160434836217.22617.7249965005223546069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/tags/printk-for-4.19-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 234f387273fb28a2a00410e6ab1ed434ea217f25
-  - ref: refs/tags/v4.18
-    old: 0000000000000000000000000000000000000000
-    new: 85262cb1fbc5cc267b3c86bc162a02dedd219548
-  - ref: refs/tags/v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b976618f9aab4783db47d1ab6d40201807e388e8
-  - ref: refs/tags/v4.18-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a4246a64e18f55e7dced22acf8a71f3b8401bd18
-  - ref: refs/tags/v4.18-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 1383782787b75342dcbc1b0c67b510a0ac1c1c11
-  - ref: refs/tags/v4.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 8734478edfd20d9ee223ea24afb38187d2a8c939
-  - ref: refs/tags/v4.18-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 71257c9661c8053cc071fcd7eb2d14549161509c
-  - ref: refs/tags/v4.18-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9331534f9b0bc629c3e77677439636736447cf84
-  - ref: refs/tags/v4.19-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
-  - ref: refs/tags/v4.19-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f703a4f77147a05a73d889992bd6b02a152d84d6
-  - ref: refs/tags/v4.19-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 549008abfd88f89951ac70c8bf78a27a726d7478
+  - ref: refs/heads/rdma-next
+    old: 389605424850706fffd6cefb01bcab435fb2ee2d
+    new: e170063f340c47b7a9c0c89d78b610c4064d9f42
+  - ref: refs/heads/rdma-rc
+    old: 9f34519a82356f6cf0ccb8480ee0ed99b3d0af75
+    new: 67e3816842fe6414d629c7515b955952ec40c7d7
+  - ref: refs/heads/testing/rdma-next
+    old: e8a3bac368bcf063bd730d7127098a65da760e6f
+    new: 0ebcd827bdb6d2b39dc6dedfea5f2133799ad510
+  - ref: refs/heads/testing/rdma-rc
+    old: 991fe966d0b1906e5e1cf87514cf761358598c0b
+    new: d86aca1fe9b6278effa30c237b4f5d2c3d146a6d
+  - ref: refs/tags/mlx-next
+    old: b53ae6bc7e397930ff20221d1a5976677e0dc85b
+    new: 0e9d2c19bff1d351005afb2f990a913e395ba6d4
+  - ref: refs/tags/mlx-rc
+    old: 8f28b178f71cc56eccf2a6e2c0ace17c82f900d7
+    new: 67e3816842fe6414d629c7515b955952ec40c7d7
