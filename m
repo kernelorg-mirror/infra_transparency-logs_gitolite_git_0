@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Thu, 13 Sep 2018 09:57:35 -0000
-Message-Id: <160434836161.22617.2607840405831364520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 13 Sep 2018 10:02:28 -0000
+Message-Id: <160434836168.22617.14149844987197329264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 5e335542de83558e46d28de1008a1c37d5d6679a
-    new: 54eda9df17f3215b9ed16629ee71ea07413efdaf
+  - ref: refs/heads/irq/generic_handle_domain_irq
+    old: a20a4e3c0467a154a73e05293a853d5e7b24d63f
+    new: 82c6e1da4fdbb691540bd5240c900a93dfba1fd1
