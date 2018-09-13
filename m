@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 13 Sep 2018 05:16:16 -0000
-Message-Id: <160434835753.22617.12228830369636329626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Thu, 13 Sep 2018 05:21:14 -0000
+Message-Id: <160434835764.22617.17174773242062144784@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: d1c392c9e2a301f38998a353f467f76414e38725
-    new: b1f4ff74fcb0e82664e8633cc225c2ad4234878a
+  - ref: refs/heads/v4.20/dt64
+    old: 6f59dc1afbb2e12b218206c03c974dc93dc7db19
+    new: 2250e0f57a84e09f8f208ea410f46d39fb3ca767
