@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
-Date: Thu, 13 Sep 2018 19:17:47 -0000
-Message-Id: <160434837177.22617.11528155514433722320@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Thu, 13 Sep 2018 19:38:19 -0000
+Message-Id: <160434837185.22617.17900359476017247758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/master
-    old: 8e318d2dbee66930f40a40c3b782bc26291f818e
-    new: 944255e1e8d5239eac8384b6a23214642a8c02d8
+  - ref: refs/heads/next
+    old: 95ffe194204ae3cef88d0b59be209204bbe9b3be
+    new: 4458bba09788e70e8fb39ad003f087cd9dfbd6ac
