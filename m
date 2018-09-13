@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 13 Sep 2018 14:01:20 -0000
-Message-Id: <160434836602.22617.5201914516112205263@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 13 Sep 2018 14:02:58 -0000
+Message-Id: <160434836610.22617.10882905602774088894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/perf/core
-    old: 770931d1082b0a4afa244563cd0c6d85194a767f
-    new: bb58d5b23c4318d0e28163b06d360c3e42d3cb18
+  - ref: refs/heads/renesas/sdhi/set_max_seg
+    old: a65011a4c21cd9aab066df882d4a9563460185bf
+    new: 18f25a8fcf7f43f68e40d2445c75d0151303140e
