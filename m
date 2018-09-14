@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 14 Sep 2018 20:19:37 -0000
-Message-Id: <160434838511.22617.2639688522044542771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 14 Sep 2018 20:30:32 -0000
+Message-Id: <160434838522.22617.17204486624741441625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/all-dtbs
-    old: ba567c958b75b179128d2274efa852de731047a7
-    new: 8f8a57e9655b8ec5f1aa876ad17e623389bf89ae
+  - ref: refs/heads/master
+    old: ee755490c167556902d393187a45912191ec0ff1
+    new: f8b2610046189e070073af7f85072faf6f622fc8
