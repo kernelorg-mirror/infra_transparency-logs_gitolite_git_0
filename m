@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Fri, 14 Sep 2018 19:51:55 -0000
-Message-Id: <160434838490.22617.13355569312861307992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Fri, 14 Sep 2018 20:14:21 -0000
+Message-Id: <160434838501.22617.5264760546408111464@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/mips-next
-    old: 0eb1cfffd5433d8dce3e4163a5cd9accc6000856
-    new: bcec54bf3118a26422cd83675cb461ef4dea81ef
+  - ref: refs/heads/vsp1/2018q3
+    old: 4e3d9d58f93edb85c8c0958f5ccb63233f06671d
+    new: 4a6fcd855184d0d928bb833f1062bd19a0c9b57a
+  - ref: refs/heads/vsp1/pa-restrict
+    old: 0000000000000000000000000000000000000000
+    new: fc6f1925279f8a4420189adc2513cb8e1726ffba
