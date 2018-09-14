@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
-Date: Fri, 14 Sep 2018 07:54:24 -0000
-Message-Id: <160434837630.22617.13542271246961663461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Fri, 14 Sep 2018 08:01:57 -0000
+Message-Id: <160434837638.22617.15425427817341969074@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-bsp
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: 5fd4690cc100822d06820bcfca038f65ebb16070
-    new: 4fe067fa4d7378e03fa512e098d5bce9386f5f3d
-  - ref: refs/tags/rcar-3.7.2.rc2
-    old: 0000000000000000000000000000000000000000
-    new: db796309f885eecba60ab4e60e45d1981adc01ef
-  - ref: refs/heads/v4.14/rcar-3.7.2.rc2
-    old: 0000000000000000000000000000000000000000
-    new: 4fe067fa4d7378e03fa512e098d5bce9386f5f3d
+  - ref: refs/heads/for-4.19/fixes
+    old: 52cf93e63ee672a92f349edc6ddad86ec8808fd8
+    new: 807588ac92018bde88a1958f546438e840eb0158
+  - ref: refs/heads/for-next
+    old: 4c640c41381e47b328c6507bcf534812761256cd
+    new: 9291a1dc62090e3150efd8395a87ab8a928ae19a
