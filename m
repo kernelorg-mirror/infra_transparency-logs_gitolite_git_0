@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Fri, 14 Sep 2018 08:01:57 -0000
-Message-Id: <160434837638.22617.15425427817341969074@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 14 Sep 2018 08:25:36 -0000
+Message-Id: <160434837646.22617.13048540594844789980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/for-4.19/fixes
-    old: 52cf93e63ee672a92f349edc6ddad86ec8808fd8
-    new: 807588ac92018bde88a1958f546438e840eb0158
-  - ref: refs/heads/for-next
-    old: 4c640c41381e47b328c6507bcf534812761256cd
-    new: 9291a1dc62090e3150efd8395a87ab8a928ae19a
+  - ref: refs/heads/gpio-driver-h
+    old: ca5f5119acf7606ed3b8731630d1736004db44d7
+    new: da833946a1dfd7b454e50b09e4554fe6d5ebfab3
