@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Fri, 14 Sep 2018 17:49:50 -0000
-Message-Id: <160434838329.22617.8747111730058593261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Fri, 14 Sep 2018 17:56:17 -0000
+Message-Id: <160434838337.22617.4716958852678037377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/wireless/iwd
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: dd5143456026bfbee5818d8ef795af5c9a0527ef
-    new: b8d45a440a5f71bd1ac3fed892b8520a3e8feb8d
+  - ref: refs/heads/for-greg/3.18-2
+    old: ff6c6b3fb08f281efa3f13d65291b19d81f5ec45
+    new: e4c98cce78e482450a6e2e1c8deaca6298c357e7
+  - ref: refs/heads/for-greg/4.4-2
+    old: 5bca04655ed4ae0caf376b2ddf82d6d33af5c3a1
+    new: a83251f1538b537c5fb4a07825e6dbd52be7d8f9
