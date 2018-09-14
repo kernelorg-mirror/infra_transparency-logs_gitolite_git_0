@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 14 Sep 2018 07:54:02 -0000
-Message-Id: <160434837622.22617.6656214010443387478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
+Date: Fri, 14 Sep 2018 07:54:24 -0000
+Message-Id: <160434837630.22617.13542271246961663461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-bsp
 changes:
   - ref: refs/heads/master
-    old: 0f9aeeac1df7b7c984dea04384a2b54c343710ab
-    new: a06b0c82a049d34d4dc273e8692ed0894458c468
+    old: 5fd4690cc100822d06820bcfca038f65ebb16070
+    new: 4fe067fa4d7378e03fa512e098d5bce9386f5f3d
+  - ref: refs/tags/rcar-3.7.2.rc2
+    old: 0000000000000000000000000000000000000000
+    new: db796309f885eecba60ab4e60e45d1981adc01ef
+  - ref: refs/heads/v4.14/rcar-3.7.2.rc2
+    old: 0000000000000000000000000000000000000000
+    new: 4fe067fa4d7378e03fa512e098d5bce9386f5f3d
