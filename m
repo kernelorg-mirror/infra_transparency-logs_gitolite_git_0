@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 14 Sep 2018 13:14:13 -0000
-Message-Id: <160434837899.22617.5523102827775780483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 14 Sep 2018 13:21:13 -0000
+Message-Id: <160434837908.22617.16739530018767597134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/gpio-driver-h
-    old: ee99bdd7d44c34d417e43bbcd30199891eacdb21
-    new: 1c5fb66afa2a1d1860cff46ef426117b11e029aa
+  - ref: refs/heads/staging-testing
+    old: faeeeea89670b39c7afa2cc567c3917c511608c4
+    new: 009e451c4ff6b7f145eae8db2a90fdbe44e312d4
