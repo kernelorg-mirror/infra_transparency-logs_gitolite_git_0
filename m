@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Fri, 14 Sep 2018 05:45:55 -0000
-Message-Id: <160434837542.22617.4889512700409082861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Fri, 14 Sep 2018 06:08:47 -0000
+Message-Id: <160434837549.22617.14703449435727151983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/for-greg/3.18-4
-    old: 3412f22dce8c4942f7ae5dff1971bf674f43ac5f
-    new: a82a0e3c4908b0371fb7b5a0a44b9e272691eeca
-  - ref: refs/heads/for-greg/4.14-4
-    old: b84768d2f48146fe5ab9fc7a8909d7ec938f5c01
-    new: cbda72f42e035635b9748eb2ffcc52f2257a1d5c
-  - ref: refs/heads/for-greg/4.18-4
-    old: c64e08720cb8d865d14e340465a21d39b98c4b19
-    new: 73153d04b0329be250f5cc1047956cb2f18b0170
-  - ref: refs/heads/for-greg/4.4-4
-    old: 61f3c7004bc84a2cc8c03e3b8f37e6ba27f294a9
-    new: 663b467a3bdee824a6a1e972549b485620a5dcc6
-  - ref: refs/heads/for-greg/4.9-4
-    old: 7fa2f6be3d035f0930fbd40913bee3a246fc668a
-    new: d448188eac0699aff64ee3fb7ab1f8bd9c7b54bd
+  - ref: refs/heads/linus
+    old: 3702a0585e64d70d5bf73bf3e943b8d6005b72c1
+    new: 24568b47d48ec8c906fd0f589489a08b17e1edca
