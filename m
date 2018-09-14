@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Fri, 14 Sep 2018 08:40:37 -0000
-Message-Id: <160434837663.22617.700749979815980780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 14 Sep 2018 08:40:46 -0000
+Message-Id: <160434837671.22617.9358294831831379144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/usb-linus
-    old: 5dfdd24eb3d39d815bc952ae98128e967c9bba49
-    new: 35aecc02b5b621782111f64cbb032c7f6a90bb32
+  - ref: refs/heads/staging-testing
+    old: 064ee3c0da805b57d9a8dd55eff79887a8f78532
+    new: 4b55dce8b0e5f1440aea1b43d55e0bd4c0476737
