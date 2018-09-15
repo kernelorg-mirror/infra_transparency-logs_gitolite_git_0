@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Sat, 15 Sep 2018 20:15:57 -0000
-Message-Id: <160434839362.22617.14740382321826225013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Sat, 15 Sep 2018 22:22:05 -0000
+Message-Id: <160434839372.22617.9334962313644458722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
   - ref: refs/heads/master
-    old: 3f52b9a3e542cd42f5d5f4b914ac4a1ecb9c0c31
-    new: ca2360a47b4fbf2d5d07ca1b20eda9f46205677c
+    old: 18d96191775fb9b9c2e5e68ff3c5ec602bdfa81c
+    new: 658325c875d36539fd66c6960433435706203759
+  - ref: refs/tags/libcap-2.26
+    old: 0000000000000000000000000000000000000000
+    new: d525b468c0b29c890f81678442bb5634d2c79469
+  - ref: refs/tags/libcap-korg-2.26
+    old: 0000000000000000000000000000000000000000
+    new: 2f9cee6d90aca898c4155680414bcc93f00786ed
