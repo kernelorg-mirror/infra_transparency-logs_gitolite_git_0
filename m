@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Sun, 16 Sep 2018 16:56:34 -0000
-Message-Id: <160434839835.22617.6290865737317790233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Sun, 16 Sep 2018 17:34:53 -0000
+Message-Id: <160434839843.22617.15003204742943256081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/jd/wireguard
-    old: b063065298ae337ea3ffcb22b6770cd44bd01d72
-    new: cbdc1dcb5b7bf68078a495305ce2901c747229ed
-  - ref: refs/tags/big_key_rewrite
-    old: 889436166d39cc952800dc56c06ce756e263c015
-    new: f2ddc15c6eb4a920c1a4f6a3096a1c668bbd95bf
-  - ref: refs/tags/wireguard
-    old: fcdd648c35f83477659e9b0bbd7bc8d165af8ba5
-    new: 68ef422bb306102ad3286f0d4c44f40917aacf70
+  - ref: refs/heads/rdma-next
+    old: 1f36137049ef8be7fbcdcc714e985290792b3b11
+    new: 7091863472b43ee2e518152bcaa869eddd114372
+  - ref: refs/heads/testing/rdma-next
+    old: f6352032a54d046e115a1b522ec6987e8ba51e85
+    new: f845f3e25fe7b371382fdf20638887ad556fd500
+  - ref: refs/heads/testing/rdma-rc
+    old: dabf3f563dbb06a67c40232be816cd2ddd26b699
+    new: ff80f462c8adc1d4ac4a94e3897d40fdf98dbbe2
