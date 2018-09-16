@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Sun, 16 Sep 2018 20:05:15 -0000
-Message-Id: <160434840005.22617.10457867206849360577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sun, 16 Sep 2018 20:06:48 -0000
+Message-Id: <160434840013.22617.2697161617254080664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-next
-    old: 231d259f547cab12b73deb1adb5ff264bc10f9d6
-    new: cb90a2c6f77fe9b43d1e3f759bb2f13fe7fa1811
+  - ref: refs/heads/staging-next
+    old: 6029b7ac292abd36f8dff7f75e83dfd01332b265
+    new: 7dc074348eb85d48f7a1fa96879458f4becf68a7
