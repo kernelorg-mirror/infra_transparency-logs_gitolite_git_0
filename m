@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 16 Sep 2018 01:02:18 -0000
-Message-Id: <160434839504.22617.7001722447310020916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Sun, 16 Sep 2018 01:05:37 -0000
+Message-Id: <160434839514.22617.10378214997044015428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/watchdog-next
-    old: d3e08ee57a32003555ff266c3da7707140dded8e
-    new: 195049372d538c8d5b92cf83c22301bf56e7a197
+  - ref: refs/heads/jd/wireguard
+    old: 1e60951b472255f8aa581da97aecbf6473f6afbb
+    new: 664dcfa9fdabe76606f484be0b6df5c43965eb18
