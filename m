@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 17 Sep 2018 12:49:56 -0000
-Message-Id: <160434841091.22617.17631411592028875793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+Date: Mon, 17 Sep 2018 12:55:47 -0000
+Message-Id: <160434841102.22617.4879795924835768542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
 changes:
-  - ref: refs/heads/linux-4.18.y
-    old: dfba61ec760efc578a3f3702e752b51ca1dfed52
-    new: ea9147905497c8b7008607ff830f5784b6909ded
+  - ref: refs/heads/master
+    old: f32d9162760f25b0411d709f589c17ee33d65b79
+    new: fb20d46c358e31150613418bfe7613f8da737c84
