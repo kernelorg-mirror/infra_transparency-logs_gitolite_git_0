@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Mon, 17 Sep 2018 15:19:41 -0000
-Message-Id: <160434843169.22617.3992473527794749594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 17 Sep 2018 15:20:29 -0000
+Message-Id: <160434843179.22617.5958966392649798512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: 92417082aad3fd5372639bc7223513ac2ec08c99
-    new: 0d2511fd1d8ea033668650ffee7029e88361e35c
+    old: 0185e2e69f8e640defb77380b6b0d054c2ec12e4
+    new: b458925ed5797a20f22cdf005625e25106cf7124
