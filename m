@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Mon, 17 Sep 2018 16:10:34 -0000
-Message-Id: <160434843282.22617.6646641492628762963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Mon, 17 Sep 2018 16:16:12 -0000
+Message-Id: <160434843291.22617.9436407985496485293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 changes:
-  - ref: refs/heads/master
-    old: 75b2c206bb10961879912bd6a4199bf4dfa6eda2
-    new: ce5b127b172eac8adc5cb386dc19cf58acf5536c
+  - ref: refs/heads/next
+    old: 14b0c44af4e980f6aaa6f06cc9d50973425e7432
+    new: 502c00d9c3159e7dd3184b0e7c2cd0c0446d2546
