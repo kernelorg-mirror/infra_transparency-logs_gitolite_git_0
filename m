@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 17 Sep 2018 18:39:14 -0000
-Message-Id: <160434843467.22617.16554339720022805298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 17 Sep 2018 18:40:44 -0000
+Message-Id: <160434843477.22617.15343487881849214161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/devel
-    old: 89c68b102f13f123aaef22b292526d6b92501334
-    new: 1c5fb66afa2a1d1860cff46ef426117b11e029aa
+  - ref: refs/tags/v4.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 549008abfd88f89951ac70c8bf78a27a726d7478
+  - ref: refs/tags/v4.19-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5f552f3827718b54ef7a5737d4915258cccdff65
