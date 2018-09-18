@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 18 Sep 2018 18:58:54 -0000
-Message-Id: <160434845818.22617.17413870067709950940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Tue, 18 Sep 2018 19:16:32 -0000
+Message-Id: <160434845829.22617.3191434690709940603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: c043a93784746f684a68a05c683d8c6bc2c5cebe
-    new: e52204f46f41c5920ffed07c22f10073b446f46d
+  - ref: refs/heads/topic/fsl
+    old: e7a3ff92eaf19eab14e8149758428e680c61706b
+    new: 5b7d0c9474bc3798b38c393974747336a2cf8497
