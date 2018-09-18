@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-documentation
-Date: Tue, 18 Sep 2018 21:13:26 -0000
-Message-Id: <160434845934.22617.14284300761816528953@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Tue, 18 Sep 2018 21:13:36 -0000
+Message-Id: <160434845944.22617.12723820244698023333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-documentation
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/tags/2018-09-18
-    old: c044d9c4db3af6a67cf6182a21ca1999838dc729
-    new: 3776631c6d29ed4b52483080b8698416b4984852
+  - ref: refs/heads/master
+    old: 009c1eb8374ae5b2616e37fac1d850f8a76a87e7
+    new: d0ed0c9acdf98c7dbd6eb63772d2eb1bdb707025
