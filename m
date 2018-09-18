@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Tue, 18 Sep 2018 12:28:58 -0000
-Message-Id: <160434844970.22617.1245416953787827289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 18 Sep 2018 12:31:03 -0000
+Message-Id: <160434844982.22617.14996306203269502128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/pt/easy-script-6
-    old: 0000000000000000000000000000000000000000
-    new: 73c699c88630dfec17e9d65bd52477cc9ac72deb
+  - ref: refs/heads/master
+    old: 11da3a7f84f19c26da6f86af878298694ede0804
+    new: 7876320f88802b22d4e2daf7eb027dd14175a0f8
