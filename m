@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Tue, 18 Sep 2018 17:30:45 -0000
-Message-Id: <160434845675.22617.15851867980087606519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 18 Sep 2018 17:32:01 -0000
+Message-Id: <160434845683.22617.490608633364077391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/gpio-driver-h
-    old: da833946a1dfd7b454e50b09e4554fe6d5ebfab3
-    new: d7443587f7d586cc1100e014e0e3fdcfd6fd6ac2
+  - ref: refs/heads/staging-next
+    old: f4cd8d753a576a6a0490cae4e0ebbdee93488b8a
+    new: 9141b60cf6a53c99f8a9309bf8e1c6650a6785c1
