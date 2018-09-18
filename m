@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/iproute2
-Date: Tue, 18 Sep 2018 12:01:45 -0000
-Message-Id: <160434844953.22617.3114441878680160383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 18 Sep 2018 12:24:42 -0000
+Message-Id: <160434844960.22617.17342323957624657692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: leon
-repo: pub/scm/linux/kernel/git/leon/iproute2
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
   - ref: refs/heads/wip/rename-devname
-    old: 0000000000000000000000000000000000000000
-    new: ef36164a51d211f7aaa83f9f352f46646c10319b
+    old: 908b44308edaf37c062ab5e3e357b173d7cf51e5
+    new: 603350514f1b8ca054fcb91adce84e869e05fdec
