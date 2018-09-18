@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 18 Sep 2018 17:05:45 -0000
-Message-Id: <160434845628.22617.5078006329139591534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 18 Sep 2018 17:06:48 -0000
+Message-Id: <160434845638.22617.7792197143856607919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip
-    old: 9e2abb310b482718cd7abdd4a506c373750894a5
-    new: 9c7b224ca0a4a79d56b72c877aa542e10dfcb353
+  - ref: refs/heads/for-linus
+    old: cbf78e31062eb9e7e0fb7a411b10957457a00281
+    new: 1c495cdc2dcf45f311a061097a93a7c011c93a7b
