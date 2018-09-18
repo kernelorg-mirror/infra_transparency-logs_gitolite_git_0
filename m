@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Tue, 18 Sep 2018 15:30:00 -0000
-Message-Id: <160434845454.22617.17329804743303926803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 18 Sep 2018 15:31:47 -0000
+Message-Id: <160434845465.22617.7868258284045206804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/erofs-master
-    old: faeeeea89670b39c7afa2cc567c3917c511608c4
-    new: 9141b60cf6a53c99f8a9309bf8e1c6650a6785c1
+  - ref: refs/tags/perf-urgent-for-mingo-4.19-20180918
+    old: 0000000000000000000000000000000000000000
+    new: f877943da1c92d22f753193ee433eefe8c55533c
