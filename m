@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 18 Sep 2018 07:32:29 -0000
-Message-Id: <160434844595.22617.11887480023292248873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 18 Sep 2018 07:32:34 -0000
+Message-Id: <160434844603.22617.12178116957532801559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
   - ref: refs/heads/master
-    old: 3488782a35159918372d227b6089195fac76edcc
-    new: 8656f86e3039b6f51e22ca6897b491d97c48d8bb
+    old: 26caf48587b6bdeecc3ed86739d003fbcf6917aa
+    new: d877f315ef1e3520b366a259d581b3c3de5abea6
+  - ref: refs/tags/v4.19-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5f552f3827718b54ef7a5737d4915258cccdff65
