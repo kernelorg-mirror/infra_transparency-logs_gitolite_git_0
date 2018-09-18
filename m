@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 18 Sep 2018 09:13:07 -0000
-Message-Id: <160434844691.22617.12287764050794104781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Tue, 18 Sep 2018 09:15:15 -0000
+Message-Id: <160434844699.22617.6945362709205424067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: 7876320f88802b22d4e2daf7eb027dd14175a0f8
-    new: d193d1a210ff98ee2f47d54665d1aa716ae8051b
+  - ref: refs/heads/pci/dwc
+    old: edbf38b5d51ef5a8b41f0a72da2cfcd479d2dc23
+    new: 6e5da6f7d82474e94c2d4a38cf9ca4edbb3e03a0
