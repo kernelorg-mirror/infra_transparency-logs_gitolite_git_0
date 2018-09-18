@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Tue, 18 Sep 2018 16:53:07 -0000
-Message-Id: <160434845607.22617.4508995291766109278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 18 Sep 2018 16:59:13 -0000
+Message-Id: <160434845618.22617.11794687623512546088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/siginfo-testing
-    old: e32cd30f79b5e1d37061915f49f49c1ce7715bbb
-    new: 4e9915dd922efc417d1d0ea9993c9500044d960e
+  - ref: refs/heads/bleeding-edge
+    old: e56acd11e6a8b21c10b8bc736423995bc580601e
+    new: 10ea49918699086512258d7238464e0e2599abbb
+  - ref: refs/heads/linux-next
+    old: c394940a72c5958b931603dd49e3e5a06fed1278
+    new: edbdf48284025b1a8243254ad46bd903d3e709e8
+  - ref: refs/heads/testing
+    old: c394940a72c5958b931603dd49e3e5a06fed1278
+    new: edbdf48284025b1a8243254ad46bd903d3e709e8
