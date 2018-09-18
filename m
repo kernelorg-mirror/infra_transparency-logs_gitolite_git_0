@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Tue, 18 Sep 2018 15:03:31 -0000
-Message-Id: <160434845392.22617.11042562832302265254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
+Date: Tue, 18 Sep 2018 15:15:35 -0000
+Message-Id: <160434845402.22617.16582584484049466105@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: jkacur
+repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/stm32mp1-coresight
-    old: e654cf5bdc7ee2dfe6050fdbe7ee18f70006d972
-    new: ed468b00b101d377e6b88788f9e461c1b429928e
+  - ref: refs/heads/unstable/devel/latest
+    old: d1aad2489c484315565d151f9ce4ff2dd1c2bcab
+    new: f234e04e76e24d497754876f5e7c896dc9693f3e
