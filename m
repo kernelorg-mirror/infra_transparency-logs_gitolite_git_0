@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 18 Sep 2018 10:25:42 -0000
-Message-Id: <160434844725.22617.12761942620022601073@gitolite.kernel.org>
+Date: Tue, 18 Sep 2018 10:26:25 -0000
+Message-Id: <160434844736.22617.17166683510730619333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: sudeep.holla
 repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
   - ref: refs/heads/for-next/vexpress-dt
-    old: 9e19632146250aed3e7849fa050b47666e1799eb
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 1435696556e46a7dc22a4b2fb1a9a68ae75591c2
