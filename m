@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 18 Sep 2018 10:47:52 -0000
-Message-Id: <160434844810.22617.7248196501472875687@gitolite.kernel.org>
+Date: Tue, 18 Sep 2018 10:48:26 -0000
+Message-Id: <160434844819.22617.4895589219568679001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sudeep.holla
 repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/vexpress-updates-4.20
-    old: 0000000000000000000000000000000000000000
-    new: 93b9b818ef0b077af74dd0acaa4f4dd0f0b1daf6
+  - ref: refs/tags/scmi-update-4.19
+    old: 9cfd69a4b341a560f7f86daa9ba20140b8afa4c3
+    new: 0000000000000000000000000000000000000000
