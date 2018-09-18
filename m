@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Tue, 18 Sep 2018 02:04:40 -0000
-Message-Id: <160434844373.22617.9929472834155957715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Tue, 18 Sep 2018 02:14:43 -0000
+Message-Id: <160434844384.22617.2287824654818185834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/libxfs-4.19-sync
-    old: 0000000000000000000000000000000000000000
-    new: b53f01662c46175cf34bb7dd71c0a5ac3810307b
+  - ref: refs/heads/jd/wireguard
+    old: 00b79f53c8b68a2b7f9ecfb45ab7c1ab11b3227c
+    new: 3ff347e625bdd7e4bc0598be72d89f869e33abe8
