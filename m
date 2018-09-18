@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
-Date: Tue, 18 Sep 2018 17:28:16 -0000
-Message-Id: <160434845667.22617.10980009272431595835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 18 Sep 2018 17:30:45 -0000
+Message-Id: <160434845675.22617.15851867980087606519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/ostr/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/for-linus-4.19c
-    old: 58a57569904039d9ac38c0ff2a88396a43899689
-    new: 01de634f39946c4dace41e4d14c5558ee3f729d2
+  - ref: refs/heads/gpio-driver-h
+    old: da833946a1dfd7b454e50b09e4554fe6d5ebfab3
+    new: d7443587f7d586cc1100e014e0e3fdcfd6fd6ac2
