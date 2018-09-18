@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/xfs/xfs-documentation
-Date: Tue, 18 Sep 2018 21:11:42 -0000
-Message-Id: <160434845916.22617.4511337540414145157@gitolite.kernel.org>
+Date: Tue, 18 Sep 2018 21:13:18 -0000
+Message-Id: <160434845925.22617.16966465747409502382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/fs/xfs/xfs-documentation
 changes:
-  - ref: refs/tags/2018-09-18
-    old: 0000000000000000000000000000000000000000
-    new: c044d9c4db3af6a67cf6182a21ca1999838dc729
+  - ref: refs/heads/master
+    old: d19d47c7191ad41cb5ada34cb1b6e5dee93ba208
+    new: 8d7dcecc47738deb36cfb0ac7e6f2f4a78b3cde2
