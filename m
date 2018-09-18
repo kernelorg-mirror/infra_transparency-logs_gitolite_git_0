@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 18 Sep 2018 22:48:52 -0000
-Message-Id: <160434846137.22617.616612726482341139@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Tue, 18 Sep 2018 22:48:55 -0000
+Message-Id: <160434846148.22617.14152195282201496166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip
-    old: 1a466bdd71392c2b7a16f0536a52f199f1ddb0ef
-    new: 83372920875ce3a5e6dee43ec897d1fd49959d04
+  - ref: refs/heads/siginfo-testing
+    old: 4e9915dd922efc417d1d0ea9993c9500044d960e
+    new: bf1c606b1df2c1bd16078dbe395859f1fa1a57e7
