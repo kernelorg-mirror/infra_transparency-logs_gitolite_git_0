@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 18 Sep 2018 21:31:49 -0000
-Message-Id: <160434845999.22617.18094619832348680943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Tue, 18 Sep 2018 21:33:30 -0000
+Message-Id: <160434846011.22617.14959974673431502428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/pci/enumeration
-    old: 848a6e8eebf735dbd882fe732d626d74f7f09013
-    new: 04cb3ae895d7efdc60f0fe17182b200a3da20f09
+  - ref: refs/tags/efi-urgent
+    old: 29f557a40adee6707fd8223db9014c46611a3d20
+    new: 22e550730b5698de8eda63519e77d88b156544e9
