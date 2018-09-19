@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 19 Sep 2018 09:42:37 -0000
-Message-Id: <160434846641.22617.11689910318399937652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+Date: Wed, 19 Sep 2018 10:08:48 -0000
+Message-Id: <160434846648.22617.8565198363516141722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
 changes:
-  - ref: refs/heads/master
-    old: a1b463d94afdae65ab5bfb192a58f1ceeb13679a
-    new: ccafadb7c58865f73d209fcfc74483be96cdf64d
+  - ref: refs/heads/release/LinuxCore28
+    old: 30c10925a53fdeb536d943e964d738cc66fb1d62
+    new: 4f34ccd15775fbd864ba66ca560fe4578445b8a7
