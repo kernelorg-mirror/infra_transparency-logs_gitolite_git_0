@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Wed, 19 Sep 2018 22:43:52 -0000
-Message-Id: <160434847866.22617.17118864124904972750@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 19 Sep 2018 22:49:05 -0000
+Message-Id: <160434847877.22617.12660877237907472308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
   - ref: refs/heads/master
-    old: 860e74fcbff2f4ed482d72c5e262d6539efa8f7f
-    new: 9064d89bbda92f447bf3efebf71b7f95cfafb8b9
+    old: a020341d9304359c804b81b8bd72a3320db5948c
+    new: 6437a4dbf67e29619a28071fd7f2e5f0ac8511a1
