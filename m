@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 19 Sep 2018 18:04:52 -0000
-Message-Id: <160434847220.22617.9087119226929422731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 19 Sep 2018 18:18:04 -0000
+Message-Id: <160434847228.22617.13624535563265712406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/devel
-    old: d2c1b588f606af77594565ec9107f4b625146118
-    new: 9cd679413552439726452392fef519a1e2380aed
-  - ref: refs/heads/fixes
-    old: 7e0b8f41974d18627f191f604cb9688e364d4cad
-    new: 19a4fbffc94e41abaa2a623a25ce2641d69eccf0
+  - ref: refs/heads/wip/jgg-for-next
+    old: 9a59739bd01f77db6fbe2955a4fce165f0f43568
+    new: 0099103926b68e6675a1be4644848f5b1c1b6f97
