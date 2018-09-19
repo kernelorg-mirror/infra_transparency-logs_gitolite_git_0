@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 19 Sep 2018 22:20:07 -0000
-Message-Id: <160434847805.22617.8221339963990337160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 19 Sep 2018 22:20:17 -0000
+Message-Id: <160434847817.22617.7415510941718888657@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/gpio-descriptors-mmc-cd-wp
-    old: 0000000000000000000000000000000000000000
-    new: fcf12e570a8286150c15701bc1d8e82ce37c9f77
+  - ref: refs/heads/dev
+    old: df39ea1481d7e3fc732eb942d90fc36e9b215f2a
+    new: 18076be74c95f8de28862242683dd92547742622
