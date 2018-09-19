@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 19 Sep 2018 02:00:55 -0000
-Message-Id: <160434846253.22617.9826969256343684561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 19 Sep 2018 02:02:25 -0000
+Message-Id: <160434846261.22617.17220802340643544863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/for-next
-    old: c349d3926a8a11f5eb2c7394938f966a85178dd5
-    new: 716059bc01ff06f81f518f088ad3c6acb996ee3c
+  - ref: refs/heads/master
+    old: 8b95d6e939ae69dcf4b45e3ae8a4f6cc5ecfdb94
+    new: c95c0bb67f3670ce1a1dc7e166a419693dfa2924
