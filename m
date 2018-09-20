@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 20 Sep 2018 17:41:31 -0000
-Message-Id: <160434849591.22617.1898107587108631750@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 20 Sep 2018 17:41:42 -0000
+Message-Id: <160434849601.22617.5186923287316150824@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 005b8f669d4f111a8e1b9483a63f6ef351e49c7b
-    new: e030e5f76798d13ad8af2f784140f21bc61e9e68
+    old: 111af84d91bc3b14af0420fc91c03356798bc7d5
+    new: 6b1c716324272e353328f5116ca7bf7f7f2ba10d
