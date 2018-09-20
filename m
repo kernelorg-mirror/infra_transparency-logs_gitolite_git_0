@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 20 Sep 2018 14:17:56 -0000
-Message-Id: <160434849072.22617.7690744794110526223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 20 Sep 2018 14:19:42 -0000
+Message-Id: <160434849080.22617.605175894846428570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: clrkwllms
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/perf/core
-    old: bb58d5b23c4318d0e28163b06d360c3e42d3cb18
-    new: 1b906367f626548267e344fb7874f1a1d6a2f294
+  - ref: refs/heads/master
+    old: 91874ecf32e41b5d86a4cb9d60e0bee50d828058
+    new: 1ffaddd029c867d134a1dde39f540dcc8c52e274
