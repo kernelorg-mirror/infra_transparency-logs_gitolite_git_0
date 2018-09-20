@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Thu, 20 Sep 2018 09:27:24 -0000
-Message-Id: <160434848513.22617.9930472972226467242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Thu, 20 Sep 2018 09:37:55 -0000
+Message-Id: <160434848521.22617.10343351025289901943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/master
-    old: 0ccf2464c1279d6d9edca0148d21ce956bb7e095
-    new: c7a2dc65ec036e500c0b5bcb67bf9629573a7c96
+  - ref: refs/heads/for-next
+    old: 1c3d7b0364f0730a8a64801dd07a589bbac06671
+    new: 457b42f0aa1c397745ada6083bf81b9479ab19fe
