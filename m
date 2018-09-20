@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 20 Sep 2018 07:51:41 -0000
-Message-Id: <160434848393.22617.3113404069600192199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Thu, 20 Sep 2018 07:56:37 -0000
+Message-Id: <160434848404.22617.6298341808966672399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/pull_tests
-    old: eb9a29f9e585044ec71e82d815298ad7e4908858
-    new: d82920849f305a83b893a90eca6391de411d77ef
+  - ref: refs/heads/dt-for-v4.20
+    old: 1657df17f0d5567e264d25d7ef0eb661726e2e5c
+    new: 3368e06e2a91a65cff59e520acc51b9adf4900bf
