@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 20 Sep 2018 12:28:19 -0000
-Message-Id: <160434848854.22617.5340987402245905479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
+Date: Thu, 20 Sep 2018 12:30:06 -0000
+Message-Id: <160434848865.22617.16180577106300455015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: ash
+repo: pub/scm/linux/kernel/git/ash/stm
 changes:
-  - ref: refs/heads/master
-    old: 251e171e511033cc56eb0dc1d4ae785725f3e017
-    new: 78686983e072bfd405c56fe18a45331dfedaeeef
+  - ref: refs/heads/stm-dev
+    old: 72ef0f24d587d38f235334aef69afe611bba0d16
+    new: e5596e7f1d4733bf0508990d74b9aba265b3b714
