@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 20 Sep 2018 15:49:48 -0000
-Message-Id: <160434849326.22617.15749882510407409866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Thu, 20 Sep 2018 15:49:55 -0000
+Message-Id: <160434849337.22617.17787095079797881727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/master
-    old: 59162e43632aa571b2466c0883b6cee17c402965
-    new: 9f747730a8f6a1e6c3dbfb9260b12dc95e5a9c92
+  - ref: refs/heads/stm32-next
+    old: b2e561549938a2563bd1136464718c641d48d724
+    new: 64d5f111be33223ab134d9439351b06113ac2eec
