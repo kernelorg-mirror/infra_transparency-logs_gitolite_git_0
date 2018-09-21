@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Fri, 21 Sep 2018 14:01:48 -0000
-Message-Id: <160434851050.22617.2531176720497905178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 21 Sep 2018 14:03:38 -0000
+Message-Id: <160434851058.22617.15855996009608570283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/stm32-dt-for-v4.20
-    old: 0000000000000000000000000000000000000000
-    new: 34b66f38f32cee0b5b6f62615503b8c3198d0b78
+  - ref: refs/tags/for-linus
+    old: b45ce141f760deb1e7be9f5a4f327229787a742e
+    new: e7c23b090ae6313e7ee322213e8bef2093444b86
