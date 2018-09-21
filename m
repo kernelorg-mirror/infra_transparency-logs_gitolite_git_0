@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Fri, 21 Sep 2018 19:55:56 -0000
-Message-Id: <160434851700.22617.953476024171138363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Fri, 21 Sep 2018 20:12:23 -0000
+Message-Id: <160434851711.22617.17182612347614395985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/kill-mmap-sem-v2
-    old: 0000000000000000000000000000000000000000
-    new: 7fb41d5ba42abe15fa97e2c73589291fcc61035f
+  - ref: refs/heads/master
+    old: a635c0aeeb286d686b08084803805991c92553e7
+    new: f178ad0e1ec08eb1ea058f062d676323aa47946c
