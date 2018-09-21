@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Fri, 21 Sep 2018 11:06:04 -0000
-Message-Id: <160434850893.22617.15010221588212620214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Fri, 21 Sep 2018 11:18:18 -0000
+Message-Id: <160434850901.22617.2401978562445368565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 55dbf290bc3c38d0060462fb6968a80f9b885d67
-    new: e6f6ba41822afd3f4f5fa1455e4607efa518d8c6
-  - ref: refs/tags/ath-201809211050
-    old: 0000000000000000000000000000000000000000
-    new: e6f6ba41822afd3f4f5fa1455e4607efa518d8c6
+    old: e0e6d96d696349c69cffd72a9c4eaf3be3dd22d5
+    new: 4be697e5c19f18a17ec18368ded0787d6f32baf5
