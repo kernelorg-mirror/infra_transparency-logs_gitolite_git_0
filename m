@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Fri, 21 Sep 2018 05:20:01 -0000
-Message-Id: <160434850583.22617.6369215526530825430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Fri, 21 Sep 2018 05:29:56 -0000
+Message-Id: <160434850593.22617.13189434248097754221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/todo
-    old: 0164aa39800b78049ce5e494dd3075e05b8ef32a
-    new: 722746685bce03f223ed75febe312495e6c139da
+  - ref: refs/heads/master
+    old: 24568b47d48ec8c906fd0f589489a08b17e1edca
+    new: 13cc6f48c7434ce46ba6dbc90003a136a263d75a
