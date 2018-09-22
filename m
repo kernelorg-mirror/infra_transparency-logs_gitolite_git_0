@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-actions
-Date: Sat, 22 Sep 2018 13:56:20 -0000
-Message-Id: <160434852519.22617.14856796452499116764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 22 Sep 2018 14:14:33 -0000
+Message-Id: <160434852530.22617.2504548616698138323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-actions
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/v4.20/s900-sps-bindings
-    old: 0000000000000000000000000000000000000000
-    new: 6772b10acbc32a3a51aa3def9bab363d657c17cf
+  - ref: refs/heads/master
+    old: ac1e7c35a56978d17ee981ff6df813cef5a9fcb5
+    new: ed950c8933bf94c206a53d0071f34917090eeeda
