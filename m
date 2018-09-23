@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Sun, 23 Sep 2018 15:03:40 -0000
-Message-Id: <160434852937.22617.8504929517861613195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Sun, 23 Sep 2018 15:03:38 -0000
+Message-Id: <160434852948.22617.5301102292135401539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/tags/mfd-fixes-4.19
-    old: 0000000000000000000000000000000000000000
-    new: 5370ad7b88c7c791237f05543692ecdd29264b92
+  - ref: refs/heads/jd/wireguard
+    old: 3ff1c937bdba9ba00ec5955754d390c1413e5e63
+    new: 5eb321f17bc68242ecd82cf2e49ae1c8242a6a0b
