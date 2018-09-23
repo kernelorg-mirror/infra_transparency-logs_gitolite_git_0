@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Sun, 23 Sep 2018 16:51:01 -0000
-Message-Id: <160434853035.22617.8188552136787728421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 23 Sep 2018 17:47:40 -0000
+Message-Id: <160434853047.22617.9196971582930524232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: gregkh
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/jd/andy-is-best-maybe
-    old: 3a004c2095d21126b3b22b5caf248af0b351fa25
-    new: 193c75255729b0a9b0ef91b9c86de3823b4352e2
+  - ref: refs/heads/master
+    old: d02771fb166274e75ebda8aefc86ea2816416165
+    new: 6bf4ca7fbc85d80446ac01c0d1d77db4d91a6d84
