@@ -1,43 +1,40 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 24 Sep 2018 00:04:41 -0000
-Message-Id: <160434853387.22617.16597933231225503303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
+Date: Mon, 24 Sep 2018 00:58:37 -0000
+Message-Id: <160434853394.22617.9867332032546787317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: gerg
+repo: pub/scm/linux/kernel/git/gerg/m68knommu
 changes:
-  - ref: refs/heads/for-greg/3.18-2
-    old: 10561113d3f66056a3c563c834d5f6074359b0c6
-    new: ed200e5afd4822112d5f8b95d644065458f6e64d
-  - ref: refs/heads/for-greg/3.18-3
-    old: 7058136ea11e4f5b2d0d65f6f6dbb714d2beec42
-    new: f3d54e42321ad9463ec0a630704604e37bf05df1
-  - ref: refs/heads/for-greg/4.14-2
-    old: f13904f8e98d4def288baaa1179fc538b4515be7
-    new: c4f07ccda48a4b882d9da4cf68f03534f46b011a
-  - ref: refs/heads/for-greg/4.14-3
-    old: 64190d73856692f63af6becf8787c94a2df34432
-    new: c60537ff5e248ed4093907df55c3682936f83c7f
-  - ref: refs/heads/for-greg/4.18-2
-    old: 2945e0bb4777c6de0836402fb9070683d925354b
-    new: db71efe3d8bc624327eb3fecc7c602da9d697162
-  - ref: refs/heads/for-greg/4.18-3
-    old: 77d141736c922f90410b6acf877fe335335d9571
-    new: be0b5931c088eb8538dd163932aa4fdd16f917d3
-  - ref: refs/heads/for-greg/4.4-2
-    old: 53f11a6c304cc0f34458e46b1b21ad5f792c86e4
-    new: 228718fd17cdfc86fa562d6f0543bcccee9a0889
-  - ref: refs/heads/for-greg/4.4-3
-    old: 86d8d800d31c13b8c14a5a18da2ec8715da5fe0a
-    new: c0d8d51a08c6a7fabf8e1216ec75edb0c7be0487
-  - ref: refs/heads/for-greg/4.9-2
-    old: a51a7558c400947e3056c324a65190deb687eaa0
-    new: b4f05e6cca8b517224a5dacb1c88e759ae03bc0c
-  - ref: refs/heads/for-greg/4.9-3
-    old: bb180cbca65d450c5bd1b0e10995ef5eb56ff1e1
-    new: dfa586b9a9c53deedce9b0c7776dd0b9129cedd2
+  - ref: refs/heads/armnommu
+    old: e3417358549a88b0c5a20735b9ef4a9eca7d6542
+    new: 1c386fe1acf000d86104704af481354ef2f076bb
+  - ref: refs/heads/cf
+    old: 7876320f88802b22d4e2daf7eb027dd14175a0f8
+    new: 6bf4ca7fbc85d80446ac01c0d1d77db4d91a6d84
+  - ref: refs/heads/cfmmu
+    old: 7876320f88802b22d4e2daf7eb027dd14175a0f8
+    new: 6bf4ca7fbc85d80446ac01c0d1d77db4d91a6d84
+  - ref: refs/heads/for-linus
+    old: 7876320f88802b22d4e2daf7eb027dd14175a0f8
+    new: 6bf4ca7fbc85d80446ac01c0d1d77db4d91a6d84
+  - ref: refs/heads/for-next
+    old: 9b340567a25cd106a48b218982e17b543218ea10
+    new: bbd4744f8a2715c4aa57a46f6d360000e645d5c3
+  - ref: refs/heads/master
+    old: 7876320f88802b22d4e2daf7eb027dd14175a0f8
+    new: 6bf4ca7fbc85d80446ac01c0d1d77db4d91a6d84
+  - ref: refs/remotes/origin/HEAD
+    old: 7876320f88802b22d4e2daf7eb027dd14175a0f8
+    new: 6bf4ca7fbc85d80446ac01c0d1d77db4d91a6d84
+  - ref: refs/remotes/origin/master
+    old: 7876320f88802b22d4e2daf7eb027dd14175a0f8
+    new: 6bf4ca7fbc85d80446ac01c0d1d77db4d91a6d84
+  - ref: refs/tags/v4.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: cb786f94f5dacf1c20dc0b1f6b0c11edaa791554
