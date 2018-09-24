@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Mon, 24 Sep 2018 15:11:49 -0000
-Message-Id: <160434854233.22617.9839951416205189186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 24 Sep 2018 15:16:44 -0000
+Message-Id: <160434854242.22617.973026168561211623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/siginfo-testing
-    old: d2f47840a3730c8825f5462dd5d95428ab41ea63
-    new: f5670ffb9d0b26766f70bf875725e6a7107316fe
+  - ref: refs/tags/socfpga_updates_for_v4.20_part2
+    old: 0000000000000000000000000000000000000000
+    new: 881a1d3958e9d2aaef929f94ec390046ac37bcdf
