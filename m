@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Mon, 24 Sep 2018 13:55:27 -0000
-Message-Id: <160434854176.22617.557202880236244641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Mon, 24 Sep 2018 14:22:00 -0000
+Message-Id: <160434854183.22617.4803742225286912989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/master
-    old: 6bf4ca7fbc85d80446ac01c0d1d77db4d91a6d84
-    new: 02214bfc89c71bcc5167f653994cfa5c57f10ff1
+  - ref: refs/heads/ibpb-stibp
+    old: fb0f986f4344a94111567f9185ce2ad44cdf8f81
+    new: 2aae51e28daae701f17b39b40508d13afdd61694
