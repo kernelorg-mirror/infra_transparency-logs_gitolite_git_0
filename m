@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Mon, 24 Sep 2018 20:01:45 -0000
-Message-Id: <160434854745.22617.1362748173178312063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 24 Sep 2018 20:02:48 -0000
+Message-Id: <160434854755.22617.7976953593507909861@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/at91/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/tags/at91-4.19-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 13a76654ff6159477ae95a384488eef7dccd7931
+  - ref: refs/heads/master
+    old: 5f1cd11c3f540afe622a09423c48b59d5e1312e4
+    new: b998d469d3e7c4810541767d2814a217ec68c7cc
