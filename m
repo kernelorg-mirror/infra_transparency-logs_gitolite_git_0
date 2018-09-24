@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 24 Sep 2018 09:31:12 -0000
-Message-Id: <160434853825.22617.8238417055214665751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 24 Sep 2018 09:46:30 -0000
+Message-Id: <160434853833.22617.16253176065446759963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/for-4.20/logitech-highres
-    old: 3fe1d6bbcd16f384d2c7dab2caf8e4b2df9ea7e6
-    new: 5fe2ccbef9d7aecf5c4402c753444f1a12096cfd
-  - ref: refs/heads/for-next
-    old: e5b5085f81cea0c13b527dbd1f9608111f80f4e8
-    new: 9063a1566135da688d92526e836afe77d594a13a
-  - ref: refs/heads/for-4.20/ish
+  - ref: refs/tags/thunderbolt-fixes-for-v4.19-rc6
     old: 0000000000000000000000000000000000000000
-    new: dc4e05d079591c6f69bb28a07bcc13d4f1c9993b
+    new: 144335c8df75318d03dcda233cc501c8f81fa2d2
