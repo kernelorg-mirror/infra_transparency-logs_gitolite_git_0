@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Mon, 24 Sep 2018 19:32:08 -0000
-Message-Id: <160434854680.22617.6739040322385127233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 24 Sep 2018 19:37:21 -0000
+Message-Id: <160434854691.22617.5817580788755613610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/jd/wireguard
-    old: 3983b76709013c17412b5dfd125c6732627fac2b
-    new: 9f57652b69022e610143e81993965d7b88608063
-  - ref: refs/tags/big_key_rewrite
-    old: 368bf448b9ac1cebe117a370353f8a2b6c9b5624
-    new: bacecd7c2b90b24c6e8e45c45d8e1dd099da11c8
-  - ref: refs/tags/wireguard
-    old: b2f1b02e16cd4fdf25fdffbd8318b1d6708ab67a
-    new: a8d53eb997c409d2ff6eaa0b9430976d4ee93f83
+  - ref: refs/heads/for-next
+    old: bb1ab27a69d42be0d300ed8d69d0609efe41aa51
+    new: 5407bfa14e99705ab6dfe67cc279d0c8548d4ee4
+  - ref: refs/heads/master
+    old: a83f87c1d2a93a8fd2413ce8f410b69848db0fd5
+    new: 6bf4ca7fbc85d80446ac01c0d1d77db4d91a6d84
+  - ref: refs/heads/v4.20-armsoc/dts32
+    old: 131c3eb428ccd5f0c784b9edb4f72ec296a045d2
+    new: a2df0984e73fd9e1dad5fc3f1c307ec3de395e30
+  - ref: refs/heads/v4.20-armsoc/dts64
+    old: 86ea9dc8c57f8dfa2380399fddf6b1ca87907305
+    new: 2ed30cfcf866f657349bf9f54a017a957cd98378
