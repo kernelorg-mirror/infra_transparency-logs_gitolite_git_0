@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Mon, 24 Sep 2018 19:40:35 -0000
-Message-Id: <160434854702.22617.18111457250987718194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Mon, 24 Sep 2018 19:47:01 -0000
+Message-Id: <160434854713.22617.1485151142414164856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/master
-    old: 7eb59602df4458472dbfcb03e71e30d23992997d
-    new: e4873dea5a09d9d277f0ca11e11c3ce9c0a2c946
+  - ref: refs/tags/drivers_soc_for_4.20
+    old: 0000000000000000000000000000000000000000
+    new: 58bcd9221ae21f01df214693a8367c97be2e9370
