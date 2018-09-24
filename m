@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 24 Sep 2018 12:04:08 -0000
-Message-Id: <160434854051.22617.10259339884662178240@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Mon, 24 Sep 2018 12:13:06 -0000
+Message-Id: <160434854059.22617.15453240203041988189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 3dce61f9fd45fffea89c5255810f50d06d33a8d4
-    new: 025a093ece652af93d27e1b8343ceeefe5dcf219
+  - ref: refs/heads/siginfo-testing
+    old: f600e54193fb60c324407c16ca2427de41f22097
+    new: 7ba3cfd068b98b46f73ee3e1fca20a87bc8b71aa
