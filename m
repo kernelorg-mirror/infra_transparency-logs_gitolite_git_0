@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Tue, 25 Sep 2018 19:41:20 -0000
-Message-Id: <160434856739.22617.8270042053008717989@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 25 Sep 2018 19:44:03 -0000
+Message-Id: <160434856748.22617.11317354838434856005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/jd/wireguard
-    old: 2feaf1feb6abb8015aa1f90ea223175b70a97020
-    new: d0a6f54cd082e0befec28fda74c8df8b6fe1ee0a
-  - ref: refs/tags/big_key_rewrite
-    old: 570758f540b1bfbf2463ad12f53b3954995f05b1
-    new: a4af9dfceab046ba42debf1703e859c2f727a81d
-  - ref: refs/tags/wireguard
-    old: ad84abc51d9eba993be5e55f90b678ed16a879c8
-    new: 2a1fd260c5f23b4e6fbf2b60b16c97ce12967959
+  - ref: refs/heads/rawhide
+    old: a3918a13e4d66d3e4f23ed96cd6c50d43d2d6c66
+    new: aeac5fbdacd41f58fff0b308b269f3c95ffa3276
+  - ref: refs/tags/kernel-4.19.0-0.rc5.git1.1.fc30
+    old: 0000000000000000000000000000000000000000
+    new: aeac5fbdacd41f58fff0b308b269f3c95ffa3276
