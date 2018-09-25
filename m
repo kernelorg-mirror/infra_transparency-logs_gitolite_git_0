@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Tue, 25 Sep 2018 10:45:30 -0000
-Message-Id: <160434855506.22617.2731296909896274987@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 25 Sep 2018 10:50:22 -0000
+Message-Id: <160434855517.22617.100039651572441116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/at91/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/tags/at91-4.20-defconfig
-    old: 0000000000000000000000000000000000000000
-    new: 72174afec3f85bc9051659463abebddc45a2da2d
+  - ref: refs/heads/gmsl/v3
+    old: 656fb3660d3f461472a8c4e789daa2cc559213f8
+    new: 182ca689363032e9fc10f6d1807628624428f50f
