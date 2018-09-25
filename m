@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 25 Sep 2018 14:29:02 -0000
-Message-Id: <160434855793.22617.5719977463235786880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Tue, 25 Sep 2018 14:29:46 -0000
+Message-Id: <160434855801.22617.7223531019356996889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/gmsl/for-renesas-drivers
-    old: ce0f47869435ceb04ac028e3d1ecd22c9311b3bb
-    new: c060f6152dde5f799706e6db67509795b251022f
-  - ref: refs/heads/gmsl/v3
-    old: 54d39ee49668cf2ab2d10181b5ba7bb13621bc00
-    new: e083847cef5ae017dc1d31d65fd58a15794f3bf0
+  - ref: refs/heads/jd/wireguard
+    old: ccb364669b8edda96351d8e102520d5b674c8149
+    new: 372c5eeab6bf6b4bf58a77fc57507fa522ea7aca
+  - ref: refs/tags/big_key_rewrite
+    old: 195552ce85d5ea5fa14d2ca2a9ecbbd9ad4ea981
+    new: f4f3c72254518d3e3157e8b85847b62499f02128
+  - ref: refs/tags/wireguard
+    old: 174fa643f1bc3eded88afaf997a67475b496851a
+    new: 3badf9152c3e2c3113f39eda508a3bc644324ba5
