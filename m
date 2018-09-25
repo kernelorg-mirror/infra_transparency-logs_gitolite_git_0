@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 25 Sep 2018 14:57:32 -0000
-Message-Id: <160434855999.22617.5762056541541302267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 25 Sep 2018 15:08:33 -0000
+Message-Id: <160434856006.22617.9727814010056304987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 8bd8ff3c09ee22d72fb7e4f20aa93911a3338281
-    new: f937f404bb91eda63a7257eb44f878e7d1bff41c
+  - ref: refs/heads/virtio-ccw
+    old: 0000000000000000000000000000000000000000
+    new: 1fd7ccf82385b3b14e4b3f009a82ada17ddc1e6f
