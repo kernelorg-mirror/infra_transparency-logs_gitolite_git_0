@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 25 Sep 2018 07:01:58 -0000
-Message-Id: <160434855213.22617.10338703752134778914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
+Date: Tue, 25 Sep 2018 07:11:26 -0000
+Message-Id: <160434855220.22617.12764545612761575195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-bsp
 changes:
-  - ref: refs/heads/clk-renesas
-    old: 7c0043c0a48c18fccd43e5cd9f45751316564647
-    new: 9ef5e0370d3834a1ff11e22ae0a3220330890d36
-  - ref: refs/heads/clk-renesas-for-v4.20
-    old: 7c0043c0a48c18fccd43e5cd9f45751316564647
-    new: 9ef5e0370d3834a1ff11e22ae0a3220330890d36
+  - ref: refs/tags/rcar-3.7.1
+    old: 0000000000000000000000000000000000000000
+    new: 99723e48b04ff5f0176043f52ecc51cd42a3b2e0
+  - ref: refs/heads/v4.14/rcar-3.7.1
+    old: 0000000000000000000000000000000000000000
+    new: 4aea67d57b3a58113bc1b40ccec757556573c479
+  - ref: refs/tags/rcar-3.7.2.rc3
+    old: 0000000000000000000000000000000000000000
+    new: 0d6a42d7820943579a840b0b2585afdf02d2b651
+  - ref: refs/heads/v4.14/rcar-3.7.2.rc3
+    old: 0000000000000000000000000000000000000000
+    new: a259daf4b67ac3cee55ef4df7686128a108612f3
