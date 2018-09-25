@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Tue, 25 Sep 2018 11:46:06 -0000
-Message-Id: <160434855577.22617.15669810253391380967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 25 Sep 2018 12:07:16 -0000
+Message-Id: <160434855588.22617.3356841475841649422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/backports/backports
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/master
-    old: ea1a8eb9339ab613c9771962d9879085b42cfb39
-    new: 6a4f9f9377d15939f03eafed99e85cc5bc867c8f
+  - ref: refs/heads/rvd/chacha20-mips32r2-reduction-2
+    old: babdf2a62b112a87d53beb0619a9f34253ee4082
+    new: 254f7beaae25e466a89131474159a2e328909b01
