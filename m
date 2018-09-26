@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 26 Sep 2018 22:52:15 -0000
-Message-Id: <160434859035.22617.11595372933217388392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 26 Sep 2018 22:55:52 -0000
+Message-Id: <160434859047.22617.16577950662576488094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/pu
-    old: 4b748f5026d3daac207254e6bfebe0ba79e93eea
-    new: afab0e3f0858806ad37bd992f7e6f85e129a5512
+  - ref: refs/heads/master
+    old: b2ec0c350ae24a3c946d550e2d9a61dae5f6513d
+    new: e6bf22f8c958604f72cce332e3d4f46a45520bd9
