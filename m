@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 26 Sep 2018 05:56:59 -0000
-Message-Id: <160434857315.22617.4547763121358719087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 26 Sep 2018 06:34:17 -0000
+Message-Id: <160434857325.22617.15029709133564621743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 8b7a6ebdd4a527374cd397b18f00c5a1cb9caf32
-    new: 9aa0219c6a4cdb18c18e1b7b18202274ca802ccc
-  - ref: refs/tags/next-20180926
-    old: 0000000000000000000000000000000000000000
-    new: 07eb1a5fd74c8120466a39b1c275ae9747823bc3
+    old: fa517799b456bf6b9854dffb5add536359b594b1
+    new: 55323cd1f410349ab9a04bc9694d49459561c4fa
