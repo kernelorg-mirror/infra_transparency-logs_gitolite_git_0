@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Wed, 26 Sep 2018 07:36:35 -0000
-Message-Id: <160434857554.22617.3091730106899132228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Wed, 26 Sep 2018 07:40:12 -0000
+Message-Id: <160434857565.22617.3879875944725656052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/apv11
-    old: a71dfdfe8c86053b64157b329d99f951222cc108
-    new: 6957071f717cc1cbe176d78edab4edbbfc9c6e22
+  - ref: refs/heads/next
+    old: 99c7c7364b714e1de54a25c3642d991de1675e27
+    new: 566b388440bb61447df7cdf5f4508a0fce493e00
