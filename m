@@ -1,58 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Thu, 27 Sep 2018 07:31:40 -0000
-Message-Id: <160434859594.22617.9669999893391539970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 27 Sep 2018 08:00:04 -0000
+Message-Id: <160434859606.22617.10108770344331979235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/realview-dts
+  - ref: refs/heads/irq/gicv3-kdump-old
     old: 0000000000000000000000000000000000000000
-    new: 016add12977bcc30f77d7e48fc9a3a024cb46645
-  - ref: refs/tags/realview-dts-v4.20
-    old: 0000000000000000000000000000000000000000
-    new: 3c1b6014cd399b4e5aa59babeac8c865fe540da1
-  - ref: refs/tags/v4.18
-    old: 0000000000000000000000000000000000000000
-    new: 85262cb1fbc5cc267b3c86bc162a02dedd219548
-  - ref: refs/tags/v4.18-rc2
-    old: 0000000000000000000000000000000000000000
-    new: fb87fcb6b1ae28324b266e48281eed938d6f9f42
-  - ref: refs/tags/v4.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b976618f9aab4783db47d1ab6d40201807e388e8
-  - ref: refs/tags/v4.18-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a4246a64e18f55e7dced22acf8a71f3b8401bd18
-  - ref: refs/tags/v4.18-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 1383782787b75342dcbc1b0c67b510a0ac1c1c11
-  - ref: refs/tags/v4.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 8734478edfd20d9ee223ea24afb38187d2a8c939
-  - ref: refs/tags/v4.18-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 71257c9661c8053cc071fcd7eb2d14549161509c
-  - ref: refs/tags/v4.18-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9331534f9b0bc629c3e77677439636736447cf84
-  - ref: refs/tags/v4.19-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
-  - ref: refs/tags/v4.19-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f703a4f77147a05a73d889992bd6b02a152d84d6
-  - ref: refs/tags/v4.19-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 549008abfd88f89951ac70c8bf78a27a726d7478
-  - ref: refs/tags/v4.19-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5f552f3827718b54ef7a5737d4915258cccdff65
-  - ref: refs/tags/v4.19-rc5
-    old: 0000000000000000000000000000000000000000
-    new: cb786f94f5dacf1c20dc0b1f6b0c11edaa791554
+    new: 19db3cdc8acf17e36c0257e3c2a72e3741f04601
