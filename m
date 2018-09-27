@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Thu, 27 Sep 2018 18:21:17 -0000
-Message-Id: <160434860524.22617.13672606869825903602@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Thu, 27 Sep 2018 18:24:13 -0000
+Message-Id: <160434860535.22617.9685476818278447680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: 2823c8716c687d6c7e261a3a02b3cab43809fe9c
-    new: 3baafeffa48a12b3cec9a0b6d4049fba02d53cea
+  - ref: refs/heads/fixes
+    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+    new: 7876320f88802b22d4e2daf7eb027dd14175a0f8
