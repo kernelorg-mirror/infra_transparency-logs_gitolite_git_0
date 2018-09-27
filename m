@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Thu, 27 Sep 2018 18:24:13 -0000
-Message-Id: <160434860535.22617.9685476818278447680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 27 Sep 2018 18:25:05 -0000
+Message-Id: <160434860546.22617.16012847596862748709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/fixes
-    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
-    new: 7876320f88802b22d4e2daf7eb027dd14175a0f8
+  - ref: refs/heads/for-next
+    old: f9882bb5060b956a22c4ce6d477f9860128c0f08
+    new: c8b53d0c5eb89a5831b7a25f4bd5e742a85c293b
