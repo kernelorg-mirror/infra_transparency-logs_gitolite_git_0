@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jszhang/linux-berlin
-Date: Thu, 27 Sep 2018 08:15:53 -0000
-Message-Id: <160434859630.22617.13778115611127452408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 27 Sep 2018 08:17:01 -0000
+Message-Id: <160434859642.22617.14313752420031381392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jszhang
-repo: pub/scm/linux/kernel/git/jszhang/linux-berlin
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/berlin64-dt-for-v4.20
-    old: 0000000000000000000000000000000000000000
-    new: 08653d4f9a8789485d75a2a73b094c3ba0b0ff12
+  - ref: refs/heads/for-next
+    old: b3c30054dba87a79ff1ea0d091d51ef4820b6932
+    new: 0000000000000000000000000000000000000000
