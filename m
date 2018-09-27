@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 27 Sep 2018 22:27:43 -0000
-Message-Id: <160434861119.22617.18022552361406110679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 27 Sep 2018 22:34:47 -0000
+Message-Id: <160434861134.22617.6918707408864816373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 84f7ca1ffd7d88bff8e26d1f2d53d6fe1aaa1a28
-    new: 33be5732f1936c249be16af2255a72317afbd867
+  - ref: refs/tags/spi-find-by-node
+    old: 0000000000000000000000000000000000000000
+    new: 466446b1f2c6daa2a240543d5577ed9a232c7166
