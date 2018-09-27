@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 27 Sep 2018 09:06:40 -0000
-Message-Id: <160434859761.22617.15946485891174401478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
+Date: Thu, 27 Sep 2018 09:26:38 -0000
+Message-Id: <160434859770.22617.8351144313924068450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/bpf
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 9856db259fbe718e6dd4cc620adb18872bdcebdb
-    new: 00c1733d7f0d0d2d6e7f3a2198d63a99ca8be540
+  - ref: refs/heads/tls-for-review5
+    old: b9389ea374b04f2e1bbf777f2a0a5e95b4606e9f
+    new: caa3301b6df406e3a38c163118c8c97c3b7ad8a0
