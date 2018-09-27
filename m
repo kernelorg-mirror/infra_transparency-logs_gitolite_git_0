@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Thu, 27 Sep 2018 14:36:07 -0000
-Message-Id: <160434860245.22617.6071928432431743644@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Thu, 27 Sep 2018 14:43:56 -0000
+Message-Id: <160434860253.22617.14689899172207078428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
   - ref: refs/heads/master
-    old: c03f33ae1f0f5fc9b4f699b4373c8aa8585dfbfa
-    new: 9f9ffaf250a9d869f83a27415600a038928f8a07
+    old: a882c7b1ec0eac03b49f8306f1e5816a04abe125
+    new: 783a4a93b9f01d1e9de98ea7d318a7885382cefa
