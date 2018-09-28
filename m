@@ -1,28 +1,70 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 28 Sep 2018 10:18:11 -0000
-Message-Id: <160434862059.22617.4798040147494653119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan
+Date: Fri, 28 Sep 2018 10:22:24 -0000
+Message-Id: <160434862070.22617.12726517524808632517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: sschmidt
+repo: pub/scm/linux/kernel/git/sschmidt/wpan
 changes:
-  - ref: refs/heads/arm-dt-for-v4.20
-    old: 1c3bfe65199ab18c23612ca0d6baffe073475aa3
-    new: e0a39511dafd7e302a974f5cbdfc9c8afffa98d8
-  - ref: refs/heads/devel
-    old: 1dbd254abd5f1426789bc3eea5718b83ca9c19a7
-    new: f1384df74112bbdbdc9fd3bccd42fe3bb2732993
-  - ref: refs/heads/next
-    old: 4919ec130ffacc321f706c0035d8dd5e9bd68f9d
-    new: 2586035c01f6644a929699ee28c954ee2696ec99
-  - ref: refs/tags/renesas-devel-20180928-v4.19-rc5
+  - ref: refs/tags/v4.17
     old: 0000000000000000000000000000000000000000
-    new: e33f84bf557b013b5e2f2a687aa6e424949d2e54
-  - ref: refs/tags/renesas-next-20180928-v4.19-rc1
+    new: 42308afa917ad74c85ad01bad5ffbe04e7cc6f76
+  - ref: refs/tags/v4.17-rc4
     old: 0000000000000000000000000000000000000000
-    new: 8b6d5573c5f837f312fc258d3058bc810a53ad37
+    new: 757758d955574686dd47a12b9ff821ef496b21b8
+  - ref: refs/tags/v4.17-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 2710afc17affbc818249bf9a378423da6a97adb5
+  - ref: refs/tags/v4.17-rc6
+    old: 0000000000000000000000000000000000000000
+    new: f5a91149feade0213a7ec9dac8615f41f2f15027
+  - ref: refs/tags/v4.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 0504ece5232c8e66b5c2ef6c97c485e058ec7064
+  - ref: refs/tags/v4.18
+    old: 0000000000000000000000000000000000000000
+    new: 85262cb1fbc5cc267b3c86bc162a02dedd219548
+  - ref: refs/tags/v4.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 7f40f7193eaee45287374eed75ecfd5ba893f709
+  - ref: refs/tags/v4.18-rc2
+    old: 0000000000000000000000000000000000000000
+    new: fb87fcb6b1ae28324b266e48281eed938d6f9f42
+  - ref: refs/tags/v4.18-rc3
+    old: 0000000000000000000000000000000000000000
+    new: b976618f9aab4783db47d1ab6d40201807e388e8
+  - ref: refs/tags/v4.18-rc4
+    old: 0000000000000000000000000000000000000000
+    new: a4246a64e18f55e7dced22acf8a71f3b8401bd18
+  - ref: refs/tags/v4.18-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 1383782787b75342dcbc1b0c67b510a0ac1c1c11
+  - ref: refs/tags/v4.18-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 8734478edfd20d9ee223ea24afb38187d2a8c939
+  - ref: refs/tags/v4.18-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 71257c9661c8053cc071fcd7eb2d14549161509c
+  - ref: refs/tags/v4.18-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 9331534f9b0bc629c3e77677439636736447cf84
+  - ref: refs/tags/v4.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
+  - ref: refs/tags/v4.19-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f703a4f77147a05a73d889992bd6b02a152d84d6
+  - ref: refs/tags/v4.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 549008abfd88f89951ac70c8bf78a27a726d7478
+  - ref: refs/tags/v4.19-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5f552f3827718b54ef7a5737d4915258cccdff65
+  - ref: refs/tags/v4.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: cb786f94f5dacf1c20dc0b1f6b0c11edaa791554
