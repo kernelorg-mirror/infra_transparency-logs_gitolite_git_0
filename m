@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Fri, 28 Sep 2018 15:53:01 -0000
-Message-Id: <160434862814.22617.14384018845001471626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 28 Sep 2018 15:58:06 -0000
+Message-Id: <160434862825.22617.11108502366923003102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 1058abf806bb6579411fd633957ac235a8c78523
-    new: fc637d7476e8e6160a4d3f6391337b4e6e0a9488
+  - ref: refs/heads/omap/soc
+    old: 0000000000000000000000000000000000000000
+    new: 6e77137927639fad66e17c06b50fd319d6b59833
