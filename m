@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 28 Sep 2018 13:03:12 -0000
-Message-Id: <160434862343.22617.9511146105716333118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 28 Sep 2018 13:05:07 -0000
+Message-Id: <160434862350.22617.11178373686441319746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/arm64-sm4-modes
-    old: be4515bb00a90219a2b762b4d29ee45c77342496
-    new: e59c9e37c54b51587f6956cae10faf8e597a9d20
+  - ref: refs/tags/backport/v4.14.61/snapshot-to-v4.18+fixes-v3-flattened
+    old: 0000000000000000000000000000000000000000
+    new: 06a891938facfbc8d4b2d72bfa3121521cf3ce6d
