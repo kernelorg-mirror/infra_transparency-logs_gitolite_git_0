@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 28 Sep 2018 16:03:39 -0000
-Message-Id: <160434862853.22617.1309751756112596637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 28 Sep 2018 16:15:36 -0000
+Message-Id: <160434862861.22617.11263317451950000520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/renesas/defconfig-32
-    old: 0000000000000000000000000000000000000000
-    new: c26eb6f34c9ea56ed795785ecb7938f008dfed1e
+  - ref: refs/heads/wip/jgg-for-next
+    old: 3df6e0234aebc55888069997239fe2847d4cf152
+    new: 8d10931db54a6b408d292bb9283ddb84496e3ea9
