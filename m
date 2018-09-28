@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 28 Sep 2018 14:00:44 -0000
-Message-Id: <160434862472.22617.14418868177884377697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Fri, 28 Sep 2018 14:02:53 -0000
+Message-Id: <160434862481.22617.6413394384496478221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/tags/bd71847-support
-    old: 0000000000000000000000000000000000000000
-    new: 07fa481694a0afc77ccbba33fcd241b1a0e36dd4
+  - ref: refs/heads/next
+    old: 2b6d5b5ad11673be970b05a86eb932098592ad3b
+    new: 8e1ff7775f773d4fd1294edc63a06fd8c8168a70
