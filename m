@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 28 Sep 2018 09:58:28 -0000
-Message-Id: <160434862029.22617.7507607821893970802@gitolite.kernel.org>
+Date: Fri, 28 Sep 2018 10:08:23 -0000
+Message-Id: <160434862038.22617.2427011794896560330@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/renesas-drivers-for-v4.20
+  - ref: refs/tags/renesas-dt-bindings-for-v4.20
     old: 0000000000000000000000000000000000000000
-    new: 16905efe29a31b735ea66317784267f5042d16e0
+    new: deb4d21aa75b19f54f0de77c6da7dcd59e45a8c4
