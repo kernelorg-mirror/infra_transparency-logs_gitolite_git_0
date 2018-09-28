@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan-next
-Date: Fri, 28 Sep 2018 14:09:37 -0000
-Message-Id: <160434862511.22617.7635639669902913920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 28 Sep 2018 14:10:59 -0000
+Message-Id: <160434862519.22617.14717703933105191282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sschmidt
-repo: pub/scm/linux/kernel/git/sschmidt/wpan-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 1042caa79e9351b81ed19dc8d2d7fd6ff51a4422
-    new: 3e3a5a1d93f87a08226866d239a0cb8a47e02b01
+  - ref: refs/heads/for-linus
+    old: 3564951ca82b99b9cf1875580ea694ddbdeb2ed2
+    new: 4c376dc965fb3b49432e121bf4097b53157f0806
+  - ref: refs/heads/for-next
+    old: 4320ecac244c30eee84914caed06371ba69889cb
+    new: 8250abb79556e7782c6847c7a60e3e153c1bf350
