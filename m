@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 28 Sep 2018 04:45:52 -0000
-Message-Id: <160434861423.22617.7002113936264088714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Fri, 28 Sep 2018 04:55:13 -0000
+Message-Id: <160434861434.22617.10059426921942739958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/rcu/next
-    old: 9859adc81304c4f64e28ae94af5afb8a09366f36
-    new: 0b1aba265b93b25c072883ca84b68f4d3049c95c
+  - ref: refs/heads/master
+    old: 13cc6f48c7434ce46ba6dbc90003a136a263d75a
+    new: ba439a6cbfa2936a6713f64cb499de7943673fe3
