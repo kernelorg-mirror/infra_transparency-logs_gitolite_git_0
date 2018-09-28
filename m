@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 28 Sep 2018 16:50:02 -0000
-Message-Id: <160434862915.22617.15557440532102920945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 28 Sep 2018 16:52:23 -0000
+Message-Id: <160434862927.22617.9496567667174961468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: gregkh
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-4.20/block
-    old: e982c4d0a29b1d61fbe7716a8dcf8984936d6730
-    new: f0a0cdddb14c7a32e7ca68f45fbc44aa347e959d
-  - ref: refs/heads/for-next
-    old: c53af6a26ca697b06a0f0cd8611c0a5c6c0a367a
-    new: efc2ad87aa44dd3d25a6ed9135839e7a92ec0c6f
+  - ref: refs/heads/master
+    old: ad0371482b1ed599a0e9f8cce50e8499c7c1497b
+    new: 278e59a0074139e0437d5b5f641923fce64bcd4d
