@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Fri, 28 Sep 2018 00:12:43 -0000
-Message-Id: <160434861257.22617.17434521911018837921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Fri, 28 Sep 2018 00:21:01 -0000
+Message-Id: <160434861265.22617.5475267642404792704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/jd/wireguard
-    old: d425b217253764ee4067e541265d3e264d17d071
-    new: 00c85072786fe9505268b5fb381916a230afba87
-  - ref: refs/tags/big_key_rewrite
-    old: 60d6d8303c060ecf0d81d0bb093ffd524a7151b1
-    new: 90f304052f8e0b6ad720f09a088db95a5cd1fdb8
-  - ref: refs/tags/wireguard
-    old: 2180c08053ef781f619123585f199682b346a619
-    new: b5b1a50346cdb4e502fc82441eaf73c7f105168c
+  - ref: refs/heads/for-greg/3.18-4
+    old: a82a0e3c4908b0371fb7b5a0a44b9e272691eeca
+    new: dba614f8c3aacb6dcc35b7c7a7c0ee8a648199b5
+  - ref: refs/heads/for-greg/4.14-4
+    old: bd02a23bf0470d825f51394a7febfe5d888cc903
+    new: 985f4924359956fc0aa2aaec4edbcaa99fb13702
+  - ref: refs/heads/for-greg/4.18-4
+    old: 5e8504dfe2c91dbfd4b2ba395928f694264f24a1
+    new: 48c72f6b9112a178d4b669a6fe6397aa69986440
+  - ref: refs/heads/for-greg/4.4-4
+    old: 504442cb2577cba67540eb860d90d07ae5e00589
+    new: 9897736a2282fa4215d7d19986626e2c70a1af6f
+  - ref: refs/heads/for-greg/4.9-4
+    old: 0ae21019c823235f7ad90ea18952acf99535aab6
+    new: 410b7e68b4fe208f35deba9a708e3361555d8e57
