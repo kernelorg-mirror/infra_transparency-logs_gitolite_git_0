@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sat, 29 Sep 2018 15:43:25 -0000
-Message-Id: <160434864455.22617.2409683925282015172@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 29 Sep 2018 16:25:30 -0000
+Message-Id: <160434864467.22617.14733652093297210131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 5be31bbce65d676791cb45a39821ee2eb5a2e469
-    new: 0b10d877b07c6f76e815494d5f6464da71881e87
+  - ref: refs/heads/marvell/4.19-rc1/icu-sei
+    old: 99a7995e32b90fceaffc2a3ac602f952d801e07b
+    new: a464e3ea8e6eee460048f55ad69ef324c4edbec7
