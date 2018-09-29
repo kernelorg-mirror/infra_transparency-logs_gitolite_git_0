@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 29 Sep 2018 14:10:12 -0000
-Message-Id: <160434864338.22617.11857525028728943354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Sat, 29 Sep 2018 14:11:17 -0000
+Message-Id: <160434864350.22617.4887241040432181872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: 7a6878bb4e7ac410b8748e115df8265cf32b1be3
-    new: 82ec752cce8b19b69efcfc96303b2ed33e01fd48
+  - ref: refs/tags/sunxi-config64-for-4.20
+    old: 0000000000000000000000000000000000000000
+    new: 51e3a3e691ea3646e3b1707acd8c365968ad393d
