@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 29 Sep 2018 21:32:32 -0000
-Message-Id: <160434864682.22617.17612733466649030371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+Date: Sat, 29 Sep 2018 21:41:23 -0000
+Message-Id: <160434864691.22617.4654796082737522715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 82ec752cce8b19b69efcfc96303b2ed33e01fd48
-    new: af17b3aa1fea3a87d81b499b3039a4b76a668d87
+  - ref: refs/heads/linux-3.16.y-rc
+    old: fb2c7447617b7fde8d51a078c96d7a87533d7021
+    new: 9a8093424cb864ff11055c33908f780417a5eba0
