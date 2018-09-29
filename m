@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Sat, 29 Sep 2018 15:03:53 -0000
-Message-Id: <160434864431.22617.315623136895060977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 29 Sep 2018 15:30:15 -0000
+Message-Id: <160434864443.22617.9413208068246444385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/sunxi-clk-fixes-for-4.19
-    old: 0000000000000000000000000000000000000000
-    new: 462be27c7f72018ed555d7b02fdda03710575c49
+  - ref: refs/heads/hwmon-next
+    old: ed99bae3bda2370ce0bde4274869b79de839ede8
+    new: b949f48e73847f2cafabe1a3698055d1cc27724e
