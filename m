@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sun, 30 Sep 2018 10:50:11 -0000
-Message-Id: <160434864999.22617.7881068443694716073@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sun, 30 Sep 2018 11:15:27 -0000
+Message-Id: <160434865010.22617.7282230430338909058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 45fa7222b24435a015170b41b7fb625bce400528
-    new: c813642525b5ab0010e2b6305a331bd2473546ec
+  - ref: refs/heads/marvell/4.19-rc1/icu-sei
+    old: a464e3ea8e6eee460048f55ad69ef324c4edbec7
+    new: 11e2e8b732c282d224fc1cf77205b53e24b5e681
