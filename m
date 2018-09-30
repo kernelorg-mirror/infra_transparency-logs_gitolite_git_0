@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 30 Sep 2018 15:28:14 -0000
-Message-Id: <160434865529.22617.8469823775108531999@gitolite.kernel.org>
+Date: Sun, 30 Sep 2018 15:28:20 -0000
+Message-Id: <160434865540.22617.18099533675222717925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: groeck
 repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/hwmon-next
-    old: b949f48e73847f2cafabe1a3698055d1cc27724e
-    new: 7de1ab9dac8eec0adea08febfc3ccd2d02c8abac
+  - ref: refs/heads/hwmon
+    old: 55066354285b36ee09dc50e2527f43a97c567177
+    new: 234b69e3e089d850a98e7b3145bd00e9b52b1111
