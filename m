@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Sun, 30 Sep 2018 02:05:20 -0000
-Message-Id: <160434864827.22617.8242958975226131831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Sun, 30 Sep 2018 02:12:20 -0000
+Message-Id: <160434864834.22617.13156719223377897364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: 1c3b73e6e6dd8a2bbdfa0e4a012bbce923718190
-    new: 8471e025d629c5d2acd21639616adb7a68a9ebfd
+  - ref: refs/heads/libnvdimm-fixes
+    old: 41c9b1be335b5afc3b5fb71c5d16f9d5939cd13f
+    new: f52afc93cd018fe6910133a05d44671192d1aeb0
