@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sun, 30 Sep 2018 15:23:15 -0000
-Message-Id: <160434865518.22617.18274079946341270257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 30 Sep 2018 15:28:14 -0000
+Message-Id: <160434865529.22617.8469823775108531999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/v4.19-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ee3051afbc525f33f4a921c971290cf3bb264fba
+  - ref: refs/heads/hwmon-next
+    old: b949f48e73847f2cafabe1a3698055d1cc27724e
+    new: 7de1ab9dac8eec0adea08febfc3ccd2d02c8abac
