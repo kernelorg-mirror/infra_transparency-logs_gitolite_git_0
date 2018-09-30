@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 30 Sep 2018 11:38:11 -0000
-Message-Id: <160434865018.22617.4021634774896818381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 30 Sep 2018 12:45:33 -0000
+Message-Id: <160434865028.22617.1294529499417571466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/marvell/4.19-rc1/icu-sei
-    old: 11e2e8b732c282d224fc1cf77205b53e24b5e681
-    new: e2a54f7716fb096b06d9780065ff37b671659c2e
+  - ref: refs/heads/master
+    old: 564e573ccf7f34bcfca7349e7f3ed3de5968d1ef
+    new: 360187ab4b61c59f4fb60612a71c2266088e7634
