@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 01 Oct 2018 21:42:44 -0000
-Message-Id: <160434869126.22617.1099161611147696046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
+Date: Mon, 01 Oct 2018 21:43:19 -0000
+Message-Id: <160434869137.22617.5010111345676878403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/lsm/blob-sharing-v4.1
-    old: 0000000000000000000000000000000000000000
-    new: a4bb346d16c3f4b3cac8e738251d9cd48b8db62c
+  - ref: refs/heads/docs-4.20-merge
+    old: 9815daedd7e433bbc2699c03afee1de3d8eec5de
+    new: 679b89dd71e08a46c3189e23d46d08dddc921564
