@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 01 Oct 2018 22:26:57 -0000
-Message-Id: <160434869215.22617.3125893208210260492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Mon, 01 Oct 2018 22:31:01 -0000
+Message-Id: <160434869225.22617.2020606460081543458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/tags/v4.20-rockchip-clk1
-    old: 0000000000000000000000000000000000000000
-    new: f52fb9ff7f8c19a7bc17179759230a7068f23b53
+  - ref: refs/heads/master
+    old: 7903432e85f5dba0e5f947cb8c49de68f8a38f8f
+    new: 0682ddad375d69f7d3b4e7fd06b9ad89b050a329
