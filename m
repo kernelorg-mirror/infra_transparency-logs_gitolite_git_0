@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 01 Oct 2018 09:20:19 -0000
-Message-Id: <160434867603.22617.10998025996334803482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Mon, 01 Oct 2018 09:31:13 -0000
+Message-Id: <160434867614.22617.3025808454594432800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/v4.14.73-ltsi-rc2-wip-flattened
-    old: 0000000000000000000000000000000000000000
-    new: e7f10654077ab13ff212964f2258c21d2a85cc2b
-  - ref: refs/heads/v4.14.73-ltsi-rc2-wip
-    old: 0000000000000000000000000000000000000000
-    new: 8b80450dca7b3d5a736ecc1d474ec74552b8f4dd
+  - ref: refs/heads/opp/linux-next
+    old: 9ea47a1cc5f08797e6c854c234acbe269b98405a
+    new: 5ed4cecd75e90232a19afa502cf477925854561e
