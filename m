@@ -1,16 +1,61 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 01 Oct 2018 16:06:19 -0000
-Message-Id: <160434868284.22617.3630933038459701485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/ltsi-kernel
+Date: Mon, 01 Oct 2018 16:08:58 -0000
+Message-Id: <160434868291.22617.11951281744439614228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: geert
+repo: pub/scm/linux/kernel/git/geert/ltsi-kernel
 changes:
-  - ref: refs/heads/for-4.20
-    old: 805be7ddf3677be1de2b10feea8f1d7a8b736d3e
-    new: aeb8a43fa2649e00202960a55cbbd184bfc296d6
+  - ref: refs/tags/v3.0.101-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: 052240bb66f49fcce3edd640b8227f7e8ddf3120
+  - ref: refs/tags/v3.0.38-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: e7c547c9ffa42767462e74ad589a7b47c68314ca
+  - ref: refs/tags/v3.0.79-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: 0e774e6eebe4ade1c02663619ae0f39e6568aa45
+  - ref: refs/tags/v3.10.28-ltsi-rc1
+    old: 0000000000000000000000000000000000000000
+    new: d4b726aedd8a958db73f4990d004a40f82b256df
+  - ref: refs/tags/v3.10.31-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: f272ef785fc59e95458a854989e6853e4f2ba875
+  - ref: refs/tags/v3.14.24-ltsi-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 16acd5b0df36260b70fbeae2a9fc898664b27b70
+  - ref: refs/tags/v3.14.28-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: 6c1487f520cab97e26b8eb5ebf9c6df84afd89c5
+  - ref: refs/tags/v3.4.25-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: f34f5d20751c2313872f60b714b0088d44942096
+  - ref: refs/tags/v3.4.46-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: 887d64989e03184d446dec320f1e7e3f03077cb9
+  - ref: refs/tags/v3.4.81-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: 3189088552e7b1e7bb5c2e5189af2b1db205dacb
+  - ref: refs/tags/v3.4.91-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: fba2241b65d41c35cdc4a9b1fc83b2acf2af86e9
+  - ref: refs/tags/v4.1.15-ltsi-rc2
+    old: 0000000000000000000000000000000000000000
+    new: bcb0b1350cc2763f6b9a91d9f2ff13eb42d3be5a
+  - ref: refs/tags/v4.1.17-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: 4d427a8cc284eab50aba1c3e536885922cd82d27
+  - ref: refs/tags/v4.14.70-ltsi-rc1
+    old: 0000000000000000000000000000000000000000
+    new: a8d82d1c5fb6c2023d21e48f0155a7d98977222c
+  - ref: refs/tags/v4.14.73-ltsi-rc2
+    old: 0000000000000000000000000000000000000000
+    new: fbe04185b1f5541c41a4d238f319286a9efd087c
+  - ref: refs/tags/v4.9.51-ltsi
+    old: 0000000000000000000000000000000000000000
+    new: 7c25a39471d655e163aacf37b62bc33da18f5af1
