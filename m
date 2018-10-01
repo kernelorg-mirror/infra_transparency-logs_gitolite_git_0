@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 01 Oct 2018 15:50:01 -0000
-Message-Id: <160434868233.22617.33180591456214750@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Mon, 01 Oct 2018 15:52:58 -0000
+Message-Id: <160434868244.22617.1413731099590313969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/for-4.20/block
-    old: 451bb7c3319739997d2e5a2527aef62d1f9200ac
-    new: c0aac682fa6590cb660cb083dbc09f55e799d2d2
-  - ref: refs/heads/for-next
-    old: afb0b333604468ca3cab3365d0534cdac98ea8ce
-    new: 7555b3c2ef47507f1f989bea1eda015d03da8b1c
+  - ref: refs/heads/master
+    old: 93ed990e3a6e722b7b1e1d59b3ceb8d91e36e682
+    new: 08b0109eea36d71f87b863045d91bbcee98758bd
