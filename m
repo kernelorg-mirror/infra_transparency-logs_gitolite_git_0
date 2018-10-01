@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Mon, 01 Oct 2018 11:38:50 -0000
-Message-Id: <160434867797.22617.8229410888430437246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+Date: Mon, 01 Oct 2018 11:43:51 -0000
+Message-Id: <160434867808.22617.9111565547126176983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
 changes:
-  - ref: refs/tags/wireless-drivers-for-davem-2018-10-01
+  - ref: refs/tags/vfio-ccw-20181001
     old: 0000000000000000000000000000000000000000
-    new: 0a7d01418beea10eba047f198246d01cdd6b31d7
+    new: ff0af92b3c148e385764d4196ab6787bed42cf52
