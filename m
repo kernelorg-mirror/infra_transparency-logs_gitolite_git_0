@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Mon, 01 Oct 2018 13:58:37 -0000
-Message-Id: <160434867991.22617.11725012907885763488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 01 Oct 2018 13:59:01 -0000
+Message-Id: <160434868000.22617.4190837724230891809@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 2ddd8f0f33972a96f34722de6165ed88a6231f9d
-    new: 1ab909573596ce3cd9fa4ffffa6aa9d03f389f2e
+  - ref: refs/heads/actions/arm64
+    old: 0000000000000000000000000000000000000000
+    new: e0c27a1066a935671a00b1764385bc8118d8022c
