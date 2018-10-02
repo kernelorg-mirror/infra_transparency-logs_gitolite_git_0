@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Tue, 02 Oct 2018 07:41:32 -0000
-Message-Id: <160434870386.22617.15251975395385305178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 02 Oct 2018 07:52:03 -0000
+Message-Id: <160434870398.22617.729333812644365231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/arm/smmu
-    old: d81dc82e0f19a3155935e10b752967335e6cbbef
-    new: 6f20a97e0979cfc1878ebfd85a6ee69a962e546f
-  - ref: refs/heads/next
-    old: dae804ddad96b83db486d0e99f45e6287998d5a2
-    new: 6eb628e57e511be7e69ea42e71a43a4e81d77d5a
+  - ref: refs/heads/testing/next
+    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+    new: 187c5298a12292eab55e3eb09e70e2b145646bcc
