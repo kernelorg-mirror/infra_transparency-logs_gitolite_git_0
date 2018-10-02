@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Tue, 02 Oct 2018 07:59:37 -0000
-Message-Id: <160434870448.22617.8959335644246878824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 02 Oct 2018 07:59:39 -0000
+Message-Id: <160434870458.22617.9312796599968412084@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 71e5e886806ee3f8e0c44ed945eb2e4d6659c6e3
-    new: 5207ca554bfcb5a32959eb12b6aff8f64384492c
+  - ref: refs/heads/sunxi/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 69a8c2452caae22008ee170d3ef66e97e9df391e
