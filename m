@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Tue, 02 Oct 2018 07:16:55 -0000
-Message-Id: <160434870330.22617.13582134440710521062@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Tue, 02 Oct 2018 07:17:28 -0000
+Message-Id: <160434870343.22617.13865015831713562151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/tags/omapdrm-4.20-2
+  - ref: refs/tags/mmc-v4.19-rc4
     old: 0000000000000000000000000000000000000000
-    new: 937c6f66dd75184841d30c96528f6ce721b63065
+    new: 8b8668ae187e5487e12f1f03a3a27bcd76008d68
