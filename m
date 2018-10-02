@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 02 Oct 2018 17:06:21 -0000
-Message-Id: <160434871675.22617.3823100505248396442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Tue, 02 Oct 2018 17:26:34 -0000
+Message-Id: <160434871683.22617.15969373200233606962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/linux-4.18.y
-    old: 767e5e883829e115bac2f4edb684b534adfa6b72
-    new: e894b754af73d0948e34f61e6070f2d9407a4f98
+  - ref: refs/heads/clk-next
+    old: 173861bea8a1a582dc305c06ce680d092fe8c171
+    new: d2eb4a61b88eb5316c8dd24969d54a950fa5511f
+  - ref: refs/heads/clk-davinci
+    old: 0000000000000000000000000000000000000000
+    new: e3aaadb0f0d64153674b9f81e3c12f95fa420e6d
