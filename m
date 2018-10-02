@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Tue, 02 Oct 2018 19:25:56 -0000
-Message-Id: <160434871917.22617.8197006850624771841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 02 Oct 2018 19:29:50 -0000
+Message-Id: <160434871926.22617.1102644164701015397@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/backports/backports
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: bd7804487bd6a9aad3cbe939bcaa44fbffcaa869
-    new: eca1c43ffdfba23d0eeee3b8a64aed63d5702d95
+  - ref: refs/heads/x86/urgent
+    old: 7c03e7035ac1cf2a6165754e4f3a49c2f1977838
+    new: 2647c43c7f3ba4b752bfce261d53b16e2f5bc9e3
