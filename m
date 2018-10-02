@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 02 Oct 2018 21:16:42 -0000
-Message-Id: <160434872168.22617.17707839080842505686@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 02 Oct 2018 21:24:11 -0000
+Message-Id: <160434872176.22617.4226330151140107323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 2b615e8fe7e4a61d407323876dc0ff62b2100663
-    new: d866ba7557acd05f78ebbfac0e40e49eff9d47b1
+  - ref: refs/heads/pci/host-vmd
+    old: 0000000000000000000000000000000000000000
+    new: 4f475e8e0a6d4f5d430350d1f74f7e4899fb1692
