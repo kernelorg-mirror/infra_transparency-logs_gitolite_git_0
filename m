@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Tue, 02 Oct 2018 23:18:43 -0000
-Message-Id: <160434872430.22617.15172819957700194469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Tue, 02 Oct 2018 23:21:58 -0000
+Message-Id: <160434872441.22617.3721819488092305629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/master
-    old: 0f3b914c9cfcd7bbedd445dc4ac5dd999fa213c2
-    new: 11bde899817b575f6e9f22f35ec7e3296cd466b4
+  - ref: refs/heads/dt
+    old: 925c5c32f31d3bf931ee7d5b24561bdcae25c4e7
+    new: 84a9c4d55907feece68c6012d3c030cf5c841ceb
