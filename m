@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Wed, 03 Oct 2018 03:05:01 -0000
-Message-Id: <160434872611.22617.14179661234769688266@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
+Date: Wed, 03 Oct 2018 03:11:10 -0000
+Message-Id: <160434872622.22617.12348028664941969441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable
 changes:
-  - ref: refs/heads/jd/wireguard
-    old: d7ebd6ae7e9668c5b8e9bc58a2834549c051503b
-    new: c9519a12722956b72dd254059badccd5aa094486
-  - ref: refs/tags/big_key_rewrite
-    old: 478db83ea20ad02eceab0b0881c92e8e86be80fe
-    new: e7bbc489c4927f4ac0c0d35ded3d0bf1840d50bf
-  - ref: refs/tags/wireguard
-    old: b5053b4b4b844863613364d52aa4435863bb30aa
-    new: 9595edb6650f7a0fa6d505f7ca309136fd6bec3e
+  - ref: refs/heads/linux-3.16.y
+    old: 51f70ddc85e4c38efdc30e2cb4fa1a0b3878ea12
+    new: 58fb9b51d6c5061d772740965eb1ca2fc68aae7b
+  - ref: refs/heads/master
+    old: 51f70ddc85e4c38efdc30e2cb4fa1a0b3878ea12
+    new: 58fb9b51d6c5061d772740965eb1ca2fc68aae7b
+  - ref: refs/tags/v3.16.59
+    old: 0000000000000000000000000000000000000000
+    new: 46e4f02115610ae91eff62812092ec5129bdd8d4
