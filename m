@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/phonesim
-Date: Wed, 03 Oct 2018 19:28:29 -0000
-Message-Id: <160434874016.22617.8434396101140564014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leo/linux
+Date: Wed, 03 Oct 2018 19:29:15 -0000
+Message-Id: <160434874023.22617.2467524807614154070@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/ofono/phonesim
+user: leo
+repo: pub/scm/linux/kernel/git/leo/linux
 changes:
-  - ref: refs/tags/1.21
+  - ref: refs/tags/soc-fsl-next-v4.20-2
     old: 0000000000000000000000000000000000000000
-    new: e193909fa0cbe0fece634ec03966071343203c1f
+    new: 42fe1054b74caa41433b532bd0b07e4a6a513adf
