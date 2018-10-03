@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 03 Oct 2018 17:35:00 -0000
-Message-Id: <160434873870.22617.1879550188254186349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 03 Oct 2018 17:46:35 -0000
+Message-Id: <160434873882.22617.16117155565560397275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 10cb8ee6741f8481aa8a8a16d3751c8bda5986e8
-    new: 189e2d4fb9f9ba8bd5dd48b0d5883dc3332db5eb
-  - ref: refs/heads/wip-luks2-reencrypt
-    old: e9ab67d08e988e36109eb41c749b30f4c4dad9de
-    new: 91841e6ed9f4523d85707bf0769eaa417094f559
+  - ref: refs/tags/omap-for-v4.20/ti-sysc-take2-signed
+    old: 0000000000000000000000000000000000000000
+    new: 02afd4f27be7464bf4d2b78fdc47d42f22391e94
