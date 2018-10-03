@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
-Date: Wed, 03 Oct 2018 07:14:10 -0000
-Message-Id: <160434872878.22617.2442288895120290548@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Wed, 03 Oct 2018 07:26:51 -0000
+Message-Id: <160434872886.22617.8453464006769740438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/for-upstream
-    old: 0000000000000000000000000000000000000000
-    new: da110f2f392ab0f9a4e3cc35402b1f3e2c58127f
-  - ref: refs/tags/iwlwifi-fw-2018-10-03
-    old: 0000000000000000000000000000000000000000
-    new: cb5f0af874282d5e46516ff51aa2164fc4a035f7
+  - ref: refs/heads/master
+    old: 92d7c74b6f72a8a7d04970d5dcfb99673daaf91d
+    new: 4da402597c2b75c4b636ab2416baf921b363b325
