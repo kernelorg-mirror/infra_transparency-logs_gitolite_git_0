@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 03 Oct 2018 00:58:18 -0000
-Message-Id: <160434872554.22617.13282307971564476114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 03 Oct 2018 01:20:22 -0000
+Message-Id: <160434872563.22617.8423178112602831369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
   - ref: refs/heads/master
-    old: 940656fb3f94b90b92a3fc5994614870b14866b9
-    new: 33d9a7fd675678e7ea739ccb104abc1139caf19e
+    old: 00d9377a6fa81b000994e6c5fdcd6de4b7734c11
+    new: dc0b1d47274c5410f14d3a77103997ff8b03b000
