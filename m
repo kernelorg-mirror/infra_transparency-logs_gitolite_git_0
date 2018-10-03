@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Wed, 03 Oct 2018 12:19:33 -0000
-Message-Id: <160434873101.22617.5305042274749875843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kristo/linux
+Date: Wed, 03 Oct 2018 12:21:37 -0000
+Message-Id: <160434873109.22617.15552555090999786558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ldesroches
-repo: pub/scm/linux/kernel/git/at91/linux
+user: kristo
+repo: pub/scm/linux/kernel/git/kristo/linux
 changes:
-  - ref: refs/heads/at91-next
-    old: 4a2a8be2f29df91909e97f15af72070c35bf9c65
-    new: 128f53d05feb8643deadfe39c4db209c2ef71334
+  - ref: refs/heads/clk-ti-for-4.20
+    old: 0000000000000000000000000000000000000000
+    new: dffa9051d54672a7d7f5951e074c4393672c03e9
