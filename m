@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 04 Oct 2018 15:47:57 -0000
-Message-Id: <160434875579.22617.6820737147613268336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 04 Oct 2018 16:00:54 -0000
+Message-Id: <160434875587.22617.145663832922660768@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/vsp1/pa-phase
-    old: 525f82ff2788e6b54519f3678df012254e1b4f56
-    new: 201a0105aa4a876ee4b2132773642e0a6e3bcffa
+  - ref: refs/heads/omap/ti-sysc
+    old: aea4762fb46e048c059ff49565ee33da07c8aeb3
+    new: f5e80203dadc28176f7b5ad2ec00652dd524fb9a
