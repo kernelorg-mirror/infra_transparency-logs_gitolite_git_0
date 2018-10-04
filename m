@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 04 Oct 2018 10:54:31 -0000
-Message-Id: <160434875138.22617.10154030105245232234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Thu, 04 Oct 2018 11:16:56 -0000
+Message-Id: <160434875145.22617.13374637181662705103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: 49032ef7a47db51c3e7cf41f5a41ec2b45630717
-    new: b4601f620ca5e6cc8ac359dcc9e29ebca18237da
+  - ref: refs/heads/new-mount-api-testing
+    old: 0f6593b33b5c117286a673f8e16d0b9521f7e5c4
+    new: e59c33e7f5d797d3077c640350c74db00d45dcc0
