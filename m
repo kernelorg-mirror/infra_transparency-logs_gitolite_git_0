@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
-Date: Thu, 04 Oct 2018 13:31:06 -0000
-Message-Id: <160434875246.22617.7271947556416774855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Thu, 04 Oct 2018 13:34:04 -0000
+Message-Id: <160434875255.22617.13262369068139182870@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-bsp
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: a259daf4b67ac3cee55ef4df7686128a108612f3
-    new: 04432500a2c5b62e0148c2edb3e531a34fd62753
-  - ref: refs/tags/rcar-3.7.2
-    old: 0000000000000000000000000000000000000000
-    new: 052714a67c367d8707dded69db497771492fda7c
-  - ref: refs/heads/v4.14/rcar-3.7.2
-    old: 0000000000000000000000000000000000000000
-    new: 04432500a2c5b62e0148c2edb3e531a34fd62753
+  - ref: refs/heads/next
+    old: 101d256a45ed043e9cef483d87879536ba03dc36
+    new: ca744435ec933ea38a3fc588591be8012266da1b
