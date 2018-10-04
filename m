@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
-Date: Thu, 04 Oct 2018 00:48:01 -0000
-Message-Id: <160434874562.22617.17573582023242415237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 04 Oct 2018 00:49:12 -0000
+Message-Id: <160434874572.22617.16312285414747422584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/tags/uniphier-dt-v4.20
+  - ref: refs/heads/for-next/loadpin
     old: 0000000000000000000000000000000000000000
-    new: 9812bf7eeeea6ec5938fc443424646bc50727ad1
+    new: 211ad105aef0c40c519971c2ed52b12b6aed58d5
