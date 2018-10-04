@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 04 Oct 2018 07:58:14 -0000
-Message-Id: <160434874904.22617.15812421178255916003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 04 Oct 2018 08:00:12 -0000
+Message-Id: <160434874914.22617.7289371114020295431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 4e9a4bca1726156cd60bd1496dc73b91ad06f9b4
-    new: 0bdbc134bdb791c7504795da9402b7d2c1a76d49
+  - ref: refs/heads/x86/cpu
+    old: cc9690cfc7a36873b219d569049e10f073dd22e4
+    new: 995d5f64b62f20f05b8e0972f07ec4d6c23333c9
