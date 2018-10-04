@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 04 Oct 2018 19:09:06 -0000
-Message-Id: <160434875814.22617.4907592196705158287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Thu, 04 Oct 2018 19:16:36 -0000
+Message-Id: <160434875823.22617.3209007161353857034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/for-4.20/logitech-highres
-    old: 5fe2ccbef9d7aecf5c4402c753444f1a12096cfd
-    new: d9ca1c990a7ffee7e68ab8d64efacd6c73103203
-  - ref: refs/heads/for-next
-    old: 53562f204ac348e715cdf952b4243e2573054e06
-    new: 4c2b9385b4d4d2de22a0586ffc33c0cad0256716
+  - ref: refs/heads/dt/next
+    old: b2efb5b045919e8690530e1408ae42cbb82063d5
+    new: 4355151de47c2b4bc72c026ee743bd9ed7f71ba3
