@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Thu, 04 Oct 2018 19:31:06 -0000
-Message-Id: <160434875865.22617.4338001853087061499@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Thu, 04 Oct 2018 19:34:25 -0000
+Message-Id: <160434875876.22617.14683574191340336829@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/network/ethtool/ethtool
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: d4b9f3fc945d6c188dced991d57f15650a8f90a3
-    new: ecdf2952521c8e37bb608bb61384be95bceb68cd
+  - ref: refs/tags/sunxi-h3-h5-for-4.20-bis
+    old: 0000000000000000000000000000000000000000
+    new: c1aa696d9c42ccf7782d56221046c253fbc0e262
