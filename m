@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Thu, 04 Oct 2018 12:44:47 -0000
-Message-Id: <160434875185.22617.4631265459746878713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Thu, 04 Oct 2018 12:50:00 -0000
+Message-Id: <160434875196.22617.2871693123509429538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/x86_fpu_rtu_v3
-    old: c229fb0549225d2ca50139d938c0c8484a63efec
-    new: 431f6c9543fecca23cda02ea0450a922cc1beb82
+  - ref: refs/heads/overlayfs-next
+    old: 69383c5913a5d74b4aa7e2b78a5cf14ebfbba538
+    new: 1a8f8d2a443ef9ad9a3065ba8c8119df714240fa
