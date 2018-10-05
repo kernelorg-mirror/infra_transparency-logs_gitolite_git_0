@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Fri, 05 Oct 2018 11:21:11 -0000
-Message-Id: <160434877032.22617.17637118150179126951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Fri, 05 Oct 2018 11:23:33 -0000
+Message-Id: <160434877042.22617.662178153243446097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/tags/clk-v4.20-samsung
-    old: 0000000000000000000000000000000000000000
-    new: 53856ec57d88893abc3f5ddf3b437c135cff0378
+  - ref: refs/heads/apv11
+    old: 8e41bd54317b04f2bf03012a4ca8ab7360c9beef
+    new: 76c7829f5b8c7691b18929cdedd6d2e79db3c2b9
