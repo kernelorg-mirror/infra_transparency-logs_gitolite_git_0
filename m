@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 05 Oct 2018 17:13:48 -0000
-Message-Id: <160434877782.22617.14241812854488406624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Fri, 05 Oct 2018 17:21:33 -0000
+Message-Id: <160434877794.22617.4765272430707394713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/x86/vdso-tglx
-    old: 14fd71e12b1c4492a06f368f75041f263e6862bf
-    new: abd1fc17e527b9363d93a323eb75d0446ec45941
+  - ref: refs/heads/master
+    old: d0772d75534bdfb29435b043d6c665f58817e17d
+    new: 3e2f5495ea684d7f06fbefc50290e7d8985fc3de
