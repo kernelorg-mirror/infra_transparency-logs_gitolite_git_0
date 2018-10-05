@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Fri, 05 Oct 2018 16:54:48 -0000
-Message-Id: <160434877737.22617.1105765864757999493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 05 Oct 2018 16:56:46 -0000
+Message-Id: <160434877748.22617.11700831722031091724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/edac-for-4.20-synps
-    old: 8ff992abd3e6cb035c79e9cd9d8125b37dda9d95
-    new: 2e3515278515963c661df012d13756c67c6721f3
+  - ref: refs/heads/for-next/core
+    old: e9ed821be48600ea3ec7f7b76e478c769729f83c
+    new: c20c650d9116a1e7be1b1d38810cbb2168a2ca98
