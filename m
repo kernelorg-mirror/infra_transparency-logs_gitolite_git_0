@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Fri, 05 Oct 2018 00:20:28 -0000
-Message-Id: <160434876300.22617.12847818292574914597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Fri, 05 Oct 2018 00:23:19 -0000
+Message-Id: <160434876311.22617.9883813502394172270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/for-next
-    old: ef1f2258748b675422ca0107e5bfb9ceeac675de
-    new: 4a3041e3c24400e5ff8315579735dc88f5c871f6
+  - ref: refs/heads/kvm-ppc-fixes
+    old: 71d29f43b6332badc5598c656616a62575e83342
+    new: 6579804c431712d56956a63b1a01509441cc6800
+  - ref: refs/tags/kvm-ppc-fixes-4.19-3
+    old: 0000000000000000000000000000000000000000
+    new: 369b5476c90b5d5be36d71a12008b5c0f6234ac0
