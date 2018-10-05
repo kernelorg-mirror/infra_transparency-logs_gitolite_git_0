@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Fri, 05 Oct 2018 11:20:33 -0000
-Message-Id: <160434877024.22617.7095984121052556608@gitolite.kernel.org>
+Date: Fri, 05 Oct 2018 11:21:11 -0000
+Message-Id: <160434877032.22617.17637118150179126951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: snawrocki
 repo: pub/scm/linux/kernel/git/snawrocki/clk
 changes:
-  - ref: refs/heads/for-next
-    old: 0cd70a1f69af5cfcd8010f919d28613f2eb4436c
-    new: ff1b843da5f3239a779bc2ac0aeb99d3a502598a
+  - ref: refs/tags/clk-v4.20-samsung
+    old: 0000000000000000000000000000000000000000
+    new: 53856ec57d88893abc3f5ddf3b437c135cff0378
