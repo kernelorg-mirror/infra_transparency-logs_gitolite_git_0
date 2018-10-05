@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 05 Oct 2018 13:34:19 -0000
-Message-Id: <160434877361.22617.14039947552249412220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Fri, 05 Oct 2018 13:38:11 -0000
+Message-Id: <160434877369.22617.16148512255083081831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/for-next/core
-    old: b0506a8bbb42a859f6d25b3ecc4b6da93bae8d5a
-    new: 0293c8ba807c8611ea5503f9511029dd9082025a
+  - ref: refs/heads/for-next
+    old: 8bcab2453884a9f9e819e32eb2f61d61987b3b18
+    new: 56269494893aee24ca9e54f7bfe9eb8302d4fb3e
