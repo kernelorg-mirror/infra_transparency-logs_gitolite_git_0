@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
-Date: Fri, 05 Oct 2018 12:48:20 -0000
-Message-Id: <160434877228.22617.5474318664491769856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Fri, 05 Oct 2018 12:48:32 -0000
+Message-Id: <160434877236.22617.17642160196058270217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/hda-emu
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/master
-    old: a22cc1767239badb9aa1cf5825cdfceafe17dacd
-    new: 930cbf43864c1f1d364108a28844737d2a6d27b1
+  - ref: refs/heads/next-integrity
+    old: 3dd0f18c70d94ca2432c78c5735744429f071b0b
+    new: 3dcee2d9c0691da500408879f19ba9158eceadfb
