@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 05 Oct 2018 19:04:52 -0000
-Message-Id: <160434877910.22617.6832287880701634828@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/trace-cmd/trace-cmd
+Date: Fri, 05 Oct 2018 19:20:01 -0000
+Message-Id: <160434877921.22617.7650401932461723471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: rostedt
+repo: pub/scm/utils/trace-cmd/trace-cmd
 changes:
-  - ref: refs/heads/perf/urgent
-    old: 7a8a8fcf7b860e4b2d4edc787c844d41cad9dfcf
-    new: c1883f10cfe05c707cce46d6999411c50a2413ca
+  - ref: refs/heads/master
+    old: de3d274a0d6a4d99e8fae9678c4295250b7d97a2
+    new: 8b28bbdbaf6bb97b769db3a6f6d4e27c0bd5be0a
