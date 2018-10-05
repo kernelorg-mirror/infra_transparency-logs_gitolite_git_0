@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 05 Oct 2018 13:32:42 -0000
-Message-Id: <160434877353.22617.1337314645454177523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 05 Oct 2018 13:34:19 -0000
+Message-Id: <160434877361.22617.14039947552249412220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/ftrace/jump_function
-    old: a7c4eada7057637fa86fcf0244226a2631828019
-    new: 50b8f6addcd989829be003afa1dd22bb82c285aa
+  - ref: refs/heads/for-next/core
+    old: b0506a8bbb42a859f6d25b3ecc4b6da93bae8d5a
+    new: 0293c8ba807c8611ea5503f9511029dd9082025a
