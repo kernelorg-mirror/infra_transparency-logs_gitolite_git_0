@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Sun, 07 Oct 2018 07:04:33 -0000
-Message-Id: <160434879199.22617.3025823118356468785@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Sun, 07 Oct 2018 07:30:30 -0000
+Message-Id: <160434879209.22617.15570660864410382503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/tags/wireless-drivers-next-for-davem-2018-10-07
-    old: 0000000000000000000000000000000000000000
-    new: c7b738fedbd558d5f24cc43ad0425995361ff11d
+  - ref: refs/heads/master
+    old: a4494d7c873fbbaffcdbdbece7d64bc727818ca5
+    new: 63c72c92d60702a6d9445c7b65482ad4eb7a0c06
