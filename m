@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/iproute2/iproute2-next
-Date: Sun, 07 Oct 2018 17:40:14 -0000
-Message-Id: <160434879519.22617.18273776093968936049@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Sun, 07 Oct 2018 19:41:11 -0000
+Message-Id: <160434879527.22617.6821462463156470324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/network/iproute2/iproute2-next
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: f6b498f95794d2cad19951b6aabb69d61ee9ea3b
-    new: f8805f567e3eabacace7ea81042957bbf35df93f
+  - ref: refs/heads/for-next
+    old: fe33507ec38a8b2e8b782b83669943b7a5fefd4c
+    new: ed7a01fd3fd77f40b4ef2562b966a5decd8928d2
