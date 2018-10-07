@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Sat, 06 Oct 2018 23:39:56 -0000
-Message-Id: <160434879027.22617.11082904285663561699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Sun, 07 Oct 2018 00:25:20 -0000
+Message-Id: <160434879036.22617.11126507851085298243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/next-integrity
-    old: 3dcee2d9c0691da500408879f19ba9158eceadfb
-    new: 2a5817ba41c14a7a1ecd7215cf2ddb7b59551420
+  - ref: refs/heads/master
+    old: f42f5f2ed2da8e622b537e280c2dc0688c526b5b
+    new: bddaca79f57aac71d63d2cb4713de5ee4320cc28
