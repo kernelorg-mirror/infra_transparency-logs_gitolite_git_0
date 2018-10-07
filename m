@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dennis/percpu
-Date: Sun, 07 Oct 2018 21:56:13 -0000
-Message-Id: <160434879569.22617.6561195340322158666@gitolite.kernel.org>
+Date: Sun, 07 Oct 2018 21:56:53 -0000
+Message-Id: <160434879578.22617.7689766578819063625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: dennis
 repo: pub/scm/linux/kernel/git/dennis/percpu
 changes:
-  - ref: refs/heads/for-4.20
-    old: 69db99d4fb219eeeeba6dbe497b19d6058caa18f
-    new: b5bb425871186303e6936fa2581521bdd1964a58
-  - ref: refs/heads/for-next
-    old: 69db99d4fb219eeeeba6dbe497b19d6058caa18f
-    new: ad19ef010db1d746629b19b9afe27f550fdf6cfa
+  - ref: refs/heads/master
+    old: 11da3a7f84f19c26da6f86af878298694ede0804
+    new: 0238df646e6224016a45505d2c111a24669ebe21
