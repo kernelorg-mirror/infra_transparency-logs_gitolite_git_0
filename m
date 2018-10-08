@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 08 Oct 2018 17:18:42 -0000
-Message-Id: <160434881140.22617.18114258688289097303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Mon, 08 Oct 2018 17:19:36 -0000
+Message-Id: <160434881152.22617.14851287361587363037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/pci/hotplug
-    old: ec7da63425d2d7ca40c03d71b966a0f9469b5ad3
-    new: 09d260ca3ad04d9b4c4d5e8b0fa1e3501b3e3793
+  - ref: refs/heads/master
+    old: b7dc10b64f6190a008f05baf697d4d8fa9b8ed51
+    new: 0854ba5ff5c938307cd783e996b62c83f1ce923b
