@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Mon, 08 Oct 2018 15:55:52 -0000
-Message-Id: <160434880982.22617.8023237985802028625@gitolite.kernel.org>
+Date: Mon, 08 Oct 2018 15:56:07 -0000
+Message-Id: <160434880994.22617.14118933745384234777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,18 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/master
-    old: 90368a37fbbe76056db2b703c08903939a2a18dc
-    new: cec4de302c5ff2c5eb3bfcb0c4845a095f5149b9
-  - ref: refs/heads/ux500-mcde
-    old: af339a053aea8da8335ca6c5382dd3f53588f6f0
-    new: d74bab74ec7c93c05538d1d600dba240e00798e2
-  - ref: refs/heads/u300
+  - ref: refs/tags/v4.19-rc2
     old: 0000000000000000000000000000000000000000
-    new: 0ab54f30fd0879f8e6e96a7bea665de0941816b0
+    new: f703a4f77147a05a73d889992bd6b02a152d84d6
+  - ref: refs/tags/v4.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 549008abfd88f89951ac70c8bf78a27a726d7478
+  - ref: refs/tags/v4.19-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5f552f3827718b54ef7a5737d4915258cccdff65
+  - ref: refs/tags/v4.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: cb786f94f5dacf1c20dc0b1f6b0c11edaa791554
+  - ref: refs/tags/v4.19-rc6
+    old: 0000000000000000000000000000000000000000
+    new: ee3051afbc525f33f4a921c971290cf3bb264fba
