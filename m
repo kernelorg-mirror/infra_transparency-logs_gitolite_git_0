@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 08 Oct 2018 23:35:18 -0000
-Message-Id: <160434881689.22617.16517028930487609070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Mon, 08 Oct 2018 23:38:51 -0000
+Message-Id: <160434881698.22617.5559676582780070829@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/for-next
-    old: 00a6d35fa06063c877739dd779ab45520a69babb
-    new: 2efc15972c915283a0a93b7432e28fe447771731
+  - ref: refs/heads/rxrpc-fixes
+    old: c1e15b4944c9fa7fbbb74f7a5920a1e31b4b965a
+    new: 17540e012248df24c02f02feae1ba3f096d0ee83
+  - ref: refs/tags/rxrpc-fixes-20181008-b
+    old: 0000000000000000000000000000000000000000
+    new: 98160571bf137413fec2fafcb58192bc2379ade7
