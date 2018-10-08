@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Mon, 08 Oct 2018 13:40:21 -0000
-Message-Id: <160434880578.22617.5319463189293813862@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 08 Oct 2018 13:40:33 -0000
+Message-Id: <160434880587.22617.11943293316302484241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 9c3380489e4f63cda2542267e80d1c7a9ebb2b24
-    new: cab125d57a32c1deb26a1d8a559a1f8859977817
+  - ref: refs/tags/usb-4.19-rc7
+    old: ad36691cabb2d4fb6cb0778ed74c163bd9d7a111
+    new: 0000000000000000000000000000000000000000
