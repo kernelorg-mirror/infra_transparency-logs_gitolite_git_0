@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 08 Oct 2018 13:44:24 -0000
-Message-Id: <160434880729.22617.16020148506288316622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Mon, 08 Oct 2018 13:47:58 -0000
+Message-Id: <160434880737.22617.5152082236746427484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/tags/v4.19-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 8c7d64c58fc97a3db97d6f2f6c30c6a70b55cc45
+  - ref: refs/heads/master
+    old: 4be697e5c19f18a17ec18368ded0787d6f32baf5
+    new: 225e4b94cbdb702cf512490dcd2ad9ca5f5b22c1
