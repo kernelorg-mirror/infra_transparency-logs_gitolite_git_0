@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 08 Oct 2018 13:25:26 -0000
-Message-Id: <160434880419.22617.17892206630516886098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
+Date: Mon, 08 Oct 2018 13:25:22 -0000
+Message-Id: <160434880428.22617.12442440047689967098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux
 changes:
-  - ref: refs/heads/soc-fsl-drivers-2
-    old: 0000000000000000000000000000000000000000
-    new: 6d06009cb216d071e955b3814086595851627910
+  - ref: refs/heads/master
+    old: 17b57b1883c1285f3d0dc2266e8f79286a7bef38
+    new: 0238df646e6224016a45505d2c111a24669ebe21
