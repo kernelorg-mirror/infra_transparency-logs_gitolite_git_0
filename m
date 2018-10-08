@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 08 Oct 2018 02:54:32 -0000
-Message-Id: <160434879705.22617.15172908921457036833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 08 Oct 2018 03:33:24 -0000
+Message-Id: <160434879713.22617.8345548526434712371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: c9e14e27b99db66ba4c410e19e5067e9b7fcadb4
-    new: 51e3e30a010baa0f99f3ca483e1e5601f415a31a
+    old: c1d84a1b42ef70d8ae601df9cadedc7ed4f1beb1
+    new: 7e823644b60555f70f241274b8d0120dd919269a
