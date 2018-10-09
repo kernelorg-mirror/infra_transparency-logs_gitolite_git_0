@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 09 Oct 2018 09:55:37 -0000
-Message-Id: <160434882427.22617.4473851584866783180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 09 Oct 2018 09:56:12 -0000
+Message-Id: <160434882439.22617.6473721222858453052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/perf/fixes_2
-    old: 591f9a8a98d5fe1295ab1180d6009707bafa43e9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/linux-4.4.y
+    old: 20e5d5bcb76b9a859f56f1e31ff7f66018acffaf
+    new: b5eb3855f86e32f79c8034c539bdaafa45832e8b
