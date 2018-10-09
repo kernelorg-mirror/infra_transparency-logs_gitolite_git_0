@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Tue, 09 Oct 2018 10:09:40 -0000
-Message-Id: <160434882471.22617.12606097018772807045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 09 Oct 2018 10:11:58 -0000
+Message-Id: <160434882482.22617.8856418751062649009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: matthias.bgg
-repo: pub/scm/docs/kernel/ksmap
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: 1cc8c69032208ae7079a3aac4e46d77f4cf8e4f0
-    new: d3f9c92a6e0b8d14ccd9904471d8a3352f9d059f
+  - ref: refs/heads/gmsl/for-renesas-drivers
+    old: 6fe9945d2d0b44887aa94f7e028e31dfa8ec7ce5
+    new: 44daaa613f208a60c44d2a11f8ec3c8ed0ce8886
