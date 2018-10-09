@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Tue, 09 Oct 2018 19:25:33 -0000
-Message-Id: <160434883460.22617.10758620739886108578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Tue, 09 Oct 2018 19:37:15 -0000
+Message-Id: <160434883470.22617.14431433674998995001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/next-testing
-    old: 59844f7392b400e0857c0c6d3101474dc25151aa
-    new: 1cacf4fb3550330a09ac7b36bb8f4e5438cda600
+  - ref: refs/tags/socfpga_updates_for_v4.20_part3
+    old: 2a3cd2fd3902d4532af9b09880cbac83dc22fd1f
+    new: 0000000000000000000000000000000000000000
