@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Tue, 09 Oct 2018 20:18:29 -0000
-Message-Id: <160434883507.22617.2259601976945074093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Tue, 09 Oct 2018 20:21:19 -0000
+Message-Id: <160434883514.22617.14724782125487706317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/for-next
-    old: 4a3041e3c24400e5ff8315579735dc88f5c871f6
-    new: 3eed15401408ee081f05a8b195f2fa3ec38efe4d
+  - ref: refs/heads/rseq/dev
+    old: ddd56fee5e13f419026aeac939781785fd685943
+    new: 03e0b104d17d20f01bbabe6e7330b8122c7a9962
