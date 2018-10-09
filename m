@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 09 Oct 2018 12:07:02 -0000
-Message-Id: <160434882593.22617.478176395759730227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 09 Oct 2018 12:13:16 -0000
+Message-Id: <160434882600.22617.14420355619178413528@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/for-next
-    old: a77341292dd65e4807301988e027063156939dfd
-    new: 6ddc5c3ddf256a7a0906732681a337f0452ac67a
+  - ref: refs/heads/master
+    old: df3190e22016abf74ef67c9691e9fa1012a66bd5
+    new: ec876f4b252c4084acad259ce3e65ad97f44f040
