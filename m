@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Tue, 09 Oct 2018 05:07:39 -0000
-Message-Id: <160434881959.22617.9298872251304766916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 09 Oct 2018 05:17:16 -0000
+Message-Id: <160434881967.22617.13664043828455887494@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/topic/ppc-kvm
-    old: 21c9ae4b6cd565521155a111602912e73588d1e9
-    new: 83a055104eaf89589582659737ff5bf6eed63ac4
+  - ref: refs/heads/usb-next
+    old: 8aff4eaa1de7a0ba70af8447ed08127ef0e8e45d
+    new: 6503016ea5d3945f9af1eeac23ba99f408f3af1e
