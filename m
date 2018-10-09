@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 09 Oct 2018 10:11:58 -0000
-Message-Id: <160434882482.22617.8856418751062649009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 09 Oct 2018 10:17:03 -0000
+Message-Id: <160434882493.22617.11034653148420349566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/gmsl/for-renesas-drivers
-    old: 6fe9945d2d0b44887aa94f7e028e31dfa8ec7ce5
-    new: 44daaa613f208a60c44d2a11f8ec3c8ed0ce8886
+  - ref: refs/heads/for-mfd-next
+    old: 92d6ba4ff7000a0e19c714178883c03de2aea61b
+    new: de6f25ddc4289596c9fbaec91be82d14fff4eeee
