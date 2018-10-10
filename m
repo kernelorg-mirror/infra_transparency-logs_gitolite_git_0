@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 10 Oct 2018 16:41:05 -0000
-Message-Id: <160434884704.22617.2476329991860264227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Wed, 10 Oct 2018 16:42:07 -0000
+Message-Id: <160434884713.22617.13279158908555841872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/tags/for-4.19/dm-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: 8e5e06d751aabd7c98ad7b80055fab6d159ecb40
-  - ref: refs/tags/v4.19-rc5
-    old: 0000000000000000000000000000000000000000
-    new: cb786f94f5dacf1c20dc0b1f6b0c11edaa791554
-  - ref: refs/tags/v4.19-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ee3051afbc525f33f4a921c971290cf3bb264fba
-  - ref: refs/tags/v4.19-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 8c7d64c58fc97a3db97d6f2f6c30c6a70b55cc45
+  - ref: refs/heads/rseq/dev
+    old: 03e0b104d17d20f01bbabe6e7330b8122c7a9962
+    new: 94d304da846a605a9f9a3948a2fdb5622e416314
