@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
-Date: Wed, 10 Oct 2018 04:58:55 -0000
-Message-Id: <160434883768.22617.9731317789492721984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Wed, 10 Oct 2018 05:01:24 -0000
+Message-Id: <160434883776.22617.17200353405861024426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/bleung/chrome-platform
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/for-next
-    old: 2c42dd6e0e3b0f5949924c8251a9d34ab373d2e0
-    new: da1cf5a1cf124fc0a0b50c4ec78d5e97ee68bae2
+  - ref: refs/heads/master
+    old: e0aa5cf5919ee272732fce9576222e58e48622ab
+    new: a0f99e67969b372b9a2871c32fd97e2757021afe
