@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Wed, 10 Oct 2018 05:34:02 -0000
-Message-Id: <160434883792.22617.10913226922592808596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Wed, 10 Oct 2018 05:38:31 -0000
+Message-Id: <160434883800.22617.17566459008424109308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/tags/kvm-ppc-next-4.20-1
-    old: 0000000000000000000000000000000000000000
-    new: da067f7334c47d9675179946a6622424d2f3c83f
+  - ref: refs/heads/features
+    old: d8d631e4fa6125d5662292c15d3cb09df36635a2
+    new: c72251ad879056d096d39db21c08cb52e481eb2d
