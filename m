@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 10 Oct 2018 17:24:57 -0000
-Message-Id: <160434884800.22617.16672562614340560043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
+Date: Wed, 10 Oct 2018 17:44:25 -0000
+Message-Id: <160434884812.22617.5654709373950165875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: bleung
+repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
-  - ref: refs/heads/next
-    old: dd5bd0a65ff6f22a32b35ca3fa1bcf7a6bc7104f
-    new: 7dd2157cb61a38bee83e3bc4f9bc3311f7053b4b
+  - ref: refs/heads/master
+    old: 57361846b52bc686112da6ca5368d11210796804
+    new: bb2d8f2f61047cbde08b78ec03e4ebdb01ee5434
