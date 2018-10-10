@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Wed, 10 Oct 2018 19:06:08 -0000
-Message-Id: <160434884913.22617.9858476963733341361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Wed, 10 Oct 2018 19:13:03 -0000
+Message-Id: <160434884924.22617.5826137550897797349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/for-next
-    old: a3bb1b184669554c544ea3d8280c1f3d3ed70953
-    new: 0041d2bc0544634d1453aaa44f98164abcdf26a8
+  - ref: refs/heads/rseq/dev
+    old: 94d304da846a605a9f9a3948a2fdb5622e416314
+    new: 0c96b4158537ebf77c2ef7927cb1315add9b3e93
