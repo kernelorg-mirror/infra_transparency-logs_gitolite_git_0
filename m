@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 10 Oct 2018 12:10:42 -0000
-Message-Id: <160434884423.22617.3169422130345835532@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Wed, 10 Oct 2018 12:28:50 -0000
+Message-Id: <160434884430.22617.2582715377975689743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/for-next
-    old: 924d34392eafd2d309e60c8e418888f2a5fe5d78
-    new: 7ce2cf5236c6681beb2bbdcfc28e0c7a23660ec1
-  - ref: refs/heads/next/drivers
-    old: 75bda3609f94a24a213fa56235bf369056565299
-    new: e4c080a10a23577303c0ef05c37c18661f758f34
+  - ref: refs/heads/topic/renesas-overlays
+    old: 17e426e82ae64c67c6b6515acac0842df82b0cd1
+    new: 5590644295aad4aabca5a0dff577f72a97db679c
