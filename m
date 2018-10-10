@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 10 Oct 2018 05:40:26 -0000
-Message-Id: <160434883807.22617.10309594994076775580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
+Date: Wed, 10 Oct 2018 05:41:20 -0000
+Message-Id: <160434883815.22617.4297182264683837681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: bleung
+repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
-  - ref: refs/heads/pu
-    old: 27ea4609a8cd0d30b7bb92c94e3dac9e6f415bf8
-    new: f68b8700903156be64a38cec8ec9d4c6b6706c8b
+  - ref: refs/heads/working-branch-for-4.20
+    old: da1cf5a1cf124fc0a0b50c4ec78d5e97ee68bae2
+    new: bc3f4b5c60db2a835e68bfdce23b6ae75df7e295
