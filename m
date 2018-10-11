@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 11 Oct 2018 03:23:22 -0000
-Message-Id: <160434885497.22617.17264654567600383976@gitolite.kernel.org>
+Date: Thu, 11 Oct 2018 03:26:45 -0000
+Message-Id: <160434885508.22617.16458319544628816115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,39 @@ service: git-receive-pack
 user: snitzer
 repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-next
-    old: beb9caac211c1be1bc118bb62d5cf09c4107e6a5
-    new: 118aa47c7072bce05fc39bd40a1c0a90caed72ab
+  - ref: refs/tags/for-4.19/block-20180812
+    old: 0000000000000000000000000000000000000000
+    new: b2162f7ad8de42b6253d7dea9c6bd59f01a259f2
+  - ref: refs/tags/for-4.19/dm-fixes-4
+    old: 0000000000000000000000000000000000000000
+    new: 7a9a3188840e57cf43e608994daeec0db0fb8dc3
+  - ref: refs/tags/for-4.19/post-20180822
+    old: 0000000000000000000000000000000000000000
+    new: eb009a729b2d05e0e02ff6c168c8d59779bf2a42
+  - ref: refs/tags/for-linus-20180727
+    old: 0000000000000000000000000000000000000000
+    new: 260cb8ece2a0f270f6e51d1513290730d9399888
+  - ref: refs/tags/for-linus-20180803
+    old: 0000000000000000000000000000000000000000
+    new: e7e795621109b903e0052e964aa3f74020ebb88c
+  - ref: refs/tags/for-linus-20180825
+    old: 0000000000000000000000000000000000000000
+    new: 4b127e01f7c4342112400129f055437adadd97ec
+  - ref: refs/tags/for-linus-20180830
+    old: 0000000000000000000000000000000000000000
+    new: b6561a182b7b0f8e3c26d19e910c69698e9a6321
+  - ref: refs/tags/for-linus-20180906
+    old: 0000000000000000000000000000000000000000
+    new: 14d1c8e21925b5f18fbd306cf6df47b06dfc03ad
+  - ref: refs/tags/for-linus-20180913
+    old: 0000000000000000000000000000000000000000
+    new: 2021175f8733da54f909fc44e1371913c01aa659
+  - ref: refs/tags/for-linus-20180920
+    old: 0000000000000000000000000000000000000000
+    new: 104cde3898d994983fd941a5501c35ccca9071ab
+  - ref: refs/tags/for-linus-20180922
+    old: 0000000000000000000000000000000000000000
+    new: 8351354f588acf8ac26cd23e8eda374a6305d9b5
+  - ref: refs/tags/for-linus-20180929
+    old: 0000000000000000000000000000000000000000
+    new: cc558b21890d11f1544ac3102baef74e17b5534b
