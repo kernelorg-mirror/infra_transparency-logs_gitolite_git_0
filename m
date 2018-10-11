@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 11 Oct 2018 19:35:19 -0000
-Message-Id: <160434887668.22617.14849995619301626064@gitolite.kernel.org>
+Date: Thu, 11 Oct 2018 19:39:50 -0000
+Message-Id: <160434887675.22617.10181118896152307280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: helgaas
 repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/pci/virtualization
-    old: 71fad47b6941d0922562a1e5e32f57b99f9f2c32
-    new: 4c243716e77d4f54e37834757ee5067e56099219
+  - ref: refs/heads/pci/hotplug
+    old: bb5d7215a17f1ae821f48122fb7deb5abbe5b5d1
+    new: d90b42c7ec4393de1dfed1a9d8b49abaea4cc090
