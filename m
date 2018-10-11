@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-Date: Thu, 11 Oct 2018 23:15:20 -0000
-Message-Id: <160434887964.22617.2625626671954042768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 11 Oct 2018 23:19:43 -0000
+Message-Id: <160434887975.22617.6520957488952150835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
   - ref: refs/heads/master
-    old: de1b3f4fa05ad315b2100b313d1f5a1389812acc
-    new: 16ea230bb04cc24c8eb30202d7576c55027b44a0
+    old: a6deaa99591098a3e558978c6cec0054fd1d3b97
+    new: 96de25060d192523fa3c75110dc6348df47fa078
