@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Thu, 11 Oct 2018 08:57:23 -0000
-Message-Id: <160434885988.22617.8793473044109598427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 11 Oct 2018 09:00:01 -0000
+Message-Id: <160434886002.22617.4897202164979073694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-4.19-rc2
-    old: b6fdfbff078975c53383fc146a2a54985eab6b6d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sched-urgent-for-linus
+    old: 37355bdc5a129899f6b245900a8eb944a092f7fd
+    new: e054637597ba36d3729ba6a3a3dd7aad8e2a3003
