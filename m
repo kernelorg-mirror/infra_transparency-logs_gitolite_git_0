@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 11 Oct 2018 13:30:28 -0000
-Message-Id: <160434886601.22617.2147979979189378755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 11 Oct 2018 13:33:42 -0000
+Message-Id: <160434886613.22617.17378576757619177187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/samsung/soc-2
-    old: 0000000000000000000000000000000000000000
-    new: 6862fdf2201ab67cd962dbf0643d37db909f4860
+  - ref: refs/heads/master
+    old: 2e0b1e375cf53d92c8ec11e92c1d8fb03057358a
+    new: 7895aafb45d6946e2eab410e06515c0b4544e21c
