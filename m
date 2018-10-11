@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 11 Oct 2018 21:52:33 -0000
-Message-Id: <160434887832.22617.9841136030569187446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sfr/next-fixes
+Date: Thu, 11 Oct 2018 21:56:45 -0000
+Message-Id: <160434887844.22617.13496818112581053951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: sfr
+repo: pub/scm/linux/kernel/git/sfr/next-fixes
 changes:
-  - ref: refs/heads/for-next
-    old: 953923c09fe83255ae11845db1c9eb576ba73df8
-    new: cef6f55a9fb4f6d6f9df0f772aa64cf159997466
+  - ref: refs/heads/master
+    old: b6e2faaabadb6ad2a6dd6875b43df06392f10c75
+    new: 52c8ee5bad8f33d02c567f6609f43d69303fc48d
