@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
-Date: Thu, 11 Oct 2018 18:52:29 -0000
-Message-Id: <160434887547.22617.3663342253634154061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 11 Oct 2018 18:53:55 -0000
+Message-Id: <160434887559.22617.8650499619067017203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/zanussi/linux-trace
+user: dledford
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/ftrace/hist-snapshot-onchange-v6
-    old: 0000000000000000000000000000000000000000
-    new: e2ca1937871d711aee25b3f3068ba3762445894f
+  - ref: refs/heads/for-rc
+    old: 5c5702e259dc66e6fceed5117effab79c186e87a
+    new: dd9a403495704fc80fb9f399003013ef2be2ee23
