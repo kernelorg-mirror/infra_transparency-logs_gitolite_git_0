@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Thu, 11 Oct 2018 15:27:36 -0000
-Message-Id: <160434887156.22617.7618138021118069932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 11 Oct 2018 15:36:21 -0000
+Message-Id: <160434887169.22617.8496709638049698812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/kbuild-fixes-v4.19-2
-    old: 0000000000000000000000000000000000000000
-    new: 810e7d8c086f03f8c0877e14b76ad83a22a08895
+  - ref: refs/heads/dm-4.20
+    old: 118aa47c7072bce05fc39bd40a1c0a90caed72ab
+    new: 953923c09fe83255ae11845db1c9eb576ba73df8
