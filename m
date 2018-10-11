@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Thu, 11 Oct 2018 11:25:43 -0000
-Message-Id: <160434886246.22617.12565118504291020617@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Thu, 11 Oct 2018 11:26:29 -0000
+Message-Id: <160434886260.22617.1345355203962225839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/testing
-    old: 5f78aec0d7e9f239d64b2cd1c9e671345ff92f94
-    new: 9dffff200fd178f11dd50eb1fd8ccd0650c9284e
+  - ref: refs/heads/for-next
+    old: 601d5abfeaf244b86bb68c1e05c6e0d57be2f6b0
+    new: a36700589b85443e28170be59fa11c8a104130a5
+  - ref: refs/heads/siginfo-next
+    old: 601d5abfeaf244b86bb68c1e05c6e0d57be2f6b0
+    new: a36700589b85443e28170be59fa11c8a104130a5
