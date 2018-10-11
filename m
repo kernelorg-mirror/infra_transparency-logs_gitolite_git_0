@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Thu, 11 Oct 2018 04:26:23 -0000
-Message-Id: <160434885595.22617.14926109735170884868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 11 Oct 2018 05:18:25 -0000
+Message-Id: <160434885605.22617.7286476657156270221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/libnvdimm-fixes
-    old: f52afc93cd018fe6910133a05d44671192d1aeb0
-    new: 4628a64591e6cee181237060961e98c615c33966
+  - ref: refs/heads/master
+    old: a6deaa99591098a3e558978c6cec0054fd1d3b97
+    new: a26b0b53cc38eb414c1d7a327bfd63cb357cebf9
