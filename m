@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 11 Oct 2018 14:46:25 -0000
-Message-Id: <160434886874.22617.9241506504239776103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 11 Oct 2018 15:01:01 -0000
+Message-Id: <160434886889.22617.7100376170416343124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-4.19
-    old: c949a8e8b43f2c75567269bcc9a50d704ae3c420
-    new: dd8fd2cbc73f8650f651da71fc61a6e4f30c1566
-  - ref: refs/heads/for-4.20
-    old: 93043b674910ea7f7e03f7e801a478efcd931865
-    new: 44221ebae2da9daad053e383240d8aeacacaa43e
+  - ref: refs/heads/for-next
+    old: 7ce2cf5236c6681beb2bbdcfc28e0c7a23660ec1
+    new: 239f4143bab2b80d6b987bf848830b0d6cb241a0
+  - ref: refs/heads/next/defconfig
+    old: d59c774496a2ee824836aaee1975ed23577edfd1
+    new: e8c3f6322cc853084a6d63244c15fb0251090327
+  - ref: refs/heads/next/drivers
+    old: e4c080a10a23577303c0ef05c37c18661f758f34
+    new: c1a92909dbc2090753ff6224971d9b8ae5f93c97
+  - ref: refs/heads/next/dt
+    old: 7e6a361d17b2e7c8a195546a80d6755cb352ff4b
+    new: be59a3282cf8e0c9c82e8835ffca98dfd2cd98e1
+  - ref: refs/heads/next/soc
+    old: 01e98ee0b3b4d5096b40b87ad3988894fd5de39e
+    new: f4f9554f16d0a14b8ced9b3b91bd4e545fca5d66
