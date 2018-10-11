@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 11 Oct 2018 14:35:42 -0000
-Message-Id: <160434886845.22617.13883938000630850134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 11 Oct 2018 14:45:48 -0000
+Message-Id: <160434886859.22617.18126323693669619324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 17b57b1883c1285f3d0dc2266e8f79286a7bef38
-    new: 0238df646e6224016a45505d2c111a24669ebe21
-  - ref: refs/heads/queue-next
-    old: 95a42450ea8c1eee245758cadb282be4c9f03e6a
-    new: df082740c7fbe5a19759fc4f1f8c41e31fc026dd
-  - ref: refs/heads/queue-rc
-    old: 8b1e7bb4a88a2fa0bd9de7d9e563457387f686bf
-    new: 0fac93e2fcbcff7c703c86c41c7a1e11c66e9769
+  - ref: refs/heads/for-4.20
+    old: 8036dbc490d16dc3d998246e14c9507ec8272ae2
+    new: a23f5dc8448694a0ffe2127a04aa5787b9cf9e5f
