@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Fri, 12 Oct 2018 10:31:45 -0000
-Message-Id: <160434888309.22617.8528334806693431585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Fri, 12 Oct 2018 10:32:11 -0000
+Message-Id: <160434888316.22617.1049440659816103973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/for-next
-    old: d2130e82e9454304e9b91ba9da551b5989af8c27
-    new: a61eee132f1eefa27e5bd90efaab63dc70a41b12
+  - ref: refs/tags/mmc-v4.19-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 24eec49500f723a61ea7fec99701e7adc099b0f0
