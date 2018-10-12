@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Fri, 12 Oct 2018 08:25:13 -0000
-Message-Id: <160434888179.22617.4714491275156157820@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Fri, 12 Oct 2018 08:26:20 -0000
+Message-Id: <160434888186.22617.13440399432484729282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/for-4.20
-    old: e6fe3e5b7d16e8f146a4ae7fe481bc6e97acde1e
-    new: 0e96a19c4450253c3ddcff69140b1096f2c2adaf
+  - ref: refs/tags/pinctrl-v4.19-5
+    old: 0000000000000000000000000000000000000000
+    new: 59255bb6885cdd2fa56347c5149eefa170656955
