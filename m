@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Fri, 12 Oct 2018 15:57:24 -0000
-Message-Id: <160434888782.22617.12452169312600440085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 12 Oct 2018 16:04:56 -0000
+Message-Id: <160434888793.22617.14828745754999778764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/master-pending
-    old: 2c350cf4e10e14a329b6aba89172d18ab229344b
-    new: 92037e77618abd515a1041fff15b15eb8f6e204e
-  - ref: refs/heads/pending
-    old: c5fac2ad99c211da67c96eb85d51391f595eb368
-    new: 16b024f0203b562b838a162117fe41123a81cc15
+  - ref: refs/heads/master
+    old: a32974555599835bbf653d2d8031067401274817
+    new: ac9e27b6b6e253296c5f203cdfcc6728f6c58644
