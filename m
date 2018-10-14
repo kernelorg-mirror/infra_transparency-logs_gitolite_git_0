@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/iproute2/iproute2-next
-Date: Sun, 14 Oct 2018 02:32:17 -0000
-Message-Id: <160434889864.22617.14640503321444288961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Sun, 14 Oct 2018 03:36:18 -0000
+Message-Id: <160434889873.22617.10318996633355484740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/network/iproute2/iproute2-next
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: d13d52d0d57fe4c5465dfaaa168f0a56081a24d8
-    new: 0d30c1f8d4a88785ef56c24cd848ffed80a902fd
+    old: 70d6c9c692861baa20c242f33151e1314ea27a2d
+    new: 60a74c46a0aa5955c0ff3eed9ff32657391d9fe4
