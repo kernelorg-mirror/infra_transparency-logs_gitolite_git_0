@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sun, 14 Oct 2018 18:39:01 -0000
-Message-Id: <160434890150.22617.9359429926113845767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sun, 14 Oct 2018 18:46:50 -0000
+Message-Id: <160434890158.22617.13204575158558746891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/coverity_scan
-    old: 2832f6b2f595a68b5eaa0412ed8c855ee129e40e
-    new: 27d325dc06116bc8f05a86e85cefcce63e764d63
-  - ref: refs/heads/master
-    old: c2bce3e93ecee41f661b589ee28f112eb538259e
-    new: 825fc895dcd025760a2de09a8355a7841556653b
-  - ref: refs/heads/wip-luks2
-    old: 4502e85728a8439a7f52f418bc4419e92a0209e0
-    new: e7e7f031d3daf65e862c571f2a55fed17816309b
+  - ref: refs/heads/for-next
+    old: a7d3debd45ea49cde12fdb73366002b31a58d8f1
+    new: 0000000000000000000000000000000000000000
