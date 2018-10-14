@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
-Date: Sun, 14 Oct 2018 15:27:43 -0000
-Message-Id: <160434890090.22617.8478028417713330542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sun, 14 Oct 2018 15:58:50 -0000
+Message-Id: <160434890101.22617.7145911776468527218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 6fc7193b6437cadbf020be174e5e6247cc28e030
-    new: 061bdd1dee15c9650f55bfeb7beda3704d4e7e67
+  - ref: refs/heads/irq/generic_handle_domain_irq
+    old: 5b674d6b7f6dac3d673db524bd832ba18176007a
+    new: 86a404e1113708585689c0a1e872f4f3e2c90cc2
