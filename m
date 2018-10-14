@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sun, 14 Oct 2018 12:37:52 -0000
-Message-Id: <160434890026.22617.12902779390806872085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Sun, 14 Oct 2018 13:06:26 -0000
+Message-Id: <160434890035.22617.1903868612912292144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/master
-    old: 2b3c0042d1be0a41ef8e43657a6686cd45fecff6
-    new: 49d83458f341c51db45ca30bcd6b35e8189e18d3
+  - ref: refs/heads/next
+    old: 817593604e5b244dc55344d298d96122457c20bd
+    new: 4ffe713b7587b14695c9bec26a000fc88ef54895
