@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Mon, 15 Oct 2018 21:56:14 -0000
-Message-Id: <160434891292.22617.1932757774214110147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Mon, 15 Oct 2018 21:56:18 -0000
+Message-Id: <160434891303.22617.5323936350410683878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 8139d6f94ff406204b4edfa54ccacddc6653e8db
-    new: bf035d83040eacab5de473a2ee82f1ffec94c457
+  - ref: refs/tags/selinux-pr-20181015
+    old: 0000000000000000000000000000000000000000
+    new: cc80c9f538b8f0a63076a4df24bea55dd6bddcb3
