@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
-Date: Mon, 15 Oct 2018 19:12:01 -0000
-Message-Id: <160434891121.22617.4833498129051520738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Mon, 15 Oct 2018 19:25:33 -0000
+Message-Id: <160434891129.22617.4285283302389301277@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/tags/linux-cpupower-4.20-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 589baad74aec18dfe211f23e9b1d8e02bc447c2a
+  - ref: refs/heads/master
+    old: 352a9f4b230024240a5dde53271d9f603ce7b026
+    new: 1f0ea2b8829ca088ad28deb06064f5c7e05363db
