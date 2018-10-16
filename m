@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 16 Oct 2018 22:21:50 -0000
-Message-Id: <160434893622.22617.15544213872556712004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 16 Oct 2018 22:23:56 -0000
+Message-Id: <160434893633.22617.12589745422850926993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/clk-next
-    old: 2600314e3e2fe0f5e888e354330016a7fce1cde8
-    new: fa8e3fb76e1cb0a0be5273e7b64fff6b2a00597a
-  - ref: refs/heads/clk-ingenic-jz4725b
+  - ref: refs/heads/afs-iov2
     old: 0000000000000000000000000000000000000000
-    new: 226dfa4726ebb102479d668e01160a1dc77485e8
+    new: 7783138a4ee858cf144d999c259bc61123599101
