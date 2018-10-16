@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
-Date: Tue, 16 Oct 2018 14:41:34 -0000
-Message-Id: <160434892904.22617.9120418455983722248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 16 Oct 2018 14:46:42 -0000
+Message-Id: <160434892913.22617.11081597620986900825@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/cpupower
-    old: f69ffc5d3db8f1f03fd6d1df5930f9a1fbd787b6
-    new: f40834d7765d9e8c56520dc1a39356f0d9c655b2
+  - ref: refs/heads/next
+    old: 9c476a573870f3c48f5abf3a87b403586b40edfe
+    new: cda94d9ffa0e9921d492386215e06667436032de
