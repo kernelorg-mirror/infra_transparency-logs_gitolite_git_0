@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 16 Oct 2018 11:25:13 -0000
-Message-Id: <160434892498.22617.16639183739370232406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 16 Oct 2018 11:25:59 -0000
+Message-Id: <160434892506.22617.3787202392947486758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/usb-linus
-    old: c02588a352defaf985fc1816eb6232663159e1b8
-    new: 665c365a77fbfeabe52694aedf3446d5f2f1ce42
+  - ref: refs/heads/coccinelle/get_drvdata
+    old: 6704e650c29aae947b524a1229fdcd2136114cd0
+    new: dedb5aaaeba65cbb06d46631824095221849814c
