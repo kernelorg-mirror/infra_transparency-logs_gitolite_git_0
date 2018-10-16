@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Tue, 16 Oct 2018 22:21:19 -0000
-Message-Id: <160434893612.22617.4989942924604226783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Tue, 16 Oct 2018 22:21:50 -0000
+Message-Id: <160434893622.22617.15544213872556712004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/maint
-    old: 4c2463c54ba40a92c60bd9f76eabc3f1a69226bb
-    new: 4dda2315104c4f6abc0cd6e3284fef32b7b59d2c
-  - ref: refs/heads/master
-    old: cf5587db3ed5453d3b258b986ce51a930a4fc7ac
-    new: 29d78e01efa97090d5612db0f1448a9bbd76a37a
-  - ref: refs/heads/next
-    old: cf5587db3ed5453d3b258b986ce51a930a4fc7ac
-    new: ea1a3fa2fd530f085d79727e9aa8c3a48ad89fdf
+  - ref: refs/heads/clk-next
+    old: 2600314e3e2fe0f5e888e354330016a7fce1cde8
+    new: fa8e3fb76e1cb0a0be5273e7b64fff6b2a00597a
+  - ref: refs/heads/clk-ingenic-jz4725b
+    old: 0000000000000000000000000000000000000000
+    new: 226dfa4726ebb102479d668e01160a1dc77485e8
