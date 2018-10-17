@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Wed, 17 Oct 2018 17:50:43 -0000
-Message-Id: <160434894525.22617.544340854033211107@gitolite.kernel.org>
+Date: Wed, 17 Oct 2018 18:25:37 -0000
+Message-Id: <160434894533.22617.12950313444000967897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: sboyd
 repo: pub/scm/linux/kernel/git/clk/linux
 changes:
   - ref: refs/heads/clk-next
-    old: 4efe450b9dafded2525ac53361c840e7472cc0d8
-    new: 9c6a1b393addf11cb0d2229e94dbc38c09a03957
-  - ref: refs/heads/clk-at91-pmc-rework
+    old: 9c6a1b393addf11cb0d2229e94dbc38c09a03957
+    new: a3dcd0cbee410240187083676951256a731f7e2c
+  - ref: refs/heads/clk-imx6-mmdc
     old: 0000000000000000000000000000000000000000
-    new: 62061d357c7f40dad558414895a182e70391513f
+    new: 341ce3563e52d6adc69095f65d57d2c9b8c68a65
