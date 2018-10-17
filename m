@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 17 Oct 2018 11:54:58 -0000
-Message-Id: <160434894106.22617.8297770301662210623@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 17 Oct 2018 12:01:40 -0000
+Message-Id: <160434894118.22617.3432725900043435437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: gregkh
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-4.19
-    old: f34c6e6257aa477cdfe7e9bbbecd3c5648ecda69
-    new: 4585add948b14b45b45b104f2a9653c543819ec4
-  - ref: refs/heads/for-4.20
-    old: 133eb8e38b02c6c63a039523fca12737009a6686
-    new: ec506e9246bf42795f1fa8a5cd00740e5686ba73
+  - ref: refs/heads/master
+    old: c0cff31be705014ce127d6a6570b02f8515de3e2
+    new: c343db455eb3105f11bb5ac290d77ab2006b0209
