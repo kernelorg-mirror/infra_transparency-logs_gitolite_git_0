@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Wed, 17 Oct 2018 13:30:42 -0000
-Message-Id: <160434894232.22617.14848818660914544254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Wed, 17 Oct 2018 13:31:37 -0000
+Message-Id: <160434894240.22617.14635475269769175106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 951cd9e5373718c42e8765dcef8f2f2f53f95d6a
-    new: de9cefa74bba6fce3834144460868a468b8818f2
+  - ref: refs/heads/linux-4.9.y
+    old: 9e48abe2679cbb419f7472c31d11c06711b5ebc7
+    new: bc300460e99d02d4e9660fc2c6046cb95db687d4
