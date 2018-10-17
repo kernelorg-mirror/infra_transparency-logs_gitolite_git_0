@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Wed, 17 Oct 2018 07:54:00 -0000
-Message-Id: <160434893990.22617.1299951606654203440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 17 Oct 2018 08:49:38 -0000
+Message-Id: <160434893997.22617.18042746037422057754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/kbuild
+  - ref: refs/heads/perf/watch
     old: 0000000000000000000000000000000000000000
-    new: 9707c311dac208a3e99a7aa8a0153024cc1dfbf5
+    new: bfca88b56f8286d37961322c3af0e315cedb8eb3
