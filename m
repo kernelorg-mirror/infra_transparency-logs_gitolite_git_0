@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 18 Oct 2018 20:35:53 -0000
-Message-Id: <160434896542.22617.6134289125840457720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Thu, 18 Oct 2018 20:38:55 -0000
+Message-Id: <160434896553.22617.3177917204341748440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/tags/mlx5-updates-2018-10-18
-    old: 4b6d7b158828a93700bb56c3aa3dff549d9e4cfc
-    new: cdc6ad7a39f05f30740c2b3ea1a1735b1e62ffa4
+  - ref: refs/heads/clk-next
+    old: e8264d29777c5cf1ed99b2bd259cbb92d592cbab
+    new: 6766ff74ad07179d14c5b6b546f31bfe2cd00cf5
+  - ref: refs/heads/clk-smp2s11-match
+    old: 8985167ecf57f97061599a155bb9652c84ea4913
+    new: 9c940bbe2bb47e03ca5e937d30b6a50bf9c0e671
