@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 18 Oct 2018 17:31:47 -0000
-Message-Id: <160434896067.22617.14424024032868952792@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 18 Oct 2018 17:45:00 -0000
+Message-Id: <160434896074.22617.16391654889804787574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/omap-for-v4.20/omap1-fix-signed
-    old: 0000000000000000000000000000000000000000
-    new: 680e11ac2e75090c761751e09efd403cafc202d2
+  - ref: refs/heads/usb-testing
+    old: c04997ede9fe47cebd46ef5cc86d2ce7e29a8438
+    new: b8d9ee24493d862fbfeb3d209c032647f6073d5d
