@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Thu, 18 Oct 2018 17:13:29 -0000
-Message-Id: <160434896010.22617.4145688073179093895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 18 Oct 2018 17:13:33 -0000
+Message-Id: <160434896018.22617.7243416890715536526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/pci/controller-misc
-    old: 684e07ed39ddd12731eda9933a946c7424e91c14
-    new: 8a3ebd8de328301aacbe328650a59253be2ac82c
+  - ref: refs/heads/master
+    old: 5b532014eb4c7358b7b77d0294ad1007b39ede4e
+    new: 4961f96f7aab69800418546d0f5bfcacb3024882
