@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 18 Oct 2018 12:29:38 -0000
-Message-Id: <160434895472.22617.2285272865592192543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Thu, 18 Oct 2018 09:11:48 -0000
+Message-Id: <160434895483.22617.6117380377147433217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/master
-    old: d22e87f45168487d8039546b7e740fba23fcfd19
-    new: 5fb611245c0f3f82d1fd3511d2c59b233a2b2cb7
+  - ref: refs/heads/for-next
+    old: 0000000000000000000000000000000000000000
+    new: d171ee646e2c34d6561ab1e09b8a3c3364adb694
