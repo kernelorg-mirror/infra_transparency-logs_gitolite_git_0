@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 19 Oct 2018 17:10:51 -0000
-Message-Id: <160434897935.22617.12700810823680090434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 19 Oct 2018 17:14:20 -0000
+Message-Id: <160434897943.22617.16957278102043184099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 029e6147e9005ddb08774193aa8b3a01174007b1
-    new: 307f2246d65d9dbea7e5f56cd17734cb68c2817f
+    old: 949e672b75a7935b8ac1a929a6fd7b8f5adb99b7
+    new: a59e1624463100ae6dc2aa912abbc239968222b6
