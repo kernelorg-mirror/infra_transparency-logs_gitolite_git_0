@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 19 Oct 2018 12:33:15 -0000
-Message-Id: <160434897540.22617.14276476519649718252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Fri, 19 Oct 2018 12:39:39 -0000
+Message-Id: <160434897548.22617.7301030603342403248@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/for-4.20
-    old: d5fcf8715cdd453b17078a6e3dfbcf26610572be
-    new: 89e8b9cb846515e4435eb42df7009b824cf3405a
+  - ref: refs/tags/kvmarm-for-v4.20
+    old: 0000000000000000000000000000000000000000
+    new: 5e4d4545b3d17a5dd5fce96159911eec01e0cd1a
