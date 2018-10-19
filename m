@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 19 Oct 2018 12:51:19 -0000
-Message-Id: <160434897589.22617.18282962855941603101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Fri, 19 Oct 2018 12:51:39 -0000
+Message-Id: <160434897597.22617.2364321559449073723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/for-next
-    old: f42523ad69844e80e20cd59ded1a412625cc1813
-    new: 448aa5d9fea064aeca5c70e903e67331de950745
+  - ref: refs/heads/fsnotify
+    old: d0a6a87e40da49cfc7954c491d3065a25a641b29
+    new: 99c228a994ec8b1580c43631866fd2c5440f5bfd
