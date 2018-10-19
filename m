@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Fri, 19 Oct 2018 22:45:01 -0000
-Message-Id: <160434898312.22617.4454549528370780815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Fri, 19 Oct 2018 22:48:25 -0000
+Message-Id: <160434898319.22617.9948944799329998097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/dev
-    old: e78b033dea8ec556b9b4c216426150317a8e5640
-    new: 7e0b53c86e925b2b28610c6dba68b093e35bfc5b
+  - ref: refs/heads/droid4-display-omapdrm-4.20-next
+    old: c17da86d29828e62eb1acb663cb715d7cceb2c08
+    new: d44f7d6240ac57f2dc00a2cf8650e6907cebb976
