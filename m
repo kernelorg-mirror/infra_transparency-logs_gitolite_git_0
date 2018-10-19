@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Fri, 19 Oct 2018 07:34:06 -0000
-Message-Id: <160434897229.22617.11175233828828259910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Fri, 19 Oct 2018 07:39:47 -0000
+Message-Id: <160434897236.22617.12025557742403249507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: holtmann
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/pu
-    old: d5fd0fa6cdfd1d88d774249ba00b6fb163912006
-    new: dbfe9a2f6c9320e15712306681da50be24f78b59
+  - ref: refs/heads/master
+    old: 00122351ffe085a19330b0c62451f8b5e1922027
+    new: b684bf1b544662d09b846dc9ff7c1862185d9a41
