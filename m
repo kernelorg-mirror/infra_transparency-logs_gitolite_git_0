@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 19 Oct 2018 04:56:57 -0000
-Message-Id: <160434897007.22617.11410241669008882584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 19 Oct 2018 05:21:13 -0000
+Message-Id: <160434897014.22617.13967926359683275568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/for-next
-    old: 77c5bf5647b5cf2ec6d47647f409b248011764cd
-    new: 1f86cc958e2a60cef07546b15bdce90713a05e80
+  - ref: refs/heads/master
+    old: 2200b2663e85b0c4d6b4557f53e9ad9dc024d658
+    new: 6e8f10f6956ad48f3e5bab334902c788544f0af7
