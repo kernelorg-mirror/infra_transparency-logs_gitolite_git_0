@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Sat, 20 Oct 2018 14:15:13 -0000
-Message-Id: <160434898811.22617.16196848014004032613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Sat, 20 Oct 2018 14:31:53 -0000
+Message-Id: <160434898822.22617.1242120798659696297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/for-next
-    old: 1f86cc958e2a60cef07546b15bdce90713a05e80
-    new: 817a292b5cc6bd2e02427e78783d7fbdd83c5c5b
+  - ref: refs/heads/maint
+    old: 4dda2315104c4f6abc0cd6e3284fef32b7b59d2c
+    new: 8d24eeb71a7743a22e3d4b029592490000cb939f
