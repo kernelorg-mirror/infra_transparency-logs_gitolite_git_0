@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 21 Oct 2018 15:39:01 -0000
-Message-Id: <160434899415.22617.7350221347375767146@gitolite.kernel.org>
+Date: Sun, 21 Oct 2018 15:45:58 -0000
+Message-Id: <160434899425.22617.16458107154515138215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: chao
 repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: cb80b657b66bbe1fc9da569bd7dab2fc7d8e7ad6
-    new: 79e4376de0f4a6249bd11d5651e47529eef2f1ca
+  - ref: refs/heads/erofs-master
+    old: e2c3860ba27d21f991bf9b81d64589f7c9e087c1
+    new: dd71c89b2c1ae049d2018107e9d7a41261db3f7b
