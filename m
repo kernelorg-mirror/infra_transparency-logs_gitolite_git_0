@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfstests-dev
-Date: Sun, 21 Oct 2018 15:56:50 -0000
-Message-Id: <160434899485.22617.9812801558108703069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sun, 21 Oct 2018 15:56:51 -0000
+Message-Id: <160434899496.22617.5714076768469607851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfstests-dev
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/djwong-devel
-    old: d91b9e0d68ef3628f8b5df68994727239a229965
-    new: 88339dd4ebce6aa13d6ab9bf34a398001b18250d
-  - ref: refs/heads/djwong-experimental
-    old: d6222293da0e9c41ea3f0b8a501354e2ee7f7068
-    new: 88339dd4ebce6aa13d6ab9bf34a398001b18250d
+  - ref: refs/heads/for-4.20
+    old: c5d09485def41cab9e75ba23abbf87080183183c
+    new: 7f91e2af1a4a2c34fc2e8fb046c722e1a9c85399
