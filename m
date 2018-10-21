@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sun, 21 Oct 2018 10:31:52 -0000
-Message-Id: <160434899291.22617.5970514775573347067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sun, 21 Oct 2018 11:05:58 -0000
+Message-Id: <160434899303.22617.11234184019638151789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: c00811a846cc1817600837869c87088d1ac0a44b
-    new: 82a3480b127019816b12c759b73b074ff56a4cfc
-  - ref: refs/heads/wip-luks2
-    old: 5abc3e463951118e0a16ae929d4ed8eb550602e6
-    new: aeb0fbf55495cce580bfef1a455f99b9c458e690
+  - ref: refs/heads/for-4.20
+    old: 318e741ee13b5a72f3051d9bb6852b1f4d02d0bb
+    new: c5d09485def41cab9e75ba23abbf87080183183c
