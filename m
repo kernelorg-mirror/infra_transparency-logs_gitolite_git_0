@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Sun, 21 Oct 2018 10:25:58 -0000
-Message-Id: <160434899280.22617.18068233597890451685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sun, 21 Oct 2018 10:31:52 -0000
+Message-Id: <160434899291.22617.5970514775573347067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/edac-for-4.20-skx-3
-    old: f603c3ecdc157edcf5c25ef7cc0b67394813327e
-    new: 353d7f9f0614325a822542ae759d9d699f40d8e0
+  - ref: refs/heads/master
+    old: c00811a846cc1817600837869c87088d1ac0a44b
+    new: 82a3480b127019816b12c759b73b074ff56a4cfc
+  - ref: refs/heads/wip-luks2
+    old: 5abc3e463951118e0a16ae929d4ed8eb550602e6
+    new: aeb0fbf55495cce580bfef1a455f99b9c458e690
