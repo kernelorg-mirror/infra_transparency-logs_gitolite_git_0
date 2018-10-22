@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 22 Oct 2018 17:23:48 -0000
-Message-Id: <160434900700.22617.3872978198109765981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Mon, 22 Oct 2018 17:27:11 -0000
+Message-Id: <160434900715.22617.5948071140516827071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/perf/core
-    old: 239b2e5fefe9dde5a4435c35eab8865a70f7a1a6
-    new: a772add0e9e6778dad2051a7f51a19357c43e485
+  - ref: refs/heads/master
+    old: 7d657234fedc3aa5695e87bec2c3f0a975cc27ab
+    new: 38c6d483d72da008ebb0b1eabb5b60dbd63b1006
