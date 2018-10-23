@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Tue, 23 Oct 2018 23:38:33 -0000
-Message-Id: <160434902826.22617.12026193110333945906@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 23 Oct 2018 23:40:13 -0000
+Message-Id: <160434902837.22617.6620565770205918542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfs-linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/tags/v4.19-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9b6bcb55ef5b3293c6bb647dbbe4d14f8082dfda
-  - ref: refs/tags/xfs-4.20-merge-1
-    old: 0000000000000000000000000000000000000000
-    new: f8c392a2c1a09e69d8cda40f96bf67f272f19d77
+  - ref: refs/heads/pci
+    old: bf61e981d4c61d4829003505791d36932ef54687
+    new: 57b279df457c2c4ef66ce9e1b813df35abde69f7
+  - ref: refs/tags/for_autotest
+    old: 9580f6f04c66af44beeba9f6b75a19d668f6ac6c
+    new: 6ddc481d359f1cdf47679a39932c6c8a69ac89f9
+  - ref: refs/tags/for_autotest_next
+    old: 9580f6f04c66af44beeba9f6b75a19d668f6ac6c
+    new: 6ddc481d359f1cdf47679a39932c6c8a69ac89f9
+  - ref: refs/tags/for_upstream
+    old: 9580f6f04c66af44beeba9f6b75a19d668f6ac6c
+    new: 6ddc481d359f1cdf47679a39932c6c8a69ac89f9
