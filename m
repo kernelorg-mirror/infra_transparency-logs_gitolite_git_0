@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 23 Oct 2018 09:39:06 -0000
-Message-Id: <160434901678.22617.10285593162924659925@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 23 Oct 2018 09:42:07 -0000
+Message-Id: <160434901687.22617.4665116054263854981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: a19c59cc10a5ebc6b5a542e56bfd9f427ce01d74
-    new: 487e2e22ab7968f2c0c82f37b5ca5883efd1a354
+  - ref: refs/heads/core-rcu-for-linus
+    old: ea73a5c6929b9c7d30b7b424414645641cb7d1d9
+    new: d0346559a7c358a5328e1fa43135acc548c0f224
