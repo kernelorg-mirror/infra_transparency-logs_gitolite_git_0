@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Tue, 23 Oct 2018 00:03:42 -0000
-Message-Id: <160434901362.22617.78805043558690471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
+Date: Tue, 23 Oct 2018 00:04:05 -0000
+Message-Id: <160434901371.22617.2023976426939080683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/audit
 changes:
-  - ref: refs/heads/next-smp
-    old: 08e43e503c1b859f5f19cb0f1c269c466c068060
-    new: 8b20d2db0a6d2761e0fc156eb74f7a55b92b3147
+  - ref: refs/tags/v4.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
