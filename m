@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Tue, 23 Oct 2018 00:03:47 -0000
-Message-Id: <160434901352.22617.16295179469581716465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Tue, 23 Oct 2018 00:03:42 -0000
+Message-Id: <160434901362.22617.78805043558690471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/net-next
-    old: d92060bc69233a8175a0c2bfa0d2bce123cace2d
-    new: a19c59cc10a5ebc6b5a542e56bfd9f427ce01d74
+  - ref: refs/heads/next-smp
+    old: 08e43e503c1b859f5f19cb0f1c269c466c068060
+    new: 8b20d2db0a6d2761e0fc156eb74f7a55b92b3147
