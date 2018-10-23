@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 23 Oct 2018 23:40:13 -0000
-Message-Id: <160434902837.22617.6620565770205918542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 23 Oct 2018 23:52:53 -0000
+Message-Id: <160434902847.22617.7982506426556077193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/pci
-    old: bf61e981d4c61d4829003505791d36932ef54687
-    new: 57b279df457c2c4ef66ce9e1b813df35abde69f7
-  - ref: refs/tags/for_autotest
-    old: 9580f6f04c66af44beeba9f6b75a19d668f6ac6c
-    new: 6ddc481d359f1cdf47679a39932c6c8a69ac89f9
-  - ref: refs/tags/for_autotest_next
-    old: 9580f6f04c66af44beeba9f6b75a19d668f6ac6c
-    new: 6ddc481d359f1cdf47679a39932c6c8a69ac89f9
-  - ref: refs/tags/for_upstream
-    old: 9580f6f04c66af44beeba9f6b75a19d668f6ac6c
-    new: 6ddc481d359f1cdf47679a39932c6c8a69ac89f9
+  - ref: refs/heads/afs-next
+    old: cd70a0788fef2ee5cf254ef463b2043658989eba
+    new: 3bf0fb6f33dd545693da5e65f5b1b9b9f0bfc35e
+  - ref: refs/tags/afs-next-20181024
+    old: 0000000000000000000000000000000000000000
+    new: 57a4b89e8ba2ece6f74634c742f50c1350d469dc
