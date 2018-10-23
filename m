@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 23 Oct 2018 10:31:16 -0000
-Message-Id: <160434901815.22617.11652203095582365454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 23 Oct 2018 10:38:30 -0000
+Message-Id: <160434901828.22617.9757817816246063114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/perf-core-for-linus
-    old: 2e62024c265aa69315ed02835623740030435380
-    new: dda93b45389f025fd3422d22cc31cc1ea6040305
+  - ref: refs/tags/mfd-next-4.20
+    old: 0000000000000000000000000000000000000000
+    new: c735753761c29521097cae511b528e8ae3a6dc8f
