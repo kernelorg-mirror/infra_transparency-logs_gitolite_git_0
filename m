@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 23 Oct 2018 15:04:55 -0000
-Message-Id: <160434902264.22617.14733359397930099345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 23 Oct 2018 15:13:45 -0000
+Message-Id: <160434902272.22617.11087009846443457080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/latency-probe
-    old: d8383d91a00d4ff88645575077a798c1374b5245
-    new: 07839b75a7d0201f347d70682a416663d7c84e71
+  - ref: refs/heads/bigeasy.2018.10.23a
+    old: 0000000000000000000000000000000000000000
+    new: 258ba8e089db23f760139266c232f01bad73f85c
