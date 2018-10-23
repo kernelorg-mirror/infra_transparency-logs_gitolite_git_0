@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 23 Oct 2018 22:29:05 -0000
-Message-Id: <160434902804.22617.13009167190931164136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 23 Oct 2018 22:56:46 -0000
+Message-Id: <160434902812.22617.17024302499073228233@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/queue-next
-    old: 4f5d33fd1ca17842f06c7f0fcc4878ad3a03c68b
-    new: eedb4d33c8412ebd8a6c374f8abf364608530032
+  - ref: refs/heads/pci
+    old: d2a1b1d602986a5f02658f6d4fc9ed422f8ddebf
+    new: 836ab02d4060587b29ac37446236fe09d42ffadb
+  - ref: refs/tags/for_autotest
+    old: 951d8667c031ceb024ef67315a6f9237640afb67
+    new: 136e0b9081cb347c1233a6bdeb6b545285a818f1
+  - ref: refs/tags/for_autotest_next
+    old: 951d8667c031ceb024ef67315a6f9237640afb67
+    new: 136e0b9081cb347c1233a6bdeb6b545285a818f1
+  - ref: refs/tags/for_upstream
+    old: 951d8667c031ceb024ef67315a6f9237640afb67
+    new: 136e0b9081cb347c1233a6bdeb6b545285a818f1
