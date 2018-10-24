@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 24 Oct 2018 09:28:51 -0000
-Message-Id: <160434903076.22617.4712590260012322388@gitolite.kernel.org>
+Date: Wed, 24 Oct 2018 09:30:06 -0000
+Message-Id: <160434903088.22617.12612112299435838185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,27 @@ service: git-receive-pack
 user: mmind
 repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/v4.19-armsoc/defconfig64
-    old: 365e660fc88d6b8bbff13e61114cfb7b57e8a23d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.19-armsoc/dts32
-    old: f999d76a0011abfd814c8513a5e60a7eb9b9dac0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.19-armsoc/dts64
-    old: 0fbfe10fa96b8df44cfb140a6672f9418e16a2a6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.19-clk/next
-    old: 640332d1a089909df08bc9f3e42888a2019c66e2
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/v4.19
+    old: 0000000000000000000000000000000000000000
+    new: 2241b8bcf2b5f1b01ebb1cbd1231bbbb72230064
+  - ref: refs/tags/v4.19-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f703a4f77147a05a73d889992bd6b02a152d84d6
+  - ref: refs/tags/v4.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 549008abfd88f89951ac70c8bf78a27a726d7478
+  - ref: refs/tags/v4.19-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5f552f3827718b54ef7a5737d4915258cccdff65
+  - ref: refs/tags/v4.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: cb786f94f5dacf1c20dc0b1f6b0c11edaa791554
+  - ref: refs/tags/v4.19-rc6
+    old: 0000000000000000000000000000000000000000
+    new: ee3051afbc525f33f4a921c971290cf3bb264fba
+  - ref: refs/tags/v4.19-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 8c7d64c58fc97a3db97d6f2f6c30c6a70b55cc45
+  - ref: refs/tags/v4.19-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 9b6bcb55ef5b3293c6bb647dbbe4d14f8082dfda
