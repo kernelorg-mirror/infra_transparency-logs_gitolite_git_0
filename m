@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Wed, 24 Oct 2018 11:03:36 -0000
-Message-Id: <160434903368.22617.12378270801733145121@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 24 Oct 2018 11:04:24 -0000
+Message-Id: <160434903380.22617.15580112764066505641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/latency-probe
-    old: 1a7081c7c3884b3eac9cfe6b3ae1d6dc341e7ed2
-    new: 4d6d051389d73ea1c900735eb98e9779dc745c97
+  - ref: refs/tags/kvm-4.20-1
+    old: 475031e9472b80f8f1dbac323d1699c050606572
+    new: eff35df0f44d31835d6421b15abb079c5935b8f8
