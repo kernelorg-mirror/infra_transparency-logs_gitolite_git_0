@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 24 Oct 2018 09:27:30 -0000
-Message-Id: <160434903064.22617.6731037118880242558@gitolite.kernel.org>
+Date: Wed, 24 Oct 2018 09:28:51 -0000
+Message-Id: <160434903076.22617.4712590260012322388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,15 @@ service: git-receive-pack
 user: mmind
 repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/v4.19-rockchip-clk1
-    old: 0404f28280b9d852345f55247d831d1747dea06c
+  - ref: refs/heads/v4.19-armsoc/defconfig64
+    old: 365e660fc88d6b8bbff13e61114cfb7b57e8a23d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.19-rockchip-clk2
-    old: e1ec74d17ddf6557507841acd8c382fd8458d9e1
+  - ref: refs/heads/v4.19-armsoc/dts32
+    old: f999d76a0011abfd814c8513a5e60a7eb9b9dac0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.19-rockchip-defconfig64-1
-    old: c3476b76b4d4f04bb1352254b6d9e15a182ab2a2
+  - ref: refs/heads/v4.19-armsoc/dts64
+    old: 0fbfe10fa96b8df44cfb140a6672f9418e16a2a6
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.19-rockchip-dts32-1
-    old: 302b1904862048c1408a1679937faeb95b29ec27
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.19-rockchip-dts64-1
-    old: 07af7374e9c399369b841f548f4dd59b285e354d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.19-rockchip-dts64-2
-    old: 13e78e03d35b152aedb6b8a0808f0000dc016443
+  - ref: refs/heads/v4.19-clk/next
+    old: 640332d1a089909df08bc9f3e42888a2019c66e2
     new: 0000000000000000000000000000000000000000
