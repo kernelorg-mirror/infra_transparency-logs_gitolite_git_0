@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 24 Oct 2018 19:24:27 -0000
-Message-Id: <160434903860.22617.9739955135406623457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Wed, 24 Oct 2018 19:31:20 -0000
+Message-Id: <160434903872.22617.7694756739235506558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: 72660c43ba8120b868b6ea7b31b07e41c493bdc2
-    new: 821c11658814ec3d52024a5b5a9ee260553e0430
+  - ref: refs/heads/net-next-mlx5
+    old: e1d683e2820440e09cd51dc5ddf674c460ea0902
+    new: 294e581d2005566e6bfc869ddcf993c8088f6646
