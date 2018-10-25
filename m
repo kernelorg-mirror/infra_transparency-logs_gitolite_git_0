@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Thu, 25 Oct 2018 05:17:28 -0000
-Message-Id: <160434904161.22617.6346758714977957299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-cip
+Date: Thu, 25 Oct 2018 05:41:25 -0000
+Message-Id: <160434904168.22617.11478149123904471066@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/iwamatsu/linux-cip
 changes:
-  - ref: refs/heads/cpufreq/transition-latency
-    old: a30f2bdc311ac60003275a08a322ab0b542fa840
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/linux-4.4.y-cip
+    old: d9b2d1b455c0a84484a680df0d3c6211d2907587
+    new: 39e56df43d86c4ec9ac9e24c68a6a5fce1567b0e
