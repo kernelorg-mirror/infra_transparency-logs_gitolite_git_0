@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Fri, 26 Oct 2018 19:05:51 -0000
-Message-Id: <160434905857.22617.7059351005800260919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 26 Oct 2018 19:14:13 -0000
+Message-Id: <160434905865.22617.8789472742421357680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/v4.19
-    old: 0000000000000000000000000000000000000000
-    new: 2241b8bcf2b5f1b01ebb1cbd1231bbbb72230064
+  - ref: refs/heads/dev-queue
+    old: cfac1bcc05c0b39f5c7d5f8797d10228c322f524
+    new: 41a3cb8dfdf5de6d00e0459b10298b301b8ca75e
