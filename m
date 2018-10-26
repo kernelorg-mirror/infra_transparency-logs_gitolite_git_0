@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Fri, 26 Oct 2018 01:59:04 -0000
-Message-Id: <160434905084.22617.1600210207435611267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Fri, 26 Oct 2018 03:18:45 -0000
+Message-Id: <160434905092.22617.4659075133761805117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/pci
-    old: 6a9fb4e1ba5594cde7739068617ad88e6117db93
-    new: 90f886262acb38c35210bac971736ff87f5d453b
-  - ref: refs/tags/for_autotest
-    old: cd50c6193291916e9d435300d84cc044cf12e30b
-    new: f3235447bd5813a1dc309515608117a30105d67c
-  - ref: refs/tags/for_autotest_next
-    old: cd50c6193291916e9d435300d84cc044cf12e30b
-    new: f3235447bd5813a1dc309515608117a30105d67c
-  - ref: refs/tags/for_upstream
-    old: cd50c6193291916e9d435300d84cc044cf12e30b
-    new: f3235447bd5813a1dc309515608117a30105d67c
+  - ref: refs/heads/master
+    old: 5a494f30666a7a51cd0536cb4bb921ffe625d1e9
+    new: ffa61e332fbe92a601d57a4b74adaf751b878aff
