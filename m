@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sat, 27 Oct 2018 21:06:53 -0000
-Message-Id: <160434906715.22617.468370418885783889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Sat, 27 Oct 2018 22:17:47 -0000
+Message-Id: <160434906722.22617.2053522707927103436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/work.afs
-    old: 0000000000000000000000000000000000000000
-    new: 3bf0fb6f33dd545693da5e65f5b1b9b9f0bfc35e
+  - ref: refs/heads/x86_fpu_rtu_v4
+    old: a80d015956a6936fd6ae01bbda2e8b6a7126c595
+    new: 565a7e975bc31b25e15e1b431b6ee38884a81d08
