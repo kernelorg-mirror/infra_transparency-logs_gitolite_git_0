@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Sat, 27 Oct 2018 22:17:47 -0000
-Message-Id: <160434906722.22617.2053522707927103436@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Sat, 27 Oct 2018 23:28:54 -0000
+Message-Id: <160434906730.22617.9835222771528254720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/x86_fpu_rtu_v4
-    old: a80d015956a6936fd6ae01bbda2e8b6a7126c595
-    new: 565a7e975bc31b25e15e1b431b6ee38884a81d08
+  - ref: refs/heads/rseq/dev
+    old: 58063cfa2d4479869c1671d85211a3e18ea23e01
+    new: 37ebad01896d39550cc36829d71b24307143c38d
