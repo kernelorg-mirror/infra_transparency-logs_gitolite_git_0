@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Sun, 28 Oct 2018 22:53:48 -0000
-Message-Id: <160434907160.22617.17070428291028900394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Sun, 28 Oct 2018 23:38:38 -0000
+Message-Id: <160434907168.22617.502165849128738641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/for-next
-    old: 4cf841e398503990df640f7a7c5b2ea56f11c08c
-    new: ad6e16059d8e00de0887885db11d87cba0bd1512
+  - ref: refs/heads/for-greg/4.4-5
+    old: 115f413c558046045fba5108a8400ac06403e753
+    new: c809dea0f6f0e46f09b6da776afc106ed5f78520
