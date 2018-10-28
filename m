@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sat, 27 Oct 2018 23:47:12 -0000
-Message-Id: <160434906759.22617.15785611497013974122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Sun, 28 Oct 2018 00:08:39 -0000
+Message-Id: <160434906769.22617.2660040924836517667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/msft-4.14.y
-    old: 7409ae592dc960670918d0599090f61d0d46c784
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 77548088ab1b8d4ff7580a390a261469e4efe718
+    new: 96949b59a48ac14478bd5ef923f680d357279c0d
