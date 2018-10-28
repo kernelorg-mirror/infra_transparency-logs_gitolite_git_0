@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Sun, 28 Oct 2018 09:55:26 -0000
-Message-Id: <160434906900.22617.16351236272137995314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sun, 28 Oct 2018 09:56:09 -0000
+Message-Id: <160434906908.22617.11794866963369910912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/testing
-    old: 9dffff200fd178f11dd50eb1fd8ccd0650c9284e
-    new: 6788fac82001ed1944b5da976bcec4a7b9accf51
+  - ref: refs/heads/parisc-4.20-2
+    old: 0000000000000000000000000000000000000000
+    new: c9fa406f62ec952bc4689b5120a02759ce42a68d
