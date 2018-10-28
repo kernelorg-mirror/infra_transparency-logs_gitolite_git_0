@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sun, 28 Oct 2018 19:16:18 -0000
-Message-Id: <160434907104.22617.14153868580040455436@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 28 Oct 2018 19:20:23 -0000
+Message-Id: <160434907112.22617.380663391810731858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: 6f8c293612922497352b78e9e419c218c78b8e29
-    new: 0d0352d8b3d6d7ca9a710b40e194cbbaeb841c88
+  - ref: refs/heads/master
+    old: 69d5b97c597307773fe6c59775a5d5a88bb7e6b3
+    new: dad4f140edaa3f6bb452b6913d41af1ffd672e45
