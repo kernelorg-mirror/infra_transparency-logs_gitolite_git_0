@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Mon, 29 Oct 2018 20:14:45 -0000
-Message-Id: <160434908491.22617.289532612766058129@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
+Date: Mon, 29 Oct 2018 20:23:40 -0000
+Message-Id: <160434908498.22617.18389374150833055668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-media
 changes:
-  - ref: refs/heads/v4.4-rt-next
-    old: 034f60c2bf214621011aa4f62ef2ff629e126eb2
-    new: b27b627f274ac54f68ced6fb852b94327cc264da
-  - ref: refs/tags/v4.4.162-rt176-rc1
+  - ref: refs/heads/master
+    old: 846e8dd47c264e0b359afed28ea88e0acdee6818
+    new: 5bd4af34a09a381a0f8b1552684650698937e6b0
+  - ref: refs/tags/media/v4.20-1
     old: 0000000000000000000000000000000000000000
-    new: 640bc8d2cb69b21e05413e2f4709c93dc0da0387
+    new: b2fbaad6a52e0089523651fe3e18116614c42975
