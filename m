@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 29 Oct 2018 09:46:21 -0000
-Message-Id: <160434907600.22617.18246034019654595206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Mon, 29 Oct 2018 10:16:17 -0000
+Message-Id: <160434907608.22617.9783635033034088532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/tags/tty-4.20-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0fa0d9f99af0c87339b88698a4f264945c40c2b5
+  - ref: refs/heads/master
+    old: 94159bc3c264fa26395e56302072276a139d18af
+    new: 04c43b4e421f5f90407883f6a06613b9d0660527
