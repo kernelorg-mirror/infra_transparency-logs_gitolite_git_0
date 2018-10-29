@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Mon, 29 Oct 2018 20:42:41 -0000
-Message-Id: <160434908614.22617.16716021370395835253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Mon, 29 Oct 2018 20:43:49 -0000
+Message-Id: <160434908621.22617.5015654036573760131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/dt/bus-probe
-    old: b25a7d7e8730d3c540e816b350e6990a0669d7fd
-    new: 4f158d91eb1ced4499fd5ee603f00130457ab8f1
+  - ref: refs/heads/master
+    old: 622f41c0f68bdbb4e7135f40368b3c10e438f0a6
+    new: 6453b2229e65508b059a7bc4e5bfc8fe8e9b9a3c
