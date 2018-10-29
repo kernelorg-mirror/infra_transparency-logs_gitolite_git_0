@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Mon, 29 Oct 2018 18:38:40 -0000
-Message-Id: <160434908178.22617.5325481667948379768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Mon, 29 Oct 2018 18:38:36 -0000
+Message-Id: <160434908185.22617.13842973925729290963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/master
-    old: d093aa396078f43b6dfa5b51f999b5180751aed0
-    new: a1141ae393991e9b19d96e37958789ca03abf4f9
+  - ref: refs/heads/for-next
+    old: 72b8ad40e14302f869382656a914bb803796b4ed
+    new: eabf06ed6169a801416d8d2026fc79537f32f146
