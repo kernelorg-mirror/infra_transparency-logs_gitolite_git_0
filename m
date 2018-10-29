@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 29 Oct 2018 16:11:30 -0000
-Message-Id: <160434908082.22617.7818711304072499370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 29 Oct 2018 16:23:24 -0000
+Message-Id: <160434908089.22617.11046826253097276849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/tags/armsoc-drivers
-    old: f644a5f477b9f489f39bc94f7a00640c232599f2
-    new: 834e3c6a6d17b19cbb041022766b31da455a87d3
+  - ref: refs/heads/for-next
+    old: 9f51ae62c84a23ade0ba86457d30a30c9db0c50f
+    new: 97d1f2c5d5f524880fbe0d90e501cb10426fb563
