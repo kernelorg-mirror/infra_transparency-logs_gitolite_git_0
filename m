@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Mon, 29 Oct 2018 23:25:22 -0000
-Message-Id: <160434908789.22617.4726289841592372868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Mon, 29 Oct 2018 23:36:30 -0000
+Message-Id: <160434908797.22617.7326241533935704841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
   - ref: refs/heads/master
-    old: 83eb57314e5f0fec59ded910dc6c7576bc741e1d
-    new: 24b1f04bf5d8fe67e63260cff7195d61f18dc80c
+    old: 14022c278c9432ded799636bf5ee5b30043607e6
+    new: fe094d7c2b5b52d1e94de5ff28a96261aadbbcf3
