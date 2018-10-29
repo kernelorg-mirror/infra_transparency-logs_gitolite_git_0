@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Mon, 29 Oct 2018 15:55:37 -0000
-Message-Id: <160434908040.22617.10081367126404085492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 29 Oct 2018 16:06:13 -0000
+Message-Id: <160434908049.22617.11252834485514330659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/dev-queue
-    old: 4e41f11cd18712f3957e5f8d8eda747e605d07ba
-    new: b3440703e01cbd8e9522d1b37a277bf3ac519d95
+  - ref: refs/heads/kbuild
+    old: 94c7dfd01652880ffa336baad8269ee9add8fb01
+    new: 97d1f2c5d5f524880fbe0d90e501cb10426fb563
