@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Tue, 30 Oct 2018 09:23:53 -0000
-Message-Id: <160434909275.22617.14960855276510560645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 30 Oct 2018 09:26:00 -0000
+Message-Id: <160434909283.22617.8568662195795199263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfs-linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/vfs-4.20-clone-dedupe-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: bf4a1fcf0bc18d52cf0fce6571d6f327ab5eaf22
+  - ref: refs/heads/staging-testing
+    old: 11743c56785c751c087eecdb98713eef796609e0
+    new: af94d29e2e72120822e75e1ab9ab58e8032c6f6c
