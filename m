@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 30 Oct 2018 05:02:32 -0000
-Message-Id: <160434908998.22617.14898619151764635447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Tue, 30 Oct 2018 05:05:06 -0000
+Message-Id: <160434909006.22617.17385179703948671909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: raven
+repo: pub/scm/linux/storage/autofs/autofs
 changes:
   - ref: refs/heads/master
-    old: b179f0826c6a13563c5ce0554c6da6748a1fa699
-    new: 6201f31a39f807de2d4832db6d761027bd7e926f
-  - ref: refs/tags/next-20181030
-    old: 0000000000000000000000000000000000000000
-    new: c0df775bb3938683a942a067ee0e78b59de6c98b
+    old: a2d65bcc77b312a18634da4c91f52b4f6e29eaf1
+    new: bde12d940935ef6f9726a1a5995d0751860ef939
