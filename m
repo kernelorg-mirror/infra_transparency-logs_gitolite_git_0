@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Tue, 30 Oct 2018 14:19:45 -0000
-Message-Id: <160434909494.22617.16540276518292826175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 30 Oct 2018 14:25:02 -0000
+Message-Id: <160434909504.22617.18323303924291387298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/j1939-individual
-    old: 0000000000000000000000000000000000000000
-    new: 53141677389ab7b977825a67f9b4d8cdb5f3e3fb
+  - ref: refs/heads/dev-queue
+    old: 973fb322b2d8febfc1ba4b56de5acc28856261a5
+    new: 0e546ccd5a6108ad82060c0d504ae4ebd94d249e
