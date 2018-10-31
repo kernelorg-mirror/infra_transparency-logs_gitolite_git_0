@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Wed, 31 Oct 2018 22:43:10 -0000
-Message-Id: <160434911383.22617.15297505980111286963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Wed, 31 Oct 2018 22:48:18 -0000
+Message-Id: <160434911393.22617.7841357500374616080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: holtmann
-repo: pub/scm/network/ofono/ofono
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/tags/1.26
-    old: 0000000000000000000000000000000000000000
-    new: 22fc6b3471968613ffaa6604671b58a286e4f850
+  - ref: refs/heads/master
+    old: 2c7bfb34857ff4cf23fcc477e6954bd2e4185f7c
+    new: befd46b6ca613a2cec0216cb524e583a37dbb9a7
