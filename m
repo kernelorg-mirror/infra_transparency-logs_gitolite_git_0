@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/olof/misc
-Date: Wed, 31 Oct 2018 18:15:48 -0000
-Message-Id: <160434911035.22617.1360049768333116507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Wed, 31 Oct 2018 18:28:07 -0000
+Message-Id: <160434911042.22617.16711293617769333292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/olof/misc
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/to-build
-    old: 05a5bcece5fa82e26ae1284c9147261d2c7ae2e8
-    new: 945f87a07387e80f17251f0ca163eecb82009516
+  - ref: refs/heads/next-check_ok_cpu
+    old: 2f04463f5665d69ddb1d24aec1676d3a5667958f
+    new: 8e8ff0f06651a8392f7720a2c14b827b5f4a6325
