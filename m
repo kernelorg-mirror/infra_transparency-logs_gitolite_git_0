@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Wed, 31 Oct 2018 05:28:22 -0000
-Message-Id: <160434910342.22617.13875960307519476006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 31 Oct 2018 06:06:59 -0000
+Message-Id: <160434910349.22617.854258576986681984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/topic/hvc
-    old: 9f65b81f36e31563c5a5e4df3b3b8bc7550b6030
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: d63618d564a400d48c1d83508ab0abe6743c5e6b
+    new: 40b1bfaa48c3970792571aae63f9c9cfd9014b08
