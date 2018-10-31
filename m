@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Wed, 31 Oct 2018 22:40:00 -0000
-Message-Id: <160434911362.22617.2583638808877884766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 31 Oct 2018 22:43:04 -0000
+Message-Id: <160434911372.22617.4656969481881831730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: holtmann
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/droid4-display-omapdrm-4.20-next
-    old: d44f7d6240ac57f2dc00a2cf8650e6907cebb976
-    new: b96df1330e7bfc7468781e5966e1febb72d2ef29
+  - ref: refs/heads/master
+    old: 2a5c9cf0f25e070da5383f1c222052e2e198d236
+    new: ad8a8a90a2ca0ce0786870bd1fec6ec36c32ecab
