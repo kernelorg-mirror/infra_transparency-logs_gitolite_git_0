@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 31 Oct 2018 12:00:22 -0000
-Message-Id: <160434910662.22617.18867452866888465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Wed, 31 Oct 2018 12:22:27 -0000
+Message-Id: <160434910673.22617.5389703677291309049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/for-4.20/upstream-fixes
-    old: c6e0bba4ac44fd3d116d763c834dd43f3824f635
-    new: 399474e4c1100bca264ed14fa3ad0d68fab484d8
+  - ref: refs/heads/mm-fragmentreduce-v1r6
+    old: 0000000000000000000000000000000000000000
+    new: 89bfc54a946bd5dc041672fb76c8ebfc499a7d64
