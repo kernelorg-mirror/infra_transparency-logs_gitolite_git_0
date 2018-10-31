@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Wed, 31 Oct 2018 17:35:18 -0000
-Message-Id: <160434911003.22617.11119747227018477932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 31 Oct 2018 17:38:23 -0000
+Message-Id: <160434911014.22617.17736955172474943428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/objtool-gcc9
+  - ref: refs/heads/v4.20/scmi_mhu_dt_changes
     old: 0000000000000000000000000000000000000000
-    new: 88266d44b1d398ba79c9a4705b79937667961ba8
+    new: 6464e324527ce31f2d8d01f438502a4934108cdd
