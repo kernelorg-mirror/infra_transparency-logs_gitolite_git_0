@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Wed, 31 Oct 2018 17:49:36 -0000
-Message-Id: <160434911024.22617.1533073613882438727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/olof/misc
+Date: Wed, 31 Oct 2018 18:15:48 -0000
+Message-Id: <160434911035.22617.1360049768333116507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: olof
+repo: pub/scm/linux/kernel/git/olof/misc
 changes:
-  - ref: refs/tags/ovl-update-4.20
-    old: 0000000000000000000000000000000000000000
-    new: 86fa2bf4a8e44b900a0e79c741d195a9831235be
+  - ref: refs/heads/to-build
+    old: 05a5bcece5fa82e26ae1284c9147261d2c7ae2e8
+    new: 945f87a07387e80f17251f0ca163eecb82009516
