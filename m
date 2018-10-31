@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Wed, 31 Oct 2018 15:51:15 -0000
-Message-Id: <160434910851.22617.2035387740825615607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Wed, 31 Oct 2018 15:54:04 -0000
+Message-Id: <160434910864.22617.6041167682176787575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/master
-    old: 9cab1147ea709a6e5501587c23b9262cb5a7ce56
-    new: 46e147e862e9db7fbbfb4640272318c948f99608
+  - ref: refs/heads/10GbE
+    old: 9003b369499b3320d3f16145145b729fb6ff3bd4
+    new: a6b3a3fa042343e29ffaf9169f5ba3c819d4f9a2
