@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Wed, 31 Oct 2018 19:20:21 -0000
-Message-Id: <160434911145.22617.15271954177871162671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 31 Oct 2018 19:25:31 -0000
+Message-Id: <160434911156.22617.17891149341267331522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: b56139e80b89a314e5425f53638304b52102a79e
-    new: 4029ef3a11c27f4c86a2d11728d5370c28b091cf
+  - ref: refs/heads/perf/record_threads_5
+    old: 58b59e32eb588274e250ee3cfe11ccbaa58f5211
+    new: 0000000000000000000000000000000000000000
