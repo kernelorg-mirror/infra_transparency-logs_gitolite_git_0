@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Wed, 31 Oct 2018 19:15:40 -0000
-Message-Id: <160434911124.22617.7138723037458152303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Wed, 31 Oct 2018 19:19:10 -0000
+Message-Id: <160434911135.22617.2629949884794000696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/ofono/ofono
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/heads/master
-    old: 8452a7f34907472c5e21c334673afd10df409eef
-    new: b56139e80b89a314e5425f53638304b52102a79e
+  - ref: refs/tags/riscv-for-linus-4.20-mw2
+    old: 0000000000000000000000000000000000000000
+    new: 03cc8fbbee97e23634437b3f2f8914a2f6762a59
