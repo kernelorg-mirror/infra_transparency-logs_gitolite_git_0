@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Thu, 01 Nov 2018 09:37:38 -0000
-Message-Id: <160434912876.22617.3137374264320985601@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Thu, 01 Nov 2018 09:50:50 -0000
+Message-Id: <160434912886.22617.8615534365984034485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/tags/latest
-    old: a2b9c1f6208126e6df6c02428c501f8853685812
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 786e0cfa9d6fc1cc8856c1864c988d233649348c
+    new: 2153bbc12f77fb2203276befc0f0dddbfb023bb1
