@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 01 Nov 2018 08:49:38 -0000
-Message-Id: <160434912804.22617.18311281579060562648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 01 Nov 2018 08:55:54 -0000
+Message-Id: <160434912813.22617.423040096606204236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/dwc3/improve-request-cancellation
-    old: 0000000000000000000000000000000000000000
-    new: e9ab172437d985609c4c0b57f55d92338f2e0a4b
+  - ref: refs/heads/core/urgent
+    old: 113fc08357ad4e8b84caa75402430875d9ac4c1a
+    new: bcb6fb5da77c2a228adf07cc9cb1a0c2aa2001c6
