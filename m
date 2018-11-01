@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 01 Nov 2018 08:43:12 -0000
-Message-Id: <160434912774.22617.10363360627587774331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 01 Nov 2018 08:48:58 -0000
+Message-Id: <160434912785.22617.6104547684140499939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 11743c56785c751c087eecdb98713eef796609e0
-    new: 5b7449810ae6d652629c550d3974c8453836d229
-  - ref: refs/heads/v4.21-armsoc/drivers
-    old: 11743c56785c751c087eecdb98713eef796609e0
-    new: 5b7449810ae6d652629c550d3974c8453836d229
-  - ref: refs/heads/v4.21-armsoc/dts32
-    old: 11743c56785c751c087eecdb98713eef796609e0
-    new: 5b7449810ae6d652629c550d3974c8453836d229
-  - ref: refs/heads/v4.21-armsoc/dts64
-    old: ed1c2669c9e30ed6ed65e0b47f0cb73b838c5d2b
-    new: 769546633420c165dcd9659289da2467970e29fc
+  - ref: refs/heads/dwc3-cleanup-request-flags
+    old: 8a3c80690b763ca61254e54671c0381d8f33164e
+    new: e9ab172437d985609c4c0b57f55d92338f2e0a4b
