@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Thu, 01 Nov 2018 17:54:41 -0000
-Message-Id: <160434913354.22617.10669498781928626097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 01 Nov 2018 17:59:18 -0000
+Message-Id: <160434913363.22617.8781760049199098883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 24b1f04bf5d8fe67e63260cff7195d61f18dc80c
-    new: 1c16f061b044cd154d94b70c9b9755d0ba1e4165
+    old: 46ebe2834ba5b541f28ee72e556a3fed42c47570
+    new: 7c6c54b505b8aea1782ce6a6e8f3b8297d179937
