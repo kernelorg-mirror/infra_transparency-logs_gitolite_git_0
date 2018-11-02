@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 02 Nov 2018 05:45:41 -0000
-Message-Id: <160434914148.22617.14715879654216443290@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Fri, 02 Nov 2018 05:48:45 -0000
+Message-Id: <160434914155.22617.11129493539822066699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/heads/master
-    old: 6084b5a17ce05328c77160051b53e9e962745540
-    new: 181e06f13a1289a61f9a09e60ba1806cdd036409
+  - ref: refs/tags/apparmor-pr-2018-11-01
+    old: 0000000000000000000000000000000000000000
+    new: 6a2c9e4ddf9bace715fc31df977412e856886fec
