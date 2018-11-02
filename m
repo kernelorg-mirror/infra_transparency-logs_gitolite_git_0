@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/olof/misc
-Date: Fri, 02 Nov 2018 21:54:15 -0000
-Message-Id: <160434915144.22617.15250691634088546446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Fri, 02 Nov 2018 21:56:11 -0000
+Message-Id: <160434915154.22617.189795107621291984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/olof/misc
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/heads/to-build
-    old: da3ed93c67d2403cacc8f52f5897ca90416e8cb1
-    new: f68cfd58b9f566bd2e75eedb73d858401a8d18f4
+  - ref: refs/heads/master
+    old: 0ed24f687fc34a27c29cea86a54948edcac2d8bf
+    new: 291d880996ac94186bb5edbf9c30de9e7f7018e1
