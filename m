@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Fri, 02 Nov 2018 05:48:45 -0000
-Message-Id: <160434914155.22617.11129493539822066699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Fri, 02 Nov 2018 07:34:40 -0000
+Message-Id: <160434914164.22617.14523249682190521312@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: holtmann
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/tags/apparmor-pr-2018-11-01
-    old: 0000000000000000000000000000000000000000
-    new: 6a2c9e4ddf9bace715fc31df977412e856886fec
+  - ref: refs/heads/master
+    old: 4a386a10d88ff52097a974167ab889b3fc2add70
+    new: 71421b3d6390ba95633ca29358d257b04f8a8fde
