@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Fri, 02 Nov 2018 13:22:46 -0000
-Message-Id: <160434914509.22617.8253339179193011592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 02 Nov 2018 13:49:17 -0000
+Message-Id: <160434914519.22617.13239696394445075622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/tags/pwm/for-4.20-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2eb24fb55b81f134a291a05dfe63ef5124be3ab8
+  - ref: refs/heads/kbuild
+    old: 62307135f72ba9826365d50efc447b6bc73bba5c
+    new: c83b7cd0a1fcd19f7698f7cde1aed2080d2cc1e8
