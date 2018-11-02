@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 02 Nov 2018 03:22:03 -0000
-Message-Id: <160434914019.22617.7928797662559198251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Fri, 02 Nov 2018 03:23:19 -0000
+Message-Id: <160434914028.22617.4707808409563669425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/heads/master
-    old: e468f5c06b5ebef3f6f3c187e51aa6daab667e57
-    new: 8adcc59974b8a65b7eac7d503364837c297139bc
+  - ref: refs/heads/for-linus
+    old: ef70696a63c773280ef46f5764a6cda39ef2f383
+    new: ba1f0d95576902c10930d3467e638bac38f942f1
