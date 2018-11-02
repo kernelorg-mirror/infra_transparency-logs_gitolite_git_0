@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Fri, 02 Nov 2018 16:58:37 -0000
-Message-Id: <160434914674.22617.16381366928870749455@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 02 Nov 2018 17:02:12 -0000
+Message-Id: <160434914682.22617.13074086555114042634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-curr
-    old: a75e410a8bc2b279384d2a5513127430ab683a22
-    new: d94cf77e44d5d27d1a48896e2651e2a1fac63c38
+  - ref: refs/heads/master
+    old: 8c0807db998646f6979810ebaa6fc8a26ed54a47
+    new: bc07e256ecd9eaaeddaedbf171bab09616352850
