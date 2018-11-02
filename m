@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 02 Nov 2018 11:30:51 -0000
-Message-Id: <160434914390.22617.10151881511523621028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 02 Nov 2018 11:43:27 -0000
+Message-Id: <160434914397.22617.1792837009382584378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/afs-next
-    old: 3bf0fb6f33dd545693da5e65f5b1b9b9f0bfc35e
-    new: 3069d88e4facf10d2231c571a3fdf0cef3dd931c
+  - ref: refs/heads/master
+    old: 9e8d7a89254378b2a50a5011126ecd726474267c
+    new: 264a16db2726d0915d428de10c894f0c943eca89
