@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 02 Nov 2018 10:27:10 -0000
-Message-Id: <160434914324.22617.2349560188053086938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Fri, 02 Nov 2018 10:45:17 -0000
+Message-Id: <160434914332.22617.7131576510422166805@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/tags/sound-fix-4.20-rc1
+  - ref: refs/tags/edac_for_4.20_2
     old: 0000000000000000000000000000000000000000
-    new: c29a602843bc8b1754b5d888b745e9bbc3670d4f
+    new: a77ce194c6f0db50521e6db998a43ea32f1ad506
