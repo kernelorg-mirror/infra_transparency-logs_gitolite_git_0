@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 02 Nov 2018 03:27:31 -0000
-Message-Id: <160434914044.22617.17104272249696105439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Fri, 02 Nov 2018 04:29:08 -0000
+Message-Id: <160434914052.22617.14724627668508262819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 4db9d11bcbefcbb2a467de416b2ac3888a9d3c8d
-    new: 25e9471b6a279ee28eb17a1baeceb575543002f7
-  - ref: refs/tags/next-20181102
-    old: 0000000000000000000000000000000000000000
-    new: ce3157f411f065906104a0b4aadd6aa2ac9ac882
+  - ref: refs/heads/exynos-drm-next
+    old: f2bfc71aee75feff33ca659322b72ffeed5a243d
+    new: fa67b92b04cf56a1c43748f36a57ed68023fb5f3
