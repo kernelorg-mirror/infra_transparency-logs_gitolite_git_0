@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 05 Nov 2018 15:31:34 -0000
-Message-Id: <160434918633.22617.16385848408570617680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+Date: Mon, 05 Nov 2018 15:31:50 -0000
+Message-Id: <160434918644.22617.16398502466628811979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
 changes:
-  - ref: refs/heads/sunxi/for-next
-    old: 25c5fc5a4923646876bda06ba08113f2e73b4b46
-    new: 19357aba5f14283bf51b9bb178ab81f43063b486
+  - ref: refs/tags/v2.0.0
+    old: 0000000000000000000000000000000000000000
+    new: bbae358d9bcbf42a17ed0155146b3c2b7f7c03bb
