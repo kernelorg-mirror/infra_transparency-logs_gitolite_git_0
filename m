@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 05 Nov 2018 00:29:17 -0000
-Message-Id: <160434916450.22617.7589652724851601801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 05 Nov 2018 00:30:28 -0000
+Message-Id: <160434916461.22617.7239004963819372880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
   - ref: refs/heads/master
-    old: abc9fae9e2b93e276e9734fe6e784947165c30e0
-    new: 9daabea159a03efb42048736e7b437d4d8700df1
+    old: 84df9525b0c27f3ebc2ebb1864fa62a97fdedb7d
+    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
