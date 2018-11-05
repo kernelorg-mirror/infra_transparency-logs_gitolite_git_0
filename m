@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Mon, 05 Nov 2018 12:30:01 -0000
-Message-Id: <160434917762.22617.9669253048117297114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 05 Nov 2018 12:35:27 -0000
+Message-Id: <160434917773.22617.15593125400225246422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 84df9525b0c27f3ebc2ebb1864fa62a97fdedb7d
-    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
+  - ref: refs/heads/for-kernelci
+    old: f16d88775c45fc9a722cb2053fc05d06f2de8a74
+    new: 632b6d0f5e424429813b466b64c7e059a7d884f8
