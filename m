@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 05 Nov 2018 17:41:45 -0000
-Message-Id: <160434918869.22617.10426638677696578528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 05 Nov 2018 17:49:24 -0000
+Message-Id: <160434918880.22617.16345095681936453567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/arm64/ftrace-cleanup
-    old: b37ec2f6709215324482edeb63c99f81d8397a06
-    new: e57ac357def9de6e34e35db871447f054d52494f
+  - ref: refs/heads/perf/core
+    old: fe57120e18a1f9124ca758c89cc54f91333d1847
+    new: 590ac60d8aa929bd21e35cd95a7d8720d00eb4f3
