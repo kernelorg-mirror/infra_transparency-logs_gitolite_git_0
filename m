@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Mon, 05 Nov 2018 13:40:06 -0000
-Message-Id: <160434918199.22617.2613730440273664344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 05 Nov 2018 13:55:04 -0000
+Message-Id: <160434918210.22617.15729780354103480513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
-    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
+  - ref: refs/heads/staging-testing
+    old: bac7473685b00e03b21413f41c1ae102aa3dc876
+    new: 732e6fc7a41cf0bd0595eb73f28ba5af9fb4c28e
