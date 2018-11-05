@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Mon, 05 Nov 2018 15:35:29 -0000
-Message-Id: <160434918660.22617.10028825346400119755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 05 Nov 2018 15:42:43 -0000
+Message-Id: <160434918669.22617.9936644043500891262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: 0d0352d8b3d6d7ca9a710b40e194cbbaeb841c88
-    new: ee474b81fe5aa5dc0faae920bf66240fbf55f891
+  - ref: refs/heads/master
+    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
