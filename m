@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Mon, 05 Nov 2018 11:29:47 -0000
-Message-Id: <160434917574.22617.3353735780214151256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 05 Nov 2018 11:30:43 -0000
+Message-Id: <160434917581.22617.10314255080232948030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/ath-next
-    old: ba94c753ccb471bafe8bd824b744fda6fee0001e
-    new: f458f9f4369086e86f0cdedf9aae86a525da0736
-  - ref: refs/heads/ath-qca
-    old: b8f962f146383373f68fb5622ff3c0935151017c
-    new: 35de7b2fac010b7a2d2c28552bbc126e3d2ac701
+  - ref: refs/heads/fixes
+    old: 84df9525b0c27f3ebc2ebb1864fa62a97fdedb7d
+    new: 29d82febb3f92e64c1c4826be4c130804c50707e
