@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 05 Nov 2018 07:31:34 -0000
-Message-Id: <160434916914.22617.4477708864937673350@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 05 Nov 2018 07:32:05 -0000
+Message-Id: <160434916921.22617.458601989687041739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
   - ref: refs/heads/master
-    old: 01df7b70469938efbb54002a86673b83b74d4e6d
-    new: 642df17c43f25c5d11557c809b1c035a608f45d4
+    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
+    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
