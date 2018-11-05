@@ -1,130 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Mon, 05 Nov 2018 19:34:34 -0000
-Message-Id: <160434919065.22617.5447205174954607484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 05 Nov 2018 19:47:44 -0000
+Message-Id: <160434919075.22617.17399357953393528551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/clk-actions-reset
-    old: 5ddf0cdf9395b0f58ec863cefd497626c9ff0ad8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-allwinner
-    old: e15d598b5c6f61785c85f6c2db3f3cec4d33e6c9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-at91-div-0
-    old: 0f5cb0e6225cae2f029944cb8c74617aab6ddd49
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-at91-pmc-rework
-    old: 62061d357c7f40dad558414895a182e70391513f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-bulk-get-all
-    old: f08c2e2865f6f9b172f37d7bbf24716f9ebad553
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-davinci
-    old: e3aaadb0f0d64153674b9f81e3c12f95fa420e6d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-dt-name
-    old: e665f029a283aff4f36f0c5388f7c708be67470e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-fixed-rate-remove
-    old: 52091c256bdcad0d01e2852a63f19cd2cce6af96
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-fixes
-    old: 02621216e1d8a13abf1d040ff3b7ccf41b2df578
-    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
-  - ref: refs/heads/clk-hisi3670
-    old: c1a3308a0629f6467994959aa617c2a31038befa
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx6-mmdc
-    old: 341ce3563e52d6adc69095f65d57d2c9b8c68a65
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx7-init-critical
-    old: 0d09e668b70ba687ed07976a33a09b19e9416488
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ingenic-jz4725b
-    old: 226dfa4726ebb102479d668e01160a1dc77485e8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-k3-tisci
-    old: 9e6dbc3d5cfc1afec5aefe87a7fffd5b9d44f09a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-meson
-    old: 148edd50c80792f40f97e585ff5af8babfb7634a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mmp2-ids
-    old: 4917fb90eec7c26dac1497ada3bd4a325f670fcc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mtk-unused
-    old: 1adb0a9faabb44cd76c668f12d8b51de869c38b5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mvebu-dup
-    old: 6ffeddd6bca4cb838623d0bf4134c0eb06ad7485
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mvebu-periph-pm
-    old: 5beb1e60dba973e0b9cfb54d9735d5d4385b9d90
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-next
-    old: 9a1d6b232bed2117fa9608873be044a5e8965e76
-    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
-  - ref: refs/heads/clk-qcom-8996-missing
-    old: b567752144e39a6bc621d56b8f09daba041c7806
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-cleanup
-    old: 82a4de6f11dc8ecf4ca8b9d207bcae6484b8f261
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-dfs
-    old: 2bdb2a1cca8669cfe15be62b8f1ed966e374585b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-krait
-    old: 77612720a2362230af726baa4149c40ec7a7fb05
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-qcs404
-    old: 652f1813c113a3f5169cd1325201fdf9b2d22ded
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-qspi
-    old: 4f83d9b848f67f85df04e69740bf8d70cb4a72b6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-sdm660
-    old: 2725991eca5cc261d787b312d4d8518c42bd5e98
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-sdm845-camcc
-    old: 78412c262004be21d1104ffad3232bb1c2e14a25
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-renesas
-    old: be783cc8d72bb1e48b50c1838a3afeafad4c91c7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-rockchip
-    old: 1b4d990b19d2de186b188da5b033110949c118fe
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-sa
-    old: 480d99fdc3eee31a23c317927a335e9a71c2904f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-samsung
-    old: 6df9543da2b2a2f98f8a6ebbf9530bd3546b7268
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-smp2s11-include
-    old: 8748b4a786a9e3973f6e6521edff7b266cafef48
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-smp2s11-match
-    old: 9c940bbe2bb47e03ca5e937d30b6a50bf9c0e671
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-spdx
-    old: c3828949a21d95326f08f02d97fea97172319300
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-tegra
-    old: c8da78e8a1da5dc726b38db6cdb8bd992b3826ed
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ti
-    old: a72d785021cb92cc0abd4bb3d75607c82150fade
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ti-of-node
-    old: 00a461cc32ec27fa7bd9c874a7b36b0c6c542c12
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/master
-    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
-    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
+  - ref: refs/heads/uvc/async
+    old: a38d22f25fe1ed589c2fd6dfb0bf7eb3a3b07fe0
+    new: e70cf7bb429dfe062c6d9f6681466e45de6c2275
