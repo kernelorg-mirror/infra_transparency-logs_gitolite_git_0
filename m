@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
-Date: Mon, 05 Nov 2018 16:22:45 -0000
-Message-Id: <160434918720.22617.18338118986892488734@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 05 Nov 2018 16:23:50 -0000
+Message-Id: <160434918730.22617.905970839416651375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpirko
-repo: pub/scm/linux/kernel/git/jpirko/libteam
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
   - ref: refs/heads/master
-    old: b6f63db7f3c8eb3119c9449abe9ac6535965e14d
-    new: 42257eb7f2db4d86e6af6cdf467848d518149c2c
+    old: 71e56028173bc84f01456a5679d8be9d681b49f1
+    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
+  - ref: refs/tags/v4.20-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 29d82febb3f92e64c1c4826be4c130804c50707e
