@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 06 Nov 2018 09:43:15 -0000
-Message-Id: <160434919939.22617.13561362691924968025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Tue, 06 Nov 2018 09:43:42 -0000
+Message-Id: <160434919950.22617.12597664510198278108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/for-next
-    old: 8e31582a9ab18093c0b7708b52d7f79eed9a8688
-    new: 82a3ca5656648ffbf9a34cb67bd856b6240fb90e
+  - ref: refs/heads/edac-for-4.20-synps
+    old: 2e3515278515963c661df012d13756c67c6721f3
+    new: 0000000000000000000000000000000000000000
