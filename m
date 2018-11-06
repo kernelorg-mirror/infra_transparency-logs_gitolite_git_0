@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 06 Nov 2018 18:36:25 -0000
-Message-Id: <160434920842.22617.15234375582029234149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 06 Nov 2018 18:46:00 -0000
+Message-Id: <160434920849.22617.16557681145089571624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/clk-mtk-of-plat-probe
-    old: 0000000000000000000000000000000000000000
-    new: db40a4127527593b0f554770e822d1371f95e876
+  - ref: refs/heads/master
+    old: a422757e8c323ae12163fa74bc21c41606a233df
+    new: 8053e5b93eca9b011f7b79bb019bf1eeaaf96c4b
