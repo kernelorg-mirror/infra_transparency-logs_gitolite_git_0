@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
-Date: Tue, 06 Nov 2018 16:33:00 -0000
-Message-Id: <160434920662.22617.4674864219152334459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 06 Nov 2018 16:33:40 -0000
+Message-Id: <160434920669.22617.2794930653490957263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: srini
-repo: pub/scm/linux/kernel/git/srini/nvmem
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
   - ref: refs/heads/master
-    old: 11743c56785c751c087eecdb98713eef796609e0
-    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
+    old: b9b930ead95a93bce4522c35fd1c14479902f641
+    new: cda531156eb49dd5b69b10e3f4d573f0bd493cda
+  - ref: refs/tags/ath-201811061629
+    old: 0000000000000000000000000000000000000000
+    new: cda531156eb49dd5b69b10e3f4d573f0bd493cda
