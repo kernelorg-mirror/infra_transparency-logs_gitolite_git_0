@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Tue, 06 Nov 2018 16:45:33 -0000
-Message-Id: <160434920697.22617.914798328379315784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Tue, 06 Nov 2018 16:48:14 -0000
+Message-Id: <160434920705.22617.4300052514137437628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/review-andy
-    old: ff8e9893cd8d887060580735654f157bba12a401
-    new: 3c0e49eab3a05b607e2202a6a4cc12e984cd59bc
+  - ref: refs/heads/master
+    old: 651022382c7f8da46cb4872a545ee1da6d097d2a
+    new: b374e8686fc35ae124e62dc78725ea656ba1ef8a
