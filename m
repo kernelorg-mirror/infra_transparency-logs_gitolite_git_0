@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 06 Nov 2018 13:10:05 -0000
-Message-Id: <160434920285.22617.4732632853365724998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 06 Nov 2018 13:14:10 -0000
+Message-Id: <160434920293.22617.16302786989154633975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/topic/overlays
-    old: 353595b37139719c49d4661dbeac737964729e94
-    new: 66c2007d307edae27b7631035d558dafb586725d
-  - ref: refs/heads/topic/renesas-debug
-    old: c434b79e019eb37a68d69d3f993afaef27cd2817
-    new: dad5e7fef6b979fc47714e00af9a26767e9bb40a
-  - ref: refs/heads/topic/renesas-overlays
-    old: 5590644295aad4aabca5a0dff577f72a97db679c
-    new: b29b3ff2bf2ce90039b86cd5fbc5341a748fecc2
+  - ref: refs/heads/for-next
+    old: 6f8e234ee43ffae74ec650e4542af99bcb7df20b
+    new: a4b41c9496ca0b6ccb5dd51f4d6f72386424cbc2
+  - ref: refs/heads/v4.21-armsoc/drivers
+    old: a0d5e7d4995f132d002ec4bf202555c109a0cd9a
+    new: 24869610e867e9791f0fdab70ff60f246299b859
