@@ -1,15 +1,15 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Tue, 06 Nov 2018 16:08:49 -0000
-Message-Id: <160434920615.22617.16640987871413889480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/slimbus
+Date: Tue, 06 Nov 2018 16:18:25 -0000
+Message-Id: <160434920625.22617.7639103217512710372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: srini
+repo: pub/scm/linux/kernel/git/srini/slimbus
 changes:
   - ref: refs/heads/for-next
     old: 0000000000000000000000000000000000000000
