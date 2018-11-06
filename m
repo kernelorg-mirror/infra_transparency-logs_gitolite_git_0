@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 06 Nov 2018 13:08:04 -0000
-Message-Id: <160434920256.22617.13101233838190436228@gitolite.kernel.org>
+Date: Tue, 06 Nov 2018 13:08:49 -0000
+Message-Id: <160434920267.22617.1121205889314179325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,12 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 289d84b313fefaea4561df1da6cad48ec69ce918
-    new: 6800437a379cae0bab676cb7e120f57b99c8707c
-  - ref: refs/tags/renesas-drivers-2018-11-06-v4.20-rc1
+  - ref: refs/heads/clk-renesas
+    old: a53a28dca4124048c90b4a8de457668ede57e67c
+    new: 6f44610c30c5f10a8ea06bd714015cc4d2e534f5
+  - ref: refs/heads/sh-pfc
+    old: ef26d96023a4c34b1bcc4294f570df2b63a1b952
+    new: b06a8b438758423185375e6417588566c289554c
+  - ref: refs/heads/topic/pinctrl-rza2-v2
     old: 0000000000000000000000000000000000000000
-    new: 7817da3e0ff112eca0ff1e583d7385b8e0f2b974
-  - ref: refs/tags/renesas-devel-20181105-v4.20-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 33fd0527cb767cf7bef81c07688404fd3173b47d
-  - ref: refs/tags/v4.20-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 29d82febb3f92e64c1c4826be4c130804c50707e
+    new: bb0f488fb2907f47250f7f34af60a482fd3dbfe4
