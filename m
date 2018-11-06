@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
-Date: Tue, 06 Nov 2018 10:00:59 -0000
-Message-Id: <160434920002.22617.15365315189046740133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
+Date: Tue, 06 Nov 2018 10:01:39 -0000
+Message-Id: <160434920012.22617.4219945609802464769@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: greentime
-repo: pub/scm/linux/kernel/git/greentime/linux
+user: srini
+repo: pub/scm/linux/kernel/git/srini/nvmem
 changes:
-  - ref: refs/heads/next
-    old: 3a9e41b52d528e5711865b3d2f1dea71e07ef05f
-    new: 0896deddb50423f71d5cdc9599a76bf8ab5231b3
+  - ref: refs/tags/v4.20-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 29d82febb3f92e64c1c4826be4c130804c50707e
