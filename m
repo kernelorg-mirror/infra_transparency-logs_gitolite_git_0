@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
-Date: Tue, 06 Nov 2018 10:52:18 -0000
-Message-Id: <160434920039.22617.1161843987217195231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Tue, 06 Nov 2018 10:58:11 -0000
+Message-Id: <160434920050.22617.1964943076349647705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeyu
-repo: pub/scm/linux/kernel/git/jeyu/linux
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/master
-    old: ce397d215ccd07b8ae3f71db689aedb85d56ab40
-    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
+  - ref: refs/heads/for-next
+    old: a324e9396ca3d00e1101476ba067b412e0aba232
+    new: 1a81361f75d8a5cbe9d77c30fe0f42b7cda621c8
