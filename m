@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 06 Nov 2018 07:16:37 -0000
-Message-Id: <160434919787.22617.16176196112625486433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Tue, 06 Nov 2018 07:34:41 -0000
+Message-Id: <160434919795.22617.7037330571548842403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/dwc3/improve-request-cancellation
-    old: e9ab172437d985609c4c0b57f55d92338f2e0a4b
-    new: 24acfdfe65b863a074878df95f603d406f772fab
+  - ref: refs/heads/master
+    old: 68f9a8f95a5afcbb3324cb01468e4c59c9e64f44
+    new: df89f7676a93a18347195389d32612e494777f75
