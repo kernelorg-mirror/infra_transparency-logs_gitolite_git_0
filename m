@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 07 Nov 2018 16:50:02 -0000
-Message-Id: <160434922266.22617.4912831764463149624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Wed, 07 Nov 2018 16:56:09 -0000
+Message-Id: <160434922275.22617.230766452155947618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/mq-maps
-    old: 19eb90a0388206029895b802d8025bc34d28c2a1
-    new: 8dc01a8f45db990bc2f9ff627b85076a67d1ab73
-  - ref: refs/heads/mq-perf
-    old: 975949849f43d4f5206b49f7fd48c24307d948ce
-    new: 30d93c4fb070e1f8b9f28d022bd7ec732175810a
+  - ref: refs/heads/iommu/fixes
+    old: 19ed3e2dd8549c1a34914e8dad01b64e7837645a
+    new: b8d74c43798353bf797db42a2a79a897a3d21dee
+  - ref: refs/heads/next
+    old: 4e381e925dca281d1bddf4402b342175c831b3ff
+    new: 7279008bb1f713db604f94e3bb4617ae86dbcad0
