@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Wed, 07 Nov 2018 18:12:23 -0000
-Message-Id: <160434922336.22617.8087343129160853555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Wed, 07 Nov 2018 18:25:55 -0000
+Message-Id: <160434922345.22617.16832468950438818510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/x86_fpu_rtu_v4
-    old: 48afcbaf73ed8e3e7158dd5397f191122aa8c50f
-    new: 3acab364d8cf9bddac39e5c5841cdf0e1e94b7f3
+  - ref: refs/heads/mm-fragmentreduce-v2r5
+    old: b447ca62ba53357a2b3e08e01b80118f25e7a5b8
+    new: 0000000000000000000000000000000000000000
