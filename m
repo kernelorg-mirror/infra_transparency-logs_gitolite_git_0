@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Wed, 07 Nov 2018 16:14:08 -0000
-Message-Id: <160434922208.22617.13641256899721287703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 07 Nov 2018 16:22:04 -0000
+Message-Id: <160434922219.22617.1811953200758854103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/rtc-fixes
-    old: 53dea239da1694be10c54dcac5ea4e7a96d3035c
-    new: 9bde0afb7a906f1dabdba37162551565740b862d
+  - ref: refs/heads/topic/3wire-gpio
+    old: 0000000000000000000000000000000000000000
+    new: 5132b3d283710d196cd8af99b5585507e8b30709
