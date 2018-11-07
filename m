@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 07 Nov 2018 15:56:30 -0000
-Message-Id: <160434922146.22617.8828596093195336718@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 07 Nov 2018 15:57:15 -0000
+Message-Id: <160434922156.22617.6545496686273078980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for-next
-    old: d061864b89c3234b53d8884027b0cd6f06bd3149
-    new: e535e7dfab9f819e97abc76ea0fa658b7aebbbae
+  - ref: refs/tags/stratix10_dts_fix_for_v4.20
+    old: 0000000000000000000000000000000000000000
+    new: 78c6a519ee44fe36d80493834c898ee030e56519
