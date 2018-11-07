@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 07 Nov 2018 09:38:21 -0000
-Message-Id: <160434921710.22617.3282257156850385483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Wed, 07 Nov 2018 09:39:14 -0000
+Message-Id: <160434921719.22617.4977839159045616013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/queue-next
-    old: fa72ea8d53a9221cd6430de9a0dfb13a54465f01
-    new: 544e9a12d94ec55b5179af0d725761aea476676b
+  - ref: refs/heads/master
+    old: 162a6b312f1b439cf0cf191564b21df0d3393564
+    new: 35c0c4c5ba3867a66b84a6fe7fb4415deba5ef20
