@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Wed, 07 Nov 2018 10:24:01 -0000
-Message-Id: <160434921761.22617.8749683838562921121@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Wed, 07 Nov 2018 10:28:42 -0000
+Message-Id: <160434921770.22617.18172090931572104019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/clk-renesas-for-v4.21
-    old: 0000000000000000000000000000000000000000
-    new: 6f44610c30c5f10a8ea06bd714015cc4d2e534f5
+  - ref: refs/heads/next
+    old: 4bf402d3a49336eacd33654441d575bd267780b8
+    new: d9b1c1f14c6bebab3c931086bbbdd31c2a8a3f67
