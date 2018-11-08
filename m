@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfstests-dev
-Date: Thu, 08 Nov 2018 01:35:48 -0000
-Message-Id: <160434922863.22617.7364727009702068744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Thu, 08 Nov 2018 03:10:34 -0000
+Message-Id: <160434922871.22617.4900506615799510236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfstests-dev
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/fsstress-clone
-    old: 0000000000000000000000000000000000000000
-    new: d7bece442c3eaa2b06f3cc85446e715b2c35fd2c
+  - ref: refs/heads/static-call
+    old: daaca7838495fbd79d0c05e5494d5183a9f6a024
+    new: f6126dd27904725117b9e24442ba60862ba84986
