@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Thu, 08 Nov 2018 18:27:34 -0000
-Message-Id: <160434923811.22617.11645181036452598632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Thu, 08 Nov 2018 18:28:38 -0000
+Message-Id: <160434923821.22617.3972102264424651034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/urgent
-    old: bcea79cc0857c28e5c895d60e950e7f7bfd39f51
-    new: 25f19894a11c0f3c62b0d0202469ced7a85a0326
+  - ref: refs/heads/for-next
+    old: af9b926de9c5986ab009e64917de87c9758bab10
+    new: c4e37c153f777338fe355517aa5ca31b964cb8d8
