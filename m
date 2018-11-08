@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Thu, 08 Nov 2018 20:23:48 -0000
-Message-Id: <160434923967.22617.6934949161455413838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 08 Nov 2018 20:27:18 -0000
+Message-Id: <160434923978.22617.3984629738908155293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: holtmann
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/arm-kaslr-latest
-    old: f447172a663d2cd1931c995896bb1a7301aeef9f
-    new: 16e1083125aee4a8d0e1da113e062d012eb9e440
+  - ref: refs/heads/master
+    old: 6f431e2d70c5cfdb0d8334c5dd93c0fbf188ea3f
+    new: 443d571c45f69b5ecba8aa037372874c8b4265b2
