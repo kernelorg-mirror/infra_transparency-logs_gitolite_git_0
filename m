@@ -1,16 +1,40 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Thu, 08 Nov 2018 15:17:37 -0000
-Message-Id: <160434923411.22617.385590573611553311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 08 Nov 2018 15:17:57 -0000
+Message-Id: <160434923419.22617.8107157859874349383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/review-andy
-    old: 638710705a23dda1cf555c51e4c04435460c0a10
-    new: 9a3f5a9cbf7966c8fbc5fc9fd32b26724c4b2469
+  - ref: refs/heads/dev.2018.11.05b
+    old: 0000000000000000000000000000000000000000
+    new: 1ef38a916f3fe86f680704520ae7eae82189b23c
+  - ref: refs/tags/v4.19
+    old: 0000000000000000000000000000000000000000
+    new: 2241b8bcf2b5f1b01ebb1cbd1231bbbb72230064
+  - ref: refs/tags/v4.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 549008abfd88f89951ac70c8bf78a27a726d7478
+  - ref: refs/tags/v4.19-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5f552f3827718b54ef7a5737d4915258cccdff65
+  - ref: refs/tags/v4.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: cb786f94f5dacf1c20dc0b1f6b0c11edaa791554
+  - ref: refs/tags/v4.19-rc6
+    old: 0000000000000000000000000000000000000000
+    new: ee3051afbc525f33f4a921c971290cf3bb264fba
+  - ref: refs/tags/v4.19-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 8c7d64c58fc97a3db97d6f2f6c30c6a70b55cc45
+  - ref: refs/tags/v4.19-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 9b6bcb55ef5b3293c6bb647dbbe4d14f8082dfda
+  - ref: refs/tags/v4.20-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 29d82febb3f92e64c1c4826be4c130804c50707e
