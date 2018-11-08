@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Thu, 08 Nov 2018 23:04:30 -0000
-Message-Id: <160434924270.22617.1730150895289324240@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Thu, 08 Nov 2018 23:07:17 -0000
+Message-Id: <160434924277.22617.3177138137511451027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
   - ref: refs/heads/master
-    old: 5867b330140518ad73507f0be98d89636b91bf5f
-    new: 80b6265c0f4c2bdafb73f09da9f278a8b3752928
+    old: 631eaedc611dc9923e4a17ab986dd33947356559
+    new: 49fe127415444f7194c9216ec21301274649cd2d
