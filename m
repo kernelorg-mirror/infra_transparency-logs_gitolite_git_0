@@ -1,40 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 08 Nov 2018 15:17:57 -0000
-Message-Id: <160434923419.22617.8107157859874349383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 08 Nov 2018 15:18:33 -0000
+Message-Id: <160434923427.22617.14406739630955194350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/dev.2018.11.05b
+  - ref: refs/heads/arm64-dt-for-v4.21
+    old: a61e3fd0325e4e02ec284b98475835c661094a1e
+    new: da90dd849dc22e920388d18a0f877366bd4d2b7f
+  - ref: refs/heads/devel
+    old: 579aa53e19991e5f9a9a70bf068dad510572f675
+    new: 6e66806e6c6d4db94716c2fde6e3d0a6b8f1bdc2
+  - ref: refs/heads/next
+    old: d864d9a5cab30b75829ed688dcdbd7b18dacc29a
+    new: ad56b90bbb99b9a2996c6155eba6fb4a81c10828
+  - ref: refs/tags/renesas-devel-20181108v3-v4.20-rc1
     old: 0000000000000000000000000000000000000000
-    new: 1ef38a916f3fe86f680704520ae7eae82189b23c
-  - ref: refs/tags/v4.19
+    new: 922283f97a050e5f205f7976a546d325ff376b32
+  - ref: refs/tags/renesas-next-20181108v3-v4.20-rc1
     old: 0000000000000000000000000000000000000000
-    new: 2241b8bcf2b5f1b01ebb1cbd1231bbbb72230064
-  - ref: refs/tags/v4.19-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 549008abfd88f89951ac70c8bf78a27a726d7478
-  - ref: refs/tags/v4.19-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5f552f3827718b54ef7a5737d4915258cccdff65
-  - ref: refs/tags/v4.19-rc5
-    old: 0000000000000000000000000000000000000000
-    new: cb786f94f5dacf1c20dc0b1f6b0c11edaa791554
-  - ref: refs/tags/v4.19-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ee3051afbc525f33f4a921c971290cf3bb264fba
-  - ref: refs/tags/v4.19-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 8c7d64c58fc97a3db97d6f2f6c30c6a70b55cc45
-  - ref: refs/tags/v4.19-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9b6bcb55ef5b3293c6bb647dbbe4d14f8082dfda
-  - ref: refs/tags/v4.20-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 29d82febb3f92e64c1c4826be4c130804c50707e
+    new: 4f4e7f8c18f81d4b724370094ba06f7dfe790cb3
