@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Thu, 08 Nov 2018 11:13:08 -0000
-Message-Id: <160434923170.22617.6855762686045920645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 08 Nov 2018 11:19:40 -0000
+Message-Id: <160434923180.22617.17435328032016667984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-4.20/upstream-fixes
-    old: aa9b760cec2385ad408bb2e346c7f6dc1be69a79
-    new: e82e62e390d39c3819641cd721695702180d54fb
+  - ref: refs/heads/staging-next
+    old: 64ce301c971bb323ab63f59014498d7e975586ee
+    new: 9483804a725a865abf877c1e0242120d9a21f7bb
