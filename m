@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Fri, 09 Nov 2018 20:47:17 -0000
-Message-Id: <160434926292.22617.3915995648280835475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Fri, 09 Nov 2018 21:03:17 -0000
+Message-Id: <160434926301.22617.7234562697095159913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: dfe50d30d8aadb9ea6545e96f127c3690225ec4d
-    new: b784b9d50f66fa1fed16d836433649ef50b065e5
+  - ref: refs/heads/socfpga_for_next_v5.0_dts_v1
+    old: e9b267631cb136a241675e555201ed1237cc30ca
+    new: 0ea5dcd94f0f3e31cdfca1537f0c0627992ee684
