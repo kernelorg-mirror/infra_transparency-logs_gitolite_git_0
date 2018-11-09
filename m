@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Fri, 09 Nov 2018 06:08:53 -0000
-Message-Id: <160434924673.22617.4447906663473307713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frowand/linux
+Date: Fri, 09 Nov 2018 06:15:18 -0000
+Message-Id: <160434924682.22617.11723518721551450154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: frowand
+repo: pub/scm/linux/kernel/git/frowand/linux
 changes:
-  - ref: refs/heads/pu
-    old: ce6421838c78cafd7f28ab1abc99bee383220188
-    new: 04acfd95adf5c984d1aa322df1a5f12f80a7ff46
+  - ref: refs/heads/4.20-rc1--kfree_validate--v7
+    old: 0000000000000000000000000000000000000000
+    new: eeb07c573ec307c53fe2f6ac6d8d11c261f64006
