@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Fri, 09 Nov 2018 20:45:11 -0000
-Message-Id: <160434926272.22617.6756833927472002854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 09 Nov 2018 20:46:07 -0000
+Message-Id: <160434926281.22617.2227697349361211815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-5.0/nvdimm-security
-    old: 0000000000000000000000000000000000000000
-    new: bddbf9de5dcd455addac2862e8bc3f41881d29f7
+  - ref: refs/heads/x86/urgent
+    old: a48777fdda7d13179979a889e1fb87655a783cc0
+    new: 15035388439f892017d38b05214d3cda6578af64
