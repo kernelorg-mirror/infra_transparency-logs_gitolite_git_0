@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 09 Nov 2018 16:15:37 -0000
-Message-Id: <160434925574.22617.7140172888064806782@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Fri, 09 Nov 2018 16:16:06 -0000
+Message-Id: <160434925587.22617.16369155046157218412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/static-calls
-    old: dba83965dbdb937c8e27f767a889b9c125f473fd
-    new: 2e72876f19a9897ae7b8b469aac133a5358324dd
+  - ref: refs/heads/uvc/async
+    old: e70cf7bb429dfe062c6d9f6681466e45de6c2275
+    new: 671ac62a583b71618f415c9f709fc5a94222b6ee
