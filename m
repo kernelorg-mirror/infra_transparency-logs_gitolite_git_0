@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 09 Nov 2018 17:51:51 -0000
-Message-Id: <160434925967.22617.13608758647949030768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 09 Nov 2018 17:52:30 -0000
+Message-Id: <160434925979.22617.11489820262970058354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: caccdcc5dbec0dd9643fe1667893e78631a4d38e
-    new: 247c554a14aa16ca08f4ed4d9eb39a2389f69d1d
-  - ref: refs/heads/i2c/for-next
-    old: caccdcc5dbec0dd9643fe1667893e78631a4d38e
-    new: 247c554a14aa16ca08f4ed4d9eb39a2389f69d1d
+  - ref: refs/heads/master
+    old: 19f45d97525d17f2ab52a8f1e17de50349a45b20
+    new: 5f8c20f45536b3897b54488e50a5a67fa35f9b34
