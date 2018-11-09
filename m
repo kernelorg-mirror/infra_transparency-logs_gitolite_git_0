@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Fri, 09 Nov 2018 18:51:32 -0000
-Message-Id: <160434926093.22617.4751142817112526901@gitolite.kernel.org>
+Date: Fri, 09 Nov 2018 18:51:37 -0000
+Message-Id: <160434926100.22617.15148844979892249178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: paulburton
 repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/test-kexec
-    old: 692b5ba2cefd68fed5b5b5b63f04f35c829f878a
+  - ref: refs/heads/test-memblock
+    old: 5d31551a4ecbffbf062dd0b788afbbe401db4657
     new: 0000000000000000000000000000000000000000
