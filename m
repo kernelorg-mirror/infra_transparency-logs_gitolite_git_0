@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Fri, 09 Nov 2018 10:43:30 -0000
-Message-Id: <160434925083.22617.7699970306731864013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 09 Nov 2018 10:43:45 -0000
+Message-Id: <160434925090.22617.757003652780831362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/integration-4.20
-    old: af783fe69992259e414a18bf2814f9a10aaf7a6e
-    new: 05a9674e2341794bf116288aec000c888a9b4a70
+  - ref: refs/heads/master
+    old: c0a0189d827de189b15d07d0d9776b3965d59d8c
+    new: ecbc12ad6b682680ae26a429225d7c295f7f0e77
