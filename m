@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 09 Nov 2018 15:59:34 -0000
-Message-Id: <160434925472.22617.16290144206975198619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Fri, 09 Nov 2018 16:00:43 -0000
+Message-Id: <160434925482.22617.78163139973056288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/heads/for-linus
-    old: bbb59292538ed3381637206cf0458be490de02f9
-    new: 2ddacce7dae4aca16dab17231ed1ef02de4db282
-  - ref: refs/heads/for-next
-    old: f5c7e747f674c19abb4cd4fe0dd26e886bb26af6
-    new: abd97b7c53ac01812217d2c17ff7ad6ee53e11bd
+  - ref: refs/heads/master
+    old: 49fe127415444f7194c9216ec21301274649cd2d
+    new: 08b3eebede093ba56966654780a59c0c84bcb922
