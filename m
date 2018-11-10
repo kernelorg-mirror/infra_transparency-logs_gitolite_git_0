@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 10 Nov 2018 21:50:01 -0000
-Message-Id: <160434927368.22617.12169907106724885685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sat, 10 Nov 2018 23:07:19 -0000
+Message-Id: <160434927375.22617.15278002517254746416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: ab6e1f378f546b0caa616ac0fcc730725cc2d222
-    new: e255aee5b66ce4af025e6f77122114c01303b861
-  - ref: refs/heads/mq-perf
-    old: 410f5d784fcfca823ff137470c15edd92c70b797
-    new: 2f90372b411510efe86bc2d5fc00f47d0725dda5
+  - ref: refs/heads/acpi
+    old: 6a9b593d4b6f5994209456de7a3c2db0974b5dda
+    new: 017ce359a7187192df5222a00fa3c9055eb3736d
+  - ref: refs/heads/pm
+    old: c4ac6889930d027ffa5cf77e0c202e7e97a4be06
+    new: 97dc6c03c1b0a9af7aa26da7b0b266a762451f5f
+  - ref: refs/tags/pm-4.20-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 0f64738c010cd3fba276be5b14ff1ef3645af03f
+  - ref: refs/tags/acpi-4.20-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 20432e8a33c224ef5f375d4cfb8684eb9b4f5a39
