@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 11 Nov 2018 22:51:28 -0000
-Message-Id: <160434928559.22617.11642002121610658463@gitolite.kernel.org>
+Date: Sun, 11 Nov 2018 23:07:36 -0000
+Message-Id: <160434928566.22617.16482224024541834098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: torvalds
 repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: e255aee5b66ce4af025e6f77122114c01303b861
-    new: b6df7b6db1c1837fc9eada74ed561cbfe7746755
+    old: b6df7b6db1c1837fc9eada74ed561cbfe7746755
+    new: e12e00e388dee1d2a86e9b90f79a69f9acd2c9b0
