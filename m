@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
-Date: Sun, 11 Nov 2018 19:48:58 -0000
-Message-Id: <160434928213.22617.18006243335765828097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+Date: Sun, 11 Nov 2018 19:57:19 -0000
+Message-Id: <160434928224.22617.8849422733637013880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 22faea663c83a57c5be71858107d7e41e5f86595
-    new: 3ae7403fec81cc7a34cae011442d9efcdba541bd
+  - ref: refs/heads/linux-3.16.y-rc
+    old: ba29e22a99f473d294cd43e9852e862553947241
+    new: f599f59e7c0f9512eaf7a3a29d547885883007c1
