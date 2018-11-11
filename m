@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Sun, 11 Nov 2018 09:10:09 -0000
-Message-Id: <160434927504.22617.6631785703713543332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Sun, 11 Nov 2018 09:34:50 -0000
+Message-Id: <160434927513.22617.16385215688303359087@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: 724fe7710ac5f4289886b90060ed67e3a4bdd584
-    new: 56b657f7f9c07421a4f910b7e2b382184f1ddbc8
-  - ref: refs/tags/iwlwifi-next-for-kalle-2018-11-11
+  - ref: refs/heads/topic/bcm
     old: 0000000000000000000000000000000000000000
-    new: 50542809df1e97ce706ed7a662dc87e82cd69ad8
+    new: 80c4445e56f4f237d8c89ec4cee58d9218f55c18
+  - ref: refs/heads/topic/ep93xx
+    old: 0000000000000000000000000000000000000000
+    new: 9b68cc012a73b9333863436ac876561674035ee0
+  - ref: refs/heads/topic/sa11x0
+    old: 0000000000000000000000000000000000000000
+    new: bc822e80170d672dd8ff0d07c521cf72f491cb6c
+  - ref: refs/heads/topic/sh
+    old: 0000000000000000000000000000000000000000
+    new: 6a1abe4cbca755253b52b7fa65e6a6f2b87561fb
