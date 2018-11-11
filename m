@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Sun, 11 Nov 2018 10:35:28 -0000
-Message-Id: <160434927535.22617.1151791915049165525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Sun, 11 Nov 2018 10:49:24 -0000
+Message-Id: <160434927547.22617.15178467835725901617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/testing
-    old: 29e12207174a58ac8cab4914d0a7ce5e6c872646
-    new: 6ac098b2a9d3088781f1c2b7138cf38e817a3da7
+  - ref: refs/heads/topic/xilinx
+    old: 0000000000000000000000000000000000000000
+    new: 0e03aca2659ef7a85eaff1a1ca9b0b498002ede8
