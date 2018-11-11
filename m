@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 11 Nov 2018 16:33:31 -0000
-Message-Id: <160434927803.22617.18124024484232813029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 11 Nov 2018 16:56:57 -0000
+Message-Id: <160434927812.22617.3714951218642999380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/hwmon
-    old: ce59b52cd66d3a9e7a305eeb37810f874efe2f8e
-    new: d71c7959572148dd3aa472d0e9191398e6865723
-  - ref: refs/heads/hwmon-next
-    old: 79c4a0590dd7084c5204b384bf1073e29043949f
-    new: b70313567f5b416e5c23d800d1a1b934954fdc29
+  - ref: refs/heads/fixes
+    old: 02826a6ba301b72461c3706e1cc66d5571cd327e
+    new: d5615e472d23e854e96192103b6ae7977e705f01
+  - ref: refs/tags/kbuild-fixes-v4.20
+    old: 0000000000000000000000000000000000000000
+    new: eae1315ca403fde6172c43ae0deae7e087f61367
