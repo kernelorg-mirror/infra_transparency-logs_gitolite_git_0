@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Mon, 12 Nov 2018 10:06:56 -0000
-Message-Id: <160434929303.22617.334360536468354802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+Date: Mon, 12 Nov 2018 10:16:21 -0000
+Message-Id: <160434929313.22617.7385543461508651006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
 changes:
-  - ref: refs/heads/next
-    old: 651022382c7f8da46cb4872a545ee1da6d097d2a
-    new: b1635596860dd3229645e41276f6c83ca788e4c1
+  - ref: refs/heads/vfio-ccw
+    old: c314d515430e5049bd8463609e801417b2859f28
+    new: b0f5ea1cbf586dccb9ce5829ed99129e25121c9c
