@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 12 Nov 2018 18:32:19 -0000
-Message-Id: <160434930172.22617.17270138051568921927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Mon, 12 Nov 2018 18:36:45 -0000
+Message-Id: <160434930184.22617.5204785822148574521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/fixes
-    old: a89f84a56ec95fd66b839bf9c545f8a59a4ffcd5
-    new: a619b72a36707c9d43a949e5fe63e1c6db238d43
-  - ref: refs/heads/next/soc
+  - ref: refs/heads/delayed-refs-rsv-v8
     old: 0000000000000000000000000000000000000000
-    new: d88bb418b7cc0525254cb1723a40b7b4133bad01
+    new: fd4ba09e5e303713c541c366d13d442c08383e15
