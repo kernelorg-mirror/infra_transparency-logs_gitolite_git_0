@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 12 Nov 2018 13:34:07 -0000
-Message-Id: <160434929640.22617.5888881109140484883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 12 Nov 2018 13:52:58 -0000
+Message-Id: <160434929648.22617.12339847514920467508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: 36c7703938e83937f64cf8e08b857db562d1d2c9
-    new: cee1cbef71e8a5ebf74ae0e7d3858739df82a4db
+  - ref: refs/heads/master
+    old: ed3082c84c625ea717be91b66eb93ff986e744d8
+    new: 84beb8f548bc5ac2be38a706458df29f79bb4890
