@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Mon, 12 Nov 2018 14:55:56 -0000
-Message-Id: <160434929688.22617.6014551952893534465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
+Date: Mon, 12 Nov 2018 15:07:37 -0000
+Message-Id: <160434929699.22617.11447199673440836873@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: lftan
+repo: pub/scm/linux/kernel/git/lftan/nios2
 changes:
-  - ref: refs/heads/next
-    old: ea956d8be91edc702a98b7fe1f9463e7ca8c42ab
-    new: f905c2fc3980a41aeccb8673ab10ed5e616391fd
+  - ref: refs/heads/for-next
+    old: 359a17990e63b4ade3a7738a24e8b67547b35e01
+    new: cb41e6f95d8e13afd6ba00f8a3b80613946a9b55
