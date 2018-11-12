@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 12 Nov 2018 15:58:26 -0000
-Message-Id: <160434929790.22617.15164460731895746901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 12 Nov 2018 16:06:15 -0000
+Message-Id: <160434929801.22617.1107503355764616820@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-next
-    old: a4b41c9496ca0b6ccb5dd51f4d6f72386424cbc2
-    new: 49ca5ddf2212c03141c74f7380bb0dad6e097bf5
+  - ref: refs/heads/rcu/next
+    old: 6820e8e557c59ca729230dcd47a8796c9dec22e0
+    new: e785d03d27b11d052f4ad3759e256d62a69d77a1
