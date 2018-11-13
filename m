@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 13 Nov 2018 18:30:31 -0000
-Message-Id: <160434931727.22617.6229334687193770549@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 13 Nov 2018 18:32:56 -0000
+Message-Id: <160434931739.22617.12292891615472144242@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/pci/dwc-mask
-    old: 8551cc9c3e2ce91f18da8787b4f8027d3a1e77da
-    new: 921b42033f8ed0ee5aed9d77ebe29c9efc70df0e
+  - ref: refs/heads/100GbE
+    old: 30beabb3c32122d533ce0e2fc712f9d720a82f9f
+    new: ef878d6086611eda90755e1f17426f0030000fb1
