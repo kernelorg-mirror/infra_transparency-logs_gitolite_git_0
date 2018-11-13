@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Tue, 13 Nov 2018 15:14:12 -0000
-Message-Id: <160434931459.22617.843563599456380423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Tue, 13 Nov 2018 15:28:18 -0000
+Message-Id: <160434931466.22617.3608298861206300560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 1188d74b2dfd2040a3fb2fec8e71ba008c4ac1bc
-    new: cd68c1f40280ad3ae00ec115a7966efd5e0a8ed7
+  - ref: refs/tags/scsi-fixes
+    old: fa7986544d9d211f76371137847a30b3b74b06c8
+    new: 04b46073f774fdc5525f624a9792a329ed295443
