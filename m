@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Tue, 13 Nov 2018 00:44:22 -0000
-Message-Id: <160434930594.22617.15374253384348053627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Tue, 13 Nov 2018 00:50:07 -0000
+Message-Id: <160434930604.22617.4075730739576865846@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/heads/droid4-display-omapdrm-4.20-next
-    old: 794fc480ff05399869636b5ea3cc5dd563cf6a25
-    new: bd40cd830892ff6a63162958615a4950dbe84922
+  - ref: refs/heads/master
+    old: 11743c56785c751c087eecdb98713eef796609e0
+    new: ccda4af0f4b92f7b4c308d3acc262f4a7e3affad
+  - ref: refs/tags/v4.20-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 29d82febb3f92e64c1c4826be4c130804c50707e
+  - ref: refs/tags/v4.20-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f615b81baa686db72c59f3a4e5ad953cbdf6b9d7
