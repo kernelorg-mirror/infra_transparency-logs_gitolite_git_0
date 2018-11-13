@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Tue, 13 Nov 2018 19:25:13 -0000
-Message-Id: <160434932113.22617.13470850083963304159@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Tue, 13 Nov 2018 19:26:41 -0000
+Message-Id: <160434932124.22617.15298558253473849656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/next/dt64
-    old: 651022382c7f8da46cb4872a545ee1da6d097d2a
-    new: f68b18fd1c4b64859712dde3fa93a7716220201b
+  - ref: refs/heads/for-4.21/soc
+    old: b6e1fd17a38bd1d97c11d69fd3207b3ef9bfa4b3
+    new: 1866d58be7ec02b656ef913a46eb1f0c5ff2b25f
+  - ref: refs/heads/for-next
+    old: ce1fe8c2f7f22284b3f32d983402aa50833cafa7
+    new: fc5be21fcece32fe9d39a7e4df3acdae87996d90
