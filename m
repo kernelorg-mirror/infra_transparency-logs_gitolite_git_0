@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Mon, 12 Nov 2018 23:58:16 -0000
-Message-Id: <160434930552.22617.5100882224888366152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 13 Nov 2018 00:16:02 -0000
+Message-Id: <160434930559.22617.14534456988671810070@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/droid4-display-omapdrm-4.20-next
-    old: c703c9f90d00e19a0714f07f433fb0cd9de26a8e
-    new: 794fc480ff05399869636b5ea3cc5dd563cf6a25
+  - ref: refs/heads/ftrace/jump_function
+    old: d0095dcc4a373942c0243632ec16d884c640e9ad
+    new: e779b7179fe5a451078fa0bdb2e1d4b360e9d754
