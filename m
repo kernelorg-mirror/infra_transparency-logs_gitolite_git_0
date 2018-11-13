@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Tue, 13 Nov 2018 11:06:30 -0000
-Message-Id: <160434931311.22617.14507503882677984631@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 13 Nov 2018 11:40:58 -0000
+Message-Id: <160434931318.22617.16378733842922389416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/gpio-descriptors-regulator
-    old: 9b9f59f0a1369625cd4b3542cbefbd1b836fc425
-    new: 7821c8dfcfadd5ed5c33cc9f0b82018cc3f1a349
+  - ref: refs/heads/for-mfd-next
+    old: 6eb357844373f833f085e63e6c8c026a61568c57
+    new: a521dcb18b6d4360b258aaceaeb39ab4aeb8b7cb
