@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 13 Nov 2018 18:27:55 -0000
-Message-Id: <160434931711.22617.6423192245212388160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 13 Nov 2018 18:30:31 -0000
+Message-Id: <160434931727.22617.6229334687193770549@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-4.20
-    old: 278df5e5527b633f4882f1680ad58b62a7c07bfe
-    new: 20e00db2f59bdddf8a8e241473ef8be94631d3ae
-  - ref: refs/heads/for-4.21
-    old: 0246c661b6f0051ef7bfbfff01d8ef7fd0359372
-    new: dcad34f818f2a23b9a51c7c2a21e167fff441e52
+  - ref: refs/heads/pci/dwc-mask
+    old: 8551cc9c3e2ce91f18da8787b4f8027d3a1e77da
+    new: 921b42033f8ed0ee5aed9d77ebe29c9efc70df0e
