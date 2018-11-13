@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Tue, 13 Nov 2018 17:43:12 -0000
-Message-Id: <160434931622.22617.948980426673274382@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Tue, 13 Nov 2018 17:45:24 -0000
+Message-Id: <160434931633.22617.2977615179889373364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/kcpustat-v2-rebase-test-2
-    old: 0000000000000000000000000000000000000000
-    new: 0868de2711799f7463c547cde26fcb062a619180
+  - ref: refs/heads/next
+    old: 75f56fba556b2a69c0e4b483d08b5f530b65ae83
+    new: 3599d34aee01c5ae7689b8c92cee5cafd47b49d1
