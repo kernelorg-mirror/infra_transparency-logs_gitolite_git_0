@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 14 Nov 2018 10:18:10 -0000
-Message-Id: <160434932947.22617.1506672013965939486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Wed, 14 Nov 2018 10:31:11 -0000
+Message-Id: <160434932957.22617.9168199073617564463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/pu
-    old: a849d4c48bb308cdf3f9d7dc84251d92b4d7ff03
-    new: 64828291e0e28d909fe7eb95e50b24f98fb94434
+  - ref: refs/heads/locks-next
+    old: 41920d9f5f271f46198fb6e2d07675167ba0daab
+    new: 8ba23eb69cd11acf39c7a2d2784d00e503744442
