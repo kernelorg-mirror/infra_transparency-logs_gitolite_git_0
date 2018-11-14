@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/gnss
-Date: Wed, 14 Nov 2018 15:00:48 -0000
-Message-Id: <160434933291.22617.13251203714477945696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 14 Nov 2018 16:04:21 -0000
+Message-Id: <160434933299.22617.17071295038282135368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/gnss
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/gnss-4.20-rc3
-    old: 89b448a6111ed18567df4b53a3bd445226fdf854
-    new: 86d8f1c346fd548f455bc339d04b6bffde1370df
+  - ref: refs/heads/ras/core
+    old: d813dfb28641306f66cf1e2c3586f39ab4f84b27
+    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
