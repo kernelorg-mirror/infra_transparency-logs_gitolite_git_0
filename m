@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 14 Nov 2018 21:30:53 -0000
-Message-Id: <160434933734.22617.14094852034044683284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/lucvoo/sparse
+Date: Wed, 14 Nov 2018 21:36:32 -0000
+Message-Id: <160434933743.22617.11388956493280017237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: lucvoo
+repo: pub/scm/devel/sparse/lucvoo/sparse
 changes:
   - ref: refs/heads/master
-    old: f444df4bab3f2691489b28f794846ce32d953775
-    new: ab508305ea5860495834afed9c0a959aa112d783
+    old: 979043ca8aae37304d2e3d43c9f281d9b8d92ba6
+    new: 36477322d06817191639c0d4b12b67dc64352757
