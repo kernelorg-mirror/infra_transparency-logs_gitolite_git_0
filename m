@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 14 Nov 2018 09:55:00 -0000
-Message-Id: <160434932909.22617.1510317794603924644@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 14 Nov 2018 09:56:20 -0000
+Message-Id: <160434932917.22617.3763489364976817346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/pci/dwc-mask
-    old: dd3ae621232975e6bd49dab79846c2efb74eb172
-    new: 25c2cdc64d54447e266c16233908d81690216ccf
+  - ref: refs/heads/gpio-descriptors-regulator
+    old: 7821c8dfcfadd5ed5c33cc9f0b82018cc3f1a349
+    new: ffadad74e46a24c487241f1e31b7c82a81c1a46c
