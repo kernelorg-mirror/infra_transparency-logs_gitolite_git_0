@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Tue, 13 Nov 2018 23:35:16 -0000
-Message-Id: <160434932422.22617.12758409402437865979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Wed, 14 Nov 2018 00:06:49 -0000
+Message-Id: <160434932431.22617.5440289696079144252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/for-next
-    old: f9af851aa8e705c364c61df6c3dca24ecb6ec790
-    new: e6d821e00aed45f33496da35cbde3e903b959643
+  - ref: refs/heads/extcon-next
+    old: 3e34c819896091d0f1bbf6ece8a620552f8dc04e
+    new: a2dc50914744eea9f83a70a5db0486be625e5dc0
