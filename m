@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 14 Nov 2018 13:38:42 -0000
-Message-Id: <160434933226.22617.11629417694006427150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 14 Nov 2018 13:40:30 -0000
+Message-Id: <160434933237.22617.8249859232580355807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/dwc3/improve-isoc-start
-    old: 0000000000000000000000000000000000000000
-    new: 7190069af4fdb7e8cafb6d4e757a7541d0315896
-  - ref: refs/heads/dwc3/improve-request-cancellation
-    old: 0000000000000000000000000000000000000000
-    new: e75bb6ab13d900ed0aa989f997e4cfa045b2c85a
+  - ref: refs/heads/master
+    old: 3f6bcc5162a1ba4e99e867364919168c1d821308
+    new: 3e536cff34244959c81575733c9ca60633f74e1b
