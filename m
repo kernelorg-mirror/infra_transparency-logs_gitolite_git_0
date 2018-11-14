@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Wed, 14 Nov 2018 13:38:22 -0000
-Message-Id: <160434933205.22617.5696136686787208072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/gnss
+Date: Wed, 14 Nov 2018 13:38:34 -0000
+Message-Id: <160434933216.22617.12814279537235527302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: johan
+repo: pub/scm/linux/kernel/git/johan/gnss
 changes:
   - ref: refs/heads/master
-    old: 25432eba9cd8f2ef5afef55be811b010a004b5fa
-    new: db8ddde766adf09605b5282e7978fa0ba76c3ee3
+    old: ccda4af0f4b92f7b4c308d3acc262f4a7e3affad
+    new: f615b81baa686db72c59f3a4e5ad953cbdf6b9d7
