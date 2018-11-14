@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 14 Nov 2018 09:15:28 -0000
-Message-Id: <160434932898.22617.13020016565251809650@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 14 Nov 2018 09:55:00 -0000
+Message-Id: <160434932909.22617.1510317794603924644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/dwc3/improve-request-cancellation
-    old: 24acfdfe65b863a074878df95f603d406f772fab
-    new: 3cd9cf7940f93588a3a20c277342471b0dd75597
+  - ref: refs/heads/pci/dwc-mask
+    old: dd3ae621232975e6bd49dab79846c2efb74eb172
+    new: 25c2cdc64d54447e266c16233908d81690216ccf
