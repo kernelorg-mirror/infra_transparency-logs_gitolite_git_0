@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 14 Nov 2018 19:57:09 -0000
-Message-Id: <160434933648.22617.16939128128814925247@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Wed, 14 Nov 2018 20:14:13 -0000
+Message-Id: <160434933656.22617.5665383957234207556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
   - ref: refs/heads/master
-    old: ccda4af0f4b92f7b4c308d3acc262f4a7e3affad
-    new: d41217aac0a577a247c9c8cde688419fde25fba5
+    old: acfbd8579501398f732bee141d980e2b4726fd22
+    new: dd16dda8d7195bacc6acf2824600cd40e461e9f3
