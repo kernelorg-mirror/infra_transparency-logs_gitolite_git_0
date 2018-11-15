@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Thu, 15 Nov 2018 07:46:27 -0000
-Message-Id: <160434934211.22617.821158492864738382@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Thu, 15 Nov 2018 07:47:15 -0000
+Message-Id: <160434934223.22617.2446061909964905175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 84df9525b0c27f3ebc2ebb1864fa62a97fdedb7d
+  - ref: refs/heads/sn/perlasmification
+    old: e01b166f0853510706615974c0fc9cfde76c77c9
+    new: afa1b38885c8a96f751e525bf86034f8ca572d9d
