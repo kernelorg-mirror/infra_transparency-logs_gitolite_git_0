@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Thu, 15 Nov 2018 11:26:31 -0000
-Message-Id: <160434934470.22617.1987230299146768281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Thu, 15 Nov 2018 11:29:19 -0000
+Message-Id: <160434934481.22617.189331162849484366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: agruen
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/tags/selinux-pr-20181115
+  - ref: refs/tags/gfs2-4.20.fixes2
     old: 0000000000000000000000000000000000000000
-    new: dcbda702d289957bfbba38b8c05004c96a65747a
+    new: be73fb67b79f5daea2b6e95a62bccf777e7025a1
