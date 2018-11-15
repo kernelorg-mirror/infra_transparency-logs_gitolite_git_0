@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 15 Nov 2018 18:50:02 -0000
-Message-Id: <160434934831.22617.3911458962181674438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Thu, 15 Nov 2018 19:10:01 -0000
+Message-Id: <160434934838.22617.3538676830528011093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/mq-perf
-    old: dd1d8a5402aa63a0a47e5c8a322f1364087c6541
-    new: c5af0fde00fb70313f687141b6d4a55eb70ae75d
+  - ref: refs/heads/for-linus
+    old: e94b9f12fa2ceb4d5067aa2a7580b02850fb272e
+    new: 10f91c73cc41ceead210a905dbd196398e99c7d2
