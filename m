@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 15 Nov 2018 22:50:02 -0000
-Message-Id: <160434935339.22617.13101171458324042105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
+Date: Thu, 15 Nov 2018 22:58:40 -0000
+Message-Id: <160434935347.22617.3564279217306532534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: lftan
+repo: pub/scm/linux/kernel/git/lftan/nios2
 changes:
-  - ref: refs/heads/mq-perf
-    old: d992b1834cf3a77a9a50f33a3f76449c0a23f4e6
-    new: 034676958d99376e893e0b4d49bcc1f825fcb08d
+  - ref: refs/heads/for-next
+    old: cb41e6f95d8e13afd6ba00f8a3b80613946a9b55
+    new: 1c286267aedf5c9bd8e1ef66ca2583009b930281
