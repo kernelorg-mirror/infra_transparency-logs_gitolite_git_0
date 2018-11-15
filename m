@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Thu, 15 Nov 2018 10:29:17 -0000
-Message-Id: <160434934432.22617.13267117641036181893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/i3c/linux
+Date: Thu, 15 Nov 2018 10:42:26 -0000
+Message-Id: <160434934442.22617.4846243990348746953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: bbrezillon
+repo: pub/scm/linux/kernel/git/i3c/linux
 changes:
-  - ref: refs/heads/fixes
-    old: ccda4af0f4b92f7b4c308d3acc262f4a7e3affad
-    new: 1f23f28d085d318789596b8616f161350b0ecfc9
+  - ref: refs/heads/i3c/next
+    old: 6cbd8043761e1ee98f22d9ac60a8c1f67a43875e
+    new: 0efbe05dfee328a42bd42311178619c8ad3b9456
