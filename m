@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Thu, 15 Nov 2018 09:36:49 -0000
-Message-Id: <160434934400.22617.9625498674558485582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Thu, 15 Nov 2018 09:45:27 -0000
+Message-Id: <160434934410.22617.11189942170952090413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: holtmann
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: 1d3228e38445f1c0f692774bb859c47be72db3a6
-    new: 11a1de65a6f4fba6450b1b52ac68288f7177a34d
+  - ref: refs/heads/master
+    old: ab508305ea5860495834afed9c0a959aa112d783
+    new: c62b7b751a5446a5fef5c1ccf4d1311bdead0b75
