@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 15 Nov 2018 14:19:10 -0000
-Message-Id: <160434934573.22617.13776711171171188550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Thu, 15 Nov 2018 14:22:31 -0000
+Message-Id: <160434934581.22617.12103260930062880775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/f27
-    old: 490d7298438246da8019485cfd964fedf0235e04
-    new: c978230231771b53b286376b5a4916a2a9f665a0
-  - ref: refs/tags/kernel-4.18.19-100.fc27
-    old: 0000000000000000000000000000000000000000
-    new: c978230231771b53b286376b5a4916a2a9f665a0
+  - ref: refs/heads/sn/perlasmification
+    old: 257246150f8438b5dfbc730ad5489c3eba58a0cb
+    new: d58bee7da56bf6ad6182c388da132fd90a6422a8
