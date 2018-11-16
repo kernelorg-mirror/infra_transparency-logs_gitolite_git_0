@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Fri, 16 Nov 2018 09:00:25 -0000
-Message-Id: <160434935891.22617.7057256319563217704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Fri, 16 Nov 2018 09:41:25 -0000
+Message-Id: <160434935902.22617.4713538099466887487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 068729e3688cbe7eb5a51821f14a668cca314ddf
-    new: a11057201ed326a9e65e757202da960735e45799
+  - ref: refs/heads/for_next
+    old: 1c7dfad583dc3b080efe03943cf0c29539ba9ef2
+    new: 3f8b018bf310adb562ac21e9aabb51f38454935a
