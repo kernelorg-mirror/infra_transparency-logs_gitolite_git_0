@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 19 Nov 2018 13:24:33 -0000
-Message-Id: <160434938235.22617.13490219448863430165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Mon, 19 Nov 2018 13:32:45 -0000
+Message-Id: <160434938242.22617.1203506079290579781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/for-linus
-    old: eeb10d7b4d8ed7b71cefc712a281a9910b48e31c
-    new: ee9a51949580307c0a2bfa558305dda4436bc9c0
+  - ref: refs/heads/for-4.20/upstream-fixes
+    old: 0fd791841a6d67af1155a9c3de54dea51220721e
+    new: 4d26d1d1e8065bb3326a7c06d5d4698e581443a9
   - ref: refs/heads/for-next
-    old: c8c847287a88396f369952bcc2e8e2f0461f8f2e
-    new: 8ce6a4dcb0c080e3d5bf62dc6225082cc4dc486d
+    old: 4f7dd34027d4eae956403b0cada6cc57dc5778b3
+    new: 5009be9875c3c1e85a210622952946202dcd45ac
