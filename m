@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 19 Nov 2018 15:46:18 -0000
-Message-Id: <160434938541.22617.14904919778384532853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Mon, 19 Nov 2018 15:46:46 -0000
+Message-Id: <160434938550.22617.2580303915064601985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/arm64/smccc-cleanup
-    old: 00eb7027be0fc1d8f2d36c5703d54aafd4c2b623
-    new: f30b66e5d74dba824fe579f023adc236633250c0
+  - ref: refs/heads/j1939-individual
+    old: 320c16c728d8cee622305b98d438e0b67bd949e2
+    new: 3b867c772418ca96ace898cae82a183b0b2adfd2
