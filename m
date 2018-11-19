@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 19 Nov 2018 15:57:25 -0000
-Message-Id: <160434938589.22617.5122948816755241019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 19 Nov 2018 15:57:52 -0000
+Message-Id: <160434938599.22617.10971078561840036104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
   - ref: refs/heads/master
-    old: 559c7e05e8ea0a089b229a7e07cb47b1f9e01b92
-    new: 09f27aa2fbabd0c1ce36d814f3b4767a2b9dc142
+    old: ccda4af0f4b92f7b4c308d3acc262f4a7e3affad
+    new: 9ff01193a20d391e8dbce4403dd5ef87c7eaaca6
