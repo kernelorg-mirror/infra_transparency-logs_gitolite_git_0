@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 20 Nov 2018 19:38:07 -0000
-Message-Id: <160434941567.22617.11614566452770514416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Tue, 20 Nov 2018 19:54:33 -0000
+Message-Id: <160434941577.22617.18278103052878183515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/dev-queue
-    old: 51a708a3bb26fac2535e67001a59ba6ebafb925c
-    new: e07232850e18b927866e082888870a9d992ea658
+  - ref: refs/heads/delayed-refs-rsv-v8
+    old: fd4ba09e5e303713c541c366d13d442c08383e15
+    new: f0e5d46432c4eed71cb3dd8afdcafdddadafd788
