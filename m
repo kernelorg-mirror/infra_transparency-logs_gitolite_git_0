@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
-Date: Tue, 20 Nov 2018 18:06:19 -0000
-Message-Id: <160434941369.22617.5845534676976673484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
+Date: Tue, 20 Nov 2018 18:07:46 -0000
+Message-Id: <160434941381.22617.7516567953859722986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/riscv-linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable
 changes:
-  - ref: refs/tags/riscv-for-linus-4.20-rc4
+  - ref: refs/heads/linux-3.16.y
+    old: d7d78c937183fc6920cbc09076a1652831bfccc9
+    new: b43515feceb7e77a36d823939c7d8c479af74d57
+  - ref: refs/heads/master
+    old: d7d78c937183fc6920cbc09076a1652831bfccc9
+    new: b43515feceb7e77a36d823939c7d8c479af74d57
+  - ref: refs/tags/v3.16.61
     old: 0000000000000000000000000000000000000000
-    new: 7262f7f32e0ea96348f1cab4487d5e2bf36143d2
-  - ref: refs/tags/v4.20-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b9f688725cc0236a778e942fe4da2edd706a33af
+    new: 555e2aa5e42d4dc95a870d326b157846a27a6ea9
