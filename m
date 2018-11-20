@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 20 Nov 2018 19:08:55 -0000
-Message-Id: <160434941537.22617.3570853690871152164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Tue, 20 Nov 2018 19:34:28 -0000
+Message-Id: <160434941547.22617.13320328903174445761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/master
-    old: ade9628ed049242fac5dd94730881f8c5e244634
-    new: b1a200484143a727ce293e0f200a543cc7584152
+  - ref: refs/heads/mkfs-dev
+    old: 4f437e3b8b1eea924452b27152f5ec4f1571f796
+    new: 6648212f724b88175d7a27977439a6e915780684
