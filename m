@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 21 Nov 2018 23:04:39 -0000
-Message-Id: <160434943755.22617.9733065488287772030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Wed, 21 Nov 2018 23:11:02 -0000
+Message-Id: <160434943765.22617.1499143827764908265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 87429024757cf85db1fba618c0801c772539151d
-    new: 2b91fdfd13f5d3c3a5800731b4c46b0b5d69feaf
-  - ref: refs/heads/wip/jgg-for-rc
-    old: db7a691a1551a748cb92d9c89c6b190ea87e28d5
-    new: 24c3456c8d5ee6fc1933ca40f7b4406130682668
+  - ref: refs/heads/mlx5-next
+    old: 6eeadcc0d7faa8f226d6cb61daa6d5eaa0bcf4dc
+    new: f4183146582bcc42bf05e1969233b7a1cd17b689
