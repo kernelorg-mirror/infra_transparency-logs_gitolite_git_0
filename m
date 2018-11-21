@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 21 Nov 2018 16:51:58 -0000
-Message-Id: <160434943088.22617.3751054295791353730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 21 Nov 2018 16:55:11 -0000
+Message-Id: <160434943099.22617.12046183229435685044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/master
-    old: ccda4af0f4b92f7b4c308d3acc262f4a7e3affad
-    new: c8ce94b8fe5324aca4c10baeb53dea2d5775a170
-  - ref: refs/tags/v4.20-rc3
+  - ref: refs/heads/clk-next
+    old: d344897d57d257591e5793acecaec5eaa2161911
+    new: f1603e431a124bf5b21bb8c2c2d4241a055aadda
+  - ref: refs/heads/clk-protected-binding
     old: 0000000000000000000000000000000000000000
-    new: b9f688725cc0236a778e942fe4da2edd706a33af
+    new: b181b3b801da8893c8eb706e448dd5111b02de60
