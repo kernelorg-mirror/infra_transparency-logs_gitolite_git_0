@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Wed, 21 Nov 2018 07:45:18 -0000
-Message-Id: <160434942110.22617.11423780438943429762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Wed, 21 Nov 2018 08:02:42 -0000
+Message-Id: <160434942119.22617.15762523695636516511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/next
-    old: 0eb86fa77f0f0c81631a030f10679a45c05df33a
-    new: cee3582e8841a7d1a02be23040c772beb97210ea
+  - ref: refs/heads/master
+    old: 2ebe1893b38e98d406678589f6520ce4ab42fc52
+    new: 4912e609ebed05a28be054f18938c008fa408f53
