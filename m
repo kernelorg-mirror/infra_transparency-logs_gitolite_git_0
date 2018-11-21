@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Wed, 21 Nov 2018 08:28:32 -0000
-Message-Id: <160434942473.22617.7908265418147182141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Wed, 21 Nov 2018 08:32:05 -0000
+Message-Id: <160434942485.22617.9573200298999197053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/notes/signatures/tar
-    old: 08a970e0d4443fe09e0b90b07a46d94e6b36f848
-    new: eafefb6af1ecf4fd20bd013611819d2414bd5051
+  - ref: refs/heads/linux-4.4.y
+    old: 7a4269707deb6ab22d488eb1a9eedae3ef88abc5
+    new: 8e592f4a26addb5d2008548787fbe3c9cc960fd5
