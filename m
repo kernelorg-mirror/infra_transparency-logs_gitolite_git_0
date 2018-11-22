@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Thu, 22 Nov 2018 07:59:34 -0000
-Message-Id: <160434944266.22617.3359742071642349209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Thu, 22 Nov 2018 08:04:02 -0000
+Message-Id: <160434944274.22617.4434810114086797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bentiss
-repo: pub/scm/linux/kernel/git/hid/hid
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/for-4.20/upstream-fixes
-    old: fb862c3b199d28bee238d52e8270eae8650d6cb0
-    new: ffe0e7cf290f5c9d1392134b4ef8da2a3761a4cd
+  - ref: refs/heads/tty-testing
+    old: c17a1ca14cbba5585df67544711b6d04bcc8e240
+    new: d491324f966518fbd3f4c627a3e9766d018a4eef
