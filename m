@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 22 Nov 2018 12:27:33 -0000
-Message-Id: <160434944574.22617.14730604608024019510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
+Date: Thu, 22 Nov 2018 12:29:56 -0000
+Message-Id: <160434944580.22617.2405957420681584546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-bsp
 changes:
-  - ref: refs/tags/v4.21-rockchip-clk-1
+  - ref: refs/heads/master
+    old: aa027ab83ab81d88dbfcfd2ceeca8e7065f0d4ea
+    new: 3e08ae54c092f95499028d7f03a69b8b041d0dd3
+  - ref: refs/tags/rcar-3.9.0.rc3
     old: 0000000000000000000000000000000000000000
-    new: b31bd7b6890578203ea13dc627d0a919e8ae768a
+    new: 33d9f00d4b8371859e1cd58c24941eefddc2dcbf
+  - ref: refs/heads/v4.14.75-ltsi/i2c-rcar.rc3
+    old: 0000000000000000000000000000000000000000
+    new: 3e08ae54c092f95499028d7f03a69b8b041d0dd3
