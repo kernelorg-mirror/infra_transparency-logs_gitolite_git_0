@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/crda
-Date: Thu, 22 Nov 2018 01:10:36 -0000
-Message-Id: <160434943984.22617.2125424988175566238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 22 Nov 2018 02:43:00 -0000
+Message-Id: <160434943992.22617.17695937617424772200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/crda
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: d0d549d1c3ca1684b56986ca7e5e73c5ff78a989
-    new: f4ef2531698fb9ba006e8b31a223b3269be8bc7c
+  - ref: refs/heads/exynos-drm-next-todo
+    old: c61e1c2e23bc3c9f1bcdf6171bfdeac71a17d501
+    new: ab5c0f94291ac3a1c051e49aafab90d90fe64388
