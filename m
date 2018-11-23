@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Fri, 23 Nov 2018 20:08:39 -0000
-Message-Id: <160434946491.22617.10494890872388663841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 23 Nov 2018 20:18:49 -0000
+Message-Id: <160434946498.22617.17447158030352903361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/mount-cleanups-testing
-    old: 0000000000000000000000000000000000000000
-    new: c8380d863a466083a00e3dc548e5a915918537b3
+  - ref: refs/heads/master
+    old: 484afd1bd3fc6f9f5347289fc8b285aa65f67054
+    new: 18ba58e1c234ea1a2d9835ac8c1735d965ce4640
