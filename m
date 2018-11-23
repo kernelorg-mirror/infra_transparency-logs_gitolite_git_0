@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Fri, 23 Nov 2018 01:53:35 -0000
-Message-Id: <160434945396.22617.16968889918888477071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 23 Nov 2018 02:31:12 -0000
+Message-Id: <160434945405.22617.9196392475511921955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: 0eb8175d3e9c0d20354763d07ce3d4c0e543d988
-    new: fdf8252f312a40df9aa51c6e30c0d07fa29ebd12
+  - ref: refs/heads/kconfig2
+    old: 0000000000000000000000000000000000000000
+    new: 25988fee6bc650757bc904886d73fbcf6fe4fce5
