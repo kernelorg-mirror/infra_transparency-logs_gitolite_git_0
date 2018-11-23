@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 23 Nov 2018 01:09:23 -0000
-Message-Id: <160434945374.22617.18063036036119808386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/lucvoo/sparse
+Date: Fri, 23 Nov 2018 01:52:00 -0000
+Message-Id: <160434945385.22617.2808000995267786022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: lucvoo
+repo: pub/scm/devel/sparse/lucvoo/sparse
 changes:
-  - ref: refs/heads/WIP.x86/pti
-    old: 67cbb455b942a3c75c6e70ff264710077fdd0bc0
-    new: 4a1674d1ffc99c4880b28b0067a33f31f896c463
+  - ref: refs/heads/master
+    old: 0eb8175d3e9c0d20354763d07ce3d4c0e543d988
+    new: fdf8252f312a40df9aa51c6e30c0d07fa29ebd12
