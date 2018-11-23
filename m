@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 23 Nov 2018 20:05:38 -0000
-Message-Id: <160434946484.22617.14431883184907407039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Fri, 23 Nov 2018 20:08:39 -0000
+Message-Id: <160434946491.22617.10494890872388663841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: 10fb67e80394a599505fcf3351e34202f384c0aa
-    new: 13c0e91b0131ac0e8543757780f06aa05e431d52
+  - ref: refs/heads/mount-cleanups-testing
+    old: 0000000000000000000000000000000000000000
+    new: c8380d863a466083a00e3dc548e5a915918537b3
