@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sat, 24 Nov 2018 17:54:35 -0000
-Message-Id: <160434946882.22617.16619934102140470589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 24 Nov 2018 17:54:39 -0000
+Message-Id: <160434946892.22617.10611434354414037630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 1167e6b86f03795de9728a4fd76a54c7015806b2
-    new: 18c92103423ffb312a49509881da4692eb98d9e9
+    old: 7c98a42618271210c60b79128b220107d35938d9
+    new: d146194f31c96f9b260c5a1cf1592d2e7f82a2e2
