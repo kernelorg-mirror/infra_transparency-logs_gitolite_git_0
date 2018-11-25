@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sun, 25 Nov 2018 19:44:58 -0000
-Message-Id: <160434947414.22617.4140513635190706195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Sun, 25 Nov 2018 20:00:33 -0000
+Message-Id: <160434947424.22617.14932503201013452101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/master
-    old: e195ca6cb6f21633e56322d5aa11ed59cdb22fb2
-    new: d6d460b89378b1bc6715574cdafd748ba59d5a27
+  - ref: refs/heads/rdma-next
+    old: 2d10c1ad50dfe6c1188c24f372e5757d2596eefa
+    new: b537be4ab573a55d081082612c3594d594529ed7
+  - ref: refs/heads/testing/rdma-next
+    old: 76062339a44e034d6b81e40cb8413e7ea93c7d5f
+    new: 1bc7de27659fb716f0c3837f731ff84cf978200f
+  - ref: refs/heads/testing/rdma-rc
+    old: 2c2cd95cc0720e08a77e241acbc9132c61785ebc
+    new: 65956526607e199554716ee0f72309ee6065e794
