@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Mon, 26 Nov 2018 16:48:00 -0000
-Message-Id: <160434949212.22617.6942740435550976109@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 26 Nov 2018 16:48:16 -0000
+Message-Id: <160434949226.22617.183047987622886271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: e5adf54b631c2306fab7c23c93eaa889a852d6e0
-    new: bf15e00b8be9d6aea5c42f4c6049547786939593
+  - ref: refs/heads/topic/leds-trigger
+    old: 3fcd95e677fa896d34607fa496adb6d44a7775cb
+    new: 3cf54f0a299e494e382a13c686d96a465eba2015
