@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 26 Nov 2018 23:23:54 -0000
-Message-Id: <160434949968.22617.6258556408658596594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Mon, 26 Nov 2018 23:24:47 -0000
+Message-Id: <160434949978.22617.15357070400340754096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/dev
-    old: c6316db7b1bf7ea0a050a57fb5f38437a2ee08db
-    new: 79e24f1509e5b6a07069be9cc8163969da78c57a
+  - ref: refs/heads/next
+    old: 5386e6caa6711407182573e2b0344fe908b0fbcc
+    new: 2cbdcb882f97a45f7475c67ac6257bbc16277dfe
