@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 26 Nov 2018 10:51:07 -0000
-Message-Id: <160434948420.22617.14269409605292174054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 26 Nov 2018 10:51:49 -0000
+Message-Id: <160434948434.22617.8701470129156058172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: ba81895746439d9b5d37169c618cbcf9c3e634ce
-    new: be4bbf9fbca5867a720f1f53c7de48e5d493f847
+  - ref: refs/tags/renesas-arm64-dt-for-v4.21
+    old: 0000000000000000000000000000000000000000
+    new: c29fb955011fe06efe47fea98f1be3b68633eb66
