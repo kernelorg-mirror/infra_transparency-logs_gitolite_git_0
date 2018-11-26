@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 26 Nov 2018 11:12:20 -0000
-Message-Id: <160434948462.22617.13904510245838566658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 26 Nov 2018 11:36:17 -0000
+Message-Id: <160434948476.22617.4471794168977654454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 7187bbdd25fd55f48f8eeb3ae0a4af8ac8ff2887
-    new: 84f2ee1d040bf379a9873f1866ed4c5be688c765
+  - ref: refs/heads/testing/fixes
+    old: 38317f5c0f2faae5110854f36edad810f841d62f
+    new: 069caf5950dfa75d0526cd89c439ff9d9d3136d8
