@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 27 Nov 2018 18:22:56 -0000
-Message-Id: <160434951783.22617.14603922733351212562@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 27 Nov 2018 18:29:02 -0000
+Message-Id: <160434951791.22617.14029880315880500595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 36d2e25018e306f73f8c3a58ad944500bd3778ba
-    new: f9ca83c5c001a4a69ff23b4549f901dcd81d8586
-  - ref: refs/heads/linux-next
-    old: 892d05632a3d5d17770bda137f650c1c9ea72b94
-    new: f9ca83c5c001a4a69ff23b4549f901dcd81d8586
-  - ref: refs/heads/testing
-    old: 892d05632a3d5d17770bda137f650c1c9ea72b94
-    new: f9ca83c5c001a4a69ff23b4549f901dcd81d8586
+  - ref: refs/heads/next
+    old: c6e2b86ffb342aacb73d363ca8b0dd7d3ee24931
+    new: 600ce0cd68bad5cb8db6107d579c9573cbe99cb4
