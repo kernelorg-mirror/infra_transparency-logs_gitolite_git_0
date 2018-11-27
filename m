@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 27 Nov 2018 13:02:12 -0000
-Message-Id: <160434951014.22617.10811717934935632529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 27 Nov 2018 13:01:59 -0000
+Message-Id: <160434951025.22617.16457805926863731391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: ccda4af0f4b92f7b4c308d3acc262f4a7e3affad
-    new: 768f315f8b25aa4389fc788a38941ab5d2a6bb6f
-  - ref: refs/heads/i2c/for-next
-    old: ccda4af0f4b92f7b4c308d3acc262f4a7e3affad
-    new: 62b836a0d24877d6565b5f4850769da64d9570a3
-  - ref: refs/heads/master
-    old: ccda4af0f4b92f7b4c308d3acc262f4a7e3affad
-    new: 2e6e902d185027f8e3cb8b7305238f7e35d6a436
+  - ref: refs/heads/testing/next
+    old: b99103875b6e0d1aeadf8d0e5b84a3f8b2da1a07
+    new: d53701067f048b8b11635e964b6d3bd9a248c622
