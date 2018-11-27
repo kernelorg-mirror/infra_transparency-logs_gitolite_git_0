@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Tue, 27 Nov 2018 12:12:49 -0000
-Message-Id: <160434950939.22617.8573600126586771805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
+Date: Tue, 27 Nov 2018 12:12:59 -0000
+Message-Id: <160434950947.22617.5568560338304151937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: lee
+repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/tags/davinci-fixes-for-v4.20
-    old: 0000000000000000000000000000000000000000
-    new: bea6ab26711761a0ff4c8dd07ebeca76968ea218
+  - ref: refs/heads/for-backlight-fixes
+    old: ce397d215ccd07b8ae3f71db689aedb85d56ab40
+    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
