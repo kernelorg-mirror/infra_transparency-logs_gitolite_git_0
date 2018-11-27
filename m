@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Tue, 27 Nov 2018 08:12:13 -0000
-Message-Id: <160434950631.22617.12689724291289599538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 27 Nov 2018 08:19:43 -0000
+Message-Id: <160434950641.22617.17660906635883673826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/davinci-fixes-for-v4.20
-    old: 1ae13372e7f16ae7cae21cc4ca410a0cc4a96857
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/tty-testing
+    old: d491324f966518fbd3f4c627a3e9766d018a4eef
+    new: 20d8e8611eb0596047fd4389be7a7203a883b9bf
