@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 27 Nov 2018 15:16:47 -0000
-Message-Id: <160434951564.22617.9366634232510860203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Tue, 27 Nov 2018 15:21:03 -0000
+Message-Id: <160434951572.22617.15401327894198527122@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: 544ea7ccfcd4c0967daf06e9683656570885c883
-    new: 991ab5de648afa80e3da70b15b170f8c46085a37
+  - ref: refs/heads/socfpga_for_next_v5.0_dts_v1
+    old: 6da8a6a88195631ddae6cbab612d9012b8efcc24
+    new: 5cda07d8c3f44b40655fa648920a5253b4ae8b52
