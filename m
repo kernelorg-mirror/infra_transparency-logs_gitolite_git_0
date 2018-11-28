@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 28 Nov 2018 15:36:28 -0000
-Message-Id: <160434953277.22617.14059491453065019697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 28 Nov 2018 15:37:49 -0000
+Message-Id: <160434953288.22617.13408091689118960808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/tags/socfpga_dts_updates_for_v5.0
-    old: 0000000000000000000000000000000000000000
-    new: 6f610f1da7a160432c33ae971da8085dd2d9eda8
+  - ref: refs/tags/linux-can-next-for-4.21-20181128
+    old: a8218a598d5455f0c564649cafd5df2aafb2e10d
+    new: f701f307efb4ab4b92be3fd158701bb893d4d3b3
