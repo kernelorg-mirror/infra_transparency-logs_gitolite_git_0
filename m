@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 28 Nov 2018 15:18:28 -0000
-Message-Id: <160434953189.22617.2369231624427724939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 28 Nov 2018 15:18:57 -0000
+Message-Id: <160434953200.22617.18079642701123992368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/f29
-    old: 8f1bb81edf7bc1ea99caae50b2b770da003ef3fe
-    new: 94752239ec90cf088c28482d25a3960a4bc314bc
-  - ref: refs/tags/kernel-4.19.5-300.fc29
+  - ref: refs/tags/linux-can-next-for-4.21-20181128
     old: 0000000000000000000000000000000000000000
-    new: 94752239ec90cf088c28482d25a3960a4bc314bc
+    new: aab3a84da9c2fb63784c8cb4357cc91f60e697e8
