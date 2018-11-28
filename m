@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 28 Nov 2018 13:41:29 -0000
-Message-Id: <160434953050.22617.9945255447243716651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 28 Nov 2018 13:50:01 -0000
+Message-Id: <160434953062.22617.1832615316991361626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
+  - ref: refs/heads/aio-poll
+    old: b8c6eecd6dccbf62490a3aba5fb0862cfa16dbbf
+    new: 2f17b7c541b4d42694bb34595d1522d8f2a9d2f1
+  - ref: refs/heads/for-4.21/block
+    old: 5f0ed774ed2914decfd397569fface997532e94d
+    new: 4711b57317f0ff5ca9fbd5e2df6c73b2c07ddc53
   - ref: refs/heads/for-next
-    old: 70e1b59395241717782b1515199a218d26ff27d3
-    new: a58e016a88c43364eadadd5e139b2842e0986b55
-  - ref: refs/heads/v4.21-armsoc/dts64
-    old: cdd46460fe278e04d8ee665d975aa2962036838f
-    new: 17222eb932ad2ec67e583179f507982460d81bde
+    old: 5f0ed774ed2914decfd397569fface997532e94d
+    new: 4711b57317f0ff5ca9fbd5e2df6c73b2c07ddc53
+  - ref: refs/heads/mq-perf
+    old: c872aa7077222dc28af1f8e2139921aee8cfb1b6
+    new: dc5970164f32973274eb8346f120f8332ed0e9ef
