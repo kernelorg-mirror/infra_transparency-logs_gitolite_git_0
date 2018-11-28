@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 28 Nov 2018 17:04:28 -0000
-Message-Id: <160434953582.22617.1482120924363965423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Wed, 28 Nov 2018 17:08:13 -0000
+Message-Id: <160434953591.22617.4486764544206595912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bgix
-repo: pub/scm/bluetooth/bluez
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/master
-    old: 5f3e2ea6bdb1396e6b31dfcd865719e981e5176e
-    new: d800a11512753ac7d24555862963e23b1516148a
+  - ref: refs/heads/next
+    old: b8ea6ca6dcee8dd2e24373aa1c20b3c3151a08cb
+    new: 1d29afdbf7ae878a23627ebee81efcd213f11749
+  - ref: refs/tags/efi-next
+    old: 6fd460d44fc3d90773c90cd8827c72b2d6f46e40
+    new: a495a4c3adad58c3e43b2cbb4fe64048b10e408f
