@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Wed, 28 Nov 2018 17:08:13 -0000
-Message-Id: <160434953591.22617.4486764544206595912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Wed, 28 Nov 2018 17:09:36 -0000
+Message-Id: <160434953602.22617.6319912955867895980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/next
-    old: b8ea6ca6dcee8dd2e24373aa1c20b3c3151a08cb
-    new: 1d29afdbf7ae878a23627ebee81efcd213f11749
-  - ref: refs/tags/efi-next
-    old: 6fd460d44fc3d90773c90cd8827c72b2d6f46e40
-    new: a495a4c3adad58c3e43b2cbb4fe64048b10e408f
+  - ref: refs/heads/1GbE
+    old: 07f3701387dcab3a4fb0166098fb2754a1b927e1
+    new: 529eb362a3477189224e7b7d24983d49448a85db
