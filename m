@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 28 Nov 2018 05:23:26 -0000
-Message-Id: <160434952463.22617.996069106861162311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Wed, 28 Nov 2018 05:24:15 -0000
+Message-Id: <160434952473.22617.16292479520709848849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/adiantum-testing
-    old: 7711408be70e3e25facc1bf6ffa11999e8ea2542
-    new: dbcffac9f943645492f4ed451ba7dca657dacb0d
+  - ref: refs/heads/master
+    old: 3616b9a811b66744b4b818c2930462b480ddae44
+    new: f267e674d1452d381bb2f180695801454d3549ad
