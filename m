@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 28 Nov 2018 11:29:38 -0000
-Message-Id: <160434952826.22617.12227059472776926903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 28 Nov 2018 11:32:46 -0000
+Message-Id: <160434952833.22617.14967522051896773440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/topic/leds-trigger
-    old: 12f84ddb9d35bc4ead5fbf03b70ed6470de60458
-    new: 520322a6c155865122ce33f6cdfcf10b72a054b6
+  - ref: refs/tags/for-linus
+    old: 45ec3a9f0aca4ecb53b79887f390dab889a1c3f4
+    new: cc84b4e0d3b66ced01bd8e5e807412ee40995b96
