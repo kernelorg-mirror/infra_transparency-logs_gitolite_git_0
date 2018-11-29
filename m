@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Thu, 29 Nov 2018 19:36:17 -0000
-Message-Id: <160434955699.22617.14766047314712931782@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 29 Nov 2018 19:37:42 -0000
+Message-Id: <160434955707.22617.7396561790616269280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip
-    old: b5fc8517b69c97c808db4eee5552a12d9e283b64
-    new: fd7b64a1c70e7ba430c0f7ab1dddbb472a609b85
+  - ref: refs/heads/fixes-base
+    old: f635e48e866ee1a47d2d42ce012fdcc07bf55853
+    new: 8e4829c6f7470722c1f5a1dc5769ebe09ef036d6
