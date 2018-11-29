@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Thu, 29 Nov 2018 10:27:25 -0000
-Message-Id: <160434954842.22617.15055752141046043638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 29 Nov 2018 10:27:29 -0000
+Message-Id: <160434954851.22617.3845996849007288707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-next
-    old: c7c3f05e341a9a2bd1a92993d4f996cfd6e7348e
-    new: 9adcfaffc34d53e498637237fb3701560359d50b
+  - ref: refs/heads/next
+    old: 3b766f45355775fc5c404b7ff88f3fd3e9d77f86
+    new: d53701067f048b8b11635e964b6d3bd9a248c622
