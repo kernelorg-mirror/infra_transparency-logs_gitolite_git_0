@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Thu, 29 Nov 2018 22:27:03 -0000
-Message-Id: <160434956260.22617.3336629277973722088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Thu, 29 Nov 2018 22:35:59 -0000
+Message-Id: <160434956271.22617.5376850710297809991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: mricon
+repo: pub/scm/docs/kernel/website
 changes:
   - ref: refs/heads/master
-    old: fdf8252f312a40df9aa51c6e30c0d07fa29ebd12
-    new: 756844b2a77ddf5396891cb4dd055de315dfdfdc
+    old: fc5ab8b653b2f18e2ef8a6772aa57df520c29e36
+    new: 367444118522b7dd4a69d006b544fec7f0880841
+  - ref: refs/tags/v2018-11-29-02
+    old: 0000000000000000000000000000000000000000
+    new: 367444118522b7dd4a69d006b544fec7f0880841
