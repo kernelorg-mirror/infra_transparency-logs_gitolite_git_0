@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 29 Nov 2018 22:37:59 -0000
-Message-Id: <160434956297.22617.8578971246152830269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Thu, 29 Nov 2018 22:42:05 -0000
+Message-Id: <160434956304.22617.10222570424518759282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/for-rc
-    old: 75b7b86bdb0df37e08e44b6c1f99010967f81944
-    new: 7bca603a69c0c239654a8f0bcb99e1a60b30040c
-  - ref: refs/tags/for-linus
-    old: bfea2205d379584242ae06a260fdcfadf76eb2b2
-    new: ea558e9b200ce4982d4c277c11ecf19308f9475c
+  - ref: refs/heads/adiantum-x86
+    old: 9181a36b760458cfef27f3b54c8ebc39fc148583
+    new: 709d218819c5bb795ad6d01d1bff7b1a25843eb8
