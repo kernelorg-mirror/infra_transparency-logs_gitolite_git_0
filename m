@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 29 Nov 2018 22:49:59 -0000
-Message-Id: <160434956329.22617.2237639047653645442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Thu, 29 Nov 2018 22:59:10 -0000
+Message-Id: <160434956336.22617.5120388052370311630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: lucvoo
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/tags/for-linus
-    old: ea558e9b200ce4982d4c277c11ecf19308f9475c
-    new: d93375157e4179644b1b5500698cb3bebe8a6382
+  - ref: refs/heads/master
+    old: 756844b2a77ddf5396891cb4dd055de315dfdfdc
+    new: d3038d8fce94959bc9bcbcff698d272d0f610364
