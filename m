@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 29 Nov 2018 05:11:21 -0000
-Message-Id: <160434954501.22617.1332837984281049827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Thu, 29 Nov 2018 05:26:35 -0000
+Message-Id: <160434954512.22617.1528525964119523535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: e6c73173e97424686df9ca2d1cb12d9f5072a248
-    new: 25e778835fceb547555519fc325d0e011de61202
-  - ref: refs/tags/next-20181129
-    old: 0000000000000000000000000000000000000000
-    new: c2414bc22c60f06a3bffa3bacad4f3542bc4fd7c
+  - ref: refs/heads/adiantum-testing
+    old: e128de66d0334858c45b50fd60767f20a2ccb885
+    new: 23d87dc00e6dd82f2e17bb1a23a872dfb9d33532
