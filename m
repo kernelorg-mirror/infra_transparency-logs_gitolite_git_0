@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 30 Nov 2018 14:34:39 -0000
-Message-Id: <160434957234.22617.574307816655937751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 30 Nov 2018 14:50:10 -0000
+Message-Id: <160434957244.22617.4158713837042805463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 7fa4fa269db3ab1dc0e1fd3680991d45f6f999cd
-    new: d12ca179d4e38c8190d65d51237df6687eddbb4b
+  - ref: refs/heads/gpio-descriptors-regulator-fixup
+    old: efc08549a219debb5c641739ca0f01af97fd0f64
+    new: 7e60e3a4a59dad215e14e579c33f39e6c9d062e6
