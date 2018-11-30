@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 30 Nov 2018 15:14:18 -0000
-Message-Id: <160434957302.22617.10750960454763453547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 30 Nov 2018 15:21:08 -0000
+Message-Id: <160434957313.22617.990189020297411085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/perf-core-for-mingo-4.21-20181130
-    old: 0000000000000000000000000000000000000000
-    new: 9dfadbb4b55092a67269768a078e0e1b97ba0917
+  - ref: refs/heads/master
+    old: 4ecc13b0f5325ebc593e27be9fb114199471ceb1
+    new: d5544a6c3e3c88c4d73e1b1a7b69ca3a82b26d38
