@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 30 Nov 2018 11:50:28 -0000
-Message-Id: <160434957098.22617.15925911087410067524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 30 Nov 2018 12:16:12 -0000
+Message-Id: <160434957107.22617.11376158531942860641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/arm-pertask-ssp
-    old: e0aec56b2d12a2b5d6202873806e71a7ee4c9a04
-    new: bc9400b00587470fa407f0eafba513ff2f341ab0
+  - ref: refs/heads/perf/urgent
+    old: 472de49fdc53365c880ab81ae2b5cfdd83db0b06
+    new: 09d3f015d1e1b4fee7e9bbdcf54201d239393391
