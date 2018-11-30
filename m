@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Thu, 29 Nov 2018 23:55:20 -0000
-Message-Id: <160434956497.22617.3850122648810407828@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 30 Nov 2018 00:01:44 -0000
+Message-Id: <160434956508.22617.15072885534046915112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/work.misc
-    old: 3642b29a63674020401e41185ed5b0e3c056ab4a
-    new: 22cb7405fada5305926d9bbcb476c1cd638d2dab
+  - ref: refs/heads/master
+    old: 1464193107da8041e05341388964733bbba3be27
+    new: 3d58c9c9f735c8c9960e8bf8dd796dbfe2585a6a
