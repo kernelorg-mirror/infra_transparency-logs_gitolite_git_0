@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 30 Nov 2018 21:01:23 -0000
-Message-Id: <160434957974.22617.4646707196926706486@gitolite.kernel.org>
+Date: Fri, 30 Nov 2018 21:01:33 -0000
+Message-Id: <160434957986.22617.11230161569507257641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 user: sboyd
 repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/clk-next
-    old: e1c29f0b74934e0c11e5e54891eb659ab014088f
-    new: d96afcad91bbc0a5543f7292230404d2bc971347
+  - ref: refs/heads/clk-qcom-spi
+    old: 0000000000000000000000000000000000000000
+    new: f87d33e663d65d1c8a01585deb69aabb1aad0c6e
+  - ref: refs/heads/clk-qcom-videocc-binding
+    old: 0000000000000000000000000000000000000000
+    new: c51ba54f6349e677d136dac4d45d628bf1f9524d
