@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 30 Nov 2018 15:01:37 -0000
-Message-Id: <160434957277.22617.9749726894372302989@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Fri, 30 Nov 2018 15:13:34 -0000
+Message-Id: <160434957289.22617.11324543483459226580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/Q20
+  - ref: refs/tags/imx-fixes-4.20-2
     old: 0000000000000000000000000000000000000000
-    new: b7d68c88e70e8d691a142a111ac45a5ed2e6a23e
+    new: 3b345fa7cec17ef1a9ae6ea80849821205f501be
