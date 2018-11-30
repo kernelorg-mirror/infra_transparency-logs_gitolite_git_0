@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 30 Nov 2018 09:43:39 -0000
-Message-Id: <160434956999.22617.17971532140931005557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 30 Nov 2018 09:50:10 -0000
+Message-Id: <160434957006.22617.11836996104598984100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/hack-nested-kvm-guest-v4.18-tpidr
-    old: 0000000000000000000000000000000000000000
-    new: 19b748dbc621868f5adf8aad27370dcb8ed6d5a3
+  - ref: refs/heads/efi/core
+    old: fa70f0d2ce96a892b38fbbaa60584af536f21f97
+    new: 80424b02d42bb22f8ff8839cb93a84ade53b39c0
+  - ref: refs/heads/efi/urgent
+    old: 976b489120cdab2b1b3a41ffa14661db43d58190
+    new: 79c2206d369b87b19ac29cb47601059b6bf5c291
