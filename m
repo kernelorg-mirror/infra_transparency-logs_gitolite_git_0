@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Fri, 30 Nov 2018 03:55:12 -0000
-Message-Id: <160434956811.22617.5212861855991563182@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 30 Nov 2018 04:14:17 -0000
+Message-Id: <160434956820.22617.8561377647332020545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/sunxi/clk-for-4.21
-    old: 5e06aa50524b45a834b1f22b3160b93fb3adabc4
-    new: 01a7ea763fc46fd21692dfc070009d2c1cbc1b07
-  - ref: refs/heads/sunxi/for-next
-    old: 737fdee80faff326e9f907dc4bb8e39c8096e7a3
-    new: d0eb8b0ec43a0eec9df0d55163ccb0c2b96e33ab
+  - ref: refs/heads/ftrace/core
+    old: aa8fd2b4ffd5a083b03e652f76f5f6096dc85ff4
+    new: 8139b28cf9f4fb09238912069a97f185b231bf9a
