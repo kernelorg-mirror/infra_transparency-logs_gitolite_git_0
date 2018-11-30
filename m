@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 30 Nov 2018 15:42:47 -0000
-Message-Id: <160434957477.22617.390764448202859497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 30 Nov 2018 15:44:58 -0000
+Message-Id: <160434957489.22617.2172075824270782326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/tip/perf/core
-    old: 9bc7aeba01678955c3724052966ab8ad61053c89
-    new: 1a1dbb61ee77226e9097bfe307219abf5df8e4cd
+  - ref: refs/tags/for-linus-20181115
+    old: 0000000000000000000000000000000000000000
+    new: 893af7be3d42eb847d39f77fe0d5e74df4dfbd57
+  - ref: refs/tags/for-linus-20181123
+    old: 0000000000000000000000000000000000000000
+    new: e275192371b491ecd1d282d9522a963df0a25845
+  - ref: refs/tags/nvme-for-4.18
+    old: 0000000000000000000000000000000000000000
+    new: 12ff22e83f2a702faa3c0fa7d6ebc7000e0d3597
