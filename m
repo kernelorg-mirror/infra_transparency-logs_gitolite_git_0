@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sun, 02 Dec 2018 22:33:54 -0000
-Message-Id: <160434960592.22617.18056197496710544179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Sun, 02 Dec 2018 22:54:45 -0000
+Message-Id: <160434960603.22617.9186757076178984562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/Q24
+  - ref: refs/tags/v4.20-rc1
     old: 0000000000000000000000000000000000000000
-    new: f49648b163f6b19dc29fab1e053bb83511c1e9e7
-  - ref: refs/heads/Q25
-    old: 0000000000000000000000000000000000000000
-    new: ddfd55673fc1115e4c38a725384252c2ce296923
+    new: 29d82febb3f92e64c1c4826be4c130804c50707e
