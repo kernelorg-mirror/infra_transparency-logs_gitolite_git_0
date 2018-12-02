@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Sun, 02 Dec 2018 22:57:33 -0000
-Message-Id: <160434960631.22617.16241700292388665186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 02 Dec 2018 23:13:21 -0000
+Message-Id: <160434960638.22617.17293110718912553288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 3368e06e2a91a65cff59e520acc51b9adf4900bf
-    new: f59cffb441bc234ffa51b1d9405e99a75d7ac809
+  - ref: refs/heads/master
+    old: 6a512726090a5cfd8d5cd41652d2b98a222854b8
+    new: 2595646791c319cadfdbf271563aac97d0843dc7
+  - ref: refs/tags/v4.20-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 7930acef24ef5700d5f4185ec3ec633058ccf542
