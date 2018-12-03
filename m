@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 03 Dec 2018 04:27:33 -0000
-Message-Id: <160434960701.22617.14847629123701835940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Mon, 03 Dec 2018 05:00:04 -0000
+Message-Id: <160434960712.22617.12506291952050271766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/fixes
-    old: 77e75fda94d2ebb86aa9d35fb1860f6395bf95de
-    new: 2595646791c319cadfdbf271563aac97d0843dc7
+  - ref: refs/heads/master
+    old: e399ef194171717aefa78838d02b1e92267be2b1
+    new: dac097c4546e4c5b16dd303a1e97c1d319c8ab3e
