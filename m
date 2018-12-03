@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 03 Dec 2018 17:36:55 -0000
-Message-Id: <160434961932.22617.4328432264173380247@gitolite.kernel.org>
+Date: Mon, 03 Dec 2018 17:37:09 -0000
+Message-Id: <160434961943.22617.12979105892040620150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sudeep.holla
 repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: c8ce94b8fe5324aca4c10baeb53dea2d5775a170
-    new: 2595646791c319cadfdbf271563aac97d0843dc7
+  - ref: refs/tags/v4.20-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e8bc1380f83ffb81f6c4faccf38beba81b905a57
