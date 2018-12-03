@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Mon, 03 Dec 2018 17:49:44 -0000
-Message-Id: <160434962044.22617.10265202899246201459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 03 Dec 2018 17:51:00 -0000
+Message-Id: <160434962054.22617.10103586347282910785@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: dledford
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/clk-qcom-8996-cpu
-    old: 5f70c7c5ace4455f3b3af20ddc20df39db4cdeba
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/wip/dl-for-next
+    old: 34f4c9554d8b2a7d2deb9503e9373b598ee3279f
+    new: 61d69528689b96984970388b319b0c92f5679274
