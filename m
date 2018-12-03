@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Mon, 03 Dec 2018 11:24:45 -0000
-Message-Id: <160434961414.22617.9034314299628537399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 03 Dec 2018 11:24:58 -0000
+Message-Id: <160434961421.22617.9464948895191565920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 0000000000000000000000000000000000000000
-    new: d6e0fabf5e7416eae05edafef570d1186b7cccd7
+  - ref: refs/heads/master
+    old: 7419916fde115bc3701587a38d0b0fbb4916b771
+    new: 13c4c5bf81cb538776fcc46acaab268b4bc5871a
