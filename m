@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 03 Dec 2018 22:11:32 -0000
-Message-Id: <160434962492.22617.1582979474870139281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Mon, 03 Dec 2018 22:20:52 -0000
+Message-Id: <160434962500.22617.2204270516057265234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/heads/for-mingo
-    old: b56ada120921fbb0a4fb2a5bee163717182e7e9e
-    new: 5ac7cdc29897e5fc3f5e214f3f8c8b03ef8d7029
+  - ref: refs/heads/master
+    old: 2446b2ba143aa4e0737a0e8b98c2bf8c283f6bcd
+    new: 76cebc9f26f98fb1f0977c73fde117c7460a87c9
