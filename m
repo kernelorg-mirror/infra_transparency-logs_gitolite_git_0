@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Mon, 03 Dec 2018 18:03:34 -0000
-Message-Id: <160434962089.22617.15161325832913031425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Mon, 03 Dec 2018 18:25:14 -0000
+Message-Id: <160434962099.22617.3697382556170267576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: f2ce1065e767fc7da106a5f5381d1e8f842dc6f4
-    new: edeca3a769ad28a9477798c3b1d8e0701db728e4
-  - ref: refs/tags/media/v4.20-4
-    old: 0000000000000000000000000000000000000000
-    new: 46dccd17489e7e98f11b4d2106ac16ec01ddea03
+  - ref: refs/heads/kvm-arm64/nv-wip
+    old: 3a06f873526ab76e7bf575d73dbfce207da13233
+    new: 8887358dccf72eb9a6ee828f45efdd430bfac9f2
