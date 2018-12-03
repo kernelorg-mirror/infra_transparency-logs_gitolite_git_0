@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Mon, 03 Dec 2018 19:06:51 -0000
-Message-Id: <160434962168.22617.13990221088759290879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
+Date: Mon, 03 Dec 2018 19:11:36 -0000
+Message-Id: <160434962176.22617.6979367744223612860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: agross
+repo: pub/scm/linux/kernel/git/agross/linux
 changes:
-  - ref: refs/heads/pending
-    old: 20518d860524114b00b0a52e22b601a8255681eb
-    new: 1048ec29f78a9009427249ef0ae7d56e94ea0f61
+  - ref: refs/tags/qcom-arm64-defconfig-for-4.21
+    old: a8f2d7187a3f13b7f4cdbb7f48738777cebf9ad4
+    new: 0000000000000000000000000000000000000000
