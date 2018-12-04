@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 04 Dec 2018 17:36:54 -0000
-Message-Id: <160434963891.22617.9935917996234846127@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 04 Dec 2018 17:41:07 -0000
+Message-Id: <160434963901.22617.15449039282655156320@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip
-    old: 3a855ca92af21a5a79f40d1812d54a39adb8b8ab
-    new: c1f88875a72382da75e15f64c044f2dc362d8683
+  - ref: refs/heads/xfs-4.20-fixes
+    old: 8c110d43c6bca4b24dd13272a9d4e0ba6f2ec957
+    new: 8f67b5adc030553fbc877124306f3f3bdab89aa8
+  - ref: refs/tags/xfs-4.20-fixes-3
+    old: 0000000000000000000000000000000000000000
+    new: 474a21af57e30c4444287bd345b9ac176d0ef80d
