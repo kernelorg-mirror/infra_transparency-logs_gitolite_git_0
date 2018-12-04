@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 04 Dec 2018 10:25:21 -0000
-Message-Id: <160434963235.22617.2964194114902125070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 04 Dec 2018 10:29:35 -0000
+Message-Id: <160434963245.22617.3214009191776367866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip
-    old: 87dcd7d864378605faaa9b3f17fcf9cbffbc85c0
-    new: c32291f151746593b55e41fef1ee861e7fec33db
+  - ref: refs/heads/gmsl/for-renesas-drivers
+    old: 44daaa613f208a60c44d2a11f8ec3c8ed0ce8886
+    new: 24f895306e7142b797276081a18e996b768c61ba
