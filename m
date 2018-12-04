@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Tue, 04 Dec 2018 05:55:42 -0000
-Message-Id: <160434963035.22617.9259560563902803114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Tue, 04 Dec 2018 05:56:08 -0000
+Message-Id: <160434963042.22617.14899704343630590704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: c8b568381dd3e1be46375f0a5f260113fc7f1a81
-    new: 4260601dd187f87d450eed437af198f4d39a53bb
+  - ref: refs/heads/adiantum-testing
+    old: b34cca13d14dc6e36f5270e5c52b28384d19cf9e
+    new: e24605799fe9802171a78f1ec3961947b531a0d6
