@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Tue, 04 Dec 2018 23:14:18 -0000
-Message-Id: <160434964171.22617.10193357324056721019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 04 Dec 2018 23:31:09 -0000
+Message-Id: <160434964179.22617.4050992254987203828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 5b394b2ddf0347bef56e50c69a58773c94343ff3
-    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
+  - ref: refs/heads/dev-queue
+    old: 67fa8e1d110a3ac4a0ddf578302ed6d21d23484a
+    new: 7e1ab79ec66131e03715c31928e09efd1c749cef
