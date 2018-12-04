@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 04 Dec 2018 11:29:45 -0000
-Message-Id: <160434963360.22617.10741006668443641911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 04 Dec 2018 11:33:33 -0000
+Message-Id: <160434963368.22617.11259004282649151004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip
-    old: d1824cc3c21850857456ac36e1a1c013bd154498
-    new: 01ab2c8819f9265281992aebd7adbde8cf8a20e5
+  - ref: refs/heads/master
+    old: 9cbd36163c6d66fe98c55271e5330e53c9e49dd9
+    new: 3ea8e01a9d05a36ca79e1f87c70b9901de750a7e
