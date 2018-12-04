@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 04 Dec 2018 20:23:58 -0000
-Message-Id: <160434964085.22617.15185208977568076773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leo/linux
+Date: Tue, 04 Dec 2018 20:46:29 -0000
+Message-Id: <160434964093.22617.16524043454193870420@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: leo
+repo: pub/scm/linux/kernel/git/leo/linux
 changes:
-  - ref: refs/heads/for-next
-    old: d8aefef50d800bbae55be4178d4295ab3e37bab0
-    new: b62cd8c96191f4b83ba0593c63ecf692096bb6e4
+  - ref: refs/heads/next
+    old: 6d06009cb216d071e955b3814086595851627910
+    new: 651022382c7f8da46cb4872a545ee1da6d097d2a
