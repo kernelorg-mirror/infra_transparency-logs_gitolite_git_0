@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 04 Dec 2018 11:43:44 -0000
-Message-Id: <160434963377.22617.608023595959412444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 04 Dec 2018 11:58:22 -0000
+Message-Id: <160434963384.22617.17943019510886781432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/x86/fpu
-    old: 7d79adb87fa79e4a4c59424fd5b5a922861fc5f6
-    new: 12209993e98c5fa1855c467f22a24e3d5b8be205
+  - ref: refs/heads/master
+    old: 3ea8e01a9d05a36ca79e1f87c70b9901de750a7e
+    new: 4e1c62d7f1049bb5a9cfb27f01f6606d2bcc0df5
