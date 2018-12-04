@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 04 Dec 2018 10:37:34 -0000
-Message-Id: <160434963280.22617.7708116458184068120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 04 Dec 2018 10:45:42 -0000
+Message-Id: <160434963291.22617.15796882603375373968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 39fda9d9827740b85296a7c8b3f68562f62488f1
-    new: 2bfd08691add5955f6d58006360c4a78edce64d0
+  - ref: refs/heads/kvm-arm64/nv-wip
+    old: c32291f151746593b55e41fef1ee861e7fec33db
+    new: d1824cc3c21850857456ac36e1a1c013bd154498
