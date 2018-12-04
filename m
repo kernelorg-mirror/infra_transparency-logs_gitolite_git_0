@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 04 Dec 2018 09:26:10 -0000
-Message-Id: <160434963204.22617.4714807967058565379@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Tue, 04 Dec 2018 09:27:48 -0000
+Message-Id: <160434963213.22617.17564491247586801110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/next
-    old: 9b28b23a7a12cb07536da93100a907f772f00fea
-    new: 786385dc29896154c5769f4262a1947d2d39a0c5
+  - ref: refs/heads/master
+    old: 712f471ebfae70fd71c0c740e9a3e120464ca7e7
+    new: ebe1821635dd99f07c817179ee5358d27aab53c5
