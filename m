@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 04 Dec 2018 15:14:13 -0000
-Message-Id: <160434963558.22617.3776598451161998680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+Date: Tue, 04 Dec 2018 15:28:21 -0000
+Message-Id: <160434963565.22617.17422267344038838097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: sforshee
+repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
 changes:
-  - ref: refs/heads/dev-queue
-    old: fe64f6e61c4c71d353d295cf514f17f27b31f293
-    new: 4098aad6a4849b66fea26240b401bedd7c535a4d
+  - ref: refs/heads/master
+    old: 8cd5f194699157b3c78df09d291c7e30e85cc0c0
+    new: d1b836905817189f6115a25e985385188235791f
