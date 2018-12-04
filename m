@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
-Date: Tue, 04 Dec 2018 15:28:21 -0000
-Message-Id: <160434963565.22617.17422267344038838097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 04 Dec 2018 15:29:22 -0000
+Message-Id: <160434963572.22617.17243909347180552885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sforshee
-repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: 8cd5f194699157b3c78df09d291c7e30e85cc0c0
-    new: d1b836905817189f6115a25e985385188235791f
+    old: 4e1c62d7f1049bb5a9cfb27f01f6606d2bcc0df5
+    new: ce60fe04cb3f92e2be7b2faf04dea489c7f6ff0d
