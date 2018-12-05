@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 05 Dec 2018 13:54:13 -0000
-Message-Id: <160434965432.22617.17949037603546282503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Wed, 05 Dec 2018 14:00:44 -0000
+Message-Id: <160434965439.22617.3159547506835937282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
   - ref: refs/heads/master
-    old: 0fed68dd16836ff822639fcb4c4f16fffd750a41
-    new: d06defd885546122a104d5d4687c1e5a42457256
+    old: 5b04e804bbef8ccf6912f0a39d97c11df607f89f
+    new: d04dadee8b168f0abb069e229aedbf65c2e34d8c
