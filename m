@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Wed, 05 Dec 2018 08:58:40 -0000
-Message-Id: <160434964847.22617.4093894942959479065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 05 Dec 2018 08:59:34 -0000
+Message-Id: <160434964855.22617.4714966562720373202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/exynos-drm-next-for-4.21
-    old: 6207285eb0de8f0c86bcaa4ef9cea4792baedf75
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/staging-linus
+    old: 2595646791c319cadfdbf271563aac97d0843dc7
+    new: 87e4a5405f087427fbf8b437d2796283dce2b38f
