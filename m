@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Wed, 05 Dec 2018 16:39:43 -0000
-Message-Id: <160434965756.22617.6001541582675526030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Wed, 05 Dec 2018 16:50:05 -0000
+Message-Id: <160434965764.22617.10084962383112664102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/erofs-experimental
-    old: b968a73cc56a4fe3f45c42f16eeb4699a1106edb
-    new: cf964e2cc7f9df8c41b59a910a2f3f615c80d0c1
+  - ref: refs/heads/queue-next
+    old: d5cd6e9e773fe1d1e543f94a2e1613db6802be08
+    new: aced00c4ad4cb6673f6dbd18173e2ff1b291c76e
