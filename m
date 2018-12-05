@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Wed, 05 Dec 2018 16:36:33 -0000
-Message-Id: <160434965747.22617.9857710053598396389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
+Date: Wed, 05 Dec 2018 16:39:43 -0000
+Message-Id: <160434965756.22617.6001541582675526030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/heads/core
-    old: c07b6426df922d21a13a959cf785d46e9c531941
-    new: 51eb78098ab79bba8b1df24da2304e61deb74629
-  - ref: refs/heads/next
-    old: b3e70542e43d9c5deefdcce1629c38cb75584c71
-    new: 8c1ecb2dd889837a018e3ded1b4c3fb05e6ca662
+  - ref: refs/heads/erofs-experimental
+    old: b968a73cc56a4fe3f45c42f16eeb4699a1106edb
+    new: cf964e2cc7f9df8c41b59a910a2f3f615c80d0c1
