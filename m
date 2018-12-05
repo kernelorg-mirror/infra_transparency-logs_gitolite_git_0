@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Wed, 05 Dec 2018 10:32:43 -0000
-Message-Id: <160434965069.22617.10593891110572484984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 05 Dec 2018 10:35:33 -0000
+Message-Id: <160434965079.22617.13472625887706847061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/usb-linus
-    old: ccda4af0f4b92f7b4c308d3acc262f4a7e3affad
-    new: f51ccf46217c28758b1f3b5bc0ccfc00eca658b2
+  - ref: refs/heads/gpio-descriptors-regulator-fixup
+    old: 2c9e75b1f4ec3ac9fad0669b774544a8427fdc84
+    new: ae4475dd2aaf394c2813f82d0437d6bc7b60fa54
