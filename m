@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Wed, 05 Dec 2018 20:59:53 -0000
-Message-Id: <160434966390.22617.11279602171052002750@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 05 Dec 2018 21:07:00 -0000
+Message-Id: <160434966398.22617.12871988247751310289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: 4ee10a0c895db257af5917e254daf91982c619bd
-    new: 2680a41bd326843be17c7a90028137b945e3946d
+    old: 316ec5b398c07301e9ffe462b76e8ce69929f1d5
+    new: a9d3f48372e3190ae2753dc9d93278129472523e
+  - ref: refs/heads/wip-luks2
+    old: abd71894d0f423528ba3bf30e27b8a41cbadcd7f
+    new: 21d7e2404c7d8b13c552e5efb32a3129a5f665f3
