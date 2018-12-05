@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 05 Dec 2018 13:33:53 -0000
-Message-Id: <160434965381.22617.12896034866258158559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Wed, 05 Dec 2018 13:35:04 -0000
+Message-Id: <160434965389.22617.7902264453889105345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/f28
-    old: b385091ebd4ba48aec423674db2edba174fc2ed4
-    new: f7adabdf5a175ff17b78f4a8edc0063dd0b73cd2
-  - ref: refs/tags/kernel-4.19.6-200.fc28
-    old: 0000000000000000000000000000000000000000
-    new: f7adabdf5a175ff17b78f4a8edc0063dd0b73cd2
+  - ref: refs/heads/review-andy
+    old: 166d6e2adc55eb1f8efa4e1815170f35a250e57f
+    new: 1adde32a2ede44cc1973e1db93e2d30dbb14abe3
