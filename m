@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Wed, 05 Dec 2018 07:34:50 -0000
-Message-Id: <160434964642.22617.15732392291808500564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Wed, 05 Dec 2018 07:41:16 -0000
+Message-Id: <160434964651.22617.14869207702138291185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/N29
-    old: 0000000000000000000000000000000000000000
-    new: 9f258683112c04a1d2a8705df1869311af4a782c
-  - ref: refs/heads/Q29
-    old: 0000000000000000000000000000000000000000
-    new: b3bcea9e39776ce751071059b6ab4d53df4f88a6
+  - ref: refs/heads/usb-next
+    old: 6abd837104a3a8e1cda64fc4d7675f6c3ece9d8b
+    new: 32899682cf457de5c091ee7dbbee34ad9bf2f992
