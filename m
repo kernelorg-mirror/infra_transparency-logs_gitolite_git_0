@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 05 Dec 2018 11:02:51 -0000
-Message-Id: <160434965155.22617.17123743158119792606@gitolite.kernel.org>
+Date: Wed, 05 Dec 2018 11:04:42 -0000
+Message-Id: <160434965163.22617.2810409976748198064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: gregkh
 repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
   - ref: refs/heads/tty-testing
-    old: 85b5c1dd04560f95d10c9eee71ba45adaa87deec
-    new: 8fefbc6d4b26604be3ce627910a22aaeb7c382fd
+    old: 8fefbc6d4b26604be3ce627910a22aaeb7c382fd
+    new: 77cab92a2cb15bcbdd7be0af773799e92d6a8546
