@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
-Date: Wed, 05 Dec 2018 11:50:35 -0000
-Message-Id: <160434965230.22617.12691155284462337700@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Wed, 05 Dec 2018 11:52:04 -0000
+Message-Id: <160434965237.22617.9496553578709714210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: matthias.bgg
-repo: pub/scm/linux/kernel/git/matthias.bgg/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: c2f7a6c7e1e5e5f9c92532c6c44d8fe4133ad9ec
+  - ref: refs/heads/master
+    old: 990d71846a0b7281bd933c34d734e6afc7408e7e
+    new: 312ca38ddda64bac6513ec68e0ac3789b4eb44dc
