@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 05 Dec 2018 00:51:34 -0000
-Message-Id: <160434964219.22617.14954889328092681812@gitolite.kernel.org>
+Date: Wed, 05 Dec 2018 00:52:11 -0000
+Message-Id: <160434964228.22617.5976958617880446114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/adiantum-flagfix
-    old: 5e3a89f640e3ed6f2f6ec6d68f86b1bdd1e79618
-    new: b6f80d60193082f0b87f4fbed9e934d1e89840f2
+  - ref: refs/heads/adiantum-testing
+    old: e24605799fe9802171a78f1ec3961947b531a0d6
+    new: d7e4a83f6e0d7cab09ec51f7253031841c132bd9
