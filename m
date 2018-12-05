@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 05 Dec 2018 00:52:11 -0000
-Message-Id: <160434964228.22617.5976958617880446114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Wed, 05 Dec 2018 01:32:11 -0000
+Message-Id: <160434964239.22617.11801479207197919999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/adiantum-testing
-    old: e24605799fe9802171a78f1ec3961947b531a0d6
-    new: d7e4a83f6e0d7cab09ec51f7253031841c132bd9
+  - ref: refs/heads/v4.21/dt
+    old: 7b141abe4aa137f362d7324de5a49fd3105f570f
+    new: c311552a8eadf1f9960e6126d23c4bf683ca9ae0
