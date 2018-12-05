@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Wed, 05 Dec 2018 20:08:16 -0000
-Message-Id: <160434966231.22617.16606185751825569750@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 05 Dec 2018 20:24:25 -0000
+Message-Id: <160434966239.22617.5127494124327620835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 9c822e12cb23048388ee2f05397cbe3b064c9e17
+  - ref: refs/heads/usb-linus
+    old: 2f2dde6ba89b1ef1fe23c1138131b315d9aa4019
+    new: 704620afc70cf47abb9d6a1a57f3825d2bca49cf
