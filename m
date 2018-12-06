@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 06 Dec 2018 22:15:33 -0000
-Message-Id: <160434968708.22617.9429977118594381358@gitolite.kernel.org>
+Date: Thu, 06 Dec 2018 22:17:43 -0000
+Message-Id: <160434968717.22617.17856465247295017281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 user: wsa
 repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/i2c/for-current-fixed
-    old: 0000000000000000000000000000000000000000
-    new: ece27a337d42a3197935711997f2880f0957ed7e
+  - ref: refs/heads/i2c/for-current
+    old: b10ff84c20bf7ed239d5a80d00c4c00310ef3b71
+    new: a78b5dc5655391ead9f6c58ce7153c891796a595
+  - ref: refs/heads/i2c/for-next
+    old: f9aa9147c8291a8e60c89b7c335adf05a28d70e2
+    new: 0fce295d45bf6c64391804103b9577b8cebb1cda
