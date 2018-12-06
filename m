@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 06 Dec 2018 19:34:30 -0000
-Message-Id: <160434968218.22617.15015139457872112439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 06 Dec 2018 19:44:00 -0000
+Message-Id: <160434968228.22617.8699465700827595457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/renesas-dt-bindings-for-v4.21
-    old: 0000000000000000000000000000000000000000
-    new: 1053bdf67ceb90cb338e7e33cee455c06b9e545f
+  - ref: refs/heads/perf/core
+    old: 9c6fc40b6abf471ea1d6a7cda5581758c7d2d6ad
+    new: 4085fed6373f15892959e3392efe5552504cfc94
