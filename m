@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Thu, 06 Dec 2018 21:58:02 -0000
-Message-Id: <160434968676.22617.7995954227185848875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Thu, 06 Dec 2018 22:08:43 -0000
+Message-Id: <160434968687.22617.7606420529073841959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/for-next
-    old: caa6e150f8fbcf4011cb7f3b30448f1b1de63b4f
-    new: 4a040e7c72e6bd2ffc023ecca31e336aec9dbb87
+  - ref: refs/heads/y2038
+    old: 0e7c90fd4b2c625818956cea725f0bab8461581a
+    new: 7a35397f8c06bffd4c747537095321ff971045a5
