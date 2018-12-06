@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Thu, 06 Dec 2018 14:59:47 -0000
-Message-Id: <160434967651.22617.1466383005935906980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 06 Dec 2018 15:04:18 -0000
+Message-Id: <160434967658.22617.16629323484076018760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-next
-    old: 63e879bf97af95605a3b3ee4f0a0821d1c7379e1
-    new: de5a19704b150d36e6455ffb7e6021aedbf87501
+  - ref: refs/heads/driver-core-testing
+    old: 99fef587ff98894426d9bf1f5b7336345052d4b3
+    new: c37d721c68ad88925ba0e72f6e14acb829a8c6bb
