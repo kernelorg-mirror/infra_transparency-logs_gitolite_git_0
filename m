@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 06 Dec 2018 00:04:08 -0000
-Message-Id: <160434966594.22617.11398097505449353924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Thu, 06 Dec 2018 00:08:46 -0000
+Message-Id: <160434966604.22617.1719148797051617427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/tags/mlx5e-updates-2018-12-04
-    old: b497d78ed7d511e89398c819917403bc0198e7e8
-    new: a364377651db072e60c18754c27b15a636a6b29d
+  - ref: refs/heads/for-next
+    old: 872bcf83ec0ae266ebf3359061fc77a53b2ac5d7
+    new: e2fb615b69e0e612078363fd0ecc63738a54e1cd
