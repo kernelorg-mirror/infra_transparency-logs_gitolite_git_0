@@ -1,31 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Thu, 06 Dec 2018 07:50:54 -0000
-Message-Id: <160434967012.22617.17125082701475288110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 06 Dec 2018 08:12:25 -0000
+Message-Id: <160434967020.22617.7586447626706395933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/imx/defconfig
-    old: 46c977b2b5b098856dda4735c08e58b6ad7cc44a
-    new: a128a379454c4f7d57bbba4ef65d959cf7867139
-  - ref: refs/heads/imx/drivers
-    old: c800cd7824bd8ceb1291f90e3f124c9172f59177
-    new: 685efffe37c921cf1d56dd3c8617dc67bc343a99
-  - ref: refs/heads/imx/dt
-    old: 2c4281f3d1c0739626fd6d9eca92562507bc9342
-    new: e7d4ad21e1ca02c97f60cf291c04d587407bd508
-  - ref: refs/heads/imx/dt64
-    old: 353ac7589de64b6da3b9c3efb5800a8dddf68065
-    new: b039e5b67abd3f9e3a57d1926b701a02a5d0602f
-  - ref: refs/heads/imx/fixes
-    old: 512cab3e7e0be11234f965d9898936dce2325382
-    new: f15096f12a4e9340168df5fdd9201aa8ed60d59e
-  - ref: refs/heads/imx/soc
-    old: 7a2414dbeeb5e921cedbddd241499b8f524ec9bf
-    new: 911dccedb00e5b45cf2d0fafc21aba233b58e115
+  - ref: refs/heads/akpm
+    old: 49b84569f1f9c8cedc9fa78404ae8daf8241ef58
+    new: 10f6d183451d044fb18f0f40eb3a80414acf92ec
+  - ref: refs/heads/akpm-base
+    old: ac22b047ae1612721ec432705805839e86c4958b
+    new: fbe4925b8439da73ad816e0779e74edc3558b996
+  - ref: refs/heads/master
+    old: 15814356aac416bea48544b76b761d8687b5a1e9
+    new: 4c92b7b3080d8281941ae81c51cd62bb49bdc3d4
+  - ref: refs/heads/pending-fixes
+    old: a71a266e1ba36f48a03fa870a3ec603d76aac9eb
+    new: de31c6a604abc3f584dad36b2734061e202d0f4b
+  - ref: refs/heads/stable
+    old: 0072a0c14d5b7cb72c611d396f143f5dcd73ebe2
+    new: d0897090458211f9c6b2d7f5af87f4d3b0403f69
+  - ref: refs/tags/next-20180906
+    old: 386f599b46db97ce52e6dd320bc4c9852ca3f1a4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20181206
+    old: 0000000000000000000000000000000000000000
+    new: a0005c99537a5fec8b34ebbb278967a515285d31
