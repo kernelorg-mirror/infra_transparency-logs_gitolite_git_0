@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Thu, 06 Dec 2018 17:26:01 -0000
-Message-Id: <160434968012.22617.2218423156365558459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 06 Dec 2018 17:39:44 -0000
+Message-Id: <160434968020.22617.4720668585514245822@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/fixes
-    old: 11fb289aaad259ca1622463a0f1bbcf486597ee2
-    new: ffe843b18211301ad25893eba09f402c19d12304
+  - ref: refs/heads/ftrace/urgent
+    old: 5cf99a0f3161bc3ae2391269d134d6bf7e26f00e
+    new: 1aed58e67a6ec1e7a18bfabe8ba6ec2d27c15636
