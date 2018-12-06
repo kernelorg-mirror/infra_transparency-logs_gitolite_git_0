@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/gnss
-Date: Thu, 06 Dec 2018 16:23:46 -0000
-Message-Id: <160434967805.22617.15124303477900325757@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Thu, 06 Dec 2018 16:30:59 -0000
+Message-Id: <160434967814.22617.10232236426909485188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: johan
-repo: pub/scm/linux/kernel/git/johan/gnss
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/gnss-linus
-    old: 2595646791c319cadfdbf271563aac97d0843dc7
-    new: 63cea1f735284b2244e3f031625c65373520eff9
+  - ref: refs/tags/usb-serial-4.20-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 26394f5754afefae40e9aed2431a437bf5115a9d
