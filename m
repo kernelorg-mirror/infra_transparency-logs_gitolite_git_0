@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Thu, 06 Dec 2018 00:35:45 -0000
-Message-Id: <160434966652.22617.4861489598790980725@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 06 Dec 2018 00:37:19 -0000
+Message-Id: <160434966662.22617.15109688809273127457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: 59306b97739949c58ff0c85428c749b1c50b46f9
-    new: 3664ad3d71fe74d7e737f57a7fd55fbec947472d
+  - ref: refs/tags/scsi-fixes
+    old: 5cc1931c6c076555da478294d0c20660da93796c
+    new: 46b549918c16e0ae379342c27c4560bbc8252951
