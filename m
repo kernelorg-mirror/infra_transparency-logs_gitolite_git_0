@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Thu, 06 Dec 2018 21:13:31 -0000
-Message-Id: <160434968597.22617.11464134430858463871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Thu, 06 Dec 2018 21:19:51 -0000
+Message-Id: <160434968608.22617.9009243158680797185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/adiantum-fscrypt
-    old: 44407aadee7dd23cce35a2e9ea09b26cb30ec02d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/mm
+    old: e023f20352b0d05a8b0205629897917262d2ad68
+    new: ccfb1941f90153818c07fb1a7dc22121a970d252
