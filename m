@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 06 Dec 2018 10:27:39 -0000
-Message-Id: <160434967213.22617.14623026222959190902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Thu, 06 Dec 2018 10:27:47 -0000
+Message-Id: <160434967224.22617.5711332941555269885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/master
-    old: 7309a4d2b45ffc48462715817a5eeb5bab31c20b
-    new: 98495c0e90a8fb9f43a58b2d914a6df22a456669
+  - ref: refs/heads/next
+    old: 9cd5b632bc7d0f635c1dbe8502cc46fb216a668c
+    new: aed85cbd53dd74b5eecc09b00e231e3b70917d4b
