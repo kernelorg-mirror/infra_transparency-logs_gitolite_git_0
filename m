@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Thu, 06 Dec 2018 22:09:11 -0000
-Message-Id: <160434968698.22617.16730785387493519952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 06 Dec 2018 22:15:33 -0000
+Message-Id: <160434968708.22617.9429977118594381358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: 35c0c4c5ba3867a66b84a6fe7fb4415deba5ef20
-    new: efd7b3c1533bd9fe2a2456e2c293525722ae4bba
+  - ref: refs/heads/i2c/for-current-fixed
+    old: 0000000000000000000000000000000000000000
+    new: ece27a337d42a3197935711997f2880f0957ed7e
