@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Fri, 07 Dec 2018 13:28:50 -0000
-Message-Id: <160434969613.22617.10606420891855823634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Fri, 07 Dec 2018 13:30:35 -0000
+Message-Id: <160434969620.22617.6924078577880694989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bentiss
-repo: pub/scm/linux/kernel/git/hid/hid
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 43a48f140345f1c2adf1e8d4c2ed13c5810c4b23
-    new: c536707da9373bde78255982cafe59a7b15a67f0
+  - ref: refs/heads/integration-4.21
+    old: d21aaac0e1977c436f8d5692cf1a826618f91ce4
+    new: eab1def09c254659cceb37e2bc841acb47b16273
