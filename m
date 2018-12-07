@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Fri, 07 Dec 2018 13:22:47 -0000
-Message-Id: <160434969591.22617.767326077908343410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Fri, 07 Dec 2018 13:25:22 -0000
+Message-Id: <160434969598.22617.7038518807583572837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/tags/v4.20-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 7930acef24ef5700d5f4185ec3ec633058ccf542
+  - ref: refs/heads/x86_fpu_rtu_v6
+    old: dc9e104113d0ebf7e8d91c3e3e53284fc7ee6c37
+    new: cc1bb656fc7661bd9b6f5113ed6e904bf9c43462
