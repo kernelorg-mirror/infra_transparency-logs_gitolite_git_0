@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Fri, 07 Dec 2018 18:51:08 -0000
-Message-Id: <160434970193.22617.18162752569831213276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 07 Dec 2018 18:51:29 -0000
+Message-Id: <160434970204.22617.4976382117275920800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/libs/ell/ell
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: a4326f411e1ef0bc8c0f4f346792429e0efad896
-    new: b35843eb8b6f7f4a792a510ece00f22e6ffd9129
+    old: 52f842ccd615564a75ef45f8a0985ff14a0a61ce
+    new: 0b43a299794ee9dba2dc1b0f0290b1acab9d445d
