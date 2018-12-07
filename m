@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Fri, 07 Dec 2018 17:31:40 -0000
-Message-Id: <160434970021.22617.12568539153185961734@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 07 Dec 2018 17:33:13 -0000
+Message-Id: <160434970029.22617.6879501922004881971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 1c93ef16d20a3d92b293dd3b8e427e38c289d358
-    new: 2ec237ea320825439bb766376c94f3d4825287da
+  - ref: refs/tags/pci-v4.20-fixes-3
+    old: 0000000000000000000000000000000000000000
+    new: f013e0667ab15a8fbfa6aa95a764a469a3c84337
