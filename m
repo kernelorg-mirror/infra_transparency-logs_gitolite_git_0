@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Fri, 07 Dec 2018 12:01:58 -0000
-Message-Id: <160434969433.22617.9232500537962982800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Fri, 07 Dec 2018 12:07:32 -0000
+Message-Id: <160434969440.22617.2898375742260418916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/master
-    old: 8229ed2f5c9f663cd363c8fac1454ad886776d5a
-    new: 0bd05f5ee4876ffd13c98acd56c2bff9971f28f1
+  - ref: refs/heads/char-misc-next
+    old: 754cac3f1c270794bb55513680b52a6193afda55
+    new: 48d365de7746a000afd7f9f7cc1821cbb6fe9b45
