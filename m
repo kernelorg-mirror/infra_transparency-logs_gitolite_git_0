@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Fri, 07 Dec 2018 21:58:48 -0000
-Message-Id: <160434970568.22617.16620211331958296965@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
+Date: Fri, 07 Dec 2018 22:02:59 -0000
+Message-Id: <160434970577.22617.16921587675476016643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-bsp
 changes:
-  - ref: refs/heads/y2038
-    old: 0e3f7b60c0d28527e714501415bbb97c7f00e74a
-    new: ed5cbc9d17eb9963671b746a2ebf792496db3dc2
+  - ref: refs/heads/master
+    old: 1be9daa529f1227d87804ba448985d8f8211252e
+    new: 143bbb60652c2c7d52595755f9be5b85d76d4b02
+  - ref: refs/heads/v4.14.75-ltsi/rcar-3.9.0
+    old: 0000000000000000000000000000000000000000
+    new: 143bbb60652c2c7d52595755f9be5b85d76d4b02
+  - ref: refs/tags/rcar-3.9.0
+    old: 0000000000000000000000000000000000000000
+    new: 759da97ae3719c5405bb144de3b5173cd2b82253
