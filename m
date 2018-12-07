@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 07 Dec 2018 17:33:13 -0000
-Message-Id: <160434970029.22617.6879501922004881971@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 07 Dec 2018 17:33:46 -0000
+Message-Id: <160434970039.22617.6038040021343631900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/pci-v4.20-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: f013e0667ab15a8fbfa6aa95a764a469a3c84337
+  - ref: refs/heads/for-next
+    old: bcb8db0200e20fde65386335ed8ef86e558285cc
+    new: 36f22b9e78c50a2182c657aad77ca602b6210fde
