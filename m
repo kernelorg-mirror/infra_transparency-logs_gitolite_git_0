@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Fri, 07 Dec 2018 04:22:39 -0000
-Message-Id: <160434968992.22617.9224186138331488138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Fri, 07 Dec 2018 04:24:17 -0000
+Message-Id: <160434969002.22617.13178161949835128918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/for-rc
-    old: 37b06e5078975bb4efe3cbd91e254112851b125f
-    new: 47f07f03b5ee436fe074c4fb1fb28d013c36a0d8
+  - ref: refs/heads/v4.21/integ
+    old: 288602655673882bfd663b42f0e6eff04d1e0abd
+    new: 89432d80f90d4f643b2851a2e4815f56320b97a6
