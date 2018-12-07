@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Fri, 07 Dec 2018 09:28:23 -0000
-Message-Id: <160434969264.22617.3313066679246300932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 07 Dec 2018 09:50:18 -0000
+Message-Id: <160434969275.22617.18234212528126590115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/rtc-next
-    old: c56afc1844d6a8a050d73eda1a59d286e1d5bc04
-    new: 8c4cf161a8b42749e986a3503f6cd4f3b5682fe3
+  - ref: refs/heads/clk-renesas
+    old: c0f8584f0553f3e7b37270d203b3ad8fc7bd1262
+    new: 09d20a2764d430023472a62da61cfb2634402973
+  - ref: refs/heads/clk-renesas-for-v4.21
+    old: c0f8584f0553f3e7b37270d203b3ad8fc7bd1262
+    new: 09d20a2764d430023472a62da61cfb2634402973
