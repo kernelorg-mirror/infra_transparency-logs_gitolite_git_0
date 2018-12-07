@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Fri, 07 Dec 2018 12:07:32 -0000
-Message-Id: <160434969440.22617.2898375742260418916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Fri, 07 Dec 2018 12:18:58 -0000
+Message-Id: <160434969449.22617.14308096600137489814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/char-misc-next
-    old: 754cac3f1c270794bb55513680b52a6193afda55
-    new: 48d365de7746a000afd7f9f7cc1821cbb6fe9b45
+  - ref: refs/heads/locking/core
+    old: a6f1de04276d036b61c4d1dbd0367e6b430d8783
+    new: b0a7c189c4314d2b69e4742a26c0b99257ea1f42
