@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sun, 09 Dec 2018 09:16:58 -0000
-Message-Id: <160434971631.22617.2509993445207102751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 09 Dec 2018 11:02:06 -0000
+Message-Id: <160434971642.22617.13089276881292869133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/topic/hda-pm-refactor
-    old: d7efd6794944a5e80efec8e3fcfa2df501a32c8a
-    new: 853c86842447a02d4de0c6183649d567482b032f
+  - ref: refs/heads/x86/build
+    old: b3569d3a4b4fe93ee33eaa3c69ec3ed2cd3b276a
+    new: 63fea0af43af5beb3779fd2cae078d5d77b4bb11
