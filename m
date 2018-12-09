@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sun, 09 Dec 2018 12:59:29 -0000
-Message-Id: <160434971744.22617.17668484715735261536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Sun, 09 Dec 2018 13:03:44 -0000
+Message-Id: <160434971753.22617.5672507685286452064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/imx/dt
-    old: e7d4ad21e1ca02c97f60cf291c04d587407bd508
-    new: f248965d3362c6d002690c1fdc33092e5c2735d3
+  - ref: refs/heads/kvm-arm64/nv-wip
+    old: 5fac3aa2ecb4a4ac893e4479491fece3c3e24dee
+    new: 396c35cd9befa37a769ded173cbf32728d20846b
