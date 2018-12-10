@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Mon, 10 Dec 2018 17:56:49 -0000
-Message-Id: <160434973561.22617.17947200102066664336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 10 Dec 2018 17:56:54 -0000
+Message-Id: <160434973573.22617.8036239591484015075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/integration-4.21
-    old: 3a12532d5f20c634ba7110304936264f82346ed3
-    new: 5d33c198c3b06b31f468a56b49864048de712af5
+  - ref: refs/heads/next
+    old: 1d956785da5585635eb7e266239729da6bc73e69
+    new: b708a3cc9600390ccaa2b68a88087dd265154b2b
