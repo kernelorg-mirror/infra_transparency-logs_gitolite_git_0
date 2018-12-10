@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 10 Dec 2018 01:14:13 -0000
-Message-Id: <160434972054.22617.17379602995801024952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Mon, 10 Dec 2018 02:04:22 -0000
+Message-Id: <160434972064.22617.6085429066053738773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/tags/v4.20-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 7930acef24ef5700d5f4185ec3ec633058ccf542
-  - ref: refs/tags/v4.20-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cba6e81694201f001b4aa80c0366db5b6091666d
+  - ref: refs/heads/imx/dt
+    old: f248965d3362c6d002690c1fdc33092e5c2735d3
+    new: 79da07dec740a42c70963ebacbd2bf8866af9e20
