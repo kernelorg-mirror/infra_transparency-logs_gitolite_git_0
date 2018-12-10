@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Mon, 10 Dec 2018 09:16:56 -0000
-Message-Id: <160434972607.22617.3377600570496669251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 10 Dec 2018 09:17:00 -0000
+Message-Id: <160434972614.22617.2968797276240435539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/tags/v4.20-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cba6e81694201f001b4aa80c0366db5b6091666d
+  - ref: refs/heads/char-misc-linus
+    old: dbde117c31263fb632a5bfcafe4fe769663e8991
+    new: 40e020c129cfc991e8ab4736d2665351ffd1468d
