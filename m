@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 10 Dec 2018 18:10:38 -0000
-Message-Id: <160434973624.22617.14197039327083068630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 10 Dec 2018 18:16:55 -0000
+Message-Id: <160434973635.22617.2610285311348585005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/topic/scif-pio-fallback-v3
-    old: 0000000000000000000000000000000000000000
-    new: c06f5ce7e2bba1c32c519ef6f0cad47dad24ba44
+  - ref: refs/heads/for-curr
+    old: 10d443431dc2bb733cf7add99b453e3fb9047a2e
+    new: 4c567a448b309686f5efd11dedf4b0540fc279d9
