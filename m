@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Mon, 10 Dec 2018 06:05:06 -0000
-Message-Id: <160434972262.22617.14103174709038387010@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/fscrypt
+Date: Mon, 10 Dec 2018 06:05:25 -0000
+Message-Id: <160434972269.22617.7306296271910138349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+repo: pub/scm/linux/kernel/git/tytso/fscrypt
 changes:
-  - ref: refs/heads/dev
-    old: e647e29196b7f802f8242c39ecb7cc937f5ef217
-    new: 0a1e8258a4fecd5aad2815b43bbe0ff014de1d8a
+  - ref: refs/heads/master
+    old: 889645b87e96cecbdf7d76ab86447d1f1c6b41d3
+    new: 25da54f1d777ac4a612d9b036f8ac41baf746674
