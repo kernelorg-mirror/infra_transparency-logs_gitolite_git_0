@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 11 Dec 2018 02:50:01 -0000
-Message-Id: <160434974776.22617.13159760338580507176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 11 Dec 2018 02:58:22 -0000
+Message-Id: <160434974784.22617.12685472018091526543@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/aio-poll
-    old: b6d643a3a8075c32a2fdbee633899dd43c580826
-    new: 20e0a0ee248be8889c6044e0dd40627e470c5f42
+  - ref: refs/heads/for-next
+    old: 12dfa1f0ff0d3928e00f42008a3777bd29bbef66
+    new: 8313ad5dc030c5d8b0de2dedf798adc8e7436a29
