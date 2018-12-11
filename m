@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 11 Dec 2018 18:53:35 -0000
-Message-Id: <160434975889.22617.15416666808007136598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-mm
+Date: Tue, 11 Dec 2018 18:56:48 -0000
+Message-Id: <160434975899.22617.11350086114766887416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: daveh
+repo: pub/scm/linux/kernel/git/daveh/x86-mm
 changes:
-  - ref: refs/tags/trace-v4.20-rc6
+  - ref: refs/heads/x86-mm-20181211
     old: 0000000000000000000000000000000000000000
-    new: 4e790ad722f2a0e23f8e36f307c23b07924235ed
+    new: 6dcf67df27b07c130d3020bfe2be8ae07e00fa54
