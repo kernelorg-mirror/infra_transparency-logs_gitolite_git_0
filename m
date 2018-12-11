@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Tue, 11 Dec 2018 15:29:33 -0000
-Message-Id: <160434975650.22617.9505836964844928834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 11 Dec 2018 15:33:16 -0000
+Message-Id: <160434975661.22617.7877594978863514719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-next
-    old: bb81c39d8a634dc7d77558d58bf1d0f40b039089
-    new: 093a4ef1731e5b70dd242cd7b25a7a43c36f8611
+  - ref: refs/heads/omap-for-v4.21/ti-sysc
+    old: f01067005ec3dc03d49e430ec91243111ce518c2
+    new: 4014c08ba39476a18af546186da625a6833a1529
