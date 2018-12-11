@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Tue, 11 Dec 2018 18:10:31 -0000
-Message-Id: <160434975836.22617.13044292269081471843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 11 Dec 2018 18:19:11 -0000
+Message-Id: <160434975847.22617.220663205748125237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/mkfs-dev
-    old: 6648212f724b88175d7a27977439a6e915780684
-    new: b16aded9abf5dc1d8bb4fadc57b0771725757b28
+  - ref: refs/heads/perf/core
+    old: 19c3bd5bf7f8ab21acb3691bde2e33f5aca83b9b
+    new: 55025a10407ace4f44dcf462846dd56d758cc06f
