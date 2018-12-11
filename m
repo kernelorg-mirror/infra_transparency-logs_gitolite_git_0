@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Tue, 11 Dec 2018 09:56:39 -0000
-Message-Id: <160434974988.22617.8458874942395277681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 11 Dec 2018 09:57:49 -0000
+Message-Id: <160434974996.22617.18306974979063907888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/for_next
-    old: 6eff7ce21cf1a16381bf51596e176fe8c4fd6568
-    new: 0a88529afa957aae44bd93da09cd23d02c8c856f
+  - ref: refs/heads/gpio-descriptors-regulator
+    old: 0af4945bb26f8782f7fa4a3d79fb4905acfdec54
+    new: 2fdc4670e866e954e7ab490d653749c80c0d6e52
