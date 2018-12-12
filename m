@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 12 Dec 2018 11:08:53 -0000
-Message-Id: <160434977101.22617.18293665088119398677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 12 Dec 2018 11:20:16 -0000
+Message-Id: <160434977111.22617.8580226671211564364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/staging-testing
-    old: 4cc357c500d38d964e98bfa417af50063cf38c67
-    new: e894075934a44ef66413fd1046808542011d8552
+  - ref: refs/tags/usb-for-v4.21
+    old: 0000000000000000000000000000000000000000
+    new: 841a162a7b654b69b64f8fc782ea2acb60ba83b0
