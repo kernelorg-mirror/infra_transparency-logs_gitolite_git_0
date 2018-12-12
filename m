@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 11 Dec 2018 23:50:02 -0000
-Message-Id: <160434976373.22617.2456975896153887014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-mm
+Date: Wed, 12 Dec 2018 00:19:10 -0000
+Message-Id: <160434976381.22617.7769650115870314304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: daveh
+repo: pub/scm/linux/kernel/git/daveh/x86-mm
 changes:
-  - ref: refs/heads/for-linus
-    old: f55adad601c6a97c8c9628195453e0fb23b4a0ae
-    new: 927b6b2d69b4cc900fa50d7e46d8f1fa91c91b3a
+  - ref: refs/heads/for-tip
+    old: 0000000000000000000000000000000000000000
+    new: e1e6de633ca5aad45ef4a830a14591535bca86b7
+  - ref: refs/tags/x86-mm-20181211
+    old: 0000000000000000000000000000000000000000
+    new: 49eddc37cb6539e8004cad9053c8f2ae5de92601
