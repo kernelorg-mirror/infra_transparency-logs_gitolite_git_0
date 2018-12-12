@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 12 Dec 2018 10:11:06 -0000
-Message-Id: <160434976904.22617.9890760286723052119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 12 Dec 2018 10:21:50 -0000
+Message-Id: <160434976915.22617.7268013692118618148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 4e6f411c10c71abc09fd08abf0d3944310153a3b
-    new: 469e49ae62feee886ba64ff87efc9ac93fbf9792
+  - ref: refs/heads/tools/flags
+    old: 0000000000000000000000000000000000000000
+    new: 9e60e4a1cdee9176d0d4aa7f042772fdacc3a98c
