@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Wed, 12 Dec 2018 10:48:37 -0000
-Message-Id: <160434976980.22617.14893030769171633731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 12 Dec 2018 10:48:53 -0000
+Message-Id: <160434976992.22617.13629066699261332859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/opp/genpd/propagation
-    old: 5a29ceb2704239a8efb4db2e47ca155a422a6e57
-    new: 6889e312b4188d04a12d6dbd8bdcc02505cd90cf
+  - ref: refs/heads/master
+    old: 3c63e12d16469c6022a49b92418efacf0a498a9f
+    new: a49e76d4c5494428cb81910490bceea6d44d8a6d
