@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 12 Dec 2018 18:06:43 -0000
-Message-Id: <160434977825.22617.14947052999641624886@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 12 Dec 2018 18:10:41 -0000
+Message-Id: <160434977836.22617.15284332546999788260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: 9d976b1a28006a21b8fe920b9337162a9a8d737b
-    new: 92926ffbfe1bb1a3f9056f952fb2a07a9f5476d7
+  - ref: refs/tags/omap-for-v4.21/driver-part2-signed
+    old: 0000000000000000000000000000000000000000
+    new: 49f49934929b10ded55ebe520746733f4314206b
