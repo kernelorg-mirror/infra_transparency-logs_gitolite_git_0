@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Wed, 12 Dec 2018 16:29:58 -0000
-Message-Id: <160434977493.22617.10181287729865303994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 12 Dec 2018 16:30:15 -0000
+Message-Id: <160434977504.22617.3862753439965750878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip
-    old: 5e5dc0a8513148ac6568563801d0e82f993d4001
-    new: 9af29310047278f45933eb78e2f697a22d44fe38
+  - ref: refs/heads/vdso
+    old: f40aa9423c7f858cd6c8bb646200a6ee8922f3ce
+    new: 0000000000000000000000000000000000000000
