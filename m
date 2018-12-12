@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 12 Dec 2018 08:01:34 -0000
-Message-Id: <160434976774.22617.4734598384109579326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 12 Dec 2018 08:16:01 -0000
+Message-Id: <160434976781.22617.6010846763812365594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/char-misc-next
-    old: c20c809f925910737bdb932fe86cfa261a12e559
-    new: 2701e804f00f79823f69f37c87fef171ac345484
+  - ref: refs/tags/v4.21-rockchip-dts32-2
+    old: 0000000000000000000000000000000000000000
+    new: dfc09fe6f5faae13072d866c0b4ec1002ab6f9cd
