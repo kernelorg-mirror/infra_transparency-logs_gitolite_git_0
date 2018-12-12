@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 12 Dec 2018 17:01:09 -0000
-Message-Id: <160434977559.22617.1671801093377755546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Wed, 12 Dec 2018 17:05:11 -0000
+Message-Id: <160434977569.22617.5250759122937495176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/master
-    old: fb656ff87ad2121bd59ed2ca70f9e380c64a6bdb
-    new: 82ac1e0ba585d4d7fc0d0ee65a0a1ef1bf73c43c
+  - ref: refs/heads/at24/for-wolfram
+    old: 40e020c129cfc991e8ab4736d2665351ffd1468d
+    new: 37cf28d3b5bca1b532a0b6aac722e7f2788a9294
