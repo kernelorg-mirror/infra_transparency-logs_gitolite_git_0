@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 12 Dec 2018 13:01:15 -0000
-Message-Id: <160434977211.22617.2702172036923273321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 12 Dec 2018 13:02:01 -0000
+Message-Id: <160434977218.22617.9011316268325990416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 1050cf0e5a7e3d3d876331f55f7137f5869ea53e
-    new: 49176826d8151eaea4aebdbb8879753c6ba4caeb
-  - ref: refs/heads/linux-next
-    old: b1bbc429acb94e39c8e3d2537f039b111d8afd45
-    new: 49176826d8151eaea4aebdbb8879753c6ba4caeb
-  - ref: refs/heads/testing
-    old: b1bbc429acb94e39c8e3d2537f039b111d8afd45
-    new: 49176826d8151eaea4aebdbb8879753c6ba4caeb
+  - ref: refs/heads/kvm-arm64/nv-wip
+    old: 0cb82614ae36b6f3e60f570f851a28736391eeb9
+    new: 5e5dc0a8513148ac6568563801d0e82f993d4001
