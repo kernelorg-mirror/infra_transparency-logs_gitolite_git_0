@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 12 Dec 2018 04:25:35 -0000
-Message-Id: <160434976708.22617.10371666254558413465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Wed, 12 Dec 2018 04:32:52 -0000
+Message-Id: <160434976718.22617.14752623293394168568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/libs/ell/ell
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/master
-    old: 93989414286f808f2eb41762482712801ab0ddc6
-    new: 88ea1610c4f5996fd62fe904f5b540c3dc840f35
+  - ref: refs/heads/next
+    old: baf1495a4eb61d81f00017362176ee1e48c42859
+    new: 2e38c2e7026a9846b5bdadf0bf82808ec2c2f446
