@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 13 Dec 2018 11:25:29 -0000
-Message-Id: <160434979268.22617.2509260062169569196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 13 Dec 2018 11:58:48 -0000
+Message-Id: <160434979276.22617.11174074788403170021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 00842be52f2015c3c1028e16b565f325f4ca20fc
-    new: eb896a69a0cf3afa69f0983470cc41f9cb04c017
+  - ref: refs/tags/renesas-arm64-defconfig-v2-for-v4.21
+    old: 0000000000000000000000000000000000000000
+    new: 8cc84cd59504fe21fd0b4d284e2e38632baef040
