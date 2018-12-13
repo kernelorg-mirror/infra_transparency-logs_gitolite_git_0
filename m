@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 13 Dec 2018 08:28:10 -0000
-Message-Id: <160434979139.22617.7902690836001053630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+Date: Thu, 13 Dec 2018 08:46:47 -0000
+Message-Id: <160434979149.22617.16158619163871766600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
 changes:
-  - ref: refs/heads/master
-    old: 451de3505dca7fcdfa9b9e7d28729b904f1181a9
-    new: 83172d7f15fb52a66fbcbe610947b5a751ae0119
+  - ref: refs/tags/vfio-ccw-20181213
+    old: 0000000000000000000000000000000000000000
+    new: 6779b1024bfb0cd34f8294a70ac170ec28673ebb
