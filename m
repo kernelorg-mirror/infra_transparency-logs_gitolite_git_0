@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Thu, 13 Dec 2018 17:08:58 -0000
-Message-Id: <160434979719.22617.9581502104000135662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 13 Dec 2018 17:10:14 -0000
+Message-Id: <160434979729.22617.8032553688346524543@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/mm-fast-compact-v1r9
-    old: 0000000000000000000000000000000000000000
-    new: a9e67f3c674877856b7af04813e89fb905ee3a20
+  - ref: refs/heads/omap-for-v4.21/dt-ti-sysc
+    old: 5241ccbf2819426e0b55c784105eee7f1c57c9b2
+    new: c7a851b7050e2b7b8ed6e96c1437e19ca5720851
