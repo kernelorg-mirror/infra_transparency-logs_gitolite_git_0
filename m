@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 14 Dec 2018 21:32:59 -0000
-Message-Id: <160434981739.22617.7960706787861966380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Fri, 14 Dec 2018 21:32:50 -0000
+Message-Id: <160434981747.22617.15459465206879010563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/clk-tegra
-    old: dbb1a6d42fd37e7ade9ff3ee407ed470931f9601
-    new: 08441a966219aee513cf802ca8de170c6655c61a
+  - ref: refs/heads/turbostat
+    old: 3b9e775927744dbd183a2e40129dfbd2ea28b074
+    new: cc208430fa042e8e2d2c630f01c12ccae604e89e
