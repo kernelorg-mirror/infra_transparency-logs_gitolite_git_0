@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Fri, 14 Dec 2018 10:54:11 -0000
-Message-Id: <160434980737.22617.7341897024071483773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 14 Dec 2018 10:56:22 -0000
+Message-Id: <160434980745.22617.16804674435455487696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/opp/linux-next
-    old: e822eac560a89d04e26843b4908b0c2011c79de4
-    new: fff9c3585e8fa2a3415a31692a072bac7d9c64f7
+  - ref: refs/heads/master
+    old: adab7ac81024f68f53c016b80f93b41abd24e8f0
+    new: d70a2e571d4ae6302fac203452449ae80a3fafdd
