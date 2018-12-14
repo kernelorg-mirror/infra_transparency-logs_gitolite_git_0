@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Fri, 14 Dec 2018 17:18:40 -0000
-Message-Id: <160434981387.22617.3317857259541659042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 14 Dec 2018 17:19:05 -0000
+Message-Id: <160434981397.22617.15887128710479971747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/master
-    old: 4f392730ec102a95d53f9c44151d920f7811095e
-    new: 9825bb1628ccb4e9bfb4cc73a6da1a6e29946c04
+  - ref: refs/heads/for-next/fixes
+    old: b4aecf78083d8c6424657c1746c7c3de6e61669f
+    new: 3238c359acee4ab57f15abb5a82b8ab38a661ee7
+  - ref: refs/tags/arm64-fixes
+    old: 91ecf5e92e009ad2da6898f5c1d3359153f4a873
+    new: c0b34c7dec48f9c5d9da19120922583af19b4bbb
