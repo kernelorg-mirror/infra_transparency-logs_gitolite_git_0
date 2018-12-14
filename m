@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Fri, 14 Dec 2018 03:32:00 -0000
-Message-Id: <160434980439.22617.2168384168250744321@gitolite.kernel.org>
+Date: Fri, 14 Dec 2018 03:32:25 -0000
+Message-Id: <160434980450.22617.1591612733685981656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jmorris
 repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/next-smack
-    old: f0f9756b7260f4e78a2e4e412a55167178721ca2
-    new: 20bb4cb4fb9fb994d757932abc4404cf0f0f56cc
+  - ref: refs/heads/next-testing
+    old: 1072bd678547f8663cfb81a22fdb50c589e4976e
+    new: 088f908006c5cb9be8c667a1616f0dc80698a405
