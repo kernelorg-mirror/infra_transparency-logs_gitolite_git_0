@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Fri, 14 Dec 2018 15:46:24 -0000
-Message-Id: <160434981267.22617.5678572739223863078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
+Date: Fri, 14 Dec 2018 15:47:49 -0000
+Message-Id: <160434981275.22617.6615710729096649503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: ash
+repo: pub/scm/linux/kernel/git/ash/stm
 changes:
-  - ref: refs/heads/ci-next
-    old: 9a6ff76ee3da60070e063abb49454e25d35689d7
-    new: 9bf0624f555d40fb67a52ea833023b9fc678a41c
+  - ref: refs/tags/intel_th-fixes-for-greg-20181214
+    old: 0000000000000000000000000000000000000000
+    new: fc9c01274142f25784d1f296086d63cfc4c5a05a
