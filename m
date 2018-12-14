@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Fri, 14 Dec 2018 12:30:34 -0000
-Message-Id: <160434980899.22617.4836861674845666242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 14 Dec 2018 12:33:44 -0000
+Message-Id: <160434980906.22617.10619003527858070591@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/for-backlight-next
-    old: 61170ee9386888f1e6f7e9cc58e8d9a8c2a3c1dd
-    new: 3cee7a7d05b11038c8b5fa093e45c6f839ffc867
+  - ref: refs/heads/gpio-descriptors-spi
+    old: 963bff1e8feb020cac05325db84a37f81efdb0ea
+    new: 0150316e407fca7a2992be71c73054e4d1e9d1e4
