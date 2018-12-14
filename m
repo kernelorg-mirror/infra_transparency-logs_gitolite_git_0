@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Fri, 14 Dec 2018 17:14:56 -0000
-Message-Id: <160434981370.22617.4249132866584985715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/trace-cmd/trace-cmd
+Date: Fri, 14 Dec 2018 17:18:35 -0000
+Message-Id: <160434981378.22617.4788893623285569575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: rostedt
+repo: pub/scm/utils/trace-cmd/trace-cmd
 changes:
-  - ref: refs/heads/dev-queue
-    old: dd18a3879aac261a0e3f804e0dfa3b9a0bdbf6d3
-    new: 20302cb006c2821457db497ad148d850a3b6fc62
+  - ref: refs/heads/master
+    old: 4f392730ec102a95d53f9c44151d920f7811095e
+    new: 9825bb1628ccb4e9bfb4cc73a6da1a6e29946c04
