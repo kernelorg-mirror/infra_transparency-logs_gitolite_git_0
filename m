@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Fri, 14 Dec 2018 13:19:22 -0000
-Message-Id: <160434981131.22617.10689461533897752175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Fri, 14 Dec 2018 13:58:08 -0000
+Message-Id: <160434981139.22617.10286405034719067419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
   - ref: refs/heads/master
-    old: a330ddbb980cdcf0d09509393a1ba33fbfc9873d
-    new: 813fa1fc6fba6638decd974c4a6a2e485069ea15
+    old: f5d582777bcb1c7ff19a5a2343f66ea01de401c6
+    new: 65e08c5e86311143f45c3e4389561af3107fc8f6
+  - ref: refs/heads/merge
+    old: 75d9e2028153b25ace522a6d81042fee1ffe1c73
+    new: dd11725dc7af1694b64d0d7bdb304a8b82f2a373
+  - ref: refs/heads/next-test
+    old: 13fd174be1903cc069bb73b0d53a0420b8f6d778
+    new: c93722674d73b5cf65c66426bc6b7e0051c64ef9
