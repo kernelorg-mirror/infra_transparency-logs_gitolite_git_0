@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Fri, 14 Dec 2018 20:52:56 -0000
-Message-Id: <160434981620.22617.16514886258919364294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Fri, 14 Dec 2018 20:57:22 -0000
+Message-Id: <160434981630.22617.16560383686695979882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: 74599ce33d783a30c18e3809aad888a21ff6ceba
-    new: cff86c84197d7ac00fdd34df538bde2c67da6658
+  - ref: refs/heads/integration-4.21
+    old: 45991688ed0f3ab8aafc6c8b70a0e082e7f1cbf3
+    new: 22379a9cdaa743cd550804bbac43eb2c09474aa6
