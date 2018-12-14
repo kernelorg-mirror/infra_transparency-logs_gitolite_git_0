@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 14 Dec 2018 22:19:20 -0000
-Message-Id: <160434981880.22617.16491112564149079839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/danielt/linux
+Date: Fri, 14 Dec 2018 22:22:53 -0000
+Message-Id: <160434981891.22617.5735058806477355933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: danielt
+repo: pub/scm/linux/kernel/git/danielt/linux
 changes:
-  - ref: refs/heads/master
-    old: 28c1272914613b6c5a0129d6d502c790d4f23d6c
-    new: eb415c98980fd13618c64b0d88c2439103b4a627
+  - ref: refs/heads/kgdb/for-v4.21
+    old: 0000000000000000000000000000000000000000
+    new: aee700022ad5ec136e0c43c067041cec74dc6d5e
