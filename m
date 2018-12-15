@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Sat, 15 Dec 2018 05:54:59 -0000
-Message-Id: <160434982297.22617.14098043724434462092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sat, 15 Dec 2018 08:47:19 -0000
+Message-Id: <160434982308.22617.8369038961601398256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/pending
-    old: 1048ec29f78a9009427249ef0ae7d56e94ea0f61
-    new: 85a259bde1b0cd314c5d87620f71189ae64a4b12
+  - ref: refs/heads/kconfig
+    old: 0cbe3ac439bfe3e6d0f65b006044f84ce7f3e4d0
+    new: 991cdf9dbd1a3725cb860fff097ef16e9bf42a6a
