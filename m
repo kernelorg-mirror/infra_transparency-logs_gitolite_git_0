@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Sat, 15 Dec 2018 17:03:09 -0000
-Message-Id: <160434982385.22617.15143811013459470760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Sat, 15 Dec 2018 17:13:57 -0000
+Message-Id: <160434982395.22617.5823521988251692713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/jo/transit-namespace
-    old: 2d14f34a65a4d3ef484814965c03783479784575
-    new: bd26fac6f64b49677490b17e7336272d56361dcc
+  - ref: refs/heads/linus
+    old: 760eea43f8c6d48684f1f34b8a02fddc1456e849
+    new: 2595646791c319cadfdbf271563aac97d0843dc7
