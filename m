@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Sun, 16 Dec 2018 21:55:37 -0000
-Message-Id: <160434983075.22617.17810081945606724394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
+Date: Sun, 16 Dec 2018 22:12:23 -0000
+Message-Id: <160434983086.22617.5243807282222940708@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable
 changes:
-  - ref: refs/heads/web
-    old: 27cc5746b3f63daf2738f9bb8f9f6daefcb8e84d
-    new: cf4747ebf588ba6603b6d35caa99b45b5d3f45d4
+  - ref: refs/heads/linux-3.16.y
+    old: b43515feceb7e77a36d823939c7d8c479af74d57
+    new: 6c2f633cbed5c0231802c69a8e4e55a0169df917
+  - ref: refs/heads/master
+    old: b43515feceb7e77a36d823939c7d8c479af74d57
+    new: 6c2f633cbed5c0231802c69a8e4e55a0169df917
+  - ref: refs/tags/v3.16.62
+    old: 0000000000000000000000000000000000000000
+    new: 5d4dbc3613151d8f30a89c00957608b6c69502a0
