@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sun, 16 Dec 2018 11:11:16 -0000
-Message-Id: <160434982861.22617.10696588410844100756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 16 Dec 2018 12:00:38 -0000
+Message-Id: <160434982872.22617.12147610493837497890@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/for-next
-    old: 039c846a1187f79bf9caaf191c0bb19e2966ab53
-    new: 467e1ec42943b298f8e019ccd2a3583fd5d0793e
+  - ref: refs/heads/testing
+    old: eac31ee3f1b26282ff374b111e1953fcfbed5496
+    new: 7b47c8202e283b3248385537a154fa49c6ce5904
