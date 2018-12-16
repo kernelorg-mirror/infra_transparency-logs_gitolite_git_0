@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 16 Dec 2018 14:35:20 -0000
-Message-Id: <160434982904.22617.2427526180331213293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 16 Dec 2018 15:36:36 -0000
+Message-Id: <160434982911.22617.6378279890120117270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: b155c8b87c42737a42a3984b31dfd5d33b32fffc
-    new: 2c97b8691d05aaded0139b1b06667d005123abad
+  - ref: refs/heads/kbuild
+    old: c7fe060885c4c0b78934c3d7507aa5e68de4099f
+    new: 61a0902a06d602377cb6526deacfe4f0a7eade73
