@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 17 Dec 2018 18:54:38 -0000
-Message-Id: <160434984892.22617.960205184107699921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Mon, 17 Dec 2018 19:03:35 -0000
+Message-Id: <160434984899.22617.2490024412385029714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: 5c4559a10ba450883c8626e82fcdc76f85f6cab9
-    new: a7e09eef985cedb8cabd3482aec318d978368cfe
+  - ref: refs/tags/mlx5-uplink-rep-2018-12-15
+    old: f31ca0175bd40759cb00adbf24abd2343b159f3c
+    new: 24074e8fe28373fecdb6c61a558096f17cc166a5
