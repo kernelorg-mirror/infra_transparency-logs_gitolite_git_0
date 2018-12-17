@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sun, 16 Dec 2018 23:55:47 -0000
-Message-Id: <160434983178.22617.12745620548374733459@gitolite.kernel.org>
+Date: Mon, 17 Dec 2018 00:25:39 -0000
+Message-Id: <160434983186.22617.15444843060749488791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/rm_geniv
-    old: 0000000000000000000000000000000000000000
-    new: 72f16b73474a04907b05acda55934abe559813b8
+  - ref: refs/heads/testing
+    old: 37297c00774d6a82a1b95f8d7516b389c2463cb3
+    new: 6e3ab56c6c9789448716f975effee78498ddd4b1
