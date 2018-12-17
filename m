@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 17 Dec 2018 10:54:29 -0000
-Message-Id: <160434983748.22617.12650796850449816903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Mon, 17 Dec 2018 11:32:01 -0000
+Message-Id: <160434983759.22617.14076941269229601535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/master
-    old: d14b746c6c1ca310f679ef13f661587454e2c588
-    new: 6648e120dd1a7a1d6eedea1b7dbe21108a189947
-  - ref: refs/tags/next-20181217
-    old: 0000000000000000000000000000000000000000
-    new: 6b400bdc726b777c947d801556253ea26aa3a7b7
+  - ref: refs/heads/locking/core
+    old: 80eb865768703c0f85a0603762742ae1dedf21f0
+    new: ee9bcad0f72b22814951d040a7186c20afeb1212
