@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Mon, 17 Dec 2018 09:01:21 -0000
-Message-Id: <160434983550.22617.11254583799253569042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 17 Dec 2018 09:01:25 -0000
+Message-Id: <160434983559.22617.17175962792344361700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/tags/v4.20-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 264cdddbff3029302e355cd7a00d7403e76dfa66
+  - ref: refs/heads/master
+    old: ea46a57df243f78a764c655dc0e1a51f59df3231
+    new: 865af2f01c848e25ec0f283aaf836c6d15e705cc
