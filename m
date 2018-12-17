@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Mon, 17 Dec 2018 22:08:28 -0000
-Message-Id: <160434985297.22617.10834511094754292117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Mon, 17 Dec 2018 22:10:43 -0000
+Message-Id: <160434985305.22617.15607930030424160594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/next-audit
-    old: e8f99458ae3d57134ef57dec5af88ad4c03be617
-    new: 8f696e1a9a8b687d15862d813f03752d80d95ecd
+  - ref: refs/heads/next-integrity
+    old: 5580b4a1a8ca85c53bd5b94c5d302e47dca3e5cb
+    new: c7f7e58fcbf33589f11bfde0506e076a00627e59
