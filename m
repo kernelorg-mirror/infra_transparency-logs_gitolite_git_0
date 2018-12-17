@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Mon, 17 Dec 2018 19:28:38 -0000
-Message-Id: <160434984977.22617.16235178888840412469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Mon, 17 Dec 2018 19:29:05 -0000
+Message-Id: <160434984985.22617.4991400285011232491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/fix-pt_regs-whitespace
-    old: d32f94f7ee2ae4efd42a367539bfdd8805c2eacf
-    new: 7566ec393f4161572ba6f11ad5171fd5d59b0fbd
+  - ref: refs/heads/tty-next
+    old: 9c96f401e91a4358eb4a5e227c1521dea1c20127
+    new: ec18f48bbc415bbdf6c9764603e2a18d5f04943d
