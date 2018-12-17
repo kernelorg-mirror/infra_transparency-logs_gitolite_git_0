@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 17 Dec 2018 23:38:01 -0000
-Message-Id: <160434985447.22617.11969035511807155915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Mon, 17 Dec 2018 23:42:25 -0000
+Message-Id: <160434985458.22617.12632121205123762363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: lucvoo
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/heads/Q31
-    old: 0000000000000000000000000000000000000000
-    new: 44479db0315dca98f4992b3b0372963c90fac946
+  - ref: refs/tags/v0.6.0-rc1
+    old: 15e21e115cfb220d81815e62c36ae6cc6e3b6fdf
+    new: ed67f4c4c08a64055b120dbbfc235ac8cb2e56b4
