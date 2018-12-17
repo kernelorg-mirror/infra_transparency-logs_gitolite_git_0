@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Mon, 17 Dec 2018 06:58:25 -0000
-Message-Id: <160434983266.22617.2835090366339652088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Mon, 17 Dec 2018 07:21:14 -0000
+Message-Id: <160434983273.22617.8955503246364108631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/linux-4.4.y-cip
-    old: 61da56556468a309e03e244c24ee3007fa74c13c
-    new: af3adf9f9c633ac0e1d68487d7fad22285dda8a3
+  - ref: refs/heads/next
+    old: 2b4b64840d7f6929213c0abce72eec7b7b784949
+    new: 8fc4a3d104a30618e19d986434cf584338f79e62
