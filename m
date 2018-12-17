@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Mon, 17 Dec 2018 00:35:43 -0000
-Message-Id: <160434983203.22617.586523469706830978@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.18
+Date: Mon, 17 Dec 2018 02:54:43 -0000
+Message-Id: <160434983211.22617.4372207472021210211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.18
 changes:
-  - ref: refs/heads/exynos-drm-next
-    old: 3b5129b3a7c62fdec9cc69b1b3f20917c36ab5d4
-    new: 272c1a9b493986a95219dce674c49877d98cf90f
+  - ref: refs/heads/master
+    old: b4496f0388be0095f72ea5e168451202ed6eb7cc
+    new: c4de41e6eef162a79db2514bfac570583c3eb85e
+  - ref: refs/tags/v4.18.22
+    old: 0000000000000000000000000000000000000000
+    new: c4de41e6eef162a79db2514bfac570583c3eb85e
