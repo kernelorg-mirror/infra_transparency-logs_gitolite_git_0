@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 17 Dec 2018 15:12:07 -0000
-Message-Id: <160434984209.22617.9352974922346227327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Mon, 17 Dec 2018 15:16:20 -0000
+Message-Id: <160434984217.22617.14444857817737752184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/efi-urgent
-    old: 72de3c7bd53997ccfc692a649dec470bcb189589
-    new: 58d4a1fd12f611707334d8f8fd60e3433f775345
+  - ref: refs/heads/tty-testing
+    old: 6d7f677a2afa1c82d7fc7af7f9159cbffd5dc010
+    new: 778ec49c14018730ec177bdd34b17e15e2e748b8
