@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 17 Dec 2018 15:18:21 -0000
-Message-Id: <160434984225.22617.12254266155978400330@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Mon, 17 Dec 2018 15:20:15 -0000
+Message-Id: <160434984235.22617.15347221703888743514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/tty-testing
-    old: 778ec49c14018730ec177bdd34b17e15e2e748b8
-    new: ec18f48bbc415bbdf6c9764603e2a18d5f04943d
+  - ref: refs/heads/for-next
+    old: 00a067cad396268632ce2ea84d5bf02af8ec59a6
+    new: 0000000000000000000000000000000000000000
