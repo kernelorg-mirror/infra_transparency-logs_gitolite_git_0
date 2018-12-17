@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 17 Dec 2018 07:24:56 -0000
-Message-Id: <160434983293.22617.2343706722333852826@gitolite.kernel.org>
+Date: Mon, 17 Dec 2018 07:25:28 -0000
+Message-Id: <160434983305.22617.17091780834476304885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/authenc-fixes
-    old: 0000000000000000000000000000000000000000
-    new: fc837cc4b92ecf63b0bc157c96b101ff48d89a6f
+  - ref: refs/heads/testing
+    old: 6e3ab56c6c9789448716f975effee78498ddd4b1
+    new: b48be1b89894f9b4572e3750d723323795f1fcbd
