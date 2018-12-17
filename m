@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Mon, 17 Dec 2018 23:35:58 -0000
-Message-Id: <160434985430.22617.10030083190692925666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 17 Dec 2018 23:36:00 -0000
+Message-Id: <160434985437.22617.10773889707282981934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: edc9d81754f320ff3de25584c5d3281e5b87f0a5
-    new: 4a894aeaebf69166e6344d8a82c2600a1d4c0d08
+  - ref: refs/heads/socfpga_for_next_s10_fixed_clk_fixes
+    old: 0e8123e241942a2cd70154bb2001106cdb955595
+    new: 69167c229420937cb03da581a4820bd71a137bb0
