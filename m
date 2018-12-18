@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dennis/percpu
-Date: Tue, 18 Dec 2018 17:04:38 -0000
-Message-Id: <160434986767.22617.15268719224960307841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 18 Dec 2018 17:10:29 -0000
+Message-Id: <160434986774.22617.3242405336441942125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dennis
-repo: pub/scm/linux/kernel/git/dennis/percpu
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: 0238df646e6224016a45505d2c111a24669ebe21
-    new: 7566ec393f4161572ba6f11ad5171fd5d59b0fbd
-  - ref: refs/heads/for-4.21
-    old: 0000000000000000000000000000000000000000
-    new: 6ab7d47bcbf0144a8cb81536c2cead4cde18acfe
+  - ref: refs/heads/next
+    old: e4e11cc0f81ee7be17d6f6fb96128a6d51c0e838
+    new: 627f444fd2c193d10e9f2e052a667d66e49a911d
