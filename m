@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Tue, 18 Dec 2018 17:31:47 -0000
-Message-Id: <160434986831.22617.12816567779416566983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 18 Dec 2018 17:37:53 -0000
+Message-Id: <160434986842.22617.4257399980145624145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/noclone-missing-frame-pointer
-    old: 7880914730f911dcc921a66dfab4ed42448378e0
-    new: f74493c253e4b3b62260260ba8f49f4c537a66ca
+  - ref: refs/heads/irq/core
+    old: c5f48c0a7aa1a8c82d81cdf27e63aa0a5544c6e6
+    new: ff3730a497cd636e53d4cac5cbb9652b76de9ef5
