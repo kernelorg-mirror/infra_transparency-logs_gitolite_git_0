@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 18 Dec 2018 21:59:38 -0000
-Message-Id: <160434987265.22617.2610685069763873459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 18 Dec 2018 22:03:22 -0000
+Message-Id: <160434987272.22617.17258304132818802762@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/timers/core
-    old: 07daef8b41e0d9e7802a448f6766504e7641a234
-    new: 615740fd6b0c44e6ba1beaa87ddbdf7ead57ecf4
+  - ref: refs/tags/perf-core-for-mingo-4.21-20181218
+    old: 0000000000000000000000000000000000000000
+    new: 28ddd03115b35fbc9287cba727e01d0e8f389610
