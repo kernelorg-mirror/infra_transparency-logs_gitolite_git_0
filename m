@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 18 Dec 2018 23:55:04 -0000
-Message-Id: <160434987568.22617.16174527608659541799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 18 Dec 2018 23:57:00 -0000
+Message-Id: <160434987576.22617.18245860592210596938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/renesas/i2c/core-pm-helpers
-    old: ee125c393e9400d1870b2cb17ead5407abaea2b8
-    new: d409c4a066ed362c63429c1eb06d9e6da0456691
+  - ref: refs/heads/master
+    old: 809c67059162e7ba85c61a83ad7547b4ffbb1e6e
+    new: a26d94bff4d5af7c9bf5d5e779282e2258966ec3
