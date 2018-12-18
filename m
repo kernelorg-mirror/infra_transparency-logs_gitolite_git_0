@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Tue, 18 Dec 2018 19:54:21 -0000
-Message-Id: <160434987053.22617.2056064042793519055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 18 Dec 2018 19:56:10 -0000
+Message-Id: <160434987065.22617.11041867030348040707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/master
-    old: fde9cd69a59f7ee405c87fff84bc08fa2a550e47
-    new: a915b982d8f5e4295f64b8dd37ce753874867e88
+  - ref: refs/tags/samsung-dt-4.21-2
+    old: 0000000000000000000000000000000000000000
+    new: ebb17f0285ee02cb67b5c4464a31b2244415e9eb
