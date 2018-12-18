@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 18 Dec 2018 16:09:25 -0000
-Message-Id: <160434986617.22617.3071087170906194259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Tue, 18 Dec 2018 16:10:21 -0000
+Message-Id: <160434986628.22617.12131230962060948984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/pci
-    old: 562774d542e9be84411de0233308da380256f631
-    new: d4ea2be7e8718ad6c1e5810bee6bdf5a0b8f31b8
-  - ref: refs/tags/for_autotest
-    old: 09e2a32f0795c85973ba7da00243dafbef4ffe32
-    new: 500523b0e9b84b826e3ab581a8f38204ca4ebc5e
-  - ref: refs/tags/for_autotest_next
-    old: 09e2a32f0795c85973ba7da00243dafbef4ffe32
-    new: 500523b0e9b84b826e3ab581a8f38204ca4ebc5e
-  - ref: refs/tags/for_upstream
-    old: 09e2a32f0795c85973ba7da00243dafbef4ffe32
-    new: 500523b0e9b84b826e3ab581a8f38204ca4ebc5e
+  - ref: refs/heads/master
+    old: 6ddb36c3a9686df1cca2f4d06518395f1eb9d5cc
+    new: cec6b0312403a8bb51262e73ba21d00e4e97908a
