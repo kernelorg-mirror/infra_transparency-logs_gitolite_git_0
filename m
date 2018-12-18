@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Tue, 18 Dec 2018 09:11:48 -0000
-Message-Id: <160434985752.22617.13885914547854654184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Tue, 18 Dec 2018 09:23:51 -0000
+Message-Id: <160434985760.22617.14240863827788703797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
   - ref: refs/heads/for-next
-    old: 07c17732bd687567802aaa5fa5c101c2776565d1
-    new: bf0d228f0e826430b9cf16cc9f057d59f1d14a45
+    old: c72a7f5153292f241aecd290d103c39a9ace4a23
+    new: bd0ab5efe8eccef387678a894804fad39fe5bc8c
+  - ref: refs/heads/for-4.21/upstream
+    old: 0000000000000000000000000000000000000000
+    new: 5f30b2e823484ce6a79f2b59901b6351c15effa6
