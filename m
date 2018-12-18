@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 18 Dec 2018 17:16:20 -0000
-Message-Id: <160434986788.22617.7176491012547782783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 18 Dec 2018 17:17:28 -0000
+Message-Id: <160434986799.22617.17552577487426171028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: b12c97d45cd061862b79fe02aa41a73d685ec7a1
-    new: 77c7a7b3e7da2c97c182c7e57a16d16c6b555c24
+  - ref: refs/heads/next
+    old: 627f444fd2c193d10e9f2e052a667d66e49a911d
+    new: b726f4a4a33ac9bc3fc162e6be17736bdbb61f6d
