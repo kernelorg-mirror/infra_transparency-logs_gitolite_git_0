@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Tue, 18 Dec 2018 13:45:07 -0000
-Message-Id: <160434986178.22617.13286422069854283678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 18 Dec 2018 13:46:48 -0000
+Message-Id: <160434986187.22617.1201035779016317601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 105e0815ee9fc6e77cac2b1925650029f7106de9
-    new: 1cf02bb504bdb0e3a54e52e173cf48d1928a00ce
+    old: ed5688a97addcb1f7b012c8f7ab68fcd69c47d2b
+    new: aad7ed9a6d5a2e6d6b55abab21eb19e1f7ba5f72
