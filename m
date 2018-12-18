@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 18 Dec 2018 22:04:26 -0000
-Message-Id: <160434987283.22617.76043358139670657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 18 Dec 2018 22:11:21 -0000
+Message-Id: <160434987295.22617.6844611057450171161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/perf/core
-    old: faacc1728fd847c11f5d1e23cb688d450998c94a
-    new: 89a0948984896352cac1ebe079cb3d64d6c3adc6
+  - ref: refs/heads/master
+    old: a137401d85129953a1713d443216eb6b1074c12e
+    new: a38d1107f937ca95dcf820161ef44ea683d6a0b1
