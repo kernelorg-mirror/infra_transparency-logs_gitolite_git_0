@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 19 Dec 2018 07:43:55 -0000
-Message-Id: <160434988044.22617.12956490844851937927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Wed, 19 Dec 2018 07:48:18 -0000
+Message-Id: <160434988051.22617.1013174577960679549@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/master
-    old: 285053b5a4c0204840fb92cfaba06352718e2eed
-    new: 02fc169594e96f7c51c4f23114e12b7a18e85a0a
-  - ref: refs/tags/next-20181219
-    old: 0000000000000000000000000000000000000000
-    new: 22e4d807e53fec1ce16120567efe090b4e8456cc
+  - ref: refs/heads/next
+    old: 1c2518e8d786cec4d7d0ef9f5401ba6873ab7aca
+    new: 7aedd9d48f2a8332c2c51a40d2dca8c097f0dcdb
