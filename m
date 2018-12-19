@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
-Date: Wed, 19 Dec 2018 04:35:20 -0000
-Message-Id: <160434987808.22617.5162861187280409705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 19 Dec 2018 04:45:01 -0000
+Message-Id: <160434987818.22617.1428317910751970137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/vm-scalability
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: f9bbfa8ea722559f2fac4c2b14057c6a58658d70
-    new: 421cf7db2b44ac9eb508840bcbfbb6076c8d90a6
+  - ref: refs/tags/mkp-scsi-queue
+    old: 652126556e5af8cc65d20894232fb8d230e61c1d
+    new: d5c58cb42b6e689f29d711e2a00b8ca6a72b5db9
