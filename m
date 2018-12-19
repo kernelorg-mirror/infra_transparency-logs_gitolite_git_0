@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Wed, 19 Dec 2018 15:06:55 -0000
-Message-Id: <160434988794.22617.11173851210870293859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
+Date: Wed, 19 Dec 2018 15:11:57 -0000
+Message-Id: <160434988803.22617.15974923082054968128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: ash
+repo: pub/scm/linux/kernel/git/ash/stm
 changes:
-  - ref: refs/heads/kconfig
-    old: 991cdf9dbd1a3725cb860fff097ef16e9bf42a6a
-    new: 39ae43aa932366b34052af25b597294393a7139a
+  - ref: refs/tags/intel_th-fixes-for-greg-20181219
+    old: 0000000000000000000000000000000000000000
+    new: 207ff94c8a7c4cdc44ee6b5ed963556201381374
