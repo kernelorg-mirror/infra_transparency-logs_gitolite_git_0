@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-lora
-Date: Wed, 19 Dec 2018 02:32:22 -0000
-Message-Id: <160434987777.22617.4129959019423212269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Wed, 19 Dec 2018 03:13:28 -0000
+Message-Id: <160434987787.22617.16753753574719808023@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-lora
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/lora-next
-    old: b9503f9f28b0128795e0e9826a7263f2e71d8975
-    new: 95638bc07ff6242524abf400fa9880d0ad842b7c
+  - ref: refs/heads/master
+    old: 461a0aad6c95e131e02eb259d17f74a8917dc536
+    new: acabd752de867532eec418ef0e62bc7c65706f28
