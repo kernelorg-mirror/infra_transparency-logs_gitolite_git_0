@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Wed, 19 Dec 2018 09:37:57 -0000
-Message-Id: <160434988220.22617.12902100681628685112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 19 Dec 2018 09:38:12 -0000
+Message-Id: <160434988230.22617.8226477018123996507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/sunxi-dt-for-4.21-2
-    old: 0000000000000000000000000000000000000000
-    new: 3c4533cbd9e0a5efef57187e27c4b643b8ccf103
-  - ref: refs/tags/sunxi-dt64-for-4.21-2
-    old: 0000000000000000000000000000000000000000
-    new: 1822a7374d9c8de82eecd6df90af176044f294ad
+  - ref: refs/heads/bleeding-edge
+    old: a93878bc08710765751a1e27adafc78656fc7280
+    new: a475dba2863a551df1eee9e265a6f100eaa30478
+  - ref: refs/heads/linux-next
+    old: 8e10d25f1db2842deb0e2c1e355cea5e1b952cf9
+    new: 635e69d15509617205e389e670a79dd572262f52
+  - ref: refs/heads/testing
+    old: 8e10d25f1db2842deb0e2c1e355cea5e1b952cf9
+    new: 635e69d15509617205e389e670a79dd572262f52
