@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
-Date: Wed, 19 Dec 2018 16:56:09 -0000
-Message-Id: <160434989064.22617.12189114218601882729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 19 Dec 2018 17:04:18 -0000
+Message-Id: <160434989075.22617.12563259860178033619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/asm-generic
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/asm-generic
-    old: b7d624ab431227af376787148cd7d474088c03aa
-    new: 2b3c5a99d5f314960e00950c1782eac9361de30f
+  - ref: refs/heads/wip/jgg-for-next
+    old: e00b64f7c54c4cbd88143bbd43e7c3d61a090e5c
+    new: 0000000000000000000000000000000000000000
