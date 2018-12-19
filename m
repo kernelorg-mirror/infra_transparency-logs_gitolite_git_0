@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Wed, 19 Dec 2018 21:16:13 -0000
-Message-Id: <160434989795.22617.10183892316298891952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 19 Dec 2018 21:17:22 -0000
+Message-Id: <160434989802.22617.7299759042311629850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/net-next
-    old: 55153a1aba2370d7a23691c802070aaddd160600
-    new: 3ebbb26cbc4e8dbf1eb88712c9fa49de9096e121
+  - ref: refs/heads/next
+    old: 8c5e14f438b8cee47ff01fc1cadd15e3eed44b59
+    new: e9f2e05a5f19ce2a21d79c765fd6bb7c03d4aaeb
