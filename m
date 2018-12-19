@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Wed, 19 Dec 2018 08:43:08 -0000
-Message-Id: <160434988115.22617.1163390633867296452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Wed, 19 Dec 2018 08:47:40 -0000
+Message-Id: <160434988126.22617.2003614841913883248@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/tags/mac80211-for-davem-2018-12-19
-    old: 0000000000000000000000000000000000000000
-    new: 12cd5c4355a6c2027083542adc8a8cd0ea3a7fb8
+  - ref: refs/heads/char-misc-testing
+    old: 2701e804f00f79823f69f37c87fef171ac345484
+    new: 3ad20fe393b31025bebfc2d76964561f65df48aa
