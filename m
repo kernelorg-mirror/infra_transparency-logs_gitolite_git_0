@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 19 Dec 2018 21:14:22 -0000
-Message-Id: <160434989780.22617.1434345525209198532@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 19 Dec 2018 21:15:26 -0000
+Message-Id: <160434989787.22617.15738112378806779681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/wip/dl-for-next
-    old: c9e585ebdc28a334b8100e560c9aaad6d4525a6e
-    new: f88a625fb533011fc801be05cba17e5ae69002b2
+  - ref: refs/heads/queue
+    old: 8c5e14f438b8cee47ff01fc1cadd15e3eed44b59
+    new: d4b3e544e2dbbe62a632fd9ec5dc94c75f610de0
