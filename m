@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Wed, 19 Dec 2018 08:33:05 -0000
-Message-Id: <160434988074.22617.5203646462788534576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Wed, 19 Dec 2018 08:37:46 -0000
+Message-Id: <160434988081.22617.1694802317078859800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/queue
-    old: 0c4011a2150b6d177cdd06c887615594a4693179
-    new: 58c7aaddae2c4de263a340cf26939ea7108ae1d5
+  - ref: refs/tags/mac80211-for-davem-2018-12-19
+    old: 6adf6958e70d8e43450f199a67df9b8c701435c1
+    new: 0000000000000000000000000000000000000000
