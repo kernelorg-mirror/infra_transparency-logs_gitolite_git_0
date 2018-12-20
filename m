@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Thu, 20 Dec 2018 20:41:50 -0000
-Message-Id: <160434992416.22617.17383264725348444191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 20 Dec 2018 20:47:31 -0000
+Message-Id: <160434992427.22617.14322830127348033557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/Q33
-    old: 0000000000000000000000000000000000000000
-    new: 7137da19ff622a80c07afb57e5a79794f0d7d54d
-  - ref: refs/heads/Q34
-    old: 0000000000000000000000000000000000000000
-    new: 23f31918424d8f97e1b3935b62af7a60e39ddd26
-  - ref: refs/heads/Q35
-    old: 0000000000000000000000000000000000000000
-    new: 873247bd9eccbe2992389c8a9b27cb1d66db67ab
+  - ref: refs/heads/watchdog-next
+    old: dd6ff647ea5c2f27e03fa048d2fac196ef3bf214
+    new: 7584ba577f8637ee795aba34da90359bc4a7bf7d
