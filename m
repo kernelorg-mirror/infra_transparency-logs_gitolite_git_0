@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 20 Dec 2018 06:10:22 -0000
-Message-Id: <160434990589.22617.4791509791072204451@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
+Date: Thu, 20 Dec 2018 06:19:40 -0000
+Message-Id: <160434990596.22617.6495945061692306827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/vm-scalability
 changes:
-  - ref: refs/heads/mlx5-next
-    old: 2acc7957dbc354f3349261c2ebc6f56aff5829e7
-    new: 71bef2fd583be4a5e414faf193fc243f8447c51b
+  - ref: refs/heads/master
+    old: e450fd7d7ff0e71915f3d853a60f3c276f0355a9
+    new: dc492380339cd9aaa5dc225309667e008e960eb3
