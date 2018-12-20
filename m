@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 20 Dec 2018 16:29:38 -0000
-Message-Id: <160434991685.22617.16834753615356498715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Thu, 20 Dec 2018 16:29:41 -0000
+Message-Id: <160434991698.22617.14876455099434504599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/master
-    old: 9df95e8ec568f98d89fe2c72342714296ac6ce27
-    new: d70f4ece9da12b7319a87d02d33a89353268c689
+  - ref: refs/heads/for-next
+    old: a9d25bde1e9b24161dd798e1d23eb7eb9674012a
+    new: 86d163dbfe2ac0b30fbb6e256301abbfa9e4549e
