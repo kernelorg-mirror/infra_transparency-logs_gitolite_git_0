@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Thu, 20 Dec 2018 17:51:03 -0000
-Message-Id: <160434992030.22617.10028610827648033817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 20 Dec 2018 17:53:08 -0000
+Message-Id: <160434992038.22617.1368559469487384496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/test-syscalls
-    old: 99bf73ebf9c4193dbcc5331b29d316a89ada43d1
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/perf/core
+    old: ca46afdb2754dbb4a5d5772332fa16957d9bc618
+    new: 883f4def8b77e6870ce42be279564cca0256c611
