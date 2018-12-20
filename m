@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Thu, 20 Dec 2018 21:50:28 -0000
-Message-Id: <160434992495.22617.15121618338866018703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 20 Dec 2018 22:20:23 -0000
+Message-Id: <160434992505.22617.10306111396224418002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/next
-    old: e701f3bfc61c816c64c62ee9ea85567de2c62e32
-    new: d481ff76642365cb8605c27224bcb771e639b6ee
+  - ref: refs/heads/master
+    old: d70f4ece9da12b7319a87d02d33a89353268c689
+    new: 77ea5f4cbe2084db9ab021ba73fb7eadf1610884
