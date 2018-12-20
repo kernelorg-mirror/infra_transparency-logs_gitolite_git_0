@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 20 Dec 2018 16:42:09 -0000
-Message-Id: <160434991753.22617.3404369881899805252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Thu, 20 Dec 2018 16:53:48 -0000
+Message-Id: <160434991764.22617.1041187142796701908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/next/defconfig
-    old: d9678adbe733a770428a98651beaa2817d503ed3
-    new: 82c7b351be3fad005ba38a26f7f1ab7f0841e505
+  - ref: refs/heads/for-next
+    old: cac09f066f0f2e8bda0d6a05a7ef727beb81cba7
+    new: e820d55cb99dd93ac2dc949cf486bb187e5cd70d
