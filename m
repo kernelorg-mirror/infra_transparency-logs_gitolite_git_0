@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 20 Dec 2018 15:31:47 -0000
-Message-Id: <160434991368.22617.306069216485619254@gitolite.kernel.org>
+Date: Thu, 20 Dec 2018 15:32:32 -0000
+Message-Id: <160434991375.22617.15424914376252332433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/xilinx/dt64
+  - ref: refs/heads/xilinx/dt
     old: 0000000000000000000000000000000000000000
-    new: d1d4445abffb2b17e841d37b555b6f1364b571c1
+    new: ac1e507fe61db9aacb3d6f2c57f095c1cb3cbacb
