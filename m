@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 20 Dec 2018 18:26:14 -0000
-Message-Id: <160434992226.22617.3980512938781268632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Thu, 20 Dec 2018 18:29:20 -0000
+Message-Id: <160434992237.22617.100774798566667457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/pci
-    old: d3639483d7d9b2291c93e11571f75367cfb5f28e
-    new: 47748bbba24d4f4680b77da3dc5b4da531cd17d4
-  - ref: refs/tags/for_autotest
-    old: 0e9d381cf9d4a657a52971dc91459d86d3556120
-    new: d0cbd35ca0525eeb1ff1de277be8e1b3cf37e7bc
-  - ref: refs/tags/for_autotest_next
-    old: 0e9d381cf9d4a657a52971dc91459d86d3556120
-    new: d0cbd35ca0525eeb1ff1de277be8e1b3cf37e7bc
-  - ref: refs/tags/for_upstream
-    old: 0e9d381cf9d4a657a52971dc91459d86d3556120
-    new: d0cbd35ca0525eeb1ff1de277be8e1b3cf37e7bc
+  - ref: refs/heads/turbostat
+    old: f5a4c76ad7de96d47baef3d8810a88b10d60ec82
+    new: ea5bd145bc5a8d60227d9871c0759d9df01ebaa5
