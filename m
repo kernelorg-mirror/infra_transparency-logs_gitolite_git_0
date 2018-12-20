@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 20 Dec 2018 16:00:15 -0000
-Message-Id: <160434991503.22617.13946513998317909391@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 20 Dec 2018 16:00:24 -0000
+Message-Id: <160434991515.22617.16533664753636496182@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/samsung/dt-2
-    old: 0000000000000000000000000000000000000000
-    new: 8ac686d7dfed721102860ff2571e6b9f529ae81a
+  - ref: refs/heads/for-4.21
+    old: 079e7f8709bb41cd0dc13efaffb24a0f17841955
+    new: 916d9802e4b0723c1e4650e58e04c0259c14b85c
