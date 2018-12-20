@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Thu, 20 Dec 2018 17:20:22 -0000
-Message-Id: <160434991918.22617.10732414805617945180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 20 Dec 2018 17:21:03 -0000
+Message-Id: <160434991927.22617.4677065836107044143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 8b2ea19276f0a11c95a807c609c6f0effccd9ac6
-    new: c579ec14a753a90f7f624ef0ee22053397d27c8f
+  - ref: refs/heads/rawhide
+    old: 2780cd428bef37e94285f4f611daa1748bfc5a4e
+    new: 0a82db7460b41e76b58215b261a964366924e5c5
+  - ref: refs/tags/kernel-4.20.0-0.rc7.git1.1.fc30
+    old: 0000000000000000000000000000000000000000
+    new: 0a82db7460b41e76b58215b261a964366924e5c5
