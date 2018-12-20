@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Thu, 20 Dec 2018 09:16:44 -0000
-Message-Id: <160434990891.22617.10615570303905695706@gitolite.kernel.org>
+Date: Thu, 20 Dec 2018 09:17:41 -0000
+Message-Id: <160434990900.22617.7320556690391373897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: iwamatsu
 repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/tags/v4.4.154-cip28-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 5fd678a18b27eadec6c0555aae608abdec30f013
+  - ref: refs/heads/linux-4.4.y-cip-rebase
+    old: 68a87701afbac0a5aacf1292eef1a66ae4478657
+    new: 2305ca6572da6ebe6760f77aa7d271ae5112fbc0
