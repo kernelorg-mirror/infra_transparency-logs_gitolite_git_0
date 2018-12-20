@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Thu, 20 Dec 2018 18:22:33 -0000
-Message-Id: <160434992193.22617.7162970033010526243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Thu, 20 Dec 2018 18:24:23 -0000
+Message-Id: <160434992204.22617.10332766881619638420@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/dev-queue
-    old: d9e7d47a0a33e9074b74bb4b595c65f6b834c2e4
-    new: 2e445cfb7c2b76f0da757193e9c8b8e87d9dc9b4
+  - ref: refs/heads/master
+    old: e0a7cb74d2100bb1e48a2f6cf6678265f03e5135
+    new: 472256d3c57bef53250686d55bd011f5dab4b657
