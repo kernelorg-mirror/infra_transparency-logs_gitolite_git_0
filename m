@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Thu, 20 Dec 2018 13:32:58 -0000
-Message-Id: <160434991172.22617.8439598843003349043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Thu, 20 Dec 2018 13:35:58 -0000
+Message-Id: <160434991183.22617.7536642556530138675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/tags/sti-soc-for-v4.21-round1
+  - ref: refs/heads/fsnotify
+    old: 5b03a472b4e39c4e107d29543fd968c8abc3c873
+    new: ac9498d6864495c3e5e4439300111d7b61a35fea
+  - ref: refs/tags/fsnotify_for_v4.20-rc8
     old: 0000000000000000000000000000000000000000
-    new: b4144942a67f8400896761a098494ea726e27da6
+    new: 042165f198f8f2d09460d22ee7850f9171b47764
