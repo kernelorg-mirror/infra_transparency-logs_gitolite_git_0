@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Fri, 21 Dec 2018 19:15:54 -0000
-Message-Id: <160434994122.22617.18096698975491287819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Fri, 21 Dec 2018 19:24:47 -0000
+Message-Id: <160434994131.22617.1082124707411291750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 75bf8a2a2f6b0def50009a631ea2f22f0143ba6c
-    new: aa74be6eeade1caf3ef945ff1812059f3d7dc947
+  - ref: refs/heads/master
+    old: cf76c364a1e1e5224af80edf70a1e3023e1fcf8c
+    new: d430aff8cd0c57502d873909c184e3b5753f8b88
