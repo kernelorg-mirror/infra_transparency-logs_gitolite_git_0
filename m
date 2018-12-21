@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 21 Dec 2018 00:47:11 -0000
-Message-Id: <160434992714.22617.10082305657794175547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Fri, 21 Dec 2018 01:04:49 -0000
+Message-Id: <160434992723.22617.1107383435457564670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/droid4-pending-mdm-v4.20
-    old: f5a5d2303c3494490a563b3f11aa08291a87217c
-    new: 8444f7a0aae68f0cd3f0b45ceb73e463e246c449
+  - ref: refs/heads/libnvdimm-pending
+    old: c8b57374793ea05bf9c4e04fb6373c9967ae09d4
+    new: 3cf99b672c735a27047530fea8fd32a0d3b9da69
