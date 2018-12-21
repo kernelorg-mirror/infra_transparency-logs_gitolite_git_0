@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 21 Dec 2018 11:03:36 -0000
-Message-Id: <160434993118.22617.10248591941604165279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 21 Dec 2018 11:28:02 -0000
+Message-Id: <160434993125.22617.1215201972821889229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/ras-core-for-linus
-    old: 711f76a328cbe5b49164bb14bcb593fa52102051
-    new: 72a8f089c382c078f8c7c1c759cb726de80d4284
+  - ref: refs/heads/queue
+    old: c6ad45973380af5ef43b708a54d7475d93f86638
+    new: 5da052cb48510198b4b716c549bc2cb96b674c1b
