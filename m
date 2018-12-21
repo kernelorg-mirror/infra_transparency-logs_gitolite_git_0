@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Fri, 21 Dec 2018 16:27:37 -0000
-Message-Id: <160434993771.22617.1128608045139893804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Fri, 21 Dec 2018 16:28:26 -0000
+Message-Id: <160434993778.22617.125599391541526913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,71 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/tags/riscv-for-linus-4.19-rc3
-    old: 0000000000000000000000000000000000000000
-    new: c9d130ec1af93c9b56747efe69bb54356665e1cf
-  - ref: refs/tags/riscv-for-linus-4.19-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 491d57b3cc7388a38af56006134b939fdab0c0ff
-  - ref: refs/tags/riscv-for-linus-4.19-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 04829bf92452e27fe988218828f31e067235f473
-  - ref: refs/tags/riscv-for-linus-4.20-mw0
-    old: 0000000000000000000000000000000000000000
-    new: 7270cccb8623cafe927dc64ac3f68ae3563bedd5
-  - ref: refs/tags/riscv-for-linus-4.20-mw1
-    old: 0000000000000000000000000000000000000000
-    new: b3225f0a43b22c9f06aa309704b95ef178c44b06
-  - ref: refs/tags/riscv-for-linus-4.20-mw2
-    old: 0000000000000000000000000000000000000000
-    new: 03cc8fbbee97e23634437b3f2f8914a2f6762a59
-  - ref: refs/tags/riscv-for-linus-4.20-mw3
-    old: 0000000000000000000000000000000000000000
-    new: 4ed7b7733a486cffe47d8b774e7233f20f81fd08
-  - ref: refs/tags/riscv-for-linus-4.20-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 92009f7577ff06206b86a659c2e28155647c41a0
-  - ref: refs/tags/riscv-for-linus-4.20-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 7262f7f32e0ea96348f1cab4487d5e2bf36143d2
   - ref: refs/tags/riscv-for-linus-4.21-mw1
     old: 0000000000000000000000000000000000000000
     new: 95dd7712811ed79685e066bd506df5e9cd9da0e3
-  - ref: refs/tags/v4.19
-    old: 0000000000000000000000000000000000000000
-    new: 2241b8bcf2b5f1b01ebb1cbd1231bbbb72230064
-  - ref: refs/tags/v4.19-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f703a4f77147a05a73d889992bd6b02a152d84d6
-  - ref: refs/tags/v4.19-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 549008abfd88f89951ac70c8bf78a27a726d7478
-  - ref: refs/tags/v4.19-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5f552f3827718b54ef7a5737d4915258cccdff65
-  - ref: refs/tags/v4.19-rc5
-    old: 0000000000000000000000000000000000000000
-    new: cb786f94f5dacf1c20dc0b1f6b0c11edaa791554
-  - ref: refs/tags/v4.19-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ee3051afbc525f33f4a921c971290cf3bb264fba
-  - ref: refs/tags/v4.19-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 8c7d64c58fc97a3db97d6f2f6c30c6a70b55cc45
-  - ref: refs/tags/v4.19-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9b6bcb55ef5b3293c6bb647dbbe4d14f8082dfda
-  - ref: refs/tags/v4.20-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 29d82febb3f92e64c1c4826be4c130804c50707e
-  - ref: refs/tags/v4.20-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f615b81baa686db72c59f3a4e5ad953cbdf6b9d7
-  - ref: refs/tags/v4.20-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b9f688725cc0236a778e942fe4da2edd706a33af
   - ref: refs/tags/v4.20-rc4
     old: 0000000000000000000000000000000000000000
     new: e8bc1380f83ffb81f6c4faccf38beba81b905a57
