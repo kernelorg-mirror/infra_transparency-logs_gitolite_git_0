@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Fri, 21 Dec 2018 22:51:40 -0000
-Message-Id: <160434994712.22617.10124372994308560756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
+Date: Fri, 21 Dec 2018 22:53:15 -0000
+Message-Id: <160434994722.22617.8894211372915922550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: sstabellini
+repo: pub/scm/linux/kernel/git/sstabellini/xen
 changes:
-  - ref: refs/tags/v4.20-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cba6e81694201f001b4aa80c0366db5b6091666d
-  - ref: refs/tags/v4.20-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 264cdddbff3029302e355cd7a00d7403e76dfa66
+  - ref: refs/heads/pvcalls-fixes-4.21
+    old: 207e7d63f70e62aa7b4a512187ff3a6e5d5fd996
+    new: 5364d77f37c79e69228ef970a4c7cb2f8ba357b8
