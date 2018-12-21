@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 21 Dec 2018 12:19:52 -0000
-Message-Id: <160434993150.22617.16166693536334891876@gitolite.kernel.org>
+Date: Fri, 21 Dec 2018 12:26:27 -0000
+Message-Id: <160434993158.22617.7742881804645764764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/x86-urgent-for-linus
-    old: ac3e233d29f7f77f28243af0132057d378d3ea58
-    new: 6ac389346e6964e1f6a1c675cebf8bd0912526a5
+  - ref: refs/heads/locking-urgent-for-linus
+    old: b987ffc18fb3b3b76b059aa9e372dbee26f7c4f2
+    new: da791a667536bf8322042e38ca85d55a78d3c273
