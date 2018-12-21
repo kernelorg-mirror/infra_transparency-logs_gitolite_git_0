@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Fri, 21 Dec 2018 13:16:23 -0000
-Message-Id: <160434993468.22617.7627856402611374176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 21 Dec 2018 13:23:10 -0000
+Message-Id: <160434993479.22617.7189666835501685677@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/notes/signatures/tar
-    old: 4f16df088a3297656c904f8a48494c541ce8d7c5
-    new: 5377076b3489c67b49ac2fe31313256766318a86
+  - ref: refs/heads/next
+    old: 57d5edfe640edaaece9208cdbd7f464d255785cd
+    new: c9aff04c11367d088ecd808501ab372a3248bd5f
+  - ref: refs/heads/queue
+    old: 57d5edfe640edaaece9208cdbd7f464d255785cd
+    new: c9aff04c11367d088ecd808501ab372a3248bd5f
