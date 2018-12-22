@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 21 Dec 2018 23:40:44 -0000
-Message-Id: <160434994771.22617.5404673557557083803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Sat, 22 Dec 2018 00:35:55 -0000
+Message-Id: <160434994781.22617.3313973423646845905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/hwmon-next
-    old: f9facc24a6441d6a82d6cca942b162a394ecba66
-    new: 9aa3aa15f4c2f74f47afd6c5db4b420fadf3f315
+  - ref: refs/heads/mkfs-dev
+    old: 08bdc2954f63be543aea04234c3e5b2008e8aeff
+    new: d572235476657e37f8317d2f3bbfd614475d0fcc
