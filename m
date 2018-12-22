@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sat, 22 Dec 2018 02:12:19 -0000
-Message-Id: <160434994839.22617.78807713780166639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sat, 22 Dec 2018 02:19:57 -0000
+Message-Id: <160434994849.22617.16179952005957173499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/fscrypt-key-mgmt-improvements-v2__WIP
-    old: a0c38a3559e73256e78ecd79be65e1c91e2bcf2b
-    new: 11efc36437c6faad65be01ea05b505ad291eb1e3
+  - ref: refs/heads/misc
+    old: 1923f851eb0baa79d11cd0574c6100c2de840d75
+    new: da7903092b880b25971ca9103cb0b934a44ace2b
