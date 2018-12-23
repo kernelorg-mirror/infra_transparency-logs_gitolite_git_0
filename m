@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
-Date: Sun, 23 Dec 2018 08:11:12 -0000
-Message-Id: <160434995403.22617.5991182056459127387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sun, 23 Dec 2018 08:46:32 -0000
+Message-Id: <160434995411.22617.628853981994392336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/bcache-patches
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: 42f313fef4a5cfcdc959024516ed268fa7d27f3f
-    new: 00d41ecb6c43bcb23982c29485b10ce62e14e8de
+  - ref: refs/tags/kvm-4.21-1
+    old: 0000000000000000000000000000000000000000
+    new: 8a753929f77ecf43514ecff8b3273b2c603c6ab2
