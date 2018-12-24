@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 24 Dec 2018 18:30:10 -0000
-Message-Id: <160434996288.22617.12221758873370073244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 24 Dec 2018 18:48:13 -0000
+Message-Id: <160434996300.22617.2998491320696764332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/Q42
+  - ref: refs/heads/m68k-v4.20
     old: 0000000000000000000000000000000000000000
-    new: e6c332fd329467cacb89311471d1db3026b27b46
+    new: 2413cc90325f87e1009ca5dbc165f1725e105e9f
