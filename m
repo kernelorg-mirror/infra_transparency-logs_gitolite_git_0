@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Mon, 24 Dec 2018 16:38:44 -0000
-Message-Id: <160434996262.22617.13895566617840890462@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Mon, 24 Dec 2018 17:15:41 -0000
+Message-Id: <160434996271.22617.6689746499463432568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/mkfs-dev
-    old: f16f8a1ebb8c88cab5ea8456f92a748aa4e461f2
-    new: 9a9a6173a2e5653720961113d67789c31a602c71
+  - ref: refs/tags/scsi-misc
+    old: 54f8b40f979f5bbdf9a595ffd999c594e0c608c3
+    new: c6aabd6119441e2a4ca1f44ba5a523a732e1ade5
