@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
-Date: Mon, 24 Dec 2018 08:53:38 -0000
-Message-Id: <160434995965.22617.4509636927166158849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 24 Dec 2018 09:17:25 -0000
+Message-Id: <160434995973.22617.1157524641444501548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/vm-scalability
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
   - ref: refs/heads/master
-    old: cd94b0c6f56b7dd6369b7b82ebb29751c8161159
-    new: f0a9b1a3d618d1c072bf48da4dbb133e78cc0380
+    old: f5d582777bcb1c7ff19a5a2343f66ea01de401c6
+    new: 8fe28cb58bcb235034b64cbbb7550a8a43fd88be
+  - ref: refs/heads/v4.22-clk/next
+    old: 70e6e2983473aab8a5e318d1352668052b86637e
+    new: 028680c1cd79ad2bcdd69311a4723594a81e95cc
