@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
-Date: Mon, 24 Dec 2018 10:57:40 -0000
-Message-Id: <160434996055.22617.9952059346322484173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Mon, 24 Dec 2018 11:12:41 -0000
+Message-Id: <160434996064.22617.7409946595356591719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/vm-scalability
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: f0a9b1a3d618d1c072bf48da4dbb133e78cc0380
-    new: 63281524a22596e7ccf8895453c44bf3b75bb38d
+  - ref: refs/heads/for-next
+    old: e6bef0b113a5626e208684e7875e72fc3b3449ba
+    new: e94b815524f83536415d7d59cc1833ad05934d97
