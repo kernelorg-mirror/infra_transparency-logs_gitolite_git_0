@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 26 Dec 2018 13:50:25 -0000
-Message-Id: <160434996959.22617.5751725327481017712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Wed, 26 Dec 2018 14:09:09 -0000
+Message-Id: <160434996966.22617.13362149656304091171@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 0000000000000000000000000000000000000000
-    new: 689fea583bb3680088f81691d6dd6ced9d2b9a5a
+  - ref: refs/heads/mount-cleanups-testing
+    old: 46a758a38082aa9fadbb50895cad2cfd98f8577a
+    new: 23315e8d486e928510c3c247a74254eedb899f7a
