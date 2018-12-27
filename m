@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Thu, 27 Dec 2018 01:02:48 -0000
-Message-Id: <160434997291.22617.11653481873492552346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/linux
+Date: Thu, 27 Dec 2018 01:34:16 -0000
+Message-Id: <160434997302.22617.5218439295511930756@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/linux
 changes:
-  - ref: refs/heads/master
-    old: e61efff4ae94f4509707a5e03f8edb6455f490e1
-    new: c79b411eaa7257204f89c30651c45cea22278769
+  - ref: refs/heads/ept-idle-v2-4.20
+    old: 0000000000000000000000000000000000000000
+    new: 5c5789c0ef923751860559458c97fb6d840ebbf7
