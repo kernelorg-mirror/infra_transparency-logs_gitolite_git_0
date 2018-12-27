@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Thu, 27 Dec 2018 19:23:09 -0000
-Message-Id: <160434997546.22617.1048537393960154668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 27 Dec 2018 20:26:44 -0000
+Message-Id: <160434997557.22617.7630128685252060480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/devicetree-for-4.21
-    old: 0000000000000000000000000000000000000000
-    new: a7f136fdbca8aff389c960b7ca4c003b3879f9ab
+  - ref: refs/heads/v4.22-clk/next
+    old: 028680c1cd79ad2bcdd69311a4723594a81e95cc
+    new: 2c487515f0ed14d194d1024e61e75751ab93f0c4
