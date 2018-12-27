@@ -1,31 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 27 Dec 2018 12:12:33 -0000
-Message-Id: <160434997461.22617.14370475104991072459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 27 Dec 2018 12:35:45 -0000
+Message-Id: <160434997473.22617.15167632549367765623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/v3.18.131
+  - ref: refs/heads/rawhide
+    old: 0a82db7460b41e76b58215b261a964366924e5c5
+    new: 716e8a08775a6bfa9ca16f7c3eb447232cb07595
+  - ref: refs/tags/kernel-4.21.0-0.rc0.git1.1.fc30
     old: 0000000000000000000000000000000000000000
-    new: fad7f7bc5d9d56bf1090b00c4ab962722cae3251
-  - ref: refs/tags/v4.14.90
-    old: 0000000000000000000000000000000000000000
-    new: 79077cb78974efa9b2ec24d50b5fd8dbebb415a3
-  - ref: refs/tags/v4.19.12
-    old: 0000000000000000000000000000000000000000
-    new: 20caa1d153c1508d9fb8ca7a9e452d9dbf3d2544
-  - ref: refs/tags/v4.20
-    old: 0000000000000000000000000000000000000000
-    new: 012caf0bb40788cf3c7b876bababe810007b9996
-  - ref: refs/tags/v4.4.169
-    old: 0000000000000000000000000000000000000000
-    new: 01561465b959dfc2d383fe9b932c51450d590173
-  - ref: refs/tags/v4.9.147
-    old: 0000000000000000000000000000000000000000
-    new: af326192347047705644c5c8606ada860cc6fb37
+    new: 716e8a08775a6bfa9ca16f7c3eb447232cb07595
