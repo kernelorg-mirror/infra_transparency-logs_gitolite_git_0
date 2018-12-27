@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Thu, 27 Dec 2018 00:11:53 -0000
-Message-Id: <160434997273.22617.3242163589792839614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Thu, 27 Dec 2018 01:02:41 -0000
+Message-Id: <160434997282.22617.12580403883723021054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/mount-cleanups-testing
-    old: 23315e8d486e928510c3c247a74254eedb899f7a
-    new: 3efb9a034fa9ce05aa2f33dd765329f451fbf0aa
+  - ref: refs/heads/linus
+    old: e61efff4ae94f4509707a5e03f8edb6455f490e1
+    new: c79b411eaa7257204f89c30651c45cea22278769
