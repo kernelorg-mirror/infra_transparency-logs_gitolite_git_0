@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 28 Dec 2018 09:07:47 -0000
-Message-Id: <160434998067.22617.6599952614930947478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Fri, 28 Dec 2018 10:06:47 -0000
+Message-Id: <160434998079.22617.17256198916353727399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
   - ref: refs/heads/master
-    old: 198a61a6afc36c7c01f9277fae53a29e6367b3f9
-    new: 526b7626acb861602a5913e7bc68caa8edafa9ea
+    old: 7566ec393f4161572ba6f11ad5171fd5d59b0fbd
+    new: 012caf0bb40788cf3c7b876bababe810007b9996
