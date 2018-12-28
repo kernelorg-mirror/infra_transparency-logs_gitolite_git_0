@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Fri, 28 Dec 2018 02:06:41 -0000
-Message-Id: <160434997901.22617.9890252250363904493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 28 Dec 2018 04:18:53 -0000
+Message-Id: <160434997913.22617.7681601610736422504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/test-merge-for-4.21
-    old: ada4b09306c018e67c863d7af302ccfcd4487d52
-    new: aec54644d5a592404f00a99e0d1bbe8831b06d88
+  - ref: refs/heads/master
+    old: 64935310f2fc0128373bbbcfb5b8b49fd26e2ae8
+    new: b71acb0e372160167bf6d5500b88b30b52ccef6e
