@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Sat, 29 Dec 2018 05:54:47 -0000
-Message-Id: <160434998755.22617.4583932932548490491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-lora
+Date: Sat, 29 Dec 2018 07:09:38 -0000
+Message-Id: <160434998763.22617.7533249377954269149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-lora
 changes:
-  - ref: refs/heads/master
-    old: 7418e6520f22a2e35815122fa5a53d5bbfa2c10f
-    new: 0d9c9a238faf925823bde866182c663b6d734f2e
+  - ref: refs/heads/lora-next
+    old: 95638bc07ff6242524abf400fa9880d0ad842b7c
+    new: 7d2038b2591a4f357f7423f50fa20b2071720776
