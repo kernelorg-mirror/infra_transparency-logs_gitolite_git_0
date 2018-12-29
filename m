@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/website
-Date: Sat, 29 Dec 2018 16:53:32 -0000
-Message-Id: <160434999152.22617.893874064817173417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 29 Dec 2018 18:03:30 -0000
+Message-Id: <160434999160.22617.2826559233075385422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/kernel/website
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: e581568a42b10def5866f2e6fe966af880ff4c3c
-    new: 7361881245de3193d3a92fcf236b1329ed58264b
-  - ref: refs/tags/v2018-12-29-01
-    old: 0000000000000000000000000000000000000000
-    new: 7361881245de3193d3a92fcf236b1329ed58264b
+  - ref: refs/heads/hwmon-playground
+    old: 938d29fd84217526bfd1ea4b481e58ac593755ae
+    new: d86fb276a76217e62a6b0c3d00d69fb88eb0f29c
