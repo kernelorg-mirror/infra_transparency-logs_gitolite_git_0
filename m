@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Sun, 30 Dec 2018 01:06:34 -0000
-Message-Id: <160434999364.22617.9456171815939143725@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
+Date: Sun, 30 Dec 2018 02:38:58 -0000
+Message-Id: <160434999375.22617.3932155613532092316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/heads/kbuild
-    old: dec28d8ea2f731b7ec68a2c9421e99a165d47b57
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/erofs-experimental
+    old: 1de24f362f32b1d290385558b4f94990e36f670e
+    new: 903b77c631673eeec9e9114e9524171cdf9a2646
