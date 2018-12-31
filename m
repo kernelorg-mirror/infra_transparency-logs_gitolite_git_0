@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 31 Dec 2018 21:34:24 -0000
-Message-Id: <160435000198.22617.10170007238155379837@gitolite.kernel.org>
+Date: Mon, 31 Dec 2018 21:36:05 -0000
+Message-Id: <160435000209.22617.5358270563014913794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,27 +11,15 @@ service: git-receive-pack
 user: olof
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-next
-    old: a71d31bec16d57c33840ddc615de2b4ce1542ff4
-    new: d60a40a465705e815b58c042906ca1648edeb78c
-  - ref: refs/heads/next/soc
-    old: bd3fde386decf09317ff4a07cd0d05380a22f525
-    new: cac1fc8fb561ac766468394d49c3dd11a2b8cb44
-  - ref: refs/heads/drivers/tee-devel
-    old: 0000000000000000000000000000000000000000
-    new: 3c15ddb97c77f34ba009910becd5921f169770a2
-  - ref: refs/heads/drivers/tee-fix
-    old: 0000000000000000000000000000000000000000
-    new: b2d102bd0146d9eb1fa630ca0cd19a15ef2f74c8
-  - ref: refs/heads/imx/dt-8mq
-    old: 0000000000000000000000000000000000000000
-    new: 3bbc9abbfb8cc6d76b388699501eeda005850929
-  - ref: refs/heads/next/late
-    old: 0000000000000000000000000000000000000000
-    new: 4d9226fd9a0d747030575d7cb184b30c6e64f155
-  - ref: refs/heads/samsung/dt64-2
-    old: 0000000000000000000000000000000000000000
-    new: 74ebbdda7cecf789661c208faccbeef10a7f05da
-  - ref: refs/heads/sti/soc
-    old: 0000000000000000000000000000000000000000
-    new: 704cfd7f5f71c6bc6cdfaa63a16ed0f72882b1a1
+  - ref: refs/tags/armsoc-defconfig
+    old: 0ccd5bb9be30afa5c83f0ecaf94c6f2d5c702a48
+    new: 8f212a2ad012acd05f9a674b87cbc9c3f0cb0704
+  - ref: refs/tags/armsoc-drivers
+    old: 834e3c6a6d17b19cbb041022766b31da455a87d3
+    new: bdf69f39bcbe4c1fb25deee8bbf6dd6fee4b3dd8
+  - ref: refs/tags/armsoc-dt
+    old: 1f28904880bb275696376f576353914a696becbe
+    new: 6e181003d35fd419187f3ed87ba9402dbb954578
+  - ref: refs/tags/armsoc-soc
+    old: 61a0ad10e6d7c7cf61e3e9014da56b4766eec4cd
+    new: b00688fde40285a24e041f2756caecd1c1d32802
