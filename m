@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Tue, 01 Jan 2019 06:16:55 -0000
-Message-Id: <160435001616.22617.16555953574364438361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 01 Jan 2019 08:43:16 -0000
+Message-Id: <160435001626.22617.14659382084942266874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: d82b51c855a20eb456ac09f2f40ea98312373263
+    new: 63d2a9ec310d8bcc955574220d4631aa55c1a80c
+  - ref: refs/heads/for-next
+    old: d82b51c855a20eb456ac09f2f40ea98312373263
+    new: 63d2a9ec310d8bcc955574220d4631aa55c1a80c
   - ref: refs/heads/master
-    old: 261a5290dd24ffeb3535ce135832690cfd85ba2d
-    new: f0cabaca38e5fafb455373e2d2747afecc7299fd
+    old: 6859a0637f3c3bb09bce9c47499af49eda222008
+    new: 276a598db33e9184d9b9d66b4150ba98d0967b00
