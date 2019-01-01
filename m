@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 01 Jan 2019 22:15:55 -0000
-Message-Id: <160435001786.22617.9459502420696459013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-lora
+Date: Tue, 01 Jan 2019 22:16:12 -0000
+Message-Id: <160435001793.22617.10770078046614723896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-lora
 changes:
-  - ref: refs/heads/master
-    old: 6e1e11f6cdcec916c2f9595956d4834d0e9170a3
-    new: e8a92b67c3e5595b836dc3a6ca598dd5ca0d2678
-  - ref: refs/heads/wip-luks2
-    old: d41adbb40003bcb897de72998c8b71652f928adc
-    new: 1575782e84b4f6810e27bda07e525035cd726cb7
-  - ref: refs/heads/wip-luks2-reencrypt
-    old: bce9a185ca91034802b0e7efb8b848973c3fc94c
-    new: 7a35c73b6804697bd1251e400de745e3c1d616f4
+  - ref: refs/heads/lora-next
+    old: f7329cb0a58f3d76d1771a5fed834788b4835780
+    new: 95b8b711e3bb845225a4b1156dbc2fda4a169a71
