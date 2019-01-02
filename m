@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 02 Jan 2019 12:05:49 -0000
-Message-Id: <160435002353.22617.543503118961996838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 02 Jan 2019 12:06:57 -0000
+Message-Id: <160435002364.22617.17443487452917091369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: 7566ec393f4161572ba6f11ad5171fd5d59b0fbd
-    new: 8e143b90e4d45cca3dc53760d3cfab988bc74571
-  - ref: refs/tags/v4.20
-    old: 0000000000000000000000000000000000000000
-    new: 012caf0bb40788cf3c7b876bababe810007b9996
+  - ref: refs/heads/debugfs_cleanup
+    old: 6ad4b41b81f1dd1b12bc82976d7109cd1e83c6ca
+    new: 2254afb3599f34e547262d2a851256f410a4b730
