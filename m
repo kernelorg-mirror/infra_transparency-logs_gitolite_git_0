@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 02 Jan 2019 14:03:10 -0000
-Message-Id: <160435002475.22617.344892744101794207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 02 Jan 2019 14:24:45 -0000
+Message-Id: <160435002485.22617.6721230935217939059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/v4.20/scmi_mhu_dt_changes
-    old: d9a2db3759513ed0205ac3553ab70e1c4519abf5
-    new: bd6cea1222f734a47db8dea14d6a4a043a945f92
+  - ref: refs/heads/kvm-arm64/ttl
+    old: 0000000000000000000000000000000000000000
+    new: 4564bae5b12015d89df9d8b323be7fd1381a4329
