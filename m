@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 02 Jan 2019 12:28:58 -0000
-Message-Id: <160435002387.22617.16631040703174334150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Wed, 02 Jan 2019 12:47:55 -0000
+Message-Id: <160435002398.22617.133011759833976047@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/debugfs_cleanup
-    old: 42beae99eb424253011883698a95f9bd75e105ae
-    new: a7d70cd85746a096148e081acdf4073e1315e1f4
+  - ref: refs/heads/linus
+    old: c5c8d09a97ac0a5f4dc4ded7e979c4adc7479099
+    new: 9d216211fded20fff301d0317af3238d8383634c
