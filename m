@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Wed, 02 Jan 2019 23:48:04 -0000
-Message-Id: <160435003154.22617.12571156577195338435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Wed, 02 Jan 2019 23:51:49 -0000
+Message-Id: <160435003164.22617.4754084254696253757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/next-cmdline
-    old: d010d5315ca60aabb752ff7c2ea464589c00297a
-    new: bbcc68e791c4d07e50dbf74614054bfc62c1b2f2
+  - ref: refs/heads/exynos-drm-next
+    old: 221b35fedee1b38b9cee99320f0c60263d229e14
+    new: 74136a3d47f51ae72ee8b9ebc1ec2a29bcf30676
