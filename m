@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 02 Jan 2019 10:46:55 -0000
-Message-Id: <160435002275.22617.14643905820009197873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 02 Jan 2019 11:14:25 -0000
+Message-Id: <160435002287.22617.4908791502210757627@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: e2912a676de90a318f2ef13c8880ac14f094864c
-    new: 96dd783de74a040c33a443b37d2ceec84e07c17d
+  - ref: refs/heads/debugfs_cleanup
+    old: e82f2d8eab210dc7eb0dba2bd8e3c64ad485442b
+    new: 9255630621d146194e95940ef15511f218c188ef
