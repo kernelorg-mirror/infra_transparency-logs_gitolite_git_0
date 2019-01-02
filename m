@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 02 Jan 2019 14:32:53 -0000
-Message-Id: <160435002520.22617.1842718775875064700@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Wed, 02 Jan 2019 14:52:23 -0000
+Message-Id: <160435002529.22617.2832130853919493756@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: 00c569b567c7f1f0da6162868fd02a9f29411805
-    new: 8e143b90e4d45cca3dc53760d3cfab988bc74571
+  - ref: refs/heads/nv-wip-rebase-v1
+    old: a31cd86f6e7a237c01643a37fec2c63e9a4cc2b2
+    new: a813d06441154f267a3d405f0f35578dd6664aa0
