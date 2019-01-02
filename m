@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Wed, 02 Jan 2019 22:49:43 -0000
-Message-Id: <160435003104.22617.16002380857375671404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Wed, 02 Jan 2019 23:28:40 -0000
+Message-Id: <160435003113.22617.10848580973533357109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
   - ref: refs/heads/master
-    old: ea7a8f6dad67d1d668df7e12adecf7783ac1874b
-    new: 78e113e81c9d33d0f33704b187a46399d5a75419
+    old: 5f26005eb28ae9ec02fbb111527b094e582803bf
+    new: 0cfd11f84c700f56b01c6e125dff6de45ca2d1fe
