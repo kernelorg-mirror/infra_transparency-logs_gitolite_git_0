@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 03 Jan 2019 11:26:49 -0000
-Message-Id: <160435003780.22617.13405381118150077942@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 03 Jan 2019 11:33:08 -0000
+Message-Id: <160435003791.22617.14071263080848327714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/tags/locks-v4.21-2
-    old: 0000000000000000000000000000000000000000
-    new: d8b7e76f9ae76adbe089f3bccdbc379db2e5ae6f
+  - ref: refs/heads/debugfs_cleanup
+    old: ab4fae04d0c257247a26805f3551490a358aa14c
+    new: 960cb670127ba55f3e00ae013e75bf744fbe4c29
