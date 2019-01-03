@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Thu, 03 Jan 2019 10:30:30 -0000
-Message-Id: <160435003730.22617.12917143141750244064@gitolite.kernel.org>
+Date: Thu, 03 Jan 2019 10:31:35 -0000
+Message-Id: <160435003742.22617.5031625135424073188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: jikos
 repo: pub/scm/linux/kernel/git/hid/hid
 changes:
   - ref: refs/heads/for-4.20/upstream-fixes
-    old: 46b14eef59a8157138dc02f916a7f97c73b3ec53
-    new: 6ae16dfb61bce538d48b7fe98160fada446056c5
+    old: 6ae16dfb61bce538d48b7fe98160fada446056c5
+    new: f8f807441eefddc3c6d8a378421f0ede6361d565
   - ref: refs/heads/for-next
-    old: f8e8ae868301e536cbcd9e192ac3be19169a19f3
-    new: 5578dd451c91bb71e8c449ceac332996d35be3ce
+    old: 5578dd451c91bb71e8c449ceac332996d35be3ce
+    new: 16f3d1f5df35a5a3fb5e4ab1536bb8c8118298a5
