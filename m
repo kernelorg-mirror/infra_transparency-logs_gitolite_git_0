@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 03 Jan 2019 12:02:53 -0000
-Message-Id: <160435003844.22617.3922835491224837574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 03 Jan 2019 12:36:02 -0000
+Message-Id: <160435003855.22617.12329312489755843170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/debugfs_cleanup
-    old: c4c53ce137417baf0891e30e69f160e8ff2aab5f
-    new: 19410727eb72c71fd3c6c0398e3e8e8ac236f696
+  - ref: refs/tags/perf-core-for-mingo-4.21-20190103
+    old: 0000000000000000000000000000000000000000
+    new: 1f71c67191690faf9859a8501d0d29e75cc4d8c3
