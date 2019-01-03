@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Thu, 03 Jan 2019 22:59:10 -0000
-Message-Id: <160435004536.22617.10166634195993000579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 03 Jan 2019 23:20:51 -0000
+Message-Id: <160435004544.22617.4134672002809668600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/next-audit
-    old: 000fa3fa1e4a07742de13f78aeac3ae7ea8d308a
-    new: 5e0d458e29c81923337b7382abe6a7ef429fc9fa
+  - ref: refs/heads/master
+    old: 270d19495c72b189ae15f253eaed5ecb8da12d41
+    new: c3fdf6a7c567a7507c3558a27006b6f9559493d6
