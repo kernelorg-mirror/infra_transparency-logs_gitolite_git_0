@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Thu, 03 Jan 2019 14:32:39 -0000
-Message-Id: <160435003979.22617.13555988277725249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 03 Jan 2019 14:42:32 -0000
+Message-Id: <160435003987.22617.2680977957514159085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/tags/apparmor-pr-2019-01-03
-    old: 0000000000000000000000000000000000000000
-    new: b7b57595d4cf02f01be6af16d3563c8014e2d448
+  - ref: refs/heads/kbuild
+    old: 96b5299debdc4dffa385c25233c72adce810c0c0
+    new: 68af7c8739574968c9bf9fbcd0c09ca80d037ecc
