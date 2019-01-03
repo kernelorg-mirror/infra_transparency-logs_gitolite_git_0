@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 03 Jan 2019 22:24:36 -0000
-Message-Id: <160435004521.22617.5639595597606576502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Thu, 03 Jan 2019 22:54:15 -0000
+Message-Id: <160435004529.22617.8136583548713526586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/for-rc
-    old: 37fbd834b4e492dc41743830cbe435f35120abd8
-    new: 9c6260de505b63638dd86fcc33849b17f6146d94
+  - ref: refs/heads/maint
+    old: 9a03c07e00f09a772245281d84a284c67e905148
+    new: 877580939902798c959df0042a1843a3970a49c2
