@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Thu, 03 Jan 2019 05:33:26 -0000
-Message-Id: <160435003474.22617.17503932584846023490@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Thu, 03 Jan 2019 07:12:14 -0000
+Message-Id: <160435003483.22617.1455695659854792989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/testing
-    old: 9cdec6282e6991b2d4c3fff47d64f22b0bcb215a
-    new: 39dfd47c45ab78c35daf4856c7d9b44dca27d7d3
+  - ref: refs/heads/ch/for-jason
+    old: 525a1a18b34d73969d5eb5a2e4cf5b50f6bcf8a3
+    new: 14a946beb8db687d93d9fe7b87d279b259fcc88a
