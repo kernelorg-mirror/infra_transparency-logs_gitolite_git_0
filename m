@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Fri, 04 Jan 2019 18:56:35 -0000
-Message-Id: <160435005644.22617.8875291679796634021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Fri, 04 Jan 2019 18:59:25 -0000
+Message-Id: <160435005653.22617.9418389523426309172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/master
-    old: d23bdf8ea35e8bbc50dd525f6bc27a9c7afe6b18
-    new: 24b3ad044c2fd0127833cdf59425d0de78b2c134
+  - ref: refs/heads/fix-maint
+    old: 0000000000000000000000000000000000000000
+    new: 6a2948778e711ac2b656396943b9491218b77c1b
