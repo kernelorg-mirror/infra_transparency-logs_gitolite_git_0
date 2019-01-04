@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 04 Jan 2019 19:20:20 -0000
-Message-Id: <160435005708.22617.18353544615982862057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 04 Jan 2019 19:25:40 -0000
+Message-Id: <160435005716.22617.16325629382973514235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 1e3c336ad8f40f88a8961c434640920fe35cc08b
-    new: e9eb788f9442d1b5d93efdb30c3be071ce8a22b1
-  - ref: refs/heads/next
-    old: 1e3c336ad8f40f88a8961c434640920fe35cc08b
-    new: e9eb788f9442d1b5d93efdb30c3be071ce8a22b1
+    old: 626847d3c622582887185a4175cf9d339f8534df
+    new: 377af339a6cdfa9a128be5dff6bbbd7a22cdbb70
