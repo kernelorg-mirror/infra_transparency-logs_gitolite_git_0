@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 04 Jan 2019 15:58:09 -0000
-Message-Id: <160435005395.22617.8909068457740578692@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Fri, 04 Jan 2019 16:05:29 -0000
+Message-Id: <160435005403.22617.14999527666812432987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/perf/core
-    old: 8a99255a50c0b4c2a449b96fd8d45fcc8d72c701
-    new: f712a86c1406abf50b0dcff0500c723e2aca050a
+  - ref: refs/heads/for-linus-4.21
+    old: e6587cdbd732eacb4c7ce592ed46f7bbcefb655f
+    new: 1f8ce09b36c41a026a37a24b20efa32000892a64
