@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 04 Jan 2019 12:06:59 -0000
-Message-Id: <160435005183.22617.13047215739886172947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Fri, 04 Jan 2019 12:38:02 -0000
+Message-Id: <160435005194.22617.18105768907549980802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/perf-urgent-for-linus
-    old: a50480cb6d61d5c5fc13308479407b628b6bc1c5
-    new: 2573be22e5b6f24a0cabc97715c808c47e29eaaf
+  - ref: refs/heads/mm-fast-compact-v2r16
+    old: 7bf23f4a7b7af06d7a68d31a75860c665ea3f74a
+    new: 0000000000000000000000000000000000000000
