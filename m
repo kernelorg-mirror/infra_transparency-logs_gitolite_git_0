@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 04 Jan 2019 23:06:14 -0000
-Message-Id: <160435006155.22617.14094367577829473610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Fri, 04 Jan 2019 23:16:29 -0000
+Message-Id: <160435006163.22617.11103850870567040575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/heads/fscrypt-key-mgmt-improvements-v2__WIP
-    old: 11efc36437c6faad65be01ea05b505ad291eb1e3
-    new: e99faf8df719a4d96182cec5a4aadfea3ad2924a
+  - ref: refs/heads/master
+    old: ad411f7684c50c18e55e9d7885cfc998113beb79
+    new: ea37a74246b8640bc5acdd5709aabbe396f08210
