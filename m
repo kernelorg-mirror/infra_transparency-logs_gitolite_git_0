@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 05 Jan 2019 16:22:28 -0000
-Message-Id: <160435006821.22617.14735351405396054360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 05 Jan 2019 16:43:35 -0000
+Message-Id: <160435006830.22617.17066512759211056131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/kvm-arm64/direct_call_vhe
-    old: 0000000000000000000000000000000000000000
-    new: be9728c6a0f9896282cafa6681f4d60ccc27eb9b
+  - ref: refs/heads/testing
+    old: c4f481ab7220af88352cb0337115ea0646c18359
+    new: b002bf5f8dbca8465b1dadb283154e844c61d73f
