@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Sat, 05 Jan 2019 13:18:56 -0000
-Message-Id: <160435006570.22617.6049508591680388976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 05 Jan 2019 14:31:27 -0000
+Message-Id: <160435006580.22617.5872411620442852131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip-v4.20
-    old: 2cc611231cdd878a59c0c0fcb7da56a84ede34fb
-    new: adb211d4934b78396a51b94bd6d9febc8d68738a
+  - ref: refs/heads/master
+    old: ac6244341f07badd6704d9f7dd26688269104a7f
+    new: b57e977976e850d8baf460aa2fc64ef6612d0e90
