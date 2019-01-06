@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Sun, 06 Jan 2019 02:43:33 -0000
-Message-Id: <160435007164.22617.11151464288149192502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Sun, 06 Jan 2019 02:45:03 -0000
+Message-Id: <160435007175.22617.9589036828617785913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
   - ref: refs/heads/master
-    old: f5d582777bcb1c7ff19a5a2343f66ea01de401c6
-    new: cf26057a9441173ad552e90cea3344607075c9ad
+    old: 3933ec73cd9bbff4a98259d0eae606af4e2850a2
+    new: 1686cc1a31f45a3fd090e5d0c6fce777422e13fa
