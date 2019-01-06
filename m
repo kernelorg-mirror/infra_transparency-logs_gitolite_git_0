@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sun, 06 Jan 2019 20:50:52 -0000
-Message-Id: <160435007695.22617.10781761259368266431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 06 Jan 2019 21:30:48 -0000
+Message-Id: <160435007703.22617.18173483855298866981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/testing
-    old: 1b6f71c06a7ba1a4d9bba3e8d0a7829a0f0aaeb3
-    new: f0599983b05f7c14d4963fc6c0aa22295ed2c888
+  - ref: refs/heads/master
+    old: e2b745f469ec0f3165ba5ffaee3ce40f98d77878
+    new: 94bd8a05cd4de344a9a57e52ef7d99550251984f
