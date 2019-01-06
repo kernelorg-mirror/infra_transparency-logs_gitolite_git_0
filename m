@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sun, 06 Jan 2019 14:50:01 -0000
-Message-Id: <160435007490.22617.1176771997383507066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 06 Jan 2019 14:55:04 -0000
+Message-Id: <160435007498.22617.8963308260613208084@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/aio-ring
-    old: 4da820654e97d576732d8a070d0b0d3c66d73bf7
-    new: 246379ebb5ede7892c8acd416d442f714b011b7c
+  - ref: refs/heads/master
+    old: ff67bfc354fc73d09809bf6acbf5a27b814ae679
+    new: f3a1213c2494a73a051100db99c83e1ccb050b8e
