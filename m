@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Sun, 06 Jan 2019 20:44:38 -0000
-Message-Id: <160435007679.22617.8450938349693960714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Sun, 06 Jan 2019 20:49:39 -0000
+Message-Id: <160435007687.22617.12853929056995834380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip-v4.20
-    old: c842685fc1900a9de9d8cb1d85db011273432e72
-    new: 41204684f867c11d7ab1e28a522e92169fba034b
+  - ref: refs/heads/adiantum-fixes
+    old: 0000000000000000000000000000000000000000
+    new: a4da6fee749f4ed0d41fa4eeb5732e601664bd16
