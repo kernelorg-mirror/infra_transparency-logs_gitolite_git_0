@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sun, 06 Jan 2019 19:08:24 -0000
-Message-Id: <160435007638.22617.8969461201979967247@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sun, 06 Jan 2019 19:58:49 -0000
+Message-Id: <160435007645.22617.11074279157893586065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/chacha-arm-scalar-orig
-    old: b72966876367f2f77116a0258e1068ee4f9709de
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/wip-luks2
+    old: 2aa7470b80ec6cdc51be9b071cc01956daaad45e
+    new: aec32081c4fca8316d0edf73f00b975a68a87d16
