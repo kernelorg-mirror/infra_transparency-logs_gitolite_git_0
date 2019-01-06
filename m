@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
-Date: Sun, 06 Jan 2019 16:48:21 -0000
-Message-Id: <160435007563.22617.955215541870035940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Sun, 06 Jan 2019 16:49:30 -0000
+Message-Id: <160435007572.22617.16663092047044608209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/efitools
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/tags/v1.9.1
-    old: 0000000000000000000000000000000000000000
-    new: a0aed61c51b0a93425565dc440279543b933d227
+  - ref: refs/heads/master
+    old: 55049a2cb432daee1080fe79898200615135bf05
+    new: 40323e6bb4037437c4afdff9b4e1a74caa32287e
