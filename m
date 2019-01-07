@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Mon, 07 Jan 2019 21:39:37 -0000
-Message-Id: <160435010293.22617.8918214042086731915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
+Date: Mon, 07 Jan 2019 21:47:30 -0000
+Message-Id: <160435010300.22617.2240951592633991662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/efitools
 changes:
-  - ref: refs/heads/mips-fixes
-    old: edefae94b7b9f10d5efe32dece5a36e9d9ecc29e
-    new: 565dc8a4f55e491935bfb04866068d21784ea9a4
+  - ref: refs/heads/master
+    old: 141a106b57af820edd8a851296b2c72040b656f3
+    new: 05fa125a0ead264d346bc0dc73971d95342d50da
