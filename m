@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
-Date: Mon, 07 Jan 2019 21:47:30 -0000
-Message-Id: <160435010300.22617.2240951592633991662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/eballetbo/chrome-platform
+Date: Mon, 07 Jan 2019 22:08:41 -0000
+Message-Id: <160435010307.22617.13988035094920774888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/efitools
+user: eballetbo
+repo: pub/scm/linux/kernel/git/eballetbo/chrome-platform
 changes:
-  - ref: refs/heads/master
-    old: 141a106b57af820edd8a851296b2c72040b656f3
-    new: 05fa125a0ead264d346bc0dc73971d95342d50da
+  - ref: refs/heads/for-next
+    old: 3bd6e94bec122a951d462c239b47954cf5f36e33
+    new: 121f1f0952172aa7c7c09d37a43029825fd3f14d
