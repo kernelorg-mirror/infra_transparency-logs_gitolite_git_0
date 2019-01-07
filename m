@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 07 Jan 2019 16:16:48 -0000
-Message-Id: <160435009709.22617.714403705085000304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 07 Jan 2019 16:25:11 -0000
+Message-Id: <160435009715.22617.3589956620529225347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/socfpga_for_next_v5.1_dts_v1
-    old: 0000000000000000000000000000000000000000
-    new: ae3f46c8271ba735087ca9251095606788cb4be9
+  - ref: refs/heads/usb-linus
+    old: bfeffd155283772bbe78c6a05dec7c0128ee500c
+    new: ff2a8c532c14fd22fb26a36574d9ff199afbbe54
