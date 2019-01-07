@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Mon, 07 Jan 2019 16:13:11 -0000
-Message-Id: <160435009680.22617.14002949654070518049@gitolite.kernel.org>
+Date: Mon, 07 Jan 2019 16:13:18 -0000
+Message-Id: <160435009688.22617.18288585692283914398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: palmer
 repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/fix-pt_regs-whitespace
+  - ref: refs/heads/fix-ptrace
     old: 8fe28cb58bcb235034b64cbbb7550a8a43fd88be
     new: 0000000000000000000000000000000000000000
