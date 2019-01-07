@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 07 Jan 2019 15:42:05 -0000
-Message-Id: <160435009570.22617.2986755908856309155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Mon, 07 Jan 2019 15:42:43 -0000
+Message-Id: <160435009578.22617.14947049403473590087@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/master
-    old: 10262b0b53666cbc506989b17a3ead1e9c3b43b4
-    new: eeb2c4fb6a3d0ebed35fbc13a255f691c8b8d7e5
+  - ref: refs/heads/usb-linus
+    old: bfeffd155283772bbe78c6a05dec7c0128ee500c
+    new: b81c2c33eab79dfd3650293b2227ee5c6036585c
