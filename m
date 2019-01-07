@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Mon, 07 Jan 2019 12:17:34 -0000
-Message-Id: <160435009162.22617.15612924211977938368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 07 Jan 2019 12:24:23 -0000
+Message-Id: <160435009173.22617.1381931959512270007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/x86_fpu_rtu_v6
-    old: cc1bb656fc7661bd9b6f5113ed6e904bf9c43462
-    new: b7b783d84166b6b74aed2bfd4a07128ff303fed6
+  - ref: refs/heads/asoc-5.0
+    old: 164c0f6454186d1b0e22c27dfe3d3d59fc80f979
+    new: 0000000000000000000000000000000000000000
