@@ -1,16 +1,112 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 07 Jan 2019 17:25:19 -0000
-Message-Id: <160435009897.22617.17377732658685260764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Mon, 07 Jan 2019 17:36:18 -0000
+Message-Id: <160435009909.22617.11586953328949490946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/tags/v5.0-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0dd18ffb54df420d2c7d25bc5259942dbbc2a610
+  - ref: refs/heads/clk-allwinner
+    old: 67ee606a6bbb5ed2df86e968b6d0d60ad6c60b76
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-bcm-module-license
+    old: 819ed0ad91cdd091e34293bc81944abb167f100c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-boston-leak
+    old: 8b627f616ed63dcaf922369fc14a5daf8ad03038
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-define-show-macro
+    old: e374e06880f93fffdc5ce320c9152bad4776911f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-fixes
+    old: 8a034aad4892baf82f8c9082f969c5ebc1143a05
+    new: bfeffd155283772bbe78c6a05dec7c0128ee500c
+  - ref: refs/heads/clk-imx-fixes
+    old: 929914946fa615889d176568b175984e5128e0a3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-imx6-fixes
+    old: 3cc48976e9763209ccf0ccc47c8e3e5fc464c557
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-imx7d-uart
+    old: ea662d2f804ad13c3c92c75c7dc1abad30e31c31
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-imx7ulp
+    old: 7128d7f7bae11217cdd304b0620a4461102e599b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-imx8mq
+    old: d360b130e210f2468b2ff9cae5177c6cba780e83
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-imx8qxp
+    old: 1e3121bfe51a3424050ae66326e8a113f0ed7fb8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-managed-registration
+    old: 2e62246b08a69a35fb7ea832873f6e005d672cd5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-meson
+    old: e74581b79ddd9b49b8c61e2791fc4dffc0245afb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-mtk-mt7629
+    old: d42925189b416b1559f3d74d663fa16c29942d96
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-next
+    old: 08972760d366b83a87d366b0079747f8c409163c
+    new: bfeffd155283772bbe78c6a05dec7c0128ee500c
+  - ref: refs/heads/clk-ops-const
+    old: 56950ff82325b9712ad54874c81a22e4de38b0c7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-protected-binding
+    old: b181b3b801da8893c8eb706e448dd5111b02de60
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-8998-resets
+    old: 0f1c6ca83fb483a5ea85fe239588a90bb29d519d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-gpucc
+    old: 922b8fae085d6561ef4a2d1527a14bfde82fd1e8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-kconfig
+    old: f071bcebee0ad2d8c3e22736210110523fb4b692
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-qcs404-rpm
+    old: eaeee28db2893dc56a29751f19210dc8ce8247c3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-sdm845-lpass
+    old: 8d3e5b9c1f2cdb9c81073e1f51643617078076ed
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-spi
+    old: f87d33e663d65d1c8a01585deb69aabb1aad0c6e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-videocc-binding
+    old: c51ba54f6349e677d136dac4d45d628bf1f9524d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qoriq-t1023
+    old: b8b211ca763a631ba8b715232594ce19748edb18
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-remove-basic
+    old: 0f51659a438eebd84b0b96cb910b67b141653b83
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-renesas
+    old: 60baf75e3f5b76043c25328ac0c5320aaef5ea41
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-rockchip
+    old: 5b5bb7c77a87fd0f1b887dd3d44abf7d0fd579e7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-spdx
+    old: e1bd55e5a567a90c5b26238a46bbaf1c775e9661
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-static
+    old: 25bf466bd2bd083f034d36b103a11831d0d0d7d6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-tegra
+    old: 08441a966219aee513cf802ca8de170c6655c61a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-vc5-suspend
+    old: 8cbdc1f09f7ac5c082818909da104f92d3f38d77
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 651022382c7f8da46cb4872a545ee1da6d097d2a
+    new: bfeffd155283772bbe78c6a05dec7c0128ee500c
