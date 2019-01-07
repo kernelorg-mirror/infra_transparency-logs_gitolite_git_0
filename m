@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Mon, 07 Jan 2019 09:53:02 -0000
-Message-Id: <160435008745.22617.14249500695663021981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+Date: Mon, 07 Jan 2019 09:53:24 -0000
+Message-Id: <160435008755.22617.17335740713108862370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: andy
+repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
 changes:
-  - ref: refs/heads/master
-    old: 40e020c129cfc991e8ab4736d2665351ffd1468d
-    new: 3bd6e94bec122a951d462c239b47954cf5f36e33
+  - ref: refs/heads/for-next
+    old: aaa21231698c0d326922a325647adf38e4f21db0
+    new: bfeffd155283772bbe78c6a05dec7c0128ee500c
