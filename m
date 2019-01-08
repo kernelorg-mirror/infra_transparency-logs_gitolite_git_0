@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Tue, 08 Jan 2019 16:26:53 -0000
-Message-Id: <160435011200.22617.4313741286143386049@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 08 Jan 2019 16:52:44 -0000
+Message-Id: <160435011209.22617.12019679917381937483@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 3b601b757d1783ee78c0666342e76ca6a8544fa6
-    new: c6907452e8de3408861523e8caf0bbe160633a1c
+    old: 52b16066c1abda54ecad51e25d60f58ec97ef4d6
+    new: 4ed860a45246e362c3030f1e02613b92d332c133
