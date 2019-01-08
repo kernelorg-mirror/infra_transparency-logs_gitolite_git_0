@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
-Date: Tue, 08 Jan 2019 17:50:29 -0000
-Message-Id: <160435011287.22617.930677236818275614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Tue, 08 Jan 2019 17:50:53 -0000
+Message-Id: <160435011294.22617.17836007683583355595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 34983b0428cac0e9ec793022b1998adfb57d5b3c
-    new: 09617a6d36d59c98281ece2bb72277cfeb90f854
-  - ref: refs/tags/5.0-rc1-4.14
-    old: 0000000000000000000000000000000000000000
-    new: b8f3009cdb2b3e6d1476d5cf5acf986ce5948597
+  - ref: refs/heads/master
+    old: a1b5006aa45de10dc33c01e4842d20cdd6b93110
+    new: abcd9b1a47ff01cfb336a25f99f4400de8e97289
