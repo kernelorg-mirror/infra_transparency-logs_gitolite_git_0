@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
-Date: Tue, 08 Jan 2019 19:17:17 -0000
-Message-Id: <160435011545.22617.5334252484345080646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 08 Jan 2019 19:19:06 -0000
+Message-Id: <160435011555.22617.11733483164920669933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/utils/kernel/ndctl/ndctl
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/pending
-    old: dfdf2c5a3bf190fd5f3382b958d7a20c2f374cf4
-    new: 6efb0a555a21f9cb8b7219e30a819731bc28d27b
+  - ref: refs/tags/perf-core-for-mingo-5.0-20190108
+    old: 0000000000000000000000000000000000000000
+    new: 3f0c3e5e65bf59eea779a2fae5c5c04e87422c1c
