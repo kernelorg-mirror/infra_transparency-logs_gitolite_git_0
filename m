@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
-Date: Tue, 08 Jan 2019 22:28:39 -0000
-Message-Id: <160435011796.22617.8485572483728635166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 08 Jan 2019 22:42:19 -0000
+Message-Id: <160435011803.22617.2968045565984239641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/efitools
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/tags/v1.9.2
-    old: 0000000000000000000000000000000000000000
-    new: a055b0735bd596c8f71ab53fe9041ba242061da1
+  - ref: refs/heads/for-next
+    old: bfeffd155283772bbe78c6a05dec7c0128ee500c
+    new: 91fb4d83b88a7b544ce564c44167aad29d4154f0
+  - ref: refs/heads/for-rc
+    old: bfeffd155283772bbe78c6a05dec7c0128ee500c
+    new: a9666c1cae8dbcd1a9aacd08a778bf2a28eea300
