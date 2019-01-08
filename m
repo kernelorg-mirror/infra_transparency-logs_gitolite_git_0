@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 08 Jan 2019 09:26:41 -0000
-Message-Id: <160435010661.22617.5336871750806208592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 08 Jan 2019 09:34:41 -0000
+Message-Id: <160435010669.22617.6202211060094521542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/queue-next
-    old: 0f4e6ca691a5a0ce3d04ee8c12ea8b44c6f70514
-    new: 1237c12b978ff19241c6930e2b85e736b9eb95f4
-  - ref: refs/heads/queue-rc
-    old: 832524e0d1c6045095fecd81d34bad508540be6f
-    new: ab0c5262b5e8665f13bb78e99dd98b63d049e51a
+  - ref: refs/heads/linux-4.20.y
+    old: b3b71d0e3c63a729d9d98c74e0a2db10b4133d9e
+    new: ebfbaa6b96dc5fa3872fb8076de758eb1352f8ff
