@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 09 Jan 2019 16:01:40 -0000
-Message-Id: <160435013131.22617.371333945758703860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 09 Jan 2019 16:07:48 -0000
+Message-Id: <160435013137.22617.18254261666907225395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/kvm-arm64/direct_call_vhe
-    old: 0f95e170c25892e9cf3eebbbfde92c43c11ae798
-    new: 24859e5861321a15ec3ccd4d60f73c20dd90bdaf
+  - ref: refs/heads/socfpga_for_next_v5.1_dts_v1
+    old: ae3f46c8271ba735087ca9251095606788cb4be9
+    new: d031ee5374b6eb66af7ef131d6bd7b1a9924c7af
