@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 09 Jan 2019 19:35:52 -0000
-Message-Id: <160435013799.22617.751703434246600831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
+Date: Wed, 09 Jan 2019 19:35:12 -0000
+Message-Id: <160435013809.22617.5997124602218770487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: zanussi
+repo: pub/scm/linux/kernel/git/zanussi/linux-trace
 changes:
-  - ref: refs/heads/for-next
-    old: 0d72434e8f3897b124d1c58497d5ddd33357c53f
-    new: c9e62ea3ec91a470956ddddcb41d91d1026fa3e5
+  - ref: refs/heads/ftrace/hist-snapshot-onchange-v11
+    old: 0000000000000000000000000000000000000000
+    new: 6d9b262f5bfb419c89858996e1902e3f0621eee8
