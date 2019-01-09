@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 09 Jan 2019 18:01:46 -0000
-Message-Id: <160435013501.22617.10165704065913997639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 09 Jan 2019 18:03:40 -0000
+Message-Id: <160435013512.22617.4640003500861159941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/fsverity_2019-01-09
-    old: 0000000000000000000000000000000000000000
-    new: de917fcbf53d611cd308183ecd526216bb8cd10b
+  - ref: refs/heads/master
+    old: a88cc8da0279f8e481b0d90e51a0a1cffac55906
+    new: 4064e47c82810586975b4304b105056389beaa06
