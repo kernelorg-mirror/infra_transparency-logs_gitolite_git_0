@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
-Date: Wed, 09 Jan 2019 14:01:16 -0000
-Message-Id: <160435012837.22617.12404710383578082035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Wed, 09 Jan 2019 14:22:26 -0000
+Message-Id: <160435012848.22617.16377159632133325334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/utils/i2c-tools/i2c-tools
+user: bentiss
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/master
-    old: 9b9e9043db1ea59de9f77ea1fd55f118df9912eb
-    new: 955b13bf47d9e2cc041a39d35465455a53eb5f09
+  - ref: refs/heads/for-5.1/hid-sony
+    old: 0000000000000000000000000000000000000000
+    new: d03213f1287bcf3ad0102837694f021847737a0d
