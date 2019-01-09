@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 09 Jan 2019 13:58:06 -0000
-Message-Id: <160435012827.22617.5208924600992862332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
+Date: Wed, 09 Jan 2019 14:01:16 -0000
+Message-Id: <160435012837.22617.12404710383578082035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: jdelvare
+repo: pub/scm/utils/i2c-tools/i2c-tools
 changes:
   - ref: refs/heads/master
-    old: 3bd6e94bec122a951d462c239b47954cf5f36e33
-    new: a88cc8da0279f8e481b0d90e51a0a1cffac55906
+    old: 9b9e9043db1ea59de9f77ea1fd55f118df9912eb
+    new: 955b13bf47d9e2cc041a39d35465455a53eb5f09
