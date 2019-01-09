@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Wed, 09 Jan 2019 12:17:38 -0000
-Message-Id: <160435012607.22617.15036526126835054766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Wed, 09 Jan 2019 12:25:45 -0000
+Message-Id: <160435012616.22617.4832019778211101335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/arm64/entry-deasm
-    old: 3ccff2edbe7d14c6bf945c34c8dcb35db17c0af7
-    new: e31957020e854416599f18ec8bbd66d759b038fe
+  - ref: refs/heads/master
+    old: 5750980cdbbc33ef75bfba6660295b932376ce15
+    new: f56cbcf4c2766e5e7d18808b33f2b71519be5207
