@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Wed, 09 Jan 2019 18:27:19 -0000
-Message-Id: <160435013625.22617.9321662529555601823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 09 Jan 2019 18:31:06 -0000
+Message-Id: <160435013635.22617.6668284222501890503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 5c42ac69b45eedc0f1d25d13e80f03d5934968b1
-    new: c860f4d729a7e3d51f8bdf2f91fe7fe040792f24
+  - ref: refs/heads/kvm-arm64/nv-wip-v5.0-rc1-noarm
+    old: 43dfbcfa9ecba7e2ff35e6d3a3ba605fd2423a0c
+    new: ba21ff5b1c450df9edb5dd6fcb9885061f2d76c8
