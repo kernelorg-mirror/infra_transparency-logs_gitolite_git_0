@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Wed, 09 Jan 2019 16:47:13 -0000
-Message-Id: <160435013329.22617.17119022965876510168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 09 Jan 2019 16:48:21 -0000
+Message-Id: <160435013336.22617.7932741326041765068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/notes/signatures/tar
-    old: d482bb0163f9c7f87ee85affeccccc1a9031fd2f
-    new: a3793156f7e4a419129dab14fe552ef857ad54ef
+  - ref: refs/heads/kvm-arm64/nv-wip-v5.0-rc1-noarm
+    old: 0000000000000000000000000000000000000000
+    new: 43dfbcfa9ecba7e2ff35e6d3a3ba605fd2423a0c
