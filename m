@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Thu, 10 Jan 2019 08:13:19 -0000
-Message-Id: <160435014453.22617.6591349900672168979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Thu, 10 Jan 2019 08:32:16 -0000
+Message-Id: <160435014462.22617.12494724399041998094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/testing
-    old: dd9ee3444014e8f28c0eefc9fffc9ac9c5248c12
-    new: 35e6103861a3a970de6c84688c6e7a1f65b164ca
+  - ref: refs/heads/for-next
+    old: 2e64ff154ce6ce9a8dc0f9556463916efa6ff460
+    new: 9c6432f41365a06ccd3a37e9b5b5f6c6701cde2f
