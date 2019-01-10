@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Thu, 10 Jan 2019 20:13:23 -0000
-Message-Id: <160435015960.22617.1258823705093458433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Thu, 10 Jan 2019 20:19:30 -0000
+Message-Id: <160435015970.22617.6638085967337431890@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: de3459cc0ebee65b6b48dbfd3330c4ce2963d02f
-    new: b79db4cab41cd43fb6c8835fbadaf0c4554ee192
+  - ref: refs/heads/crypto-pending
+    old: c1fc7a5ca45887f98ae06769e79606648172a2e7
+    new: 1402dc7f66cbf7ed9b8748173f7371d0ce45fe97
