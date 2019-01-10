@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Thu, 10 Jan 2019 15:24:40 -0000
-Message-Id: <160435015332.22617.12230216048846982302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Thu, 10 Jan 2019 15:25:36 -0000
+Message-Id: <160435015339.22617.390811945547883720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/xen/tip
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: 1f8ce09b36c41a026a37a24b20efa32000892a64
-    new: 9f51c05dc41a6d69423e3d03d18eb7ab22f9ec19
+  - ref: refs/heads/f2fs-dev
+    old: 87986e1e630de9e5ff2d9aadfab68a1088bab30a
+    new: ad2fa242df7a9d8d726fc0be99b0c52972f5210e
