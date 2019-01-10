@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 10 Jan 2019 08:48:11 -0000
-Message-Id: <160435014482.22617.16563617705313797841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Thu, 10 Jan 2019 09:16:43 -0000
+Message-Id: <160435014492.22617.7933404311551368887@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/sunxi/fixes-for-5.0
-    old: cc4bddade114b696ab27c1a77cfc7040151306da
-    new: b1360dcfdaa1d55952e5ec8dd9d99f88965d7ac9
-  - ref: refs/heads/sunxi/for-next
-    old: 0bfd2e8a81e0284f754613f72b514c62a0c153d5
-    new: 69ac2faf3bc9954636d23c88cf1b4d94cd2fdbb3
+  - ref: refs/heads/gpio/for-current
+    old: bfeffd155283772bbe78c6a05dec7c0128ee500c
+    new: 9944bb9b88486c3a00a68055ac5d3266ac90dbb9
