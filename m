@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 10 Jan 2019 18:38:23 -0000
-Message-Id: <160435015605.22617.5726518851306979542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 10 Jan 2019 18:38:39 -0000
+Message-Id: <160435015614.22617.15686029428240643152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 4950160684bc51019273eecac1d6d6413f3eb780
-    new: bfeb2f6ac53fe6ea2d81bf43ae35e2caad2fd3ab
+  - ref: refs/heads/hwmon-next
+    old: c72b77ed3784d604871fa4e38a03b4712ddcbe9a
+    new: 4b27aa7e45f2a876784eed196d24194a146ff9bf
