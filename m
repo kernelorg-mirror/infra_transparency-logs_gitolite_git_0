@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 10 Jan 2019 23:04:42 -0000
-Message-Id: <160435016253.22617.12180047354409744752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 10 Jan 2019 23:05:05 -0000
+Message-Id: <160435016261.22617.17522297413449478658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/kspp/xpfo
-    old: 4462cdbc7f0f80e29af26a3d64b1412fe989f1a1
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/queue
+    old: bfeffd155283772bbe78c6a05dec7c0128ee500c
+    new: c1ea8659d2ae0202e88fd6292e58c21e937fbfc0
