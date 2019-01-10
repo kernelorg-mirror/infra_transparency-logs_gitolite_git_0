@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 10 Jan 2019 16:50:01 -0000
-Message-Id: <160435015478.22617.16812657711519380024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 10 Jan 2019 16:53:47 -0000
+Message-Id: <160435015488.22617.6557934104464595728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/io_uring
-    old: 3e073a7b94edfb446e5d1e778ce1b98e2d98d4d6
-    new: b6d7fe6632901ff0dc566aff36abba88e9e5123c
+  - ref: refs/tags/perf-core-for-mingo-5.0-20190110
+    old: 0000000000000000000000000000000000000000
+    new: 3f7b5147dddc062572e61c002d237835565fcc68
