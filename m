@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Thu, 10 Jan 2019 12:48:47 -0000
-Message-Id: <160435014803.22617.10177944685408142672@gitolite.kernel.org>
+Date: Thu, 10 Jan 2019 13:04:05 -0000
+Message-Id: <160435014814.22617.3803806427922831425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: acme
 repo: pub/scm/devel/pahole/pahole
 changes:
   - ref: refs/heads/master
-    old: 4000056440749d0e91fd09eee0753981d636040c
-    new: e066ed0431b648067e70f8445f09346eed166765
+    old: e066ed0431b648067e70f8445f09346eed166765
+    new: 51821748b15eb2d4c24e22c725cccd5cc5283ec3
