@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/sbsigntools
-Date: Thu, 10 Jan 2019 00:36:49 -0000
-Message-Id: <160435014172.22617.11905431683196734071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 10 Jan 2019 00:39:02 -0000
+Message-Id: <160435014182.22617.13043885037883546063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/sbsigntools
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/v0.9.2
-    old: 0000000000000000000000000000000000000000
-    new: cd53d0e418d1b04b31192b9da52466c8ecc71aed
+  - ref: refs/heads/master
+    old: c3a4afcae04a87ffa0c704ded9d0ce76137f323d
+    new: ebbb02651e1fcd30ed7e1df62f6acd9baa350934
