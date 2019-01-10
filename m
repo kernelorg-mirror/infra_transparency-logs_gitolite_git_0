@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 10 Jan 2019 23:50:02 -0000
-Message-Id: <160435016333.22617.17911939677917927025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/asterisk-aastra
+Date: Thu, 10 Jan 2019 23:50:29 -0000
+Message-Id: <160435016340.22617.15320317606009422706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/asterisk-aastra
 changes:
-  - ref: refs/heads/io_uring
-    old: ade1b06349c6eecb0a5b88451fbf4cf879430da7
-    new: d44f90716d00a0b5b4476eeffdb31062eb90f19c
+  - ref: refs/heads/master
+    old: 7591fb8b002ef8a077d21b7f28b0755772d05b5b
+    new: 82ae648a1fccca9db914e1c0c35aa6679283d902
