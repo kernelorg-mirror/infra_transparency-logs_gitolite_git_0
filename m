@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
-Date: Fri, 11 Jan 2019 23:33:51 -0000
-Message-Id: <160435018273.22617.8034388653029372113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 11 Jan 2019 23:34:33 -0000
+Message-Id: <160435018281.22617.16193471074160025001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/utils/kernel/ndctl/ndctl
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/for-v64-security
-    old: 0000000000000000000000000000000000000000
-    new: 1e45c5d1c8a277f313f5b1d988fd9771c6b82330
+  - ref: refs/heads/master
+    old: e256cbaba9f352d91e2f18c6c88c89bcf8b8b0b6
+    new: 782bd4a7ae2c173046e95718cf19eb72e0fa0af5
