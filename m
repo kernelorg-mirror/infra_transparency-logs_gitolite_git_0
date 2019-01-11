@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 11 Jan 2019 00:48:18 -0000
-Message-Id: <160435016368.22617.15326623864041891399@gitolite.kernel.org>
+Date: Fri, 11 Jan 2019 00:50:04 -0000
+Message-Id: <160435016375.22617.4850625644736664754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
   - ref: refs/heads/fscrypt
-    old: 0000000000000000000000000000000000000000
-    new: 4e7cce985a4dfc02fc99141a337f62cb69ce63e4
+    old: 4e7cce985a4dfc02fc99141a337f62cb69ce63e4
+    new: 6737d1ac30c3cb81b74cdf5f7013ca717917f898
