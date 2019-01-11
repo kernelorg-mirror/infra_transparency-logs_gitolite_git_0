@@ -1,25 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 11 Jan 2019 10:14:49 -0000
-Message-Id: <160435017036.22617.11537423650056477971@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 11 Jan 2019 10:26:49 -0000
+Message-Id: <160435017044.22617.5530295482774088152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: wagi
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/acpi
-    old: 3eb85368460d942005ba305829e279d0fe4767e0
-    new: 65a4f3a1efda8e0cc2516301fc3ad64e3eca716c
-  - ref: refs/heads/pm
-    old: a465d38fa3dce6a0dc2d5814cb3aa7b0d2982c6b
-    new: 343e60e52a3a093bb7baeca441789724fcac4bb5
-  - ref: refs/tags/pm-5.0-rc2
+  - ref: refs/heads/v4.4-rt
+    old: 726ccc5cab11ae1ac086642f022d0abf8cb85530
+    new: 2bb70c261fbb9c214b6d9e3c9136cf2bbba21f0e
+  - ref: refs/heads/v4.4-rt-rebase
+    old: 1d269db87e59a1b016c13194a3e1b1a685ec7b1c
+    new: f66e2678562a317649c03055c7a4f4f7baef83ce
+  - ref: refs/tags/v4.4.169-rt177
     old: 0000000000000000000000000000000000000000
-    new: 782c1ebe11043766ac99cfc762b9dd86b1f0f060
-  - ref: refs/tags/acpi-5.0-rc2
+    new: af107154b18cdfa16550be37af2ef6a5e0b24c19
+  - ref: refs/tags/v4.4.169-rt177-rebase
     old: 0000000000000000000000000000000000000000
-    new: 983142a8df397781c8eb141826eea00ee17279dc
+    new: e7ccb933aca766faee096bdbb349833e7be80f6d
