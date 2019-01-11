@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Fri, 11 Jan 2019 07:11:51 -0000
-Message-Id: <160435016827.22617.16253798181837509660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 11 Jan 2019 07:15:16 -0000
+Message-Id: <160435016835.22617.12511369217020361657@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/spin_lock
-    old: 31e2ad05ed8a95710f057d2a038552dba31c52a1
-    new: 3b9e72ebee6fc6987fd0cc55190ac1003884d03c
+  - ref: refs/heads/perf-urgent-for-linus
+    old: 2573be22e5b6f24a0cabc97715c808c47e29eaaf
+    new: 4e72ee8872279a70ebe973172133b98e8acbf54e
