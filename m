@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 11 Jan 2019 15:03:36 -0000
-Message-Id: <160435017613.22617.9665032103179081741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Fri, 11 Jan 2019 15:04:39 -0000
+Message-Id: <160435017623.22617.10515523454101468478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip-v5.0-rc1-arm
-    old: b1fd57147177321fcb6dbdfbfd90eb9c7dcdad92
-    new: 57a1420d4f898709dacd3cceb66f389c80e2b058
+  - ref: refs/heads/integrator-fixes
+    old: df209c43a0e8258e096fb722dfbdae4f0dd13fde
+    new: 21face6f0d4d033d949d5517f307a15f76a9d9f2
