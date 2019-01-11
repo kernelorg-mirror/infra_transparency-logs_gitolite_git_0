@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 11 Jan 2019 16:01:15 -0000
-Message-Id: <160435017699.22617.16718728092939912406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Fri, 11 Jan 2019 16:04:13 -0000
+Message-Id: <160435017706.22617.16671905732426648851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 0dd8d42d142b80bf9e55883b76cbd19d0d52061e
-    new: 128af9be4733498f65f01b4eac6501cb09d412f5
+  - ref: refs/heads/tty-linus
+    old: d3a28a53630e1ca10f59562ef560e3f70785cb09
+    new: d3736d82e8169768218ee0ef68718875918091a0
