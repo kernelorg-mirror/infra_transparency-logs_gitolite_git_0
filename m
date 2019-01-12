@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Sat, 12 Jan 2019 18:13:43 -0000
-Message-Id: <160435018596.22617.14368211147720930535@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 12 Jan 2019 18:18:23 -0000
+Message-Id: <160435018607.22617.18253911320976325665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/for-linus
-    old: 1e9c75fb9c47a75a9aec0cd17db5f6dc36b58e00
-    new: ee17e5d6201c66492a0e8053190fca2ed2b8457d
-  - ref: refs/heads/for-next
-    old: 1e9c75fb9c47a75a9aec0cd17db5f6dc36b58e00
-    new: ee17e5d6201c66492a0e8053190fca2ed2b8457d
+  - ref: refs/heads/fixes-togreg
+    old: 0808831dc62e90023ad14ff8da4804c7846e904b
+    new: b119d3bc328e7a9574861ebe0c2110e2776c2de1
