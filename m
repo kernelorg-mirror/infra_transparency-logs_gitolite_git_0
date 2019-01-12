@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 12 Jan 2019 14:35:50 -0000
-Message-Id: <160435018545.22617.7315755205661825749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Sat, 12 Jan 2019 16:39:29 -0000
+Message-Id: <160435018552.22617.14632021658280943444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip-v5.0-rc1-arm
-    old: 91bc0541784753ce648ac90a7719e209f3648210
-    new: bad9de57a866735294cdede20b8f279b0584ba14
+  - ref: refs/heads/mount-cleanups-testing
+    old: 3efb9a034fa9ce05aa2f33dd765329f451fbf0aa
+    new: 73e7c1fe06163f818d75ca90cb477f2ebbd3eae4
