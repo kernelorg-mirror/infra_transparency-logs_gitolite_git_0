@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Sat, 12 Jan 2019 16:40:39 -0000
-Message-Id: <160435018560.22617.930675032883068544@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sat, 12 Jan 2019 16:50:02 -0000
+Message-Id: <160435018567.22617.899809881881610971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/no-losing-mount-options-proof-of-concept
-    old: 0000000000000000000000000000000000000000
-    new: 73e7c1fe06163f818d75ca90cb477f2ebbd3eae4
+  - ref: refs/heads/io_uring
+    old: 31ed3ea366ac320f0e68d2896a3a41e4770c12e7
+    new: 8a6739826d132d97a993c0b77fb100bdb36f6178
