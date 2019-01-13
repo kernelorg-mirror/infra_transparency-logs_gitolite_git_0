@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
-Date: Sun, 13 Jan 2019 10:28:27 -0000
-Message-Id: <160435019263.22617.10516193041056538218@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 13 Jan 2019 12:56:26 -0000
+Message-Id: <160435019270.22617.1559067659085575054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/patches
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
   - ref: refs/heads/master
-    old: e89b7388846e2b8aa288676365671f7ab9b7cee7
-    new: b74a449f1a312d7d30c4738ead06c5751e5160f4
+    old: 25556f6da26cd903fbe59664147e7e5e39715ff0
+    new: ffac37d16c694904ae9b7ec6feb1825f0407b224
