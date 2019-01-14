@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Mon, 14 Jan 2019 21:01:28 -0000
-Message-Id: <160435021422.22617.7059480348227624446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 14 Jan 2019 21:06:42 -0000
+Message-Id: <160435021437.22617.1605414316843593431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: 2840f84f74035e5a535959d5f17269c69fa6edc5
-    new: 8cf367e7f17b1254132ddeed4a0c9015e338d609
+  - ref: refs/heads/wip/jgg-for-next
+    old: 54747231150f0dddf68f2ee29ec2970fcc433909
+    new: 97099cc6529cdf50af32a496b588d9428c57341f
+  - ref: refs/heads/wip/jgg-for-rc
+    old: 9d9f59b4204bc41896c866b3e5856e5b416aa199
+    new: d6f4a21f309dfe10a5693ad236358dd6fcc46f7a
