@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Mon, 14 Jan 2019 20:44:29 -0000
-Message-Id: <160435021407.22617.18277262054758843909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Mon, 14 Jan 2019 21:01:28 -0000
+Message-Id: <160435021422.22617.7059480348227624446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/unstable/devel/latest
-    old: 88b17cb724c653391a92be00b48378432a1036a5
-    new: 524aebc39039e0035a768b423ad66c4d03098a35
+  - ref: refs/heads/ftrace/urgent
+    old: 2840f84f74035e5a535959d5f17269c69fa6edc5
+    new: 8cf367e7f17b1254132ddeed4a0c9015e338d609
