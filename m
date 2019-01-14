@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 14 Jan 2019 12:07:52 -0000
-Message-Id: <160435020322.22617.2879508235245123331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 14 Jan 2019 12:18:35 -0000
+Message-Id: <160435020336.22617.8670387579674322327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/for-linus
-    old: fe38940263f3390f65c376ef8575a6b09768c116
-    new: 9cfc6bd21a94fcf2ed106ba6084a26540e00edbc
-  - ref: refs/heads/for-next
-    old: cd081e2e90593a38220605c5376ecee3598f6271
-    new: 61b67608c6b90e8a2abde5be31bb181f56849927
+  - ref: refs/heads/master
+    old: bdd0e1e8d84822a9236ac66048364b942063433b
+    new: 0d272e46064058e6d93c814fb6955aea28b5be3d
