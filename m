@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-lora
-Date: Mon, 14 Jan 2019 23:45:25 -0000
-Message-Id: <160435021872.22617.3617523271376924980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/lucvoo/sparse
+Date: Mon, 14 Jan 2019 23:46:40 -0000
+Message-Id: <160435021880.22617.5518903745467511148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-lora
+user: lucvoo
+repo: pub/scm/devel/sparse/lucvoo/sparse
 changes:
-  - ref: refs/heads/lora-next
-    old: 78caf40f39c30658f7cbea3bf3604a3ac13a3911
-    new: 40397d9ed6bdd9495698f3a9d0ce4aba26543ae2
+  - ref: refs/heads/fix-expand-asm
+    old: 0000000000000000000000000000000000000000
+    new: 89e3ba40948c9c98ada673f3451be0b11b5740c3
