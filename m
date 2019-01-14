@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 14 Jan 2019 07:50:04 -0000
-Message-Id: <160435019886.22617.16057589397580180537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 14 Jan 2019 08:07:37 -0000
+Message-Id: <160435019897.22617.3681585515743604310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/tags/v5.0-rc2-dts
-    old: 0000000000000000000000000000000000000000
-    new: d54e0a07b3b786e9badc737e970d45d564fb4c53
+  - ref: refs/heads/master
+    old: 267bf01259cff6e7207ad596494306ee135c8152
+    new: 51dd2762a9bfb637a659d26e462101dd1d63bae2
