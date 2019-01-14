@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 14 Jan 2019 18:11:31 -0000
-Message-Id: <160435021131.22617.3986196537806319422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
+Date: Mon, 14 Jan 2019 18:17:38 -0000
+Message-Id: <160435021144.22617.4794110938199251176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: jpirko
+repo: pub/scm/linux/kernel/git/jpirko/libteam
 changes:
   - ref: refs/heads/master
-    old: 4828c49db7062710905faed12b322f55ac91ddd9
-    new: 0be5246170f76a476101aa2dd7e748937363a1dc
+    old: 903950c7fcf28c32f4b62d9d1c07c0234e8378a2
+    new: 5f355301b7cafbb51b036ad1e5af38e79d4330d6
