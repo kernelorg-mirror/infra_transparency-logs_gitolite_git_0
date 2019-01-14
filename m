@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 14 Jan 2019 06:12:37 -0000
-Message-Id: <160435019756.22617.13578426363794596544@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 14 Jan 2019 06:15:04 -0000
+Message-Id: <160435019764.22617.2456288777745288413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/for-next
-    old: ff382ec86808b026735a95b0e93e42ef9c6c3f31
-    new: 0b886de8f8dbf422e042c36ec47a9e046d925220
-  - ref: refs/heads/imx/defconfig
-    old: cde6d643caf5e871ed185eca4400149b7262b75d
-    new: bc52727f4631aec03a59fc1a73dd3a8e1ea999d2
+  - ref: refs/heads/char-misc-next
+    old: a2915698ba08ff7c88e2ae691f71bcfd4c86884f
+    new: 4ad84cb56b0088f62b0369f36451ebb0fe16f423
