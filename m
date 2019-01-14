@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 14 Jan 2019 19:16:55 -0000
-Message-Id: <160435021276.22617.758297656670160606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 14 Jan 2019 19:16:58 -0000
+Message-Id: <160435021291.22617.15205836930878758969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/fixes
-    old: c78279a15d7c43ce3d21154636e35e3b3da8872e
-    new: beedd844b014a8b478623b497f698d4702bdc08a
+  - ref: refs/heads/master
+    old: c04d332b7f3dd1e1c74820aa24275dafeb4c856e
+    new: 081fb6ec785470582e72e6fdc3b2d1227d9e21a2
