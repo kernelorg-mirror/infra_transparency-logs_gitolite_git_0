@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 15 Jan 2019 03:26:06 -0000
-Message-Id: <160435022084.22617.7478631548343480465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Tue, 15 Jan 2019 03:33:01 -0000
+Message-Id: <160435022092.22617.10638018460834733432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/heads/master
-    old: 8ce4d582f5647052b86f364a070aa26268810d7e
-    new: 5aa6589e17bd4dbc1856e37281f00a290d733ab0
-  - ref: refs/tags/next-20190115
-    old: 0000000000000000000000000000000000000000
-    new: 192bd87d6ddccc5f4db80156f59350cd66e70cab
-  - ref: refs/tags/v5.0-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 6f38b5d6cfd43dde3058a10c68baae9cf17af912
+  - ref: refs/heads/spin_lock
+    old: a32d6abe352969b99456dff3322875ed40d69eec
+    new: c71282ced1d4bbc3e648392c7202e7bc568e3ce9
