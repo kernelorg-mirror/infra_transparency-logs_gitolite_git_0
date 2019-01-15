@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Tue, 15 Jan 2019 01:56:09 -0000
-Message-Id: <160435022034.22617.13064919739957511149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Tue, 15 Jan 2019 02:16:16 -0000
+Message-Id: <160435022041.22617.2760795140881622744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/fixes
-    old: bfeffd155283772bbe78c6a05dec7c0128ee500c
-    new: b686057e95075b51939ade6b8c9b478a1011342a
+  - ref: refs/heads/ci-for-usb-stable
+    old: a930d8bd94d8db7715d1af74299f710b1fb22fc8
+    new: d6d768a0ec3c088a88635c64620e1fb34e298aef
