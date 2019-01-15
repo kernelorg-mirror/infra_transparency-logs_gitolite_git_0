@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Tue, 15 Jan 2019 14:18:01 -0000
-Message-Id: <160435022821.22617.10093745945297768930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 15 Jan 2019 14:20:32 -0000
+Message-Id: <160435022833.22617.7972480941717170908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: 64c49f27d88024eaab990d2cd6069289cf853098
-    new: b23d0f8cf0499b3c3f69b4a68b3d52572c55d08a
+    old: 238c74643ba039c375528d85c08a46959bd85785
+    new: 82a1f33260a1ab20199e447feb87ed09079023d4
