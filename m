@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 15 Jan 2019 21:39:35 -0000
-Message-Id: <160435024117.22617.7757144472739251407@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
+Date: Tue, 15 Jan 2019 21:48:15 -0000
+Message-Id: <160435024128.22617.7835287808361702986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/xen/tip
+user: zanussi
+repo: pub/scm/linux/kernel/git/zanussi/linux-trace
 changes:
-  - ref: refs/heads/for-linus-4.21b
+  - ref: refs/heads/ftrace/hist-snapshot-onchange-v12
     old: 0000000000000000000000000000000000000000
-    new: b4711098066f1cf808d4dc11a1a842860a3292fe
+    new: 279cbd1a017d9076ef4e393d048cf4c1c795b8a5
