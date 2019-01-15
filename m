@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Tue, 15 Jan 2019 06:09:57 -0000
-Message-Id: <160435022174.22617.16050906933570215548@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Tue, 15 Jan 2019 07:51:51 -0000
+Message-Id: <160435022183.22617.1922892513077325775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/pu
-    old: adfe334414e494f8e3705f512d78a5aa4e0dba2f
-    new: f6373a05f62a95542e18396e086e089f000199ac
+  - ref: refs/heads/wip-testmgr-autochunk
+    old: ed6c31e00522c44a3e6b233f46cecfa7893a188e
+    new: 46685afacbfe1e4ca5901801572ec1146db729d3
