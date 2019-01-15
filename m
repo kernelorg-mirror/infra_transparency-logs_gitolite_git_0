@@ -1,19 +1,88 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Tue, 15 Jan 2019 16:29:37 -0000
-Message-Id: <160435023543.22617.5175080411253463705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
+Date: Tue, 15 Jan 2019 16:32:04 -0000
+Message-Id: <160435023551.22617.17472368454805780982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/heads/mount-cleanups-testing
-    old: 73e7c1fe06163f818d75ca90cb477f2ebbd3eae4
-    new: 8810fd25213929b5fd33114f2ef5c56913d4452a
-  - ref: refs/heads/no-losing-mount-options-proof-of-concept
-    old: 73e7c1fe06163f818d75ca90cb477f2ebbd3eae4
-    new: 8810fd25213929b5fd33114f2ef5c56913d4452a
+  - ref: refs/tags/for-3.4/core
+    old: 0000000000000000000000000000000000000000
+    new: f6ccde14da2bd44605d608b258873119a6373dee
+  - ref: refs/tags/for-3.4/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 2b7c08539af99ec0b794ab125ce93fffd4b5148b
+  - ref: refs/tags/for-3.6/core
+    old: 0000000000000000000000000000000000000000
+    new: a3d30f556b3de1c2cd68eea6c5df32b5c4089185
+  - ref: refs/tags/for-3.6/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 2e4a47a8dd00ddd846f277fd3e2374d5d0b3099c
+  - ref: refs/tags/for-3.7/core
+    old: 0000000000000000000000000000000000000000
+    new: d89ebf228776c729a9e4bc539a0368219bb5f69c
+  - ref: refs/tags/for-3.8/core
+    old: 0000000000000000000000000000000000000000
+    new: e7f46f6a2fcfe196683754fcb6c1ee2d25a5e0f5
+  - ref: refs/tags/for-3.8/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 32bb9257d78b5c8151c9711e43cfd2f337cffc80
+  - ref: refs/tags/for-3.9/core
+    old: 0000000000000000000000000000000000000000
+    new: db24ca21dd58f7ba3a950432c8358d0f1174cdb3
+  - ref: refs/tags/for-3.9/drivers
+    old: 0000000000000000000000000000000000000000
+    new: b669e98d8c7aa50d842764f01660fc66f8fb323b
+  - ref: refs/tags/for-linus-20120211
+    old: 0000000000000000000000000000000000000000
+    new: 45d24974654a83e5b0a8dd35fc04d84d91678d03
+  - ref: refs/tags/for-linus-20120531
+    old: 0000000000000000000000000000000000000000
+    new: b658b19610e2c6527649c7100818bc3f015e758a
+  - ref: refs/tags/for-linus-20121123
+    old: 0000000000000000000000000000000000000000
+    new: 74ed17edd00efe5ae95e6fcedc159ff664c41cd7
+  - ref: refs/tags/for-linus-20130206
+    old: 0000000000000000000000000000000000000000
+    new: 7ea88b151fbbe4362d7d2835ad06d1ccc19293c6
+  - ref: refs/tags/for-linus-20130331
+    old: 0000000000000000000000000000000000000000
+    new: e15fc495ee8b67be379a4ab0f56fa99e8354e888
+  - ref: refs/tags/for-linus-20130409
+    old: 0000000000000000000000000000000000000000
+    new: d49a8328541fe35d7eb10216902e99039c1c6486
+  - ref: refs/tags/staging-4.20-rc6
+    old: 0000000000000000000000000000000000000000
+    new: b2e9e59d6db5031a1484d26550d919ca5056f1e6
+  - ref: refs/tags/v4.20
+    old: 0000000000000000000000000000000000000000
+    new: 012caf0bb40788cf3c7b876bababe810007b9996
+  - ref: refs/tags/v4.20-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f615b81baa686db72c59f3a4e5ad953cbdf6b9d7
+  - ref: refs/tags/v4.20-rc3
+    old: 0000000000000000000000000000000000000000
+    new: b9f688725cc0236a778e942fe4da2edd706a33af
+  - ref: refs/tags/v4.20-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e8bc1380f83ffb81f6c4faccf38beba81b905a57
+  - ref: refs/tags/v4.20-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 7930acef24ef5700d5f4185ec3ec633058ccf542
+  - ref: refs/tags/v4.20-rc6
+    old: 0000000000000000000000000000000000000000
+    new: cba6e81694201f001b4aa80c0366db5b6091666d
+  - ref: refs/tags/v4.20-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 264cdddbff3029302e355cd7a00d7403e76dfa66
+  - ref: refs/tags/v5.0-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0dd18ffb54df420d2c7d25bc5259942dbbc2a610
+  - ref: refs/tags/v5.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 6f38b5d6cfd43dde3058a10c68baae9cf17af912
