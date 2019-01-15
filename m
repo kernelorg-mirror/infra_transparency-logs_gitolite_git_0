@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 15 Jan 2019 15:49:15 -0000
-Message-Id: <160435023460.22617.17708664115711128705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Tue, 15 Jan 2019 15:53:32 -0000
+Message-Id: <160435023471.22617.10976460982316335933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/linux-4.20.y
-    old: 8aab2b4410a257349539c4b09ac9038f369094f5
-    new: b993fcf79d3f027340477d3a9382f559cd717591
+  - ref: refs/heads/for-linus-4.21
+    old: 5268c8f39e0efef81af2aaed160272d9eb507beb
+    new: 786e1048e7f4a759e20fdda548e16c07381e1f07
