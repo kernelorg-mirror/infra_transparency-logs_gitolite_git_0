@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 15 Jan 2019 15:26:27 -0000
-Message-Id: <160435023317.22617.4094784592105158721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Tue, 15 Jan 2019 15:28:28 -0000
+Message-Id: <160435023326.22617.1466414469483866082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/dev
-    old: 31dcd6f4492484f1d1e7d4873b36e2c41739b59a
-    new: a86d6cbcfe34b7fc71f67485e547076d6120f2fe
+  - ref: refs/heads/-
+    old: e475803376696097a34b3bd7594812ec1148336a
+    new: 0000000000000000000000000000000000000000
