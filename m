@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Tue, 15 Jan 2019 11:46:39 -0000
-Message-Id: <160435022624.22617.4135374959469960953@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Tue, 15 Jan 2019 11:54:51 -0000
+Message-Id: <160435022635.22617.507440019540896586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/unstable/devel/latest
-    old: 524aebc39039e0035a768b423ad66c4d03098a35
-    new: 153c8171e07d88260b4d40fc7894eca220bbee5b
+  - ref: refs/heads/gpio/for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 1c7fc5cbc33980acd13d668f1c8f0313d6ae9fd8
