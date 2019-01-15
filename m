@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 15 Jan 2019 16:30:06 -0000
-Message-Id: <160435023536.22617.18258835465202530906@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Tue, 15 Jan 2019 16:29:37 -0000
+Message-Id: <160435023543.22617.5175080411253463705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/dev-queue
-    old: 8fe9192d6aa18b2a726f4ddd3cc1b57872766b59
-    new: ca67a111893f936fe9aa66e67dd15d89726607aa
+  - ref: refs/heads/mount-cleanups-testing
+    old: 73e7c1fe06163f818d75ca90cb477f2ebbd3eae4
+    new: 8810fd25213929b5fd33114f2ef5c56913d4452a
+  - ref: refs/heads/no-losing-mount-options-proof-of-concept
+    old: 73e7c1fe06163f818d75ca90cb477f2ebbd3eae4
+    new: 8810fd25213929b5fd33114f2ef5c56913d4452a
