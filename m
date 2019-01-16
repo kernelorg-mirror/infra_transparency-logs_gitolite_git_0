@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 16 Jan 2019 21:03:55 -0000
-Message-Id: <160435031787.22617.2342887902617314320@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Wed, 16 Jan 2019 21:04:02 -0000
+Message-Id: <160435031798.22617.16079358139523095688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/tags/v4.20.3
-    old: 0000000000000000000000000000000000000000
-    new: 1b1f6de5843a6103897e5b101f1ae55120ac0ef3
+  - ref: refs/heads/master
+    old: 72721b0f7033da5672f051ed0698fb2b8ed437e1
+    new: f2e896777c60baeacb9862855501476bf8d12377
