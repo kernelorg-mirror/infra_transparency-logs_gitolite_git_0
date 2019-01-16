@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 16 Jan 2019 16:37:16 -0000
-Message-Id: <160435031498.22617.5698601894350299806@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Wed, 16 Jan 2019 16:49:02 -0000
+Message-Id: <160435031508.22617.9065975505682744449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/master
-    old: f4620112ba2f882c2ca6242ee55ea16ef0cd3a65
-    new: 72721b0f7033da5672f051ed0698fb2b8ed437e1
+  - ref: refs/heads/for-linus-5.0
+    old: 0000000000000000000000000000000000000000
+    new: b4711098066f1cf808d4dc11a1a842860a3292fe
