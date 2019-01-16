@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Wed, 16 Jan 2019 06:00:34 -0000
-Message-Id: <160435024888.22617.6841525239023014550@gitolite.kernel.org>
+Date: Wed, 16 Jan 2019 06:00:35 -0000
+Message-Id: <160435024895.22617.7656301560377065257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: iwamatsu
 repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/tags/ASB-2017-12-05_4.4-n-release
-    old: 21694bb28e72f6437d4cbb5647ecead5549c017e
+  - ref: refs/tags/ASB-2017-12-05_4.4-o-mr1
+    old: 51dbc135e27fb494ece704b35e8a633a3ecf9d5e
     new: 0000000000000000000000000000000000000000
