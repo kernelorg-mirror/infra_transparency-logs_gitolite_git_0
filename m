@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 16 Jan 2019 14:02:08 -0000
-Message-Id: <160435031318.22617.5490203540020429522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 16 Jan 2019 14:03:09 -0000
+Message-Id: <160435031326.22617.17751224181204436148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/tags/ib-mfd-input-watchdog-v5.1
-    old: 0000000000000000000000000000000000000000
-    new: 90830ccb836b938af059358cb3e23d76526e8022
+  - ref: refs/heads/master
+    old: 12d12102d6e79c3627dbf0569f1c97b00202ce4c
+    new: 189a1bf3b314a8fc48c29ea1e0287d5cc71021a0
