@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Wed, 16 Jan 2019 06:12:32 -0000
-Message-Id: <160435029440.22617.11190997957408540865@gitolite.kernel.org>
+Date: Wed, 16 Jan 2019 06:12:33 -0000
+Message-Id: <160435029447.22617.18398572370037077596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: iwamatsu
 repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/tags/rproc-v4.15
-    old: fe53d5863376612ac7224af3f61bcd5cd3591a26
+  - ref: refs/tags/rproc-v4.16
+    old: 7d7223342d59d527f0403c6bddc54bb54603cd9e
     new: 0000000000000000000000000000000000000000
