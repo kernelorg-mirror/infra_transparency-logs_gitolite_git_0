@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 16 Jan 2019 18:57:39 -0000
-Message-Id: <160435031683.22617.10037681894170458446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 16 Jan 2019 19:20:55 -0000
+Message-Id: <160435031693.22617.15120699982864294296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/tags/devicetree-fixes-for-5.0
-    old: 0000000000000000000000000000000000000000
-    new: 8474933d3166b76282a7466b4c842f20660a851b
+  - ref: refs/heads/master
+    old: 37cfec01a2930b0a4290ee552a56b1ab6e71133e
+    new: 04225757d6f97495ad43c2cc0ca564efc2cd2483
