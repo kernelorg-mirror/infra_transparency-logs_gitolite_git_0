@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Wed, 16 Jan 2019 06:12:00 -0000
-Message-Id: <160435029259.22617.12111078776420294977@gitolite.kernel.org>
+Date: Wed, 16 Jan 2019 06:12:02 -0000
+Message-Id: <160435029270.22617.4195881485771391757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: iwamatsu
 repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/tags/remoteproc-for-3.7
-    old: 8828c22268b6bf418b459471e2b5bd87f38122fe
+  - ref: refs/tags/rpmsg-v4.10
+    old: f5865c9be74ff366408cad09d48aa72ea115b93a
     new: 0000000000000000000000000000000000000000
