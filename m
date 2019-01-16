@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 16 Jan 2019 08:27:06 -0000
-Message-Id: <160435031038.22617.11662258914083856065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Wed, 16 Jan 2019 08:56:37 -0000
+Message-Id: <160435031045.22617.15198363828806566152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/gpio/for-current
-    old: 8d694dcdbbdcfe4f27a52bcc6f2ce733ba5ec53c
-    new: 5538b3acdccc61e3c05d7330cc169bab6ae0718c
+  - ref: refs/heads/ux500-mcde
+    old: bd2ef0e5589e833546c3f299bb394cf0ffc65f1d
+    new: a1691ef3e833e07a35d795dcecc2657ebec6c0d0
