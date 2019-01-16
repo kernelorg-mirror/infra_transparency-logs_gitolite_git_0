@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Wed, 16 Jan 2019 11:39:09 -0000
-Message-Id: <160435031181.22617.15923740097174428564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Wed, 16 Jan 2019 11:42:48 -0000
+Message-Id: <160435031192.22617.3461086882761423807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/mm-numabdefer-v1r22
-    old: d61706dc016bc98cedee8c1c9f9fa498f1230af5
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/next
+    old: 3bd6e94bec122a951d462c239b47954cf5f36e33
+    new: 98c86c72835bf68d8d51e035aeb3a8b7773c24d0
