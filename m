@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 16 Jan 2019 23:32:58 -0000
-Message-Id: <160435032305.22617.16543307913455258678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Wed, 16 Jan 2019 23:42:54 -0000
+Message-Id: <160435032316.22617.12825828507334281167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/pci/peer-to-peer
-    old: 0000000000000000000000000000000000000000
-    new: 80d0afa0426d2a6e379b961abc5ad888fd36ab13
+  - ref: refs/heads/fixes-v5.0-rc2
+    old: 9474f4e7cd71a633fa1ef93b7daefd44bbdfd482
+    new: a5795fd38ee8194451ba3f281f075301a3696ce2
