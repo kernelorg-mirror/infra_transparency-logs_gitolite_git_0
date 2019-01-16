@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Wed, 16 Jan 2019 06:13:33 -0000
-Message-Id: <160435029814.22617.171141368398503161@gitolite.kernel.org>
+Date: Wed, 16 Jan 2019 06:13:35 -0000
+Message-Id: <160435029825.22617.11162821912953866044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: iwamatsu
 repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/tags/socfpga_defconfig_for_v4.6
-    old: a0e3bf891a9b78f6c67534477975dac9cf87b0e8
+  - ref: refs/tags/socfpga_defconfig_updates_for_v4.10
+    old: ef29905ed9f39feb7e47d576875452cbf8c9470a
     new: 0000000000000000000000000000000000000000
