@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Wed, 16 Jan 2019 09:19:07 -0000
-Message-Id: <160435031059.22617.6268248440465782000@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Wed, 16 Jan 2019 09:28:23 -0000
+Message-Id: <160435031066.22617.1766384389807920177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/next+sam9x60_nfe
-    old: 0000000000000000000000000000000000000000
-    new: dfc7db7606e0898fbedc1f45ed9637379595f9cb
+  - ref: refs/heads/for-next
+    old: b370bbbc510aa153f7bc2b6fcff3fd7560ff8a38
+    new: cc4249fdc6c9520a4f4501a6364f3db752b3792c
