@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Wed, 16 Jan 2019 06:13:15 -0000
-Message-Id: <160435029694.22617.7314875474099818479@gitolite.kernel.org>
+Date: Wed, 16 Jan 2019 06:13:16 -0000
+Message-Id: <160435029704.22617.6825563835969659706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: iwamatsu
 repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/tags/rtc-4.8
-    old: 6a9ea9d796f1666d94b7bbd253b52a5fa610a3cf
+  - ref: refs/tags/rtc-4.9
+    old: 465c93c10511932a7fffce501a4be1f8b53629a2
     new: 0000000000000000000000000000000000000000
