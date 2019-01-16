@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Wed, 16 Jan 2019 14:27:25 -0000
-Message-Id: <160435031334.22617.782588792591670561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 16 Jan 2019 14:36:03 -0000
+Message-Id: <160435031342.22617.6490816511736277306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: 06e364bc62e792cbb172787b41d83e29ca6e5ee3
-    new: 1182664d6aa6cdd15fbb354937be2cbb44c397f5
+  - ref: refs/heads/fixes
+    old: beedd844b014a8b478623b497f698d4702bdc08a
+    new: 119b3ba4782945ac9265a1e54b233fa1ba634f75
