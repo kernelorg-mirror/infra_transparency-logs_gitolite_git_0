@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
-Date: Thu, 17 Jan 2019 21:34:06 -0000
-Message-Id: <160435034151.22617.16680280990719988323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Thu, 17 Jan 2019 21:34:39 -0000
+Message-Id: <160435034158.22617.9971113665158937166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/ethtool
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/dev-queue
-    old: 9090d5167b3548ffc8541ee961201b5fc2437e6f
-    new: 8a1ad8001dea23f10ffa5e1b66e14b579008ba2d
+  - ref: refs/heads/fixes-for-5.0-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 248b57015f35c94d4eae2fdd8c6febf5cd703900
