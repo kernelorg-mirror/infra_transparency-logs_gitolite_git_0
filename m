@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 17 Jan 2019 21:33:47 -0000
-Message-Id: <160435034120.22617.6157506467882999594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
+Date: Thu, 17 Jan 2019 21:34:04 -0000
+Message-Id: <160435034130.22617.3694254948607282655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/ethtool
 changes:
-  - ref: refs/heads/auto-latest
-    old: 36e910f755f88bfb9c4b9c9c917b90898ed99b48
-    new: 28948fd5d5b7da71d3227e740a60e5cc2d5bf304
+  - ref: refs/heads/master
+    old: 9090d5167b3548ffc8541ee961201b5fc2437e6f
+    new: 8a1ad8001dea23f10ffa5e1b66e14b579008ba2d
