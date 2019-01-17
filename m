@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Thu, 17 Jan 2019 18:15:46 -0000
-Message-Id: <160435033607.22617.8472382328200360242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 17 Jan 2019 18:28:13 -0000
+Message-Id: <160435033616.22617.5865935894565528712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/build-test
-    old: 63b299a1aa4bbb437bd0f6d34e6cf91dbf7f1c08
-    new: 0579e50f9e0953973d5531521f1e7a199541782a
+  - ref: refs/heads/for-curr
+    old: 5fac3149be6f23b6dfcb6a50319d397ed3cdf6ed
+    new: 977dc2cc0f8c3710221839127f1b27ca942e72c7
