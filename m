@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 17 Jan 2019 20:52:07 -0000
-Message-Id: <160435033909.22617.17736856351466339810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 17 Jan 2019 20:52:11 -0000
+Message-Id: <160435033920.22617.219949022078673682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/hwmon-for-v5.0-rc3
-    old: 0000000000000000000000000000000000000000
-    new: f2b9cade2766f1bbd9d7785772fdf00163e5c838
+  - ref: refs/heads/for-curr
+    old: 977dc2cc0f8c3710221839127f1b27ca942e72c7
+    new: 51769fabee34a542f9d2185e24915cbb717fa4f7
