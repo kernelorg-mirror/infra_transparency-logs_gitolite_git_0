@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/kernel-tla
-Date: Fri, 18 Jan 2019 14:01:33 -0000
-Message-Id: <160435035609.22617.11366396579112625621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.18
+Date: Fri, 18 Jan 2019 14:09:30 -0000
+Message-Id: <160435035618.22617.13847547038003421083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/kernel-tla
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.18
 changes:
   - ref: refs/heads/master
-    old: 0b67a9ad08dfc2b55ef2201ba2094360ff914562
-    new: fc4503b81314924b7abaf291ca41fc4027786491
+    old: 27595cac9cf874c424688d7a0e22e1ce5be6e713
+    new: 820bfc07983bc1bb240114444426c938ead8d5f7
