@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Fri, 18 Jan 2019 11:58:00 -0000
-Message-Id: <160435035345.22617.15272719459396921106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 18 Jan 2019 11:58:11 -0000
+Message-Id: <160435035355.22617.1527455783103671028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 7db40d336dcd20d2632daa7482aede23ac8d87d0
-    new: 77f2837cbaf505e940b0f6e4f12e019e22e5bfaf
+  - ref: refs/heads/usb-linus
+    old: 70d0ba4cf79a0e73485b22d955991c6f27257376
+    new: af707f58d81cd2ec5ba973f8c3d76e66b4b632cf
