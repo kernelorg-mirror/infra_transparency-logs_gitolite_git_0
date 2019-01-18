@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Fri, 18 Jan 2019 10:54:40 -0000
-Message-Id: <160435035324.22617.8590612437950894192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 18 Jan 2019 11:17:33 -0000
+Message-Id: <160435035334.22617.7490417270296301883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
   - ref: refs/heads/master
-    old: b83f84370529ec940a32470710984efe99040ac7
-    new: a0d608ee5ebfa9a9da0e69784e7aa0f86644a02e
+    old: 4644c7f3a326d63996f1dc3fcba8e94c4b43122e
+    new: 6daf185c3cc2b7c4b85f8dd39c9caaab5caea434
