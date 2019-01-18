@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
-Date: Fri, 18 Jan 2019 21:17:38 -0000
-Message-Id: <160435036295.22617.12513513439224710761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 18 Jan 2019 21:22:27 -0000
+Message-Id: <160435036304.22617.16460526938142908694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/utils/kernel/ndctl/ndctl
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/pending
-    old: 39cba865eafed8c7f50d69762a6c1b646cbdca93
-    new: 3ef61af7ee4061bbd7102047c6f131933e1d10ed
+  - ref: refs/heads/for-next
+    old: 0c1d7fc698da47cf6d10582660e0fb4d37755753
+    new: 0000000000000000000000000000000000000000
