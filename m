@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Fri, 18 Jan 2019 19:33:40 -0000
-Message-Id: <160435036212.22617.14909162893549776406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/klibc/klibc
+Date: Fri, 18 Jan 2019 19:34:18 -0000
+Message-Id: <160435036219.22617.10645346678963158844@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: bwh
+repo: pub/scm/libs/klibc/klibc
 changes:
-  - ref: refs/heads/mips-next
-    old: adcc81f148d733b7e8e641300c5590a2cdc13bf3
-    new: f263f2a2c682fddc7521a1d1efc01d58e1d70d84
+  - ref: refs/heads/master
+    old: c8fc455bb5667c97e21a76621ae8317e1bf0ad24
+    new: 3cb3ceea23ecbf2c804bf732e8234552d097b94f
