@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Fri, 18 Jan 2019 02:11:25 -0000
-Message-Id: <160435034660.22617.6877079441754630344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
+Date: Fri, 18 Jan 2019 03:14:13 -0000
+Message-Id: <160435034668.22617.17311480100494296778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: vishal
+repo: pub/scm/utils/kernel/ndctl/ndctl
 changes:
-  - ref: refs/heads/pci
-    old: 64ed76db175f7ccb5f47195a7617d0106bf01245
-    new: a346af9c881147f04eb7ff9264fe1599928cf067
-  - ref: refs/tags/for_autotest
-    old: 8bb74d7aa7178f132ee80445817ae549a970f700
-    new: cc2951ded38d58c28d1a15147872e40ee6627fab
-  - ref: refs/tags/for_autotest_next
-    old: 8bb74d7aa7178f132ee80445817ae549a970f700
-    new: cc2951ded38d58c28d1a15147872e40ee6627fab
-  - ref: refs/tags/for_upstream
-    old: 8bb74d7aa7178f132ee80445817ae549a970f700
-    new: cc2951ded38d58c28d1a15147872e40ee6627fab
+  - ref: refs/heads/pending
+    old: fed9cf8d98dd407106633dbddd717fb5d5db2e4c
+    new: 39cba865eafed8c7f50d69762a6c1b646cbdca93
