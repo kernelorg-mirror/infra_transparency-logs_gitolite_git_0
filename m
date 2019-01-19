@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sat, 19 Jan 2019 02:28:00 -0000
-Message-Id: <160435036742.22617.9098026878091126832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sat, 19 Jan 2019 02:30:56 -0000
+Message-Id: <160435036750.22617.14445096683360805310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/crypto-pending
-    old: a0d608ee5ebfa9a9da0e69784e7aa0f86644a02e
-    new: a67194decbdba1ddf5d1da72d2524af7ebbe3e7a
+  - ref: refs/tags/scsi-fixes
+    old: 9754a2797487688eb93f0ee49dd4cf163cdba252
+    new: 7a971d383a1188b767713884308ba52da4da2d10
