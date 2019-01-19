@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Sat, 19 Jan 2019 14:47:17 -0000
-Message-Id: <160435037016.22617.10747432884301492290@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Sat, 19 Jan 2019 14:52:49 -0000
+Message-Id: <160435037024.22617.11270249737107254091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/master
-    old: a3a8c90c2f12dd1247cb7c402deb3f2e0e6c34f8
-    new: 3c4384c1b7a2bf1a01f580531bd4825d277cc38c
+  - ref: refs/tags/v4.20
+    old: 0000000000000000000000000000000000000000
+    new: e25970131fa968c9a9c7bb96b78d7bcb636952c2
