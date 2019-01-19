@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/klibc/klibc
-Date: Sat, 19 Jan 2019 01:03:58 -0000
-Message-Id: <160435036710.22617.8118449188638470930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Sat, 19 Jan 2019 01:16:43 -0000
+Message-Id: <160435036718.22617.9742885993103640378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/libs/klibc/klibc
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/master
-    old: 3cb3ceea23ecbf2c804bf732e8234552d097b94f
-    new: 95e6ed27e01232cd7ef14602a24219b5f605a1d2
-  - ref: refs/tags/klibc-2.0.5
+  - ref: refs/heads/kvm-asm
     old: 0000000000000000000000000000000000000000
-    new: 1f6d2e0c96de68943b23ff70984004f8ec76acb9
+    new: 0feaec7148bb98c169f18bb0986a0c3adec9741a
