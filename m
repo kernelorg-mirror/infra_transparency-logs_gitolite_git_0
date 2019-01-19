@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Sat, 19 Jan 2019 01:16:43 -0000
-Message-Id: <160435036718.22617.9742885993103640378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 19 Jan 2019 02:13:44 -0000
+Message-Id: <160435036725.22617.6318981623125995686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/kvm-asm
-    old: 0000000000000000000000000000000000000000
-    new: 0feaec7148bb98c169f18bb0986a0c3adec9741a
+  - ref: refs/heads/master
+    old: 20fe54a45fcbd3ca711f54590194974dea004f82
+    new: a2f0542b066c23ddf31eccd1cf8b75a75ce804ac
