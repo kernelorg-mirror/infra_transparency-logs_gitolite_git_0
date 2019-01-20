@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Sun, 20 Jan 2019 15:04:32 -0000
-Message-Id: <160435037521.22617.3307350041517504131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Sun, 20 Jan 2019 15:32:54 -0000
+Message-Id: <160435037531.22617.15889938791890887064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: 1194ccf84453536270e950265904b971f891b625
-    new: b3770789b3c69cdad035598ddfb7b44509250840
+  - ref: refs/tags/for-5.0-rc2-tag
+    old: 0000000000000000000000000000000000000000
+    new: 09a2f0be5a15d4e93baf6d6964197e422da7e6bf
