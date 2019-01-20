@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/klibc/klibc
-Date: Sun, 20 Jan 2019 22:48:59 -0000
-Message-Id: <160435037638.22617.6224193275705769198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Sun, 20 Jan 2019 22:50:30 -0000
+Message-Id: <160435037649.22617.2985408418511317069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/libs/klibc/klibc
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/master
-    old: a2f9cd4abe2d5cb72e1e89089b132e866e3cea81
-    new: cc71445234fcd4f74b137cdebd10136e882cd289
+  - ref: refs/heads/mkfs-dev
+    old: f7783eb4cf5e5116c11a8587b4b835d4ff6577d8
+    new: 973cfd3c301f7eaae6ad3399178b3738d1c23458
