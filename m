@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Mon, 21 Jan 2019 22:03:05 -0000
-Message-Id: <160435039463.22617.6435238898888210606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Mon, 21 Jan 2019 22:07:13 -0000
+Message-Id: <160435039474.22617.15555335615861570541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/fixes
-    old: 651022382c7f8da46cb4872a545ee1da6d097d2a
-    new: bfeffd155283772bbe78c6a05dec7c0128ee500c
+  - ref: refs/heads/master
+    old: 2caf307d1ccc765c92fa9803674bc4cbc7e7e2e4
+    new: fae911889f4c58d76877344dd58f873bf7394204
