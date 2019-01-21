@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Mon, 21 Jan 2019 12:10:25 -0000
-Message-Id: <160435038395.22617.9643097846233121876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 21 Jan 2019 12:13:56 -0000
+Message-Id: <160435038405.22617.8292316846533007339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/virtio-ccw
-    old: 36364479a853b47f1a4059abc7b8d986707aabe0
-    new: de061979b14fcd9311eef8eb433b91cf66aa49eb
+  - ref: refs/heads/dwc3/fix-cancellation
+    old: 0000000000000000000000000000000000000000
+    new: 4cae1d5786f8ffdc4c7d840fd7e01580cee3c4ad
