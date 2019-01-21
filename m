@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 21 Jan 2019 12:13:56 -0000
-Message-Id: <160435038405.22617.8292316846533007339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Mon, 21 Jan 2019 12:18:40 -0000
+Message-Id: <160435038416.22617.8748613162270509825@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/dwc3/fix-cancellation
+  - ref: refs/heads/pl111-spear
     old: 0000000000000000000000000000000000000000
-    new: 4cae1d5786f8ffdc4c7d840fd7e01580cee3c4ad
+    new: 3e31d705fe0b42f2a7173c13a40ac3b88947a7d1
