@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 21 Jan 2019 08:00:55 -0000
-Message-Id: <160435037929.22617.7131033339385603394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Mon, 21 Jan 2019 08:03:39 -0000
+Message-Id: <160435037937.22617.3315797849130335594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/master
-    old: 4c8175b7cea85c5db7e4ba60fea89deb125c8ea2
-    new: 3e29e68a7a89aab49a2fca430f2f14a575a9ad5d
+  - ref: refs/heads/pending
+    old: 4dce3e2a315417ae2b3125a3bc025d8690ed0ede
+    new: d8e6d32e4cec16777b87d37d3b4cd1869eb70635
+  - ref: refs/tags/iwlwifi-sent-for-review-2019-01-21
+    old: 0000000000000000000000000000000000000000
+    new: d8e6d32e4cec16777b87d37d3b4cd1869eb70635
+  - ref: refs/tags/iwlwifi-sent-for-review-2019-01-18
+    old: 0000000000000000000000000000000000000000
+    new: 4dce3e2a315417ae2b3125a3bc025d8690ed0ede
