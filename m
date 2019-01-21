@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/klibc/klibc
-Date: Mon, 21 Jan 2019 22:53:29 -0000
-Message-Id: <160435039495.22617.17459802795307589808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Mon, 21 Jan 2019 22:59:06 -0000
+Message-Id: <160435039504.22617.12963894796693605978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/libs/klibc/klibc
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: b71dd57f6a784962681ac05aa686b28db8668609
-    new: 8418552770110e9864ab24d60d8481fac58d3a65
+  - ref: refs/heads/wip-testmgr-improvements
+    old: 6c864aacb2685409acd51a01e24da7a7824ff40c
+    new: 7613552f9a37bcc106cb2b9e4cbda5a28af0b60f
