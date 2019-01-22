@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Tue, 22 Jan 2019 21:41:23 -0000
-Message-Id: <160435042124.22617.5955587951140975548@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 22 Jan 2019 21:49:27 -0000
+Message-Id: <160435042137.22617.4616846188441442279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/ci-next
-    old: a3ece12f191753bce334a4a4db5469960f194a44
-    new: cd7e9fbf79c4a0b8fdabb8685ef98061bf5bcc6b
+  - ref: refs/heads/x86/urgent
+    old: fc24d75a7f91837d7918e40719575951820b2b8f
+    new: 625210cfa6c0c26ea422f655bf68288176f174e6
