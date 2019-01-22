@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
-Date: Tue, 22 Jan 2019 20:49:33 -0000
-Message-Id: <160435042017.22617.13526240211001505339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 22 Jan 2019 20:49:49 -0000
+Message-Id: <160435042025.22617.10991280354634269033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/riscv-linux
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/fixes
-    old: 801009424e05cf110f016d7fac7fcf20ef94941a
-    new: d8c52a9e02578ccc54549ae643fdd5abd38097ca
+  - ref: refs/heads/master
+    old: c7c30ac0f588629cc6ca4f437f01e4207c08befe
+    new: bb61884de5e7159fe4703486507f009baf8b1105
