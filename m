@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 22 Jan 2019 12:42:31 -0000
-Message-Id: <160435040838.22617.5746432651375042430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 22 Jan 2019 12:46:57 -0000
+Message-Id: <160435040849.22617.257924874076515885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 62288faeaa5df556e35c88a98de1d03d586a3e36
-    new: a8ed2a6d5a8e874f3039e4221aba5e2616aef964
+  - ref: refs/heads/gmsl/for-renesas-drivers
+    old: 24f895306e7142b797276081a18e996b768c61ba
+    new: 3778affaa68699606534a28fad9bc59bb93516d6
