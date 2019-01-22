@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Tue, 22 Jan 2019 19:39:03 -0000
-Message-Id: <160435041737.22617.9643393926110382792@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Tue, 22 Jan 2019 19:41:50 -0000
+Message-Id: <160435041752.22617.17636170788871871288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/master
-    old: ac70dcb97c6f4d703ef781040c50919ec6f505cc
-    new: 2cf74c170f251bd77962003581c40b6aa1c211e7
+  - ref: refs/tags/clk-fixes-for-linus
+    old: 2a85392560d9bbd3c4290dce64fe0846038b95f8
+    new: c253b5394d045be62f9fd5cb27614059f15d5ca9
