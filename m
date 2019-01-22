@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 22 Jan 2019 18:59:08 -0000
-Message-Id: <160435041682.22617.13884561812359699009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
+Date: Tue, 22 Jan 2019 19:27:58 -0000
+Message-Id: <160435041696.22617.1571361065621850865@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: sstabellini
+repo: pub/scm/linux/kernel/git/sstabellini/xen
 changes:
-  - ref: refs/heads/pci/enumeration
+  - ref: refs/heads/vring-fix
     old: 0000000000000000000000000000000000000000
-    new: e852bc0e33ec480933d17f805b49f71a53817bb8
+    new: 8f6a7d032081a2b1231b4701f0e4739af20abe09
