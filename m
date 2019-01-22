@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Tue, 22 Jan 2019 19:27:58 -0000
-Message-Id: <160435041696.22617.1571361065621850865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 22 Jan 2019 19:30:48 -0000
+Message-Id: <160435041710.22617.4975100786351541455@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/vring-fix
-    old: 0000000000000000000000000000000000000000
-    new: 8f6a7d032081a2b1231b4701f0e4739af20abe09
+  - ref: refs/heads/master
+    old: 49a57857aeea06ca831043acbb0fa5e0f50602fd
+    new: 56cb4e5034998b5522a657957321ca64ca2ea0a0
