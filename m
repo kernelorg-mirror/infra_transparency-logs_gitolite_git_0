@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
-Date: Tue, 22 Jan 2019 10:12:00 -0000
-Message-Id: <160435040459.22617.18226550646705451826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 22 Jan 2019 10:33:39 -0000
+Message-Id: <160435040470.22617.361448090192463848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/vfio-ccw
-    old: 4868d2b662f55ff2e27e92c44b14016531a022a0
-    new: 4af76952d7a3d59fc2f14bb709beb1974070a1b9
+  - ref: refs/heads/staging-testing
+    old: 9a413526140bfb077786812c2db5c31d8942cbfa
+    new: da217871edb2d31c602c6b69cc6ce15a74debce7
