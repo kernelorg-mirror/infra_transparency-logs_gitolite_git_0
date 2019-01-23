@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 23 Jan 2019 07:11:54 -0000
-Message-Id: <160435043085.22617.10133822113931666934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Wed, 23 Jan 2019 07:15:32 -0000
+Message-Id: <160435043093.22617.10386780495911534202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/tags/v4.14.95
-    old: 0000000000000000000000000000000000000000
-    new: ea7cee5868f576d6ffe3215e1f9c840cfdc4b61d
-  - ref: refs/tags/v4.19.17
-    old: 0000000000000000000000000000000000000000
-    new: a410b23928c9d7ee6465efa11f7b2cc11d2858fa
-  - ref: refs/tags/v4.20.4
-    old: 0000000000000000000000000000000000000000
-    new: 9b4b9144c2903b1792764df475bd1f822d303a8b
-  - ref: refs/tags/v4.9.152
-    old: 0000000000000000000000000000000000000000
-    new: 65f2fbeadd4f25b2edd0d62c876829cfa00f69ce
+  - ref: refs/heads/opp/linux-next
+    old: ade0c9493e972171103c7d804840248c32032954
+    new: 57cfef57553c6d27d5b4cc37230cd8be227ad6f1
