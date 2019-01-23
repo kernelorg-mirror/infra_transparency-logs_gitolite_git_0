@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 23 Jan 2019 16:41:17 -0000
-Message-Id: <160435044084.22617.11417147596558364103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Wed, 23 Jan 2019 16:46:38 -0000
+Message-Id: <160435044093.22617.16528504533904008340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/tags/gpio-5.0-rc4-fixes-for-linus
+  - ref: refs/tags/amlogic-fixees-2
     old: 0000000000000000000000000000000000000000
-    new: 872cfb80d2d60cc9e71d8dd2487c382a5f3a992f
+    new: 0000000000000000000000000000000000000000
