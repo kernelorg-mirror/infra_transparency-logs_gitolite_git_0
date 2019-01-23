@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 23 Jan 2019 16:10:55 -0000
-Message-Id: <160435043952.22617.2554465078500441219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 23 Jan 2019 16:11:04 -0000
+Message-Id: <160435043963.22617.8890308001215186903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: 846cde3ba38ad0a507c3ba51ee51a0950eb705c5
-    new: 531c611ae913b1eeda78ba291d2b6fa63f40057b
+  - ref: refs/heads/master
+    old: 6679cf099b81994884246612538bd4c7fb935b30
+    new: 33a0efa4baecd689da9474ce0e8b673eb6931c60
