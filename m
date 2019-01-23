@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 23 Jan 2019 10:48:47 -0000
-Message-Id: <160435043470.22617.5132194391998184891@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 23 Jan 2019 11:22:25 -0000
+Message-Id: <160435043483.22617.8834872365398714844@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/kspp/gcc-plugin/stackinit
-    old: 0000000000000000000000000000000000000000
-    new: a026b8450a5d53ee5ebd89eec45ba636b5ef8fe7
+  - ref: refs/heads/master
+    old: bb61884de5e7159fe4703486507f009baf8b1105
+    new: 02877c5e98b81655c0a369c5cffbf975b431ec7a
