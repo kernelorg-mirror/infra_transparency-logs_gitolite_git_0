@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
-Date: Wed, 23 Jan 2019 18:37:18 -0000
-Message-Id: <160435044401.22617.578657265396573337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
+Date: Wed, 23 Jan 2019 18:51:00 -0000
+Message-Id: <160435044409.22617.10830981828774294515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/hyperv/linux
+user: vishal
+repo: pub/scm/utils/kernel/ndctl/ndctl
 changes:
-  - ref: refs/heads/hyperv-next
-    old: ecf2d7ffbb2ae83bd87081b9e7780c51322e2958
-    new: 27207b76011fc71bc742b6a66038c8b9a81ff62c
+  - ref: refs/heads/pending
+    old: 3ef61af7ee4061bbd7102047c6f131933e1d10ed
+    new: 3219638e83c45d77e26e01fef888314a0c90eba1
