@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 23 Jan 2019 19:50:03 -0000
-Message-Id: <160435044544.22617.16153113921824955753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Wed, 23 Jan 2019 20:14:22 -0000
+Message-Id: <160435044555.22617.1941645223422923563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/master
-    old: 031358fe54aa6334ddccab7ebdc053618202bc0f
-    new: 42f7a82fe612b49411471e192a0ce6f983bc00a1
+  - ref: refs/tags/v5.0-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 0c356ad876fa1d72f08a9eef059e6d6ebe3a6e4d
