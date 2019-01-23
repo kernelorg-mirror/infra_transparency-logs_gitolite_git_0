@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Wed, 23 Jan 2019 18:20:15 -0000
-Message-Id: <160435044334.22617.17482029936396451041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 23 Jan 2019 18:21:16 -0000
+Message-Id: <160435044346.22617.8297048782415857260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: holtmann
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/next-integrity
-    old: eed9de3b4f47114f440980203ca27c5fab70f529
-    new: cd0b86fe9529cb4234bf816306c475da8714055e
+  - ref: refs/heads/master
+    old: 5e597b599ce083825a9aa5556fccfb4a7c9ee659
+    new: 08821bba5be0d810a89b06500518a2d8f3a90766
