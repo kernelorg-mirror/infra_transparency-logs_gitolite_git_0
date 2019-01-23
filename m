@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Wed, 23 Jan 2019 20:14:22 -0000
-Message-Id: <160435044555.22617.1941645223422923563@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 23 Jan 2019 20:27:32 -0000
+Message-Id: <160435044565.22617.8699319974185656526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/v5.0-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 0c356ad876fa1d72f08a9eef059e6d6ebe3a6e4d
+  - ref: refs/heads/master
+    old: 333478a7eb21245880c89aad166ad08478cc577d
+    new: 30bac164aca750892b93eef350439a0562a68647
