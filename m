@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
-Date: Wed, 23 Jan 2019 12:36:33 -0000
-Message-Id: <160435043642.22617.11930210008061727109@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Wed, 23 Jan 2019 12:49:06 -0000
+Message-Id: <160435043654.22617.5108592412752793930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs-next
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/master
-    old: 26a1ccc6c117be8e33e0410fce8c5298b0015b99
-    new: e2f7cc72cbf42e037229d8bd998966569662442f
+  - ref: refs/tags/v4.20.1
+    old: 0000000000000000000000000000000000000000
+    new: f154dc156b13e39f3cd93763cc757a5b7f0af3c9
