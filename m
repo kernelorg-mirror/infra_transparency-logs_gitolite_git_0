@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 23 Jan 2019 20:35:35 -0000
-Message-Id: <160435044574.22617.3781195003873507904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Wed, 23 Jan 2019 20:58:42 -0000
+Message-Id: <160435044585.22617.15874675997843221080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/master
-    old: 42f7a82fe612b49411471e192a0ce6f983bc00a1
-    new: 93a439474ee9d6579a3fd75f3ed112d80385d9b5
+  - ref: refs/heads/fixes
+    old: 0000000000000000000000000000000000000000
+    new: 86cca81a31cdc6f1f292b5b0c6a4e7e06863cdc9
