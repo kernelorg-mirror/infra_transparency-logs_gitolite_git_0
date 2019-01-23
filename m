@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Wed, 23 Jan 2019 13:24:07 -0000
-Message-Id: <160435043707.22617.9923050902507529232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 23 Jan 2019 13:25:56 -0000
+Message-Id: <160435043717.22617.12594522007560151264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/j1939
-    old: 4ad8ea70508aec72f68a8e0aa50889dfc0303e7e
-    new: 647e7c6f5911a805e59d9055c98149617de926db
+  - ref: refs/heads/kvm-arm64/edf-wip
+    old: 0000000000000000000000000000000000000000
+    new: f8c3e8f85025f3bf0197b3162fef7ae41dc1acd0
