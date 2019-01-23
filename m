@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 23 Jan 2019 13:17:09 -0000
-Message-Id: <160435043696.22617.9442996366760771977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 23 Jan 2019 13:24:07 -0000
+Message-Id: <160435043707.22617.9923050902507529232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/master
-    old: 49a57857aeea06ca831043acbb0fa5e0f50602fd
-    new: 333478a7eb21245880c89aad166ad08478cc577d
+  - ref: refs/heads/j1939
+    old: 4ad8ea70508aec72f68a8e0aa50889dfc0303e7e
+    new: 647e7c6f5911a805e59d9055c98149617de926db
