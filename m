@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Thu, 24 Jan 2019 22:51:44 -0000
-Message-Id: <160435046491.22617.15570515621262845014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Thu, 24 Jan 2019 22:53:19 -0000
+Message-Id: <160435046501.22617.6574590197004730398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/next-testing
-    old: 1e11c7821bca712c918d21224e90b501d42023e8
-    new: 820cf8c12d890e156c69e13d26a58dbfd33841c3
+  - ref: refs/heads/clk-next
+    old: 4d6a282f300461458df39a2b5a1d7a99fa9c5216
+    new: 15961a572b903fa724ffab374fce4e88da93db66
+  - ref: refs/heads/clk-json-schema
+    old: 0000000000000000000000000000000000000000
+    new: f79bae1666f8af6ce0c2da0b2057675ba6185a25
