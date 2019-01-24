@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 24 Jan 2019 08:49:42 -0000
-Message-Id: <160435045313.22617.8371153730722305486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 24 Jan 2019 08:56:17 -0000
+Message-Id: <160435045323.22617.11138584673868506742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-linus
-    old: d77651a227f8920dd7ec179b84e400cce844eeb3
-    new: 141e5dcaa7356077028b4cd48ec351a38c70e5e5
+  - ref: refs/heads/testing/next
+    old: 0a8a3f5d3fc4d8f7279169bf32a42469adcc1efc
+    new: a3b7383e044535e64bab708a7b375c515f3b5451
