@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 24 Jan 2019 22:03:15 -0000
-Message-Id: <160435046439.22617.150600745275058579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Thu, 24 Jan 2019 22:19:12 -0000
+Message-Id: <160435046449.22617.5860853562006399146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/mount-api-viro
-    old: bcd377c8a04daaf91d596fc6d92d907e9bbb6a2a
-    new: c72094a27f9777151bff7da130a54fb9799469e0
+  - ref: refs/heads/clk-next
+    old: 35d571ec34fb43cfbbe776a3375530030f841cc8
+    new: 4d6a282f300461458df39a2b5a1d7a99fa9c5216
+  - ref: refs/heads/clk-typo
+    old: 0000000000000000000000000000000000000000
+    new: 463a554baa9feb31eb31281ff18f08d139f58acb
