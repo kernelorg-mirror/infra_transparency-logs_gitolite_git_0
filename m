@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 24 Jan 2019 16:21:07 -0000
-Message-Id: <160435045705.22617.6627769232012525884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Thu, 24 Jan 2019 16:21:12 -0000
+Message-Id: <160435045716.22617.7262850329442265737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/wip/dl-for-next
-    old: 0ada768517dafa1504ef5986ba04f118b7436960
-    new: 3b8ce336bd7cf9a8c213bc9752638b60fce327b5
-  - ref: refs/heads/wip/dl-for-rc
-    old: 917cb8a72a94d198073ad1e087685f801292042d
-    new: 4b987a9f528f908e76ffb6ea1487918bd667c959
+  - ref: refs/heads/edac-fixes-for-5.0
+    old: 0000000000000000000000000000000000000000
+    new: 245b6c6558128327d330549b23d09594c46f58df
