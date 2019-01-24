@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 24 Jan 2019 10:22:44 -0000
-Message-Id: <160435045368.22617.7405133411342160118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
+Date: Thu, 24 Jan 2019 10:22:53 -0000
+Message-Id: <160435045378.22617.16120292850148112570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/livepatching/livepatching
 changes:
-  - ref: refs/heads/sunxi/dt-h3-h5-for-5.1
-    old: 6a8fea205f6ca1a1f54ec893a973d031767ae8b3
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: e1fd0398d1e7d64e7db06a51a20b2e884a94c8dd
+    new: 5b99cc2303886cd26b4068edcf0af8daf3201525
+  - ref: refs/heads/for-5.0/upstream-fixes
+    old: 0000000000000000000000000000000000000000
+    new: a6c34247af70053219fcfa711bfc5e0d0d954daf
