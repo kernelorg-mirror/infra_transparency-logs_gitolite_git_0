@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 03 Jan 2019 15:33:12 -0000
-Message-Id: <160435045896.22617.12174901225181664516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 24 Jan 2019 18:30:02 -0000
+Message-Id: <160435045904.22617.2480310993427427016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/debugfs_cleanup
-    old: d8de692bccca02a757f4d4c2de9805b561497014
-    new: 55b5545d526fc345625ed6d989a33aa82fa4e13f
+  - ref: refs/heads/master
+    old: 39ee15dbc3d7a03572cb7adc7dafd4860a0a3b47
+    new: 425cb2aa4994abf519737d19cb03958ffcfd83b8
