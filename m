@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Thu, 24 Jan 2019 02:34:37 -0000
-Message-Id: <160435045159.22617.795745546779238189@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Thu, 24 Jan 2019 03:13:21 -0000
+Message-Id: <160435045170.22617.16112014843499404764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/kspp/compiler/implicit-fallthrough
-    old: 065c2100d47b945a9d7c61dadb3f17f34c5cb5c3
-    new: 932bae3ff082813094d5b07f9ac8b85f624be96c
+  - ref: refs/heads/master
+    old: cee99531ae4470c9183daf2a2726970b8c5c8354
+    new: 38cbae7646f214d59e22eb4df2b1a7a95fa8cfe1
