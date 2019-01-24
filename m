@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 24 Jan 2019 13:12:35 -0000
-Message-Id: <160435045532.22617.8267901346712904817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 24 Jan 2019 13:40:03 -0000
+Message-Id: <160435045540.22617.17601008447169659544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/devel
-    old: d49ebb5677f6d7758bc741e50c0c92003c4bbdd8
-    new: 0e13107b70915ccec57b715601e857e5562f0e9a
-  - ref: refs/heads/topic/arm64-dummy-boards
-    old: a65b25b031c0d15d6a3df36543240c66ad3c71c3
-    new: caf23540a44f1036808850fc8446867b24e96f4e
+  - ref: refs/heads/for-next
+    old: f0f9f497d44e2f696b4e16c41f3eaa13a009f22d
+    new: d8002539ec7b8bc793a212b79db4a796ce9bce9c
+  - ref: refs/heads/master
+    old: 85cc8842b90ea274a01b483c7cf82e6b575e68d5
+    new: 98daa1710cbf724e06785a77dbc37caa6e3d9c0e
