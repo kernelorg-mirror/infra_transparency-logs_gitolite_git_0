@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 24 Jan 2019 20:34:24 -0000
-Message-Id: <160435046351.22617.768537500152215319@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Thu, 24 Jan 2019 20:38:45 -0000
+Message-Id: <160435046363.22617.14844075861719428816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 4b1c2041f445f1e4ec9e1d2ecdf8b9da7ca0be7a
-    new: bca7fbb53ad341f1a2d7c105ee8b308ff1b62993
+  - ref: refs/heads/for-kernelci
+    old: 3ef5027875a802eb51f2e4d19ed8dfaa9d398c9a
+    new: eaffe22db9d170153bc425391adb541791ac0e71
