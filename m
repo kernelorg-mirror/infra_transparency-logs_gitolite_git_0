@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Fri, 25 Jan 2019 10:59:25 -0000
-Message-Id: <160435047351.22617.12494715021757484249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/linux-spdx
+Date: Fri, 25 Jan 2019 11:05:29 -0000
+Message-Id: <160435047362.22617.17060585458775439580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/linux-spdx
 changes:
-  - ref: refs/heads/pci/arm-cns3xxx
-    old: e6c49eb417a02ae19235d2ee725bdb4282e6c6bb
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/spdx/all
+    old: 3ea3aab3d8d94ac7b3060670235988d3cda8649a
+    new: a2f4a9de6f7ad60604cc40894c0e49eaee0dbf21
