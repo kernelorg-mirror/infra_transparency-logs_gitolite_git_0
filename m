@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Fri, 25 Jan 2019 02:34:09 -0000
-Message-Id: <160435046674.22617.8538276449828917402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/klibc/klibc
+Date: Fri, 25 Jan 2019 02:55:41 -0000
+Message-Id: <160435046683.22617.18407181817857979390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: bwh
+repo: pub/scm/libs/klibc/klibc
 changes:
-  - ref: refs/heads/for-next/kspp
-    old: d833492f5029e779e645a487b37363dab5c81000
-    new: 8390ee0131b2056dfaa6a837be3f4e3ba4f50d15
+  - ref: refs/heads/master
+    old: 534a04d85defc627b031906d27cd9d09a913adc4
+    new: 22b36d1ae34416bc48869619cbb0cccb2070f48f
