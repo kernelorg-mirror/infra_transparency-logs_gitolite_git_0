@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Fri, 25 Jan 2019 09:25:32 -0000
-Message-Id: <160435047199.22617.15237987438179707843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Fri, 25 Jan 2019 09:40:06 -0000
+Message-Id: <160435047208.22617.6175158992827797260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbenes
-repo: pub/scm/docs/kernel/ksmap
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
   - ref: refs/heads/master
-    old: f31b4b2f852c941df9946dbbe1ab41379d17ca54
-    new: bfaefc725ca6e39f2351ee7be048910350ab966a
+    old: faae54ad4151f120bde60fd6e2b2a40e0de8ac73
+    new: 93183bdbe73bbdd03e9566c8dc37c9d06b0d0db6
