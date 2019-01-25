@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Fri, 25 Jan 2019 16:56:29 -0000
-Message-Id: <160435047886.22617.321719008038732692@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 25 Jan 2019 16:56:49 -0000
+Message-Id: <160435047897.22617.5965765044875174069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/virt-smt-hotplug-fix
-    old: 0000000000000000000000000000000000000000
-    new: 8533b0d1b44f856f4735fa04638613cb21374f75
+  - ref: refs/heads/wip/jgg-for-rc
+    old: 4b987a9f528f908e76ffb6ea1487918bd667c959
+    new: 0000000000000000000000000000000000000000
