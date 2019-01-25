@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Fri, 25 Jan 2019 04:34:29 -0000
-Message-Id: <160435046849.22617.479074026933016607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
+Date: Fri, 25 Jan 2019 04:34:38 -0000
+Message-Id: <160435046859.22617.9464519198884606534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next-history
 changes:
-  - ref: refs/heads/ci-next
-    old: cd7e9fbf79c4a0b8fdabb8685ef98061bf5bcc6b
-    new: bfcc60e88dbc0d4cf873002fe13ef883111ced73
+  - ref: refs/heads/master
+    old: 755d01d176971569f1231a7cb6b104eedd8f1ed3
+    new: 494367cb57c95bca5c4b2a45e98ebf4cbf3915f3
+  - ref: refs/tags/next-20190125
+    old: 0000000000000000000000000000000000000000
+    new: 1ea049e085b39e17b4f2b4c81da556a5d085ba06
