@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Fri, 25 Jan 2019 04:13:21 -0000
-Message-Id: <160435046809.22617.6652541540820100988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Fri, 25 Jan 2019 04:19:06 -0000
+Message-Id: <160435046819.22617.2218147687441811681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/for-next/kspp-test
-    old: 960d3f05b4def4e10e0aea6fd9cd06d7c6ddeb3e
-    new: 2014f812de1b23da1e0fe9b0fa1f1055ab4bd92d
+  - ref: refs/heads/maint
+    old: 877580939902798c959df0042a1843a3970a49c2
+    new: f6c50d68cc044422f4f38b7c8be892527d66e10d
