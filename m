@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Fri, 25 Jan 2019 10:41:28 -0000
-Message-Id: <160435047315.22617.1880423883139560601@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Fri, 25 Jan 2019 10:45:09 -0000
+Message-Id: <160435047328.22617.18285587928293682243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/tags/davinci-fixes-for-v5.0-part2
-    old: 0000000000000000000000000000000000000000
-    new: 3640ec030b4b70c08623e90b62aae4fa846fe909
+  - ref: refs/heads/master
+    old: a0d608ee5ebfa9a9da0e69784e7aa0f86644a02e
+    new: 231baecdef7a906579925ccf1bd45aa734f32320
