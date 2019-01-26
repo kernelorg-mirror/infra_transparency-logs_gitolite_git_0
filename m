@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 25 Jan 2019 23:49:08 -0000
-Message-Id: <160435048374.22617.4172081874785030316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Sat, 26 Jan 2019 00:12:42 -0000
+Message-Id: <160435048384.22617.2535438254021971238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/dev.2019.01.15a
-    old: 0000000000000000000000000000000000000000
-    new: 51df3f661a392168a219b029922e7d216d29606a
+  - ref: refs/heads/gemini-dir-685-enable-flash
+    old: 2d88c5948c32a34dc2d945d3fa4028715ef09e06
+    new: 0000000000000000000000000000000000000000
