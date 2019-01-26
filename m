@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Sat, 26 Jan 2019 14:13:10 -0000
-Message-Id: <160435049294.22617.9568615619303191874@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 26 Jan 2019 16:12:06 -0000
+Message-Id: <160435049305.22617.16910968544824731270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/next
-    old: 196e4d47f2da6cf7b4ee9e716a4a659baa243699
-    new: 2ec4fdb949f891a67cdfd4a0516543251831e61e
+  - ref: refs/heads/dev
+    old: 73c31562f36e79d6f6a95ff6ff5a06d5c067ec86
+    new: 4724ceb52f0995bda22d1e311c630175bcb9198a
