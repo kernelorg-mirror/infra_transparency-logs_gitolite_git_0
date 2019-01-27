@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Sun, 27 Jan 2019 06:42:35 -0000
-Message-Id: <160435049448.22617.3097214970213680651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 27 Jan 2019 10:00:25 -0000
+Message-Id: <160435049455.22617.15633811848763883546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/libs/ell/ell
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 38cbae7646f214d59e22eb4df2b1a7a95fa8cfe1
-    new: 6604930e7bd37468894a1cdd1475b2d7cd198c74
+  - ref: refs/heads/irq-urgent-for-linus
+    old: 3424243e39e8ec138486926949e3668e7553125d
+    new: 37b144df8099465bf8d08296d8b424c77fd9b0ac
