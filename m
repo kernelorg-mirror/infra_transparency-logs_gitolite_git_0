@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Sun, 27 Jan 2019 11:37:37 -0000
-Message-Id: <160435049671.22617.11591587389385318013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/linux-spdx
+Date: Sun, 27 Jan 2019 12:01:18 -0000
+Message-Id: <160435049678.22617.11325296578846102557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/linux-spdx
 changes:
-  - ref: refs/tags/edac_fix_for_5.0
-    old: 0000000000000000000000000000000000000000
-    new: 74c66498e1e5fdaabd764236a33f97e248344758
+  - ref: refs/heads/spdx/all
+    old: a2f4a9de6f7ad60604cc40894c0e49eaee0dbf21
+    new: dee473aa809b9f9cd878eacec13268fb4d1f3d2e
