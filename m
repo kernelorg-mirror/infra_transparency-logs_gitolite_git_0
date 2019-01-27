@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Sun, 27 Jan 2019 15:04:18 -0000
-Message-Id: <160435049873.22617.11575649399222785010@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 27 Jan 2019 15:06:52 -0000
+Message-Id: <160435049884.22617.12952502661426548283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/droid4-pending-mdm-v4.20
-    old: 42cdb9f758a34080f3f32371466ab1774d604770
-    new: 660598d363a81138453ec0815da85564e2b4718f
+  - ref: refs/heads/master
+    old: 23703a8d22dbe293ebcbd4a2faa5a623dff3be56
+    new: 2065ab00791f10c82b2dc694fe3a41fb6760be5d
