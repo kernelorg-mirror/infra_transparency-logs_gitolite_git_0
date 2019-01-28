@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Mon, 28 Jan 2019 23:11:34 -0000
-Message-Id: <160435051863.22617.8598172758415900439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 28 Jan 2019 23:16:03 -0000
+Message-Id: <160435051872.22617.5037328606686519789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/next
-    old: fede148324c34360ce8c30a9a5bdfac5574b2a59
-    new: e6f2f381e4015386a656a369835f949c26000e6b
+  - ref: refs/heads/for-kernelci
+    old: 4f78f37fc6eb9c53f0057a93ad4661872f2e8781
+    new: 8bbd6a093ed9924a2f307fe5c45be39c2d70fbed
