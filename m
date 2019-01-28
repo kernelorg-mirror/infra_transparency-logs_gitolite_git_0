@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 28 Jan 2019 10:44:00 -0000
-Message-Id: <160435050866.22617.9902994232938166358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 28 Jan 2019 10:44:40 -0000
+Message-Id: <160435050876.22617.15691669804295234480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/scmi_mhu_dt_changes
-    old: 483fcb0be5788597782cb7d69b4fff38f55ff59a
-    new: aea7ea1f30dab04bea9989234749900bb0d41197
+  - ref: refs/heads/cfg80211-mac80211-multi-bssid
+    old: 2294e9b603de60fb40c5cb91a436651ebfe15c00
+    new: df2f1cff7f54679261346283e7d1428d7b4341d5
