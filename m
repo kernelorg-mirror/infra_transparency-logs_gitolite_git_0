@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Mon, 28 Jan 2019 10:48:48 -0000
-Message-Id: <160435050916.22617.4514228716848556444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 28 Jan 2019 10:49:20 -0000
+Message-Id: <160435050924.22617.11763797933467913574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: 6c900360e7c0df6a4846ac97d7b548d72cd801b0
-    new: 2ec56f9180091a7ff5e178bdca7672c912d74326
+  - ref: refs/heads/sunxi/clk-fixes-for-5.0
+    old: 22ade2f5194040bc4692985d2fd8fad773f75979
+    new: ee0b27a3a4da0b0ed2318aa092f8856896e9450b
