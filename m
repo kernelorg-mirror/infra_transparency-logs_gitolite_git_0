@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Mon, 28 Jan 2019 15:46:00 -0000
-Message-Id: <160435051347.22617.6101885801339514919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 28 Jan 2019 16:10:07 -0000
+Message-Id: <160435051355.22617.16606279871385867307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/dev-queue
-    old: 496bb07a7928c2f0089b8f3b1e1690290bbab552
-    new: da1b73a9acd80c3c15979b5c4e1da442925f6c43
+  - ref: refs/heads/droid4-pending-mdm-v4.20
+    old: 79ef86ea895f7ec572616b3eba97e75179314b0b
+    new: 1c824d19024dc69d6823ec8ca961a9ec773a3bd9
