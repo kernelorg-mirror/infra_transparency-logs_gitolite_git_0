@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 28 Jan 2019 20:27:35 -0000
-Message-Id: <160435051674.22617.3597321479833178770@gitolite.kernel.org>
+Date: Mon, 28 Jan 2019 20:29:27 -0000
+Message-Id: <160435051685.22617.6507158866392996906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/crypto-pending
-    old: 169f36521c4d7ce8c24fb3dc95f411df186bf165
-    new: 792cd6a3a0b1f62ed44c61a3dc4df2f2740401c6
+  - ref: refs/heads/testing
+    old: ae97fa2b0969e1d5c5d8ae45a1fb0883ae8960dc
+    new: 4ae813dc4d0ad374565d9d8974cf4741696d9bf2
