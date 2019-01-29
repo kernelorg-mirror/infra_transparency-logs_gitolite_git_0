@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Tue, 29 Jan 2019 20:38:48 -0000
-Message-Id: <160435053793.22617.18110224150027165884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 29 Jan 2019 20:59:06 -0000
+Message-Id: <160435053803.22617.1984099405958405300@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/virt-smt-hotplug-fix
-    old: 33fd1e031722abc20775c5f2d47ec2400c04b193
-    new: e3a85d585da28cc333ecbc1e78ee9216e6da9396
+  - ref: refs/heads/x86/urgent
+    old: 00ae831dfe4474ef6029558f5eb3ef0332d80043
+    new: 5ccd35287edae4107475a141a477a6a4ecbe1cab
