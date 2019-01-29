@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Tue, 29 Jan 2019 19:51:21 -0000
-Message-Id: <160435053734.22617.18426009895579529317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Tue, 29 Jan 2019 19:51:41 -0000
+Message-Id: <160435053744.22617.17988329524989665896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/mips-next
-    old: a0f0b69f2c15c12eb45b4e8d76f704ba9bc9c126
-    new: ce680c8c99fdcefd99ca845b256f9db2c6c3847d
+  - ref: refs/heads/next-general
+    old: f67e20d20f28048867372209777d136e5ab148cf
+    new: 2f87324be7736151bd1f9bf1d63b1eb0401011ba
