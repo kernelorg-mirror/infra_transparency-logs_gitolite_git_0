@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Tue, 29 Jan 2019 16:55:25 -0000
-Message-Id: <160435053253.22617.17656055350420853690@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 29 Jan 2019 17:01:41 -0000
+Message-Id: <160435053262.22617.15995977271041500509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/stm32mp157-tsn
-    old: ba5926aa8400fb78404812a554bc17c7791e422e
-    new: 576b4ebd12f195b6e321782ac4102ade18967ca3
+  - ref: refs/heads/omap-for-v5.0/fixes-v2
+    old: 072167d13ce46d5fcef1a80a53a667a46c9b17e7
+    new: dc30e70391376ba3987aeb856ae6d9c0706534f1
