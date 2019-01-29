@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 29 Jan 2019 17:01:41 -0000
-Message-Id: <160435053262.22617.15995977271041500509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Tue, 29 Jan 2019 17:02:22 -0000
+Message-Id: <160435053270.22617.3123669958201365685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/omap-for-v5.0/fixes-v2
-    old: 072167d13ce46d5fcef1a80a53a667a46c9b17e7
-    new: dc30e70391376ba3987aeb856ae6d9c0706534f1
+  - ref: refs/heads/for-next
+    old: 2a5eb70cbffdec6bfaba2916479a1743ec407751
+    new: 193bc423b00eca60ae19f06d7c83ec51e932c43b
