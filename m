@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Tue, 29 Jan 2019 09:12:27 -0000
-Message-Id: <160435052338.22617.11545329709776138829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
+Date: Tue, 29 Jan 2019 09:20:25 -0000
+Message-Id: <160435052350.22617.3017837176453782093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf-next
 changes:
-  - ref: refs/heads/sunxi/dt64-for-5.1
-    old: ff29f13e93a68eb31571db45539371557107683a
-    new: 24dd8aed32e041636671ae71fcb242c39e764151
-  - ref: refs/heads/sunxi/for-next
-    old: 647d10e09f81f854b958767243b6d5d8e674f3a8
-    new: 03c80f694271e365d9cd732669613a4cc431f00c
+  - ref: refs/heads/master
+    old: 83f529281d7aa42b10c2c5cb64fcbd2c7cab4409
+    new: bbcbf2eede69c5f54a431fb96c11248a7910748c
