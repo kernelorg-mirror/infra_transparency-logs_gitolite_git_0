@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
-Date: Wed, 30 Jan 2019 14:07:51 -0000
-Message-Id: <160435054685.22617.5989870736613124072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Wed, 30 Jan 2019 14:08:49 -0000
+Message-Id: <160435054694.22617.8635861589863809573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/kvmtool
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/master
-    old: 66454cc2582a0bdb250e3a64c2f92bd16896caad
-    new: 93e9e2d6a8b31c63896aa287d3b3314195017249
+  - ref: refs/heads/perf/core
+    old: b844ff366f06a2bcecfbd053b4d4a472e670dec8
+    new: 53d951d33feb2c1af0487e3498091d7127974ed2
