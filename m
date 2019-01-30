@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 30 Jan 2019 22:06:49 -0000
-Message-Id: <160435055679.22617.6142797264852309481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Wed, 30 Jan 2019 22:12:14 -0000
+Message-Id: <160435055690.22617.10280398300539894566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 91c86f6847900eecbaa785b9e4f3a7c9222ec2d2
-    new: 7cdff037b897e2ce64bce4ed6d058e8ef93174d9
+  - ref: refs/heads/arm/dt
+    old: 9ba24e9ca71bfc3ed27c97e02028d5544c3c267c
+    new: 839c291de9cd84d8dd6c9601a1c62dc9681718cd
+  - ref: refs/heads/for-next
+    old: c943bc409ed02272522902d009d621dd0e259f6d
+    new: 06f885da38ae4ca57d9389d8defd9f241d3381c2
+  - ref: refs/heads/arm/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 57f87c7989d2ceda9fbbfb838bd50f9879038fd7
+  - ref: refs/heads/arm/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 34332ef736c09f87af87586a4080e94740c350e2
+  - ref: refs/heads/arm/soc
+    old: 0000000000000000000000000000000000000000
+    new: 7dd50e2cdf0a410a105db5d41fcd6583b8c397d2
