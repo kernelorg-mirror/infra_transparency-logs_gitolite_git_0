@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Wed, 30 Jan 2019 03:18:12 -0000
-Message-Id: <160435054059.22617.12751510727253060679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Wed, 30 Jan 2019 03:35:04 -0000
+Message-Id: <160435054069.22617.2465828783508601534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/master
-    old: 2fa53f8924223e81cd85e19f0c2caf110f086752
-    new: 9d90436ece8f2c5b4da617e679590137e54ce4cb
+  - ref: refs/heads/dt-for-v5.1
+    old: 43d78e726a2b5fef0c0e0f07e2bed0faa4918d1b
+    new: e1542521499070f88b18846f676b4cd2a166aee5
