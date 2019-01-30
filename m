@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 30 Jan 2019 12:11:07 -0000
-Message-Id: <160435054504.22617.11582526539408853082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Wed, 30 Jan 2019 12:22:03 -0000
+Message-Id: <160435054511.22617.12910963457268671430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/linux-next
-    old: 4aa9fc2a435abe95a1e8d7f8c7b3d6356514b37a
-    new: 62967898789dc1f09a06e59fa85ae2c5ca4dc2da
+  - ref: refs/heads/usb-linus
+    old: 527c1e567ead03ec21f6707e79c166ce680f17f7
+    new: f17b5f06cb92ef2250513a1e154c47b78df07d40
