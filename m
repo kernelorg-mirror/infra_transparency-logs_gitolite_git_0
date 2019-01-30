@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Wed, 30 Jan 2019 16:32:47 -0000
-Message-Id: <160435055053.22617.2629944405721719393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 30 Jan 2019 16:47:40 -0000
+Message-Id: <160435055060.22617.15450633889495564375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/pci/mediatek
-    old: a6be2c9f0970ff4fff8372ddb3447447a9e72b95
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arm/nomadik/dt
+    old: 0000000000000000000000000000000000000000
+    new: cffbb02dafa374fea7adf9f79b009fa1d14c2531
