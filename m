@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 30 Jan 2019 19:29:59 -0000
-Message-Id: <160435055420.22617.11972438155184935029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 30 Jan 2019 19:33:13 -0000
+Message-Id: <160435055430.22617.10590433960086858688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: dledford
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: cff0600621a7fbd2bc8a7ff960cf47516f49d0ca
-    new: 252221637937433cde94d4cf625246ae7770d03d
+  - ref: refs/heads/wip/dl-for-next
+    old: 0000000000000000000000000000000000000000
+    new: db421a54996c602503204345171c662e65f20527
