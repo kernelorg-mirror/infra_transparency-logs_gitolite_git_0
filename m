@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Thu, 31 Jan 2019 13:42:39 -0000
-Message-Id: <160435056548.22617.17432443992982084746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 31 Jan 2019 13:49:41 -0000
+Message-Id: <160435056558.22617.5089364066830155144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/master
-    old: d4065e90dc62a9289cd74768411462e7422d153c
-    new: 3864be551405b582ae38fbcdfdbb6e49052f5f6d
+  - ref: refs/tags/v5.0-rockchip-dts64fixes-1
+    old: 0000000000000000000000000000000000000000
+    new: be2668548b0033a69c97dcd15e5c1e0afb2a110e
+  - ref: refs/tags/v5.0-rockchip-dts32fixes-1
+    old: 0000000000000000000000000000000000000000
+    new: 7c0b28cdd80a7c874601be3299c1c340273c1bc1
