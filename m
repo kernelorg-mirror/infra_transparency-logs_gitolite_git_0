@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 31 Jan 2019 15:24:34 -0000
-Message-Id: <160435056712.22617.17402965010394048236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 31 Jan 2019 15:36:24 -0000
+Message-Id: <160435056722.22617.4610178052863231192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 38cd7ad5bd25a7e63f17fa58bb54d1df8ff3fbf8
-    new: 9bfd8198ba948e11a0f9c618db00b0d4020b71c5
+  - ref: refs/heads/master
+    old: 2b55f6420ad76113268b2216a90accaa36522830
+    new: 54171dfdd311cd51ac458e27e10d9aae3e6ec8e8
