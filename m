@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 31 Jan 2019 18:37:07 -0000
-Message-Id: <160435057050.22617.11796585545033615801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Thu, 31 Jan 2019 18:37:48 -0000
+Message-Id: <160435057061.22617.10582154391487559675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/master
-    old: 252221637937433cde94d4cf625246ae7770d03d
-    new: 025ca0d4d32abefe79868e6010b6ba57d6fc9bfa
+  - ref: refs/heads/tty-testing
+    old: 7ab57b76ebf632bf2231ccabe26bea33868118c6
+    new: 9c6a2583f115acf29a27709ca9ce37714d04fb24
