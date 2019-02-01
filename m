@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Fri, 01 Feb 2019 19:07:02 -0000
-Message-Id: <160435060044.22617.2953170037004206559@gitolite.kernel.org>
+Date: Fri, 01 Feb 2019 19:10:51 -0000
+Message-Id: <160435060053.22617.1716552944151520272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: krzk
 repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/tags/samsung-dt-5.1
-    old: 0000000000000000000000000000000000000000
-    new: 8ea9a253b4d8c1b6b92d7f807e5d703cb3361a16
-  - ref: refs/tags/samsung-defconfig-5.1
-    old: 0000000000000000000000000000000000000000
-    new: b586d3ed5abb5ebd37eb125263b32b14fd669fdd
+  - ref: refs/heads/for-next
+    old: bb44f1be0b93bc28eebcbfa4d85697ce2b8bd43c
+    new: 13427eabb93f73a4667c822b67e57d48ae29778a
+  - ref: refs/heads/next/soc
+    old: e2477233145f2156434afb799583bccd878f3e9f
+    new: 4bdf2f3f20a9de9b07f97907820c42f3a49ba63d
