@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 01 Feb 2019 11:13:42 -0000
-Message-Id: <160435059528.22617.1074099977583891441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Fri, 01 Feb 2019 11:14:42 -0000
+Message-Id: <160435059536.22617.4877088508614930224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/tags/mac80211-next-for-davem-2019-02-01
-    old: 0000000000000000000000000000000000000000
-    new: 7d32c02b28366a053fdce884933344cb15273547
+  - ref: refs/heads/master
+    old: fe76fc6aaf538df27708ffa3e5d549a6c8e16142
+    new: 62967898789dc1f09a06e59fa85ae2c5ca4dc2da
