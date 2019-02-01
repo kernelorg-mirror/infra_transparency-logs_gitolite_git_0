@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 01 Feb 2019 23:22:29 -0000
-Message-Id: <160435060301.22617.16858568005563557634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 01 Feb 2019 23:23:05 -0000
+Message-Id: <160435060309.22617.14329151102778991782@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/scsi-fixes
-    old: d85a2c4e8bba6b48b72d05c3ba8bbf430c20b674
-    new: e1422677c05583745f6665f8407c34878bd66750
+  - ref: refs/heads/dev-queue
+    old: 5435fbde45e0775012c066bfa3602d74c44dbf81
+    new: 7c0787107a92381676fd221dc3d7bc87c60f41e1
