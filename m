@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Fri, 01 Feb 2019 00:04:05 -0000
-Message-Id: <160435058783.22617.12360907024926453266@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Fri, 01 Feb 2019 00:14:36 -0000
+Message-Id: <160435058792.22617.12239074621709681487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: f601a2e7945cd91b49ed964feedaa7040f3ea063
-    new: 36a74d33c6645b7bff5661f57dcaf48f1b6d1c60
+  - ref: refs/heads/driver-core-next
+    old: 57ea974fb8717864e8b7ec679363c5a3298a165e
+    new: 8d84b18f5678d3adfdb9375dfb0d968da2dc753d
