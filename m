@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 01 Feb 2019 07:48:14 -0000
-Message-Id: <160435059069.22617.9340280987830857556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Fri, 01 Feb 2019 07:49:24 -0000
+Message-Id: <160435059079.22617.18343362384936534272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/wip-luks2
-    old: ad0e2b86dc4e28b30b56d7d95183a185c6a9f22a
-    new: 9797fe13f95890254b96b57720b81bb71cd56911
+  - ref: refs/heads/testmgr-improvements
+    old: cd3833fe66b3533401b68b1c52e6db60ff3b1e50
+    new: fad3a05901fe75a05f6d0437639222404c0935e5
