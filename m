@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kristo/linux
-Date: Fri, 01 Feb 2019 09:39:16 -0000
-Message-Id: <160435059248.22617.15689369629213973042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Fri, 01 Feb 2019 09:45:54 -0000
+Message-Id: <160435059256.22617.12888217145621336689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kristo
-repo: pub/scm/linux/kernel/git/kristo/linux
+user: bentiss
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/tags/am654-for-v5.1
-    old: 0000000000000000000000000000000000000000
-    new: c8f0ab2dcba76e8dc2a98636f1e3923ee8b38198
+  - ref: refs/heads/for-5.1/ish
+    old: 141065012a8c89a48e5c584ef94f6a11b9523c9d
+    new: 1578461a18596cf33093b392d1b7853ba4276154
