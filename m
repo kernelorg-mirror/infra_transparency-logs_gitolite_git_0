@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Fri, 01 Feb 2019 14:55:20 -0000
-Message-Id: <160435059772.22617.1242992692077481060@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
+Date: Fri, 01 Feb 2019 15:08:49 -0000
+Message-Id: <160435059782.22617.941989979660673357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: teigland
+repo: pub/scm/linux/kernel/git/teigland/linux-dlm
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: 5b9633af298bfd1de650f6774d3fada546543101
-    new: 4bf13fdbc3567e571c20b415e4df70f564d54067
+  - ref: refs/heads/next
+    old: 49a57857aeea06ca831043acbb0fa5e0f50602fd
+    new: 0000000000000000000000000000000000000000
