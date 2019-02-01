@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Fri, 01 Feb 2019 11:14:42 -0000
-Message-Id: <160435059536.22617.4877088508614930224@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
+Date: Fri, 01 Feb 2019 11:55:43 -0000
+Message-Id: <160435059543.22617.4147456233995801676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: pmladek
+repo: pub/scm/linux/kernel/git/livepatching/livepatching
 changes:
-  - ref: refs/heads/master
-    old: fe76fc6aaf538df27708ffa3e5d549a6c8e16142
-    new: 62967898789dc1f09a06e59fa85ae2c5ca4dc2da
+  - ref: refs/heads/for-5.1/atomic-replace
+    old: a2818ee4dce575b299d8a7f46b393bc2b02ef1f4
+    new: bae054372aba0100e7b320f768c4875b5f0c23b3
