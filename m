@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 31 Jan 2019 23:50:02 -0000
-Message-Id: <160435057534.22617.15220353499277254373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Fri, 01 Feb 2019 00:04:05 -0000
+Message-Id: <160435058783.22617.12360907024926453266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: lucvoo
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/heads/io_uring
-    old: 2158244110fe92c4995d5ea4bdada003865c1daa
-    new: 72f0f2d1fda14ab0f0285364d1c8e71de78093db
+  - ref: refs/heads/master
+    old: f601a2e7945cd91b49ed964feedaa7040f3ea063
+    new: 36a74d33c6645b7bff5661f57dcaf48f1b6d1c60
