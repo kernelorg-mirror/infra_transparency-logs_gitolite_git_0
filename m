@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 01 Feb 2019 17:58:19 -0000
-Message-Id: <160435059958.22617.18193950486847283190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Fri, 01 Feb 2019 18:00:04 -0000
+Message-Id: <160435059967.22617.6387245769956360287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/master
-    old: fa6821cbf1d9724284ef0906c9a01a5fbf13a35c
-    new: ef76c77a0561e83d457937621ce2273b0580e345
+  - ref: refs/tags/drivers_soc_for_5.1
+    old: 0000000000000000000000000000000000000000
+    new: 953fec034064693d71438f844289247d07aec359
