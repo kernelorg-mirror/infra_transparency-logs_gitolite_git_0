@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kvalo/linux-firmware
-Date: Fri, 01 Feb 2019 15:25:35 -0000
-Message-Id: <160435059806.22617.12141265776202579145@gitolite.kernel.org>
+Date: Fri, 01 Feb 2019 15:36:55 -0000
+Message-Id: <160435059817.22617.10136861129154550906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kvalo
 repo: pub/scm/linux/kernel/git/kvalo/linux-firmware
 changes:
-  - ref: refs/heads/ath10k-20190201
-    old: 0000000000000000000000000000000000000000
-    new: 6b5e23a113704867df5205f31f02ffbc3ec4453e
+  - ref: refs/heads/master
+    old: c6b6265d718d118e28e1ce8f91769aa886b54c94
+    new: a8b75cac06f80dc1500ba385680ac5b5c1d1c4f8
