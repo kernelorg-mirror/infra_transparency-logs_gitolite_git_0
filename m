@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Fri, 01 Feb 2019 14:48:46 -0000
-Message-Id: <160435059743.22617.13164332530846733566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 01 Feb 2019 14:49:13 -0000
+Message-Id: <160435059753.22617.3291428842697677205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-next
-    old: bfeffd155283772bbe78c6a05dec7c0128ee500c
-    new: 81faa30df9b6e9088ea5ca488860616192e7b763
+  - ref: refs/heads/master
+    old: 22641287d0e2722691a842e4e4a8b28fb6a9551a
+    new: 6db132256b2811fd2d31f1e8f0a4696e453eb545
