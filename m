@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
-Date: Sat, 02 Feb 2019 00:55:52 -0000
-Message-Id: <160435060474.22617.11252048205880574975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 02 Feb 2019 00:58:18 -0000
+Message-Id: <160435060482.22617.12868260554973565371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/utils/kernel/ndctl/ndctl
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/pending
-    old: a625d26c4a200907cc2368a8d583c57d042621a7
-    new: 4863e153e935d235a585b5ec5a67e6bf0ecf011c
+  - ref: refs/heads/master
+    old: 5eeb63359b1ec4914d9898e24aa357ff930e6ee1
+    new: cd984a5be21549273a3f13b52a8b7b84097b32a7
