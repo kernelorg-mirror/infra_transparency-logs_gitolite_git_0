@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/klibc/klibc
-Date: Fri, 01 Feb 2019 23:54:44 -0000
-Message-Id: <160435060383.22617.999905285190203786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl-pkcs11
+Date: Sat, 02 Feb 2019 00:07:57 -0000
+Message-Id: <160435060391.22617.7343846771986231503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/libs/klibc/klibc
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/openssl-pkcs11
 changes:
   - ref: refs/heads/master
-    old: a0461894ef08d6f8e034b4fa66a04d60d98ad465
-    new: 4aff8c7ca9711056668ef038372a5a65133cf930
+    old: 2f2c2a573f3be34992f5735669acb4d57a8e1512
+    new: 8abfa6ebebe7b3b8e16a465ef3c79dd22cc39e85
