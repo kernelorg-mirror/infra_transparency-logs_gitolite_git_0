@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Sat, 02 Feb 2019 00:27:57 -0000
-Message-Id: <160435060423.22617.14577136353944266808@gitolite.kernel.org>
+Date: Sat, 02 Feb 2019 00:28:25 -0000
+Message-Id: <160435060430.22617.14267407570274321892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: vgupta
 repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/for-curr
-    old: 245b4b608725615da91706e698c7f519b72f64ce
-    new: c4a8fb41246c1f84839cd8628875eb9288b966a7
+  - ref: refs/heads/for-next
+    old: fd559f14e04d30a6bd6b4cd3dc9e3b52e871f84a
+    new: 529c448077159657d8f33e38568a01022e98bfd2
