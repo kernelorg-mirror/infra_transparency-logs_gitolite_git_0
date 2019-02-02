@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Sat, 02 Feb 2019 15:25:37 -0000
-Message-Id: <160435060901.22617.6015062799523376422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Sat, 02 Feb 2019 15:26:45 -0000
+Message-Id: <160435060910.22617.5765523419285242333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/tags/devicetree-fixes-for-5.0-3
-    old: 0000000000000000000000000000000000000000
-    new: 1c8a7b23a1fa70f8ad909ed34114ca4c7175477a
+  - ref: refs/heads/master
+    old: 55e5a766f2833d6aaaf98d0f8cc250585717bc07
+    new: 89d1faca3bf40c9949d050a202df06e073185b80
