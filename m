@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 03 Feb 2019 12:49:44 -0000
-Message-Id: <160435061386.22617.18367100383751675160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sun, 03 Feb 2019 13:04:34 -0000
+Message-Id: <160435061397.22617.13172139082896073042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 2065ab00791f10c82b2dc694fe3a41fb6760be5d
-    new: 6d17c9076fe9d97d2411e5909e6b255e5e721fc3
+  - ref: refs/heads/staging-linus
+    old: 798badf8467f41af6dfbf5621e1fc966c80446fd
+    new: 6d923f8fe821c0c6b5378635cbcc9da5f5ec520a
