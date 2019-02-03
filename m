@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl-pkcs11
-Date: Sun, 03 Feb 2019 18:14:05 -0000
-Message-Id: <160435061528.22617.17838905834299879404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sun, 03 Feb 2019 19:08:29 -0000
+Message-Id: <160435061535.22617.14159287895505422101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/openssl-pkcs11
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 8abfa6ebebe7b3b8e16a465ef3c79dd22cc39e85
-    new: a7fd0645171be45fe51e847b79f9067ad5c3e578
+    old: c14f07c6211cc01d52ed92cce1fade5071b8d197
+    new: 2348bb3117e1c88fd7799cd751200eda84b55c23
