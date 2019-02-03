@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
-Date: Sun, 03 Feb 2019 13:55:11 -0000
-Message-Id: <160435061412.22617.9791610157710656044@gitolite.kernel.org>
+Date: Sun, 03 Feb 2019 13:57:27 -0000
+Message-Id: <160435061420.22617.5820279963532258134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,30 @@ service: git-receive-pack
 user: bwh
 repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
 changes:
-  - ref: refs/heads/linux-3.16.y
-    old: b43515feceb7e77a36d823939c7d8c479af74d57
-    new: 6c2f633cbed5c0231802c69a8e4e55a0169df917
-  - ref: refs/heads/linux-3.16.y-rc
-    old: f599f59e7c0f9512eaf7a3a29d547885883007c1
-    new: 0d9f1a1d90e0f8758877b7e2b79ff273ad61a318
-  - ref: refs/heads/master
-    old: b43515feceb7e77a36d823939c7d8c479af74d57
-    new: 6c2f633cbed5c0231802c69a8e4e55a0169df917
-  - ref: refs/tags/v3.16.62
+  - ref: refs/tags/v3.16.50
     old: 0000000000000000000000000000000000000000
-    new: 5d4dbc3613151d8f30a89c00957608b6c69502a0
+    new: ad89088b993fa910e6223343b0a92916f48aedab
+  - ref: refs/tags/v3.16.51
+    old: 0000000000000000000000000000000000000000
+    new: afb81f0fbd2ada071f21c163727329ac82e76140
+  - ref: refs/tags/v3.16.52
+    old: 0000000000000000000000000000000000000000
+    new: e4cb854dc5eb70e48e4c80c608573a8e9676d612
+  - ref: refs/tags/v3.16.53
+    old: 0000000000000000000000000000000000000000
+    new: 00bbbe6d7d189deef62f27624ddbdc2088a859b9
+  - ref: refs/tags/v3.16.54
+    old: 0000000000000000000000000000000000000000
+    new: 6b7f4c831207ff4c1f4127346362986622d56bb2
+  - ref: refs/tags/v3.16.55
+    old: 0000000000000000000000000000000000000000
+    new: 1d4e93ec29efcdce10dcfa47b1ecdb52ffe6d754
+  - ref: refs/tags/v3.16.56
+    old: 0000000000000000000000000000000000000000
+    new: 5245a2b3b7df98d1a296fe1ea2b01e8c73bdafb6
+  - ref: refs/tags/v3.16.57
+    old: 0000000000000000000000000000000000000000
+    new: d7ef4c9cc74ea3aa47af5ec3fea3ee83d6340b05
+  - ref: refs/tags/v3.16.58
+    old: 0000000000000000000000000000000000000000
+    new: 24b776b3587aa56692a0aea8aed1c965d0ed2ec3
