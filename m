@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
-Date: Mon, 04 Feb 2019 19:50:30 -0000
-Message-Id: <160435063449.22617.8543576672401111478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 04 Feb 2019 19:54:40 -0000
+Message-Id: <160435063456.22617.5869888489950850133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/zanussi/linux-trace
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/ftrace/hist-snapshot-onchange-v13
-    old: 0000000000000000000000000000000000000000
-    new: d332488450f4954126e66e710d77b006c0be2122
+  - ref: refs/heads/for-next
+    old: 35dccd9c1e978732e0b9a0f685251c915849c0e1
+    new: 5b113911bac9277762e0f10f86cde22480ed1ff2
