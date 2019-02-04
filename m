@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Mon, 04 Feb 2019 00:10:51 -0000
-Message-Id: <160435061638.22617.14183362578747560529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Mon, 04 Feb 2019 00:35:51 -0000
+Message-Id: <160435061650.22617.15732124085856948753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/master
-    old: 36a74d33c6645b7bff5661f57dcaf48f1b6d1c60
-    new: 3b246718ea3341a09fe6f7ecba5a9a882c590452
+  - ref: refs/heads/topic/spu-syscalls
+    old: 0000000000000000000000000000000000000000
+    new: b032e432ebab0f0a5d942e4dcb2dbaa2ecb9c992
