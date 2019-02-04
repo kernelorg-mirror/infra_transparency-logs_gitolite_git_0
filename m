@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Mon, 04 Feb 2019 16:19:22 -0000
-Message-Id: <160435062936.22617.2396816893819055596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 04 Feb 2019 16:21:57 -0000
+Message-Id: <160435062944.22617.13089701965816890351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/ath-next
-    old: fc6a6521556c8250e356ddc6a3f2391aa62dc976
-    new: 4b6e9f3fe1d8af03ddbd484d5ea30344e5115d5f
-  - ref: refs/heads/ath-qca
-    old: 97850a83db67e84e13543737129ba8295febee5b
-    new: ee4459b97c710f8eb09dc900144237b588a25260
+  - ref: refs/heads/R49
+    old: 15aa707bfdc9f6658181a740a1a553c33d929a23
+    new: d2f2418d606463ecea710f82df19f86185c6bd55
