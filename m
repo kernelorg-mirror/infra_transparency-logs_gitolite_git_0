@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 04 Feb 2019 23:31:11 -0000
-Message-Id: <160435063677.22617.12232148846087103358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 04 Feb 2019 23:33:51 -0000
+Message-Id: <160435063688.22617.13436425437725283095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/rawhide
-    old: 4e0eb15c84de7e240a2c43f3ce2da056add58ffa
-    new: 4526811081ba5045a0488545f13bd5454d87ef7b
-  - ref: refs/tags/kernel-5.0.0-0.rc5.git0.1.fc30
-    old: 0000000000000000000000000000000000000000
-    new: 4526811081ba5045a0488545f13bd5454d87ef7b
+  - ref: refs/heads/wip/jgg-for-next
+    old: d3743fa94ccd177917783726faf54632439ddb54
+    new: b0bad9ad514fc1dd8890f1749f5d2425a73270e3
+  - ref: refs/heads/wip/jgg-for-rc
+    old: 8834f5600cf3c8db365e18a3d5cac2c2780c81e5
+    new: 48396e80fb6526ea5ed267bd84f028bae56d2f9e
