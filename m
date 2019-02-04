@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 04 Feb 2019 22:58:55 -0000
-Message-Id: <160435063642.22617.15502364970753953945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
+Date: Mon, 04 Feb 2019 22:59:42 -0000
+Message-Id: <160435063650.22617.17753429067883431110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: a163afc88556e099271a7b423295bc5176fcecce
-    new: 668aa15b5bf87f156ec805cb7348c785c56b82ab
-  - ref: refs/heads/wip/jgg-for-rc
-    old: 7b21b69ab203136fdc153c7707fa6c409e523c2e
-    new: 8834f5600cf3c8db365e18a3d5cac2c2780c81e5
+  - ref: refs/heads/for_net-next-5.1/rds-tos-v4
+    old: 5d76416de0c90b610516bc857337d0d2259befbc
+    new: fd261ce6a30e01ad67c416e2c67e263024b3a6f9
