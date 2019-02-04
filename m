@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Mon, 04 Feb 2019 16:31:42 -0000
-Message-Id: <160435062983.22617.16236398887235448295@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-stable
+Date: Mon, 04 Feb 2019 16:43:34 -0000
+Message-Id: <160435062991.22617.15917437131097526453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: 6b98ffc6b41b43ceb5f448af1de09c3e7a9ee826
-    new: f6ac8585897684374a19863fff21186a05805286
+  - ref: refs/heads/linux-xfs-4.19.y-v2
+    old: 0000000000000000000000000000000000000000
+    new: 5f76b79dca41f959e00a509b2820fd3a4bc1915d
