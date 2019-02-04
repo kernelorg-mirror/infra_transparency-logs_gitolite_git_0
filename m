@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Mon, 04 Feb 2019 17:31:49 -0000
-Message-Id: <160435063267.22617.8329517552678335543@gitolite.kernel.org>
+Date: Mon, 04 Feb 2019 17:31:53 -0000
+Message-Id: <160435063274.22617.6554831176311392221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,9 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/djwong-devel
-    old: 33e7595796158b7b5ef6cb3bf1f8d1c077e66a50
-    new: d66b0676fd642c266f5fcf38e0e9885ca9edf143
-  - ref: refs/heads/incore-unlinked-list
-    old: 33e7595796158b7b5ef6cb3bf1f8d1c077e66a50
-    new: d66b0676fd642c266f5fcf38e0e9885ca9edf143
-  - ref: refs/tags/djwong-devel_2019-02-04
+  - ref: refs/heads/deferred-inactivation
+    old: 10c3ed55b67ce5e72d15b9ed3c8fe52dfeadf549
+    new: 242f84fd671c2f7d4cdd8c743b24e57ab12e6dc7
+  - ref: refs/tags/deferred-inactivation_2019-02-04
     old: 0000000000000000000000000000000000000000
-    new: a7fb9db365aa56ceba78fdaa6d26e8c84dcad809
-  - ref: refs/tags/incore-unlinked-list_2019-02-04
-    old: 0000000000000000000000000000000000000000
-    new: 2a4e49569e63bb36e1ca967d4c90ef4ec43d276a
+    new: 3276cc93b7d44dc1ac76c848fb693f4015b3c97a
