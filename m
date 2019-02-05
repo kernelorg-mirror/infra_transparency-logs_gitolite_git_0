@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
-Date: Tue, 05 Feb 2019 09:48:01 -0000
-Message-Id: <160435064137.22617.1216183867844951740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 05 Feb 2019 10:01:47 -0000
+Message-Id: <160435064147.22617.16277169469366099945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkastner
-repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/v0.6.1
-    old: 0000000000000000000000000000000000000000
-    new: d170839360edf3fbac4a31c7771c4ec5bb0b6121
+  - ref: refs/heads/gpio-descriptors-mmc-cd-wp
+    old: e0e92a8a07c1264ac0f9972b0b4bca45ae14366a
+    new: 1be6c55f79e1eb7ca26ec0090d6154c10460cf74
