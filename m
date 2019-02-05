@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 05 Feb 2019 12:49:03 -0000
-Message-Id: <160435064397.22617.15264057653566435699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
+Date: Tue, 05 Feb 2019 13:10:33 -0000
+Message-Id: <160435064407.22617.14778951637317906756@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/linux-bcache
 changes:
-  - ref: refs/heads/clk-renesas-for-v5.1
-    old: 5f8c668738ae4bcfe0656e74127610aabd5d5141
-    new: d1de227de8145e661e940377e050286098197eeb
+  - ref: refs/heads/for-next
+    old: a7302cdb0974dc2b27059400593f9058004416cd
+    new: 0000000000000000000000000000000000000000
