@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 05 Feb 2019 08:46:13 -0000
-Message-Id: <160435064037.22617.10282292960372782192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Tue, 05 Feb 2019 09:19:23 -0000
+Message-Id: <160435064043.22617.13416366128149643220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: db35d19bb536ad110035733121834f88f691c115
-    new: a07f34e748ebe6fbd64f812154a66ea4262e6d8c
+  - ref: refs/heads/master
+    old: f17b5f06cb92ef2250513a1e154c47b78df07d40
+    new: 8834f5600cf3c8db365e18a3d5cac2c2780c81e5
