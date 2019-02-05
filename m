@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 05 Feb 2019 13:42:57 -0000
-Message-Id: <160435064440.22617.4912603598695281352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl-pkcs11
+Date: Tue, 05 Feb 2019 13:47:03 -0000
+Message-Id: <160435064450.22617.16703556572102248549@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/openssl-pkcs11
 changes:
-  - ref: refs/heads/next
-    old: bfeffd155283772bbe78c6a05dec7c0128ee500c
-    new: b9fa6d6ee9b88eedf2d2261f931841664aa6980e
+  - ref: refs/heads/master
+    old: 878e666920a9319d21e3aeb453ac5bef0e330578
+    new: 78c34a5e6fae4a0752239aba736cde8a18322bb7
