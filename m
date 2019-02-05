@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 05 Feb 2019 16:03:31 -0000
-Message-Id: <160435064666.22617.15481516229776124468@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 05 Feb 2019 16:09:59 -0000
+Message-Id: <160435064673.22617.15657851500946284931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: 6b1bfe976cd114e5eb9eb8e0dff58f39f9509dd6
-    new: 90d304b7f7a1c9ab6cdce54d65c55e5c722f0d25
+  - ref: refs/heads/for-next
+    old: da91ddfdc7212e6e716be55a5cf2305ce84a422f
+    new: b0bad9ad514fc1dd8890f1749f5d2425a73270e3
+  - ref: refs/heads/for-rc
+    old: 8834f5600cf3c8db365e18a3d5cac2c2780c81e5
+    new: 48396e80fb6526ea5ed267bd84f028bae56d2f9e
