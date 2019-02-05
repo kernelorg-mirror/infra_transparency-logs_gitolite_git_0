@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 05 Feb 2019 22:48:02 -0000
-Message-Id: <160435065164.22617.6509363238400822012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 05 Feb 2019 23:10:32 -0000
+Message-Id: <160435065171.22617.12816185706796747653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: dledford
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/topic/proc-fixes
-    old: 61979562aeaf15dd48fa9763a6945ebae2601326
-    new: 919dc4f9bc49ebdb73a0037403b86c60318ef652
+  - ref: refs/heads/wip/dl-hfi1-tid
+    old: 2a6423961edf9db98d1e567992560e3bab65a9fc
+    new: 885c5807fa0ccf206dc7a92fa83e4991120c1fd9
