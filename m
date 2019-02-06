@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-k
-Date: Wed, 06 Feb 2019 15:00:12 -0000
-Message-Id: <160435066605.22617.1160558166507522214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 06 Feb 2019 17:33:05 -0000
+Message-Id: <160435066612.22617.10828885485042506924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-k
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/m-v5.0-rc1-10
-    old: 0000000000000000000000000000000000000000
-    new: 8ccf8f2525e20ba7a9d6617933d5b0da2dc6c620
+  - ref: refs/heads/topic/memory-device-fixes
+    old: 4166c4cd2335006a66d967c34476593a8d98b7bf
+    new: c33416180f42178d03f7e0bb1759823213e1d7a0
+  - ref: refs/heads/topic/proc-fixes
+    old: 919dc4f9bc49ebdb73a0037403b86c60318ef652
+    new: 0b2338a9bf36b5ac6ed43425e2f1357fb3d3841b
