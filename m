@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 06 Feb 2019 00:56:33 -0000
-Message-Id: <160435065338.22617.12715541374419798713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Wed, 06 Feb 2019 01:03:24 -0000
+Message-Id: <160435065349.22617.16626522313449280493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/tags/fscrypt-key-mgmt-improvements__2019-02-05
-    old: 0000000000000000000000000000000000000000
-    new: 581b14dcbfd70172ce3e998c73a4d025671a90a8
+  - ref: refs/heads/linus
+    old: 7797ff424818c975b59c35880dbc90fe08350204
+    new: a957bd666c74ae4d68c7146fb6518ca7b75298bd
