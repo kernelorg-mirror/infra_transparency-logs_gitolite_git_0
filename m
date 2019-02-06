@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Wed, 06 Feb 2019 22:21:14 -0000
-Message-Id: <160435067129.22617.16874309633611301174@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 06 Feb 2019 22:23:52 -0000
+Message-Id: <160435067137.22617.10952132284262955599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/ci-next
-    old: 6277cb1ccc3b8d5a7bbb49ac28a027c45a7e3a91
-    new: 286c248dc739c4cbf272e4a00f7296ef86e4d9b7
+  - ref: refs/heads/for-next
+    old: 47e157d5206d66357ca893f60c7c83630d204878
+    new: 0000000000000000000000000000000000000000
