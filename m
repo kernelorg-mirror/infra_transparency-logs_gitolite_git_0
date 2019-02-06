@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 06 Feb 2019 21:56:30 -0000
-Message-Id: <160435067098.22617.5412740992810442555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 06 Feb 2019 22:09:05 -0000
+Message-Id: <160435067108.22617.17212938817400248042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/next
-    old: b4d0f1c61aafd6cb5c3d9e6ee6bd99a036e3f21d
-    new: fe1a5e9d5c074d211004f918a1378884d2d38efd
-  - ref: refs/heads/pu
-    old: 6e9ee141a1008e2fa8374f008861cd8100bbf922
-    new: dfa18f941347d5e45545bace305a9dfa00431a90
+  - ref: refs/heads/clk-next
+    old: bc60596d5e75e927c15b29818f4cfe4dc3748169
+    new: 81d9f06c35cde8bc4bcfe120397776931a5cd152
+  - ref: refs/heads/clk-optional
+    old: 0000000000000000000000000000000000000000
+    new: 60b8f0ddf1a927ef02141a6610fd52575134f821
+  - ref: refs/heads/clk-devm-clkdev-register
+    old: 0000000000000000000000000000000000000000
+    new: d3236214e7dead87e7aefd32259aaf0bf41cf050
