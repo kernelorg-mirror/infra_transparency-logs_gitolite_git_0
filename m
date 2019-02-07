@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Thu, 07 Feb 2019 17:23:28 -0000
-Message-Id: <160435068537.22617.16065361886694888012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Thu, 07 Feb 2019 17:24:10 -0000
+Message-Id: <160435068545.22617.15048051385691075425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
   - ref: refs/heads/master
-    old: 489c90c7b9886e4e4d0497422036e1dd2cfe7f85
-    new: 98cf633e1c2ff67137b42b09b1f51ad50c590c41
+    old: 6487fcfe820c3174faf1865e26aa8fde7925e6d7
+    new: d0e66c7fca88b0525da04a3b2db93428ff90ea8e
