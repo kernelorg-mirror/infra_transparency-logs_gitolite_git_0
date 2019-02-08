@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Fri, 08 Feb 2019 00:44:22 -0000
-Message-Id: <160435069054.22617.11021664976373031074@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Fri, 08 Feb 2019 00:48:25 -0000
+Message-Id: <160435069061.22617.1810932068661476563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martineau
-repo: pub/scm/linux/kernel/git/martineau/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/mptcp-proposal
-    old: 9712232e22fdcb41a540aec58257399672e208a0
-    new: 17a598a4a568f89177d61b901d9468e6d5b953c8
+  - ref: refs/heads/v5.1/drivers
+    old: 382f8be04551d60c3e0c4103ce2941c3f335279e
+    new: 0000000000000000000000000000000000000000
