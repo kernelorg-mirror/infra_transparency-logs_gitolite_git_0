@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 08 Feb 2019 16:57:09 -0000
-Message-Id: <160435070329.22617.13730346581125244274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Fri, 08 Feb 2019 17:01:53 -0000
+Message-Id: <160435070337.22617.10856753768110656523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/master
-    old: db33aa7ea69da1209d755e959163f82d2176b782
-    new: 61edb116cab9bf7d623e31bf7455a82bc042c087
+  - ref: refs/heads/for-5.0
+    old: 6b3a6a132dfcb88ca88abe90c2bbb7ba0d382b4d
+    new: 34b43446937e909230fb6cbef3f1bc04642688c9
+  - ref: refs/heads/for-next
+    old: 6b3a6a132dfcb88ca88abe90c2bbb7ba0d382b4d
+    new: 34b43446937e909230fb6cbef3f1bc04642688c9
