@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 08 Feb 2019 19:15:11 -0000
-Message-Id: <160435070587.22617.2214104812170167818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 08 Feb 2019 19:22:17 -0000
+Message-Id: <160435070593.22617.16708969995811413015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/scsi-fixes
-    old: e1422677c05583745f6665f8407c34878bd66750
-    new: 09dfbe8887b4fdd3519b7ec43a00dbe1a19b8b4f
+  - ref: refs/heads/for-next
+    old: 5c713d9394f3aabb73975dbf4db3c6502dc68956
+    new: b52bfdfd373d944bac023343091f3bb8fe57da28
