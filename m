@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Fri, 08 Feb 2019 14:54:52 -0000
-Message-Id: <160435070130.22617.12293266064074645249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Fri, 08 Feb 2019 14:54:55 -0000
+Message-Id: <160435070139.22617.16571924689781377904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
   - ref: refs/heads/devel
-    old: 5c713d9394f3aabb73975dbf4db3c6502dc68956
-    new: 9073ca27d806ed4dbb35ea13de4712048175bdef
+    old: 85e4e6881dbaae42bbac935c346753bea412ab76
+    new: a3240f09307ac978270d423b542f229e2ccc07b8
   - ref: refs/heads/fixes
-    old: 8834f5600cf3c8db365e18a3d5cac2c2780c81e5
-    new: fa84667b98fd1a191b2465d66b440bda6714b3bf
-  - ref: refs/heads/gpio-descriptors-net
-    old: 8844b77efc7b0ec60ca949e3eb608a1f051515e3
-    new: ca85d05b9d2910b8d1e65be8c7be5d89f32ee4cd
-  - ref: refs/heads/gpio-descriptors-i2c
-    old: 0000000000000000000000000000000000000000
-    new: 5af24002c0cf85d1607a998019b07234773fdbea
-  - ref: refs/heads/ib-qcom-ssbi
-    old: 0000000000000000000000000000000000000000
-    new: 3aee8886605e7acac386a750f1f5811c3ed3511f
+    old: 10098709b4ee6f6f19f25ba81d9c6f83518c584c
+    new: 7eff431e7402011a3630940d6350865c8abfe4cc
