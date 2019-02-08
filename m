@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 08 Feb 2019 01:08:13 -0000
-Message-Id: <160435069109.22617.11335212907948234274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Fri, 08 Feb 2019 01:32:25 -0000
+Message-Id: <160435069115.22617.12867714687476201638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/kspp/gcc-plugin/structleak
-    old: 77e376fd4e39207a64617a33ecd672ed1f10b078
-    new: ae2a269ad2fee0f1da300ec7cb190456636b0296
+  - ref: refs/heads/master
+    old: 09f73a08eb652b4048b8096cc8d36c52e9a32ff8
+    new: 99f8e64390e14ac195b9f4569f17223359e1b8f0
