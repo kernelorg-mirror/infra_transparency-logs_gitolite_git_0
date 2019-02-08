@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 08 Feb 2019 21:52:24 -0000
-Message-Id: <160435070872.22617.16614209238056446418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 08 Feb 2019 22:55:27 -0000
+Message-Id: <160435070881.22617.4307455988886522202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 1c7fc5cbc33980acd13d668f1c8f0313d6ae9fd8
-    new: 13c80dda84c4c0c0f52f8dc2e8f083ca3ccc2aa0
-  - ref: refs/heads/i2c/for-next
-    old: 44783efdfed190088066d4c3470766c28da38a21
-    new: 91baa5104ebd0cb5675e54c4cb4330bc8dca3afe
   - ref: refs/heads/master
-    old: 1c7fc5cbc33980acd13d668f1c8f0313d6ae9fd8
-    new: 8834f5600cf3c8db365e18a3d5cac2c2780c81e5
+    old: d62dad7a7dca3f6a65162bf0e52cdf6927958e78
+    new: e3fd181406d340178249d010419d75b1fc2e9cf5
+  - ref: refs/heads/next
+    old: cbd8634816330e7cff7fbe116993a16927a06e05
+    new: e88c2bd95ebb9b849ba2feac2fc34b9b8f889b63
+  - ref: refs/heads/pu
+    old: fa0ae3c6752da899ad25ce169341de0630dce4ec
+    new: 0485aed519ccfea5ee6a8e1f8cad58606e30997a
