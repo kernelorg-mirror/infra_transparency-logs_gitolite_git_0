@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Sat, 09 Feb 2019 02:54:08 -0000
-Message-Id: <160435071094.22617.4951958317920248585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Sat, 09 Feb 2019 03:19:24 -0000
+Message-Id: <160435071101.22617.3892573856027672187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/apparmor-next
-    old: 843c660cb4279327e20a535eadf3f893f4c37bcd
-    new: d071661b475560dc91bc6e704472c60055efc1e8
+  - ref: refs/heads/omapdrm/bridge/next
+    old: 0000000000000000000000000000000000000000
+    new: 758e0eefc75456315bbf5f5e383f29ee9a65b3b5
