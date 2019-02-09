@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 09 Feb 2019 01:50:02 -0000
-Message-Id: <160435071087.22617.17443899952074238860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Sat, 09 Feb 2019 02:54:08 -0000
+Message-Id: <160435071094.22617.4951958317920248585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/heads/io_uring
-    old: 19bd57d1184f185d35c0956a5f9f2837ec94a094
-    new: 4badab0015a4843b6a001724ac690dcffb80dc3c
+  - ref: refs/heads/apparmor-next
+    old: 843c660cb4279327e20a535eadf3f893f4c37bcd
+    new: d071661b475560dc91bc6e704472c60055efc1e8
