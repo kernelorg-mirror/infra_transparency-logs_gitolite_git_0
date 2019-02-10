@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sun, 10 Feb 2019 15:44:46 -0000
-Message-Id: <160435072043.22617.12074847397730683243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sun, 10 Feb 2019 15:48:34 -0000
+Message-Id: <160435072051.22617.12346711202379629962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/linux-4.20.y
-    old: fb978c0292e73632e0591454a2a61b6ffce75648
-    new: cba28bd439c2aee67bbf636cee8d740cedfa012e
+  - ref: refs/heads/kvm-arm64/nv-wip-v5.0-rc5
+    old: 7bd7d850c8ee6298b63a3014b83102c9fea8e265
+    new: 0da5c6760a5770be493a76feb505a32f31e4f293
