@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Mon, 11 Feb 2019 16:11:02 -0000
-Message-Id: <160435073806.22617.16648163176470969512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 11 Feb 2019 16:14:32 -0000
+Message-Id: <160435073814.22617.7123885832078937972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 5d4071abd9a1e2b417beef31aaf7d45999e4882e
-    new: f440b125450dfc65ce0386eb231da2f663c45ca0
+  - ref: refs/tags/sound-5.0-rc7
+    old: 0000000000000000000000000000000000000000
+    new: fb5e35c9d5cac63501a1d073e0a71d57727f687a
