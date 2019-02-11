@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Mon, 11 Feb 2019 11:29:43 -0000
-Message-Id: <160435073190.22617.6784765311459060933@gitolite.kernel.org>
+Date: Mon, 11 Feb 2019 11:30:06 -0000
+Message-Id: <160435073197.22617.17101190349374821775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: westeri
 repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/fixes
+  - ref: refs/heads/next
     old: 8834f5600cf3c8db365e18a3d5cac2c2780c81e5
     new: d13937116f1e82bf508a6325111b322c30c85eb9
