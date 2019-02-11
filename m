@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Mon, 11 Feb 2019 05:22:02 -0000
-Message-Id: <160435072415.22617.14692580020536565292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Mon, 11 Feb 2019 06:12:25 -0000
+Message-Id: <160435072426.22617.11849913174115579929@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/fscrypt-key-mgmt-improvements
-    old: 0000000000000000000000000000000000000000
-    new: eb955b3aa2cada8ad836bcad45070623ab5467d9
+  - ref: refs/heads/imx/defconfig
+    old: 41a3ce26204ea1085136663422f70e4966df8759
+    new: 90a50f9f4ddcd35d0d4af536cf1f767ea2041cb8
+  - ref: refs/heads/imx/dt
+    old: 500f916524e7585ca4d5adb738b05cdd7cb329bf
+    new: 6fddbf05ba4639fe6ade5a5acc2cf3eab0e81671
