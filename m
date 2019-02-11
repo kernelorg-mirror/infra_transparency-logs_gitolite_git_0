@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 11 Feb 2019 15:50:01 -0000
-Message-Id: <160435073743.22617.809741056641664454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 11 Feb 2019 15:51:33 -0000
+Message-Id: <160435073753.22617.9673628694900466542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-5.1/block
-    old: 1e9364283764ac93b012739890a30d73e76396db
-    new: fbd72127c975dc8e532ecc73d52f3b1b00935bec
-  - ref: refs/heads/for-next
-    old: 6508ff7b00f194ae48f26c8814e5ec9c2d88a0f3
-    new: 6ddaa1638daa253da2865115693694b672047c1a
+  - ref: refs/heads/master
+    old: e646a0257b64dbef9d168e0f90daafa3fc1a83af
+    new: 7388afe09143210f555bdd6c75035e9acc1fab96
