@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Tue, 12 Feb 2019 04:17:19 -0000
-Message-Id: <160435077023.22617.9116207847343828385@gitolite.kernel.org>
+Date: Tue, 12 Feb 2019 04:17:23 -0000
+Message-Id: <160435077034.22617.16481071324249543096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tytso
 repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/tags/sound-4.5-rc6
-    old: 6e87121755d30a60f567c6ee4488e3dbca7a1c1e
+  - ref: refs/tags/sound-4.5-rc7
+    old: 53c0f56afbcf49f86b82efc586de9a0cb73488df
     new: 0000000000000000000000000000000000000000
