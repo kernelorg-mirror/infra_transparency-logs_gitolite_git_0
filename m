@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Tue, 12 Feb 2019 04:22:14 -0000
-Message-Id: <160435077593.22617.8572555979199071901@gitolite.kernel.org>
+Date: Tue, 12 Feb 2019 04:22:20 -0000
+Message-Id: <160435077601.22617.696319367368104459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tytso
 repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/tags/tip-core-rodata-2008-06-16_09.24_Mon
-    old: 6d72b7952fa7d7c61d021398970c29afde6a4443
+  - ref: refs/tags/tip-core-softirq-2008-05-26_08_52_Mon
+    old: 75d3bce2fc0a80f435fe12f2c9ed2632c8ac29e4
     new: 0000000000000000000000000000000000000000
