@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Tue, 12 Feb 2019 16:44:17 -0000
-Message-Id: <160435080534.22617.1842400579624753698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 12 Feb 2019 16:45:47 -0000
+Message-Id: <160435080542.22617.769644136798739160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/softirq/soft-interruptible
-    old: 0000000000000000000000000000000000000000
-    new: 0d35ad1a4b13b62e135672dfe86d362b49f41abf
+  - ref: refs/heads/master
+    old: 6a98afbbb4afe701bf8e0b74b4d9ea818966539e
+    new: 0ff8409b521b7b315bd69c4f1fbff024dc6219f6
