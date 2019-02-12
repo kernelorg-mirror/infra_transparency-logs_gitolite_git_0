@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Tue, 12 Feb 2019 21:40:08 -0000
-Message-Id: <160435081586.22617.3215077292945435338@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 12 Feb 2019 21:44:49 -0000
+Message-Id: <160435081594.22617.11464869933175677932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lorenzo
-repo: pub/scm/docs/kernel/ksmap
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 8f417f6e17948fd5f06f6fc1d532cde1900963d0
-    new: 209280d01d9ee62456f88bf559fe6ad49cda3f28
+    old: aa0c38cf39de73bf7360a3da8f1707601261e518
+    new: 57902dc0670c2926b0b5cc93a1e2ddf09d53e706
