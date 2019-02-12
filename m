@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 12 Feb 2019 08:15:04 -0000
-Message-Id: <160435079654.22617.12200688221644985543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usbutils
+Date: Tue, 12 Feb 2019 08:42:33 -0000
+Message-Id: <160435079661.22617.9203318783065231266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usbutils
 changes:
-  - ref: refs/tags/imx-bindings-5.1
-    old: 0000000000000000000000000000000000000000
-    new: 12ff13000f8d8ed2ad67d01468037dfb3282b610
+  - ref: refs/heads/master
+    old: a11e4c74f98be7712aaa99df918765bc3527822a
+    new: 490010c8de713fcfb054f49325efc7ac18c24aaf
