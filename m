@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 12 Feb 2019 21:55:46 -0000
-Message-Id: <160435081623.22617.3143247447983476732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 12 Feb 2019 21:56:16 -0000
+Message-Id: <160435081631.22617.11740961997700740680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/hwmon-for-v5.0-rc7
-    old: 0000000000000000000000000000000000000000
-    new: b6ee09ac2a6d0b7b9abfa88a2b293aa16c99aef7
+  - ref: refs/heads/master
+    old: 9f771f1f52f26acd61479eb1919801cbbfab3a57
+    new: bd3606c29fccd0fe3d1061a61811cabf1abf7110
