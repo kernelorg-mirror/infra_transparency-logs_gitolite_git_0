@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Tue, 12 Feb 2019 19:17:56 -0000
-Message-Id: <160435081236.22617.13016616745705742794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 12 Feb 2019 19:20:48 -0000
+Message-Id: <160435081246.22617.16316594852439943235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/pci/dwc
-    old: 9a6daff99f07c14a367de60b59b54eb06b7e522e
-    new: 1df82ec4660099fdae42545051cbbeacb5666b50
+  - ref: refs/heads/master
+    old: a090d7948edab45688e78497ffc072c03db4086c
+    new: 2fdeee2549231b1f989f011bb18191f5660d3745
