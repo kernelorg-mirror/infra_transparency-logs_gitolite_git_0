@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Tue, 12 Feb 2019 04:09:30 -0000
-Message-Id: <160435076148.22617.14537727294514413835@gitolite.kernel.org>
+Date: Tue, 12 Feb 2019 04:09:34 -0000
+Message-Id: <160435076159.22617.17086324581938914788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tytso
 repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/tags/media/v4.8-7
-    old: f4a0a89224468d8ffdd25fd3f81ca51ead2638ed
+  - ref: refs/tags/next-20171201
+    old: b90e34aeb74a1833d23c93dc5e8bd04493ae6c7c
     new: 0000000000000000000000000000000000000000
