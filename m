@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Tue, 12 Feb 2019 04:05:45 -0000
-Message-Id: <160435075733.22617.10818653732366424974@gitolite.kernel.org>
+Date: Tue, 12 Feb 2019 04:05:53 -0000
+Message-Id: <160435075744.22617.16252079600689900799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tytso
 repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/tags/fscrypt-for-linus
-    old: 08473158ac08c1e10c20296295f78c1ba89ba2e2
+  - ref: refs/tags/fsverity_2018-04-02
+    old: fc8770dfe0029fe2d9f96ddaf43bec78629b99f0
     new: 0000000000000000000000000000000000000000
