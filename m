@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 12 Feb 2019 05:30:50 -0000
-Message-Id: <160435079567.22617.9086267542140439187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Tue, 12 Feb 2019 06:01:16 -0000
+Message-Id: <160435079575.22617.13394246474784978904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/heads/master
-    old: bd37fdf5243ccf324e3cc6fe92bf88d9a2fc1b10
-    new: 6663cf821c133b36dee65fb9eb2d976abc706512
+  - ref: refs/heads/apparmor-next
+    old: d071661b475560dc91bc6e704472c60055efc1e8
+    new: 710c986b830bb27f458e39c98d5a914baccce70e
