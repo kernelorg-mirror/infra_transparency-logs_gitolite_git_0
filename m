@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 12 Feb 2019 09:31:21 -0000
-Message-Id: <160435079747.22617.1761160140929525462@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Tue, 12 Feb 2019 09:32:23 -0000
+Message-Id: <160435079757.22617.11267517168934619760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/usb-testing
-    old: c94444057282a5cc96532927779ea9a7142f667b
-    new: a8ded8eb7765233471b24bd23bdd65b44da5583a
+  - ref: refs/heads/next/exynos-drm-next-for-v5.1
+    old: 0000000000000000000000000000000000000000
+    new: 9c0c4997b8a80ec4ba77c4ebe3e74ec0db2d547d
