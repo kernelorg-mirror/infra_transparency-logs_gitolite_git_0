@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 13 Feb 2019 15:18:29 -0000
-Message-Id: <160435082879.22617.16204694761816389749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 13 Feb 2019 15:23:50 -0000
+Message-Id: <160435082890.22617.18409762601567972749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/perf/mmap3
-    old: 0000000000000000000000000000000000000000
-    new: 4707623120710c3372e95fb3b3d729d510031a2c
+  - ref: refs/heads/for-next
+    old: fdda04c089c824e89a392869a06c9bf5cacd09f0
+    new: a377885461a39410efb325f3de963d7cc3500671
