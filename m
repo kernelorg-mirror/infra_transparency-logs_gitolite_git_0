@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 13 Feb 2019 18:49:48 -0000
-Message-Id: <160435083437.22617.16094169780744756036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 13 Feb 2019 19:06:58 -0000
+Message-Id: <160435083444.22617.10168555163027922647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/tty-testing
-    old: a6dbe442755999960ca54a9b8ecfd9606be0ea75
-    new: 78d3820b9bd39028727c6aab7297b63c093db343
+  - ref: refs/heads/fixes-base
+    old: 8437fcf14deed67e5ad90b5e8abf62fb20f30881
+    new: bb61b843ffd46978d7ca5095453e572714934eeb
