@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Wed, 13 Feb 2019 14:30:58 -0000
-Message-Id: <160435082695.22617.7917842462302811912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 13 Feb 2019 14:32:52 -0000
+Message-Id: <160435082702.22617.198058173769655473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/fixes
-    old: 6db2983cd8064808141ccefd75218f5b4345ffae
-    new: 207a369e3c085799e7836221f64e7a7329985fb6
+  - ref: refs/heads/master
+    old: 1b0adea8dda11991080a20b0da0144953fe6c065
+    new: 13c0e25eb22111ffa6af44d41c3d8d388538fdfb
