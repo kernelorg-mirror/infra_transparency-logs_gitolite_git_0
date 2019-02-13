@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Wed, 13 Feb 2019 20:03:37 -0000
-Message-Id: <160435083575.22617.8721602200857041486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Wed, 13 Feb 2019 20:05:43 -0000
+Message-Id: <160435083583.22617.1523046373892326499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: ebf3be9931f31df54df52b1821479e6a80a4d9c6
-    new: e3615ecb5b6ad8eb408296878aad5628e0e27166
+  - ref: refs/heads/next-tpm
+    old: 0db51ef26e87845d1748c363702585e2f0a06266
+    new: 5da10728037afea6743b76afddfdc9950cd711b3
