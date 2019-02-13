@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 13 Feb 2019 08:12:12 -0000
-Message-Id: <160435082211.22617.1455215458031662261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 13 Feb 2019 08:12:37 -0000
+Message-Id: <160435082222.22617.4775791115869127788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/ib-pca953x-config
-    old: 0000000000000000000000000000000000000000
-    new: 15add06841a3b0b4734a72847a73c71fd09ebe52
+  - ref: refs/heads/driver-core-next
+    old: daaef255dc96834aaaad627d3271504cba3ac2dc
+    new: 4c06c4e6cf63d7f3d5dfe62593a073253d750a59
