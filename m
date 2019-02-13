@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Wed, 13 Feb 2019 04:05:27 -0000
-Message-Id: <160435081897.22617.6947827617577250801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 13 Feb 2019 04:15:59 -0000
+Message-Id: <160435081904.22617.6615411612085534472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/siginfo-testing
-    old: 83107b19a889b538031e23ca3f05bf259c54645f
-    new: 1efce1353e403ac31da33ac982594675fcd86d0e
+  - ref: refs/tags/mkp-scsi-fixes
+    old: 0d489085a14d14c600f9580619064b4dc16e7122
+    new: a5c971a54a3d5211923856ef07dc3aa04353c0cc
