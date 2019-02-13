@@ -1,31 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
-Date: Wed, 13 Feb 2019 07:00:36 -0000
-Message-Id: <160435082032.22617.13092709629658811660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 13 Feb 2019 07:03:05 -0000
+Message-Id: <160435082039.22617.1610543507894878657@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/chromeos-3.14__release/core40-167
-    old: a423794f12fa6b73d066ad7b14ad69f954e96dce
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/chromeos-3.18__release/core40-167
-    old: 455c370c994b3c495bf11fe695fedf63380db02d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/chromeos-3.8__release/core40-167
-    old: 66d07fb9152463bb06e8c5d1eef756fcaf9bedc7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/chromeos-4.14__release/core40-167
-    old: bb6efdf57ca453d5866047f29953e69f54ff05e5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/chromeos-4.19__release/core40-167
-    old: 9ff96e94e775c94b1bf966dffc954e9d3054a83f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/chromeos-4.4__release/core40-167
-    old: 1e5cd32017ae80ad69d1f8dc3fb128148f4663bf
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: d9c0b2afe820fa3b3f8258a659daee2cc71ca3ef
+    new: 932a81519572156a88dbc2349d183c603446f9c4
+  - ref: refs/heads/master
+    old: 2053b47f377a1516ea647d0385ad93fa3c6f2d7a
+    new: def3e6fb788503f36832cf6e7b8ef66722cc1596
