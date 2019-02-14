@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Thu, 14 Feb 2019 20:07:01 -0000
-Message-Id: <160435085192.22617.5451256930411963663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 14 Feb 2019 20:22:17 -0000
+Message-Id: <160435085203.22617.11897546734887693065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: ca86e9416b8ba8b45e388218975f42bea31b02f3
-    new: fe4e1f799c55c08a88a81eb8548eb2aef5935e17
+  - ref: refs/heads/for-next
+    old: d892273bb5b6fe2a3b5d2d147153e35b447e9041
+    new: 52a572e9f7d3a0e496b6b93870fbd71dd530306a
