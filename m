@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 14 Feb 2019 12:37:11 -0000
-Message-Id: <160435084491.22617.1254182314417942890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Thu, 14 Feb 2019 13:02:07 -0000
+Message-Id: <160435084499.22617.18201732544297978845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: 518bfe84ec417318b2470652cdb27978ddfeaa59
-    new: 612c3a8d3dc1ee44dc7c5b0773eb78cc27e38490
+  - ref: refs/heads/rtc-next
+    old: 53895fb8e29e13c86217298e270cd351d3499e6c
+    new: f31bbbaaff854e6076a753d71fbf845a30b6625b
