@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 14 Feb 2019 17:11:02 -0000
-Message-Id: <160435084913.22617.155734975961285348@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Thu, 14 Feb 2019 17:12:36 -0000
+Message-Id: <160435084926.22617.1546561749587316802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: dbcafe57196d4a6aac199b1e1d27d47fde090981
-    new: 177a0fd380f825734f0307d6c5d4da5a0a9445ce
+  - ref: refs/heads/x86_fpu_rtu_v6
+    old: b7b783d84166b6b74aed2bfd4a07128ff303fed6
+    new: ea1777891b900c63f63bf88997b8862733c62d79
