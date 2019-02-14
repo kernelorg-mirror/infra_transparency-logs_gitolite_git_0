@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 14 Feb 2019 16:43:09 -0000
-Message-Id: <160435084816.22617.1834349952067034394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Thu, 14 Feb 2019 16:43:53 -0000
+Message-Id: <160435084824.22617.10107443242444907430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 4c06c4e6cf63d7f3d5dfe62593a073253d750a59
-    new: 1ea61b68d0f8685775c897c2de040c73b8d1c56a
+  - ref: refs/heads/master
+    old: 95371735efb8b925da1200592b971609e0117afd
+    new: 22c6888a39d77742c8c9dcd9da3aab9002b3c6a0
