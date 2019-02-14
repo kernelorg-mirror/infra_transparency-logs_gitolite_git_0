@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Thu, 14 Feb 2019 11:37:14 -0000
-Message-Id: <160435084469.22617.6992029305359977117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 14 Feb 2019 11:41:23 -0000
+Message-Id: <160435084477.22617.5517879927890200459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-next
-    old: 3a658e09a215586918044d8f8b8358eb14fa3f7d
-    new: 1ff85bfa1614df6cacec780cd5922dc0b1c340c7
+  - ref: refs/tags/usb-for-v5.1
+    old: 0000000000000000000000000000000000000000
+    new: a932750623a79a86088443e4c87c3e38e15d4b48
