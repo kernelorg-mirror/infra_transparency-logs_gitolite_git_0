@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Thu, 14 Feb 2019 17:25:39 -0000
-Message-Id: <160435084976.22617.5669220589695811331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
+Date: Thu, 14 Feb 2019 17:33:28 -0000
+Message-Id: <160435084986.22617.9818055328072957131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
 changes:
-  - ref: refs/tags/v1.2.0
-    old: 0000000000000000000000000000000000000000
-    new: 94e8e2a3e51678e5aba962a6148f1a2b40267043
+  - ref: refs/heads/master
+    old: 1b2ab1e0290efc48e596fd261b3c5d16ed55ecdf
+    new: 23e1e7c168298f1724e01e41fd712a518c2207cd
