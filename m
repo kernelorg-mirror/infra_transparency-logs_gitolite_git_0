@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 14 Feb 2019 20:40:09 -0000
-Message-Id: <160435085270.22617.1840826046489845368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Thu, 14 Feb 2019 20:49:38 -0000
+Message-Id: <160435085281.22617.14656390523306076156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: 469e49ae62feee886ba64ff87efc9ac93fbf9792
-    new: a0e5a48d792b12ebb2a98e1161be82b5dfeb43ef
+  - ref: refs/heads/for-linus
+    old: 7146db3317c67b517258cb5e1b08af387da0618b
+    new: cf43a757fd49442bc38f76088b70c2299eed2c2f
