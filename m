@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Thu, 14 Feb 2019 18:59:31 -0000
-Message-Id: <160435085147.22617.7778196949421714038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 14 Feb 2019 19:28:18 -0000
+Message-Id: <160435085159.22617.870043100906066259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/next-testing
-    old: e42953d3d8db2b207fa6b7e8d7e08baddfb99766
-    new: db9ed620ddea720d0d2d0ba1ae3c9b4e06110cc9
+  - ref: refs/tags/perf-core-for-mingo-5.1-20190214
+    old: 0000000000000000000000000000000000000000
+    new: ac05d6ca095e5abb080caf668f7779ca367cadf2
