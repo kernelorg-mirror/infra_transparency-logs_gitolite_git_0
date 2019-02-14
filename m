@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tobin/leaks
-Date: Thu, 14 Feb 2019 08:32:54 -0000
-Message-Id: <160435084253.22617.307758719326453945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 14 Feb 2019 08:34:04 -0000
+Message-Id: <160435084261.22617.10837619970181794028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tobin
-repo: pub/scm/linux/kernel/git/tobin/leaks
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/leaks-next
-    old: 5d06b3fc8e61cd8499bb8f3b5299363616378041
-    new: 982ef2f7ef0afda90e90c1fde3d519f3a7537123
+  - ref: refs/heads/master
+    old: a30adee05e06950278d3557c2108c29ca893a96e
+    new: 019e9e99ed4eaeb52da909d0478ce088dc172cfd
