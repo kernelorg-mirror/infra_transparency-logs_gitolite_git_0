@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 15 Feb 2019 18:10:29 -0000
-Message-Id: <160435088288.22617.8935691053070389685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Fri, 15 Feb 2019 18:17:17 -0000
+Message-Id: <160435088295.22617.1474043898930980157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/ftrace/core
-    old: f75728a9e0b38ae1bbcfe0548301f6b0e47ec5f8
-    new: 5308e9705d9a017f0e732610ac0a7cab52fb01f7
+  - ref: refs/heads/mlx5-next
+    old: 224d71ccc07c6b221e4fdff7cd3d04c6033228c5
+    new: 08e8676f1607925adf36e399f0faa8ce3b10bb86
