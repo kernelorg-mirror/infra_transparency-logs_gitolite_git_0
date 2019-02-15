@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 15 Feb 2019 15:06:56 -0000
-Message-Id: <160435087268.22617.14388671731827268471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 15 Feb 2019 15:09:34 -0000
+Message-Id: <160435087277.22617.12764066426898885385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/imx/dt-bindings
+  - ref: refs/heads/imx/dt
     old: 0000000000000000000000000000000000000000
-    new: 2a005397117019cbd4e4a09ab5cf896a16b652c5
+    new: 1c207f911fe9c8e78efc5a4803a0aa8a18102a23
