@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 15 Feb 2019 13:52:48 -0000
-Message-Id: <160435086755.22617.11396555818149508339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Fri, 15 Feb 2019 14:03:42 -0000
+Message-Id: <160435086765.22617.17029872916684754356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/arm64/smccc-cleanup
-    old: 94697fde5c763a73d7bce6508d3e2a088ec447d1
-    new: ca5e64683e3d59ebcad046e73cb745dc6fbd0b4c
+  - ref: refs/tags/efi-next
+    old: 556f6b272b6dea70d2da2a97b9cb8b4ceadc48df
+    new: 5f5bb4680a42f41d433fc6a2b33bad84e2568c5e
