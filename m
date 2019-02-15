@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-Date: Fri, 15 Feb 2019 19:48:34 -0000
-Message-Id: <160435088491.22617.6829304423417352280@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 15 Feb 2019 19:50:22 -0000
+Message-Id: <160435088500.22617.13366268025569981301@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/v2.2.0
+  - ref: refs/heads/arm/qcom/drivers-2
     old: 0000000000000000000000000000000000000000
-    new: a5adcbdfe58314d03b6a630cadadae2da84bc380
+    new: ed10a259faa1bbdf77b8c2153b274b70c90cbb35
