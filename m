@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 15 Feb 2019 12:57:57 -0000
-Message-Id: <160435086561.22617.7835538672624275100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Fri, 15 Feb 2019 12:59:43 -0000
+Message-Id: <160435086572.22617.5413992805584110165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/omap/dt-soc-81xx
-    old: 0000000000000000000000000000000000000000
-    new: d27cda291b2341d39692421b4e64940879ff9dd8
+  - ref: refs/heads/for-next
+    old: cbfa482f7e2becbb774dd30117efac48819252f8
+    new: 7f736599d632dde93bda79cca54fd5dcfd937e06
