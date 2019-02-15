@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 15 Feb 2019 16:50:40 -0000
-Message-Id: <160435088059.22617.9865644938115967651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Fri, 15 Feb 2019 16:52:13 -0000
+Message-Id: <160435088068.22617.2615256470245392575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/arm/lpc32xx/soc
-    old: 0000000000000000000000000000000000000000
-    new: 49bb0b964c1f067aeb282e85e42123cc36b7b147
+  - ref: refs/heads/for-usb-next
+    old: 3a5397906b95154c6c4f5edc054a810a5ad33056
+    new: 28bb86268662bd42b7a64837373c27b9aa74a919
