@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 15 Feb 2019 15:00:56 -0000
-Message-Id: <160435087195.22617.3112589488256731410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 15 Feb 2019 15:01:34 -0000
+Message-Id: <160435087202.22617.15399248371875682078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/mvebu/dt64
+  - ref: refs/heads/mvebu/dt
     old: 0000000000000000000000000000000000000000
-    new: bd3d25b0734284dcf603173d54232c538eb6e385
+    new: cb92e40411ef8a773675b522d29b6ea82e5fb8e0
