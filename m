@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 15 Feb 2019 16:21:41 -0000
-Message-Id: <160435087791.22617.2302762044630956709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 15 Feb 2019 16:23:27 -0000
+Message-Id: <160435087797.22617.14156269945413661066@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/drivers/reset
+  - ref: refs/heads/arm/tegra/firmware
     old: 0000000000000000000000000000000000000000
-    new: dbfc54534dfcaee004d54137d9b34d000f847e41
+    new: fe45ab552955ee93b492cbf86603eb02b3c77a66
