@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mani/linux-actions
-Date: Sat, 16 Feb 2019 08:07:40 -0000
-Message-Id: <160435089355.22617.6909345219587367404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 16 Feb 2019 08:52:35 -0000
+Message-Id: <160435089365.22617.12770774330235457006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mani
-repo: pub/scm/linux/kernel/git/mani/linux-actions
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/v5.1/dt64
+  - ref: refs/heads/WIP.x86/timers
     old: 0000000000000000000000000000000000000000
-    new: 9175a8116f452a515cea734c6fedee6788e6bc33
+    new: aa0c38cf39de73bf7360a3da8f1707601261e518
