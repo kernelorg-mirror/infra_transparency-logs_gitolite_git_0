@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Mon, 18 Feb 2019 14:19:46 -0000
-Message-Id: <160435091123.22617.6019286708942132303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Mon, 18 Feb 2019 14:29:39 -0000
+Message-Id: <160435091135.22617.7501625040506138327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/for_next
-    old: 4bd0d38cd22a463cd0737127157a199b03381784
-    new: b15f0f036186082c7a2fb9bbcc4f80e6aa26f117
+  - ref: refs/heads/master
+    old: fe4e1f799c55c08a88a81eb8548eb2aef5935e17
+    new: 5148be53dc656ab1fcb558964f9b9e5d52207dbe
