@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 18 Feb 2019 12:31:02 -0000
-Message-Id: <160435090817.22617.4484776249430652307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 18 Feb 2019 12:46:34 -0000
+Message-Id: <160435090824.22617.2041735875530902844@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: a6fb1ce79dba98c01678561236e9364bedc02b38
-    new: 110260830d49b1872c29af3e3fc16bdba15f7376
+  - ref: refs/heads/renesas/dt-bindings
+    old: 0000000000000000000000000000000000000000
+    new: c051dc5e3cea482ceb019028ddde67b7cb921e85
