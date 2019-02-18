@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 18 Feb 2019 16:30:07 -0000
-Message-Id: <160435091156.22617.6770160595684847940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Mon, 18 Feb 2019 16:44:48 -0000
+Message-Id: <160435091167.22617.15191827709172525146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/x86/cleanups
-    old: 8e8a3cea7ea5f5458fdf2287713626892e7715f5
-    new: f91fecc09e498529230b4d5053cb361619a0c42d
+  - ref: refs/heads/y2038
+    old: 48166e6ea47d23984f0b481ca199250e1ce0730a
+    new: 095c2949d2a6263b4606cea3a7908c4e133915b6
