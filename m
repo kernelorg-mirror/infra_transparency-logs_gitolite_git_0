@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Mon, 18 Feb 2019 13:30:11 -0000
-Message-Id: <160435090945.22617.13957136873314829935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 18 Feb 2019 13:33:36 -0000
+Message-Id: <160435090952.22617.3933147822817006174@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/next
-    old: 0e2ff678538042b7bedd4370fcafbe3ce26b3bca
-    new: 6cbc2e57555aaefe13b80fe0a61e5a711e4ba494
+  - ref: refs/heads/renesas/dt-bindings
+    old: c051dc5e3cea482ceb019028ddde67b7cb921e85
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arm/renesas/dt-bindings
+    old: 0000000000000000000000000000000000000000
+    new: c051dc5e3cea482ceb019028ddde67b7cb921e85
