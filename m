@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 19 Feb 2019 12:41:36 -0000
-Message-Id: <160435092278.22617.9357166231885589166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Tue, 19 Feb 2019 12:42:16 -0000
+Message-Id: <160435092288.22617.16263522645532192461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/perf/record_threads_3
-    old: 0000000000000000000000000000000000000000
-    new: d8c05e8d34f0490aca90fa2f7b9641d10da587a0
+  - ref: refs/heads/mlx5-next
+    old: 08e8676f1607925adf36e399f0faa8ce3b10bb86
+    new: 37b6bb77c6fdad36f0d7bd425c005a014d5dffe4
