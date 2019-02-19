@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Tue, 19 Feb 2019 15:20:38 -0000
-Message-Id: <160435092538.22617.6454620329233517140@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Tue, 19 Feb 2019 15:21:25 -0000
+Message-Id: <160435092549.22617.15044283426224278988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/master
-    old: f77ecde5f206195cdce16dd2ac92d7ca0305ba2b
-    new: c7ff1bfeaf1ca69e3e401be211b55d1738d0c5fc
+  - ref: refs/tags/davinci-for-v5.1/soc-part3
+    old: 0000000000000000000000000000000000000000
+    new: ce0e39b0c1a80a5cd59f4b4a61d1ff52762e9088
