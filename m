@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 19 Feb 2019 14:52:12 -0000
-Message-Id: <160435092494.22617.694954204344051153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Tue, 19 Feb 2019 14:57:08 -0000
+Message-Id: <160435092505.22617.13387508913661015996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 64c945c018affecf9e8ebfcd1f08b4d32abfd302
-    new: 4cae97196402d360b1904af36994036fa9fb9f6d
+  - ref: refs/heads/master
+    old: d0e66c7fca88b0525da04a3b2db93428ff90ea8e
+    new: f8d32ec2e41d8dcf0c5c546eb56080bd631ed85d
