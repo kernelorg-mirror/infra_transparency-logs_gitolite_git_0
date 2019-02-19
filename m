@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 19 Feb 2019 10:43:45 -0000
-Message-Id: <160435092150.22617.15233478209157530815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 19 Feb 2019 10:52:13 -0000
+Message-Id: <160435092160.22617.6631161582988144324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/perf/record_threads_3
+  - ref: refs/tags/asoc-fix-v5.0-rc6
     old: 0000000000000000000000000000000000000000
-    new: 177188675c073f15b3cda3aae48da51f9c8f0f01
+    new: 6a56a155d961a8f527c7aa54afcab0170843cc61
