@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan-next
-Date: Tue, 19 Feb 2019 16:07:03 -0000
-Message-Id: <160435092641.22617.13148907024753368014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 19 Feb 2019 16:13:23 -0000
+Message-Id: <160435092649.22617.17797746079322630112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sschmidt
-repo: pub/scm/linux/kernel/git/sschmidt/wpan-next
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/ieee802154-for-davem-2019-02-19
-    old: 0000000000000000000000000000000000000000
-    new: 254c5dbe15d44c9d76a3ccd3724eb1befb7adf99
+  - ref: refs/heads/kvm-arm64/nv-wip-v5.0-rc5
+    old: 61fae8db146a893fb218678962519d4a0c4d1e0c
+    new: 89419a20770a8ec94400940e3db1c4d5c276b470
