@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 19 Feb 2019 14:36:04 -0000
-Message-Id: <160435092465.22617.17030576194132970675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Tue, 19 Feb 2019 14:43:01 -0000
+Message-Id: <160435092473.22617.3525533223543053805@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
-  - ref: refs/heads/staging-testing
-    old: cbebe5d05dd7fe2fdd13cff7c4a62f22109f1f95
-    new: 17b7abbf1e3bf143027352a5da38611c9c4e8c96
+  - ref: refs/heads/master
+    old: 908dde7c86585567ca1454e28ee863c8de7b0eb9
+    new: 746c9398f5ac2b3f5730da4ed09e99ef4bb50b4a
