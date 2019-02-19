@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 19 Feb 2019 10:06:49 -0000
-Message-Id: <160435092047.22617.1218216162204900933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 19 Feb 2019 10:12:51 -0000
+Message-Id: <160435092053.22617.712559684903048502@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/scmi_mhu_dt_changes
-    old: ee15dfb83bfe4009d1be388fdb7b69e4270fd7f1
-    new: 32fa1b8318f552de09a641fcb273b3cdc2bddbf3
+  - ref: refs/heads/staging-testing
+    old: 419d6efc50e94bcf5d6b35cd8c71f79edadec564
+    new: 0985f006ec10df32a0c444a6db7e156d0d9cc6ed
