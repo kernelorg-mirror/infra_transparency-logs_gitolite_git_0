@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Tue, 19 Feb 2019 23:02:09 -0000
-Message-Id: <160435093384.22617.13992025368196680806@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Tue, 19 Feb 2019 23:21:57 -0000
+Message-Id: <160435093394.22617.16479359863066043430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/master
-    old: c9b747dbc2036c917b1067fbb78dc38b105c4454
-    new: d2cf821ff677d3108c783f1b41f558069c955c82
+  - ref: refs/heads/for-curr
+    old: 3a939df742e524d05503a598b748592e6b226676
+    new: 1ea685503e5c045b7246f837cfa0a5076c82b053
