@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 19 Feb 2019 16:23:56 -0000
-Message-Id: <160435092681.22617.16135399897337573707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Tue, 19 Feb 2019 16:40:43 -0000
+Message-Id: <160435092692.22617.4042654454215051399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/master
-    old: c9b747dbc2036c917b1067fbb78dc38b105c4454
-    new: a5d9265e017f081f0dc133c0e2f45103d027b874
+  - ref: refs/heads/next
+    old: 6cbc2e57555aaefe13b80fe0a61e5a711e4ba494
+    new: acc337c9ef134b7b3100088958afd10e75c752af
