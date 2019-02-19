@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Tue, 19 Feb 2019 14:08:44 -0000
-Message-Id: <160435092391.22617.6543068731916644431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Tue, 19 Feb 2019 14:09:53 -0000
+Message-Id: <160435092401.22617.12785890292863575527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/master
-    old: 5148be53dc656ab1fcb558964f9b9e5d52207dbe
-    new: 88028b5d0c329017f7a71ffdfeb9ae69866268d7
+  - ref: refs/heads/f2fs-dev
+    old: ad2fa242df7a9d8d726fc0be99b0c52972f5210e
+    new: c6cf27b000a48ad85f8a040fdb9bcc2a8eab3994
