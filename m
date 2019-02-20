@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 20 Feb 2019 18:14:38 -0000
-Message-Id: <160435095033.22617.3170675605016263766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 20 Feb 2019 18:27:23 -0000
+Message-Id: <160435095041.22617.6516461139315881616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bentiss
-repo: pub/scm/linux/kernel/git/hid/hid
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-5.1/wacom
-    old: 1da92d436c93a6ffc049f60206b684db2d25882f
-    new: 4e6e7d7252745ff589a5b02834c1b228d2c9140f
+  - ref: refs/tags/omap-for-v5.1/dt-cpsw-phy
+    old: 0000000000000000000000000000000000000000
+    new: fb329916e6f9a7d4f80b59bac5aede0b033b15a8
