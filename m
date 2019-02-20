@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 20 Feb 2019 10:01:23 -0000
-Message-Id: <160435094319.22617.13339524957856337588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Wed, 20 Feb 2019 10:14:47 -0000
+Message-Id: <160435094326.22617.10146853277474787190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/devel
-    old: 44df22e7ce156499350a723ab3186d45911f00cd
-    new: 7c6daeaf0a72b4d25427df0348ad58b878a55ce3
+  - ref: refs/heads/pci/dwc
+    old: 29d6b80bc36be62ae38ed8ac3f7a426975fe7dfa
+    new: 632452f0d463bc6ef94cf56f220c6aaf2491a1aa
