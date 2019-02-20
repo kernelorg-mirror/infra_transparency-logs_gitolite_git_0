@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 20 Feb 2019 15:50:00 -0000
-Message-Id: <160435094740.22617.13855344082544761525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Wed, 20 Feb 2019 15:50:37 -0000
+Message-Id: <160435094748.22617.1887373519890569503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
+  - ref: refs/heads/arm/drivers
+    old: bb8727096c86c299080c46258492098cc01741b9
+    new: 56410c0cb43e26a94af094aceab45a5ea38a1a38
+  - ref: refs/heads/arm/dt
+    old: b258ad994e968f2c09e8e875fecce3cb07e644bf
+    new: 94224c2517f9f60a87e3a3e39d9c8c34920b886c
+  - ref: refs/heads/arm/fixes
+    old: 410d7360541c0e21b58e56b64e5bcdbec9c1d285
+    new: 94d9b9337d09bdd27735005b3251d97ab29f7273
   - ref: refs/heads/for-next
-    old: a4908d2437623c99a7859b01f90373df72ce070f
-    new: 6826ef48b99a2f1937283b5dc98f0e995fac7339
+    old: 2c0ece7d2ae9133b7faa5e5890cb0cfdfb6e8b1c
+    new: d7a728135ce19381126a75a29eca2e2542f478e6
+  - ref: refs/heads/arm/late
+    old: 0000000000000000000000000000000000000000
+    new: dc3e1ac12b0a8fd5db727a8f938726f63bc31950
