@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse-dev
-Date: Wed, 20 Feb 2019 21:28:23 -0000
-Message-Id: <160435095353.22617.7709839006701479524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 20 Feb 2019 21:33:49 -0000
+Message-Id: <160435095364.22617.2674141915461955318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse-dev
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/meta/cgit
-    old: 8d2cf3322276fe12fc4816b5dac605d77f789940
-    new: 1cacec8bf72b680307c15aa42bffaf3310b9e249
+  - ref: refs/heads/for-next
+    old: 8bb1523cd5f1ca9463a8d580e37489fd560af0cb
+    new: 50f147c3ae38789660063631a850b2633fd2793e
