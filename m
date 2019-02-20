@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/devel/sparse/sparse-dev
-Date: Wed, 20 Feb 2019 21:23:45 -0000
-Message-Id: <160435095343.22617.14882285639457053144@gitolite.kernel.org>
+Date: Wed, 20 Feb 2019 21:28:23 -0000
+Message-Id: <160435095353.22617.7709839006701479524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: lucvoo
 repo: pub/scm/devel/sparse/sparse-dev
 changes:
   - ref: refs/meta/cgit
-    old: 0000000000000000000000000000000000000000
-    new: 8d2cf3322276fe12fc4816b5dac605d77f789940
+    old: 8d2cf3322276fe12fc4816b5dac605d77f789940
+    new: 1cacec8bf72b680307c15aa42bffaf3310b9e249
