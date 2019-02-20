@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 20 Feb 2019 21:41:34 -0000
-Message-Id: <160435095436.22617.13170580033194570202@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 20 Feb 2019 21:49:20 -0000
+Message-Id: <160435095443.22617.12877627441670577502@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/dev-queue
-    old: 868d8163cc38f4ef00d371f91d8f270f35425afe
-    new: 36dc2235266c80c5f7b487c673c6b61aaa2a1100
+  - ref: refs/heads/next
+    old: eb9d5fef66c5fb32f898103784c40ca7b2ae5fa4
+    new: a67794cafbc4594debf53dbe4e2a7708426f492e
+  - ref: refs/heads/queue
+    old: eb9d5fef66c5fb32f898103784c40ca7b2ae5fa4
+    new: a67794cafbc4594debf53dbe4e2a7708426f492e
