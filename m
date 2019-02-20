@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan
-Date: Wed, 20 Feb 2019 08:12:33 -0000
-Message-Id: <160435093870.22617.3144835618951141581@gitolite.kernel.org>
+Date: Wed, 20 Feb 2019 08:12:40 -0000
+Message-Id: <160435093881.22617.8863485573784216389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 user: sschmidt
 repo: pub/scm/linux/kernel/git/sschmidt/wpan
 changes:
-  - ref: refs/heads/master
-    old: c14f07c6211cc01d52ed92cce1fade5071b8d197
-    new: 1765f5dcd00963e33f1b8a4e0f34061fbc0e2f7f
+  - ref: refs/tags/v5.0-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 327a5e79e6eb0ef77bd4b808e1a4a282d1644d23
+  - ref: refs/tags/v5.0-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 5c9952325da3c4f39e0b117b91b7acef241c3afc
