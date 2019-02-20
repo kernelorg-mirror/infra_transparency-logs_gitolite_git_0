@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 20 Feb 2019 07:42:16 -0000
-Message-Id: <160435093804.22617.12732276182822425830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan-next
+Date: Wed, 20 Feb 2019 07:43:26 -0000
+Message-Id: <160435093813.22617.16422378319287748374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: sschmidt
+repo: pub/scm/linux/kernel/git/sschmidt/wpan-next
 changes:
   - ref: refs/heads/master
-    old: 43dc36c945ef56ea58e0fb885626206d7b05d2aa
-    new: abf446c9040509ae91c1929c7b80289056cebda2
-  - ref: refs/tags/next-20190220
-    old: 0000000000000000000000000000000000000000
-    new: 5cafaecbf41e093a58ff8df66e35961bdef7c209
+    old: 154113eb17735197796ff5f477c6243d00f2c5dc
+    new: d2cf821ff677d3108c783f1b41f558069c955c82
