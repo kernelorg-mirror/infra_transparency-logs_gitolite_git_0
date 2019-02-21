@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Thu, 21 Feb 2019 21:50:43 -0000
-Message-Id: <160435099859.22617.8792667505688601294@gitolite.kernel.org>
+Date: Thu, 21 Feb 2019 21:56:17 -0000
+Message-Id: <160435099867.22617.16117837987925219238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: sboyd
 repo: pub/scm/linux/kernel/git/clk/linux
 changes:
   - ref: refs/heads/clk-next
-    old: d81275ec5421a9ad5e6cbbc2e58a1f4eaa37648a
-    new: d5cc9b276c32b5c5fbc87e7420aa4efcbfad28b1
-  - ref: refs/heads/clk-uniphier-gear
+    old: d5cc9b276c32b5c5fbc87e7420aa4efcbfad28b1
+    new: 2c35b4152046620a5ece1d6d0a151ac1c5de76df
+  - ref: refs/heads/clk-mmp2-lcdc
     old: 0000000000000000000000000000000000000000
-    new: 521282237b9d78b9bff423ec818becd4c95841c2
+    new: 0ea8cbc15d802564e89ceab65ea4dedabf406fd2
