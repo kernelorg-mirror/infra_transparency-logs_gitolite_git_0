@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Thu, 21 Feb 2019 00:34:18 -0000
-Message-Id: <160435095624.22617.7248222615277346351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Thu, 21 Feb 2019 00:35:28 -0000
+Message-Id: <160435095635.22617.12230612349320088900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/dev-queue
-    old: 04863cb24d862ae70e9996e1c567043c87712768
-    new: b521b384868a5856e9adcc3235c7ad358c85f1be
+  - ref: refs/heads/linus
+    old: a957bd666c74ae4d68c7146fb6518ca7b75298bd
+    new: 119059bbb7149dc016ceceaabd055e2aeceb11d8
