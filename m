@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 21 Feb 2019 16:34:27 -0000
-Message-Id: <160435099141.22617.5569906327238208994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 21 Feb 2019 16:45:28 -0000
+Message-Id: <160435099150.22617.8253050210601272046@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/for-next
-    old: 2c20662942d5357703c3fe70d5b565fbf0362e3e
-    new: af3b69ea03a28ec3382673ce8342639a7dd63dd0
+  - ref: refs/heads/ath10k-pending-sdio-usb
+    old: f0778dc34ec1e66ac43b4bd4070d9236bcccf0e4
+    new: 3ea6ce40aecf119c80d392db5ca8dbf87010ff52
+  - ref: refs/tags/ath10k-pending-sdio-usb-201902211645
+    old: 0000000000000000000000000000000000000000
+    new: 3ea6ce40aecf119c80d392db5ca8dbf87010ff52
