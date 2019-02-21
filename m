@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 21 Feb 2019 18:28:11 -0000
-Message-Id: <160435099325.22617.14527295506873561787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 21 Feb 2019 18:34:30 -0000
+Message-Id: <160435099336.22617.3691466858588922356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for_next
-    old: 52218e14b84126415c9aa0f35876765d282a37c9
-    new: 2337494f7c0f067b02f683021101d7f160120100
+  - ref: refs/heads/master
+    old: 64cc41e62a316b059b4f8eedc6bd5e35315c35f9
+    new: d7cf4a3bf3a83c977a29055e1c4ffada7697b31f
