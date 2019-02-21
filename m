@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Thu, 21 Feb 2019 04:49:23 -0000
-Message-Id: <160435098002.22617.3629361448177798466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Thu, 21 Feb 2019 04:59:56 -0000
+Message-Id: <160435098010.22617.5239009349646955796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/master
-    old: 51dcb69de67a5141a4f39b03402b2c5160e91040
-    new: 64ccfd2dbbdff4946e114e36cb8d58f432cccc50
+  - ref: refs/heads/kvm-ppc-next
+    old: ae59a7e1945bc2245bbb587071ca737e00daf443
+    new: 8f1f7b9bedbce8d84e0b6b8beac671a6bc8f02c9
