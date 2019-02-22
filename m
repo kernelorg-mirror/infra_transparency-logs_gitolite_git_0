@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 22 Feb 2019 14:45:08 -0000
-Message-Id: <160435100912.22617.7041989699893346353@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 22 Feb 2019 15:11:42 -0000
+Message-Id: <160435100922.22617.2894892844335392706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/arm/dt
-    old: 94224c2517f9f60a87e3a3e39d9c8c34920b886c
-    new: 203a0d417293622da7c90eda0cb92f5976a10e42
-  - ref: refs/heads/arm/fixes
-    old: 94d9b9337d09bdd27735005b3251d97ab29f7273
-    new: 2f8b1ce19ebdaffa0f3f11d178b387b60e29c0fc
-  - ref: refs/heads/for-next
-    old: 2a22964b73f1e789f0f817fd02467c9c4bdb859c
-    new: 292aad16de788e8ff0113325ba8c7a111860c180
+  - ref: refs/tags/omap-for-v5.1/cpsw-signed
+    old: 0000000000000000000000000000000000000000
+    new: 2f45a4b952c6af741c579c5411b5f59ef13742c8
