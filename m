@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Fri, 22 Feb 2019 05:51:51 -0000
-Message-Id: <160435100463.22617.1011638737364514464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 22 Feb 2019 06:08:44 -0000
+Message-Id: <160435100471.22617.7445863917419002515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: b5372fe5dc84235dbe04998efdede3c4daa866a9
-    new: 8a61716ff2ab23eddd1f7a05a075a374e4d0c3d4
-  - ref: refs/heads/x86
-    old: 8ce75b95ef6105ebe5fb8c9e43b33f06516e3c16
-    new: 4785f37879230127192332b38e85a7eaa2cc2f13
+  - ref: refs/tags/mlx5-updates-2019-02-21
+    old: 0000000000000000000000000000000000000000
+    new: 26b5a1be2a7ef53b2e3447b6b582b4349ae878c1
