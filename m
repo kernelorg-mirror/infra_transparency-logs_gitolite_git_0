@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Fri, 22 Feb 2019 22:31:09 -0000
-Message-Id: <160435101552.22617.15225887895339722909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 22 Feb 2019 22:31:28 -0000
+Message-Id: <160435101562.22617.10575906054141095690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 88028b5d0c329017f7a71ffdfeb9ae69866268d7
-    new: 6586e423d4fa75ebfbad6a630bb34888d4e9b3d0
+    old: f6163d67cc31b8f2a946c4df82be3c6dd918412d
+    new: 6ee2846cb4e7c6e8acdcb265299ad1c6de42b437
