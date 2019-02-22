@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Fri, 22 Feb 2019 00:42:27 -0000
-Message-Id: <160435100241.22617.7876789622440544266@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Fri, 22 Feb 2019 02:50:17 -0000
+Message-Id: <160435100249.22617.16056385920422415723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/net-next-mlx5
-    old: d555415a151d39f5361ec3639ac0abbb43ba57e8
-    new: 19efd7cb6a8c271bad683970803d99249da084b4
+  - ref: refs/heads/topic/ppc-kvm
+    old: c05772018491e5294f55d63b239ab0d532e96616
+    new: c3c7470c75566a077c8dc71dcf8f1948b8ddfab4
