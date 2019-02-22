@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Fri, 22 Feb 2019 09:09:42 -0000
-Message-Id: <160435100587.22617.7904595362219285498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 22 Feb 2019 09:32:31 -0000
+Message-Id: <160435100594.22617.12015265941636382355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/devel
-    old: 18fadd6abd5aeb2ddd6c20eb6a6045e377bb9f94
-    new: 837ccda3480d2861c09aabc5fa014be18df9dd3c
-  - ref: refs/heads/for-next
-    old: 18fadd6abd5aeb2ddd6c20eb6a6045e377bb9f94
-    new: 837ccda3480d2861c09aabc5fa014be18df9dd3c
+  - ref: refs/heads/pm
+    old: cbffab6825731f1baac7a950f6b7dd9239f55594
+    new: 5b317cbf2bcb85a1e96ce87717cb991ecab1dd4d
+  - ref: refs/tags/pm-5.0
+    old: 0000000000000000000000000000000000000000
+    new: 645be020c95d05cdb1c6941411c3a0ce7c9ee150
