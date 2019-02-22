@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 22 Feb 2019 22:21:17 -0000
-Message-Id: <160435101515.22617.11342804555557412143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 22 Feb 2019 22:23:46 -0000
+Message-Id: <160435101522.22617.9058182182139906787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: 0658d9865975970789fc3cf6abe5092d7b0b7001
-    new: 9e17882ef7942abb7cba7afbe166c08b5deef1ab
+  - ref: refs/heads/for-next
+    old: 5e4fd03a21bcc04520a00f322c8ed71a1550eef5
+    new: ab5a4e541181fc76b41ca722c763d499cd15ad52
