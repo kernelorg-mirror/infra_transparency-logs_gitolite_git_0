@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Fri, 22 Feb 2019 19:22:29 -0000
-Message-Id: <160435101276.22617.1961742056225595247@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Fri, 22 Feb 2019 19:24:41 -0000
+Message-Id: <160435101284.22617.563650194892956958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/queue-next
-    old: b07400fdac8aa2c999eee3d3d43f884c420c7363
-    new: 80fc8741ed07a1cbb9d6f0566342d5241891a632
+  - ref: refs/heads/fd/propagate-DSCP-bits
+    old: 0000000000000000000000000000000000000000
+    new: 516f05862edd0bb135dcb9c93acaa67ff5b676ed
