@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 22 Feb 2019 22:29:07 -0000
-Message-Id: <160435101546.22617.13065283031745706168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Fri, 22 Feb 2019 22:31:09 -0000
+Message-Id: <160435101552.22617.15225887895339722909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/for-next
-    old: ab5a4e541181fc76b41ca722c763d499cd15ad52
-    new: 17b23f5e2de52dd9b9dd7fda03bcb83c7833a518
+  - ref: refs/heads/master
+    old: 88028b5d0c329017f7a71ffdfeb9ae69866268d7
+    new: 6586e423d4fa75ebfbad6a630bb34888d4e9b3d0
