@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Fri, 22 Feb 2019 04:26:44 -0000
-Message-Id: <160435100318.22617.4079465006143098515@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Fri, 22 Feb 2019 04:42:03 -0000
+Message-Id: <160435100329.22617.8168467022703979997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/tags/kvm-ppc-next-5.0-1
-    old: a4fea68c1ab7cb1e89e228e00e3188129a1c15b8
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/linus
+    old: 1358c13a48c43f5e4de0c1835291837a27b9720c
+    new: c64316502008064c158fa40cc250665e461b0f2a
