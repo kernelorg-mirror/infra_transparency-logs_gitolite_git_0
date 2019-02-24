@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dennis/percpu
-Date: Sat, 23 Feb 2019 22:43:47 -0000
-Message-Id: <160435102806.22617.4773194908643194186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 24 Feb 2019 01:36:09 -0000
+Message-Id: <160435102813.22617.16879640804356081133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dennis
-repo: pub/scm/linux/kernel/git/dennis/percpu
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next
-    old: 718f6757a29b6698391fcd0231eb8266bf86c66c
-    new: c3fc1a685981670a165dde2c6d7065f659de025d
+  - ref: refs/heads/master
+    old: dc0d13a97d929be5e4998f43556af8ab823f4a4d
+    new: dff73d9f170b42fa5c162231d3315287629fd5b3
