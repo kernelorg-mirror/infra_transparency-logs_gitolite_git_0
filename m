@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 24 Feb 2019 21:09:45 -0000
-Message-Id: <160435103480.22617.9335411348489881489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Sun, 24 Feb 2019 21:35:24 -0000
+Message-Id: <160435103490.22617.5262765020253710400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/hack/kevin-5.0
-    old: 8c51e2d0be4ff984bd4e67d1f7bd8d044a5688fc
-    new: 1c5bb0b54958b6d5eb8b357bf7c9260ee2032aa2
+  - ref: refs/heads/x86/fixes
+    old: d0bf9f9d2e68d4403b5200d79e16d465f3fdd1b5
+    new: b294da548d92320f194172272dda1f734e51013d
