@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 26 Feb 2019 18:18:35 -0000
-Message-Id: <160435106249.22617.15583187208932254403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Tue, 26 Feb 2019 18:25:53 -0000
+Message-Id: <160435106260.22617.15874659952771430672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/clk-next
-    old: 77a79547543519dc48d2867167bd4769992641c7
-    new: 01391216d4df6a53d07f14b04878b2b5cc2eacbc
-  - ref: refs/heads/clk-mtk
-    old: 0000000000000000000000000000000000000000
-    new: 64f4466c887e2f16cb01467c8064ff1106c980a3
+  - ref: refs/heads/locking/core
+    old: 0cf264b3133dce56a60ca8b4335d1f76fe26870a
+    new: 1b25a726298ddb29731d32c80af1db8e856eed59
