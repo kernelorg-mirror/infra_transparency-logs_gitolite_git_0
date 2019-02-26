@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 26 Feb 2019 10:53:27 -0000
-Message-Id: <160435105596.22617.12002310048842749483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Tue, 26 Feb 2019 10:56:41 -0000
+Message-Id: <160435105604.22617.3341729944326608163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/staging-testing
-    old: 615cba3557f1bad6061acde2067a3edbf80d90c2
-    new: 11f27765f61175ac9602a05e305b9034dc6c80bf
+  - ref: refs/heads/char-misc-testing
+    old: 4398e7057d66050b4121b97da048bfe3fdaf4c8d
+    new: b5958faa34e2f99f3475ad89c52d98dfea079d33
