@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Tue, 26 Feb 2019 16:12:15 -0000
-Message-Id: <160435106039.22617.16386474051128665771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 26 Feb 2019 16:22:19 -0000
+Message-Id: <160435106046.22617.11207486718376549281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/ch/enable-blame
-    old: 0000000000000000000000000000000000000000
-    new: 9cc2e06afe5c93b91af1facef66ff1d0750a793b
+  - ref: refs/heads/for-5.1
+    old: ae3f563a85e96cc8ba68ba2eae36da9bba6e9c4a
+    new: 7b6b0049e2b70d103adf1b7d0320802f70ddceca
