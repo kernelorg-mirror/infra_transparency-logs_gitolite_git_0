@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Tue, 26 Feb 2019 10:57:11 -0000
-Message-Id: <160435105615.22617.16290033814486324231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 26 Feb 2019 10:58:44 -0000
+Message-Id: <160435105626.22617.17279688416968059710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/pending
-    old: 63f0f7c33b0352f5edc5ad7fd3cdd7ffdc8faf35
-    new: 1c462d37e24209f38fd671fb2bc0d7cb1b960b37
+  - ref: refs/heads/usb-testing
+    old: 7bae0432a64aa7569dbd0feb2927fd3ff913901f
+    new: 563b9372f7ec57e44e8f9a8600c5107d7ffdd166
