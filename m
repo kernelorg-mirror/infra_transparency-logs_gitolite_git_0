@@ -1,37 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Tue, 26 Feb 2019 00:13:45 -0000
-Message-Id: <160435105238.22617.6984389227272309545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Tue, 26 Feb 2019 00:13:32 -0000
+Message-Id: <160435105245.22617.1364125629843303438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/tags/v5.0-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0dd18ffb54df420d2c7d25bc5259942dbbc2a610
-  - ref: refs/tags/v5.0-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 6f38b5d6cfd43dde3058a10c68baae9cf17af912
-  - ref: refs/tags/v5.0-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 0c356ad876fa1d72f08a9eef059e6d6ebe3a6e4d
-  - ref: refs/tags/v5.0-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 9a57b893babc8ea26e887dd82d5d4b63c0dea9a4
-  - ref: refs/tags/v5.0-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 327a5e79e6eb0ef77bd4b808e1a4a282d1644d23
-  - ref: refs/tags/v5.0-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 5c9952325da3c4f39e0b117b91b7acef241c3afc
-  - ref: refs/tags/v5.0-rc7
-    old: 0000000000000000000000000000000000000000
-    new: d4588d950276a68c2f52bed31d6fb3e564f87919
-  - ref: refs/tags/v5.0-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 497dce527948a0e9e471ddf45c66d542828c3561
+  - ref: refs/heads/queue-3.18
+    old: b6e64c1a03f3138208ed71e534e535d31e56f8b1
+    new: 57d4fe10df8e1bd889d322e85a89c91baa08bdb7
+  - ref: refs/heads/queue-4.14
+    old: 1c5dac3537e2610604c39c55f3d00ebe5bbcaaee
+    new: 1705bf588040e4c0b15527f4f5ba5790c41e5604
+  - ref: refs/heads/queue-4.19
+    old: e960b78c80da4b62e60c38b37c37c97b2971a22b
+    new: c7ca3df05628b3d8f8a33e2f69b1b0bd8411f0c5
+  - ref: refs/heads/queue-4.20
+    old: fbaac8f4647090488c65f5104f0f02f7da5ed6f2
+    new: 21b9f1186850b2c860401d9131c2e90bd719dd20
+  - ref: refs/heads/queue-4.4
+    old: 89d5f008f80bda7e978809270c414952d2e689e2
+    new: 0d0c767af81ca61cd065daebedfa688d14f16d1f
+  - ref: refs/heads/queue-4.9
+    old: 6d4d46f8e92eaeb64c5f762fceaec6980d32332b
+    new: 9addaf70061b396414348879ed03729e7f974fd3
