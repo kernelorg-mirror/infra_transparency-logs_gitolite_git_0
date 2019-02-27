@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Wed, 27 Feb 2019 23:14:01 -0000
-Message-Id: <160435108198.22617.6083275227989656840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Wed, 27 Feb 2019 23:32:34 -0000
+Message-Id: <160435108206.22617.13897415634303182433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/for-next
-    old: bb83d20585fb380735ced2e9452f412ae4703f13
-    new: 7c3bcec76694e7e9742448bfd9424d55c692deb0
-  - ref: refs/heads/libxfs-5.0-sync
-    old: bb83d20585fb380735ced2e9452f412ae4703f13
-    new: 7c3bcec76694e7e9742448bfd9424d55c692deb0
+  - ref: refs/heads/net-mlx5
+    old: 9b4e80a6b0f3a4a6190f1fb12a2b61c96ab5a864
+    new: f8b0a9953c7898c9ad9543b3df3dea243bb06a56
