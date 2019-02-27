@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
-Date: Wed, 27 Feb 2019 12:45:45 -0000
-Message-Id: <160435107181.22617.1519951538144019342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 27 Feb 2019 12:58:55 -0000
+Message-Id: <160435107191.22617.9358235888434579265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/linux-bcache
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/bch-journal-deadlock
-    old: 0000000000000000000000000000000000000000
-    new: 83408cff482ca35e9ad834e224069634b9a63d76
+  - ref: refs/heads/bleeding-edge
+    old: fb26fea3ac89c967c93ada32d281a717616d05a0
+    new: fe814b47219176e036fc06c503f17f5a4edb2373
