@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl-pkcs11-export
-Date: Wed, 27 Feb 2019 19:50:02 -0000
-Message-Id: <160435107875.22617.16769798965844639924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 27 Feb 2019 19:52:39 -0000
+Message-Id: <160435107882.22617.8340509383661206125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/openssl-pkcs11-export
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 80124356e2ed509cdaf4b0277cc71ce25e933f26
-    new: b04c2e7f521314d2f4d29eb9c4de9d9543173b58
+  - ref: refs/heads/dev-queue
+    old: 9e4fde0d184710218a3723dd957043e240f346b1
+    new: b039b23ff2997dbb3e1ca2699e0ce80a227b77bc
