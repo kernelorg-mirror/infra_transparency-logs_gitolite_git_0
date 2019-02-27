@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Wed, 27 Feb 2019 08:38:26 -0000
-Message-Id: <160435106854.22617.4044159675002661003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Wed, 27 Feb 2019 09:01:41 -0000
+Message-Id: <160435106862.22617.5295192224296850979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: e15c4af1a1285b441015ff500b5d53fb46091b1d
-    new: a8768c81c5b776310c980ff38f3fa944381e0080
+  - ref: refs/heads/fixes
+    old: 5603731a15ef9ca317c122cc8c959f1dee1798b4
+    new: e5723f95d6b493dd437f1199cacb41459713b32f
