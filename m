@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 28 Feb 2019 14:19:09 -0000
-Message-Id: <160435109105.22617.918384565495304733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 28 Feb 2019 14:19:54 -0000
+Message-Id: <160435109112.22617.8143796189280269423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/tags/mmc-v5.0-rc8
+  - ref: refs/heads/queued
     old: 0000000000000000000000000000000000000000
-    new: b4544d8bcb83d25e3d384809e5033e55c4ed5a5e
+    new: 0000000000000000000000000000000000000000
