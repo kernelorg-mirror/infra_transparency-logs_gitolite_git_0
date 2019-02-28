@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 28 Feb 2019 22:53:12 -0000
-Message-Id: <160435109987.22617.364203204697510967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Thu, 28 Feb 2019 23:11:20 -0000
+Message-Id: <160435109996.22617.17467298108617282971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/master
-    old: 4ffbc29eab75650af3e3cc4ca68c3cc1a8729dd7
-    new: 033dc8974de052c1f1ab5d735ec2ee921127e352
+  - ref: refs/tags/mips_fixes_5.0_4
+    old: 0000000000000000000000000000000000000000
+    new: 7df78bdfd6c8d5e08eae2301dd6c1229aa0e0f1f
