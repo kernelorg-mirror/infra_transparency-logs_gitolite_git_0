@@ -1,31 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
-Date: Thu, 28 Feb 2019 14:44:34 -0000
-Message-Id: <160435109211.22617.3644617309288419363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 28 Feb 2019 14:46:26 -0000
+Message-Id: <160435109221.22617.15506843296402680857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/chromeos-3.14__release/core43-55
-    old: 9877d1e244959f35e9d8694c839ad5a8af3d890b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/chromeos-3.18__release/core43-55
-    old: 1ed4e6af407abd56e2e8758c8ea562e0c7146e00
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/chromeos-3.8__release/core43-55
-    old: d0581447bac3f064f936d379aaf7b60c00b29d42
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/chromeos-4.14__release/core43-55
-    old: 58d5e46c5ac8c22b5966d1420452d9b2a0709f1b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/chromeos-4.19__release/core43-55
-    old: 6f4d04635d055887c722a26274359823c2317d6d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/chromeos-4.4__release/core43-55
-    old: 7b260b400e53615ed5de2c8bafeb80cbf7db3ad7
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-5.0
+    old: 8af6c521cc236534093f9e744cfa004314bfe5ae
+    new: 82ad759143ed77673db0d93d53c1cde7b99917ee
+  - ref: refs/heads/for-5.1
+    old: 7b6b0049e2b70d103adf1b7d0320802f70ddceca
+    new: f060f46f09bb920d1e0d436d654996033b856e26
