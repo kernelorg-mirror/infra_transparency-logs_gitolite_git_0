@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Fri, 01 Mar 2019 15:09:47 -0000
-Message-Id: <160435111991.22617.157256367423690312@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Fri, 01 Mar 2019 15:12:43 -0000
+Message-Id: <160435112001.22617.8131139852581976053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: sashal
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/tags/fsnotify_for_v5.1-rc1
+  - ref: refs/tags/hyperv-next-signed
     old: 0000000000000000000000000000000000000000
-    new: 768127e65fa96977974396f3d2a57285d8524e4d
+    new: 91c5a6ded63d4a5355ea193c4cc4203d15212d2a
