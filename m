@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Fri, 01 Mar 2019 14:10:36 -0000
-Message-Id: <160435111856.22617.16293744146544624824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 01 Mar 2019 14:18:05 -0000
+Message-Id: <160435111867.22617.14249983896954955517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/not-to-merge/pci-altera
-    old: 0000000000000000000000000000000000000000
-    new: 8b1e35a5e14e84a1a64cae7ab9ff6f8dff543283
+  - ref: refs/tags/v
+    old: 5d647d0329d1d2a0b55212572ec643560999d1d8
+    new: 0000000000000000000000000000000000000000
