@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Fri, 01 Mar 2019 05:46:59 -0000
-Message-Id: <160435111289.22617.11444468140900613704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 01 Mar 2019 06:54:54 -0000
+Message-Id: <160435111297.22617.17293057255253031987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: a935b93dcac8473864587c2e305c2d19b8fcd591
-    new: ab589110583794871b7a22241df669d0b65483d7
-  - ref: refs/heads/next
-    old: a935b93dcac8473864587c2e305c2d19b8fcd591
-    new: ab589110583794871b7a22241df669d0b65483d7
+  - ref: refs/heads/staging-next
+    old: 362dd4e86918c2e53eedbe49370655dd9388d082
+    new: 8b523f20417d5b8423895dd6b3118a6ab9d91d98
