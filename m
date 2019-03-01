@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfstests-dev
-Date: Fri, 01 Mar 2019 23:22:02 -0000
-Message-Id: <160435112846.22617.407276446955197202@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+Date: Fri, 01 Mar 2019 23:22:41 -0000
+Message-Id: <160435112853.22617.10015546155627980624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfstests-dev
+repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
 changes:
-  - ref: refs/heads/djwong-experimental
-    old: 82f77ba96a8ec4c76b64f6124f92b856aa2be9cf
-    new: 5acee245eebe479896db6aa6308ed2c9930cc86b
-  - ref: refs/heads/djwong-wtf
-    old: 82f77ba96a8ec4c76b64f6124f92b856aa2be9cf
-    new: 5acee245eebe479896db6aa6308ed2c9930cc86b
-  - ref: refs/tags/djwong-experimental_2019-03-01
-    old: 0000000000000000000000000000000000000000
-    new: aed5d032c265c206bbc1dc9108e00055cc1c3887
-  - ref: refs/tags/djwong-wtf_2019-03-01
-    old: 0000000000000000000000000000000000000000
-    new: d339b32f07231b156f3d2dd6d02d36609d938f4f
+  - ref: refs/heads/for-next
+    old: 413a0f0d91a15b9eab0d8ea7a4ed773243f14f88
+    new: 7c3bcec76694e7e9742448bfd9424d55c692deb0
