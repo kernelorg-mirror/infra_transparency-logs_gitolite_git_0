@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
-Date: Fri, 01 Mar 2019 21:23:40 -0000
-Message-Id: <160435112557.22617.1124794652225836638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 01 Mar 2019 21:29:55 -0000
+Message-Id: <160435112566.22617.16585283040859469307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sforshee
-repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: a62f9516b53c22924b865dfb216743650e15b3a2
-    new: 215fc67bbfb6f75eea164b654de3be30f9270f40
-  - ref: refs/tags/master-2019-03-01
-    old: 0000000000000000000000000000000000000000
-    new: b150c953161d65c50a8d1562c899e92c3a92ec0f
+  - ref: refs/heads/ftrace/urgent
+    old: 9e7382153f80ba45a0bbcd540fb77d4b15f6e966
+    new: 49ef5f45701c3dedc6aa6efee5d03756fea0f99d
