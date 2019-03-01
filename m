@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
-Date: Fri, 01 Mar 2019 07:46:43 -0000
-Message-Id: <160435111352.22617.14383123686981060560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 01 Mar 2019 08:04:54 -0000
+Message-Id: <160435111363.22617.7794329115048315318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/ethtool
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/dev-queue
-    old: 8a1ad8001dea23f10ffa5e1b66e14b579008ba2d
-    new: 909f8c0bd63e2e3ea4904b57ef5afe6e09c6ce5f
+  - ref: refs/heads/staging-testing
+    old: 8b523f20417d5b8423895dd6b3118a6ab9d91d98
+    new: ac04f6e4b046bc1af647768510d82ee277512f9a
