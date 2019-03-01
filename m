@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 01 Mar 2019 20:13:14 -0000
-Message-Id: <160435112514.22617.8055183084687006381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Fri, 01 Mar 2019 20:24:59 -0000
+Message-Id: <160435112522.22617.11604661896827801727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/master
-    old: 033dc8974de052c1f1ab5d735ec2ee921127e352
-    new: c13c45fde68298e3c996372333addd672ddb6737
+  - ref: refs/heads/for-5.2
+    old: 0000000000000000000000000000000000000000
+    new: ff17fad913fb855bd262d65305be4c98ba40978d
