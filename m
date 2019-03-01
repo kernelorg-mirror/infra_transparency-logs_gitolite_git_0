@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 01 Mar 2019 18:15:28 -0000
-Message-Id: <160435112342.22617.3413964834528963811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Fri, 01 Mar 2019 18:46:59 -0000
+Message-Id: <160435112350.22617.5616479046225963719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 2a1475649ca6f74d039677f4c9a40d69607c8a51
-    new: ff3f20777dadc80746c5ced61d0ec3ce0e9523ae
-  - ref: refs/heads/wip-luks2-reencrypt
-    old: c69f296e5485f796a5ca1b94c468defc043af5be
-    new: ee01181505d01c5e5a50247cce85ea309fbbff63
+  - ref: refs/heads/tasklet_timer
+    old: 0000000000000000000000000000000000000000
+    new: f6eaaf4ead9f5898843779d6a8be3e9d71eaeebd
