@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 01 Mar 2019 08:24:49 -0000
-Message-Id: <160435111404.22617.18079334514973856986@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Fri, 01 Mar 2019 08:40:01 -0000
+Message-Id: <160435111411.22617.14275910140502816556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
   - ref: refs/heads/master
-    old: 42fd8df9d1d9c83046226e771a4f5f3d05a706ff
-    new: c63e9e91a254a529716367234fd8093bb7b061ca
-  - ref: refs/tags/next-20190301
-    old: 0000000000000000000000000000000000000000
-    new: f9c44fca69e5acd37938f530f5d2b9295fc84a56
+    old: 51d0af222f6fa43134c6187ab4f374630f6e0d96
+    new: d235c48b40d399328585a68f3f9bf7cc3062d586
