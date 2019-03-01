@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Fri, 01 Mar 2019 16:17:37 -0000
-Message-Id: <160435112186.22617.9034158759213088928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-stable-rt
+Date: Fri, 01 Mar 2019 16:29:37 -0000
+Message-Id: <160435112197.22617.13399084918980116259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: zanussi
+repo: pub/scm/linux/kernel/git/zanussi/linux-stable-rt
 changes:
-  - ref: refs/heads/unwinder-null-call
+  - ref: refs/heads/stable-rt/v4.14-rt
     old: 0000000000000000000000000000000000000000
-    new: 8aa96616c41383173daa97ca1cbf2b4dd49920db
+    new: cbdc409470f2a897b5cdb529ca78c248c984fb02
