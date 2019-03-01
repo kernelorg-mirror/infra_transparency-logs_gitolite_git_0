@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 01 Mar 2019 17:13:09 -0000
-Message-Id: <160435112283.22617.2301051452755252058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Fri, 01 Mar 2019 17:14:15 -0000
+Message-Id: <160435112291.22617.3433337084843090193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/tags/v5.0-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 497dce527948a0e9e471ddf45c66d542828c3561
+  - ref: refs/heads/vsp1/pa-phase
+    old: 4b0bd2ce19a050447316898130c8b7c9b3cc3a9a
+    new: beea803624724e113dc72c6f2552e6d57ce5b3f9
