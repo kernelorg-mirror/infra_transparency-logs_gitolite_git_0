@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 04 Mar 2019 05:56:30 -0000
-Message-Id: <160435114301.22617.12460066130159602649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 04 Mar 2019 06:07:46 -0000
+Message-Id: <160435114308.22617.3901558358930020209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/droid4-pending-mdm-v5.0
-    old: 0000000000000000000000000000000000000000
-    new: 6695f4ec8a19f6fbfcfdccb9928ad31a614fab40
+  - ref: refs/heads/master
+    old: 46d841105d791b0ab51a1a7ebf48cb4d5416c957
+    new: 7d827379b062533085f3cd31762a8bb7bf48df19
