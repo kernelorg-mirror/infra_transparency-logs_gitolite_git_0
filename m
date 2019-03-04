@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse-dev
-Date: Mon, 04 Mar 2019 15:24:30 -0000
-Message-Id: <160435115123.22617.17121060629843424753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 04 Mar 2019 15:31:58 -0000
+Message-Id: <160435115133.22617.4116729956572066565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse-dev
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: d002f9f9c2c4e5583f7afca8cb29e9da7936ac16
-    new: 7fd3778e2d3a7b17aefea66819bf07feb7a257d3
+  - ref: refs/heads/for-5.1
+    old: bbf62563d8622434c761cb96569c132467f88597
+    new: c342febcde452f817cbd3896dc40953ab17c309d
