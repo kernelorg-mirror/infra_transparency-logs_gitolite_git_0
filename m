@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 04 Mar 2019 14:12:27 -0000
-Message-Id: <160435114975.22617.1557913829337891759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 04 Mar 2019 14:23:39 -0000
+Message-Id: <160435114985.22617.17239552903106986588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/rawhide
-    old: dbc23ac87089a0e4a78836b9614ec8cc5c964c3d
-    new: 84d6adcddb0780c8c2834d045a73572547b775b4
-  - ref: refs/tags/kernel-5.0.0-0.rc8.git1.1.fc31
-    old: 0000000000000000000000000000000000000000
-    new: 84d6adcddb0780c8c2834d045a73572547b775b4
+  - ref: refs/tags/hwmon-for-v5.1
+    old: d2ff36bce20b2778815cd376010370526be3da59
+    new: dabd274dc6dae74da413bee0451d019aecb23089
