@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 04 Mar 2019 19:19:01 -0000
-Message-Id: <160435116614.22617.3837894730068560777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 04 Mar 2019 19:24:05 -0000
+Message-Id: <160435116624.22617.14981347349895641872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: 1b0a28dd90dcdfc268302f649538a059fdb8c906
-    new: 162aa9f1a8e4a2c2b0a303b193b7a1f8611cae17
+  - ref: refs/heads/wip/jgg-for-next
+    old: a2a074ef396f8738d9ee08ceefa8811381a4fe4f
+    new: e9a98f13ac467f951f01782793ca7c4fc8aedaf5
