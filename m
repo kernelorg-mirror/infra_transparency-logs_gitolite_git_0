@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.18
-Date: Mon, 04 Mar 2019 18:04:48 -0000
-Message-Id: <160435116455.22617.11590547442571111679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Mon, 04 Mar 2019 18:05:27 -0000
+Message-Id: <160435116463.22617.8163827262574178612@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.18
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/tags/v4.18.29
-    old: 0000000000000000000000000000000000000000
-    new: 586f6af5f3cbbf70c43d41edad52108af1fcf6b3
+  - ref: refs/heads/master
+    old: 3c963a3306eada999be5ebf4f293dfa3d3945487
+    new: 822e44b45eb991c63487c5e2ce7d636411870a8d
