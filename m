@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Mon, 04 Mar 2019 12:40:17 -0000
-Message-Id: <160435114847.22617.12637456383467516060@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 04 Mar 2019 12:41:46 -0000
+Message-Id: <160435114857.22617.13482292059408090317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/s390-5.1-1
-    old: ada7602adf1a53978f467c5fb0a9e09049623793
-    new: f07b55c9cf76d3fb716c297fc0daee7a7a2063db
+  - ref: refs/heads/master
+    old: 7d762d69145a54d169f58e56d6dac57a5508debc
+    new: 1c163f4c7b3f621efff9b28a47abb36f7378d783
+  - ref: refs/tags/v5.0
+    old: 0000000000000000000000000000000000000000
+    new: cfb40dbadb669988d32ec0f4f716f541902c7895
