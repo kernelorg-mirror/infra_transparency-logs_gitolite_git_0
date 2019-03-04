@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Mon, 04 Mar 2019 16:40:52 -0000
-Message-Id: <160435116333.22617.15255737591206800830@gitolite.kernel.org>
+Date: Mon, 04 Mar 2019 16:40:57 -0000
+Message-Id: <160435116345.22617.5418913600328236262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: snitzer
 repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/xfs-reflink-for-linus-4.9-rc1
-    old: 612c7e79071a6cc6afda84b5f9816e912bf8c0fa
+  - ref: refs/tags/xfs-rmap-for-linus-4.8-rc1
+    old: a9cd3f076bad0a82284f0e11b005218bc03697d7
     new: 0000000000000000000000000000000000000000
