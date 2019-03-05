@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Tue, 05 Mar 2019 19:58:43 -0000
-Message-Id: <160435118479.22617.15754876159534240552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Tue, 05 Mar 2019 20:00:04 -0000
+Message-Id: <160435118488.22617.18130037761976843492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/master
-    old: 162aa9f1a8e4a2c2b0a303b193b7a1f8611cae17
-    new: 4c220dca8c7b13774a7af5cd7a3ed06ef4d88a73
+  - ref: refs/tags/v5.0
+    old: 0000000000000000000000000000000000000000
+    new: cfb40dbadb669988d32ec0f4f716f541902c7895
+  - ref: refs/tags/v5.0-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 5c9952325da3c4f39e0b117b91b7acef241c3afc
+  - ref: refs/tags/v5.0-rc7
+    old: 0000000000000000000000000000000000000000
+    new: d4588d950276a68c2f52bed31d6fb3e564f87919
+  - ref: refs/tags/v5.0-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 497dce527948a0e9e471ddf45c66d542828c3561
