@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Tue, 05 Mar 2019 13:42:16 -0000
-Message-Id: <160435117878.22617.18258297232469911283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 05 Mar 2019 13:48:29 -0000
+Message-Id: <160435117888.22617.6100318986429497491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/randconfig-5.1-next-2
-    old: 0000000000000000000000000000000000000000
-    new: 1af2d4cc2ff9315099685f8e48a54a5ed8d0f2bb
+  - ref: refs/heads/ftrace/core
+    old: 894ddfccfd8b468e705c13763c207502afa78603
+    new: 9f0bbf3115ca9f91f43b7c74e9ac7d79f47fc6c2
