@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Tue, 05 Mar 2019 22:00:18 -0000
-Message-Id: <160435118752.22617.7687781301844796896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Tue, 05 Mar 2019 22:01:17 -0000
+Message-Id: <160435118758.22617.4320349130576951979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/hsi-for-5.1
+  - ref: refs/heads/stable-5.1
     old: 0000000000000000000000000000000000000000
-    new: 5c9336e2367c7ecbffac79b7435cebba61c228d7
+    new: 45189a1998e00f6375ebd49d1e18161acddd73de
