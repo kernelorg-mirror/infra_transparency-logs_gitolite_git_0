@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 05 Mar 2019 11:17:07 -0000
-Message-Id: <160435117747.22617.15855524380659152875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 05 Mar 2019 11:19:28 -0000
+Message-Id: <160435117757.22617.209934360551992515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgross
-repo: pub/scm/linux/kernel/git/xen/tip
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux-next
-    old: 1d988ed46543ca36c010634c97ac32114362ddb1
-    new: b1ddd406cd1e9bb51fa90d03ee562c832e38eb52
+  - ref: refs/heads/irq-core-for-linus
+    old: c410abbbacb9b378365ba17a30df08b4b9eec64f
+    new: a324ca9cad4736252c33c1e28cffe1d87f262d03
