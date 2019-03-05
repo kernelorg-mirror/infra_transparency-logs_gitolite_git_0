@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 05 Mar 2019 17:15:04 -0000
-Message-Id: <160435118303.22617.419678085695831046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Tue, 05 Mar 2019 17:21:19 -0000
+Message-Id: <160435118310.22617.7439930865158262867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 9f0bbf3115ca9f91f43b7c74e9ac7d79f47fc6c2
-    new: 85f726a35e504418607b77c5e7da165dc1ea63ce
+  - ref: refs/heads/for-curr
+    old: 85d6adcbbe6dfc557755543c6c39b497d3032cdc
+    new: 6dd356d8fc0641a8f0afb6ba457fb9351eea5076
