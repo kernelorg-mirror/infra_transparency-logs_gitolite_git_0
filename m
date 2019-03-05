@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 05 Mar 2019 12:03:34 -0000
-Message-Id: <160435117789.22617.11365329861382166970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Tue, 05 Mar 2019 12:17:58 -0000
+Message-Id: <160435117798.22617.15690080302649143039@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/efi-core-for-linus
-    old: 1debf0958fa27b7c469dbf22754929ec59a7c0e7
-    new: 5c418dc789a3898717ebf2caa5716ba91a7150b2
+  - ref: refs/heads/not-to-merge/pci-altera
+    old: d13af797154f4e033a446ff759431c03e0f832d9
+    new: 0000000000000000000000000000000000000000
