@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
-Date: Wed, 06 Mar 2019 07:17:46 -0000
-Message-Id: <160435119177.22617.10656099708414004534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 06 Mar 2019 07:28:50 -0000
+Message-Id: <160435119184.22617.2580615039465688102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: greentime
-repo: pub/scm/linux/kernel/git/greentime/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/nds32
-    old: 90ef626b651d6d2588d5d7bf3c5aa155b536a8ad
-    new: 4e8fa54d3d99026b95c3bccd9cf98308ce11d5af
+  - ref: refs/heads/sched-core-for-linus
+    old: 732cd75b8c920d3727e69957b14faa7c2d7c3b75
+    new: ad01423aedaa7c6dd62d560b73a3cb39e6da3901
