@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 06 Mar 2019 21:56:59 -0000
-Message-Id: <160435120057.22617.1536452736974608336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl-pkcs11-export
+Date: Wed, 06 Mar 2019 21:58:41 -0000
+Message-Id: <160435120064.22617.8959099338164577594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/openssl-pkcs11-export
 changes:
-  - ref: refs/heads/x86/boot
-    old: 08c25ca37f0b37311dbac1426c356165182c4c99
-    new: e4a0bd0308f05c1354d28feec8439e869eae6372
+  - ref: refs/tags/v0.6.1
+    old: 0000000000000000000000000000000000000000
+    new: a6ad40c45e158fe0a2b632c9395e19f76bb0d1e7
