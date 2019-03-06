@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Wed, 06 Mar 2019 16:59:56 -0000
-Message-Id: <160435119812.22617.6081952814042497923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 06 Mar 2019 17:07:30 -0000
+Message-Id: <160435119819.22617.3371165601079410350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/next
-    old: 54b2a099c1bdcb58d280f62a9dafd1ec46c9a80b
-    new: 1b9a6bc5b00e0f39bbf3f7e27c1f8a06034ba427
+  - ref: refs/heads/master
+    old: 18a4d8bf250a33c015955f0dec27259780ef6448
+    new: d9862cfbe2099deb83f0e9c1932c91f2d9c50464
