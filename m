@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Wed, 06 Mar 2019 04:52:20 -0000
-Message-Id: <160435119068.22617.1428659324421657691@gitolite.kernel.org>
+Date: Wed, 06 Mar 2019 04:54:02 -0000
+Message-Id: <160435119075.22617.2259269556943326592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: dwg
 repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/tags/v1.5.0
-    old: 394560a283b8e16e2231e9cbe31c9bd5c6134f60
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: a4b1a307ff3a1ae7ca9d4a8ac212025ab07f17eb
+    new: d37f6b20107e952064e3f77e9d6915a9c09d10a6
