@@ -1,19 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 06 Mar 2019 14:17:08 -0000
-Message-Id: <160435119526.22617.17496662529321537806@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Wed, 06 Mar 2019 14:20:59 -0000
+Message-Id: <160435119537.22617.14915661171066515260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/queue-next
-    old: 4f1dd3b387603e59bc70253186f80d22c4711653
-    new: 27366f257f69ed2bc73598bfc4106f5053e2fc10
-  - ref: refs/heads/queue-rc
-    old: 6ade5296434a2f1f4cecd6436dcaa820a0b05a32
-    new: 07f2261c233026b019ec904c2a31f2e233a12da6
+  - ref: refs/tags/armsoc-soc
+    old: 0000000000000000000000000000000000000000
+    new: a07dd5535f42e6cf3a3ce19c559b6f02b45ab5d7
+  - ref: refs/tags/armsoc-dt
+    old: 0000000000000000000000000000000000000000
+    new: 083268d3946e3e93fc13961a60c15958110eac7e
+  - ref: refs/tags/armsoc-drivers
+    old: 0000000000000000000000000000000000000000
+    new: 2499be78e23a7c6825b2d0b8549676be9fe66d97
+  - ref: refs/tags/armsoc-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 8fddfb8e2f5849f9b64201809334d2958a131660
+  - ref: refs/tags/armsoc-newsoc
+    old: 0000000000000000000000000000000000000000
+    new: b1b82ee118f756cb0a4c7a433fc596e344ea2c38
+  - ref: refs/tags/armsoc-late
+    old: 0000000000000000000000000000000000000000
+    new: 6c712aec6eddfa61fccf095554927941d13e6098
