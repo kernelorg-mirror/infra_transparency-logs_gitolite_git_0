@@ -1,34 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Wed, 06 Mar 2019 14:21:53 -0000
-Message-Id: <160435119548.22617.15510290400275412849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 06 Mar 2019 14:21:20 -0000
+Message-Id: <160435119556.22617.12854958082983821704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/printk-for-5.1
+  - ref: refs/heads/arm-soc-for-v5.2
+    old: cf47e9c5eae7affc22fa477e17d1196a1732c8bc
+    new: 81a448eaa6c52608ff30a4b2cc9f3dea06d9892a
+  - ref: refs/heads/arm64-dt-for-v5.2
+    old: aa7f812e019f7676f40477764ed59bdce8934542
+    new: de2e0e48c92b5af725d4e42fe41d40744dfc684a
+  - ref: refs/heads/devel
+    old: d6423760ba4e11565689106ae7990af778ab8bb7
+    new: 8cd9b4fe611729cf1493a548516ce0e60990e895
+  - ref: refs/tags/renesas-devel-20190306-v5.0
     old: 0000000000000000000000000000000000000000
-    new: e3fe377c5d9006232164a77049d249f980cca7bd
-  - ref: refs/tags/v4.20
-    old: 0000000000000000000000000000000000000000
-    new: 012caf0bb40788cf3c7b876bababe810007b9996
-  - ref: refs/tags/v4.20-rc4
-    old: 0000000000000000000000000000000000000000
-    new: e8bc1380f83ffb81f6c4faccf38beba81b905a57
-  - ref: refs/tags/v4.20-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 7930acef24ef5700d5f4185ec3ec633058ccf542
-  - ref: refs/tags/v4.20-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cba6e81694201f001b4aa80c0366db5b6091666d
-  - ref: refs/tags/v4.20-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 264cdddbff3029302e355cd7a00d7403e76dfa66
-  - ref: refs/tags/v5.0-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0dd18ffb54df420d2c7d25bc5259942dbbc2a610
+    new: af9be72f9412f4ecb20c7f27f9c424db3d3aad2e
