@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 06 Mar 2019 16:50:13 -0000
-Message-Id: <160435119788.22617.4401803655588705274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Wed, 06 Mar 2019 16:54:49 -0000
+Message-Id: <160435119796.22617.17684232817399268254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/tags/io_uring-2019-03-06
-    old: 0000000000000000000000000000000000000000
-    new: fbfdb4e182ef41566e5fe09a9ef0b527f48b21cd
+  - ref: refs/heads/master
+    old: 54b2a099c1bdcb58d280f62a9dafd1ec46c9a80b
+    new: 6082134bac02d4619c8b637ae9e0bb886e6159cd
