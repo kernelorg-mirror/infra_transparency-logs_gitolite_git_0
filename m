@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Wed, 06 Mar 2019 14:38:32 -0000
-Message-Id: <160435119589.22617.2560697259523555208@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Wed, 06 Mar 2019 14:44:11 -0000
+Message-Id: <160435119597.22617.6423422569289846353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
-  - ref: refs/heads/master
-    old: 2ae8b88d759255ca1e6396595d0f4fdb7711eff8
-    new: 54b2a099c1bdcb58d280f62a9dafd1ec46c9a80b
+  - ref: refs/tags/asm-generic-5.1
+    old: 0000000000000000000000000000000000000000
+    new: 3bc958cbfd49d5147e42d65c0df22826e77a51d8
