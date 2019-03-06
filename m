@@ -1,31 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 06 Mar 2019 14:20:59 -0000
-Message-Id: <160435119537.22617.14915661171066515260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Wed, 06 Mar 2019 14:21:53 -0000
+Message-Id: <160435119548.22617.15510290400275412849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/tags/armsoc-soc
+  - ref: refs/tags/printk-for-5.1
     old: 0000000000000000000000000000000000000000
-    new: a07dd5535f42e6cf3a3ce19c559b6f02b45ab5d7
-  - ref: refs/tags/armsoc-dt
+    new: e3fe377c5d9006232164a77049d249f980cca7bd
+  - ref: refs/tags/v4.20
     old: 0000000000000000000000000000000000000000
-    new: 083268d3946e3e93fc13961a60c15958110eac7e
-  - ref: refs/tags/armsoc-drivers
+    new: 012caf0bb40788cf3c7b876bababe810007b9996
+  - ref: refs/tags/v4.20-rc4
     old: 0000000000000000000000000000000000000000
-    new: 2499be78e23a7c6825b2d0b8549676be9fe66d97
-  - ref: refs/tags/armsoc-defconfig
+    new: e8bc1380f83ffb81f6c4faccf38beba81b905a57
+  - ref: refs/tags/v4.20-rc5
     old: 0000000000000000000000000000000000000000
-    new: 8fddfb8e2f5849f9b64201809334d2958a131660
-  - ref: refs/tags/armsoc-newsoc
+    new: 7930acef24ef5700d5f4185ec3ec633058ccf542
+  - ref: refs/tags/v4.20-rc6
     old: 0000000000000000000000000000000000000000
-    new: b1b82ee118f756cb0a4c7a433fc596e344ea2c38
-  - ref: refs/tags/armsoc-late
+    new: cba6e81694201f001b4aa80c0366db5b6091666d
+  - ref: refs/tags/v4.20-rc7
     old: 0000000000000000000000000000000000000000
-    new: 6c712aec6eddfa61fccf095554927941d13e6098
+    new: 264cdddbff3029302e355cd7a00d7403e76dfa66
+  - ref: refs/tags/v5.0-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0dd18ffb54df420d2c7d25bc5259942dbbc2a610
