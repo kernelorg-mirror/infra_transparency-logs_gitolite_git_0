@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 08 Mar 2019 15:20:24 -0000
-Message-Id: <160435122808.22617.8228481508772189590@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-4.18.y
+Date: Fri, 08 Mar 2019 15:45:08 -0000
+Message-Id: <160435122816.22617.6512795766871352262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux-4.18.y
 changes:
-  - ref: refs/heads/master
-    old: 2ada1c13f687dad28492958af6cc0a6ecb392e2b
-    new: a4a2dc0189471c7c16755d1a992c8e15c20e56ed
+  - ref: refs/heads/linux-4.18.y
+    old: f647a29f243870f2496d5a4c1077bc3040853f56
+    new: f0b4af2a3425f7cd0fcd8bb45ab796f72056b0ed
+  - ref: refs/tags/v4.18.30
+    old: 0000000000000000000000000000000000000000
+    new: 938ed1853685a3a40384cbb84cf0422fa860a895
