@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Fri, 08 Mar 2019 09:39:07 -0000
-Message-Id: <160435122220.22617.16958629929856491808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 08 Mar 2019 09:46:25 -0000
+Message-Id: <160435122230.22617.18122156766415185772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/pending
-    old: 2af5f7e121d6c6679f2a994c59e7bc70f7a26687
-    new: 688cd8bd2c0fa9dc88e5ced55a73ddc79edf875d
+  - ref: refs/heads/master
+    old: 276de1dc6cabd5f575c2235f990da9fa8b8516ee
+    new: 7811d7db55d871577242637d1d382e61ed27963e
