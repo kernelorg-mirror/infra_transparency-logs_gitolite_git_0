@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sat, 09 Mar 2019 10:16:57 -0000
-Message-Id: <160435123782.22617.12597177198308284066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Sat, 09 Mar 2019 10:18:55 -0000
+Message-Id: <160435123793.22617.1395371976702887598@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 3601fe43e8164f67a8de3de8e988bfcb3a94af46
-    new: dfde65e2b31d41d7398c186d9a624256cbd1d815
-  - ref: refs/heads/i2c/for-next
-    old: 3601fe43e8164f67a8de3de8e988bfcb3a94af46
-    new: dfde65e2b31d41d7398c186d9a624256cbd1d815
-  - ref: refs/heads/master
-    old: 3601fe43e8164f67a8de3de8e988bfcb3a94af46
-    new: 38e7571c07be01f9f19b355a9306a4e3d5cb0f5b
+  - ref: refs/heads/debugfs_cleanup
+    old: b85d5f19023f8a2c9c0f4b9a9894b56f86ac3288
+    new: d8be2b15bb676e3cf22af8e987486ac2ba756486
