@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Sun, 10 Mar 2019 20:25:14 -0000
-Message-Id: <160435124443.22617.13974610029332852209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sun, 10 Mar 2019 21:15:38 -0000
+Message-Id: <160435124454.22617.13787637166315138624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/for-5.2
-    old: 8fa4cfd080524b5815770431b34cef54e32bf75c
-    new: f83802616b58c9891152a6f414d37716bc224479
+  - ref: refs/heads/master
+    old: 6cdc577a18a616c331f57e268c97466171cfc45f
+    new: 065b6c4c913d3986c2118acb7e7fb364ce4fb625
