@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Mon, 11 Mar 2019 22:32:39 -0000
-Message-Id: <160435125841.22617.14665419925219668651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Mon, 11 Mar 2019 22:36:07 -0000
+Message-Id: <160435125852.22617.5639868171972284928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/tags/tag-chrome-platform-for-v5.1
-    old: 0000000000000000000000000000000000000000
-    new: 99b46e759c40ddd4872da99c51cf0f72c7e65e9c
+  - ref: refs/heads/mips-fixes
+    old: 47c25036b60f27b86ab44b66a8861bcf81cde39b
+    new: cdb8faa00e3fcdd0ad10add743516d616dc7d38e
