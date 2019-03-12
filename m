@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 12 Mar 2019 11:30:35 -0000
-Message-Id: <160435126338.22617.15134402128616691672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Tue, 12 Mar 2019 11:44:00 -0000
+Message-Id: <160435126348.22617.11441159261544475428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/tags/kernel-5.0.1-300.fc29
+  - ref: refs/tags/apparmor-pr-2019-03-12
     old: 0000000000000000000000000000000000000000
-    new: f6ee1805d36b126756d22fbebe7cbee6421d3511
+    new: 69f2ee47345a6a7460b9df3d1cf878615a95e7c1
