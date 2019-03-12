@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Tue, 12 Mar 2019 14:24:15 -0000
-Message-Id: <160435126583.22617.16340109396198671956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+Date: Tue, 12 Mar 2019 14:25:44 -0000
+Message-Id: <160435126590.22617.11320735799286900720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
 changes:
-  - ref: refs/heads/dev-queue
-    old: 71d1424b911654705eec4870fcbc92f13881e249
-    new: 6edb9c2e5a7fc587f2ee20b7ba49615c9b66cdb9
+  - ref: refs/heads/vfio-ccw-eagain-caps-v4.5
+    old: 0000000000000000000000000000000000000000
+    new: 34b8559ef024c2de4f87401e8e5c2d45aa0b17ec
