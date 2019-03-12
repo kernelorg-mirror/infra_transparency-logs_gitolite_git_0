@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 12 Mar 2019 13:00:08 -0000
-Message-Id: <160435126535.22617.6497351101489495793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Tue, 12 Mar 2019 13:50:22 -0000
+Message-Id: <160435126541.22617.11182126263038269612@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/linux-4.20.y
-    old: 0a2be5bef7ea0169ede55035d0c43d04c4cb6ca9
-    new: 00010330dfc3e2ee3db20fcca01a13d83f0e1c22
+  - ref: refs/heads/f2fs-dev
+    old: 87602e4a02a5d479afaea7834c3af470d4c51b79
+    new: 04d233d7e7c1bdb5b526d1ce3808df2b15c426cd
