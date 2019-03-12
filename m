@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Tue, 12 Mar 2019 17:24:24 -0000
-Message-Id: <160435126951.22617.17064203553631850733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Tue, 12 Mar 2019 17:27:00 -0000
+Message-Id: <160435126959.22617.1753405506335010258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/workqueue
-    old: 0000000000000000000000000000000000000000
-    new: e771a663b05d40c87a9d677521b5b4100ced5668
+  - ref: refs/heads/kbuild
+    old: 53f115beca3ee972a33e69abaa0aea58a65fed9b
+    new: 4df0a210151aa2fb9cd520df0f1bb6544f78314e
