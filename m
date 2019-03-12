@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 12 Mar 2019 19:42:58 -0000
-Message-Id: <160435127343.22617.10606121395270169110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Tue, 12 Mar 2019 19:47:03 -0000
+Message-Id: <160435127351.22617.14471944940825003107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/queue-next
-    old: 06760a23965336b18e4d450d2e5a26f7ec5e7a5e
-    new: 671639689cb0a964eddd3a8f22ebf1535c361e83
+  - ref: refs/heads/master
+    old: bb8350acf52f44eab21288272441a2d048820f05
+    new: fa963e1a8698e1f1c842a707971939cbc8ce3ff2
