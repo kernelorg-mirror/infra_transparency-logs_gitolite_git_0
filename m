@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Tue, 12 Mar 2019 08:40:55 -0000
-Message-Id: <160435126162.22617.15496777173967013216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 12 Mar 2019 08:46:39 -0000
+Message-Id: <160435126169.22617.2117627014334853807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/pu
-    old: b2b802838387e130f3569563e666603359c1eb5f
-    new: a06d0972f3083b452c1d472f97fe1ae2cf1dfbf6
+  - ref: refs/tags/overlayfs-update-5.1
+    old: 0000000000000000000000000000000000000000
+    new: b73730e97fc78f16ad9bc93489caa1067284b567
