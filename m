@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 12 Mar 2019 07:38:20 -0000
-Message-Id: <160435126136.22617.1250671670700673670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Tue, 12 Mar 2019 08:14:33 -0000
+Message-Id: <160435126146.22617.6430744167614828305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/ath11k-bringup
-    old: e495d474d12aaf6e6288bf7cb3ba0eab4888f27f
-    new: 14fca11f1ae7cb5fa1cb7bbfc9b569420aa412cf
+  - ref: refs/tags/fuse-update-5.1
+    old: 0000000000000000000000000000000000000000
+    new: 350379f245d9bdc6da0a1ee48c377c29f8195285
