@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 12 Mar 2019 15:15:21 -0000
-Message-Id: <160435126670.22617.7976229875645306193@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Tue, 12 Mar 2019 15:17:13 -0000
+Message-Id: <160435126681.22617.15451134498001314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/tmp.perf/bpf-annotate
+  - ref: refs/tags/20190312
     old: 0000000000000000000000000000000000000000
-    new: 54e35ada8980d662d3d902251c424028f237c648
+    new: 51c8ef5a1aed9582f99adaa36efc5f7f4518a03f
