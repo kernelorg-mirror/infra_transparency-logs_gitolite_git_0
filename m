@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Wed, 13 Mar 2019 18:13:49 -0000
-Message-Id: <160435128131.22617.15871476915079472170@gitolite.kernel.org>
+Date: Wed, 13 Mar 2019 18:21:03 -0000
+Message-Id: <160435128140.22617.2677740076995957980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: denkenz
 repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: e54ac6bcd4c34973500ef54c8255f33cdecdef30
-    new: a88ebf4913795e0e42a6a8fd3c14ec6e14f2456c
+    old: a88ebf4913795e0e42a6a8fd3c14ec6e14f2456c
+    new: e70789534efc62d31112f54e42c0d249bed93b37
