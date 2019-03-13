@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 13 Mar 2019 05:01:44 -0000
-Message-Id: <160435127638.22617.4353406105263409959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Wed, 13 Mar 2019 06:08:28 -0000
+Message-Id: <160435127645.22617.11116485531212581140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/crypto-pending
-    old: 5a71ecb6719a69f04b9234f2702ecfacce9df704
-    new: 60a2199508f5ecbbfe42296c432cdc5372d9b227
+  - ref: refs/heads/pu
+    old: a06d0972f3083b452c1d472f97fe1ae2cf1dfbf6
+    new: 6fd68134c89c1fd4e794fd8fa95d7e0e7e4dca98
