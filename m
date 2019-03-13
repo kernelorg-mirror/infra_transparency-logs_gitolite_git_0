@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 13 Mar 2019 14:43:01 -0000
-Message-Id: <160435127924.22617.6589245022415346383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Wed, 13 Mar 2019 14:46:21 -0000
+Message-Id: <160435127931.22617.14334270878922633582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/queue-next
-    old: 671639689cb0a964eddd3a8f22ebf1535c361e83
-    new: f3ced39cee74e119273b4ab392495f988837c825
+  - ref: refs/tags/pwm/for-5.1-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 7fc7dc8050384b80c0b527a135a28a168d8464e9
