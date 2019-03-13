@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 13 Mar 2019 13:01:17 -0000
-Message-Id: <160435127831.22617.3139261574089929429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 13 Mar 2019 13:43:27 -0000
+Message-Id: <160435127838.22617.8899654614511589302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/du/clock-rework-master
-    old: 2a966ee0f89fa4d3f257a4a91f3a67099f0d1437
-    new: 99142d2e07d74bcf78f3fdbfd5378645b4b5b6e6
+  - ref: refs/heads/for-linus
+    old: 10f5b1b85ed10a80d45bc2db450e65bd792efaad
+    new: 167897f4b32c2bc18b3b6183029a33fb420a114e
+  - ref: refs/heads/for-next
+    old: 10f5b1b85ed10a80d45bc2db450e65bd792efaad
+    new: 167897f4b32c2bc18b3b6183029a33fb420a114e
+  - ref: refs/heads/master
+    old: 97eab77db5f29450b584f36bc9f4d0fcdcc8c82c
+    new: a2bd93adfbf275e1402ec12ae557561ce48a67bb
