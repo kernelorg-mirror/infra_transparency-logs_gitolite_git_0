@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 14 Mar 2019 13:54:04 -0000
-Message-Id: <160435128879.22617.15979127867326171491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Thu, 14 Mar 2019 14:02:35 -0000
+Message-Id: <160435128889.22617.11114964473956401137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/du/clock-rework-master
-    old: 5e310d2bee1cb2027149921b569656c8a39dab39
-    new: 80a62a0d0beb79794856fd34a71f2fdaa94c0c78
+  - ref: refs/heads/perf/rapl
+    old: 736f567ba0d7b54226f69ad070d6416b3b414208
+    new: 0000000000000000000000000000000000000000
