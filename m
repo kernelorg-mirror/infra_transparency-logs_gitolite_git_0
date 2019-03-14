@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 14 Mar 2019 07:27:46 -0000
-Message-Id: <160435128667.22617.3509925564871609880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Thu, 14 Mar 2019 07:47:04 -0000
+Message-Id: <160435128678.22617.16143939482210312655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/master
-    old: d318b18d284b1be2cb3f490ffd5e722058bc5ad1
-    new: a64dab59a309fef97a9963c86f75ff3e4cbe48e1
+  - ref: refs/heads/for-next
+    old: d804e85c5babbe345d5ec2b60de508346091f95a
+    new: ca740a8f3e7f769a5a8d4eb94e147b3f6ca985d5
