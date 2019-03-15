@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 15 Mar 2019 22:11:20 -0000
-Message-Id: <160435131327.22617.11916998762454971244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Fri, 15 Mar 2019 22:22:36 -0000
+Message-Id: <160435131338.22617.7170165202790479811@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/tags/afs-fixes-20190315
-    old: 0000000000000000000000000000000000000000
-    new: 9d1aa4abc620481db23ac550ddf9078dae528b1f
+  - ref: refs/heads/META
+    old: b79ad7485be2457957898a6f87a8c8fe3de6cb96
+    new: 1ecdeebcb813a0c4aed347604d72380491227bc6
+  - ref: refs/heads/master
+    old: 11be69c800355f260730eb9f9dd00e4de95f05bd
+    new: ed9b3b28fa922d4145df74836ee7b97b5b00e500
