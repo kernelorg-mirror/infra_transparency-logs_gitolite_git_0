@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Fri, 15 Mar 2019 17:17:58 -0000
-Message-Id: <160435130653.22617.320072854247781396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Fri, 15 Mar 2019 17:18:26 -0000
+Message-Id: <160435130662.22617.5415347629268179189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: 5e95e30e41326b8decf7894fdafda5f64c4c2d4b
-    new: 2b544541bc9c476c31a3425d142cd2e548d5e80e
+  - ref: refs/tags/for-5.2
+    old: cfb40dbadb669988d32ec0f4f716f541902c7895
+    new: 0000000000000000000000000000000000000000
