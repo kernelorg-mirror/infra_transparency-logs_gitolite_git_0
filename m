@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Fri, 15 Mar 2019 17:28:14 -0000
-Message-Id: <160435130745.22617.17453266397284684250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Fri, 15 Mar 2019 17:29:57 -0000
+Message-Id: <160435130756.22617.8927821060513234070@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/ptrace
-    old: 47d8ec9f199fa25096eae8a0fa65f851d6b35392
-    new: f59cbf3dc26a34ff24c9cea956c4a20ba327ef73
+  - ref: refs/heads/queue-rc
+    old: c5e343664be08251139d1e8c84d80dc0a2428581
+    new: 7fd8c1db2fc5107ab574b2bbe038a1c69ec18683
