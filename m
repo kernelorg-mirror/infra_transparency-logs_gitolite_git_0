@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/storage/autofs/autofs
-Date: Fri, 15 Mar 2019 05:22:33 -0000
-Message-Id: <160435130118.22617.17438403507578862052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Fri, 15 Mar 2019 05:23:52 -0000
+Message-Id: <160435130128.22617.12671432377812919898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: raven
-repo: pub/scm/linux/storage/autofs/autofs
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
   - ref: refs/heads/master
-    old: bde12d940935ef6f9726a1a5995d0751860ef939
-    new: c578e5b37c3cf3ff17a4284f9d9269040cb1d975
+    old: df681f4afe2e8a50cc2c1ee3af27b1f42c070472
+    new: afc74b14b0e1b7ddb3c3d71da6a62bc09f7299ab
