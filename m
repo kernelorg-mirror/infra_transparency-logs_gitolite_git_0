@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Fri, 15 Mar 2019 22:04:15 -0000
-Message-Id: <160435131284.22617.15214178498437606588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 15 Mar 2019 22:08:41 -0000
+Message-Id: <160435131295.22617.5541980417816528257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: b4485f3e1bd1b20b36846182005d121203e7d33c
-    new: 664cf5a368c2d77489a3eea5d20be6856b3ce20b
+    old: fa3d493f7a573b4e4e2538486e912093a0161c1b
+    new: 323ea40ff6fb1e9d2c481bff50245ee5f559c8af
