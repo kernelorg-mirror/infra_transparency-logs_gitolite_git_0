@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Fri, 15 Mar 2019 11:01:17 -0000
-Message-Id: <160435130320.22617.1289240258892637300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 15 Mar 2019 11:23:05 -0000
+Message-Id: <160435130328.22617.6540168829581384883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/du/clock-rework-master
-    old: 80a62a0d0beb79794856fd34a71f2fdaa94c0c78
-    new: df6856c72999c2fb886fb975596eeac38cb12aaa
+  - ref: refs/heads/perf/urgent
+    old: b339da480315505aa28a723a983217ebcff95c86
+    new: ede271b059463731cbd6dffe55ffd70d7dbe8392
