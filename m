@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Sun, 17 Mar 2019 15:54:01 -0000
-Message-Id: <160435132319.22617.14607537364564101594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.18
+Date: Sun, 17 Mar 2019 16:31:45 -0000
+Message-Id: <160435132326.22617.501188060146463321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.18
 changes:
-  - ref: refs/heads/kbuild
-    old: 6fb7ef5a343dea78e71600314cbb5e5b7466243b
-    new: c71bb9f8666602a22aee9df36a2df35e47edd8cc
-  - ref: refs/tags/kbuild-v5.1-2
+  - ref: refs/heads/master
+    old: 23a6c0aa9bfd1d3d08fe2cca91ddf640366ca315
+    new: 9903e0d8784bc5aef529cd942df61f897cbe3aa2
+  - ref: refs/tags/v4.18.31
     old: 0000000000000000000000000000000000000000
-    new: 59ba79f6142f34001a140879c8590963165a92ea
+    new: 9903e0d8784bc5aef529cd942df61f897cbe3aa2
