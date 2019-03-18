@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 18 Mar 2019 08:20:28 -0000
-Message-Id: <160435133319.22617.6533988741754900305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 18 Mar 2019 08:33:32 -0000
+Message-Id: <160435133328.22617.15589685958924936641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
   - ref: refs/heads/master
-    old: 95777e06d9130c7d6276f07cbece599fdf44b8c8
-    new: e74cf27ebcccd8235bb11b7a81ad4ce18c2c5a75
+    old: 3bd6e94bec122a951d462c239b47954cf5f36e33
+    new: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
