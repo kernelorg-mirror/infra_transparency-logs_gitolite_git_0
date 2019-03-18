@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Mon, 18 Mar 2019 23:17:14 -0000
-Message-Id: <160435134772.22617.10499633661186797328@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 18 Mar 2019 23:21:55 -0000
+Message-Id: <160435134779.22617.1047094107311454364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/next
-    old: 131d34cb07957151c369366b158690057d2bce5e
-    new: 95e0b46fcebd7dbf6850dee96046e4c4ddc7f69c
+  - ref: refs/heads/lr/strip
+    old: 4e0f991a6975a2cda9f88349ebe368e14e67fbec
+    new: 265207090a1ea9230e79deed91b4fe749e77b22c
