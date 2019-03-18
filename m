@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 18 Mar 2019 08:42:38 -0000
-Message-Id: <160435133390.22617.936366365563152688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 18 Mar 2019 08:52:03 -0000
+Message-Id: <160435133397.22617.1167986002162447376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: af13f43f01a3e4a11686f5fa4de42ecec8ed71b1
-    new: f6187c866dff64e8a47dfac261bab1c869de7bfd
+  - ref: refs/heads/master
+    old: ba8555fe21191db146e7cd1ea77098c82106e126
+    new: 3278dcd78c9b72612c9360bccac63eb16d7189ea
