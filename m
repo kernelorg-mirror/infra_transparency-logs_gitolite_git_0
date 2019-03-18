@@ -1,34 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 18 Mar 2019 07:12:44 -0000
-Message-Id: <160435133129.22617.5838758570373202200@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Mon, 18 Mar 2019 07:34:46 -0000
+Message-Id: <160435133137.22617.3982490932704513162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/sunxi/for-next
-    old: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
-    new: 71644cb856c8a40e6ee4818602273b245dc11a8a
-  - ref: refs/heads/sunxi/clk-for-5.2
-    old: 0000000000000000000000000000000000000000
-    new: 6630aad719bc0a46dcc4a6732ab783c4c9b80f88
-  - ref: refs/heads/sunxi/config64-for-5.2
-    old: 0000000000000000000000000000000000000000
-    new: 89232872319f6a93c91162f07c10dfd630b305b1
-  - ref: refs/heads/sunxi/dt-for-5.2
-    old: 0000000000000000000000000000000000000000
-    new: d2e02dd2893f83e663551f9cd157abebdb010264
-  - ref: refs/heads/sunxi/dt64-for-5.2
-    old: 0000000000000000000000000000000000000000
-    new: a7f7047ffcee52fa5b8551a3be70fd5267be89a3
-  - ref: refs/heads/sunxi/fixes-for-5.1
-    old: 0000000000000000000000000000000000000000
-    new: 2b062a0a00ab31192bb12c0d8c1c71458b12bbed
-  - ref: refs/heads/sunxi/h3-h5-for-5.2
-    old: 0000000000000000000000000000000000000000
-    new: 28ff811f58b1841be63692601dee771a09afc7d6
+  - ref: refs/heads/master
+    old: 1c163f4c7b3f621efff9b28a47abb36f7378d783
+    new: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
+  - ref: refs/heads/rdma-next
+    old: 47494f1d0f071b3a530423e517c1ace5abf07140
+    new: c2cb56c0d09d762056c70ef9737a81f9a2d265d4
+  - ref: refs/heads/rdma-rc
+    old: 2154dc491c5bc3537163affba8482e0fcfe26814
+    new: ec4fe4bcc584b55e24e8d1768f5510a62c0fd619
+  - ref: refs/heads/testing/rdma-next
+    old: 5b16f344440cb0879334133bf29f8120a0b40889
+    new: f231e070d88c19e4871bd94ddf114814abf04408
+  - ref: refs/heads/testing/rdma-rc
+    old: 2154dc491c5bc3537163affba8482e0fcfe26814
+    new: ec4fe4bcc584b55e24e8d1768f5510a62c0fd619
+  - ref: refs/tags/mlx-next
+    old: fca22e7e595f1799cfbfdfa13e16d48ece0d136c
+    new: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
+  - ref: refs/tags/mlx-rc
+    old: 1c163f4c7b3f621efff9b28a47abb36f7378d783
+    new: ec4fe4bcc584b55e24e8d1768f5510a62c0fd619
