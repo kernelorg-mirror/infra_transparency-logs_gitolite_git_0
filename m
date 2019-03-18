@@ -1,127 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Mon, 18 Mar 2019 16:44:26 -0000
-Message-Id: <160435134387.22617.17292994120188414456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 18 Mar 2019 16:50:02 -0000
+Message-Id: <160435134396.22617.8125579882588804041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/clk-SA-fixes
-    old: 812296631816d31eef001078c1b14ce865f8378a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-actions-s500
-    old: ed6b4795ece45e43856f6a42571d477695173742
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-allwinner
-    old: da392a5ab4111d336e2b2b724499ad05ee9845a0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-at91
-    old: 97d010dc420469fbdfcf0b335578f19a0b25e17b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-devm-clkdev-register
-    old: d3236214e7dead87e7aefd32259aaf0bf41cf050
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-fixes
-    old: 65a91e2e597dea62a798a8b771edc44859037e7f
-    new: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
-  - ref: refs/heads/clk-fractional-parent
-    old: d13501a2bedfbea0983cc868d3f1dc692627f60d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-gpio-sleep
-    old: c0189feeade0f02a6cdac3b27b5e9c52f9930fc2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx
-    old: 0c91c11c7d62de9fea6f5520edb143a7199f3307
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ingenic
-    old: 635bd69bbe92acfeddcc6f3d7e7eb1a9049f361b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ingenic-udc-fix
-    old: b7e29924a1a628aec60d18651b493fa1601bf944
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-json-schema
-    old: f79bae1666f8af6ce0c2da0b2057675ba6185a25
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-meson
-    old: a9ca321716c801ae4e731b3a016c24633374b59b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mmio-fixed-clock
-    old: 50cc4caf531abb2075c6973451fccdaba9f02715
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mmp2-lcdc
-    old: 0ea8cbc15d802564e89ceab65ea4dedabf406fd2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mtk
-    old: 64f4466c887e2f16cb01467c8064ff1106c980a3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mtk-2712-eco
-    old: 51ff86dd1069a9ea52672efb20b89dbaff6dffe1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mtk-crit
-    old: b35656de2a13298512a558506fa8d97a9eda5494
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mtk-mux
-    old: d3174bc836d5aadc871f74ed496694c5ea27b104
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-next
-    old: 010d5166bbe95523e8584f3caca9f1bbeac9ea6e
-    new: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
-  - ref: refs/heads/clk-of-refcount
-    old: 8d726c5128298386b907963033be93407b0c4275
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-optional
-    old: 60b8f0ddf1a927ef02141a6610fd52575134f821
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-msm8998
-    old: 760be6586fbcc0a5a3b7892e3fe664a3f0530631
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-qcs404
-    old: 9d575719ca9b8e177391addb2855be3911dc0d93
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-rpmh
-    old: 04053f4d23a41b9383dcea4da302fd43f673afb3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom-sdm845-pcie
-    old: 4b5a59a265f05a41df6bb3449d8c6db50577dca5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-remove-clps
-    old: 31cc9e09688c77b2e87e5770802ebb1fd8ac9011
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-renesas
-    old: df446f7e6ec0ed474dab2e6f19e4618116907f29
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-rockchip
-    old: a49ba41c53d1da529e0573e08d5991abb72eaedf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-samsung
-    old: 0612fe604d862631da7f94224dd6ea633b722914
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-socfpga-parent
-    old: a30a67be7b6e1117e0c0f5bcf84328ccdb8d6205
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-stm32mp1
-    old: 585fc46bd47a143ee7433768e298a7f94008e5f5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-struct-size
-    old: 921e88a4f9649cbd44b4995ebe9a52b384e2fef4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ti
-    old: 5ae51d67aec95f6f9386aa8dd5db424964895575
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-typo
-    old: 463a554baa9feb31eb31281ff18f08d139f58acb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-uniphier-gear
-    old: 521282237b9d78b9bff423ec818becd4c95841c2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-x86-mv
-    old: a9443a63283ae7eb78f735341da22bc3a69a464d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/master
-    old: 5908e6b738e3357af42c10e1183753c70a0117a9
-    new: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
+  - ref: refs/heads/io_uring-next
+    old: b4a444632e218fbb9c5e90cd0d5b6fe25554b53e
+    new: 399254aaf4892113c806816f7e64cf40c804d46d
