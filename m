@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 18 Mar 2019 04:42:18 -0000
-Message-Id: <160435132776.22617.7146603924479419299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Mon, 18 Mar 2019 05:28:26 -0000
+Message-Id: <160435132784.22617.1061626727160249579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/next
-    old: 58810c58b9e763a82c3df3bfaaf2ed5104dfa555
-    new: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
+  - ref: refs/heads/chrome-platform-5.2
+    old: 0000000000000000000000000000000000000000
+    new: e363d6f29198cd209cc0fe60c77459827c874f3e
