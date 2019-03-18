@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Mon, 18 Mar 2019 09:44:40 -0000
-Message-Id: <160435133482.22617.9305896188256922484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Mon, 18 Mar 2019 09:50:31 -0000
+Message-Id: <160435133489.22617.10326040710837700554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/review-andy
-    old: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
-    new: ab28a700f562cbfe3d37cc7022009cf4712606a9
+  - ref: refs/tags/omapdrm-5.2
+    old: 0000000000000000000000000000000000000000
+    new: 30f911a9a539026bf5878dd2b66ee972fdc59fe1
