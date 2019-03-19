@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Tue, 19 Mar 2019 21:29:55 -0000
-Message-Id: <160435136821.22617.8425266759447838173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Tue, 19 Mar 2019 21:55:06 -0000
+Message-Id: <160435136829.22617.9341000041400861160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/nomadik-drm
-    old: a1181fa01d8e8f01be610a9e9c34f9f316ce25f0
-    new: 6237a533f63910cb6c072c4ef5b0e44e900726e0
+  - ref: refs/tags/arc-5.1-rc2
+    old: 0000000000000000000000000000000000000000
+    new: c6dc1633192193b7d52e7a92ba87e069525deace
