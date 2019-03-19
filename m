@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Tue, 19 Mar 2019 08:31:56 -0000
-Message-Id: <160435135157.22617.13205599636359936420@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 19 Mar 2019 08:43:46 -0000
+Message-Id: <160435135164.22617.3486855418700575108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for_next
-    old: 547c7915ff832ffbaea0b029f2b62647a5a4de7b
-    new: b0ad51173b3d21f92ea49a6557ac3de652407d40
+  - ref: refs/heads/master
+    old: d9eb8b176e9e1cf6664ffc7c3327443fcd8d3b45
+    new: 962ff2216bc8256ce2e05f688a8abe16b9069621
