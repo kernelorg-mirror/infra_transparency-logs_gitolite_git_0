@@ -1,16 +1,67 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Tue, 19 Mar 2019 12:14:51 -0000
-Message-Id: <160435135511.22617.10450514852478039643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Tue, 19 Mar 2019 12:15:01 -0000
+Message-Id: <160435135519.22617.8533466386215311010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/notes/signatures/tar
-    old: d955bb7b988f21af19843b6ba26722e47eead0d4
-    new: 330c7937c4e5ac3ce70aba07a7b8f6bab75ff556
+  - ref: refs/tags/tip-x86-build-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-cleanups-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-cpa-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-defconfig-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-gart-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-intel-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-irq-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-kconfig-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-mce-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-memtest-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-nmi-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-numa-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-pat-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-pebs-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-ptemask-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-setup-2008-05-31_10.10_Sat
+    old: e21868a4cdd93e5883ff61579d4cd799d1a3c244
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-threadinfo-2008-05-12-10-09-30
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tip-x86-timers-2008-05-12-10-09-40
+    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+    new: 0000000000000000000000000000000000000000
