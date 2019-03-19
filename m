@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 19 Mar 2019 21:29:06 -0000
-Message-Id: <160435136814.22617.4542027133111901368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Tue, 19 Mar 2019 21:29:55 -0000
+Message-Id: <160435136821.22617.8425266759447838173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/master
-    old: 64c40525849f4eb8e6c10b5bbba3c2a2e942bfa6
-    new: f9cb75970e7b61e7f0c14dacf709f830b6bf21e8
+  - ref: refs/heads/nomadik-drm
+    old: a1181fa01d8e8f01be610a9e9c34f9f316ce25f0
+    new: 6237a533f63910cb6c072c4ef5b0e44e900726e0
