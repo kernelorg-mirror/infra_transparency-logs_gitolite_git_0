@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Tue, 19 Mar 2019 08:57:35 -0000
-Message-Id: <160435135193.22617.13180269828503795092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 19 Mar 2019 09:35:23 -0000
+Message-Id: <160435135201.22617.3907481092014846951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: 8159d9b5405c362d5503ddc22e974858eef04645
-    new: db5f8cba64ada23a1b8014eda0f5f4b65d706992
+  - ref: refs/heads/debugfs_cleanup
+    old: 6e9f7c08eb403975521108d1f10b77f8990cfe0c
+    new: fb778a34e1cd299d8462d4b15533255d02c4c4cc
