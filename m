@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 20 Mar 2019 17:03:45 -0000
-Message-Id: <160435137883.22617.7185422978734062991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Wed, 20 Mar 2019 17:04:52 -0000
+Message-Id: <160435137890.22617.13015233392053537314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
   - ref: refs/heads/master
-    old: 84d167bbe0a09df34a06965e17ac2ad52202b68d
-    new: 128027b525e6ac16c2be69269e09f1957bbb9825
+    old: 84df9525b0c27f3ebc2ebb1864fa62a97fdedb7d
+    new: 1c163f4c7b3f621efff9b28a47abb36f7378d783
+  - ref: refs/heads/linux-5.0.y
+    old: 0000000000000000000000000000000000000000
+    new: 449959917f0c01953562a04afef5ed4ea2ca641e
+  - ref: refs/heads/linux-5.0.y-rt
+    old: 0000000000000000000000000000000000000000
+    new: 6682dcdaeae1cf14e2ad0ab9e707f5f2c1f256ce
+  - ref: refs/heads/linux-5.0.y-rt-patches
+    old: 0000000000000000000000000000000000000000
+    new: 950cb9324997cc28399d95f9075e07a64b5fa51e
