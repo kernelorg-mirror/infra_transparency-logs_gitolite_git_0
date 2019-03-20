@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 20 Mar 2019 14:36:10 -0000
-Message-Id: <160435137607.22617.11350870181262824794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Wed, 20 Mar 2019 14:36:14 -0000
+Message-Id: <160435137618.22617.710585066784751745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/heads/mount-api-viro
-    old: eeab02963874bf0875f33f2ef8bff6046ca72cc8
-    new: 8bce83299225c03bb64e5e55e7c723f06f240bf7
+  - ref: refs/heads/for-5.2
+    old: c4703acd6d4a58dc4b31ad2a8f8b14becb898d25
+    new: 2821fd0c2be0c4e513b1622d86df9170ef62a6d4
