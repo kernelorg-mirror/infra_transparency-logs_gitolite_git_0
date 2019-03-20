@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 20 Mar 2019 12:24:53 -0000
-Message-Id: <160435137475.22617.9617128221657648860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 20 Mar 2019 12:38:02 -0000
+Message-Id: <160435137482.22617.12310164635263608043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/staging-next
-    old: 49634aa7d9e65c8973745544ceb0b854e24c08e2
-    new: ac22353f803befce570b53f08b5d10d5ca668967
+  - ref: refs/heads/testing
+    old: 7716fa42932d7daffaef795d4abffdb80782d4c1
+    new: d45a0d41e5de5cd6b28e40dab5021fcd67448299
