@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Wed, 20 Mar 2019 09:51:03 -0000
-Message-Id: <160435137367.22617.12840290491477347739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Wed, 20 Mar 2019 10:31:17 -0000
+Message-Id: <160435137376.22617.7929706033523957137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/next
-    old: db5f8cba64ada23a1b8014eda0f5f4b65d706992
-    new: 6e53f59a72e994994c1275322750d5346c7ee7c4
+  - ref: refs/heads/master
+    old: 1c163f4c7b3f621efff9b28a47abb36f7378d783
+    new: 0e8ffd573ccccb680aacabf14ca3282b60ab57dc
