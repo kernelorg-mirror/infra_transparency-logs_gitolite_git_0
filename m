@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 21 Mar 2019 11:08:36 -0000
-Message-Id: <160435139642.22617.5172240433045094103@gitolite.kernel.org>
+Date: Thu, 21 Mar 2019 11:15:02 -0000
+Message-Id: <160435139649.22617.9942281240804092294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: maz
 repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: 3d44d8d7f372481a4108c0684c6d0efb04d7642b
-    new: fca269f201a8d9985c0a31fb60b15d4eb57cef80
+  - ref: refs/tags/irqchip-5.1-2
+    old: 0000000000000000000000000000000000000000
+    new: d7c2743fa4ea273fb5060efaafa4d0baab412c0e
