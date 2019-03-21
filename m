@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kuba/linux
-Date: Thu, 21 Mar 2019 18:57:42 -0000
-Message-Id: <160435140165.22617.17096174145929487372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 21 Mar 2019 19:01:36 -0000
+Message-Id: <160435140176.22617.5935607550487827905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/kuba/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/devlink-pci-ports
-    old: 0000000000000000000000000000000000000000
-    new: e46488986adb2d306ba9c2b8fdb75b49bfe5cb8a
+  - ref: refs/heads/staging-testing
+    old: e2ff9f15e8ac8861929573e4fa80bfe92e1b1805
+    new: c896c89066aeccdad4661f132d8eaeafdf075bdf
