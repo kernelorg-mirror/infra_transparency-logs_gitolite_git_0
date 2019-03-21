@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 21 Mar 2019 05:44:00 -0000
-Message-Id: <160435139157.22617.7385187334950751392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Thu, 21 Mar 2019 05:55:20 -0000
+Message-Id: <160435139167.22617.15155966653660115472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 89092dee50e7f804b44bda5e1fb7911bd49a4998
-    new: 4f24d4cd99b600a54dea32405ee415b6682a4247
+  - ref: refs/heads/char-misc-linus
+    old: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
+    new: 5cec2d2e5839f9c0fec319c523a911e0a7fd299f
