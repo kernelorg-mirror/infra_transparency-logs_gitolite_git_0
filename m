@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 21 Mar 2019 11:25:54 -0000
-Message-Id: <160435139708.22617.9425455336649448877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 21 Mar 2019 11:30:28 -0000
+Message-Id: <160435139718.22617.5971456806872639104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/locks-5.1
-    old: 258cce5985e8217441419edfc10fc025ea8ac6f3
-    new: b9637d08f1a55eed1ad776d63e591e07539d6a34
+  - ref: refs/heads/x86/urgent
+    old: 9bd681251b7c1db1c6cfe29a72c5ea1b1c0ba022
+    new: 0f4d3aa761b71cd6984330baca1e18bf0590e441
