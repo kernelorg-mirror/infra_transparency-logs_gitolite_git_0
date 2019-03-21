@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Thu, 21 Mar 2019 01:28:35 -0000
-Message-Id: <160435138944.22617.6506553035687919459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Thu, 21 Mar 2019 01:39:08 -0000
+Message-Id: <160435138954.22617.596787084865356136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/master
-    old: f01a7dbe98ae4265023fa5d3af0f076f0b18a647
-    new: cba368c1f01c27ed62fca7a853531845d263bb01
+  - ref: refs/heads/extcon-next
+    old: 97faf3b90ee3197a39aefb647b16486ecf9d0005
+    new: 9d8e2af50df7c40cc432e2b37eab324632dec6b3
