@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Thu, 21 Mar 2019 14:00:52 -0000
-Message-Id: <160435139817.22617.16106407039050129904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 21 Mar 2019 14:17:46 -0000
+Message-Id: <160435139827.22617.17776077941678433826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/tags/selinux-pr-20190321
-    old: 0000000000000000000000000000000000000000
-    new: 9b7f00c80dcad3a49d2fbeb16352aca72b53ce35
+  - ref: refs/heads/master
+    old: a98ef9787cd663f12a317c4fb7e2b376500befd8
+    new: cdcd4ddd35c6a2a2f7a725d9f50eb34843d632e9
