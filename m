@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Thu, 21 Mar 2019 09:05:46 -0000
-Message-Id: <160435139466.22617.12739807448449394023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 21 Mar 2019 09:40:07 -0000
+Message-Id: <160435139476.22617.12320339950659099999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/pu
-    old: f7b23cc7c530f7e27c8654160a984a758d441fb6
-    new: a155e16903ecb60e374d9577216bd1f548bb681a
+  - ref: refs/heads/gadget-add-ftrace-function
+    old: 2d0140a0ba04c97f20aa27276a8a838b05221edb
+    new: fe13121d40c255016011d6c533dba17ded982162
