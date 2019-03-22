@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Fri, 22 Mar 2019 12:49:54 -0000
-Message-Id: <160435141394.22617.8079170697047878603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Fri, 22 Mar 2019 13:02:01 -0000
+Message-Id: <160435141405.22617.10050295222527692504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/iwlwifi-fixes-pending
-    old: 97e8bee3f5cec98a6bd33bc18ac4925a719ecadb
-    new: e9faaac763506c318e737cec81b97f4b4cca5184
+  - ref: refs/heads/master
+    old: 0918f18c7179e8cdf718d01531a81b28130b4217
+    new: 4e5180eb3d4f86fb96dc1786df978733b5bfc021
