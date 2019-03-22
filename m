@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 22 Mar 2019 13:46:09 -0000
-Message-Id: <160435141475.22617.1103024287940971819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Fri, 22 Mar 2019 13:46:24 -0000
+Message-Id: <160435141482.22617.1817727519356527012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/crypto-nosimd-tests
-    old: 60a2199508f5ecbbfe42296c432cdc5372d9b227
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/iwlwifi-next-sent-for-review-2019-03-22
+    old: 0000000000000000000000000000000000000000
+    new: 46025787e91ba6ec85b3dfe25206ae3ee2f36cbf
