@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Fri, 22 Mar 2019 10:54:47 -0000
-Message-Id: <160435141089.22617.17878586516478040076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 22 Mar 2019 10:54:48 -0000
+Message-Id: <160435141100.22617.6597824268959362333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 688cd8bd2c0fa9dc88e5ced55a73ddc79edf875d
-    new: 972d8e1377795556024e948357e82532890f2f7d
-  - ref: refs/tags/iwlwifi-for-kalle-2019-03-22
+  - ref: refs/tags/sound-5.1-rc2
     old: 0000000000000000000000000000000000000000
-    new: 1d7536d5cb4b82c4773b3ebe22a3a32afd0292a4
+    new: 1a38211b0b9180feeff9358ae5b7c8871aa62b53
