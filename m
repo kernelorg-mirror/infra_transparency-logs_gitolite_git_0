@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Fri, 22 Mar 2019 22:40:27 -0000
-Message-Id: <160435142251.22617.11858145661474958163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
+Date: Fri, 22 Mar 2019 22:40:49 -0000
+Message-Id: <160435142262.22617.3920186975704359491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: vishal
+repo: pub/scm/utils/kernel/ndctl/ndctl
 changes:
-  - ref: refs/heads/net-next
-    old: 33b40903e7d833665d7548a7721efe46acf8337d
-    new: 49bb64149d42d3d7c94e198dc59a794af40c6517
+  - ref: refs/heads/pending
+    old: d01b41356f35cf24fb4c4b532e278d407d429af4
+    new: da2820a80483791498b50bd5b5932076b7c17b1a
