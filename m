@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 24 Mar 2019 21:13:32 -0000
-Message-Id: <160435143639.22617.11792855275858517770@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sun, 24 Mar 2019 21:32:32 -0000
+Message-Id: <160435143646.22617.636139986395962227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/irq/core
-    old: a324ca9cad4736252c33c1e28cffe1d87f262d03
-    new: 59c39840f5abf4a71e1810a8da71aaccd6c17d26
+  - ref: refs/heads/i2c/for-current
+    old: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
+    new: 5cd1c56c42beb6d228cc8d4373fdc5f5ec78a5ad
+  - ref: refs/heads/i2c/for-next
+    old: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
+    new: 94e290b0e9a6c360a5660c480c1ba996d892c650
