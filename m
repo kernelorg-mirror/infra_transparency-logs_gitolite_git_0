@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
-Date: Mon, 25 Mar 2019 18:02:18 -0000
-Message-Id: <160435145133.22617.11877779161391060498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Mon, 25 Mar 2019 18:02:54 -0000
+Message-Id: <160435145143.22617.8161732941868195487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/linux-3.16.y
-    old: e90210bb658d391aeeab597e647e130062b675dd
-    new: b0b28dc25ad57b77f6b69b40619364188e0f1354
-  - ref: refs/heads/master
-    old: e90210bb658d391aeeab597e647e130062b675dd
-    new: b0b28dc25ad57b77f6b69b40619364188e0f1354
-  - ref: refs/tags/v3.16.64
-    old: 0000000000000000000000000000000000000000
-    new: a33fcce9fcf92c63517a5b5a7411ee663f37bf30
+  - ref: refs/tags/net-next-mlx5-base-tag
+    old: 794690f079136355b6c771c7c6cc46f6971490b3
+    new: 7c796b7c683786e69832293c45a90448a6d98ea6
