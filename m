@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 25 Mar 2019 22:46:31 -0000
-Message-Id: <160435145599.22617.4859883769937350165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
+Date: Mon, 25 Mar 2019 22:48:07 -0000
+Message-Id: <160435145607.22617.15553242910375813620@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux
 changes:
-  - ref: refs/heads/work
-    old: 6964158d604dafa36e193e2a5cb8e67967b9c455
-    new: 14d28d7cbb4209eed5912528e5b14cffe431fc10
+  - ref: refs/heads/cpupower
+    old: ae2917093fb60bdc1ed3e5757b74801420569a9a
+    new: 8c2ffd9174779014c3fe1f96d9dc3641d9175f00
