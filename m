@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 25 Mar 2019 12:55:23 -0000
-Message-Id: <160435144442.22617.12693775849603411332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Mon, 25 Mar 2019 13:05:24 -0000
+Message-Id: <160435144450.22617.1567737146858601345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/locks-5.1
-    old: f23e8f1980f8ecd5f16e3fedf99c0ed9a3d82e30
-    new: 945ab8f6de94430c23a82f3cf2e3f6d6f2945ff7
+  - ref: refs/heads/v1.3.x
+    old: 0000000000000000000000000000000000000000
+    new: 44b073fc895c8ec43f6f0caa8ccbd629c66da09f
