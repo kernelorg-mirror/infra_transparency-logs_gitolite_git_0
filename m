@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Mon, 25 Mar 2019 11:13:43 -0000
-Message-Id: <160435144253.22617.1976047788386494094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 25 Mar 2019 11:37:05 -0000
+Message-Id: <160435144263.22617.3334613114019417510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 8c4238df4d0cc3420c5ee14b54d200d74267cfe5
-    new: 68cc2999f6926590c7783f2de12ba467ecad8c7d
+  - ref: refs/heads/fixes
+    old: a53469a68eb886e84dd8b69a1458a623d3591793
+    new: 072684e8c58d17e853f8e8b9f6d9ce2e58d2b036
