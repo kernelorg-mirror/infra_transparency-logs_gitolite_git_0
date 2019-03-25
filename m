@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Mon, 25 Mar 2019 04:56:32 -0000
-Message-Id: <160435143919.22617.9563702323377844404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Mon, 25 Mar 2019 05:56:48 -0000
+Message-Id: <160435143929.22617.6294818548204153168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/for-next
-    old: fd4da44174eac9d8d64f8f0719b410e75cd19c0d
-    new: c85e7a4d9691d36c4cd171584c700949ad2e0be8
+  - ref: refs/heads/next
+    old: 5ba846b1ee0792f5a596b9b0b86d6e8cdebfab06
+    new: ce6e8faafa8b007862c027565b8efdb579fd8f39
