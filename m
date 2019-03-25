@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 25 Mar 2019 19:34:24 -0000
-Message-Id: <160435145213.22617.4231791308895118302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/marex/linux-2.6
+Date: Mon, 25 Mar 2019 19:34:49 -0000
+Message-Id: <160435145223.22617.2656994074156870379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: marex
+repo: pub/scm/linux/kernel/git/marex/linux-2.6
 changes:
-  - ref: refs/tags/v5.1-rc2
+  - ref: refs/heads/rcar/pci/link-v1
     old: 0000000000000000000000000000000000000000
-    new: 046cca6fd4d3017c1dc7463d795c706ca09724a6
+    new: 99e9f8cbeebf4d49b400a12741e5253fa5586fd0
