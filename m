@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 25 Mar 2019 15:39:41 -0000
-Message-Id: <160435144890.22617.8115098688462015836@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Mon, 25 Mar 2019 15:40:09 -0000
+Message-Id: <160435144897.22617.8656542946589962735@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/work
-    old: 432bc8308a490749727372b5db2cb3f7a603c2c8
-    new: 8d32bdc7d3a9c8022491eee2d8f5b584add630e0
+  - ref: refs/heads/jd/zinc-light
+    old: 3377915572c21e143d20408d7de3664301e167fd
+    new: 202e57de031608d6eb80e695dd9dec032e7d4542
