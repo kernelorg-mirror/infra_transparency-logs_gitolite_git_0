@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 25 Mar 2019 15:48:03 -0000
-Message-Id: <160435144953.22617.16382972670352798830@gitolite.kernel.org>
+Date: Mon, 25 Mar 2019 15:48:14 -0000
+Message-Id: <160435144960.22617.6739051781935629388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: brauner
 repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/pidfd
+  - ref: refs/heads/work
     old: 3c2333dcddee794c415a69247b18185bd2d75af9
     new: 44885de0835a5ffa2f515e3794e3ecd5ed3f8f98
