@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 26 Mar 2019 00:56:47 -0000
-Message-Id: <160435145930.22617.14098947936674823569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 26 Mar 2019 00:56:45 -0000
+Message-Id: <160435145938.22617.17220305882037726653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/pidfd
-    old: fe90fa342834262dbcdb75b04ac037ec07df0ba9
-    new: b5048e021c8fd8c840c03e0a95cc5cde3505c78f
+  - ref: refs/heads/linux-5.0.y
+    old: 239cc2c5a3c8555efd2330cc5b09affd5b503669
+    new: 6d69d6143924e4d659cfc475dc5e1e02261599e7
