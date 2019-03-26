@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 26 Mar 2019 02:29:08 -0000
-Message-Id: <160435146071.22617.11353589047286777424@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 26 Mar 2019 02:29:17 -0000
+Message-Id: <160435146080.22617.9258212549036503766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: bfb49ad241c2c082ad6fdfecff290cccdb9536b5
-    new: fa6193cf9604bd0fc1d7b862ee36ced618ab3759
+  - ref: refs/tags/mkp-scsi-fixes
+    old: c9228848e1461d95ca65ea66ae2a5a9173869e4d
+    new: 3f93e7c45380a2a3c84ef15b26dc58b131a5da1f
