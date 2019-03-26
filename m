@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 26 Mar 2019 10:52:48 -0000
-Message-Id: <160435146488.22617.6946583331124729633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Tue, 26 Mar 2019 11:03:44 -0000
+Message-Id: <160435146498.22617.16964853559301367322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/master
-    old: b9b070ff307a56324063ecfa98da5af76a9aefb6
-    new: a5958b5ba40ec5dd0678b7c1d6b6e2eb21b156b1
+  - ref: refs/heads/stm32-next
+    old: 99266aa99e13ee3851bf5e331fed0317b6f3b839
+    new: c0ac1f9601bea47e701819195559b29e6db067ab
