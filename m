@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Tue, 26 Mar 2019 10:22:23 -0000
-Message-Id: <160435146422.22617.329749340239222538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 26 Mar 2019 10:36:01 -0000
+Message-Id: <160435146431.22617.12224488546091548104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/stm32-next
-    old: a352e2b337b827403b01df2a88059e873cc8c171
-    new: 99266aa99e13ee3851bf5e331fed0317b6f3b839
+  - ref: refs/heads/clk-renesas
+    old: adeff208ea6f1cce40d4ae841ce1f4c5151d043f
+    new: 4f605f900b00c24ed78e8c7fb83c5011f9520047
+  - ref: refs/heads/clk-renesas-for-v5.2
+    old: adeff208ea6f1cce40d4ae841ce1f4c5151d043f
+    new: 4f605f900b00c24ed78e8c7fb83c5011f9520047
