@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 26 Mar 2019 09:06:46 -0000
-Message-Id: <160435146387.22617.17001198532014493233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 26 Mar 2019 09:15:33 -0000
+Message-Id: <160435146395.22617.11868451302612040796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/tags/renesas-next-20190325-v5.1-rc1
+  - ref: refs/heads/imx/bindings
+    old: 8677858da6b9d1afc49b5ba8bfefea92e9416cd2
+    new: 9d9521e89081cbc332b35cd44bfd335ed2f0cf3b
+  - ref: refs/heads/imx/defconfig
+    old: 8b94ed0fb4052703fe8242856d42abe3355c1fdb
+    new: 30137a11d906837eb511828d626acc7e2d1cad40
+  - ref: refs/heads/imx/dt
+    old: 26d459398a7ced52ff640bc1cf1cf6fc3f4b5fc8
+    new: 496456058b506233a88ca60dbedbcb0e681d2423
+  - ref: refs/heads/imx/dt64
+    old: dbde7ec3ce0d54850af7a009140be1312ac776d7
+    new: 547e12325d0e5ebe8f40e410f8de10a114f70db5
+  - ref: refs/heads/clk/imx
     old: 0000000000000000000000000000000000000000
-    new: d8d154bffaffe4e37eba1df313c869c40b0fa702
-  - ref: refs/tags/renesas-next-20190322-v5.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 7f25cd0fad4309f711136aff270b58b48747ad38
-  - ref: refs/tags/renesas-next-20190319-v5.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: da2a5c0ae0a4fc604bea2ddca5821109d8e47c63
+    new: 48a15bb42df85d30e13281642a12fd27221668fa
