@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 27 Mar 2019 13:15:06 -0000
-Message-Id: <160435148242.22617.3916060585371756867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-4.18.y
+Date: Wed, 27 Mar 2019 13:15:18 -0000
+Message-Id: <160435148250.22617.8525167217492979933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux-4.18.y
 changes:
-  - ref: refs/heads/for-next
-    old: 53be96ab821a73e992846b7e16e3f6b7d8a6d9d0
-    new: 2a8eda164d1f485f44c4b5227b27f4265dadae58
-  - ref: refs/heads/for-5.2/picolcd
+  - ref: refs/heads/linux-4.18.y
+    old: 4b75bb712675e4e39fb1aa2081f1bc8b6267f9dd
+    new: 56f9fe35a4c566a30e05057f2c8c836505dacadd
+  - ref: refs/tags/v4.18.33
     old: 0000000000000000000000000000000000000000
-    new: 70cd8121ca7dd3b00048d7f8f282c4c028a0f895
-  - ref: refs/heads/for-5.2/sensor
-    old: 0000000000000000000000000000000000000000
-    new: 77f9f7721866c97ea6314e05a83d50fc97bb5b1c
+    new: dabb5a70a9eb764f72e62df9763f4162d717b605
