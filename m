@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Wed, 27 Mar 2019 00:48:44 -0000
-Message-Id: <160435147644.22617.7643510502371247469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 27 Mar 2019 01:03:22 -0000
+Message-Id: <160435147655.22617.16409950460596350218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/tags/v4.4.176-cip31-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 9e7c8a36034b665094db7d416a251973503bb3dc
+  - ref: refs/heads/pidfd_open
+    old: bdd7f712461a30e34ac57a642bd27e5ab856e9a8
+    new: a062a5f7bf90b651a5d4ca9a4fb5eea95a013e55
