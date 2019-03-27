@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-4.18.y
-Date: Wed, 27 Mar 2019 13:15:18 -0000
-Message-Id: <160435148250.22617.8525167217492979933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Wed, 27 Mar 2019 13:17:17 -0000
+Message-Id: <160435148258.22617.12772145466692294982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux-4.18.y
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/linux-4.18.y
-    old: 4b75bb712675e4e39fb1aa2081f1bc8b6267f9dd
-    new: 56f9fe35a4c566a30e05057f2c8c836505dacadd
-  - ref: refs/tags/v4.18.33
-    old: 0000000000000000000000000000000000000000
-    new: dabb5a70a9eb764f72e62df9763f4162d717b605
+  - ref: refs/heads/for-5.1/upstream-fixes
+    old: fd35759ce32b60d3eb52436894bab996dbf8cffa
+    new: 2bafa1e9625400bec4c840a168d70ba52607a58d
+  - ref: refs/heads/for-next
+    old: 2a8eda164d1f485f44c4b5227b27f4265dadae58
+    new: b7c825b25d79e8b204349b900b161ae3fe19387f
