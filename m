@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Wed, 27 Mar 2019 00:39:56 -0000
-Message-Id: <160435147602.22617.10401543695740212895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 27 Mar 2019 00:46:06 -0000
+Message-Id: <160435147613.22617.6150484427205775598@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/next-testing
-    old: 4e861b133373290c39087d54c97ec501a41b41f7
-    new: 4c5d789ce175f4173e5afa7858fe46cfd4087883
+  - ref: refs/heads/for-linus
+    old: 44fc95e218a09d7966a9d448941fdb003f6bb69f
+    new: c01908a14bf735b871170092807c618bb9dae654
