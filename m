@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
-Date: Wed, 27 Mar 2019 20:53:40 -0000
-Message-Id: <160435148969.22617.11642177068860274813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Wed, 27 Mar 2019 20:54:45 -0000
+Message-Id: <160435148976.22617.14377000571679377263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/utils/kernel/ndctl/ndctl
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/pending
-    old: a8a1d7dd5d9b0525131cba05d644f3c970be360f
-    new: 227cdf26d1f13725cf6654f35303eb3781b6deeb
+  - ref: refs/heads/for-next
+    old: 09466021a80c926aa7de68e5162bdfea2a117483
+    new: 42f8d0f1bd6fd67f731ec88a456841bdb1748aff
