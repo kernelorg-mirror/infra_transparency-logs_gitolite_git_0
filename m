@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Wed, 27 Mar 2019 15:03:03 -0000
-Message-Id: <160435148403.22617.9841415834886795502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 27 Mar 2019 15:04:28 -0000
+Message-Id: <160435148410.22617.10549612139919447068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: f52c97d9df983cc38a8809d0910e5eaba0c180b3
-    new: 369b976d6f3613518de1295bd2dee81fb255946d
+  - ref: refs/heads/tip/perf/core
+    old: 5b2e18a71601544c4ae95e9ed1f953f3883714f5
+    new: f35e48bc02889cbaa8e1274631a1a1bbb0f0e011
