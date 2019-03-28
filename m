@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Thu, 28 Mar 2019 10:19:29 -0000
-Message-Id: <160435149810.22617.11336727239045863030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Thu, 28 Mar 2019 11:03:11 -0000
+Message-Id: <160435149817.22617.15255914290531324664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ldesroches
-repo: pub/scm/linux/kernel/git/at91/linux
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/at91-fixes
-    old: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
-    new: e7dfb6d04e4715be1f3eb2c60d97b753fd2e4516
+  - ref: refs/heads/for-next/fixes
+    old: e5a5af7718610c819c4d368bb62655ee43a38011
+    new: 9e0a17db517d83d568bb7fa983b54759d4e34f1f
