@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Thu, 28 Mar 2019 08:29:32 -0000
-Message-Id: <160435149611.22617.5974119424178173798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Thu, 28 Mar 2019 08:30:56 -0000
+Message-Id: <160435149618.22617.6792592980358460042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/tags/efi-next
-    old: 5f5bb4680a42f41d433fc6a2b33bad84e2568c5e
-    new: 58fb46944476bac269926b15f16ffa25baec4d4b
+  - ref: refs/heads/usb-linus
+    old: 2908b076f5198d231de62713cb2b633a3a4b95ac
+    new: 84f3b43f7378b98b7e3096d5499de75183d4347c
