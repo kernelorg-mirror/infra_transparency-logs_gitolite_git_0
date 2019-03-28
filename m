@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Thu, 28 Mar 2019 18:51:00 -0000
-Message-Id: <160435150624.22617.4749559007783721821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 28 Mar 2019 19:02:02 -0000
+Message-Id: <160435150634.22617.9341400634131211573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/v5.2/dt64
-    old: e5e4df2dccec7b59ce98604c02e807021a4c7850
-    new: 2297c33c19af6a90a03c5144836c2a088e74c7b3
+  - ref: refs/heads/next
+    old: 2d5db321a3b460cd75bee23bdd278a1a98a25b61
+    new: e3a5de7be7a585dca46536ce251d5e1836e65ee3
