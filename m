@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Thu, 28 Mar 2019 01:06:36 -0000
-Message-Id: <160435149124.22617.17763259004566036046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 28 Mar 2019 01:14:29 -0000
+Message-Id: <160435149134.22617.10138678851244668705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/v5.0.5-1
-    old: 0000000000000000000000000000000000000000
-    new: 5b2cb2c9060738c4e7ad358f45d59dd1664a55b3
+  - ref: refs/heads/master
+    old: df453700e8d81b1bdafdf684365ee2b9431fb702
+    new: 356d71e00d278d865f8c7f68adebd6ce4698a7e2
