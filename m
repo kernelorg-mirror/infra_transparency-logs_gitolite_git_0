@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 28 Mar 2019 22:12:18 -0000
-Message-Id: <160435150933.22617.13065564716241264814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Thu, 28 Mar 2019 22:17:01 -0000
+Message-Id: <160435150944.22617.4962386061290129297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: cac80c347de881a1ae04e63f7e35d39f154d440c
-    new: 3b4cb94694c65c279a18489021730658fbbc1e01
+  - ref: refs/heads/work
+    old: eed69eecfe7d623e30aad34765f1bd6669e7d00e
+    new: 4ba662aee4eb6a6e85178c83fc5b2f0ece10aaf2
