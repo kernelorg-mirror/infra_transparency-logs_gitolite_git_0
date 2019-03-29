@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 29 Mar 2019 11:01:31 -0000
-Message-Id: <160435151507.22617.11589653187007297505@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/quota/quota-tools
+Date: Fri, 29 Mar 2019 11:04:06 -0000
+Message-Id: <160435151518.22617.16298634515176084698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: jack
+repo: pub/scm/utils/quota/quota-tools
 changes:
-  - ref: refs/heads/wip-luks2
-    old: bc0de4d41d5a4f2c445ec03cb94167ad4c00a07e
-    new: 1b49ea406131c15d0fa20c68d53ca38a6ee82768
+  - ref: refs/heads/master
+    old: 5d30a29f3ae289ce87b99bf17b99d204ab307cf1
+    new: 922771cc363795c537d26133b5350ab8b8e98f99
