@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Fri, 29 Mar 2019 23:54:32 -0000
-Message-Id: <160435152894.22617.8927905457681797520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 29 Mar 2019 23:56:09 -0000
+Message-Id: <160435152902.22617.14395896074292044189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/insn_limit
-    old: 472f7da1aa278433a2e09a4a81a9890798f36005
-    new: 4ffe062f99fdeee8792689bf037705a0cb4751e5
+  - ref: refs/heads/master
+    old: f9007cc601e7b7ed2e0f0c1664d8252fdce964d3
+    new: 922c010cf236357dea020f483c18373d6a494ffb
