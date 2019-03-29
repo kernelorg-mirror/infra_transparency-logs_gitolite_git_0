@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Fri, 29 Mar 2019 14:10:29 -0000
-Message-Id: <160435151687.22617.7394810553821789628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Fri, 29 Mar 2019 14:17:11 -0000
+Message-Id: <160435151698.22617.11986179128555822515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/tags/kbuild-fixes-v5.1
+  - ref: refs/tags/usb-serial-5.1-rc3
     old: 0000000000000000000000000000000000000000
-    new: 28e3e56db0598157a50661bf969e3825a6dda904
+    new: 329f7fa9318bc705a11bf6b4853623358da6f116
