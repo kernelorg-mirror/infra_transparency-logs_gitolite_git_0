@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 29 Mar 2019 06:08:58 -0000
-Message-Id: <160435151182.22617.281980605631146323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Fri, 29 Mar 2019 06:16:22 -0000
+Message-Id: <160435151190.22617.14222545086723288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/heads/master
-    old: 3eb40e1921903c93ba1c93d0618cd8af2385baa1
-    new: 41bc7a23b26a2df1a1544d392cebaf3ad4b7570a
+  - ref: refs/heads/for-linus
+    old: 0000000000000000000000000000000000000000
+    new: ff0e2a7bd13f7c332d7f09ff45d08df4bf512ce0
