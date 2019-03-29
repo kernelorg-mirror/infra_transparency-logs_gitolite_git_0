@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Fri, 29 Mar 2019 02:05:21 -0000
-Message-Id: <160435151107.22617.1864644283175047563@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Fri, 29 Mar 2019 02:12:28 -0000
+Message-Id: <160435151117.22617.4802228162306049745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/fixes
-    old: f7299d441a4da8a5088e651ea55023525a793a13
-    new: 86d0756558b701b2c5502d90f705c2936008922d
-  - ref: refs/heads/for-next
-    old: 6adb91f9086332a80ec8d9959f6bbf9a3ad953b9
-    new: 96cd559817f2539e21ab10ef29261377bc8cf28e
+  - ref: refs/heads/master
+    old: 9cba079221cee5c4abd5f828911ee563c8874f75
+    new: c5cb6f7a3cc0e0a25d5edae36ec165e813f1e98b
