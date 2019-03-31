@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Sun, 31 Mar 2019 13:12:15 -0000
-Message-Id: <160435154193.22617.8508589703458053746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sun, 31 Mar 2019 14:23:03 -0000
+Message-Id: <160435154201.22617.1819521399924441929@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/queue-next
-    old: 41ebc64cd61a43bd643a643f170313e748c63a06
-    new: e072420e6beef7ab6b4e21d640192ff75cc39fab
-  - ref: refs/heads/queue-rc
-    old: 30667cb6766e714f42fe0c909281e6d2fee1cf79
-    new: 7799117ef908af15ce18ef6ada28645e1cb0cdaa
+  - ref: refs/heads/master
+    old: 8c2ffd9174779014c3fe1f96d9dc3641d9175f00
+    new: 690edec54cbaa0e98dc592aae6864272f48f3c84
+  - ref: refs/heads/next
+    old: 8c2ffd9174779014c3fe1f96d9dc3641d9175f00
+    new: 690edec54cbaa0e98dc592aae6864272f48f3c84
+  - ref: refs/tags/for-linus
+    old: 5789c5516df933ecc60038c03c1cacf7adce4c33
+    new: 7848fa72e258b9cbf2042fcb4d8b6af9ad7cd29e
