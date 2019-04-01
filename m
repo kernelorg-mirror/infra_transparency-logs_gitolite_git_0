@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 01 Apr 2019 18:19:20 -0000
-Message-Id: <160435157570.22617.13718336876102814688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 01 Apr 2019 18:20:33 -0000
+Message-Id: <160435157582.22617.15226107363564209999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 16c4def246576a6811ad43755390a7c3fe43df35
-    new: b6fbd3207b1f335ef50b7705e33df6947a73a015
+  - ref: refs/heads/master
+    old: 6578229d4efb7ea6287861bfc2bd306140458e07
+    new: f5d547676ca068e10934687f59ac1e798eaae87a
