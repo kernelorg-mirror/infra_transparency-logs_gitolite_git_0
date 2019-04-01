@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 01 Apr 2019 05:22:15 -0000
-Message-Id: <160435155886.22617.3478352976997359982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 01 Apr 2019 05:30:56 -0000
+Message-Id: <160435155893.22617.17110889706012693174@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/fixes
-    old: d498bc0ce8acb4a1bb80d6089d1932d919dc2532
-    new: 79a3aaa7b82e3106be97842dedfd8429248896e6
+  - ref: refs/heads/master
+    old: 7c5954a26435679d5ff845f4bb4d369625a11fe7
+    new: 79b524b2b10a8eb0cd31493e3e06ce3ccf26e71d
