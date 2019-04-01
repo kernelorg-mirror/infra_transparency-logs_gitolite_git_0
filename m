@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 01 Apr 2019 08:56:17 -0000
-Message-Id: <160435156433.22617.7790476962307858159@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 01 Apr 2019 09:02:05 -0000
+Message-Id: <160435156440.22617.2623503902564661906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-linus
-    old: 3f591b79242774b1be3e489a6c41f027330e6126
-    new: 02b45338db7c2b4ca3500f00ee1980b00b7a137e
-  - ref: refs/heads/for-next
-    old: ee12b03964de8676e4f5dd6e51cdf374a8181e78
-    new: acbcb4d7d223b68233ab1972236afcf331c1b138
+  - ref: refs/heads/bleeding-edge
+    old: e3fe6f23f2fa742019405643821956f049716e6d
+    new: e5da5862abc712cdf39daca73a7d82e9aacb37b6
+  - ref: refs/heads/linux-next
+    old: 621a4ddadeabf7b87c6e4fa8521e6bce84796a21
+    new: 33227e105bf34d18eb6584bdca303fdb7a169012
+  - ref: refs/heads/testing
+    old: 621a4ddadeabf7b87c6e4fa8521e6bce84796a21
+    new: 33227e105bf34d18eb6584bdca303fdb7a169012
