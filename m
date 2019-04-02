@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Tue, 02 Apr 2019 02:12:44 -0000
-Message-Id: <160435157926.22617.12995831881507111872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 02 Apr 2019 02:34:00 -0000
+Message-Id: <160435157933.22617.2702990779635839889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/lockdep/core
-    old: 0000000000000000000000000000000000000000
-    new: dd2ea3a0bffdc3e140dd4af085bae7f9f9a08d6d
+  - ref: refs/heads/next
+    old: 50036ad06b7f31f7312b43752185e37cf1d0b663
+    new: 832401c8912680ee56dc5cb6ab101266b3db416a
