@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 02 Apr 2019 19:21:52 -0000
-Message-Id: <160435159161.22617.5758743970709674034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Tue, 02 Apr 2019 19:22:07 -0000
+Message-Id: <160435159169.22617.3857505440320681228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 1b49ea406131c15d0fa20c68d53ca38a6ee82768
-    new: 156f12c237902e57406e6cc3b4961d2e2c522bd0
-  - ref: refs/heads/wip-luks2-reencrypt
-    old: 0681ec71ed6a92702c1e2eb70f57474b38568ea3
-    new: cd33a4918177880c6769d103740c221ae6f519bb
+  - ref: refs/heads/queue-next
+    old: c32b8b024a2d04a6b5c96d8f93708429e6647a39
+    new: a03f2330d5ac96b4acdb6a564713136be7acd63d
