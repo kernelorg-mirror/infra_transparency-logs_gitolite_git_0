@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 02 Apr 2019 15:55:44 -0000
-Message-Id: <160435158962.22617.4182932883893279287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Tue, 02 Apr 2019 16:42:45 -0000
+Message-Id: <160435158969.22617.15472668191139110055@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: 79a3aaa7b82e3106be97842dedfd8429248896e6
-    new: c24b074cfd67907ac48b64487755200bdbf531e1
+  - ref: refs/heads/ceph-5.2
+    old: 9b9b26a948fee84e69673e227ad5e3089c9bcd12
+    new: 71ad228e9606a9da71757ccbe2f7ac86a4b27a2e
