@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Tue, 02 Apr 2019 05:12:27 -0000
-Message-Id: <160435158113.22617.6695464288232955862@gitolite.kernel.org>
+Date: Tue, 02 Apr 2019 05:12:28 -0000
+Message-Id: <160435158123.22617.2926011325835725274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: khilman
 repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
   - ref: refs/heads/to-build
-    old: ee5382da98733c47fdbff5b82fd53abdc405fb7d
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: ee5382da98733c47fdbff5b82fd53abdc405fb7d
