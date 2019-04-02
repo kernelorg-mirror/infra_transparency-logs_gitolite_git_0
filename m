@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 02 Apr 2019 08:05:47 -0000
-Message-Id: <160435158438.22617.2916836320693614279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 02 Apr 2019 08:39:56 -0000
+Message-Id: <160435158449.22617.10485294041757637737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/renesas/i2c/atomic_xfer
-    old: 099c230d410bbc22d61ffa308e92e6592b356641
-    new: 653b54cd0815a1ff9485ead2a0f58ccd22106ae4
+  - ref: refs/heads/x86/asm
+    old: ae37a8cd9b0ad3416d71e54cfaeb3744178189a8
+    new: b5dbb6799e3e5b8ebdce33b52b2d4ec9c66e15fe
