@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Tue, 02 Apr 2019 15:34:52 -0000
-Message-Id: <160435158895.22617.9687513479532115475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 02 Apr 2019 15:36:28 -0000
+Message-Id: <160435158903.22617.7957693703019762886@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bentiss
-repo: pub/scm/linux/kernel/git/hid/hid
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/for-5.2/core
-    old: 58e75155009cc800005629955d3482f36a1e0eec
-    new: a025a18fecd4429f4ca66b1746001263c052ecbb
+  - ref: refs/heads/master
+    old: d10a2490b1fabf45f1f5bba94f84e14280d1110f
+    new: 05484bdb73c529b6cbcbcdd90d8d8d6656ef07cc
