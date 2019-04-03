@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Wed, 03 Apr 2019 13:38:25 -0000
-Message-Id: <160435160436.22617.17859884377354732705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Wed, 03 Apr 2019 13:48:26 -0000
+Message-Id: <160435160444.22617.4753631429219443008@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/next
-    old: a02f790d549580a1f4128dbfd8dfb2924f2e72ed
-    new: a693dc64667784967b4f255e117a2508b4966e0a
+  - ref: refs/heads/bitfield
+    old: 78c110a7ea2448404931b7983ed08dccda3a23ba
+    new: 2d5ded74933656c76aeee9d8fed87064e3d8d56e
