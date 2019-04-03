@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 03 Apr 2019 15:06:15 -0000
-Message-Id: <160435160604.22617.11887820273774648387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 03 Apr 2019 15:15:33 -0000
+Message-Id: <160435160611.22617.12442940921660047471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 196b4ce57d1612ca03be3c7f14bfb6b0740c5c53
-    new: 6734b2973565e36659e97e12ab0d0faf1d9f3fbe
+  - ref: refs/heads/master
+    old: f5d547676ca068e10934687f59ac1e798eaae87a
+    new: 3eed52842b9fd291233c15f65fed34c5d3241183
