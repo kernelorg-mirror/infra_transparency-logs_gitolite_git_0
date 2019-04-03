@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Wed, 03 Apr 2019 10:17:26 -0000
-Message-Id: <160435160184.22617.17901907942504171331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 03 Apr 2019 10:33:30 -0000
+Message-Id: <160435160194.22617.9988642992116831535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/ib-backlight-drm-v5.2
-    old: 0000000000000000000000000000000000000000
-    new: 76304964341be0f35360a11bb160edd913e9be5b
+  - ref: refs/heads/sched/urgent
+    old: 06ec5d30e8d57b820d44df6340dcb25010d6d0fa
+    new: 0e9f02450da07fc7b1346c8c32c771555173e397
