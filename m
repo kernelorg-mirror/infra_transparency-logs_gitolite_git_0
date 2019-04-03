@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 03 Apr 2019 23:30:59 -0000
-Message-Id: <160435161319.22617.15519266591504836935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 03 Apr 2019 23:32:31 -0000
+Message-Id: <160435161328.22617.15508110642667430887@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
+  - ref: refs/heads/for-linus
+    old: c01908a14bf735b871170092807c618bb9dae654
+    new: bf2a7ca39fd3ab47ef71c621a7ee69d1813b1f97
   - ref: refs/heads/master
-    old: e83b9f55448afce3fe1abcd1d10db9584f8042a6
-    new: cc441a69486bbeda9b99438246720c8214781255
+    old: 6d3a41ab0c37320068e28e1f9b45e4304bb30db0
+    new: a5f50c501321249d67611353dde6d68d48c5b959
+  - ref: refs/heads/next
+    old: 6d3a41ab0c37320068e28e1f9b45e4304bb30db0
+    new: a5f50c501321249d67611353dde6d68d48c5b959
