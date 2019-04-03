@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Wed, 03 Apr 2019 10:13:57 -0000
-Message-Id: <160435160159.22617.8956089414357249070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
+Date: Wed, 03 Apr 2019 10:14:54 -0000
+Message-Id: <160435160170.22617.14160255685839571395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: lee
+repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/heads/pending
-    old: 46025787e91ba6ec85b3dfe25206ae3ee2f36cbf
-    new: 9419820c37f3a6b7c080797997094326a5eef151
-  - ref: refs/tags/iwlwifi-next-sent-for-review-2019-04-03
-    old: 0000000000000000000000000000000000000000
-    new: 9419820c37f3a6b7c080797997094326a5eef151
+  - ref: refs/heads/for-backlight-next
+    old: cec2b18832e26bc866bef2be22eff4e25bbc4034
+    new: a6d6a589cb09bda5f3828715510360ebfd6b536b
