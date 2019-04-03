@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 03 Apr 2019 08:54:50 -0000
-Message-Id: <160435160062.22617.1502293958339798980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 03 Apr 2019 09:00:47 -0000
+Message-Id: <160435160073.22617.6425094620470017520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/renesas-arm64-dt-for-v5.2
+  - ref: refs/heads/for-next-next
     old: 0000000000000000000000000000000000000000
-    new: b9d3b273ed929ace1cf4beafbe3f7bc0883a5647
+    new: 19f0d0743f64b263049188758625e3b470f36f9b
