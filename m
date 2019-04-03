@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 03 Apr 2019 21:01:09 -0000
-Message-Id: <160435161240.22617.13946458989751447671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 03 Apr 2019 21:01:33 -0000
+Message-Id: <160435161250.22617.9656347566360013380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 79a3aaa7b82e3106be97842dedfd8429248896e6
-    new: 9b0a9982d8b465e0394db10f15ba53f1a8d60e21
-  - ref: refs/heads/i2c/for-next
-    old: 35b45227af572360a9b3c8f9895d14950fe6a421
-    new: fd99dfc48e67698e432ff7fddd45b32b91ff913a
+  - ref: refs/heads/clk-parent-rewrite
+    old: d052e6bb499a18164ddca793a37a85b1b8c4cc20
+    new: 8065c6b765091e177d1d90b1fb6462aa4437b8c0
