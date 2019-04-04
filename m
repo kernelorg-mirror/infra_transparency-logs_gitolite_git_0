@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Thu, 04 Apr 2019 08:05:26 -0000
-Message-Id: <160435161834.22617.6007312350631199457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 04 Apr 2019 08:16:11 -0000
+Message-Id: <160435161841.22617.13828642812090278585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/j1939-individual
-    old: 4f153d03eff0233bb8474593ca378db66b3e7a93
-    new: e376317fe76da7c479d2d212717d3bd1fd3435e1
+  - ref: refs/heads/for-5.1
+    old: 7297ba6c74c5b9e78d8e936af82eecfcf7d32dfb
+    new: 86a7b6ffd90095d81d9fa0d8b48955b7c83b2e2f
+  - ref: refs/heads/for-5.2
+    old: 8a1d95c393d971e624fc28f11516b0bc3a7fa706
+    new: b126fc07328749269021ac53173f9afdd6947248
