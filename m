@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 04 Apr 2019 14:50:02 -0000
-Message-Id: <160435162329.22617.979556129199320404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 04 Apr 2019 14:55:46 -0000
+Message-Id: <160435162339.22617.8661550079034806481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/for-linus
-    old: 58ccd2d31e502c37e108b285bf3d343eb00c235b
-    new: bcc816dfe51ab86ca94663c7b225f2d6eb0fddb9
   - ref: refs/heads/master
-    old: 8ed86627f715eacbd6db6862f9499d6d96ea4ad6
-    new: 145f47c7381d43c789cbad55d4dbfd28fc6c46a4
+    old: b9fdba531f311023506b2e1ab4f47352c1cc9f99
+    new: 64df539a27b7a3000a8c03fa96dfc62ea1ea8b39
