@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
 Date: Thu, 04 Apr 2019 13:58:11 -0000
-Message-Id: <160435162276.22617.17154750679926430456@gitolite.kernel.org>
+Message-Id: <160435162287.22617.8280812903896712973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/ceph-5.2
-    old: e050d48c24fc807ceaae831fc3f370f0ab2862b2
-    new: a3dd14561b932fbb2240ac3bdfaaa2e73755c419
+  - ref: refs/heads/for-5.2
+    old: b126fc07328749269021ac53173f9afdd6947248
+    new: e04232c38190ec4485c62ceff94cf2b1c0caba20
