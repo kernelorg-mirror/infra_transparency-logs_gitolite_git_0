@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 05 Apr 2019 13:52:18 -0000
-Message-Id: <160435163906.22617.14463057445609150685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 05 Apr 2019 14:09:04 -0000
+Message-Id: <160435163914.22617.13415422896650474562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/netlink-policy-export
-    old: 334240a63c7e6da8be21a0c469751afe72e73ef0
-    new: 72ec977561e9b5e1c4d26b5b9f5205a0e1299157
+  - ref: refs/heads/syscalls
+    old: d2accbf56bc4d0fde0a03237f1786ba681b495d9
+    new: 32d92586629a8b3637a3c9361709818e25f327ad
