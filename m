@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Sun, 07 Apr 2019 20:16:18 -0000
-Message-Id: <160435165712.22617.17054892844043991209@gitolite.kernel.org>
+Date: Sun, 07 Apr 2019 20:16:28 -0000
+Message-Id: <160435165722.22617.4714219855462516122@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,63 +11,9 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/moo
+  - ref: refs/heads/immutable-files
     old: 0000000000000000000000000000000000000000
-    new: bf017fe25f72beff0e323c47ef4c327216eadc2a
-  - ref: refs/tags/iomap-4.20-fixes-1
+    new: 55eb8b32a47a67a80d333edd92f4a39f0fc36610
+  - ref: refs/tags/immutable-files_2019-04-07
     old: 0000000000000000000000000000000000000000
-    new: bcb0f6eaf47aef40691f816a7e3f867804e95d4f
-  - ref: refs/tags/iomap-4.21-merge-1
-    old: 0000000000000000000000000000000000000000
-    new: f9cf1b59b75b28918f6dc58060f0f5888aa85af4
-  - ref: refs/tags/iomap-4.21-merge-2
-    old: 0000000000000000000000000000000000000000
-    new: f0bbc148aad349a4f1509cf0d5bfee9191456443
-  - ref: refs/tags/iomap-4.21-merge-3
-    old: 0000000000000000000000000000000000000000
-    new: 98070e74461b2423911e4e9d6d31d79ec6841d38
-  - ref: refs/tags/iomap-5.0-fixes-1
-    old: 0000000000000000000000000000000000000000
-    new: be8e2dcb3e9b8a2e0ed4b8ab02f4090f615703ae
-  - ref: refs/tags/moo_2019-04-07
-    old: 0000000000000000000000000000000000000000
-    new: c8995e6ca62dfcbff657b881bcfc4318bdff5025
-  - ref: refs/tags/xfs-4.20-fixes-1
-    old: 0000000000000000000000000000000000000000
-    new: 75ee4c97e2e67967aebbea1d80caeea0a4fc3ea0
-  - ref: refs/tags/xfs-4.20-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: 65eca5a16562e7f86cf29de05236cf6527dae6a4
-  - ref: refs/tags/xfs-4.20-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: 474a21af57e30c4444287bd345b9ac176d0ef80d
-  - ref: refs/tags/xfs-4.21-merge-1
-    old: 0000000000000000000000000000000000000000
-    new: d4d7f79686b674d15fc333a78dbf3aafb7ca16a9
-  - ref: refs/tags/xfs-4.21-merge-2
-    old: 0000000000000000000000000000000000000000
-    new: 629c381b23fbb2cbf38d1fa28b1ed205e45c2d41
-  - ref: refs/tags/xfs-4.21-merge-3
-    old: 0000000000000000000000000000000000000000
-    new: 02c241aab708248da4435808d1226a2b0d9fba8b
-  - ref: refs/tags/xfs-5.0-fixes-1
-    old: 0000000000000000000000000000000000000000
-    new: 0e498cd67e67e03c8bd39340bf62201c4e04df6c
-  - ref: refs/tags/xfs-5.1-fixes-1
-    old: 0000000000000000000000000000000000000000
-    new: 2159052d7e5dd47b667cea9ad262ab4b459ff92b
-  - ref: refs/tags/xfs-5.1-merge-1
-    old: 0000000000000000000000000000000000000000
-    new: 95489fc2945b2e06e9fa3a429957fc7e08c5c841
-  - ref: refs/tags/xfs-5.1-merge-2
-    old: 0000000000000000000000000000000000000000
-    new: 16c46536e8beaa0e4b94a71e98bf1e26f17a5f08
-  - ref: refs/tags/xfs-5.1-merge-3
-    old: 0000000000000000000000000000000000000000
-    new: 16079436ec22386aad5a6fa2b51d59a25c4d15a5
-  - ref: refs/tags/xfs-5.1-merge-4
-    old: 0000000000000000000000000000000000000000
-    new: 2ac87ea19d517028aa61cce267752fa3d453f762
-  - ref: refs/tags/xfs-5.1-merge-5
-    old: 0000000000000000000000000000000000000000
-    new: e6da83fcd9478d72119ed7483f1e1266239357e7
+    new: b3f2000c08ccfaf721a234a24e80ba6d1a1cca77
