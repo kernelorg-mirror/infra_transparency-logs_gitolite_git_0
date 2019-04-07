@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sun, 07 Apr 2019 18:42:20 -0000
-Message-Id: <160435165620.22617.16230452634366532385@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Sun, 07 Apr 2019 18:48:28 -0000
+Message-Id: <160435165630.22617.6543140431303183079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/for-next
-    old: 397eb487dc2b7138389e9bb62977a140e19b9b93
-    new: dcc7eda1300678c95c58f7878afea92a844b29ec
+  - ref: refs/tags/lm3532-driver-improvements
+    old: 1d50b7b31377000a679617e0ee75d0cddf430511
+    new: 0000000000000000000000000000000000000000
