@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 08 Apr 2019 17:13:54 -0000
-Message-Id: <160435166963.22617.8982531211762439935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 08 Apr 2019 17:14:34 -0000
+Message-Id: <160435166970.22617.15516917426799066167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/omap-for-v5.2/ti-sysc
+  - ref: refs/heads/for_next_qspi_reset_control
     old: 0000000000000000000000000000000000000000
-    new: d80caf9516a52d5d39dcedd439427ae056ae8a91
+    new: 08c60a488f675c3dbddd1f5bcd0d7dce2d05f117
