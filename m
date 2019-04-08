@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Mon, 08 Apr 2019 08:07:37 -0000
-Message-Id: <160435166130.22617.2932003527606998070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 08 Apr 2019 08:16:09 -0000
+Message-Id: <160435166139.22617.13972908820195803710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/rtc-next
-    old: 73f28f714a8fd0ecb692a225bb7a5979d902ecb5
-    new: 43dae505dae6ac86105fedb5e2ee3530e6aa1770
+  - ref: refs/heads/sunxi/dt64-for-5.2
+    old: ff8866b0c0ef0a3a6f0c91a9301c70f76d0e407d
+    new: fcf041fbacbc205bfadf50b68ad550f26e1568f3
+  - ref: refs/heads/sunxi/for-next
+    old: 49d6071ddb52291d36d6dc87e21ab21e7e369c13
+    new: 7c9914fd4a8046626b870178b88d4960c8d984cc
