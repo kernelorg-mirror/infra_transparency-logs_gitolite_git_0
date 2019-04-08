@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 08 Apr 2019 20:28:08 -0000
-Message-Id: <160435167226.22617.10808729185995493447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Mon, 08 Apr 2019 20:34:13 -0000
+Message-Id: <160435167236.22617.7959647136581185085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: 3874a38c8b9b1cf5fcd4de551f0618a9a50d5577
-    new: 17aff5b007e9181abf9371b5caf39169da84d184
+  - ref: refs/heads/devel
+    old: fea2f97279f4ef17243e4aa7003b63affffbb846
+    new: 4779a066e71dee0784e09eeebb57dcd56cb7c7f6
