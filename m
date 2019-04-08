@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Mon, 08 Apr 2019 16:02:24 -0000
-Message-Id: <160435166817.22617.3683877035847375440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 08 Apr 2019 16:05:54 -0000
+Message-Id: <160435166827.22617.15201440844727352713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/for-next
-    old: 67b7187b473763c4af8029809a6958ce7d1c299f
-    new: 399eeb610d63bf2c785047de370ebdd5cf4f1779
+  - ref: refs/heads/wip/jgg-for-next
+    old: 7992131a61ef69367ab22199ebdc3d9c2349dd23
+    new: 0000000000000000000000000000000000000000
