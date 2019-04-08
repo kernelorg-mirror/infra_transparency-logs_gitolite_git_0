@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 08 Apr 2019 21:06:47 -0000
-Message-Id: <160435167287.22617.1229942431433934666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Mon, 08 Apr 2019 21:12:20 -0000
+Message-Id: <160435167297.22617.15138248154166604594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: 243bbc64802e780f5e14e87dbda9b824ac51ddb6
-    new: 4e76105b74c1fe63409864f12b042478c089e02c
-  - ref: refs/tags/for_linus
-    old: 46127cb77a60dabe41acff621f4fe096a7d96306
-    new: 40b170a5037af251c339da81ce6e2e3569738f77
+  - ref: refs/heads/ceph-5.2
+    old: 553e5f985fa61d84a6c47a71d0a8a8bb63b2be7f
+    new: d340ac5ee28944c9fa69c25254ecfdcd6fd7cc10
