@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 08 Apr 2019 12:43:32 -0000
-Message-Id: <160435166464.22617.5111785330697101391@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 08 Apr 2019 12:46:54 -0000
+Message-Id: <160435166472.22617.6099732356218919154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/tags/for_linus
-    old: f160df290ed122bb3ace5e3b14bf736d331da174
-    new: 46127cb77a60dabe41acff621f4fe096a7d96306
+  - ref: refs/heads/master
+    old: ab60633c7136c300f15a390f3469d7c4be15a055
+    new: b1a33646db81209b096a13fe51d4888353258c63
