@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 08 Apr 2019 11:00:54 -0000
-Message-Id: <160435166325.22617.6067905758246550377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 08 Apr 2019 11:00:20 -0000
+Message-Id: <160435166332.22617.13622627482382149711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 059444629f36011006fd3f53922c1004052f0e80
-    new: 4f6855a939f2b846221613fd78181392a77124cc
-  - ref: refs/heads/linux-next
-    old: d86fde4fb00d9e124bbf693b2c47219d7f394142
-    new: 10be187a52e6bab751cc955ba6433ec831c70fff
-  - ref: refs/heads/master
-    old: 79a3aaa7b82e3106be97842dedfd8429248896e6
-    new: 15ade5d2e7775667cf191cf2f94327a4889f8b9d
-  - ref: refs/heads/testing
-    old: d86fde4fb00d9e124bbf693b2c47219d7f394142
-    new: 10be187a52e6bab751cc955ba6433ec831c70fff
+  - ref: refs/heads/devel
+    old: 94043f805a7db427f6dc70b2503cb718929d16be
+    new: 07f4c4bd90b95d7d28a57d5f189fc48d8755c38e
+  - ref: refs/tags/renesas-devel-20190408-v5.1-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 549507179d7c61938d20ca90e49a6c7aa31446af
+  - ref: refs/tags/v5.1-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 1f3a6c30348e2205f75969e38c02f7d211fa01a9
