@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 09 Apr 2019 20:36:59 -0000
-Message-Id: <160435168851.22617.16429822208947045063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 09 Apr 2019 20:51:58 -0000
+Message-Id: <160435168862.22617.598128459202668303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/panfrost-rebase-v3
-    old: 0000000000000000000000000000000000000000
-    new: 643b9198b8a2a27a417d8ea0a7413fcede6f3bc7
+  - ref: refs/heads/master
+    old: fd008d1a7a204695f0e5e003af16448bb9c34b7b
+    new: 869e3305f23dfeacdaa234717c92ccb237815d90
