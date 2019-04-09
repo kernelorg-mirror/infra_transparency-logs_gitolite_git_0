@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Tue, 09 Apr 2019 16:32:26 -0000
-Message-Id: <160435168406.22617.18439685933857967257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Tue, 09 Apr 2019 16:43:51 -0000
+Message-Id: <160435168412.22617.17881215556350100520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/heads/master
-    old: c81d535273ed048e8ed0efa8369669881957e173
-    new: 764aa0b88d9556520457f13b38d5cea21600545b
+  - ref: refs/heads/for-linus
+    old: 15ade5d2e7775667cf191cf2f94327a4889f8b9d
+    new: 1b937e8faa87ccfb4b7d5b230796fa67bc8a183b
