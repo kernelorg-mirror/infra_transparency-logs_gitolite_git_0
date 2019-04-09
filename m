@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 09 Apr 2019 20:05:45 -0000
-Message-Id: <160435168788.22617.12009143493332704804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Tue, 09 Apr 2019 20:06:39 -0000
+Message-Id: <160435168798.22617.8433115511500280463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 0000000000000000000000000000000000000000
-    new: 7c75f361988591453641c9ee510eba91e0663484
+  - ref: refs/heads/master
+    old: 75f32a24c7c7441c56656ea8c58f07eb05bf2df6
+    new: b42d77b0bbdab78c1eaae16a85617efc32251a09
