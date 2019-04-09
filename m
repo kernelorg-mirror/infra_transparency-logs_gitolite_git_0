@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 09 Apr 2019 13:13:44 -0000
-Message-Id: <160435168186.22617.7612018146442956638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 09 Apr 2019 13:21:33 -0000
+Message-Id: <160435168196.22617.8810161414719575238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
   - ref: refs/heads/for-next
-    old: 061ccb52d23cfa2cf3195546a21c3a87194db5b7
-    new: 9318d491048764f842457a966fc326101f7ebd7a
-  - ref: refs/heads/master
-    old: 9936328b41ce4bce8f20269dcac8cb476c8d0820
-    new: 869e3305f23dfeacdaa234717c92ccb237815d90
+    old: 377e1eb1008aaf9f381b5a69850528d8131ba364
+    new: 28ca5eadafee2869d50fb25a330d2cf8595d9969
+  - ref: refs/heads/next/soc
+    old: bb2054ada159213d69abfbefc1d8964d443e308a
+    new: 98a3308ea864afa1e42ae546ddbe5e4641f7716c
