@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Tue, 09 Apr 2019 13:21:33 -0000
-Message-Id: <160435168196.22617.8810161414719575238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Tue, 09 Apr 2019 13:22:01 -0000
+Message-Id: <160435168206.22617.12824151395030171640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 377e1eb1008aaf9f381b5a69850528d8131ba364
-    new: 28ca5eadafee2869d50fb25a330d2cf8595d9969
-  - ref: refs/heads/next/soc
-    old: bb2054ada159213d69abfbefc1d8964d443e308a
-    new: 98a3308ea864afa1e42ae546ddbe5e4641f7716c
+  - ref: refs/heads/devel
+    old: f6e564354a01dd943ba92c514ddf386080d7baa4
+    new: 827a108e354db633698f0b4a10c1ffd2b1f8d1d0
+  - ref: refs/heads/for-next/core
+    old: f6e564354a01dd943ba92c514ddf386080d7baa4
+    new: 827a108e354db633698f0b4a10c1ffd2b1f8d1d0
+  - ref: refs/heads/for-next/fixes
+    old: 5a3ae7b314a2259b1188b22b392f5eba01e443ee
+    new: 1e6f5440a6814d28c32d347f338bfef68bc3e69d
