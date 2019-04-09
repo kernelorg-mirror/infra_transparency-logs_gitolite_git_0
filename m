@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 09 Apr 2019 15:50:02 -0000
-Message-Id: <160435168339.22617.564050231632559668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 09 Apr 2019 15:54:35 -0000
+Message-Id: <160435168346.22617.17262993202098962033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-5.2/block
-    old: 636b8fe86bede8c9f797365986b8406ff2183f13
-    new: 0d413829bd20d5563c2c3287479a7348810cb13f
+  - ref: refs/heads/omap-for-v5.2/soc
+    old: 0000000000000000000000000000000000000000
+    new: 72aff4ecf1cb85a3c6e6b42ccbda0bc631b090b3
