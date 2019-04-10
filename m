@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 10 Apr 2019 21:58:26 -0000
-Message-Id: <160435170810.22617.13310904941167535810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Wed, 10 Apr 2019 21:59:57 -0000
+Message-Id: <160435170820.22617.17043344619593382681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: b30b84373df51d57b8aa3892b253d72830eeb4c1
-    new: f9d92d6cddb9a59925fa9fa3d7862ca223d04e2b
+  - ref: refs/heads/next-general
+    old: ecb8e74dac1aaeea4005c9d8f21337f9423f3d8b
+    new: fe9fd2ef383c2f5883fcd3f7adce0de9ce2556ff
