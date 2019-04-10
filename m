@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 10 Apr 2019 06:42:33 -0000
-Message-Id: <160435169263.22617.5130443632755120474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Wed, 10 Apr 2019 06:43:37 -0000
+Message-Id: <160435169274.22617.14582737366634246697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/topic/misc-core-fixes
-    old: 58e224117e101df0a90fa69ed8f32d6e1881c642
-    new: 5d704b0d3b4855734f029337e516b829c473801c
+  - ref: refs/heads/opp/linux-next
+    old: d03564fe3a7c2b9c3d2723550a4d951ab29ab306
+    new: 2f36bde0fc8f1ab79d54bd2caa7c1cf874fd2206
