@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Wed, 10 Apr 2019 15:51:31 -0000
-Message-Id: <160435170015.22617.5102141674067046662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Wed, 10 Apr 2019 15:54:46 -0000
+Message-Id: <160435170025.22617.6187177507210651950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 2cc9637ce825f3a9f51f8f78af7474e9e85bfa5f
-    new: 16222cfb96b02a4a3e38e52012f2a6304850c3c9
+  - ref: refs/heads/dev
+    old: 558c59ff0a50b24abe46d8e7a6e68a69b98fab90
+    new: d1ee107d91119ed426ebe3c9cbcf121499b08733
