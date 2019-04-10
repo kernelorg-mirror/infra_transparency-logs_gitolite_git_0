@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Wed, 10 Apr 2019 19:03:42 -0000
-Message-Id: <160435170627.22617.15064464129505064409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Wed, 10 Apr 2019 19:21:32 -0000
+Message-Id: <160435170636.22617.14417405608795562351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/for-next
-    old: fad9fab975cb9fae651854c811cb07a30bc2b98a
-    new: 74676a8e247a2163a25fb0ef98f17b74fbad9d21
+  - ref: refs/heads/mips-fixes
+    old: 6e3572e83dc3563e3b7e742bcb225b42a60cdaeb
+    new: 1bfb97b9a51901103677a4d1a2386d223c15bc71
