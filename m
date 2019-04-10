@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 10 Apr 2019 06:33:26 -0000
-Message-Id: <160435169251.22617.1937359339503148282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 10 Apr 2019 06:42:33 -0000
+Message-Id: <160435169263.22617.5130443632755120474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/wip-cryptofuzz-vs-generic
-    old: 2818d32f5ccebbe328c96c31d0c6d2832b04c667
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/misc-core-fixes
+    old: 58e224117e101df0a90fa69ed8f32d6e1881c642
+    new: 5d704b0d3b4855734f029337e516b829c473801c
