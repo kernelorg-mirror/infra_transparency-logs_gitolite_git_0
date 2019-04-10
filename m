@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Wed, 10 Apr 2019 06:50:05 -0000
-Message-Id: <160435169293.22617.2633341795378954447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 10 Apr 2019 07:04:07 -0000
+Message-Id: <160435169305.22617.18101840650286977303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/pullreq_20190410
-    old: 0000000000000000000000000000000000000000
-    new: bf8b9bc09106a4fe8dc0d0e6fffbd24cb1973815
+  - ref: refs/heads/master
+    old: 3cd828c75303fd382fe9b82d8faa98a9cfdbbeb0
+    new: 5f91e34fe70283c853bfbf3f31c854157356699c
