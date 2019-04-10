@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 10 Apr 2019 17:41:38 -0000
-Message-Id: <160435170457.22617.17418099250269394493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Wed, 10 Apr 2019 17:46:46 -0000
+Message-Id: <160435170469.22617.13733798046916193359@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/dev
-    old: 33e04e4512797b5e0242f452d0027b096d43d006
-    new: cc253760a2b7c28e46447c574daeb6599789baeb
+  - ref: refs/heads/next-testing
+    old: 708e52ca7134ab5dfa6ec239a4d40527b2f17e30
+    new: 4490364bb7747205920f5d756179c0a1a77b11a9
