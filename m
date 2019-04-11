@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
-Date: Thu, 11 Apr 2019 00:47:59 -0000
-Message-Id: <160435171042.22617.15681568642784806119@gitolite.kernel.org>
+Date: Thu, 11 Apr 2019 00:48:04 -0000
+Message-Id: <160435171049.22617.6139676047035596730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
 changes:
-  - ref: refs/heads/metadir
-    old: 2bd314cf5f943a9212be5f944d284335defc1f7f
-    new: eace42a9d8cc5f3183076e2405d0e3383898015c
-  - ref: refs/tags/metadir_2019-04-10
+  - ref: refs/heads/realtime-rmap
+    old: 53e62f49bbab0446657abc02a940c1282d3840e1
+    new: e97c866a920fc42e2e892d73fdf4743c2394d4d3
+  - ref: refs/tags/realtime-rmap_2019-04-10
     old: 0000000000000000000000000000000000000000
-    new: a52c84c6d17d74b07ac1c56c75be5ef5e5af153f
+    new: a5778b068f4d36568e8b6e8f235d0f3e08a28a86
