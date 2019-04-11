@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Thu, 11 Apr 2019 07:11:17 -0000
-Message-Id: <160435171361.22617.2407709547577041600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 11 Apr 2019 07:45:14 -0000
+Message-Id: <160435171370.22617.18398929498741228907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/ath10k-pending-sdio-usb
-    old: 5d81b78f69830e286cff3a2c17d666e8298a9e35
-    new: 3b4315f1f7b7a43e28fe2c5375431279c50c6d1d
-  - ref: refs/tags/ath10k-pending-sdio-usb-201904110710
-    old: 0000000000000000000000000000000000000000
-    new: 3b4315f1f7b7a43e28fe2c5375431279c50c6d1d
+  - ref: refs/heads/master
+    old: 50bd645b3a21a374dbd0fa8273a5f4e98001fb05
+    new: 7fe126c82c45b780dac4b4e24104a246b22d7683
