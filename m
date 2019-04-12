@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 12 Apr 2019 14:14:57 -0000
-Message-Id: <160435173285.22617.14579703149613794206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 12 Apr 2019 14:14:58 -0000
+Message-Id: <160435173298.22617.18014412876145514877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for-next/fixes
-    old: 1e6f5440a6814d28c32d347f338bfef68bc3e69d
-    new: 045afc24124d80c6998d9c770844c67912083506
-  - ref: refs/tags/arm64-fixes
-    old: db9be232476e40a9f2abf6a096c063629e7a296f
-    new: e4c06bae64710d906391447840bb731558f0855e
+  - ref: refs/heads/kconfig
+    old: 79a3aaa7b82e3106be97842dedfd8429248896e6
+    new: b63e37bc9ec4b47a1ffc06bdb631594161758f0f
