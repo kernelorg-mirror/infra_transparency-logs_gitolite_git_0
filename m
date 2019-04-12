@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Fri, 12 Apr 2019 12:00:03 -0000
-Message-Id: <160435173142.22617.15093324117388129975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Fri, 12 Apr 2019 12:21:30 -0000
+Message-Id: <160435173149.22617.11232975230668742904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/mmc-v5.1-rc2
+  - ref: refs/heads/ath10k-pending-sdio-usb
+    old: 3b4315f1f7b7a43e28fe2c5375431279c50c6d1d
+    new: 17650ecc3491f40190de7ac3acaa9638574dae16
+  - ref: refs/tags/ath10k-pending-sdio-usb-201904121221
     old: 0000000000000000000000000000000000000000
-    new: 82cad4ef7b91bcb72a0b134621118a3c958a59a4
-  - ref: refs/tags/v5.1-rc3
-    old: 0000000000000000000000000000000000000000
-    new: e40bc7462f998035ea03e93daab2e5b27ed22149
-  - ref: refs/tags/v5.1-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 1f3a6c30348e2205f75969e38c02f7d211fa01a9
+    new: 17650ecc3491f40190de7ac3acaa9638574dae16
