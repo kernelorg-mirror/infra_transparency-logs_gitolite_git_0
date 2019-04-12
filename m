@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 12 Apr 2019 10:15:46 -0000
-Message-Id: <160435173044.22617.12773626074170250094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 12 Apr 2019 10:16:53 -0000
+Message-Id: <160435173052.22617.328928356310256050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/spi-bpw-is-supported
-    old: 0000000000000000000000000000000000000000
-    new: d5a3a369e69896e20d5f06ee326b9125e21c2566
+  - ref: refs/heads/irq-urgent-for-linus
+    old: 93417a3fda2060f2a34e3341904024c5b6980d1f
+    new: 325aa19598e410672175ed50982f902d4e3f31c5
