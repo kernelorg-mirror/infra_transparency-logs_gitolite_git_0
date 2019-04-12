@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 12 Apr 2019 14:12:23 -0000
-Message-Id: <160435173267.22617.15379777447392370658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 12 Apr 2019 14:14:47 -0000
+Message-Id: <160435173275.22617.2003332023091423286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/pci/aer
-    old: 0000000000000000000000000000000000000000
-    new: 31f996efbd5a7825f4d30150469e9d110aea00e8
+  - ref: refs/heads/kbuild
+    old: a788b2ed81abeb949325fd50d7527f45203c1b21
+    new: 83da1bed86cdfe3abb2a33c36a2a5aaf5f390ef6
