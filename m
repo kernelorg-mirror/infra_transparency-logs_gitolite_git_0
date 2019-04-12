@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Fri, 12 Apr 2019 20:13:32 -0000
-Message-Id: <160435173834.22617.17838713816766446254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 12 Apr 2019 20:29:00 -0000
+Message-Id: <160435173844.22617.3900235343968311511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/ofono/ofono
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/1.29
-    old: 0000000000000000000000000000000000000000
-    new: b28a7b73b40c01de7fe835db1ad5eee4e9d9e2c7
+  - ref: refs/heads/v5.2-armsoc/dts32
+    old: 90b9457288c70e91ca8de06f161c15c628c78d22
+    new: 356150e86d75653d1f679c6ef583144b26d0a686
