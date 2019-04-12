@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Fri, 12 Apr 2019 09:59:58 -0000
-Message-Id: <160435173037.22617.8181894690074916531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 12 Apr 2019 10:15:46 -0000
+Message-Id: <160435173044.22617.12773626074170250094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/pci/mediatek
-    old: 6be22343cc546b46402869668da453d56921c14e
-    new: 258f250fc5f7f11dec00fc267a0424dd2a0fa8f4
+  - ref: refs/tags/spi-bpw-is-supported
+    old: 0000000000000000000000000000000000000000
+    new: d5a3a369e69896e20d5f06ee326b9125e21c2566
