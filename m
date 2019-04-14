@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 14 Apr 2019 10:07:25 -0000
-Message-Id: <160435174649.22617.6625609742858998306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Sun, 14 Apr 2019 10:23:24 -0000
+Message-Id: <160435174660.22617.16054311164321018350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 changes:
-  - ref: refs/heads/testing
-    old: a6af124374e17144ae23aae9afa73afcd49fba05
-    new: fc1038a5fda5078b838ecc9332484656198cc8c8
+  - ref: refs/heads/next
+    old: bfeffd155283772bbe78c6a05dec7c0128ee500c
+    new: 4abbd783d126cabfc20d1b8d50b1d5026b5cba09
