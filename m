@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Mon, 15 Apr 2019 12:00:55 -0000
-Message-Id: <160435176024.22617.5093545162887963678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 15 Apr 2019 12:13:38 -0000
+Message-Id: <160435176032.22617.14127395576168408356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/microcode_fixes_for-3.21
-    old: 961cdc57c54db6676920d42ede6a9d2f4930274c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ras_for_3.14
-    old: 79e4c72a88deff5aabe8de2964fe6f9a79bb6d5a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ras_for_3.19
-    old: d84f595a9c41e7b3659810618d1844c1a6851be7
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 51115571b670ad395e6a303bc4aa677addd39f2d
+    new: d077f5117aae836e58d83e6ef70fa1dcc006e57e
