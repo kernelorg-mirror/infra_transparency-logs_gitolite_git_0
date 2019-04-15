@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Mon, 15 Apr 2019 13:49:31 -0000
-Message-Id: <160435176170.22617.4409086289359448160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
+Date: Mon, 15 Apr 2019 13:54:33 -0000
+Message-Id: <160435176180.22617.2461417060851506037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: gustavoars
+repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
-  - ref: refs/heads/for-5.2
-    old: 86e43b604a1e5ea257e6c285a94ecb78abe4e03e
-    new: d31f3e555532793b00e168cbe5e302d231fc0f77
+  - ref: refs/heads/for-next/kspp
+    old: 9aa96be42c01e86b765c1b9fd4d638097bab04d7
+    new: 322b38ce3dd6458b92ee25acee68c973281dbbde
