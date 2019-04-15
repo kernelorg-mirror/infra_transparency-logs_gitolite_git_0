@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Mon, 15 Apr 2019 02:05:38 -0000
-Message-Id: <160435175222.22617.8137618294971557138@gitolite.kernel.org>
+Date: Mon, 15 Apr 2019 02:05:42 -0000
+Message-Id: <160435175230.22617.368765706631144538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/merged-completions
-    old: a6049f2ba6023f372e6a179bbeb9d824975e7bf0
-    new: 3e81dd7f1370776c98a08cc6134bc1efecbf9beb
-  - ref: refs/tags/merged-completions_2019-04-14
+  - ref: refs/heads/stale-exposure
+    old: 29a0d8601ea9c2c1daed2e5e78a8f6def2821d19
+    new: 573842146184b3bbd3da7e179d5fd0d6e4feec28
+  - ref: refs/tags/stale-exposure_2019-04-14
     old: 0000000000000000000000000000000000000000
-    new: d29ddefae3e2c7f7339d094a95ebc1bf89f5bfc5
+    new: f6cfea1e97d0449ae1b1152ca94ce739b6cb66b8
