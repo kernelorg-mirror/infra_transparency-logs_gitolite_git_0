@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Mon, 15 Apr 2019 11:07:24 -0000
-Message-Id: <160435175890.22617.14265251278368435575@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 15 Apr 2019 11:10:33 -0000
+Message-Id: <160435175898.22617.6919425174579940325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 610cd4eadec4f97acd25d3108b0e50d1362b3319
-    new: dc4060a5dc2557e6b5aa813bf5b73677299d62d2
-  - ref: refs/heads/iwlwifi-mvm-lock
-    old: 0000000000000000000000000000000000000000
-    new: 59ad538f988f8c1a6f2c006ceeb99933eddbcd9a
+    old: 9f35c6275cb1b6f4c134cc6bc338a4a0ecfe7b0a
+    new: 1c573d6f2a4b226658b0522fd808ad22ebc154dc
