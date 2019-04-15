@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Mon, 15 Apr 2019 10:15:56 -0000
-Message-Id: <160435175815.22617.5672616845510082670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 15 Apr 2019 10:31:35 -0000
+Message-Id: <160435175822.22617.661071619681485594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/testing
-    old: c9500d7b7de8ff6ac88ee3e38b782889f1616593
-    new: e54d1527658f2226c1f63d6fb76fa9b97d1c3947
+  - ref: refs/heads/pu
+    old: 2d68cbfdd46869290e68b98e9f519c9fe030af5d
+    new: 73b98661a3306977f9dc6996d1955cd972561db4
