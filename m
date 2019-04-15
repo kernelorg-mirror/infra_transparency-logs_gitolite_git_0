@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Mon, 15 Apr 2019 21:30:27 -0000
-Message-Id: <160435176884.22617.388223040554710112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Mon, 15 Apr 2019 21:38:31 -0000
+Message-Id: <160435176892.22617.17408875356300179085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
   - ref: refs/heads/for-next
-    old: df68c44c720ae6415cb1f0c0d9a2e9893f3b1765
-    new: 7d90fcc14a25b1ba715427f2af706809bb56a6f4
+    old: d9a3f2b2a31b9d73e5e31efb1363f8820681299d
+    new: ce6846c027afd75b89f1596ade9c93c06a994985
