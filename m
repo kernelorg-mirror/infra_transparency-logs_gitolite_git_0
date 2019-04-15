@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 15 Apr 2019 13:47:15 -0000
-Message-Id: <160435176160.22617.14176706083939824039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Mon, 15 Apr 2019 13:49:31 -0000
+Message-Id: <160435176170.22617.4409086289359448160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/hwmon-next
-    old: f9496334a9b3b7935de532ac16e427d322074936
-    new: ba70c6efbe47e110100ac9b22987494d4728a0e3
+  - ref: refs/heads/for-5.2
+    old: 86e43b604a1e5ea257e6c285a94ecb78abe4e03e
+    new: d31f3e555532793b00e168cbe5e302d231fc0f77
