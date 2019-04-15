@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Mon, 15 Apr 2019 15:18:53 -0000
-Message-Id: <160435176271.22617.17866254691866504238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 15 Apr 2019 15:30:58 -0000
+Message-Id: <160435176281.22617.3564657935596456803@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-usb-next
-    old: 28bb86268662bd42b7a64837373c27b9aa74a919
-    new: 27d5461b87742f74301706d9f26d8fc84ebff830
+  - ref: refs/heads/omap-for-v5.2/dt-am3
+    old: 33ef1394a97db67118f1e1c2edd3acb6f6782adb
+    new: e5b258e53e58a3afd228bbef4d376c7a470cfa58
