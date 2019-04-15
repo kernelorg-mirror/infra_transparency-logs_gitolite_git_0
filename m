@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Mon, 15 Apr 2019 02:05:28 -0000
-Message-Id: <160435175204.22617.16174832981489014598@gitolite.kernel.org>
+Date: Mon, 15 Apr 2019 02:05:33 -0000
+Message-Id: <160435175215.22617.11242607851277864496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,9 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/xfs-5.2-merge
-    old: c586f1138a54c746e20892d5b43025dfcc616130
-    new: 2aa7273196f7b0db6bb134b7dcae3e9bb7d012bb
-  - ref: refs/tags/v5.1-rc5
+  - ref: refs/heads/immutable-files
+    old: c7b92e81187b982e97a593537c40a41c01a7e7f3
+    new: 2de65608fc98b3b62e19318ec1321c1bdcbd2498
+  - ref: refs/tags/immutable-files_2019-04-14
     old: 0000000000000000000000000000000000000000
-    new: e55675cb6f80500a8aa6db808643f8b66a84bd38
-  - ref: refs/tags/xfs-5.2-merge_2019-04-14
-    old: 0000000000000000000000000000000000000000
-    new: 851953935209b3e7a74a8a9befb2915aae6b522a
+    new: e1390a7488cdfd034f1e6308a63f48406d98212a
