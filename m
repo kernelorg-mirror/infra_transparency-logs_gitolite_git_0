@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 15 Apr 2019 11:06:41 -0000
-Message-Id: <160435175883.22617.15328964724952194766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Mon, 15 Apr 2019 11:07:24 -0000
+Message-Id: <160435175890.22617.14265251278368435575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
   - ref: refs/heads/master
-    old: 8302b2009a5584c7503ff4c63eaf9f701836b46f
-    new: 7bd44e8adeb8fbfa525778d3636b81555a448ca5
+    old: 610cd4eadec4f97acd25d3108b0e50d1362b3319
+    new: dc4060a5dc2557e6b5aa813bf5b73677299d62d2
+  - ref: refs/heads/iwlwifi-mvm-lock
+    old: 0000000000000000000000000000000000000000
+    new: 59ad538f988f8c1a6f2c006ceeb99933eddbcd9a
