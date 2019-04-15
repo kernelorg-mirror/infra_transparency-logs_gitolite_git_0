@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 15 Apr 2019 09:02:10 -0000
-Message-Id: <160435175651.22617.3263067690675268736@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Mon, 15 Apr 2019 09:04:32 -0000
+Message-Id: <160435175661.22617.1829473770988303153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/sunxi/dt-for-5.2
-    old: 22f88e311399d4f68abc662934253f553edb18f2
-    new: 635e1e78a6857abc6b09c337fb962f86fbefd3a8
-  - ref: refs/heads/sunxi/dt64-for-5.2
-    old: 8fe62f1286311762ecc0066d3a7c7ea5042a5c32
-    new: 7cf875be2fed79fcfbbe3f08beac3709c7ca9b45
-  - ref: refs/heads/sunxi/for-next
-    old: 3aacbf7dc76370819fa171c1e79270444004baf1
-    new: 202fcc634b842b71db10b889111f45805ce6da62
-  - ref: refs/heads/sunxi/h3-h5-for-5.2
-    old: 88a20adde5f63407a40fe6907766d9c1ddc8b173
-    new: 8558c6e21ceb359b7293386fc497ed8d8bc85c13
+  - ref: refs/heads/for-5.2/u2fzero
+    old: 42337b9d4d958daae266dc455a54e3b9f157862a
+    new: e252e0e0028167ea3d1eafa99c2ff9f62c444b0a
+  - ref: refs/heads/for-next
+    old: afec0e7f9c0db4e1ee0b620d2480f3759273e9e1
+    new: 6659efec5011b7189019c744cda3be0deb17ad19
