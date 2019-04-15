@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 15 Apr 2019 15:51:12 -0000
-Message-Id: <160435176335.22617.7979447203789741487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 15 Apr 2019 15:52:31 -0000
+Message-Id: <160435176346.22617.11192787892175098468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/clone_pidfd_anon_inode_v0
-    old: 598fe3e0693a1867047971b2b24e1334b827faf6
-    new: 38439da40686a70b86d162de0d64da027ab39225
+  - ref: refs/tags/omap-for-v5.2/dt-ti-sysc-signed
+    old: 0000000000000000000000000000000000000000
+    new: 48485d40c537fcad44cf29adcf2c4136cc921306
