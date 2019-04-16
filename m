@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
-Date: Tue, 16 Apr 2019 15:00:22 -0000
-Message-Id: <160435178688.22617.8354133892924814326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Tue, 16 Apr 2019 15:06:55 -0000
+Message-Id: <160435178696.22617.7177136493862476312@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/wq
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/for-5.2
-    old: 24acfb71822566e4d469b4992a7b3b9f873e0083
-    new: 9c9d1f3fc41e4c6f279632043d16e8c4de3cafb4
-  - ref: refs/heads/for-next
-    old: 24acfb71822566e4d469b4992a7b3b9f873e0083
-    new: 9c9d1f3fc41e4c6f279632043d16e8c4de3cafb4
+  - ref: refs/heads/clone_pidfd_anon_inode_v1
+    old: 0000000000000000000000000000000000000000
+    new: ad501940a7a4ad0bdaaee02e057f52bd33e87ffa
