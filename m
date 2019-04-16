@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 16 Apr 2019 18:44:16 -0000
-Message-Id: <160435179076.22617.15353001225248995378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Tue, 16 Apr 2019 18:53:46 -0000
+Message-Id: <160435179083.22617.16732778820516327262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/usb-testing
-    old: 56478b0d9f5d0ce5e0db892c3ff6738dd72a27f4
-    new: 747668dbc061b3e62bc1982767a3a1f9815fcf0e
+  - ref: refs/heads/v5.2/dt64
+    old: 45b72126022923ebdcd9f9b58af1ff47f73452fa
+    new: 659f2563d323b09ca12b0e70bb6a50c1b25af3ee
