@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Tue, 16 Apr 2019 12:07:55 -0000
-Message-Id: <160435178423.22617.16083892890180830410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Tue, 16 Apr 2019 12:28:07 -0000
+Message-Id: <160435178429.22617.15341848334890221496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/devel
-    old: e2391be19290ae194595ca007bcabbbd63ef647c
-    new: 2332f83df2b4242ddf89f07ce82854921cff4a31
-  - ref: refs/heads/master
-    old: fd008d1a7a204695f0e5e003af16448bb9c34b7b
-    new: 618d919cae2fcaadc752f27ddac8b939da8b441a
-  - ref: refs/heads/next_master
-    old: ac5b84a1ffe93c9fb882c0f2bdfac1c33077b920
-    new: de3c659c83ce88d495f2a36397071fdd0a337345
+  - ref: refs/heads/for-next
+    old: d0d85ba55d62b334ac9f5d6d2e511e4855e87b23
+    new: db73037d863b2ee1ff73cd9816b061afde23838d
