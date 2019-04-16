@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Tue, 16 Apr 2019 09:01:28 -0000
-Message-Id: <160435178028.22617.14597866307689362150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 16 Apr 2019 09:02:20 -0000
+Message-Id: <160435178037.22617.2986993708205740294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-next
-    old: ce6846c027afd75b89f1596ade9c93c06a994985
-    new: 2de89fd989584c54f5f3fcea808504c0149ba837
+  - ref: refs/tags/for-linus
+    old: 0da376317ab91c2f071a4ce180254a5a33915bc8
+    new: 65caad2cd370e8db8cbe132cf993b983c1941e69
