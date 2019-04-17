@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 17 Apr 2019 20:41:50 -0000
-Message-Id: <160435181228.22617.1852628637533267106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 17 Apr 2019 20:48:28 -0000
+Message-Id: <160435181239.22617.3659610995884259059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/ceph-5.2
-    old: 3f1a04774282aa2ef1a0856b3f1468531e6d5c8a
-    new: 7b9894e90f06528ff8cd1af694bbb4397a11c7ce
+  - ref: refs/heads/master
+    old: 50d080d4b52744ab53c9efefc11413e5c65211e1
+    new: d997525ebee774ea27421ea576fbbdc61ef1812b
