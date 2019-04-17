@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
-Date: Wed, 17 Apr 2019 07:41:15 -0000
-Message-Id: <160435180175.22617.18180278526915356334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 17 Apr 2019 07:56:08 -0000
+Message-Id: <160435180182.22617.5121130366755499092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpirko
-repo: pub/scm/linux/kernel/git/jpirko/libteam
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 54f137c10579bf97800c61ebb13e732aa1d843e6
-    new: 90e5279ce0241838d5687739b3bc795235b7d53b
+  - ref: refs/heads/bleeding-edge
+    old: 98438d88cbe65037744bdc071720389797f9c575
+    new: e4c65c72872f04f0d8cd2832d960d51dcafbaa35
