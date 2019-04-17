@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/trace-cmd/trace-cmd
-Date: Wed, 17 Apr 2019 16:23:07 -0000
-Message-Id: <160435180695.22617.427124897286187751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 17 Apr 2019 16:25:16 -0000
+Message-Id: <160435180702.22617.13793068803248394249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/utils/trace-cmd/trace-cmd
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 4e6940c632f59fb5fb00ea86a64c16b4b2e4081e
-    new: c437dbe791ac33f51c168cffc43024bef91b7055
+  - ref: refs/heads/WIP.x86/stackguards
+    old: 9d1757e5ec226f2e9a47cf3a7dce339a4081a922
+    new: 618d919cae2fcaadc752f27ddac8b939da8b441a
