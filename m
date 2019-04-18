@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Thu, 18 Apr 2019 20:12:20 -0000
-Message-Id: <160435183430.22617.18254902778642693866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 18 Apr 2019 20:19:34 -0000
+Message-Id: <160435183438.22617.17645782543749299210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-next
-    old: fb24ccfbe1e0ae176244733ae300cdab7cc070f7
-    new: 231a13d93d5169600f161601de8a25c7bd31af44
+  - ref: refs/heads/dm-5.2
+    old: 0000000000000000000000000000000000000000
+    new: 873f258becca87f4dd973fe0ba09b88b737c9b14
