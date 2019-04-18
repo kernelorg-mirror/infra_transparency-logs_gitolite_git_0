@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Thu, 18 Apr 2019 20:04:06 -0000
-Message-Id: <160435183408.22617.17368451578109854082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 18 Apr 2019 20:09:48 -0000
+Message-Id: <160435183415.22617.17041262313190809774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/psy-olpc-1.75-battery-signed
-    old: 0000000000000000000000000000000000000000
-    new: 5e780abf6c784324a3b089042f9738889193b378
+  - ref: refs/heads/dev-queue
+    old: f01879a5c0809c4ed0814b9d9bf90aef6b7a8f03
+    new: 6a7007b15b0378d1c2747f2d70eed53f6122e252
