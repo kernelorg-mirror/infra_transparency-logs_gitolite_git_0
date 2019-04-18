@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Thu, 18 Apr 2019 17:07:17 -0000
-Message-Id: <160435183015.22617.4787356604774224455@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Thu, 18 Apr 2019 17:07:40 -0000
+Message-Id: <160435183026.22617.4149882792819020329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mraynal
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/tags/nand/for-5.2
-    old: 0000000000000000000000000000000000000000
-    new: 519805430b6555bf143485dbd7b85c7f9b74e55e
+  - ref: refs/heads/experimental
+    old: 4e939ee6d4d5cde14d3889778f93b24dc1e14a91
+    new: 2b88bc8398ae868d22e4a984e22266f5e4a1f47c
