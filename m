@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Fri, 19 Apr 2019 13:19:03 -0000
-Message-Id: <160435184674.22617.2307003753073340418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 19 Apr 2019 13:31:35 -0000
+Message-Id: <160435184685.22617.664197400524426874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/experimental
-    old: 2b88bc8398ae868d22e4a984e22266f5e4a1f47c
-    new: fa2ab26a2a24445940bcdd27cdf2da5814e1e067
+  - ref: refs/heads/renesas/wdt-handover
+    old: e4bb964aa14734ae265e1ce36f4ee88ec020f9a8
+    new: e686344e012c58b11d110ad6d7caabd0728d2b26
