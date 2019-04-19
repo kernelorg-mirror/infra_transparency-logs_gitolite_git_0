@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 19 Apr 2019 15:17:14 -0000
-Message-Id: <160435184813.22617.5474313889576292741@gitolite.kernel.org>
+Date: Fri, 19 Apr 2019 15:20:07 -0000
+Message-Id: <160435184821.22617.5980794901278000147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/testing
-    old: 9d4da5b43aa82e2d35415132923d300f46f28d45
-    new: 79e3acab2ddc2d7f812bec88caea6343747ab980
+  - ref: refs/heads/cryptofuzz-vs-generic-orig
+    old: 0000000000000000000000000000000000000000
+    new: d2fc8b1599c89ec5baaca2edb45e53f090fdcf89
