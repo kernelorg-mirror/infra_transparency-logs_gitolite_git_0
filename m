@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Fri, 19 Apr 2019 11:07:20 -0000
-Message-Id: <160435184399.22617.677544244820558837@gitolite.kernel.org>
+Date: Fri, 19 Apr 2019 11:11:01 -0000
+Message-Id: <160435184407.22617.11337186834677437236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mripard
 repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/tags/sunxi-fixes-for-5.1
+  - ref: refs/tags/clk-fixes-for-5.1
     old: 0000000000000000000000000000000000000000
-    new: 1d9c266c10141c7198324df4dcf75b8987739f95
+    new: 0615258f7aa6883a730842c8e62ddeacfac12153
