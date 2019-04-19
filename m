@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 19 Apr 2019 20:24:23 -0000
-Message-Id: <160435185707.22617.2189394442831117884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 19 Apr 2019 20:24:33 -0000
+Message-Id: <160435185718.22617.12443851138267664651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/clk-basic-be
-    old: f1df560411dd2c32ce1bd1b9d3a90a8d8ae9be9c
-    new: 3cfb2c4bf6be313c0982ba1a164f5f0b0b2e0b4d
+  - ref: refs/heads/net-mlx5
+    old: 7b211ba44377be0851e8241015a8e3f509771eee
+    new: 90deec576f2f779ff46067110248ca24a6059ace
