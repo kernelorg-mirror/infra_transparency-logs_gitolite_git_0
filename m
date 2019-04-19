@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 19 Apr 2019 14:01:24 -0000
-Message-Id: <160435184720.22617.10317354451625515446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 19 Apr 2019 14:14:53 -0000
+Message-Id: <160435184731.22617.3660848223346743564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 023912dbb80f5faf7a028aad6562774472d82a5a
-    new: 11d9bd51ecfe00a422920854d9585417f153cf99
+  - ref: refs/tags/renesas-arm-soc-for-v5.2
+    old: 0000000000000000000000000000000000000000
+    new: b41fd582175be4f78b3af38b2c9fc318b9184894
