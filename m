@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 19 Apr 2019 14:29:51 -0000
-Message-Id: <160435184771.22617.17947588477839124958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 19 Apr 2019 14:46:51 -0000
+Message-Id: <160435184782.22617.1200372251416377095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/renesas-dt-bindings-for-v5.2
-    old: 0000000000000000000000000000000000000000
-    new: 42850eb3cc3bd42afa1af6c0d1ff53cd5b934f60
+  - ref: refs/heads/master
+    old: 77f216dd7d0bda9fa54c6ac1f88de6755267efdb
+    new: ca45c4ad9445be72c05c53081c7ace7b8f4e93cd
