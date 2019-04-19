@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 19 Apr 2019 16:15:28 -0000
-Message-Id: <160435185002.22617.17950707855667326322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Fri, 19 Apr 2019 16:22:39 -0000
+Message-Id: <160435185009.22617.11392629807937872328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/for-linus
-    old: ed28e2a75cb279d7a617c20141327ecdea04e846
-    new: 423cfbeb8f670350fcaeead5903ce26d4cab8fdd
-  - ref: refs/heads/for-next
-    old: 9b0e028ddd41b2501d6a3c19ba5cbf139188b968
-    new: 8e15c9bdb851e3c6e88ca75cdfd8712707991264
+  - ref: refs/heads/experimental
+    old: bae7daafd0973e2e8fc6869a74246e283963fae1
+    new: eecb842b22eea53f5390b96b6a987ccee1025565
