@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Sat, 20 Apr 2019 18:55:23 -0000
-Message-Id: <160435186564.22617.2922530152562423612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sat, 20 Apr 2019 19:01:36 -0000
+Message-Id: <160435186572.22617.2327582165063739260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/scsi-fixes
-    old: dc69b2c64dde42b2374d77c38ca3e8989d30e088
-    new: 29a578e24bb3e8cac0776ea88cff70c0ef2d44d5
+  - ref: refs/heads/work.nfs-mount
+    old: 41de4236a25d8424df01720efebe54dcb34bc844
+    new: dde83301422ddaf4466e0cc637891982044c9b96
