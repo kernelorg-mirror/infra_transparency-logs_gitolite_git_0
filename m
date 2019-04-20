@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Sat, 20 Apr 2019 15:35:49 -0000
-Message-Id: <160435186519.22617.1717539284852688556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Sat, 20 Apr 2019 16:39:00 -0000
+Message-Id: <160435186527.22617.12906784287287173022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/experimental
-    old: 14ddf7e6dd3d4cd966c557ce0a4e2003ba8547ef
-    new: 4932ab45aa3244775e2b81f8c094549bf94852f8
+  - ref: refs/heads/linux-5.0.y
+    old: e4abcebedac3415cf347e95749209a4a7b6f3074
+    new: 068df96fc0d75805bd8226015d4dda201e845400
