@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sat, 20 Apr 2019 18:41:15 -0000
-Message-Id: <160435186554.22617.2781294726787187903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sat, 20 Apr 2019 18:55:23 -0000
+Message-Id: <160435186564.22617.2922530152562423612@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/ftrace/fgraph-multi
-    old: 398767e25224326ecff1779140bfe9cf5cf26cea
-    new: f9df9008d6ebe8853dd5866e3f4f71ed5803aea6
+  - ref: refs/tags/scsi-fixes
+    old: dc69b2c64dde42b2374d77c38ca3e8989d30e088
+    new: 29a578e24bb3e8cac0776ea88cff70c0ef2d44d5
