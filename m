@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
-Date: Sat, 20 Apr 2019 06:56:23 -0000
-Message-Id: <160435186061.22617.1288054369174763282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 20 Apr 2019 07:13:52 -0000
+Message-Id: <160435186071.22617.4523903742383867367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/hda-emu
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 57b2c84e5a45d12e1da7b939445485b1bcca8386
-    new: 25312b3b71886dc9354d2f4934499258e5663994
+    old: 420aaec65e8ece521d9cea60bb52e3de9b8328b9
+    new: 01e3e4d4b095c97e4b5b9501d66526814532d618
