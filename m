@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Sun, 21 Apr 2019 14:46:03 -0000
-Message-Id: <160435186952.22617.10867024231375869782@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 21 Apr 2019 16:00:18 -0000
+Message-Id: <160435186960.22617.736393926529906956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/tags/amlogic-dt64-2
-    old: 0000000000000000000000000000000000000000
-    new: d7191da554d5d8e0a61010350504195094cbec0e
+  - ref: refs/heads/master
+    old: 830349865e715f572595e97dc628dba5bc10b954
+    new: 872050db3cac9cbcc3f89619eb3f36ae9861d239
