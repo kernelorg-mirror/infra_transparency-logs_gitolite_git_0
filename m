@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Sun, 21 Apr 2019 13:46:11 -0000
-Message-Id: <160435186874.22617.15908750896975751512@gitolite.kernel.org>
+Date: Sun, 21 Apr 2019 13:46:27 -0000
+Message-Id: <160435186884.22617.10208269769233862855@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,18 @@ service: git-receive-pack
 user: mpe
 repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/master
-    old: 8ee15f3248660f85102a47410079d408615723d4
-    new: 9e5de623a0cb9374bdcc73c0c098818f0d7ab7e9
+  - ref: refs/heads/fixes
+    old: cf7cf6977f531acd5dfe55250d0ee8cbbb6f1ae8
+    new: 7a3a4d763837d3aa654cd1059030950410c04d77
+  - ref: refs/heads/fixes-test
+    old: cf7cf6977f531acd5dfe55250d0ee8cbbb6f1ae8
+    new: 7a3a4d763837d3aa654cd1059030950410c04d77
+  - ref: refs/heads/merge
+    old: 8e602f6798c42dc28f2dec05b8cbd9df87181afb
+    new: b251649c77625b7ad4430e518dc0f1608be9edf4
+  - ref: refs/heads/next
+    old: 8c2ffd9174779014c3fe1f96d9dc3641d9175f00
+    new: 26ad26718dfaa7cf49d106d212ebf2370076c253
+  - ref: refs/heads/next-test
+    old: 999e5b7c951ce89080ea0a150e4037f16f4e2431
+    new: 26ad26718dfaa7cf49d106d212ebf2370076c253
