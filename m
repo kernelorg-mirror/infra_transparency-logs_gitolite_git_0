@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Mon, 22 Apr 2019 09:12:37 -0000
-Message-Id: <160435187689.22617.8462121699800449600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Mon, 22 Apr 2019 09:31:32 -0000
+Message-Id: <160435187700.22617.2549812899526862164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/5.1-fixes
-    old: d4905ec6389499a8d295d36ecccec81ff7cc7528
-    new: 4460f1e3048b47febffa3583023e5bf65aae5fc3
+  - ref: refs/heads/testing
+    old: 30d20b4160ed09ab0aadfa870f48c1d9a981b2f3
+    new: dc0036645ae426deac2774b8aaf9de64106f305d
