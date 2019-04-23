@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 23 Apr 2019 20:28:51 -0000
-Message-Id: <160435190062.22617.17129772171610977928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 23 Apr 2019 20:35:47 -0000
+Message-Id: <160435190071.22617.4914145273085688310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/v5.2-rockchip-drivers-1
+  - ref: refs/heads/topic/soc-cx2072x-5.1
     old: 0000000000000000000000000000000000000000
-    new: 3bf12a74c88c3776e0c6f6fb12c56af63d0ab92f
+    new: 9dc7843b99398efa248d36db04626ca025ceaf64
