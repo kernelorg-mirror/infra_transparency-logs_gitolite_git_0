@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Tue, 23 Apr 2019 17:50:35 -0000
-Message-Id: <160435189872.22617.9151695018734132129@gitolite.kernel.org>
+Date: Tue, 23 Apr 2019 17:52:00 -0000
+Message-Id: <160435189881.22617.13452997108198349134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: will
 repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-next/mmiowb
-    old: 0cde62a46e88499cf3f62e3682248a3489488f08
-    new: 9726840d9cf0d42377e1591263d7c1d9ae0988ac
+  - ref: refs/heads/for-next/core
+    old: f645d37e281f8e0f2d2eaaea61c451ca91da87aa
+    new: ca0c69b0d9d09dfbd87ff5bc6812f3e20eb04280
