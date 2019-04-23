@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Tue, 23 Apr 2019 18:59:25 -0000
-Message-Id: <160435189952.22617.17473894484198913653@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Tue, 23 Apr 2019 19:09:35 -0000
+Message-Id: <160435189960.22617.6916214590945272046@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/tags/v5.0-rseq-20190423.3
-    old: 0000000000000000000000000000000000000000
-    new: 92f3382fa1beeaa9f8822a2face5724a30b57aa8
+  - ref: refs/tags/mlx5-updates-2019-04-22
+    old: a5f203939ff36158c953f22bfa806c45ccf50dd5
+    new: f682ead3197499ad8eca8e66e9b3ffff76f286b1
