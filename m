@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 23 Apr 2019 16:22:36 -0000
-Message-Id: <160435189541.22617.1567798626507420524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Tue, 23 Apr 2019 16:25:50 -0000
+Message-Id: <160435189551.22617.6348405976166889287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/master
-    old: e53ada87b75731163048316bb03bcfe63aab0915
-    new: dce32aa62a203edb9d192f0d8b91e857f980f386
+  - ref: refs/heads/rseq/dev
+    old: 4b67423894438cb463792b5578ef43b88f599478
+    new: 92d6037fbe0b343a457af9cd5835c224d8b107d3
