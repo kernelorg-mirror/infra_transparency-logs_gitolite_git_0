@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Tue, 23 Apr 2019 05:14:36 -0000
-Message-Id: <160435188524.22617.13738973108258941811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 23 Apr 2019 05:14:53 -0000
+Message-Id: <160435188532.22617.12274347127314178826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/qcom-arm64-for-5.2
-    old: 0000000000000000000000000000000000000000
-    new: fd6c5ee9a49bd6b6aded46b5edd9cb2d8b768b2d
+  - ref: refs/heads/master
+    old: 7e5ebd0b785c5e1dbae685d56017a2bf01bad39f
+    new: a6cbcb7793596eb8b8dd9564e534c5cfc0a4fdbc
