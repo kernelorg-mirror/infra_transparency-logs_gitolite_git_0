@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 23 Apr 2019 13:48:55 -0000
-Message-Id: <160435189169.22617.13054161778990560677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 23 Apr 2019 13:56:18 -0000
+Message-Id: <160435189176.22617.7080388248950043524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 0000000000000000000000000000000000000000
-    new: 6fa011a6953c64df4f9b2ab0eab09722f52cc059
+  - ref: refs/heads/hwmon-next
+    old: 4edc52b72d02ea32cc7da4c7599d9b89c839095e
+    new: a60170000338c59b4de43e7c6e38413b8a748f0d
