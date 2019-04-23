@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Tue, 23 Apr 2019 22:11:30 -0000
-Message-Id: <160435190363.22617.11019056495376571944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 23 Apr 2019 22:12:36 -0000
+Message-Id: <160435190374.22617.12827711792996782374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/net-next-mlx5-base-tag
-    old: 065d118d6be1af2083c03d38b9e5d9db3d6eb062
-    new: 3352417b478c7ce5f28ea6750fc6993eada04351
+  - ref: refs/tags/v5.2-rockchip-clk-1
+    old: 0000000000000000000000000000000000000000
+    new: d997bbf4e0f1d7ff756d4543b50fba1043c9beb4
