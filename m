@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 23 Apr 2019 19:50:34 -0000
-Message-Id: <160435190001.22617.14306921777576199026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Tue, 23 Apr 2019 19:52:46 -0000
+Message-Id: <160435190012.22617.11639250569909309754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
-  - ref: refs/heads/for-next/kspp
-    old: 50ceaa95ea09703722b30b4afa617c972071cd7f
-    new: 931f90065972e73cc60b0c5617314b3e0bf91f05
+  - ref: refs/heads/asm-generic
+    old: 39036cd2727395c3369b1051005da74059a85317
+    new: 6edd1dbace0e8529ed167e8a5f9da63c0cc763cc
