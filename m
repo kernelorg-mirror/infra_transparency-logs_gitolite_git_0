@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Tue, 23 Apr 2019 11:51:16 -0000
-Message-Id: <160435188967.22617.1365920225238788734@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/linux
+Date: Tue, 23 Apr 2019 11:52:28 -0000
+Message-Id: <160435188975.22617.10202495489896876411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/linux
 changes:
-  - ref: refs/heads/master
-    old: 8772eed9a95abd82cf188c93edb9645543ca4418
-    new: 517879147493a5e1df6b89a50f708f1133fcaddb
+  - ref: refs/heads/ept-idle-v2-4.14.99
+    old: ffb1a68934ea17f9a27380e365d3a430161219e4
+    new: 2ee64ca928c2afeb72549265985bfdd98b645aa8
