@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 24 Apr 2019 17:58:52 -0000
-Message-Id: <160435191874.22617.5334850873660550303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 24 Apr 2019 18:01:34 -0000
+Message-Id: <160435191883.22617.11547333136808881510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 0b428d14b48516e205d7bf4be7a3e25b3c21e85d
-    new: 831c757827724519ab6b79c1ff55868632080386
+  - ref: refs/heads/socfpga_for_next_v5.2_arm32_defconfig_v1
+    old: 0000000000000000000000000000000000000000
+    new: fce638e85350852294096d82d57a696b7cbb22b5
