@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 24 Apr 2019 14:11:23 -0000
-Message-Id: <160435191377.22617.303292191632902333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Wed, 24 Apr 2019 14:27:09 -0000
+Message-Id: <160435191388.22617.2893096008651961744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/master
-    old: 8c9c9088a54c0f2b13363dcf8b9c1b72cb6cac1f
-    new: 437da620d03c1b4283b3800ce8dd6f330cc786b9
+  - ref: refs/heads/for-next
+    old: 72b398993be7b0cd3ad2f658e89a80da51fd4afe
+    new: b28b62a50c322dc12ac4729fcd26d9d40eeca4ed
