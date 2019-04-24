@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 24 Apr 2019 13:48:28 -0000
-Message-Id: <160435191307.22617.3480743957440123334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 24 Apr 2019 13:52:40 -0000
+Message-Id: <160435191315.22617.17341743951017633133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/afs-next
-    old: be789205517ba818b44cbec739adb3459842283e
-    new: 4765cbe76c4104ab5b47765cd4a5a4d0b92891c5
-  - ref: refs/heads/keys-namespace
-    old: 65cdcf06cbf5d44204d1b9513ae0782bf00a1350
-    new: 51d3e8a3a54d453df14dee7dce661cf696580d06
-  - ref: refs/heads/icache-rcu
-    old: 0000000000000000000000000000000000000000
-    new: f073b515947b274a27a8c1923e1b44685bd21772
+  - ref: refs/heads/master
+    old: 5b25877d7340dcfc531fc56c0be70400bee34a98
+    new: e0d67f35848526a4f0f266772190d2778bad0b56
