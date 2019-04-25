@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 25 Apr 2019 21:52:56 -0000
-Message-Id: <160435194171.22617.4821340799832725437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Thu, 25 Apr 2019 21:56:47 -0000
+Message-Id: <160435194182.22617.2619196641464978440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/heads/next
-    old: 4eb4f6e8c553eac08de82b715e4024b0647d6290
-    new: e564375c44604a437bfb8336b369c5361d73e6c7
+  - ref: refs/heads/for-next
+    old: 7a64f3f1cffdc3db2e9de885bc49a6a9851aac62
+    new: bf0102a0fdd9fa2b41c2646c4f96e91b678de89e
