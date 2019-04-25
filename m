@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 25 Apr 2019 19:19:36 -0000
-Message-Id: <160435193768.22617.6721923683105537715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Thu, 25 Apr 2019 19:23:17 -0000
+Message-Id: <160435193776.22617.1363170645351747427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/master
-    old: 8679e5fa22ed62c126f29986df0d131338bf86d4
-    new: 0ec1022d2cbc6916b5802a9abf9122e74bddf799
+  - ref: refs/heads/rseq/dev
+    old: cda8b7b7e560ba2aafeddcf8180b477384168127
+    new: 583cce0c4b72faf2216968884d08b08579dbac05
