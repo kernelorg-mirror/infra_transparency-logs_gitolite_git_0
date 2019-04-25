@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 25 Apr 2019 12:52:07 -0000
-Message-Id: <160435193128.22617.17274269510868513401@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 25 Apr 2019 12:56:35 -0000
+Message-Id: <160435193138.22617.12825929250284661203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/testing/next
-    old: 5895d311d28f2605e2f71c1a3e043ed38f3ac9d2
-    new: 395cead8444d97f3da28b77f8705083d775a142e
+  - ref: refs/heads/for-next
+    old: ae3ba80ae856768a9fcfc22f21aaeae03659ed93
+    new: 8afa48226be5ff5ccd1ad232340a716e7a2f032a
