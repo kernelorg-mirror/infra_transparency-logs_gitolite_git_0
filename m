@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 25 Apr 2019 16:15:36 -0000
-Message-Id: <160435193433.22617.6567778937340423417@gitolite.kernel.org>
+Date: Thu, 25 Apr 2019 16:16:31 -0000
+Message-Id: <160435193442.22617.9392330952468624795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,15 @@ service: git-receive-pack
 user: balbi
 repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/v5.1-rc1
+  - ref: refs/tags/v5.0-rc5
     old: 0000000000000000000000000000000000000000
-    new: 0e8ffd573ccccb680aacabf14ca3282b60ab57dc
-  - ref: refs/tags/v5.1-rc2
+    new: 327a5e79e6eb0ef77bd4b808e1a4a282d1644d23
+  - ref: refs/tags/v5.0-rc6
     old: 0000000000000000000000000000000000000000
-    new: 046cca6fd4d3017c1dc7463d795c706ca09724a6
-  - ref: refs/tags/v5.1-rc3
+    new: 5c9952325da3c4f39e0b117b91b7acef241c3afc
+  - ref: refs/tags/v5.0-rc7
     old: 0000000000000000000000000000000000000000
-    new: e40bc7462f998035ea03e93daab2e5b27ed22149
-  - ref: refs/tags/v5.1-rc4
+    new: d4588d950276a68c2f52bed31d6fb3e564f87919
+  - ref: refs/tags/v5.0-rc8
     old: 0000000000000000000000000000000000000000
-    new: 1f3a6c30348e2205f75969e38c02f7d211fa01a9
-  - ref: refs/tags/v5.1-rc5
-    old: 0000000000000000000000000000000000000000
-    new: e55675cb6f80500a8aa6db808643f8b66a84bd38
-  - ref: refs/tags/v5.1-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cd9f1e5b687b85a321f0a9c0bbf95eaf9b8a6b3d
+    new: 497dce527948a0e9e471ddf45c66d542828c3561
