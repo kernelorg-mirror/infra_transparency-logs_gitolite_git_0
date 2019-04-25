@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
-Date: Thu, 25 Apr 2019 19:30:29 -0000
-Message-Id: <160435193856.22617.150839177519064472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 25 Apr 2019 19:34:55 -0000
+Message-Id: <160435193866.22617.12548392419502261339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/riscv-linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 9830afca9273787f32e236ae5d0e4d3a378ae842
-    new: 8113a85f872003a9f5c58f9f143054b0d8ec73a5
+  - ref: refs/heads/staging-testing
+    old: 7df95299b94a63ec67a6389fc02dc25019a80ee8
+    new: 575d927c426b83f5f8d5809f46de177cceffe40c
