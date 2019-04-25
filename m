@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 25 Apr 2019 15:05:37 -0000
-Message-Id: <160435193367.22617.10536844893891815298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan
+Date: Thu, 25 Apr 2019 15:44:21 -0000
+Message-Id: <160435193378.22617.15884474495405600225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: sschmidt
+repo: pub/scm/linux/kernel/git/sschmidt/wpan
 changes:
-  - ref: refs/heads/for_next
-    old: 7eb3d83170d4daa1f638cfc6f898127dfb550c16
-    new: 4ae2740412fbe528854172162a99d5c779a10b50
+  - ref: refs/heads/ieee802154-for-davem-2019-04-25
+    old: 0000000000000000000000000000000000000000
+    new: 22e8860cf8f777fbf6a83f2fb7127f682a8e9de4
