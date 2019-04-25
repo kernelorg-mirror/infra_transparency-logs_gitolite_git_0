@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 25 Apr 2019 07:07:29 -0000
-Message-Id: <160435192444.22617.3631220233159883767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Thu, 25 Apr 2019 07:15:05 -0000
+Message-Id: <160435192454.22617.8762539626219712093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/master
-    old: e4d3565d873328012fbdeb333c679da7a753eef5
-    new: 2c1a0ac2dd8d79a2d24af28d9a3263780e1be30a
+  - ref: refs/heads/pending
+    old: 408a320adf0c9efd9431ae0195010cbea06c3bc8
+    new: 73f937a12f1ed6216cab5834ac0d2e18e125a37c
+  - ref: refs/tags/iwlwifi-sent-for-review-2019-04-25
+    old: 0000000000000000000000000000000000000000
+    new: 73f937a12f1ed6216cab5834ac0d2e18e125a37c
