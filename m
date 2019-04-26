@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 26 Apr 2019 20:20:15 -0000
-Message-Id: <160435195511.22617.15720566023295988224@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Fri, 26 Apr 2019 20:22:58 -0000
+Message-Id: <160435195522.22617.339286157632809676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
-  - ref: refs/heads/dm-5.2
-    old: cefb8eb074c8cde87d4a6947e24c00b8cbde830c
-    new: 58a5429bb8ce1aac81be6ba201bc9fe9f4422d67
+  - ref: refs/heads/ciphertext-verification
+    old: d08ad0a23d3bbd4f782bd8d3da1e9d96b67f8f5d
+    new: 9078cd633334eb950ee8dd6e592f12ef1c6c24d4
