@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Fri, 26 Apr 2019 13:20:43 -0000
-Message-Id: <160435194886.22617.16793747738187819964@gitolite.kernel.org>
+Date: Fri, 26 Apr 2019 13:21:07 -0000
+Message-Id: <160435194894.22617.14227353948908645903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: brgl
 repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/tags/at24-v5.2-updates-for-wolfram
-    old: 0000000000000000000000000000000000000000
-    new: 4d7f3131c2a1f0c76c4a4671ed78044d13d8c949
+  - ref: refs/heads/at24/for-wolfram
+    old: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
+    new: d333bad1f6f3e0df224db181c991fb8d65bbc2be
