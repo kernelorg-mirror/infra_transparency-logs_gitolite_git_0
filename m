@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 26 Apr 2019 15:49:06 -0000
-Message-Id: <160435195176.22617.3329550219025531981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 26 Apr 2019 15:49:31 -0000
+Message-Id: <160435195184.22617.7018414338852160163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/dm-5.2
-    old: 5de719e3d01b4abe0de0d7b857148a880ff2a90b
-    new: f8011d334426cee77276a1038b627b5cb0470258
+  - ref: refs/tags/trace-v5.1-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 18d3b6ef227e69c4620f9ac687bd5200ce5169bc
