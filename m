@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Fri, 26 Apr 2019 09:44:10 -0000
-Message-Id: <160435194683.22617.2855248171208960874@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 26 Apr 2019 09:46:49 -0000
+Message-Id: <160435194693.22617.5081624533512433422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/pci/keystone
-    old: b18c547c2d83349beb09a1265e8c9b0b69797a78
-    new: d49c54b4e2e88d579ae8f5d02ed05b8352b34283
+  - ref: refs/heads/for-linus
+    old: 4b3f7e2db0b31cb3d7c10d51b282e57e66192ac2
+    new: 222d7eef42eb0ec8ebcdb5414f7d0162305ba556
+  - ref: refs/heads/for-next
+    old: 7c9250fa56cc2a62b82e1fc679831f7135b1b178
+    new: 68b13529a118c28b463757beeceaf134cf544634
