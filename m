@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Fri, 26 Apr 2019 17:10:26 -0000
-Message-Id: <160435195329.22617.12346404433077260365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Fri, 26 Apr 2019 17:22:20 -0000
+Message-Id: <160435195336.22617.11091773599245019572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/next
-    old: bddfcdfa0c93d58bb736fb73996e04ebfebf67bd
-    new: 4e6e8069d8d7ea7065e450f4ebe189c54aaeeea6
+  - ref: refs/heads/master
+    old: dd4c44439376a77fb92bb6f21b12e0085556acde
+    new: 79565d33d88165b3b76349ca442778d36da49b69
