@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 26 Apr 2019 12:55:12 -0000
-Message-Id: <160435194878.22617.3481823851508477435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Fri, 26 Apr 2019 13:20:43 -0000
+Message-Id: <160435194886.22617.16793747738187819964@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/rawhide
-    old: 26fe12c8e5a9ac979c8f4d2c6d8fe1e623d11cac
-    new: 641d5bfe3970956ed2a993f94d4f8b893af5fa74
-  - ref: refs/tags/kernel-5.1.0-0.rc6.git3.1.fc31
+  - ref: refs/tags/at24-v5.2-updates-for-wolfram
     old: 0000000000000000000000000000000000000000
-    new: 641d5bfe3970956ed2a993f94d4f8b893af5fa74
+    new: 4d7f3131c2a1f0c76c4a4671ed78044d13d8c949
