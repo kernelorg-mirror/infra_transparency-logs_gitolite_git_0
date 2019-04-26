@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Fri, 26 Apr 2019 14:24:33 -0000
-Message-Id: <160435195067.22617.2505077688061108813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 26 Apr 2019 14:52:49 -0000
+Message-Id: <160435195077.22617.7547677477986730653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 45fd60e2650b668bcfdd611f3868474a2541ec6e
-    new: 2046ddef47353e702870c646ea0e389e265134ec
+  - ref: refs/heads/ptrace
+    old: 7a34cc7f9553aad36732a06aaba5130dbdfe3d3e
+    new: 06987b0ad67fce14d8453e44eaac5b4e4a327b60
