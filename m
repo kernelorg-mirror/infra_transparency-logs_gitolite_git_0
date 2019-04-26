@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Fri, 26 Apr 2019 06:39:29 -0000
-Message-Id: <160435194523.22617.16413124673348618663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Fri, 26 Apr 2019 07:07:04 -0000
+Message-Id: <160435194531.22617.3416131325347953775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/usb-next
-    old: 74d8139582bd3f367e92c67349db4d97fe3733ee
-    new: 623c46f7b641bc95397eac5c28a04e8e832b9a97
+  - ref: refs/heads/perf/fixes
+    old: 95e452b6967b2c8f9872c5f78a830a36be4594ab
+    new: f8b9dbb2c29e0c875386fb4dc9d15ac6cbe1a549
