@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Sun, 28 Apr 2019 14:40:39 -0000
-Message-Id: <160435196728.22617.9091183771283282118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sun, 28 Apr 2019 14:50:02 -0000
+Message-Id: <160435196736.22617.469448048604557882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/samsung-dt64-5.2-2
+  - ref: refs/tags/for-linus-20190428
     old: 0000000000000000000000000000000000000000
-    new: d6a86e2b1fc1c225e90c2e77b5ed04e23fedd9f4
-  - ref: refs/tags/samsung-dt-5.2-2
-    old: 0000000000000000000000000000000000000000
-    new: 4c954758c07e6504da33965c03df632206dcbdde
+    new: e2b3c89a9ba21718985ebc8d2f2b14f28b967400
