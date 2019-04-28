@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Sun, 28 Apr 2019 15:32:16 -0000
-Message-Id: <160435196776.22617.8767389345399495893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/klibc/klibc
+Date: Sun, 28 Apr 2019 15:47:30 -0000
+Message-Id: <160435196787.22617.5624214381525630733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: bwh
+repo: pub/scm/libs/klibc/klibc
 changes:
-  - ref: refs/heads/for-next
-    old: 3994fc48957520df061990ed22fff96023cfd953
-    new: 7aef96d18066b6abc3140d3c719385b6d81387ec
+  - ref: refs/heads/master
+    old: d4853d030639cf3542ae39129c18b654d8d4f020
+    new: 603f1bb024a03d9c50a89e7256ae7814292baf06
