@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Mon, 29 Apr 2019 08:14:30 -0000
-Message-Id: <160435197333.22617.17872090493934471065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 29 Apr 2019 08:17:02 -0000
+Message-Id: <160435197343.22617.12980528499045836368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/kvm-s390-next-5.2-1
-    old: 0000000000000000000000000000000000000000
-    new: d4e32a8144be6166c5d23ba32b4b045e0cc5dab4
+  - ref: refs/heads/master
+    old: e6a4b8de6c54eb37021308dc1ef9b456c42ad4b1
+    new: cd0c45b0e6f9354fc6f9c2ae69f79798b7e37885
