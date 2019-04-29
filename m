@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 29 Apr 2019 19:10:01 -0000
-Message-Id: <160435198851.22617.15319853023186776067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Mon, 29 Apr 2019 19:14:53 -0000
+Message-Id: <160435198861.22617.933885095074912135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/ceph-async-unlink
-    old: 5bd21e40fa11cdd2a304ac6564f421c3f864fd75
-    new: 0a02a4d1659d7e09733dc031351d9dcd538e9826
+  - ref: refs/heads/v5.2/testing
+    old: 0000000000000000000000000000000000000000
+    new: 3c401136b76da2499d3e1aa4b576b3436621ae7a
