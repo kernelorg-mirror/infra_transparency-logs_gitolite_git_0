@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Mon, 29 Apr 2019 16:25:15 -0000
-Message-Id: <160435198511.22617.12256526299411949723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 29 Apr 2019 16:26:29 -0000
+Message-Id: <160435198519.22617.10194667454301578474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: dledford
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/for-5.2
-    old: b7bb8adceebd8038e6c3a67ec7b5beb3a720afb1
-    new: b0756e9c4b8cff9a2e52fdcf7c6dbb988a5bd133
+  - ref: refs/tags/for-linus
+    old: 1b2df86d327f577e5998135202fee61c5fc2693c
+    new: f555f46fab8a6e20bba93b43d6a50fb8e643fdd3
