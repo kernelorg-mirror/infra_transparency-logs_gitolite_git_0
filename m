@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
-Date: Mon, 29 Apr 2019 13:34:14 -0000
-Message-Id: <160435198053.22617.7753182858433285370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 29 Apr 2019 13:36:47 -0000
+Message-Id: <160435198063.22617.13039397949871140841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/livepatching/livepatching
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 55ac3597df3f9e2a481bdf7bbc18554b4b933b3c
-    new: 7df6a9f68d5df53177a19b294b7d4dd196f681ea
+  - ref: refs/heads/master
+    old: 088b31d94dc530edbc78f28467046d5676079095
+    new: 7e1d103f4f79cc6f7bda1a494a52549d33bb0d0c
