@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 29 Apr 2019 14:36:10 -0000
-Message-Id: <160435198311.22617.12176302494441576137@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 29 Apr 2019 14:43:12 -0000
+Message-Id: <160435198319.22617.12671931711835949971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: b87e2f49b431c4638cffd75fa36fcedd8410261d
-    new: 4f2b823c24857968db260d8b2f3677b0b8e76ea7
+  - ref: refs/heads/irq/irqchip-next
+    old: eb980c78473c8a993f56367b47b85c25d70fe258
+    new: db838b248b6e9baab83fbb009fc1dc8eb74b8a56
