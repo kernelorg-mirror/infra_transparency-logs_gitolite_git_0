@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Mon, 29 Apr 2019 13:15:58 -0000
-Message-Id: <160435198042.22617.2974145459984836127@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
+Date: Mon, 29 Apr 2019 13:34:14 -0000
+Message-Id: <160435198053.22617.7753182858433285370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: pmladek
+repo: pub/scm/linux/kernel/git/livepatching/livepatching
 changes:
-  - ref: refs/heads/v4.19-rt-rebase
-    old: 6b52b8ce2b7051a19d8dba22b0bffec2d44cb0fd
-    new: fa22542beb4d7bbdc035d8e068214d519c5f8d24
-  - ref: refs/tags/v4.19.37-rt19
-    old: 0000000000000000000000000000000000000000
-    new: b8f809befa00e5acfd172427b3def2737eb0d495
-  - ref: refs/tags/v4.19.37-rt19-rebase
-    old: 0000000000000000000000000000000000000000
-    new: f241e9200cbe85f26bd3e29b295b687be0e6858b
+  - ref: refs/heads/for-next
+    old: 55ac3597df3f9e2a481bdf7bbc18554b4b933b3c
+    new: 7df6a9f68d5df53177a19b294b7d4dd196f681ea
