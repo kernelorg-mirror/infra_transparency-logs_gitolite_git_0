@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 29 Apr 2019 15:38:28 -0000
-Message-Id: <160435198456.22617.10149272897783108445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Mon, 29 Apr 2019 15:45:36 -0000
+Message-Id: <160435198464.22617.6329095496848308974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: 12eade123e502ecaa3bf980eaa155201b9093a95
-    new: 89626d4bad8199367e2085fd2408b4d63df79f43
+  - ref: refs/heads/master
+    old: 69166f7a37dc0bde5a3c26945e3cdbfc740b0562
+    new: a0eaead41db98c08614c4b1ef453bdfaacde962d
+  - ref: refs/tags/iwlwifi-next-for-kalle-2019-04-29
+    old: 0000000000000000000000000000000000000000
+    new: a97405bc38cde3ccf5f2f7df955dfdb65954d68d
