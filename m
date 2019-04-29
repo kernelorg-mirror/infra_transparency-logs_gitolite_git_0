@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 29 Apr 2019 20:03:18 -0000
-Message-Id: <160435199059.22617.15503468583017843553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Mon, 29 Apr 2019 20:05:28 -0000
+Message-Id: <160435199072.22617.5322789700421644597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/f29
-    old: 2811ddbca42bbf06dc59baa0afd72d859b635807
-    new: d90693ec7922a501b7efce5215455d2d72a54652
-  - ref: refs/tags/kernel-5.0.10-200.fc29
-    old: 0000000000000000000000000000000000000000
-    new: d90693ec7922a501b7efce5215455d2d72a54652
+  - ref: refs/heads/next-tomoyo
+    old: ab5348c9c23cd253f5902980d2d8fe067dc24c82
+    new: 5385195a7b57cb3d319b5621584c9559e1fa0719
