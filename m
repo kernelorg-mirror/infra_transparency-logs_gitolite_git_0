@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Mon, 29 Apr 2019 22:51:21 -0000
-Message-Id: <160435199207.22617.8231094889896741671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Mon, 29 Apr 2019 23:02:53 -0000
+Message-Id: <160435199216.22617.16487686310580870765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/x86
-    old: c1878269c84ce9814256651fb46c284cf372a444
-    new: 93fdc3474452e1c93f1a417e35b71f15014884df
+  - ref: refs/heads/clk-ingenic
+    old: 3c715cc4021c6ebbdb96d74601c1c8d6947c4ee1
+    new: eaa9558d35aee594c9658d92852e537a0fb897d7
