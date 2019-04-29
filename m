@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 29 Apr 2019 08:21:08 -0000
-Message-Id: <160435197400.22617.6956832062433401196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 29 Apr 2019 08:24:32 -0000
+Message-Id: <160435197408.22617.13824764689013415270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/auto-latest
-    old: f2831f7789f11d9b5991a1cc97d3f776c20af744
-    new: c2536aaba8d72e23e4581db98b830903bf371a44
+  - ref: refs/heads/master
+    old: 03a11e7788496f19a58888de1726800b9d5cda46
+    new: e3d143dd7a61997d18917d20fda27eaca1a2aeca
