@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Mon, 29 Apr 2019 10:32:46 -0000
-Message-Id: <160435197735.22617.12130938147337962282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Mon, 29 Apr 2019 10:44:20 -0000
+Message-Id: <160435197746.22617.7377041642336066825@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/review-andy
-    old: 026d9f21b433e2a28c73f5017fb134ce7d6c694f
-    new: ccfee12be5aa628b3ce3ef3c28516670102f9192
+  - ref: refs/heads/next
+    old: 71c733c4e1aeb83e8221e89caeec893d51f88b7b
+    new: 7a8b9daf7ea6bfacf48d1082ea66c1b244ddffd4
