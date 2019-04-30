@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 30 Apr 2019 14:59:38 -0000
-Message-Id: <160435200274.22617.3541945663672974672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Tue, 30 Apr 2019 15:00:07 -0000
+Message-Id: <160435200283.22617.4870449460685143676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/ptrace
-    old: 86767b1c64ca947323458852b0df640f09b2685f
-    new: 28180f28e28ccfa720aa69a61bf44db2f0b78bef
+  - ref: refs/heads/master
+    old: 6ac189315a4a74403e3b9b175f8d739389b2faa3
+    new: 1ca82f4e49c421a8a018bc3dcba8b7860ac541e7
