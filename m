@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 29 Apr 2019 23:55:54 -0000
-Message-Id: <160435199286.22617.9210832148372725292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 30 Apr 2019 00:39:32 -0000
+Message-Id: <160435199297.22617.6871180113353440608@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/mlx5-next
-    old: 96780e4f46b2fc0fc5ae2b95957002e2c42b11d3
-    new: b169e64a24442e02cafee1586f17fcb713fe65a6
+  - ref: refs/heads/master
+    old: a63988a33f5e7735748717887c2813cf4d9ee9d3
+    new: d3625f8e6f5e34c5c37c30a7d9790094411bb00f
