@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 30 Apr 2019 19:31:07 -0000
-Message-Id: <160435200782.22617.10650021486152456845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 30 Apr 2019 19:52:25 -0000
+Message-Id: <160435200793.22617.10712500699236669525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/next
-    old: da8f0d97b2a02ebc98eb380d9e59c7fb653d4ad8
-    new: 3a1e5e4a2c7a1ec63e6d70a7e921f62bcbb57b85
+  - ref: refs/heads/watchdog-next
+    old: e0bfb4090325dc607d723a50576031999bec2daf
+    new: 3cdb76af48ed81edb5db90f912dadbbc7c16df7a
