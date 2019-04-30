@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Tue, 30 Apr 2019 16:11:36 -0000
-Message-Id: <160435200517.22617.2157269497070993780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 30 Apr 2019 16:38:43 -0000
+Message-Id: <160435200524.22617.10339032289207099949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/for_next
-    old: 4ae2740412fbe528854172162a99d5c779a10b50
-    new: 91e9f2c1d861697e0079a9f6742da164a173de59
+  - ref: refs/heads/master
+    old: d3625f8e6f5e34c5c37c30a7d9790094411bb00f
+    new: 408d063f85f30d22af73234b20fb7216e7339b02
