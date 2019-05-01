@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 01 May 2019 18:52:33 -0000
-Message-Id: <160435203469.22617.10659396507500779776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Wed, 01 May 2019 19:22:15 -0000
+Message-Id: <160435203477.22617.3567494288008164182@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
   - ref: refs/heads/master
-    old: f2bc9c908dfe3f56fe4ca4d92e5c5be80963b973
-    new: 459e3a21535ae3c7a9a123650e54f5c882b8fcbf
+    old: 8288d8842333f5e8f9598faebed6c1796f77472c
+    new: 568dae4bd49874bacc7703f42fc1f20a7fc664e1
