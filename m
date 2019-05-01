@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 01 May 2019 12:38:51 -0000
-Message-Id: <160435202792.22617.4715639381354796795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 01 May 2019 12:40:04 -0000
+Message-Id: <160435202800.22617.2181364376345744033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/afs-next
-    old: 64d518b9e7afd15a48943e3bed0858dfd1295930
-    new: a133d25f00f649209d20b7ab40d37f07b019ac62
+  - ref: refs/heads/kbuild
+    old: c21e4135d6298e54d993ce255332d983d7f6833c
+    new: 2b1451b940ac96174b15624d514764e86d0e0cd8
