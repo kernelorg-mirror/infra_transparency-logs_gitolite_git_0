@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Wed, 01 May 2019 22:29:20 -0000
-Message-Id: <160435203814.22617.179357490982238194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
+Date: Wed, 01 May 2019 22:41:20 -0000
+Message-Id: <160435203824.22617.588470846265792292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: martineau
+repo: pub/scm/linux/kernel/git/martineau/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 6100983d00df618d983fd3e7800cf277234eabc8
-    new: 243f8ffc883a120516b1280c799b2e5081169efd
+  - ref: refs/heads/mptcp-proposal
+    old: 6cfe3336cf01a64e45d66124f3ff768cab0df1bd
+    new: c65dbcf9330297a4170fae4daf03aa5847b2955a
