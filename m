@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Wed, 01 May 2019 16:23:22 -0000
-Message-Id: <160435203264.22617.14416458501247455193@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 01 May 2019 16:32:22 -0000
+Message-Id: <160435203275.22617.3228689721383068787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/next
-    old: 0dba136221a8c406ec84f531b211fba334aae0ac
-    new: 9eecfc22e0bfc7a4c8ca007f083f0ae492d6e891
+  - ref: refs/heads/driver-core-testing
+    old: 3d378dc713f3ff4951d9a50c6a815f011e59da10
+    new: bbabc3fb2b6344577ee1a43d28355bf788e9b4a2
