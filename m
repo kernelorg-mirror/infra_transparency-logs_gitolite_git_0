@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 01 May 2019 20:17:53 -0000
-Message-Id: <160435203541.22617.15891313490054987743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leo/linux
+Date: Wed, 01 May 2019 20:23:24 -0000
+Message-Id: <160435203551.22617.884450269573142438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: leo
+repo: pub/scm/linux/kernel/git/leo/linux
 changes:
-  - ref: refs/heads/master
-    old: 7719ce5c35e3ef4f747f83c76eea5e32e843f4eb
-    new: de9a362c4ea900aeae68a03329c8b674e6e665e8
+  - ref: refs/tags/soc-fsl-next-v5.2
+    old: 0000000000000000000000000000000000000000
+    new: 58e7cd3822db092856a175c8b4da5c0a4d7b4f17
