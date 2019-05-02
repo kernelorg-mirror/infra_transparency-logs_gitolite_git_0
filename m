@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Thu, 02 May 2019 12:21:51 -0000
-Message-Id: <160435204569.22617.3126269315617556970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/danielt/linux
+Date: Thu, 02 May 2019 12:42:07 -0000
+Message-Id: <160435204576.22617.4104397040367758204@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: danielt
+repo: pub/scm/linux/kernel/git/danielt/linux
 changes:
-  - ref: refs/heads/for-5.2/logitech
-    old: c12c1ec115096b4d3e5c6ccdb93fd3072f0b6c43
-    new: 640d4ea83c8aa085407ea93aec65704bf51f4bae
-  - ref: refs/heads/for-next
-    old: 4a9494191cd78c1adc81672ebd117dc89149e4d9
-    new: eb18d12154054d0d7887bd891451e0d9b5a5574c
+  - ref: refs/heads/kgdb/for-next
+    old: dc4060a5dc2557e6b5aa813bf5b73677299d62d2
+    new: 9b555c4d784c468b4167eef9ab621b5203e4f479
