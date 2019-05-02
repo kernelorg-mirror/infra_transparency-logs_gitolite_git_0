@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Thu, 02 May 2019 18:12:31 -0000
-Message-Id: <160435205174.22617.9290498762654779636@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 02 May 2019 18:14:55 -0000
+Message-Id: <160435205182.22617.17150847404347823433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/for-greg/4.14-9
-    old: adcb0a81c1fb37ca05c858b919cd33542c028b07
-    new: 23f8f0ecd59f2d3588073484e1e69c5f23f0cd99
+  - ref: refs/heads/ceph-5.2
+    old: a18f50a9319c343ffe3641910d83dfe41171f9d6
+    new: 5fa663c6ed847ed38f7d8a46bdfe997f966307bc
