@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 02 May 2019 15:18:17 -0000
-Message-Id: <160435204876.22617.13035866375296179865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Thu, 02 May 2019 15:34:34 -0000
+Message-Id: <160435204887.22617.6929231831289761244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 17ed5bef49f42ec04beb2ce2aebd24a5296c2a80
-    new: b57969db81a258a25dd59e306584ba671a037350
+  - ref: refs/heads/arm64-vmalloc-special
+    old: d4668b71f0b14b823f3b1e06e82f414e1710dbc4
+    new: c6a21d85ce650e4c22a15d5dd0ec276e2f270644
