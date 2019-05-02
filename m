@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 02 May 2019 18:42:24 -0000
-Message-Id: <160435205295.22617.8038334967816809777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 02 May 2019 18:44:23 -0000
+Message-Id: <160435205303.22617.11459464560978316723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/dev
-    old: a4e0e069df6e8718bf165fb009cd3a23e7a808a3
-    new: 31296405286ad16886e22d524138357ae837da51
+  - ref: refs/heads/ceph-5.2
+    old: 8402ef4568253c3d3447ea99fd698ea061234575
+    new: 063786847c18477024a0d3974ac0721666a0ecbf
