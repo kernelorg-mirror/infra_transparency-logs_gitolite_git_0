@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 02 May 2019 18:26:16 -0000
-Message-Id: <160435205243.22617.10087615035252311732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 02 May 2019 18:30:10 -0000
+Message-Id: <160435205253.22617.18079777755298736615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/sound-5.1
+  - ref: refs/heads/dev.2019.04.28a
     old: 0000000000000000000000000000000000000000
-    new: ee27eef8952f00223ac27ca457e9abd0834e1295
+    new: a4e0e069df6e8718bf165fb009cd3a23e7a808a3
