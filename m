@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Thu, 02 May 2019 05:59:03 -0000
-Message-Id: <160435204071.22617.15544797014110812186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 02 May 2019 06:07:31 -0000
+Message-Id: <160435204078.22617.16464444238153285147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/next
-    old: 4abbd783d126cabfc20d1b8d50b1d5026b5cba09
-    new: 1eea00d8e7144f7d800a7e4dc586c17eb6399989
+  - ref: refs/heads/master
+    old: b1f270993518bb30008666d89cc27aaf615b107f
+    new: 700f5df4c6d5d5ca48ebc947bb0a11517c2eb15e
