@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Thu, 02 May 2019 16:42:53 -0000
-Message-Id: <160435205010.22617.1950074293765371928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Thu, 02 May 2019 16:43:11 -0000
+Message-Id: <160435205018.22617.7254977634956074325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 changes:
-  - ref: refs/heads/ps3-queue
-    old: f011730a7aa1468bc8e30c4da090b7d093704854
-    new: e9d7f5089d3be136bfed37524c0ed6c381498b28
+  - ref: refs/heads/next
+    old: 75fe4ce0373295abe08eaaf540b811d33ddd8e39
+    new: f3ed52bc798d7a5bc229d62374bf24173498092b
