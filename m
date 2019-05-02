@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Thu, 02 May 2019 19:05:18 -0000
-Message-Id: <160435205358.22617.6609312768706043144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 02 May 2019 19:06:07 -0000
+Message-Id: <160435205366.22617.5193905732715318194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-next
-    old: af467ef6c590e322b31ec2b2c03d1ca545751894
-    new: 6e14c3cf8bc4f173e6100494411a8077c24d10b0
+  - ref: refs/heads/master
+    old: d310e896cb329b82b61cb8325fab5f8c805b1b0f
+    new: 1f3e2b770cd968f765fa5dff4a4eb65ed2da36b3
