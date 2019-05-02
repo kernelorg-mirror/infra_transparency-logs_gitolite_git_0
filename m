@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/website
-Date: Thu, 02 May 2019 13:49:49 -0000
-Message-Id: <160435204618.22617.9684723856364293844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 02 May 2019 13:49:54 -0000
+Message-Id: <160435204626.22617.14685450712796465794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/kernel/website
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/master
-    old: 9433ab0870a58f053eaf42c087e9fa840c6ba5e4
-    new: 761818589069df9ca0292fd63eaefca4af5307ce
+  - ref: refs/heads/for-next
+    old: 6033347bcdd8e2acdf818faf7a86def6a353c73d
+    new: 9f3a8ada2cb8f4925523fb5da68d79992b8b38e8
