@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 02 May 2019 14:53:10 -0000
-Message-Id: <160435204792.22617.11201829567004593389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Thu, 02 May 2019 15:02:39 -0000
+Message-Id: <160435204802.22617.12941011328209055838@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/fixes
-    old: 6a38df676a0a06bfc7ff8607ac62ccd6d95969ad
-    new: 1ba12322e2f0934383f111a5e695702aaf46b812
+  - ref: refs/heads/master
+    old: 5a489b99ecbc79ff83513f25a8f0d56ca6513cac
+    new: aa8eaaaa123ab2ee15a3bebb90e8c2d55c895c47
