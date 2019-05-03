@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 03 May 2019 13:34:10 -0000
-Message-Id: <160435206496.22617.18292225241519494845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 03 May 2019 13:37:07 -0000
+Message-Id: <160435206503.22617.2472282815585489029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/topic/soc-cx2072x-5.2
-    old: 19e7a6a1d903117b3f4520690e7f399a53852c44
-    new: 17f89cb61a868ccf7e586400f507fdf88ece1bd9
+  - ref: refs/heads/master
+    old: 1f91fe7a2c12acf7ad7710fbd3e22ecc6d59296a
+    new: caea8a9588e7dc151ffae9cf758d593e3b78a97f
+  - ref: refs/heads/wip-luks2
+    old: d310e896cb329b82b61cb8325fab5f8c805b1b0f
+    new: caea8a9588e7dc151ffae9cf758d593e3b78a97f
