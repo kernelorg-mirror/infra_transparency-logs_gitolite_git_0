@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Fri, 03 May 2019 16:34:50 -0000
-Message-Id: <160435206992.22617.17530197807565798862@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+Date: Fri, 03 May 2019 16:35:23 -0000
+Message-Id: <160435207005.22617.8638395734518352684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
 changes:
-  - ref: refs/heads/next
-    old: 06450a582a45277fcd8d81d2930b2aad482094bb
-    new: eab97a5494c345fa31a694f3de22afd5335de79f
+  - ref: refs/heads/for-upstream
+    old: d03dc4ac92d9b4b3fc6b853e5e797cbe3661a630
+    new: 95a93535b723085ff74845eb8733d01c8ff5c052
+  - ref: refs/heads/master
+    old: d03dc4ac92d9b4b3fc6b853e5e797cbe3661a630
+    new: 95a93535b723085ff74845eb8733d01c8ff5c052
+  - ref: refs/tags/iwlwifi-fw-2019-05-03
+    old: 0000000000000000000000000000000000000000
+    new: 8ab7f328f95cd7b354a182e2ed3935d50fee8d6e
