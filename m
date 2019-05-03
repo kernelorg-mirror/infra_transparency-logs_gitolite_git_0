@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Fri, 03 May 2019 05:28:47 -0000
-Message-Id: <160435205767.22617.14135596541146975192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Fri, 03 May 2019 05:47:31 -0000
+Message-Id: <160435205775.22617.10774429987878389282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/ath10k-pending-sdio-usb
-    old: 226b730b9bdb9b51347235985c7eba359b072abe
-    new: b1e5798d5f183742279d66e4cf0a8a6d852b0634
-  - ref: refs/tags/ath10k-pending-sdio-usb-201905030528
-    old: 0000000000000000000000000000000000000000
-    new: b1e5798d5f183742279d66e4cf0a8a6d852b0634
+  - ref: refs/heads/features
+    old: 7a5da02de8d6eafba99556f8c98e5313edebb449
+    new: 98587c2d894c34c9af5cd84ca169e1cd493aa692
+  - ref: refs/heads/for-linus
+    old: 7a5da02de8d6eafba99556f8c98e5313edebb449
+    new: 98587c2d894c34c9af5cd84ca169e1cd493aa692
+  - ref: refs/heads/master
+    old: 37624b58542fb9f2d9a70e6ea006ef8a5f66c30b
+    new: 600d7258316d87cf9ecd58b6fdc8a35deca0870c
