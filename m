@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 03 May 2019 00:06:09 -0000
-Message-Id: <160435205660.22617.16243119579786200865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 03 May 2019 00:44:49 -0000
+Message-Id: <160435205668.22617.15340459005435040095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo-5.1-20190502
-    old: 0000000000000000000000000000000000000000
-    new: ecdae4366b3e4ba7e45e0f9c4c1c739a1e1d3389
+  - ref: refs/heads/kbuild
+    old: 2b1451b940ac96174b15624d514764e86d0e0cd8
+    new: 472e04b8796e7d7f2c51ec1c77cc189378521a12
