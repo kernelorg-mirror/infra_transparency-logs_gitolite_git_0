@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Fri, 03 May 2019 13:59:32 -0000
-Message-Id: <160435206552.22617.18376733018408142140@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 03 May 2019 14:02:20 -0000
+Message-Id: <160435206559.22617.16676172670695407670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: fcbf93d3b8d84ebd81a3e3e7ba3313595ae333db
-    new: 9d44bf0774d1f237c8d3f7a2453cc9b0cd42805d
+  - ref: refs/heads/wip/jgg-for-next
+    old: eb15c78b05bd9fbac45ee5b56aaf29b2570b5238
+    new: dd05cb828d0ebecd3d772075fccb85ec3618bedf
