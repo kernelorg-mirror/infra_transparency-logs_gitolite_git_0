@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Fri, 03 May 2019 14:18:23 -0000
-Message-Id: <160435206585.22617.8576947411977644584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 03 May 2019 14:24:37 -0000
+Message-Id: <160435206595.22617.12889035292671699043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
   - ref: refs/heads/for-next
-    old: e9d9e2573f6c7dfa2f6589feedc16ff3d69f6738
-    new: 5c6f64a9994206a0de93a0cb47fe4cbe57a571c8
+    old: f495222e28275222ab6fd93813bd3d462e16d340
+    new: 78ff2afc26251741bcdf5668990bb6278e68adcd
+  - ref: refs/heads/master
+    old: b6edca73f1b3dbc53b606fa4016ef977a6a9b612
+    new: 4f1987bccb982aa9b829598fb2317b6455934ed5
