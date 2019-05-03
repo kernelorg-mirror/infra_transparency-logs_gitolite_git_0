@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Fri, 03 May 2019 10:57:31 -0000
-Message-Id: <160435206299.22617.12894719584354552077@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 03 May 2019 10:59:10 -0000
+Message-Id: <160435206309.22617.5439695461012553331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/next
-    old: 7a8b9daf7ea6bfacf48d1082ea66c1b244ddffd4
-    new: 75418cbcf7df590843066686d5f4032e42179757
+  - ref: refs/heads/master
+    old: 1f3e2b770cd968f765fa5dff4a4eb65ed2da36b3
+    new: b3e90a93b09cad620ddb8b261864773ed4e9c4ab
