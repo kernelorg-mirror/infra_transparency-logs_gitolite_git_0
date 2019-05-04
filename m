@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sat, 04 May 2019 22:16:27 -0000
-Message-Id: <160435208303.22617.12884531681465046282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Sat, 04 May 2019 23:21:58 -0000
+Message-Id: <160435208312.22617.1733354975427690043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/next-merge
-    old: 1e4a7e1a149205251918e89ef03af5d6da1ef5cc
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sn/chacha-latency-tweak
+    old: 7cb269fb9923bd16bc276e1c60d544b661276d6b
+    new: 384eea4893e209b4db2910fc31449da2018d62ec
