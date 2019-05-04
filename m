@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 04 May 2019 01:28:40 -0000
-Message-Id: <160435207592.22617.12443943984007075441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Sat, 04 May 2019 02:48:16 -0000
+Message-Id: <160435207599.22617.12250084062038274396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/master
-    old: 9cd444b997adf5d6f2b684aa9360485b30ddef4e
-    new: ec915240dac0de8b1cd624a71fc150a834967465
+  - ref: refs/heads/next
+    old: a072a841b68f786acfa4a6155c275fe719800fd3
+    new: 9e4f2c1613256c258ccc2b7418bea7bfab5ff84b
