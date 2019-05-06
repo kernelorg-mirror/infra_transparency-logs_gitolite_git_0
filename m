@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 06 May 2019 13:50:35 -0000
-Message-Id: <160435210607.22617.7188498364673416687@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 06 May 2019 13:52:02 -0000
+Message-Id: <160435210616.22617.16359896486672942858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 6788d77b3b1c73c9ae569f1f7752ad887d3220dd
+    new: 7f5a466f2ea1115a4a73d987b7b6a73d23475305
   - ref: refs/heads/for-next
-    old: 923abb9d797ba078f4e9eb3734dd71be5f567a2a
-    new: 943bd984b108b3bb778790c2da4ae8d186b547e6
+    old: 6455a8745ac1c791c0cfe21daae9b505c36fff09
+    new: 378d590c494551a68a824b939c711bb9a280e9ef
