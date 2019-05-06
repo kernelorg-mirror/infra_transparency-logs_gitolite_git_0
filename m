@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Mon, 06 May 2019 21:18:43 -0000
-Message-Id: <160435211284.22617.7228103617725858422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 06 May 2019 21:21:00 -0000
+Message-Id: <160435211291.22617.8591462902599989606@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/x86
-    old: eaaa61157bc6939925b5ae46ab08d2623beea836
-    new: 9f57786ba08d4d5e913cd21693aadb0ccdba72b2
+  - ref: refs/heads/perf/lib_2
+    old: 85ccb2d3621f0911b5ca2cbfa66852061c47e70f
+    new: 2f531e661fc892e26beb02fb93cdb1ee2a821b30
