@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 06 May 2019 12:43:39 -0000
-Message-Id: <160435210461.22617.8472044117997359398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rzhang/linux
+Date: Mon, 06 May 2019 12:58:29 -0000
+Message-Id: <160435210469.22617.7203014415263670092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: rzhang
+repo: pub/scm/linux/kernel/git/rzhang/linux
 changes:
-  - ref: refs/tags/v5.1
-    old: 0000000000000000000000000000000000000000
-    new: b0854f56c54832584b1173b997fa665328b50afd
-  - ref: refs/tags/v5.1-rc5
-    old: 0000000000000000000000000000000000000000
-    new: e55675cb6f80500a8aa6db808643f8b66a84bd38
-  - ref: refs/tags/v5.1-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cd9f1e5b687b85a321f0a9c0bbf95eaf9b8a6b3d
-  - ref: refs/tags/v5.1-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 460ea0a56a22ae104fa81a09cd5e9e510cdc4d71
+  - ref: refs/heads/next
+    old: c5e7be3b089dc3c88b331f12bf2f51a1cee27936
+    new: fc15b6af30c96deaf196aa7905dfda414d69cb37
+  - ref: refs/heads/release
+    old: 16f73eb02d7e1765ccab3d2018e0bd98eb93d973
+    new: 02474f37eabef3fc5541e74e11c7cab20474570c
+  - ref: refs/heads/thermal-core
+    old: 3f05578cccfe50ab489cfabe7ea99de2ff0d2a38
+    new: ff54bbd1beb24224e82cfe3e76668ee79ff32945
