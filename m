@@ -1,16 +1,61 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 06 May 2019 08:40:26 -0000
-Message-Id: <160435209946.22617.2094742157236285724@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Mon, 06 May 2019 08:41:24 -0000
+Message-Id: <160435209956.22617.15767304048029753798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/tags/m68k-for-v5.2-tag1
+  - ref: refs/tags/printk-for-5.2
     old: 0000000000000000000000000000000000000000
-    new: d251f30a0ed7b9c89ce8477433862cd76c9a48a6
+    new: 21d14830b1f612037635938efc274f69820f5348
+  - ref: refs/tags/v5.0
+    old: 0000000000000000000000000000000000000000
+    new: cfb40dbadb669988d32ec0f4f716f541902c7895
+  - ref: refs/tags/v5.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 6f38b5d6cfd43dde3058a10c68baae9cf17af912
+  - ref: refs/tags/v5.0-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 0c356ad876fa1d72f08a9eef059e6d6ebe3a6e4d
+  - ref: refs/tags/v5.0-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 9a57b893babc8ea26e887dd82d5d4b63c0dea9a4
+  - ref: refs/tags/v5.0-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 327a5e79e6eb0ef77bd4b808e1a4a282d1644d23
+  - ref: refs/tags/v5.0-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 5c9952325da3c4f39e0b117b91b7acef241c3afc
+  - ref: refs/tags/v5.0-rc7
+    old: 0000000000000000000000000000000000000000
+    new: d4588d950276a68c2f52bed31d6fb3e564f87919
+  - ref: refs/tags/v5.0-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 497dce527948a0e9e471ddf45c66d542828c3561
+  - ref: refs/tags/v5.1-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0e8ffd573ccccb680aacabf14ca3282b60ab57dc
+  - ref: refs/tags/v5.1-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 046cca6fd4d3017c1dc7463d795c706ca09724a6
+  - ref: refs/tags/v5.1-rc3
+    old: 0000000000000000000000000000000000000000
+    new: e40bc7462f998035ea03e93daab2e5b27ed22149
+  - ref: refs/tags/v5.1-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 1f3a6c30348e2205f75969e38c02f7d211fa01a9
+  - ref: refs/tags/v5.1-rc5
+    old: 0000000000000000000000000000000000000000
+    new: e55675cb6f80500a8aa6db808643f8b66a84bd38
+  - ref: refs/tags/v5.1-rc6
+    old: 0000000000000000000000000000000000000000
+    new: cd9f1e5b687b85a321f0a9c0bbf95eaf9b8a6b3d
+  - ref: refs/tags/v5.1-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 460ea0a56a22ae104fa81a09cd5e9e510cdc4d71
