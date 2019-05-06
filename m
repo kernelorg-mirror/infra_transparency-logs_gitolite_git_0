@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Mon, 06 May 2019 03:18:37 -0000
-Message-Id: <160435209391.22617.6696817665250857691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Mon, 06 May 2019 03:29:36 -0000
+Message-Id: <160435209398.22617.18066793796482689252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: sashal
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/heads/master
-    old: b257b48cd5830c5b1d0c347eb281f9c28056f881
-    new: e59f755ceb6d6f39f90899d2a4e39c3e05837e12
+  - ref: refs/tags/hyperv-next-signed
+    old: 91c5a6ded63d4a5355ea193c4cc4203d15212d2a
+    new: 8898e72bb4c154e395ace604291ef2fb12cc4308
