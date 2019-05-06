@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Mon, 06 May 2019 08:20:30 -0000
-Message-Id: <160435209841.22617.564400374626528112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Mon, 06 May 2019 08:22:43 -0000
+Message-Id: <160435209848.22617.4168304779243438688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: tudor.ambarus
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/tags/edac_for_5.2
-    old: 0000000000000000000000000000000000000000
-    new: a4204b5b6ddf27ae78e19ec89c7dc54ed9150953
+  - ref: refs/heads/spi-nor/next
+    old: dcb4b22eeaf44f9122721ffc2b14d84363871454
+    new: e43f53c22a937d024f070907d02539e413f20c15
