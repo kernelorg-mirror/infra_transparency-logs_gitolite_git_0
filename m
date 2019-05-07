@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Tue, 07 May 2019 09:37:17 -0000
-Message-Id: <160435211928.22617.16505550596836719923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/linux-spdx
+Date: Tue, 07 May 2019 09:41:05 -0000
+Message-Id: <160435211939.22617.16595161706995756249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/linux-spdx
 changes:
-  - ref: refs/heads/fixes
-    old: 37624b58542fb9f2d9a70e6ea006ef8a5f66c30b
-    new: e93c9c99a629c61837d5a7fc2120cd2b6c70dbdd
+  - ref: refs/heads/spdx/all
+    old: dee473aa809b9f9cd878eacec13268fb4d1f3d2e
+    new: 0000000000000000000000000000000000000000
