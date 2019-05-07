@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 07 May 2019 19:20:57 -0000
-Message-Id: <160435213143.22617.7536811890277062068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
+Date: Tue, 07 May 2019 19:23:11 -0000
+Message-Id: <160435213150.22617.13872430561863234782@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: jikos
+repo: pub/scm/linux/kernel/git/livepatching/livepatching
 changes:
   - ref: refs/heads/master
-    old: e4acf4274169fb6106d4ac854c87071b9764a00d
-    new: 8e8673a227084923f5b3bb80a68e741aac77948d
+    old: b7af27bf9471f5d54d71dc2e4228d6bc065bdb57
+    new: 573de2a6e844cb230c4483833f29b8344a6a17cc
