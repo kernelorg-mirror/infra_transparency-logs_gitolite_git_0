@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
-Date: Tue, 07 May 2019 09:57:31 -0000
-Message-Id: <160435212083.22617.7131003860296017351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/spdx/spdx-utils
+Date: Tue, 07 May 2019 09:58:05 -0000
+Message-Id: <160435212090.22617.12459666698139981745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: greentime
-repo: pub/scm/linux/kernel/git/greentime/linux
+user: tglx
+repo: pub/scm/utils/spdx/spdx-utils
 changes:
-  - ref: refs/heads/next
-    old: 83f7b748f73932a82a53fe3b85f38613c91ffb05
-    new: d4d45d2d7790f5d173882f44c6aaf2bba10338cd
+  - ref: refs/heads/master
+    old: 0000000000000000000000000000000000000000
+    new: 020f4e9fef6f05553476930199f98cf83c31cf65
