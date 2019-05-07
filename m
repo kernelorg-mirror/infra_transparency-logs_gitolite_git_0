@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Tue, 07 May 2019 06:50:31 -0000
-Message-Id: <160435211702.22617.8305780274645982253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 07 May 2019 07:04:22 -0000
+Message-Id: <160435211709.22617.11753813339480171618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/v5.1-dts
-    old: 0000000000000000000000000000000000000000
-    new: 6d5bbddae5e8de68242c90f7780ca6428f44cfec
+  - ref: refs/heads/WIP.locking/core
+    old: 21471c203eb7f02124c15127f806f1b145e8d663
+    new: 26536e7c242e2b0f73c25c46fc50d2525ebe400b
