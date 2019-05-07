@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 07 May 2019 22:10:24 -0000
-Message-Id: <160435213402.22617.16694960581531957356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Tue, 07 May 2019 22:11:36 -0000
+Message-Id: <160435213412.22617.772820250804889128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/for-next
-    old: de166d6b4a84f605cfb9cd192adc73bbb9c3dc0e
-    new: f4686c26ecc34e8e458b8235f0af5198c9b13bfd
+  - ref: refs/heads/x86/wip
+    old: 0000000000000000000000000000000000000000
+    new: 8a8fe5f332b5734e6dd0f7b291b6a0a88c6ec92a
