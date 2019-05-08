@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 08 May 2019 07:47:10 -0000
-Message-Id: <160435214244.22617.11951537511771538157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 08 May 2019 07:56:46 -0000
+Message-Id: <160435214252.22617.6032219357576621384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/irq/vlpi-map-rework
+  - ref: refs/tags/pinctrl-v5.2-1
     old: 0000000000000000000000000000000000000000
-    new: ce6ed2193f0199eefe1a98bf2f7093dc5eb0eec4
+    new: 303fed10ee4d1740035f3d6daef37cd36a888da2
