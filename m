@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jth/linux
-Date: Wed, 08 May 2019 09:13:54 -0000
-Message-Id: <160435214353.22617.1496035210165986661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 08 May 2019 09:18:35 -0000
+Message-Id: <160435214362.22617.2121874277850713234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jth
-repo: pub/scm/linux/kernel/git/jth/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/btrfs-csum-rework-wip
-    old: cee5d57215a7dc3099035c3581605378c434126e
-    new: fc26f3c89bbe3c94cece55dd0b3f5509dba40459
+  - ref: refs/tags/asoc-v5.2-3
+    old: 0000000000000000000000000000000000000000
+    new: 88fa45f447ee3087aa1e00fa257125d38e4f168d
