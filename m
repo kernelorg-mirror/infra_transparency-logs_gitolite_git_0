@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/spdx/spdx-utils
-Date: Wed, 08 May 2019 10:56:14 -0000
-Message-Id: <160435214491.22617.9864781571612483125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Wed, 08 May 2019 10:56:42 -0000
+Message-Id: <160435214500.22617.1958917718779806776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/utils/spdx/spdx-utils
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/master
-    old: 020f4e9fef6f05553476930199f98cf83c31cf65
-    new: 01d9d4d751e6281c48915c1b45b5b237d2d4e843
+  - ref: refs/heads/pu
+    old: c5620e164a5dc5a94b3d515b3c5ae740ca5174d8
+    new: b55677903fc841b60d2d5b00316f3a84a07216c4
