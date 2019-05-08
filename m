@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 08 May 2019 10:56:42 -0000
-Message-Id: <160435214500.22617.1958917718779806776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 08 May 2019 11:10:32 -0000
+Message-Id: <160435214511.22617.1537768519350810771@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/pu
-    old: c5620e164a5dc5a94b3d515b3c5ae740ca5174d8
-    new: b55677903fc841b60d2d5b00316f3a84a07216c4
+  - ref: refs/heads/ib-mfd-gpio-input-leds-power-5.2
+    old: 0000000000000000000000000000000000000000
+    new: 796fad0101d370567c2968bd933b865aa57efaa3
