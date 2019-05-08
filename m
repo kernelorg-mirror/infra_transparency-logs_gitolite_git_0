@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/nolibc
-Date: Wed, 08 May 2019 13:33:39 -0000
-Message-Id: <160435214733.22617.13342415600745445720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 08 May 2019 13:35:07 -0000
+Message-Id: <160435214740.22617.15778339626485301593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wtarreau
-repo: pub/scm/linux/kernel/git/wtarreau/nolibc
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/tags/nolibc-5.2-rc1
+  - ref: refs/heads/for_next_qspi_reset_control_v4
     old: 0000000000000000000000000000000000000000
-    new: 881340a5c5c4c0658eb1b943d766833e7847309f
+    new: 9f3b7adc0bde32bb401557e6da837e310a55ca1a
