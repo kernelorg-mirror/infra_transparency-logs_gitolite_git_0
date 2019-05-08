@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Wed, 08 May 2019 00:48:47 -0000
-Message-Id: <160435213660.22617.530707802687360269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
+Date: Wed, 08 May 2019 01:25:44 -0000
+Message-Id: <160435213671.22617.6171420577613729941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: vishal
+repo: pub/scm/utils/kernel/ndctl/ndctl
 changes:
-  - ref: refs/heads/for-next
-    old: 289aebbc5c1673911089a6083ee32fb1c41662bf
-    new: ff28a8f6ecf7de8903ef4fb88853a9fdabc9281c
+  - ref: refs/heads/pending
+    old: 401fa3cbc724ba87ccc4f828b52ba3d687c14170
+    new: 4d4e8d5ebbd8bed3b4283bdfb6fd5984ca1092cf
