@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 08 May 2019 12:59:05 -0000
-Message-Id: <160435214705.22617.14417589497680398665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Wed, 08 May 2019 13:02:06 -0000
+Message-Id: <160435214712.22617.16320199258283538916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/tags/v5.1
-    old: 0000000000000000000000000000000000000000
-    new: b0854f56c54832584b1173b997fa665328b50afd
-  - ref: refs/tags/v5.1-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 460ea0a56a22ae104fa81a09cd5e9e510cdc4d71
+  - ref: refs/heads/features
+    old: 79dafe8d97225b68e29ea6570011b2631a26dc60
+    new: a698e1372800b7e5dde2e461c1d3948c2e06032a
+  - ref: refs/heads/fixes
+    old: 7e756f423af808b6571fed3144747db2ef7fa1c5
+    new: 184c460fbab4d3bf23d31ac5adba21540f756b6d
+  - ref: refs/heads/for-linus
+    old: 79dafe8d97225b68e29ea6570011b2631a26dc60
+    new: a698e1372800b7e5dde2e461c1d3948c2e06032a
