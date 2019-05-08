@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 08 May 2019 18:25:21 -0000
-Message-Id: <160435215129.22617.8540383260747795592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Wed, 08 May 2019 18:25:40 -0000
+Message-Id: <160435215138.22617.8674492072346823481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/master
-    old: 80f232121b69cc69a31ccb2b38c1665d770b0710
-    new: e7a1414f9dc3498c4c35b9ca266d539e8bccab53
+  - ref: refs/heads/queue-rc
+    old: b7390a34004c42fe109c3b3bdfd4b49923df939d
+    new: 958de869efae81751e7efdc0c7dbcee986da77fa
