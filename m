@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-htmldocs
-Date: Wed, 08 May 2019 17:21:25 -0000
-Message-Id: <160435214983.22617.11388978335324784848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Wed, 08 May 2019 17:21:37 -0000
+Message-Id: <160435214994.22617.396616882652334365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: junio
-repo: pub/scm/git/git-htmldocs
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/master
-    old: 2ba14716c3b8d8081480683846aefbc1d2abe0db
-    new: d1063b1b2e658ecbb78ae560ecb80d543e8c78c5
+  - ref: refs/heads/todo
+    old: 23ba6effff2106be187c0f4893dc3c275675b564
+    new: 5c6157f78bbe55b951823aafd59f2879cbaaad36
