@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Wed, 08 May 2019 17:21:41 -0000
-Message-Id: <160435215005.22617.2202473877261002152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Wed, 08 May 2019 17:22:03 -0000
+Message-Id: <160435215013.22617.6556440215613193026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: jgg
+repo: pub/scm/docs/kernel/ksmap
 changes:
   - ref: refs/heads/master
-    old: 46a69b47869b43a06b4376e54212bda069b1f23c
-    new: 0fde51619419959a058077fa195426047223d23b
+    old: 9a5caa052cd6d7979f1fd1989c5c6992a561c73b
+    new: 2728d1466ba97ceb9edfd6961b2e4e89479a8fd4
