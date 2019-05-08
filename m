@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Wed, 08 May 2019 20:24:48 -0000
-Message-Id: <160435215540.22617.5638077763055893849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/linux-spdx
+Date: Wed, 08 May 2019 20:24:53 -0000
+Message-Id: <160435215547.22617.9564396644840061787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/linux-spdx
 changes:
-  - ref: refs/heads/rtc-next
-    old: 6950394bc5679c6bc893f2c947daa39b78eefb69
-    new: dacb6a4035a010e41abaf81c1cfe2beadfb05ec8
+  - ref: refs/heads/step1
+    old: f682286043dac195d9eff39982810eaa682af786
+    new: 838cd63185799bb6265feed28f0c7ca18485bee1
