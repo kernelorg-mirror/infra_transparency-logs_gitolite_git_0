@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 08 May 2019 01:42:32 -0000
-Message-Id: <160435213698.22617.6407419313393850958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 08 May 2019 01:52:11 -0000
+Message-Id: <160435213706.22617.10618654523442047677@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/for_next_qspi_reset_control_v3
-    old: 0000000000000000000000000000000000000000
-    new: 06c9278a1821da33021f2ea5dd02d9511f224c1c
+  - ref: refs/heads/for-next
+    old: e8025bab7bfbd48d262c01c26c15a9d465fbb083
+    new: 03197fc02b356606355d7ede343b18e3e3737771
