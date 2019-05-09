@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 09 May 2019 07:01:09 -0000
-Message-Id: <160435216106.22617.1136236912338017073@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Thu, 09 May 2019 07:17:58 -0000
+Message-Id: <160435216115.22617.15781137098315693986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
   - ref: refs/heads/master
-    old: 54ff9003597f3fda3c098f2753d0ca3e59119b35
-    new: a719719e126407004840e8da3b8139a7cfc98890
+    old: 88d6272acaaa4bfb03da0a87a8754ec431471680
+    new: 80f232121b69cc69a31ccb2b38c1665d770b0710
