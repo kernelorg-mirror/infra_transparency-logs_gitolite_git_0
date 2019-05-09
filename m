@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 09 May 2019 00:14:45 -0000
-Message-Id: <160435215823.22617.12725537540295438167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 09 May 2019 00:28:31 -0000
+Message-Id: <160435215830.22617.888085302751936889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/stable/mlx5-4.19.y
-    old: e99df788b8bee2051a1fe3eb22dfd26a9806f3f4
-    new: 6b4b7cfb042fc3d186727910f1c0652bde9b47dd
+  - ref: refs/heads/build-test2
+    old: dfc95c6ebbf550ee91f70b67c45396685bf4e055
+    new: 0000000000000000000000000000000000000000
