@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Thu, 09 May 2019 17:56:18 -0000
-Message-Id: <160435216883.22617.8620703546692021651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dennis/percpu
+Date: Thu, 09 May 2019 17:58:49 -0000
+Message-Id: <160435216890.22617.2189315659321341417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: dennis
+repo: pub/scm/linux/kernel/git/dennis/percpu
 changes:
-  - ref: refs/tags/clk-for-linus
-    old: ba3231dff3ff57b1a19f434590952a65b09e0573
-    new: 6e8154d6c476733b14ee7f8327fb20a3fb9739ea
+  - ref: refs/heads/for-next
+    old: 1b63cdb2c288678830cb67b9302656839c3ab092
+    new: 558ac86039fc21774e2d33aa191996fbd0a4ed63
