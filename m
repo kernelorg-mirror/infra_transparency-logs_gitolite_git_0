@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Thu, 09 May 2019 05:58:56 -0000
-Message-Id: <160435216019.22617.463441505049172157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Thu, 09 May 2019 06:03:29 -0000
+Message-Id: <160435216026.22617.6577688759556143924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: 8c79f4cd441b27df6cadd11b70a50e06b3b3a2bf
-    new: a2d635decbfa9c1e4ae15cb05b68b2559f7f827c
+  - ref: refs/heads/for-linus
+    old: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
+    new: f33e7bb3eb922618612a90f0a828c790e8880773
