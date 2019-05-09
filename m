@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 09 May 2019 16:54:16 -0000
-Message-Id: <160435216690.22617.6586403620228413833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 09 May 2019 17:00:44 -0000
+Message-Id: <160435216699.22617.3345941950547628672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: dce45af5c2e9e85f22578f2f8065f225f5d11764
-    new: 882388056194d2d4c3f589b194b6bdcc47e677e8
+    old: d9628fd20a6fe3fe9dd80ef73d73709682735b58
+    new: 92b46d225a267e322e77a2690f96a52dd48a2ab9
