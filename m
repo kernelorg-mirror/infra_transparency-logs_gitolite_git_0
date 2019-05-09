@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Thu, 09 May 2019 06:56:14 -0000
-Message-Id: <160435216090.22617.7219236252605972155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 09 May 2019 06:59:54 -0000
+Message-Id: <160435216099.22617.1399912842397872033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
   - ref: refs/heads/master
-    old: 8cd2bc981c5335cacc432cba7666c2741c3e912f
-    new: c6c9c0596c21d30169c7a37b242685dc95fedb07
+    old: 7059a5a5eefc63b4c21ea3aa57cc8131722da9d7
+    new: 54ff9003597f3fda3c098f2753d0ca3e59119b35
