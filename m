@@ -1,73 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/ide
-Date: Wed, 08 May 2019 23:51:06 -0000
-Message-Id: <160435215793.22617.3006158836288264697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 09 May 2019 00:06:33 -0000
+Message-Id: <160435215801.22617.2546184117602286886@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/ide
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/tags/v4.20
-    old: 0000000000000000000000000000000000000000
-    new: 012caf0bb40788cf3c7b876bababe810007b9996
-  - ref: refs/tags/v4.20-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cba6e81694201f001b4aa80c0366db5b6091666d
-  - ref: refs/tags/v4.20-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 264cdddbff3029302e355cd7a00d7403e76dfa66
-  - ref: refs/tags/v5.0
-    old: 0000000000000000000000000000000000000000
-    new: cfb40dbadb669988d32ec0f4f716f541902c7895
-  - ref: refs/tags/v5.0-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0dd18ffb54df420d2c7d25bc5259942dbbc2a610
-  - ref: refs/tags/v5.0-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 6f38b5d6cfd43dde3058a10c68baae9cf17af912
-  - ref: refs/tags/v5.0-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 0c356ad876fa1d72f08a9eef059e6d6ebe3a6e4d
-  - ref: refs/tags/v5.0-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 9a57b893babc8ea26e887dd82d5d4b63c0dea9a4
-  - ref: refs/tags/v5.0-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 327a5e79e6eb0ef77bd4b808e1a4a282d1644d23
-  - ref: refs/tags/v5.0-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 5c9952325da3c4f39e0b117b91b7acef241c3afc
-  - ref: refs/tags/v5.0-rc7
-    old: 0000000000000000000000000000000000000000
-    new: d4588d950276a68c2f52bed31d6fb3e564f87919
-  - ref: refs/tags/v5.0-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 497dce527948a0e9e471ddf45c66d542828c3561
-  - ref: refs/tags/v5.1
-    old: 0000000000000000000000000000000000000000
-    new: b0854f56c54832584b1173b997fa665328b50afd
-  - ref: refs/tags/v5.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0e8ffd573ccccb680aacabf14ca3282b60ab57dc
-  - ref: refs/tags/v5.1-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 046cca6fd4d3017c1dc7463d795c706ca09724a6
-  - ref: refs/tags/v5.1-rc3
-    old: 0000000000000000000000000000000000000000
-    new: e40bc7462f998035ea03e93daab2e5b27ed22149
-  - ref: refs/tags/v5.1-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 1f3a6c30348e2205f75969e38c02f7d211fa01a9
-  - ref: refs/tags/v5.1-rc5
-    old: 0000000000000000000000000000000000000000
-    new: e55675cb6f80500a8aa6db808643f8b66a84bd38
-  - ref: refs/tags/v5.1-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cd9f1e5b687b85a321f0a9c0bbf95eaf9b8a6b3d
-  - ref: refs/tags/v5.1-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 460ea0a56a22ae104fa81a09cd5e9e510cdc4d71
+  - ref: refs/heads/master
+    old: 79a3aaa7b82e3106be97842dedfd8429248896e6
+    new: 80f232121b69cc69a31ccb2b38c1665d770b0710
