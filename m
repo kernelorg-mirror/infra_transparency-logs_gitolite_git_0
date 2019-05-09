@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/spdx/spdx-utils
-Date: Thu, 09 May 2019 09:36:06 -0000
-Message-Id: <160435216279.22617.7753436706880003186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
+Date: Thu, 09 May 2019 09:54:14 -0000
+Message-Id: <160435216290.22617.12763309507349439980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/utils/spdx/spdx-utils
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/patches
 changes:
-  - ref: refs/heads/linux-5.1
-    old: 5e92355223c20b466ad63b792a5c8280fba469e5
-    new: 6b6692d68291c4d2099fa8f9f92b776923c1c080
+  - ref: refs/heads/master
+    old: c9d3986499ae91751f796f147d6439283938c364
+    new: cf6fd4d72fe78061c68af7a241387ec2d26dc161
