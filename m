@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Fri, 10 May 2019 08:09:09 -0000
-Message-Id: <160435217794.22617.18426151646994780556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 10 May 2019 08:23:45 -0000
+Message-Id: <160435217804.22617.15461546691346746288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/debugfs_cleanup
-    old: 33e8fa816cc944702c27209feb7a88fc0b4b5c7a
-    new: e018cc6b1d99b03ca7934e56267a750c2eeb3d93
+  - ref: refs/heads/master
+    old: 64670a4a31d53fe8b5b801ab1f8659e3d0ed2000
+    new: 8784c67d35e2d95902fb17cd799abaf132b416a9
