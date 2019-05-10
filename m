@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 10 May 2019 08:59:00 -0000
-Message-Id: <160435217875.22617.15192746697683347293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 10 May 2019 09:02:22 -0000
+Message-Id: <160435217886.22617.17824454331547546754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/perf/x86_attrs
-    old: 0000000000000000000000000000000000000000
-    new: 17bd41b7f3780bd184d4a8343f14f396936393e8
+  - ref: refs/heads/master
+    old: 635ca3909624c4fcbab3696989478d4ae97f491c
+    new: cab0bc29c4bb5d063f789f2a53d41c7d79bf1515
