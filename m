@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 10 May 2019 18:55:06 -0000
-Message-Id: <160435218590.22617.13068653160710873886@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/iproute2/iproute2-next
+Date: Fri, 10 May 2019 19:01:28 -0000
+Message-Id: <160435218601.22617.9738059461388796274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: dsahern
+repo: pub/scm/network/iproute2/iproute2-next
 changes:
   - ref: refs/heads/master
-    old: 0981949da8f7498b96c6e0ae60680865ca283bf1
-    new: 7f7a0208369ff2cc5590acb9b1388e3d1ade98e9
-  - ref: refs/heads/next
-    old: 0981949da8f7498b96c6e0ae60680865ca283bf1
-    new: 7f7a0208369ff2cc5590acb9b1388e3d1ade98e9
+    old: 5106aeaaf253cb9c1272120aa406cf8f2ea34c61
+    new: d53d7ce3829559746e2f9bcfcf8ccac410b631c2
