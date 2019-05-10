@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 10 May 2019 21:55:09 -0000
-Message-Id: <160435218705.22617.14327248429220415114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Fri, 10 May 2019 21:59:45 -0000
+Message-Id: <160435218715.22617.15555189991331097766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 23394b5791561b69c419f5107a8e1e7f1633c3d2
-    new: 56e33afd7757d5da2664fb797f2544ce167176be
+  - ref: refs/heads/if-macro-fix-part-2
+    old: 7dd8bb7862ecdbc941617335433ed8a4b8efe041
+    new: e2289675162d1e44ebf11f6dfd863d9597683689
