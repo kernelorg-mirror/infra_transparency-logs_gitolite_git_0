@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Fri, 10 May 2019 14:02:49 -0000
-Message-Id: <160435218133.22617.8190193763588947962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 10 May 2019 14:31:19 -0000
+Message-Id: <160435218144.22617.7887709693279230268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/unstable/devel/latest
-    old: 38e7eb899ffbf23773f8c396c7195e6af0dad099
-    new: bbf4d5adf23fa2b81a1cdb92c40c3451376ac672
+  - ref: refs/heads/next
+    old: 81c186ecd2768836c2dc37eefd32d2e2a5e6dfb5
+    new: 8b4b5564af90d5fb8c480f34057e5e659bc9c8be
+  - ref: refs/heads/pu
+    old: e5702f5e6f73531005f169c27edece185b95fb60
+    new: 0b83b7049303148201cab242af3adb363c8a011e
