@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Sat, 11 May 2019 19:29:44 -0000
-Message-Id: <160435219281.22617.16501781380764628704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Sat, 11 May 2019 19:33:30 -0000
+Message-Id: <160435219292.22617.12185632527491330664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/linus
-    old: e0e2c0d5895ac818a5c2cae1a745e7ad2e2acada
-    new: 01dfda3fcc01c8f9989915742fc43ff137c58970
+  - ref: refs/heads/master
+    old: cde9933124b215b3194bfbd3e5b489f086d81093
+    new: c923448bacf8a855b40017fe53ba2edcd062eec1
