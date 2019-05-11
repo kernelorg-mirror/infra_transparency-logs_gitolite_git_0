@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Sat, 11 May 2019 18:08:18 -0000
-Message-Id: <160435219146.22617.4948034825616529566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Sat, 11 May 2019 18:55:04 -0000
+Message-Id: <160435219157.22617.10349691335743326669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/master
-    old: 35297f4be095dcf32d1ec79c4a2a0968b6d247ad
-    new: 2696994a050afb2b4a3bad11e12a54c04f55284d
+  - ref: refs/heads/linus
+    old: f094d4eb07bce4b722427d99783d56a0364093d7
+    new: d56aa8a2cbaffd2f27c01c535a5f76b2b9b798de
