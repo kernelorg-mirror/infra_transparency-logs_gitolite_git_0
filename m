@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Sat, 11 May 2019 18:55:04 -0000
-Message-Id: <160435219157.22617.10349691335743326669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Sat, 11 May 2019 19:03:44 -0000
+Message-Id: <160435219168.22617.2431325277725294814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/linus
-    old: f094d4eb07bce4b722427d99783d56a0364093d7
-    new: d56aa8a2cbaffd2f27c01c535a5f76b2b9b798de
+  - ref: refs/heads/perf/x86_attrs
+    old: d730cbd632e0bb59d9a9782278adf9e86645ce35
+    new: 0000000000000000000000000000000000000000
