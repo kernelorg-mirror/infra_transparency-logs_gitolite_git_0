@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Sat, 11 May 2019 03:42:40 -0000
-Message-Id: <160435218878.22617.5222840495884279967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sat, 11 May 2019 04:31:46 -0000
+Message-Id: <160435218886.22617.13841629536601750862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/objtool-fallthrough-fix
-    old: cfc63057912337add09458b7aec8d95e095da786
-    new: 546d143820cd08a46624ae8440d093dd6c902cae
+  - ref: refs/heads/kconfig
+    old: 65be755a54117fc02134c288e41e8d3d5e586c4e
+    new: 3984651a310263d3f80fe95b2f3da46d09b4fa36
