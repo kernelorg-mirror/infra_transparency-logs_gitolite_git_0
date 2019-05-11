@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Sat, 11 May 2019 08:12:13 -0000
-Message-Id: <160435219001.22617.9841585103092509882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Sat, 11 May 2019 08:36:39 -0000
+Message-Id: <160435219012.22617.16596877317294387789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/wireless/iwd
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: f3ed078adfa9b9f31d128c3e4ecb7867b7748ea5
-    new: cde9933124b215b3194bfbd3e5b489f086d81093
+  - ref: refs/tags/gpio-v5.2-1
+    old: 0000000000000000000000000000000000000000
+    new: 163ad6d8aff4c0766bf35a2f43a5dec82a1a2f56
