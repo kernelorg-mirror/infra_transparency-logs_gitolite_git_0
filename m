@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sat, 11 May 2019 19:06:50 -0000
-Message-Id: <160435219189.22617.10559492997867166692@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Sat, 11 May 2019 19:10:47 -0000
+Message-Id: <160435219201.22617.11197976953317766996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/for-greg/5.1-1
-    old: b00c7aa7280de34c856b4be991be17f67f103849
-    new: 4e22df940e55015f5dfb7473deaf6b188f0dda16
+  - ref: refs/heads/linus
+    old: d56aa8a2cbaffd2f27c01c535a5f76b2b9b798de
+    new: 9f5319e883dac43de21eb55bc0c5e670dfa4363c
