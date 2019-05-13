@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Mon, 13 May 2019 21:15:18 -0000
-Message-Id: <160435221414.22617.5051887089600884164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Mon, 13 May 2019 21:15:29 -0000
+Message-Id: <160435221424.22617.1781621278436419406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/for-curr
-    old: 8b21baee8e48f176fe8916b4bfd94cb22de72c9a
-    new: ea4bb8f4c41b4b4f043a943ca3dbc3e551f3013c
+  - ref: refs/heads/queue-rc
+    old: 0438c24aa7924d7f6f80a9694bd8ee63a2e565a5
+    new: 72475d6b92fef20695edc085c06d812799b5f06d
