@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Mon, 13 May 2019 07:11:30 -0000
-Message-Id: <160435219783.22617.10720457141018610980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 13 May 2019 07:38:37 -0000
+Message-Id: <160435219795.22617.4636198832216011353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/tags/debian/1.45.1-1
+  - ref: refs/heads/ib-mfd-pinctrl-5.2-2
     old: 0000000000000000000000000000000000000000
-    new: ba5128a1e5b76717a955c06639c20b88f16aebfe
+    new: d17ed797b8fd5c8765cd959ac44aaa2f090f5a89
