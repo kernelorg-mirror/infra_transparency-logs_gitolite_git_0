@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Mon, 13 May 2019 17:50:35 -0000
-Message-Id: <160435221165.22617.14673005865854454859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Mon, 13 May 2019 18:04:24 -0000
+Message-Id: <160435221174.22617.14486352383362164361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: d0473f978e61557464daa8547008fa2cd0c63a17
-    new: a13f0655503a4a89df67fdc7cac6a7810795d4b3
-  - ref: refs/heads/next
-    old: 9e4f2c1613256c258ccc2b7418bea7bfab5ff84b
-    new: a072a841b68f786acfa4a6155c275fe719800fd3
-  - ref: refs/heads/x86
-    old: 9f57786ba08d4d5e913cd21693aadb0ccdba72b2
-    new: 0ddb97e121397d37933233da303556141814fa47
+  - ref: refs/heads/queue-4.14
+    old: 91125feeb8433e0007ee53ad5fcf1de8bee432be
+    new: 76bf4f438f954a323c24d9cc01f855dc3126a9a2
+  - ref: refs/heads/queue-4.19
+    old: 88e70ff16e862876f0225ffb8ef3b7f4f2ec6b69
+    new: 5fb9f31c43d60044a29ae939c37f6e0e3cf3dd30
