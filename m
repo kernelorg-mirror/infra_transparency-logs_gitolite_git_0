@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Tue, 14 May 2019 04:32:39 -0000
-Message-Id: <160435221871.22617.16473170921712206239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
+Date: Tue, 14 May 2019 04:32:26 -0000
+Message-Id: <160435221880.22617.18359479205896273950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next-history
 changes:
-  - ref: refs/heads/kvm-ppc-next
-    old: 0caecf5b00199636eb2d32201199ecd6be52558d
-    new: 4894fbcce856635c9ab79f44e50826e86bb92110
-  - ref: refs/tags/kvm-ppc-next-5.2-2
+  - ref: refs/heads/master
+    old: 04c4b6775d34f12f196e056debed9e8718585342
+    new: 0a13f187b16a77bec4e3b929f9785b57358d74e0
+  - ref: refs/tags/next-20190514
     old: 0000000000000000000000000000000000000000
-    new: 3ccd6445054d7f41b30bd173b1b09d300323a3ff
+    new: bb27946c845faeecb07ceb239231572dddd840d6
