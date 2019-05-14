@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 14 May 2019 09:44:54 -0000
-Message-Id: <160435222426.22617.8896304272711915624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 14 May 2019 10:35:36 -0000
+Message-Id: <160435222433.22617.3071191867560650155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: 9c2556f428cfdbf9a18f4452c510aba93d224c8b
-    new: c8e3be30c4b609f2f7c587d1a2ae32d1a1d8f9c9
+  - ref: refs/tags/mfd-next-5.2
+    old: 0000000000000000000000000000000000000000
+    new: 5617cb4c35f37d6767036a4c60d8a17764d8c42e
