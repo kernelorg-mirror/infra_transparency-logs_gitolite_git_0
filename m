@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Tue, 14 May 2019 07:14:46 -0000
-Message-Id: <160435222048.22617.13885126638952437693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 14 May 2019 07:25:13 -0000
+Message-Id: <160435222059.22617.14169048747924358150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/heads/refs/linus
-    old: 0a5fc4808ec298ea61a9c41142a838c31acfa302
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/vsp1/pa-phase
+    old: 25bf575725b7d8cc6a06bc82ac8dcea7b9744459
+    new: 0f8ba12a22c53f91c0bf26e36cc7cf8526b72e74
