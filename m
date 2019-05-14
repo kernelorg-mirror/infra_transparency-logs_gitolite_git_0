@@ -1,49 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
-Date: Tue, 14 May 2019 06:21:18 -0000
-Message-Id: <160435221936.22617.8497311566161595130@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Tue, 14 May 2019 06:56:09 -0000
+Message-Id: <160435221947.22617.9888163338723323564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
+user: wagi
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/chromeos-3.8__release/core43-116-2
+  - ref: refs/heads/v4.4-rt
+    old: 4dedf3b6419c67c249ead4396cf834b8abaf10a3
+    new: 6c42abcb216bbc0bb12fa2a2edce998284e66e5a
+  - ref: refs/heads/v4.4-rt-rebase
+    old: 6c81f4b4928855a8abffa838c5f683abe5d3e4a7
+    new: 16e8d9c4857314109689c363e4e88a40f3b102f3
+  - ref: refs/tags/v4.4.178-rt180
     old: 0000000000000000000000000000000000000000
-    new: f5d829a838c9946977cbeed1601c07f2878ac9c0
-  - ref: refs/tags/chromeos-3.8__release/core43-2019-05-14
+    new: 89a97c03924a5f24bc191a48d9f5304a896eecbf
+  - ref: refs/tags/v4.4.178-rt180-rebase
     old: 0000000000000000000000000000000000000000
-    new: f5d829a838c9946977cbeed1601c07f2878ac9c0
-  - ref: refs/heads/chromeos-3.14__release/core43-116-2
-    old: 0000000000000000000000000000000000000000
-    new: 54b682a7c941ff631a3508d7a0889cc6a2220623
-  - ref: refs/tags/chromeos-3.14__release/core43-2019-05-14
-    old: 0000000000000000000000000000000000000000
-    new: 54b682a7c941ff631a3508d7a0889cc6a2220623
-  - ref: refs/heads/chromeos-3.18__release/core43-116-2
-    old: 0000000000000000000000000000000000000000
-    new: a031df0bcb6ba21526fa92924e9cc8dac89f7be7
-  - ref: refs/tags/chromeos-3.18__release/core43-2019-05-14
-    old: 0000000000000000000000000000000000000000
-    new: a031df0bcb6ba21526fa92924e9cc8dac89f7be7
-  - ref: refs/heads/chromeos-4.4__release/core43-116-2
-    old: 0000000000000000000000000000000000000000
-    new: d08dc95a0ae401c34caaf7d1fad833b2a4735e52
-  - ref: refs/tags/chromeos-4.4__release/core43-2019-05-14
-    old: 0000000000000000000000000000000000000000
-    new: d08dc95a0ae401c34caaf7d1fad833b2a4735e52
-  - ref: refs/heads/chromeos-4.14__release/core43-116-2
-    old: 0000000000000000000000000000000000000000
-    new: 1e5973074a9d9273627774bded8ee1dff1655f5b
-  - ref: refs/tags/chromeos-4.14__release/core43-2019-05-14
-    old: 0000000000000000000000000000000000000000
-    new: 1e5973074a9d9273627774bded8ee1dff1655f5b
-  - ref: refs/heads/chromeos-4.19__release/core43-116-2
-    old: 0000000000000000000000000000000000000000
-    new: 423d6e13df2d892f1c2effa7d201d0793c5af93a
-  - ref: refs/tags/chromeos-4.19__release/core43-2019-05-14
-    old: 0000000000000000000000000000000000000000
-    new: 423d6e13df2d892f1c2effa7d201d0793c5af93a
+    new: 28ca5a0cc6d47cd12ef532092f33d9081d8dd030
