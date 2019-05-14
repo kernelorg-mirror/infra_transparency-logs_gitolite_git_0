@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/danielt/linux
-Date: Tue, 14 May 2019 15:52:46 -0000
-Message-Id: <160435222755.22617.17906645881572838729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Tue, 14 May 2019 15:55:30 -0000
+Message-Id: <160435222766.22617.16579609840405726560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: danielt
-repo: pub/scm/linux/kernel/git/danielt/linux
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/kgdb/for-next
-    old: b586627e10f57ee3aa8f0cfab0d6f7dc4ae63760
-    new: ca976bfb3154c7bc67c4651ecd144fdf67ccaee7
+  - ref: refs/heads/features
+    old: a698e1372800b7e5dde2e461c1d3948c2e06032a
+    new: f3e20ad67b4c8365df9818fd3c8026e105d6b53a
+  - ref: refs/heads/for-linus
+    old: a698e1372800b7e5dde2e461c1d3948c2e06032a
+    new: f3e20ad67b4c8365df9818fd3c8026e105d6b53a
