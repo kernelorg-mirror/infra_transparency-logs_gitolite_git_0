@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 15 May 2019 13:17:36 -0000
-Message-Id: <160435224932.22617.3573956655833983745@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 15 May 2019 13:21:34 -0000
+Message-Id: <160435224940.22617.12356187059991731064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/staging-testing
-    old: 8b02a8c77e1ce14e63f0d812bfed8edc32fd5805
-    new: 4526ebe90ae6dfa59939b9e4c4de957c0ed29f7f
+  - ref: refs/heads/f29
+    old: dfed8456acd321c2ddb16850061a2a4d78e46c86
+    new: 033a66c383855909eb40a46f85214e6520a2da88
+  - ref: refs/tags/kernel-5.0.16-200.fc29
+    old: 0000000000000000000000000000000000000000
+    new: 033a66c383855909eb40a46f85214e6520a2da88
