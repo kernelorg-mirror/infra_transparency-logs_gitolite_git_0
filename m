@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
-Date: Wed, 15 May 2019 22:54:20 -0000
-Message-Id: <160435225796.22617.657024860346397074@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 15 May 2019 23:26:50 -0000
+Message-Id: <160435225803.22617.10525048936112897249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/wip-rework
-    old: ce3a60cecf1a53ee95fba46dd4b46565add607fe
-    new: e7e38c1bd44b4a8c638d3fe6e7a5bc91a1b580e2
+  - ref: refs/heads/for-linus
+    old: 14e0c7317ed58bcd15af5c3d09818ee0f2e3984c
+    new: 145b11d1baa3462ba211bd845ecf94057b7d10e1
