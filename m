@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Wed, 15 May 2019 00:48:00 -0000
-Message-Id: <160435224170.22617.4486598164936927670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Wed, 15 May 2019 01:01:02 -0000
+Message-Id: <160435224178.22617.5793305735365378266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/for-curr
-    old: beda471e5d6f3d4a7eb5d6627863f9e0335dbb9b
-    new: 308a06dc72c01f99e525f0dfde521ebf4027965f
+  - ref: refs/heads/v5.2/depends
+    old: 0000000000000000000000000000000000000000
+    new: b4ec90d09003ee460a27922ae2bd2313efc921bd
