@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 15 May 2019 04:22:06 -0000
-Message-Id: <160435224379.22617.17968880712474767911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 15 May 2019 05:32:48 -0000
+Message-Id: <160435224387.22617.11838433999974343223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 0a13f187b16a77bec4e3b929f9785b57358d74e0
-    new: 239d779dc0623b606a2c9e63fa0bcf817a834151
-  - ref: refs/tags/next-20190515
-    old: 0000000000000000000000000000000000000000
-    new: a39221b9fb8c5932c4bbe128e18b4f8d7a8966d1
+    old: b2c91128212a4c1a36bd3085191bff21a34324be
+    new: 5ac94332248ee017964ba368cdda4ce647e3aba7
