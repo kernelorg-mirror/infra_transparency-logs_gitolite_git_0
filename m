@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 16 May 2019 18:12:48 -0000
-Message-Id: <160435227561.22617.4717700657563412010@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Thu, 16 May 2019 18:12:41 -0000
+Message-Id: <160435227572.22617.648889258176546725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,7 +9,7 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
   - ref: refs/heads/arm/late
     old: d8a21110c70290292079bd83413cb9996e572238
