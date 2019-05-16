@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 16 May 2019 11:42:03 -0000
-Message-Id: <160435226632.22617.17970899281122258642@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+Date: Thu, 16 May 2019 11:42:57 -0000
+Message-Id: <160435226641.22617.13572710228172722408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
 changes:
-  - ref: refs/heads/for-5.3
-    old: 318dacbd049b447a5b45290b39f1c889b9cbde4d
-    new: 212bf7a60bd29ff4378c8d355526bf317dc8432c
+  - ref: refs/heads/vfio-ccw
+    old: d1ffa760d22aa1d8190478e5ef555c59a771db27
+    new: e5ed0b9eaa25cea1d8c914dfd89a908fa11f950f
