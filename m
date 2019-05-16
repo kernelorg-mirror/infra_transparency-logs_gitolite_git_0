@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
-Date: Thu, 16 May 2019 15:47:24 -0000
-Message-Id: <160435226916.22617.13648183945482110533@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 16 May 2019 15:52:01 -0000
+Message-Id: <160435226930.22617.14016996085632661746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux-3.16.y-rc
-    old: dca9f470b2631be073b51e57e99bf403a0c103b0
-    new: 738ab858157520cab9d16e812278540431d48649
+  - ref: refs/heads/locking-urgent-for-linus
+    old: b50776ae011cfd26df3cc2b4af8b2dc3b683e553
+    new: a9e9bcb45b1525ba7aea26ed9441e8632aeeda58
