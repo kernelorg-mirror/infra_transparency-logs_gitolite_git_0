@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Thu, 16 May 2019 22:27:57 -0000
-Message-Id: <160435228141.22617.550814433004527167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Thu, 16 May 2019 22:32:33 -0000
+Message-Id: <160435228148.22617.7547947362635639557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/state_htab
-    old: 36bacaad5e7a6e74a1449642cb79e0e20f95ecbe
-    new: 95e784c3389e214258765bd1260a0406d14b59e1
+  - ref: refs/heads/socfpga_for_next_ptp_ref_a10_s10_v1
+    old: 0000000000000000000000000000000000000000
+    new: 02a738d526894efd852d74b1646a06514c91fe2b
