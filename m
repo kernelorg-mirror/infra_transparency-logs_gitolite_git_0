@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 16 May 2019 11:40:01 -0000
-Message-Id: <160435226622.22617.15192425704885029453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 16 May 2019 11:42:03 -0000
+Message-Id: <160435226632.22617.17970899281122258642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 8416093498ac2c754536dad4757c5d86c9ba8809
-    new: 57a8ca7f49b5e70aae18b8b5a70cde8f9e4a9346
+  - ref: refs/heads/for-5.3
+    old: 318dacbd049b447a5b45290b39f1c889b9cbde4d
+    new: 212bf7a60bd29ff4378c8d355526bf317dc8432c
