@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usbutils
-Date: Thu, 16 May 2019 17:19:39 -0000
-Message-Id: <160435227106.22617.10723126426706657300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 16 May 2019 17:22:01 -0000
+Message-Id: <160435227116.22617.9216491118091874032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usbutils
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 55f14740eb909d2c6f59fabe1613864e4a2bbfc9
-    new: b895fbbe49ae3a40019e892288cd428bef25e8b2
+    old: c7d5ec26ea4adf450d9ab2b794e7735761a93af1
+    new: 2407a88a13a2d03ea9b8c86bbdedb3eff80c4b9e
