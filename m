@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Thu, 16 May 2019 16:05:54 -0000
-Message-Id: <160435226975.22617.12842962546196484036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 16 May 2019 16:07:13 -0000
+Message-Id: <160435226985.22617.17199986463187431264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/pidfd_open
-    old: faa684449662de650c0a3f52fa2bb227aa6b0397
-    new: 2675834ed2c76937805f60e9dd96aac621f9cc3c
+  - ref: refs/heads/timers-urgent-for-linus
+    old: 3f2552f7e9c5abef2775c53f7af66532f8bf65bc
+    new: fdc6bae940ee9eb869e493990540098b8c0fd6ab
