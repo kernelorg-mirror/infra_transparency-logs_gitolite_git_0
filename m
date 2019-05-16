@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 16 May 2019 16:36:57 -0000
-Message-Id: <160435227027.22617.8915858050487172239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 16 May 2019 16:40:30 -0000
+Message-Id: <160435227038.22617.6485846938583729585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: a455eda33faafcaac1effb31d682765b14ef868c
-    new: ab02888e39212af2d1dddc565cd67192548b9fd8
+  - ref: refs/heads/for-next/scmi-updates
+    old: 2acfbb3eecb18b34f4f312ae8d00f61ffc1b99ba
+    new: 171664b69231861449badfe6e69eb3ec4410886b
