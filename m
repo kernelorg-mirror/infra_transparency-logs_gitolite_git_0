@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Fri, 17 May 2019 05:58:30 -0000
-Message-Id: <160435241367.22617.9105838912094919260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Fri, 17 May 2019 06:49:10 -0000
+Message-Id: <160435241377.22617.15506361693578713835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/master
-    old: cbc22b062106993980df43a7ffa93351d3218844
-    new: 357d065a44cdd77ed5ff35155a989f2a763e96ef
+  - ref: refs/tags/s390-5.2-2
+    old: 0000000000000000000000000000000000000000
+    new: 5841a209896772edc42a61a2502f592897d96d31
