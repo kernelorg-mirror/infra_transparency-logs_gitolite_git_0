@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 17 May 2019 03:09:38 -0000
-Message-Id: <160435234175.22617.15269077395223113007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Fri, 17 May 2019 03:09:46 -0000
+Message-Id: <160435234185.22617.17060261717678543830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/tags/v4.1.24
-    old: 0000000000000000000000000000000000000000
-    new: c105f968078ba8d8a0fee09758924642edd27375
+  - ref: refs/heads/linux-4.19.y-cip-rebase
+    old: e2a020d7b8887f395d139e94324ff7b7286ac681
+    new: 5a7207c85359f53ed5a421877f944758296a262e
