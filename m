@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 17 May 2019 15:40:58 -0000
-Message-Id: <160435241965.22617.282439224547604609@gitolite.kernel.org>
+Date: Fri, 17 May 2019 15:41:30 -0000
+Message-Id: <160435241972.22617.8394085245555889986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: gregkh
 repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: d074880a0a6e3b05ae22e84ba973f7113869c254
-    new: 21f9365838885d438da3686fd26b8614918f6238
+    old: 21f9365838885d438da3686fd26b8614918f6238
+    new: f5edbeaf57c830404f91eb4ce336da30c8b31f88
