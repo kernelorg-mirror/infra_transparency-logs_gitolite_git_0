@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Fri, 17 May 2019 21:52:35 -0000
-Message-Id: <160435242231.22617.9955748226564200513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Fri, 17 May 2019 22:09:22 -0000
+Message-Id: <160435242237.22617.12179031860326473763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/du/rabbit-hole
-    old: e23b45adfd2175df70db4b11fd23d7a9cfc8f433
-    new: 48c7ac4ddd394f1dfb6518cb62e7acde3fe738b7
+  - ref: refs/heads/master
+    old: 71a9459799195a50aca4e72e55b34f014a6f6bdc
+    new: 3b4fbfb1a8ed7eea4b255e871d7ba9b868b0318f
