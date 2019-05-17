@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 17 May 2019 02:03:31 -0000
-Message-Id: <160435230414.22617.10324926899830669736@gitolite.kernel.org>
+Date: Fri, 17 May 2019 02:03:42 -0000
+Message-Id: <160435230421.22617.11457864177054720333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/tags/v3.14.52
+  - ref: refs/tags/v3.14.53
     old: 0000000000000000000000000000000000000000
-    new: 8692aded10908fa64297f368f6d80ccabc865a32
+    new: cda71f1b25547063772c6d755fba3a97177552f4
