@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Fri, 17 May 2019 16:22:34 -0000
-Message-Id: <160435241979.22617.15906740709026148893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 17 May 2019 17:31:58 -0000
+Message-Id: <160435241985.22617.4126725895229078493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bentiss
-repo: pub/scm/linux/kernel/git/hid/hid
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-5.2/fixes
-    old: e92a7be7fe5b2510fa60965eaf25f9e3dc08b8cc
-    new: 69dbdfffef20c715df9f381b2cee4e9e0a4efd93
+  - ref: refs/heads/i2c/for-current
+    old: e93c9c99a629c61837d5a7fc2120cd2b6c70dbdd
+    new: b8f5fe3bc5b9318d95770a09a480c31aced20cd2
+  - ref: refs/heads/master
+    old: 01be377c62210a8d8fef35be906f9349591bb7cd
+    new: a6a4b66bd8f41922c543f7a820c66ed59c25995e
