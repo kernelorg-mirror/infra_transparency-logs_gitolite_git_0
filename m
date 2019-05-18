@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sat, 18 May 2019 13:55:43 -0000
-Message-Id: <160435242626.22617.492401015934911992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sat, 18 May 2019 17:51:30 -0000
+Message-Id: <160435242632.22617.674906449400608740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/renesas/wdt/register_device
-    old: b026cd6bde7beb0d1b90959a6fc629880105df17
-    new: 4173bff799ed96b1970cd72a0d17c3474b3d2c18
+  - ref: refs/heads/master
+    old: 5a35c8ea7c403871d5c533f8872f5b61f7c0d293
+    new: ba95e5dfd36647622d8897a2a0470dde60e59ffd
