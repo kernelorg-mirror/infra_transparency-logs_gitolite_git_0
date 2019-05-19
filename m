@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 19 May 2019 14:20:07 -0000
-Message-Id: <160435243001.22617.7387863909659890176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/spdx/spdx-utils
+Date: Sun, 19 May 2019 15:20:25 -0000
+Message-Id: <160435243012.22617.11634862692090799841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: tglx
+repo: pub/scm/utils/spdx/spdx-utils
 changes:
-  - ref: refs/heads/master
-    old: d123585ea0d092cc65102d10b63a4b5841f809e0
-    new: 1879a65466c81ab43f31ff12a7afcbc46d4227c5
+  - ref: refs/heads/linux-5.2
+    old: 0000000000000000000000000000000000000000
+    new: 1a2fa7047b27bab90c6d4bc07463825f6712bc2a
