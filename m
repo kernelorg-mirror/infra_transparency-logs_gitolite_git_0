@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/vminstall
-Date: Sun, 19 May 2019 09:23:49 -0000
-Message-Id: <160435242874.22617.15215498657213379297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 19 May 2019 09:43:32 -0000
+Message-Id: <160435242881.22617.4898609406300595140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/vminstall
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 69331d22cfc5606450e9119992502bdbff54c3ca
-    new: 8d61c8c69dea1a7696ca449db767e36048f1baf5
+  - ref: refs/heads/core/urgent
+    old: 8ea58f1e8b11cca3087b294779bf5959bf89cc10
+    new: 7eaf51a2e094229b75cc0c315f1cbbe2f3960058
