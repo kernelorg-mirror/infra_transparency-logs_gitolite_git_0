@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sun, 19 May 2019 19:31:25 -0000
-Message-Id: <160435243093.22617.18371997321334929677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 19 May 2019 19:32:39 -0000
+Message-Id: <160435243104.22617.10354855878371519639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/wip-crypto
-    old: 7623f1548b7129824d4ed180b27dc5fd62cb3ea5
-    new: 63135714bae66b7e4167999b9cdad86927023e3c
+  - ref: refs/heads/master
+    old: ff8583d6e4e33fe3856a609095c683d5dbe39120
+    new: cb6f8739fbf98203d0fb0bc2c2dbbec0ddfe978a
