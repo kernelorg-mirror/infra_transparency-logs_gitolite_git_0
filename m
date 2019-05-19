@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/ubifs
-Date: Sun, 19 May 2019 19:50:06 -0000
-Message-Id: <160435243114.22617.3512327573212708030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sun, 19 May 2019 19:52:11 -0000
+Message-Id: <160435243124.22617.3101063051783008514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/ubifs
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/upstream-5.2-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 957c3d12fe94976294809870b4dc5ab6734a14f9
+  - ref: refs/heads/master
+    old: 83f3ef3de625a5766de2382f9e077d4daafd5bac
+    new: cb6f8739fbf98203d0fb0bc2c2dbbec0ddfe978a
