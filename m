@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/linux-spdx
-Date: Sun, 19 May 2019 08:10:15 -0000
-Message-Id: <160435242781.22617.6095177135639789774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 19 May 2019 08:14:02 -0000
+Message-Id: <160435242790.22617.12466990754847693128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/linux-spdx
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/step3
-    old: 2ae7e02a0cb3486bbabc817091f0ca0eb61532e8
-    new: d995e8caf7141fee63248675422eb905fc8a0234
+  - ref: refs/heads/for-next
+    old: 59d13b63db9d485be1efe89aea9ac114f5b227e2
+    new: fc2694ec1ab7c805505bef2752aca56977a22abd
