@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Mon, 20 May 2019 10:24:03 -0000
-Message-Id: <160435244308.22617.4811570488906302633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Mon, 20 May 2019 10:34:34 -0000
+Message-Id: <160435244315.22617.3785027538504815410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/tags/kvm-s390-master-5.2-1
-    old: a6837ac5416abe0a959b6efcb0e70e0f0b2a19d0
-    new: 9a476bb513c7cbea44f88783216bb46c4241008a
+  - ref: refs/heads/master
+    old: 4ac2ab97d18fc53b169d492168cc455d55887038
+    new: 778e2b2b7faeb8569e33408c3b4703adc8acb1d8
