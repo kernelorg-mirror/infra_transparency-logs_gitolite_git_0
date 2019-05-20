@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
 Date: Mon, 20 May 2019 08:52:20 -0000
-Message-Id: <160435244178.22617.8756176926277544099@gitolite.kernel.org>
+Message-Id: <160435244186.22617.3850396934164368279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/fsnotify_testmerge_5.2-rc1
-    old: 1dd8789abb9b1bbecdaddb0e9a652bbafea409df
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 0000000000000000000000000000000000000000
+    new: 200036a8e802dee09103031eeeaea91dd212ec99
