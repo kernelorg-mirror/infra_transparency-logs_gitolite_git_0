@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Mon, 20 May 2019 14:54:11 -0000
-Message-Id: <160435244979.22617.16300669332532926115@gitolite.kernel.org>
+Date: Mon, 20 May 2019 14:54:46 -0000
+Message-Id: <160435244988.22617.14191880031486615740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,90 +11,6 @@ service: git-receive-pack
 user: sboyd
 repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/clk-allwinner
-    old: 93737fe93ec6cd3ffe49f631ad854c36a3d78ac2
+  - ref: refs/heads/clk-remove-io.h
+    old: 62a6e62a873b4a9851ecd0b327ba9c85558d2549
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-aspeed
-    old: defb149ba42f571017fb4bc265eecf3648ab7d6e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-at91
-    old: 7b4c162e03d47e037f8ee773c3e300eefb599a83
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-basic-be
-    old: 5834fd75e6236605da8c439a64eaa33f3c8d02fe
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-doc
-    old: f14382d7e40cc8872d4e4c71f06000ea499c8384
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-fixes
-    old: b88c9f4129dcec941e5a26508e991c08051ed1ac
-    new: a188339ca5a396acc588e5851ed7e19f66b0ebd9
-  - ref: refs/heads/clk-hisi
-    old: 9f77a60669d13ed4ddfa6cd7374c9d88da378ffa
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx
-    old: a5a627c676590aaf381f38279ffdfacc963f18f4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ingenic
-    old: eaa9558d35aee594c9658d92852e537a0fb897d7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-lochnagar
-    old: 76c547830bd116dbadf9c4b3c04ce5bf4da6dfe9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-meson
-    old: 6e4fcc34e6a35b1ca553940cf952e7c0a1ed4cfe
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-milbeaut
-    old: 6a6ba5b55a728d819bad598ef5299fa740538dcf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-more-critical
-    old: 043f44aba9a871da521fe6ebecd5c63e406256ff
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mtk
-    old: db077febb774b400cff461195106c1ea320497a4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-next
-    old: 62e59c4e69b3cdbad67e3c2d49e4df4cfe1679e3
-    new: a188339ca5a396acc588e5851ed7e19f66b0ebd9
-  - ref: refs/heads/clk-parent-rewrite-1
-    old: 1a079560b1450b72ff4e944bb9185e77633d74c4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom
-    old: c0ee0e43c049a13d11e913edf875e4ee376dc84b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qoriq
-    old: 42614b5bd9549747af5c5dbef59397b0423f1101
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-renesas
-    old: c2f0705f85fdf35a5670df9926f060a37be77439
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-rockchip
-    old: d3dfc16f8fa10e026509130cd705fd7dc925c946
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-sa
-    old: 7fbb639aea353832046a72ad3201510cada27f9a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-samsung
-    old: aa2a0592ceb65bcba5fa1b8d9a7fb8c43d7cadb9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-sifive-fu540
-    old: 30b8e27e3b581a173779e52096237ed19172eaf4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-spdx
-    old: d65530ca866d419c6fc78b97b5c66dea0665b5a8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-stm32f4
-    old: b06df56bad2c0656718db77465c3d01c2a872e6d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-tegra
-    old: e71f4d385878671991e200083c7d30eb4ca8e99a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ti
-    old: 90b6c5c73c6904ac200161fc38974d867f0535b0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-zynq
-    old: 5852b1365df4414523210e444ac7df1dec09acb4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/master
-    old: e93c9c99a629c61837d5a7fc2120cd2b6c70dbdd
-    new: a188339ca5a396acc588e5851ed7e19f66b0ebd9
