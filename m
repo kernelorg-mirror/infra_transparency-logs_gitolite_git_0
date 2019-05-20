@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Mon, 20 May 2019 20:23:46 -0000
-Message-Id: <160435246545.22617.16260994295256106848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Mon, 20 May 2019 20:49:14 -0000
+Message-Id: <160435246553.22617.6978493312769044495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/v5.3/dt64
+  - ref: refs/heads/mmu-cache-unify-v3
     old: 0000000000000000000000000000000000000000
-    new: 3e382d7bffd280322f6caac5a9d394a2ecace1d3
+    new: 5143270ba227b40914017c77ba198627bee8194d
