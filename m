@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/iproute2/iproute2-next
-Date: Mon, 20 May 2019 21:37:07 -0000
-Message-Id: <160435246648.22617.16638422937611471018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Mon, 20 May 2019 21:38:44 -0000
+Message-Id: <160435246659.22617.12367517719886704300@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/network/iproute2/iproute2-next
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/master
-    old: d53d7ce3829559746e2f9bcfcf8ccac410b631c2
-    new: 8589eb4efdf2a6ba047ac193307695fc39133911
+  - ref: refs/heads/v5.3/dt64
+    old: 3e382d7bffd280322f6caac5a9d394a2ecace1d3
+    new: c2afca3d27580f65be8ee69b35ba4d091021a5b1
