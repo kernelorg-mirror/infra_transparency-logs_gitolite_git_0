@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 20 May 2019 05:43:51 -0000
-Message-Id: <160435243587.22617.6123448695840241287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 20 May 2019 05:44:31 -0000
+Message-Id: <160435243593.22617.11651123545444813834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/tags/v5.2-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 311e1ea1b63dc428575270b9d4801e3e6f96457b
+  - ref: refs/heads/master
+    old: 83f3ef3de625a5766de2382f9e077d4daafd5bac
+    new: a188339ca5a396acc588e5851ed7e19f66b0ebd9
