@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Mon, 20 May 2019 14:39:07 -0000
-Message-Id: <160435244951.22617.7986139937143326248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Mon, 20 May 2019 14:39:35 -0000
+Message-Id: <160435244959.22617.6550222432671987073@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/next-integrity
-    old: a2ffe5774e8e4fa9d4f743ca6a25fa3cef046fbd
-    new: 5d99fe052ddd7a5edc8d1c771152a6199f3feb0c
+  - ref: refs/heads/queue-next
+    old: 82cbc45cd019c47418190e109eab6e3567d3e932
+    new: eebe8b89bc13aa6d46030b8eba48d752aeb9c2bc
