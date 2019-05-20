@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 20 May 2019 12:38:23 -0000
-Message-Id: <160435244743.22617.6677827494896576033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 20 May 2019 12:42:41 -0000
+Message-Id: <160435244754.22617.15327019622179726392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/socfpga_for_next_ptp_ref_a10_s10_v1
-    old: d64b800ea84cfb39b47326e6d137df810741a0cd
-    new: 63c557ed6103884ccc2ca07609ab895c7cd96da3
+  - ref: refs/heads/staging-next
+    old: 15cc5c284af2a29e5c6ad3657b2ce3f6c136d5c7
+    new: e23fa431e77de3165302d71d90285deff9376676
