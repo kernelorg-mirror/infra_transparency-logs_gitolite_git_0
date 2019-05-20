@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsdump-dev
-Date: Mon, 20 May 2019 21:27:07 -0000
-Message-Id: <160435246616.22617.8787949620980532285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 20 May 2019 21:30:47 -0000
+Message-Id: <160435246627.22617.1962663586574417015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsdump-dev
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: 46a0d933e1b26e4742ce6bd73b385cf26cbc7def
-    new: 86b0b0403372cf4297c17ff63807db3e92a6e21e
+  - ref: refs/heads/close_range
+    old: 9da0785720ea9b1331b8df5a805e2d33972e3a56
+    new: 18fd3e58d72b20fa715be3132ae1b9d1bf28915d
