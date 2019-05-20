@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 20 May 2019 18:10:06 -0000
-Message-Id: <160435245909.22617.7009435415614280570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 20 May 2019 18:26:43 -0000
+Message-Id: <160435245920.22617.14627448770661225537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/for-next.recovery7c
-    old: 0000000000000000000000000000000000000000
-    new: ed3d3ec216e72727e75473c4d805306b7b3d56f0
+  - ref: refs/heads/for-curr
+    old: fc3e66540b5d418c181751064f66258a9adbeb4b
+    new: c5a1726d73830fc45e851a0ba9172dbf60fb8e4d
