@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Tue, 21 May 2019 14:31:01 -0000
-Message-Id: <160435247751.22617.8047042176219581469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Tue, 21 May 2019 14:35:15 -0000
+Message-Id: <160435247763.22617.15994877800335690485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/at91/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/at91-defconfig
-    old: c60fed1dfd4472bc8ac31b20c833c0ef3e049511
-    new: a188339ca5a396acc588e5851ed7e19f66b0ebd9
+  - ref: refs/heads/for-next
+    old: 0c0ffecf65fdd092d61a3340e47e293b04721b00
+    new: 18556553a99684554434671b444748607f44cea0
+  - ref: refs/heads/for-5.3/arm64/dt
+    old: 0000000000000000000000000000000000000000
+    new: 8d9a8543be03096eb6d25663f33f3183bd62b3a6
