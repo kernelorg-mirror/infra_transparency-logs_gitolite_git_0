@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 21 May 2019 16:34:06 -0000
-Message-Id: <160435248265.22617.3611431245953289466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Tue, 21 May 2019 16:38:12 -0000
+Message-Id: <160435248272.22617.456633943098818436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/linux-5.1.y
-    old: cce3bc9ebd2fd2d9cfc0bfe53abbf3525a7fab45
-    new: a8112defa801e2b32d9da822880f32966d30158c
+  - ref: refs/tags/selinux-pr-20190521
+    old: 0000000000000000000000000000000000000000
+    new: 822b82e2a867fd24ab909bde275ca9caca9f5e32
