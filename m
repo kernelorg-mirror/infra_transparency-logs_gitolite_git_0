@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Tue, 21 May 2019 03:39:10 -0000
-Message-Id: <160435246938.22617.12890172744478566742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Tue, 21 May 2019 03:55:50 -0000
+Message-Id: <160435246945.22617.15277687735348903497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/testing
-    old: beda8d9783c7b9a0a613574b05e65178dba3f6a6
-    new: 029a045d8a8578fdcbcfbd16ef503fdcd8c068c6
+  - ref: refs/heads/libnvdimm-fixes
+    old: ac09ef3d6de21992ad8e372dc97017cc3c46e15e
+    new: f49aa1de98363b6c5fba4637678d6b0ba3d18065
