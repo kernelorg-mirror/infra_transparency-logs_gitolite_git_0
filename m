@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 21 May 2019 16:43:59 -0000
-Message-Id: <160435248300.22617.13282943235382115855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Tue, 21 May 2019 16:44:33 -0000
+Message-Id: <160435248308.22617.10983035954860349856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: 6b27ffd29c43f07e11cc906154745c4e9b3d71c3
-    new: 84889965d346f29e8d1614f9c3cb35c389a40eec
+  - ref: refs/tags/wt-2019-05-21
+    old: 0000000000000000000000000000000000000000
+    new: 990ab86cdccc31f9eed2681b161be4eebc265ff4
