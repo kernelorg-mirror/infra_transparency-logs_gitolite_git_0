@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Tue, 21 May 2019 05:46:53 -0000
-Message-Id: <160435246994.22617.15124049007597431988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 21 May 2019 05:47:41 -0000
+Message-Id: <160435247001.22617.14003606421314066319@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-linus
-    old: 145b11d1baa3462ba211bd845ecf94057b7d10e1
-    new: aa440de3058a3ef530851f9ef373fbb5f694dbc3
+  - ref: refs/heads/for-next
+    old: c4580f20971539a78231591852055a375a957fab
+    new: 8d3f1fdf521165cac96a21e35f5a1630147d91b1
   - ref: refs/heads/master
-    old: b283d0c353dee57869bdff59e0f01500f1316411
-    new: f1222f5ee2c0908a2c537f37174b91ff88cfe987
-  - ref: refs/heads/next
-    old: b283d0c353dee57869bdff59e0f01500f1316411
-    new: f1222f5ee2c0908a2c537f37174b91ff88cfe987
+    old: c57c2ac59cb17f3d5f35d22acae23fc4c79c8182
+    new: 8a4ac91bbea3b447fec3a37c3e65e7ee32e323eb
