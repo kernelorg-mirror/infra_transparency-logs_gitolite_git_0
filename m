@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Tue, 21 May 2019 16:07:05 -0000
-Message-Id: <160435248022.22617.6325826034841514859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Tue, 21 May 2019 16:08:22 -0000
+Message-Id: <160435248033.22617.8840140461200835339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/for-next
-    old: 065a57f018448842226e79c9ad422c7f70a936ca
-    new: 5539639c821eed73dd533a9b7653c964e95e3a88
+  - ref: refs/heads/pci/iova-dma-ranges
+    old: 8b65973ef8d954ca904e0a8aa6ace8f1fc188964
+    new: 0000000000000000000000000000000000000000
