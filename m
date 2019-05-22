@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 22 May 2019 12:17:39 -0000
-Message-Id: <160435249488.22617.6432499390405230858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 22 May 2019 12:20:53 -0000
+Message-Id: <160435249499.22617.4267167394189234616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/tags/gfs2-5.1.fixes2
-    old: 2ce589f887bbc5bb2cb419128c8bd73be0244ffa
-    new: 9b3c51d4e43a93f3bfffa9891de34dd9be1f6408
+  - ref: refs/heads/for-5.2
+    old: 59900e699f09615e4a2ba96a8042f66539e85d66
+    new: f03f392f6e681134ba4902d7d2b077ad8cd58a04
