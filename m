@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 22 May 2019 22:09:29 -0000
-Message-Id: <160435250259.22617.6855226077621264702@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
+Date: Wed, 22 May 2019 22:17:03 -0000
+Message-Id: <160435250266.22617.587117971699511531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable
 changes:
-  - ref: refs/heads/keys-namespace
-    old: f5d833abc1cb434235265a7d2ceef0df4dd942ce
-    new: 6a479a3b9636b2dd7211dccd8e044ce97cf9fdaa
+  - ref: refs/heads/linux-3.16.y
+    old: e4b618abfdb771996e069335d8a648c43fb61643
+    new: a16bfc08c3a853298eb7122c6ea94336b7eeede2
+  - ref: refs/heads/master
+    old: e4b618abfdb771996e069335d8a648c43fb61643
+    new: a16bfc08c3a853298eb7122c6ea94336b7eeede2
+  - ref: refs/tags/v3.16.68
+    old: 0000000000000000000000000000000000000000
+    new: c26bba2fb480e50e96594bf663fb26d9a8f06ab5
