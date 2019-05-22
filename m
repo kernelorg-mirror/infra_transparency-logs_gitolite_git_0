@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
-Date: Wed, 22 May 2019 14:42:29 -0000
-Message-Id: <160435249738.22617.10410173765517458092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 22 May 2019 14:48:52 -0000
+Message-Id: <160435249749.22617.12569851470790150386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/linux-bcache
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 8b7d58c06c2363dc2ce93b03fbd296221120bb28
+  - ref: refs/heads/master
+    old: 35c99ffa20edd3c24be352d28a63cd3a23121282
+    new: f49aa1de98363b6c5fba4637678d6b0ba3d18065
