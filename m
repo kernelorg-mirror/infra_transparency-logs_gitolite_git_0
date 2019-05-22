@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 22 May 2019 14:58:49 -0000
-Message-Id: <160435249781.22617.3562672844488276126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 22 May 2019 15:12:08 -0000
+Message-Id: <160435249792.22617.13511546209489892663@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/for-kernelci
-    old: d2fc8b1599c89ec5baaca2edb45e53f090fdcf89
-    new: 25717c2e29d0a71377504b56b2fefe9ae4d4bab7
+  - ref: refs/heads/close_range
+    old: 7b40305dee44298a4f2ec8af1be260365183efb6
+    new: a71ba64d89c2d6ef66a3bce24eb678d6b187c289
