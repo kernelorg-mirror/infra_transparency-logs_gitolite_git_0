@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbusch/linux
-Date: Wed, 22 May 2019 21:35:25 -0000
-Message-Id: <160435250230.22617.15383628462272515743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Wed, 22 May 2019 22:01:31 -0000
+Message-Id: <160435250238.22617.14252063637616751490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbusch
-repo: pub/scm/linux/kernel/git/kbusch/linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/mm-migrate-5.3
-    old: d73c0d3f22e2b3b6bd24db7f9f42c1d478488063
-    new: 954ea2d0643ab030cbef6e107be45eb8484f933e
+  - ref: refs/heads/for-next
+    old: cf43a757fd49442bc38f76088b70c2299eed2c2f
+    new: 70f1b0d34bdf03065fe869e93cc17cad1ea20c4a
+  - ref: refs/heads/siginfo-next
+    old: cf43a757fd49442bc38f76088b70c2299eed2c2f
+    new: 70f1b0d34bdf03065fe869e93cc17cad1ea20c4a
