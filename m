@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 23 May 2019 13:49:03 -0000
-Message-Id: <160435251329.22617.10634467218111276256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 23 May 2019 13:49:23 -0000
+Message-Id: <160435251338.22617.6961955764935250651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-5.2
-    old: 5caaf29af5ca82d5da8bc1d0ad07d9e664ccf1d8
-    new: f3440d9a0da292dc4998d9393162fcfb996fd671
-  - ref: refs/heads/for-5.3
-    old: 101e6fce89b4707429185527e15d97c7e8f62ec5
-    new: d9424d6d48c8b6c4e8d9c38e2565bcaf90f4d184
-  - ref: refs/heads/topic/pump-rt
-    old: 0000000000000000000000000000000000000000
-    new: 924b5867e7bd6a6a98014f0517b747465b108011
+  - ref: refs/heads/for-linus
+    old: 12bb37a105143659ffba5a6e81a41e09d9d8e1b1
+    new: a62c55521ad0a9b03364d2eb86c621fd53288945
+  - ref: refs/heads/for-next
+    old: 4ae943ba7b3a5a0ade67dc9fb751073d35e995d3
+    new: a41794e956b08c2b7fda9d6b26dc2ba356b77692
