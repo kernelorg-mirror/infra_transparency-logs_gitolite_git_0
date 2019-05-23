@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 23 May 2019 12:26:14 -0000
-Message-Id: <160435251161.22617.7481580424502061856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 23 May 2019 12:34:52 -0000
+Message-Id: <160435251169.22617.3069479660192367601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-linus
-    old: 317d9313925cd8388304286c0d3c8dda7f060a2d
-    new: 17b168646a66b5a78738aee6a4d941126f6ad886
   - ref: refs/heads/master
-    old: 746ea71af51ce1939d1f1640cd60188c1a2205b7
-    new: 9f6b1df80c77c1a2c0c0b31e3020970576ca5f57
+    old: 6be6d5d07cfb9c5de8805eb44c13d754d4b12e40
+    new: 7372f3e39b1410ac9f1fdc0087cafe648cc2b07a
