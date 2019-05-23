@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Thu, 23 May 2019 15:35:49 -0000
-Message-Id: <160435251644.22617.9695790608727429438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Thu, 23 May 2019 15:42:13 -0000
+Message-Id: <160435251656.22617.1958237682093496146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/master
-    old: f469f4836f278a49f8a58c71951c0cd2eb27e01c
-    new: 2e305eb69c781ffbd43a1a145374c865b35540f3
+  - ref: refs/heads/mkfs-dev
+    old: 72ae01c3e97c7b2de569b2b86ea4ed6b245acb72
+    new: 53521d3e524402db3d9b81486cce1f9c793f0801
