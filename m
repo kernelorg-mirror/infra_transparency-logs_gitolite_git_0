@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
-Date: Thu, 23 May 2019 08:51:42 -0000
-Message-Id: <160435250777.22617.13197113115785741943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/linux-spdx
+Date: Thu, 23 May 2019 09:01:22 -0000
+Message-Id: <160435250787.22617.6179315013238491713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: srini
-repo: pub/scm/linux/kernel/git/srini/nvmem
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/linux-spdx
 changes:
-  - ref: refs/heads/for-next
-    old: bdfc1f623330e7c1aab7826a7549aa9b2e5dc738
-    new: c8d087d040cf67dee22c4f74e6153d0bbd791d81
+  - ref: refs/heads/batch5
+    old: 0000000000000000000000000000000000000000
+    new: ccb485e41fbc6962a6b6496e7aee60789c87dc92
