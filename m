@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 23 May 2019 09:19:29 -0000
-Message-Id: <160435250846.22617.2341236244655852180@gitolite.kernel.org>
+Date: Thu, 23 May 2019 09:19:41 -0000
+Message-Id: <160435250857.22617.12857950210177528838@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,27 +11,24 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/linux-3.16.y
-    old: e4b618abfdb771996e069335d8a648c43fb61643
-    new: a16bfc08c3a853298eb7122c6ea94336b7eeede2
-  - ref: refs/heads/linux-4.14.y
-    old: ffedd7fd95e8d03834094434754a33dbc060770d
-    new: bbcb3c09eae4cc8d33415c29816debbec20a08df
-  - ref: refs/heads/linux-4.19.y
-    old: 84889965d346f29e8d1614f9c3cb35c389a40eec
-    new: c3a0725977484ea2d7f17746d7e168d2b19f99a2
-  - ref: refs/heads/linux-4.4.y
-    old: 8c78d05b0ad4717cba1c83adc30f97ad43a02376
-    new: 0f654c12cd720e65f1fb3174a7ee468f1daa09e7
-  - ref: refs/heads/linux-4.9.y
-    old: 1a569b62b013b75248598605647b0c077a399c5c
-    new: a5f56b52c878585b12b8bc37f737dcce4a660c64
-  - ref: refs/heads/linux-5.0.y
-    old: 5eaa7ad66ec7e9d1c3e1ef871ec29a5427d05ca7
-    new: 8614793dbb41ccf8699ac1aa328702b47efb3b8d
-  - ref: refs/heads/linux-5.1.y
-    old: a8112defa801e2b32d9da822880f32966d30158c
-    new: e0e8106a6cf13b6abfccf6dac15bac32c9513f3e
-  - ref: refs/heads/master
-    old: e93c9c99a629c61837d5a7fc2120cd2b6c70dbdd
-    new: a188339ca5a396acc588e5851ed7e19f66b0ebd9
+  - ref: refs/tags/v3.16.68
+    old: 0000000000000000000000000000000000000000
+    new: c26bba2fb480e50e96594bf663fb26d9a8f06ab5
+  - ref: refs/tags/v4.14.121
+    old: 0000000000000000000000000000000000000000
+    new: 6772a5b6b337691cce9685bbd540d81b177e8f03
+  - ref: refs/tags/v4.19.45
+    old: 0000000000000000000000000000000000000000
+    new: e2664fe92e637cf15f87b74d64516f32c1f06098
+  - ref: refs/tags/v4.9.178
+    old: 0000000000000000000000000000000000000000
+    new: 761b5ce1ae9cdbbefc9fd5e983dd9aa43f86e131
+  - ref: refs/tags/v5.0.18
+    old: 0000000000000000000000000000000000000000
+    new: 7fd499b7965eee74c9ac5cabc185f8c3e6673bb4
+  - ref: refs/tags/v5.1.4
+    old: 0000000000000000000000000000000000000000
+    new: cde2efb7d3279eefd94f26d12701bb8c7fa93506
+  - ref: refs/tags/v5.2-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 311e1ea1b63dc428575270b9d4801e3e6f96457b
