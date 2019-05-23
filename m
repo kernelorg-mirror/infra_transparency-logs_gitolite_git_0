@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 23 May 2019 10:26:05 -0000
-Message-Id: <160435251043.22617.1436456369274916201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Thu, 23 May 2019 10:40:39 -0000
+Message-Id: <160435251050.22617.2338535460104983093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/atomics/type-cleanup
-    old: 5bb88681f06dec6bdd98ca23f928642e3867a715
-    new: b4b89944d765e00b394c942f6cecff197a1a4ff9
+  - ref: refs/heads/for-next/fixes
+    old: 7a0a93c51799edc45ee57c6cc1679aa94f1e03d5
+    new: 8212688600edcb4a147ab7e4634c448938f9121a
