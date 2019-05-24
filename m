@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/linux-spdx
-Date: Fri, 24 May 2019 07:46:13 -0000
-Message-Id: <160435252564.22617.14055488685113453144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 24 May 2019 07:54:08 -0000
+Message-Id: <160435252571.22617.6490431275792343744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/linux-spdx
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 72cf0b07418a9c8349aa9137194b1ccba6e54a9d
-    new: a188339ca5a396acc588e5851ed7e19f66b0ebd9
+  - ref: refs/heads/usb-testing
+    old: 6e9aed4ed4ca129510fcb1af495391d4717246d6
+    new: 086ebf92aa791b6cc8805decffca7b8898d99a4e
