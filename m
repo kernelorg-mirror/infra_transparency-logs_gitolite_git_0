@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Fri, 24 May 2019 06:47:55 -0000
-Message-Id: <160435252512.22617.17541976954115803240@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 24 May 2019 07:01:28 -0000
+Message-Id: <160435252523.22617.3499346902486809991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/fscrypt-key-mgmt-improvements
-    old: 5f5c21231f956d1959539da05f209e3b13f6b348
-    new: e71c7185deb83987fe61cfe3dd6644726f7fe5d8
+  - ref: refs/heads/staging-testing
+    old: dcb76ad1f4c7b1d63988ea96d31ce561db5f63f7
+    new: 42143af99d2b8d880c7523a491e5e166e4cfd800
