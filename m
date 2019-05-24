@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 24 May 2019 22:01:41 -0000
-Message-Id: <160435253777.22617.5844370547480623145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 24 May 2019 22:03:22 -0000
+Message-Id: <160435253789.22617.8812337394851332012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
-    new: 86c2f5d653058798703549e1be39a819fcac0d5d
+  - ref: refs/heads/fsinfo
+    old: 3055d76e60d42779faae30fe797313b55635386e
+    new: 4b421fe244d92a0808a08d01284d4cd930d85b01
+  - ref: refs/heads/notifications
+    old: 0af7e1ffeac02c467a05dff2e99ff531095e2f52
+    new: b77ff520fb7b66c3f4e63f59df6fc4f635e77716
