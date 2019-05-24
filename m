@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 24 May 2019 06:34:11 -0000
-Message-Id: <160435252474.22617.15969658089487861839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/queue-3.18
+Date: Fri, 24 May 2019 06:41:01 -0000
+Message-Id: <160435252483.22617.9988207448962020544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/queue-3.18
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 60d26be32513fc3a7c233f65ce7b6ae92c131530
-    new: 5117eda6884145947d5eeedc89219c469a4aea2f
+  - ref: refs/heads/master
+    old: f6e7882d91613693058f4719d28610ace0c3a09b
+    new: ebe6405635a4d299a168734851a72186b7288114
