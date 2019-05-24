@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 24 May 2019 12:00:32 -0000
-Message-Id: <160435252961.22617.11295811441832402052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 24 May 2019 12:00:34 -0000
+Message-Id: <160435252971.22617.11743888802292521844@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/consumer-links
-    old: fa4ee0bec9879913ee62f4d24661176ea4335df6
-    new: 6d647f7d6a21e4e2fd3c30b36f0628b32a614e01
   - ref: refs/heads/devel
-    old: c6045b4e3cadc2d8d65be8601deb76811e08a6ce
-    new: 49bd61ebce5f2df9963352f5163f85af68c7a0ea
+    old: 9642607ea13bff955e2c0c0c435ef7f5b44e2efa
+    new: 3085872be2c0483db1a9cfe20511b14e44a21852
   - ref: refs/heads/fixes
-    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
-    new: ec2e0f4f00c0b9260533555c69363454dfd3bd73
+    old: 37624b58542fb9f2d9a70e6ea006ef8a5f66c30b
+    new: e9646f0f5bb62b7d43f0968f39d536cfe7123b53
+  - ref: refs/heads/master
+    old: 83f3ef3de625a5766de2382f9e077d4daafd5bac
+    new: 54dee406374ce8adb352c48e175176247cb8db7c
