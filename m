@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Fri, 24 May 2019 16:02:24 -0000
-Message-Id: <160435253278.22617.505458414772474017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
+Date: Fri, 24 May 2019 16:06:56 -0000
+Message-Id: <160435253285.22617.8758389243273143159@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/linux-bcache
 changes:
-  - ref: refs/tags/scmi-fixes-5.2-2
-    old: 0000000000000000000000000000000000000000
-    new: 6aeab8a8039341be3080b42208ac1320e024cb10
+  - ref: refs/heads/for-next
+    old: 8b7d58c06c2363dc2ce93b03fbd296221120bb28
+    new: 67102125ed5d4d6d8fb3f01e74d9d05c15ef4ad4
