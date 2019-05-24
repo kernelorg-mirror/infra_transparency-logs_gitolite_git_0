@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 24 May 2019 20:01:07 -0000
-Message-Id: <160435253545.22617.11984948141692627496@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 24 May 2019 20:14:15 -0000
+Message-Id: <160435253553.22617.12662812751836658806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/devicetree-fixes-for-5.2
-    old: 2549a4ce642be124db80c5d4c76c16d74547786b
-    new: 42e49715d07b5c3f3ce21ef377a41ae5494ee5f7
+  - ref: refs/heads/master
+    old: b5730061d1056abf317caea823b94d6e12b5b4f6
+    new: ce8d24f9a5965a58c588f9342689702a1024433c
