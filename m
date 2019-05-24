@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Fri, 24 May 2019 15:39:52 -0000
-Message-Id: <160435253181.22617.10682059519414073374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Fri, 24 May 2019 15:42:40 -0000
+Message-Id: <160435253191.22617.3287905132496795460@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/spdx
-    old: 2c1212de6f9794a7becba5f219fa6ce8a8222c90
-    new: 060358de993f24562e884e265c4c57864a3a4141
+  - ref: refs/tags/intel-pinctrl-v5.2-2
+    old: 0000000000000000000000000000000000000000
+    new: f2025b07d8592046b114dbd1b5b5b8f53d9189de
