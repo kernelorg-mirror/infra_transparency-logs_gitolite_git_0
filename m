@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Fri, 24 May 2019 02:43:55 -0000
-Message-Id: <160435252348.22617.13692474587753217945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 24 May 2019 03:30:04 -0000
+Message-Id: <160435252358.22617.16408352114778922496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/fixes
-    old: bf78f133cd39e0ed41551150909e41513958a738
-    new: 4dde821e4296e156d133b98ddc4c45861935a4fb
+  - ref: refs/heads/ftrace/core
+    old: c46ecf51c1556c2c7e5c3e3d1e766e9ef7cef021
+    new: 8164b413dbd9e04635ea80f756388385f4b78677
