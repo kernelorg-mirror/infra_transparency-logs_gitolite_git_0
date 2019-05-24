@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Fri, 24 May 2019 04:52:21 -0000
-Message-Id: <160435252414.22617.684850565572823205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Fri, 24 May 2019 05:00:26 -0000
+Message-Id: <160435252421.22617.11602440725709447206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/for-next
-    old: ce9bbc3bc2d56bcb3bdcf6b0d3d41791126fffd6
-    new: 130413736376e299e77328760209fd3307d02201
+  - ref: refs/heads/fixes
+    old: 4dde821e4296e156d133b98ddc4c45861935a4fb
+    new: 6a310f8f97bb8bc2e2bb9db6f49a1b8678c8d144
