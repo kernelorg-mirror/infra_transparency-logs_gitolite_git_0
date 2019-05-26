@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
-Date: Sun, 26 May 2019 04:51:37 -0000
-Message-Id: <160435254542.22617.17123266659042840858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Sun, 26 May 2019 08:28:49 -0000
+Message-Id: <160435254549.22617.17571724173506328517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/random
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/for_linus_stable
-    old: 81e69df38e2911b642ec121dec319fad2a4782f3
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clone6
+    old: 2751720992dcb6a1012aed55afb0428cda5443f3
+    new: d3273216cb432652ac403c1963e3772524541597
