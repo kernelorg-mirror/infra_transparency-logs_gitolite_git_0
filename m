@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Mon, 27 May 2019 14:56:35 -0000
-Message-Id: <160435255844.22617.891209504343950266@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Mon, 27 May 2019 14:59:04 -0000
+Message-Id: <160435255855.22617.15700182755874762301@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master
-    old: dea0e2be341a01d0f110704470a54765eaf930e4
-    new: 1e4c28c0e54eb42fffdf9583a00889aa352bf4fb
+  - ref: refs/heads/overlayfs-next
+    old: b21d9c435f935014d3e3fa6914f2e4fbabb0e94d
+    new: 0e7f2cccb42ae72d332aacb8d502cb2e0ff7dbb5
