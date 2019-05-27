@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Mon, 27 May 2019 08:58:11 -0000
-Message-Id: <160435255174.22617.11593318459999210025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Mon, 27 May 2019 09:15:33 -0000
+Message-Id: <160435255181.22617.15338227267619430286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/next
-    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
-    new: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+  - ref: refs/heads/integrator-defconfig
+    old: 52960efc953bd35792cd194f15606a0ffde0abf3
+    new: 0000000000000000000000000000000000000000
