@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Mon, 27 May 2019 05:24:29 -0000
-Message-Id: <160435254983.22617.4909969352719384939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 27 May 2019 05:42:38 -0000
+Message-Id: <160435254993.22617.2246994111968233269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/fixes
-    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
-    new: 03ecad90d3798be11b033248bbd4bbff4425a1c7
-  - ref: refs/heads/next
-    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
-    new: 432732b801c82b139f8ca72e3b284fb999ac40d2
+  - ref: refs/heads/master
+    old: c5b440951a19fdd068090d38dcbe72ea28e5e0d0
+    new: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
