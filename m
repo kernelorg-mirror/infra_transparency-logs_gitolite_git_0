@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 27 May 2019 20:03:01 -0000
-Message-Id: <160435256004.22617.9611925713434054631@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 27 May 2019 21:25:59 -0000
+Message-Id: <160435256013.22617.2296896913872410879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/hmm
-    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
-    new: a296da3802b2252d00ad61b809a6bbac376f1311
+  - ref: refs/heads/perf/msr
+    old: 18601a7d8a9fcfd621364c7fd006e4493e2b97ae
+    new: 729a4d91e1ae4813921296692ffce515cbb66b0d
