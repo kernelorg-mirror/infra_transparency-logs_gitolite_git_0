@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 27 May 2019 12:14:39 -0000
-Message-Id: <160435255643.22617.9079769319870021085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Mon, 27 May 2019 12:19:10 -0000
+Message-Id: <160435255651.22617.3983989242604715365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/for-next
-    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
-    new: 62a38e704d5720e2b73d0e1d6dfc54441ee75985
   - ref: refs/heads/master
-    old: 61686afe1ff378021da4e5509d081fb5196212d5
-    new: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+    old: 14a1eaa8820e8f3715f0cb3c1790edab67a751e9
+    new: 889ca18093423af7bf224416fe7548a7e13e82fc
