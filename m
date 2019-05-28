@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Tue, 28 May 2019 16:43:21 -0000
-Message-Id: <160435257349.22617.2167352429527559793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Tue, 28 May 2019 16:45:30 -0000
+Message-Id: <160435257359.22617.7264918272073967563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/next
-    old: 37bcec5d9f71bd13142a97d2196b293c9ac23823
-    new: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+  - ref: refs/heads/crypto-pending
+    old: 0c394b9f7feda90bb86855d98efa928434450ff5
+    new: 5c39903fe000ca478dca5a81b93253ca31b4d021
