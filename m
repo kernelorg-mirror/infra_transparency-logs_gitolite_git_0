@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 28 May 2019 10:58:30 -0000
-Message-Id: <160435256677.22617.3323416221983579730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Tue, 28 May 2019 11:18:25 -0000
+Message-Id: <160435256683.22617.3789745398008668240@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/tags/scmi-fixes-5.2
-    old: c1ec3f759bdee196d7be9d2b67bb44ae92ef9729
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mtd-afs-v2
+    old: 62a5017bf825c9e4d3176eb975a01c329a9f364b
+    new: a2d97a7640a3b5c06ae350b1dec345d46ec111bb
+  - ref: refs/heads/armsoc-drop-netx
+    old: 0000000000000000000000000000000000000000
+    new: ceb02dcf676f41d281af84c9d6000fe27651ebb0
