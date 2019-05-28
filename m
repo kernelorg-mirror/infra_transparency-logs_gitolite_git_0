@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Tue, 28 May 2019 16:37:41 -0000
-Message-Id: <160435257338.22617.7990565844573810764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Tue, 28 May 2019 16:43:21 -0000
+Message-Id: <160435257349.22617.2167352429527559793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/ps3-queue
-    old: bcff4a249faaf7b33422499451852132242c3fb9
-    new: 4f8f8f4c8117320cd710fd54a31ab871a9593171
+  - ref: refs/heads/next
+    old: 37bcec5d9f71bd13142a97d2196b293c9ac23823
+    new: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
