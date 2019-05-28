@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Tue, 28 May 2019 16:12:16 -0000
-Message-Id: <160435257244.22617.6417106794212640491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 28 May 2019 16:32:26 -0000
+Message-Id: <160435257255.22617.18150749639216149072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/fsnotify
-    old: 4d8e7055a4058ee191296699803c5090e14f0dff
-    new: 0b3b094ac9a7bb1fcf5d694f3ec981e6864a63d3
+  - ref: refs/heads/master
+    old: b06dbe47dec1789ab79d7526de9f2d04e5a1b813
+    new: 11d450175e0984840a8521f21abeb91749dc726c
