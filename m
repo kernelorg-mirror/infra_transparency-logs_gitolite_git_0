@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Tue, 28 May 2019 16:11:51 -0000
-Message-Id: <160435257232.22617.2084547340673520269@gitolite.kernel.org>
+Date: Tue, 28 May 2019 16:12:16 -0000
+Message-Id: <160435257244.22617.6417106794212640491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jack
 repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/for_next
-    old: 1eaf5faab18cd55a3658e0c7517654325f59a793
-    new: 1915f44c9cca3cf44884f942c7eae3a998e56656
+  - ref: refs/heads/fsnotify
+    old: 4d8e7055a4058ee191296699803c5090e14f0dff
+    new: 0b3b094ac9a7bb1fcf5d694f3ec981e6864a63d3
