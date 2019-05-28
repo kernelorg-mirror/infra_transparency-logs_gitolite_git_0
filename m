@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 28 May 2019 11:18:33 -0000
-Message-Id: <160435256690.22617.6663374399094311822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Tue, 28 May 2019 11:23:07 -0000
+Message-Id: <160435256698.22617.10349271021771932302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/tags/armsoc-drop-netx-v5.3
-    old: 0000000000000000000000000000000000000000
-    new: bd78fd28b0d3653c6a6d04ed0c1c5047d9ac1a70
+  - ref: refs/heads/for-next
+    old: 4a2abf99f9c2877039006b8dfb3ec4e0d1278fe8
+    new: 26eb3bae5003585806124c880bba5bef82c80a23
