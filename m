@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Tue, 28 May 2019 21:25:24 -0000
-Message-Id: <160435257701.22617.7577115835012918648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 28 May 2019 21:30:52 -0000
+Message-Id: <160435257711.22617.2094931243976078123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
   - ref: refs/heads/master
-    old: 263fd4d0fdd9f658cbece2fb7dba13e965d1a2ec
-    new: 2f53ee1b81915072b55769f1a61a52b392c11daa
+    old: 22942498ccebf13b076859f8746be161dc0c6d89
+    new: c7ae09253cb8a11342d7d363591f6edf2a26552b
