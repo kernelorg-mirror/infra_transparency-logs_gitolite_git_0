@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 28 May 2019 08:56:44 -0000
-Message-Id: <160435256534.22617.14230066989771257475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/quota/quota-tools
+Date: Tue, 28 May 2019 09:00:00 -0000
+Message-Id: <160435256543.22617.15409352708866032536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: jack
+repo: pub/scm/utils/quota/quota-tools
 changes:
   - ref: refs/heads/master
-    old: 92bd6820f2b11c2decdd92e1f9020e804dbc2ed1
-    new: d98363b510ce9938a19b07fe3c02357d8c65d52a
+    old: daba90fb6d9b8c8f1361457bf2bea7b18f4e35ec
+    new: 4cd287f3fa3838a31eb6636366f8ce26ee6e1425
