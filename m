@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Tue, 28 May 2019 11:23:07 -0000
-Message-Id: <160435256698.22617.10349271021771932302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Tue, 28 May 2019 11:24:45 -0000
+Message-Id: <160435256708.22617.5219667531813499823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/for-next
-    old: 4a2abf99f9c2877039006b8dfb3ec4e0d1278fe8
-    new: 26eb3bae5003585806124c880bba5bef82c80a23
+  - ref: refs/heads/versatile-fixes
+    old: 72187c626eeddbe9dd02bc7b8ea684a8f028c128
+    new: 0000000000000000000000000000000000000000
