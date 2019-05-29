@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Wed, 29 May 2019 09:29:51 -0000
-Message-Id: <160435258355.22617.18252895994434723421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 29 May 2019 09:40:17 -0000
+Message-Id: <160435258366.22617.17735792906296803536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: dc4060a5dc2557e6b5aa813bf5b73677299d62d2
-    new: 9fb67d643f6f1892a08ee3a04ea54022d1060bb0
-  - ref: refs/heads/nosmt-hibernation-triplefault
-    old: 0000000000000000000000000000000000000000
-    new: f4ed33afd49d1c1cfc8201b722401d4e057e147a
+  - ref: refs/heads/cpu_topology
+    old: e707ce00df2935555f0e3309f0495dd8832a3623
+    new: 4e1311ec06033d9b63a90ee3f534cea952fe6c1c
