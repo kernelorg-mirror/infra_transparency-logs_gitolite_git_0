@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 29 May 2019 06:56:44 -0000
-Message-Id: <160435258235.22617.7830796468934585501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
+Date: Wed, 29 May 2019 06:58:13 -0000
+Message-Id: <160435258242.22617.4406963066006056273@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: greentime
+repo: pub/scm/linux/kernel/git/greentime/linux
 changes:
-  - ref: refs/tags/omap-for-v5.2/fixes-rc2
-    old: 0000000000000000000000000000000000000000
-    new: d9c10b0a2c3e9304bec8db5c1c09af2b640352d6
+  - ref: refs/heads/next
+    old: b315419b7f0b8f4e3f10a213cfa197b31fdeb4f6
+    new: ba41cd08d85fc9b47032bb47afb6dbd76ae0a675
