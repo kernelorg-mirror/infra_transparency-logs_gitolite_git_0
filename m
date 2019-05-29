@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Wed, 29 May 2019 14:32:23 -0000
-Message-Id: <160435258606.22617.16719117776074769441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Wed, 29 May 2019 14:38:26 -0000
+Message-Id: <160435258615.22617.8089649383495812840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/siginfo-testing
-    old: f2395361a8b66c9c2aa51ec13b5453d6d6653258
-    new: a89e9b8abf82725e4ac96100e07c8104dbe8a240
+  - ref: refs/tags/linux-kselftest-5.2-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 52cdf39b46e9f42acb6a92a37b4d805d440f3e9a
