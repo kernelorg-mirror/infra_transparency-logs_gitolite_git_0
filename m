@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 29 May 2019 08:31:37 -0000
-Message-Id: <160435258318.22617.17825012229767370843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Wed, 29 May 2019 08:58:03 -0000
+Message-Id: <160435258326.22617.13115322092223982012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/i2c/header-cleanup
-    old: ffd5cae007095fbfc605a7065c92e3f616b8556d
-    new: 8f7b3fcd6125ed9cc44464b147725eb6ebc1713a
+  - ref: refs/heads/master
+    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
+    new: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+  - ref: refs/heads/nexus5
+    old: 0000000000000000000000000000000000000000
+    new: 6b0d62dbc9b6f33061663b02a5575651a4d22b58
