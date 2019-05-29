@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/rdma
-Date: Wed, 29 May 2019 21:24:23 -0000
-Message-Id: <160435259191.22617.410808175221036737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 29 May 2019 21:34:17 -0000
+Message-Id: <160435259199.22617.937197673564989710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/rdma
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-next
-    old: 02f604e047a25b0cc88a44c8fbaee1dd5a4494e3
-    new: 62a38e704d5720e2b73d0e1d6dfc54441ee75985
+  - ref: refs/heads/master
+    old: c678726305b9425454be7c8a7624290b602602fc
+    new: 58e8b37069ff2609c4c972c2f127a73a0855c6aa
