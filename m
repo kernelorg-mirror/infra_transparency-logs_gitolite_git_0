@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 29 May 2019 05:31:25 -0000
-Message-Id: <160435258201.22617.9179850095298319184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Wed, 29 May 2019 05:47:20 -0000
+Message-Id: <160435258209.22617.2598874806501302547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/samsung-clk-testing
-    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
-    new: bc5fb1c6deb72feaa01693c0bbf7ece62c32de2d
+  - ref: refs/heads/experimental
+    old: 26be362d387208f333c49132948deed0ec872454
+    new: 5eb144be833bbbcfef6945e4026fa1e852ca150c
