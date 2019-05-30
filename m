@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Thu, 30 May 2019 11:01:34 -0000
-Message-Id: <160435259991.22617.7163312266604307335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Thu, 30 May 2019 11:20:38 -0000
+Message-Id: <160435259999.22617.5817225098511272732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-v5.3/next
-    old: 0000000000000000000000000000000000000000
-    new: c304b8d2f9aa7971863bfce4885581a6b5f0f311
+  - ref: refs/tags/arm64-fixes
+    old: f03cd5838fad64b8b272137d81079031c683121c
+    new: b0eb847e9d41f8a13adbeba10844b4ca52c38f3c
