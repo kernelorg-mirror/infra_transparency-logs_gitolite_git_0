@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Thu, 30 May 2019 15:54:09 -0000
-Message-Id: <160435260234.22617.1908003321110694105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 30 May 2019 16:07:22 -0000
+Message-Id: <160435260249.22617.12875192369299200166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/pci/qcom
-    old: 67021ae0bbe941dca6605efab52089bcbf245fb5
-    new: 64adde31c8e996a6db6f7a1a4131180e363aa9f2
+  - ref: refs/heads/master
+    old: 0d40114a14b3dde53f3f1ed1d6a469a8d79eb863
+    new: babb0c1c6dc4079ee385247ba28f72df5ec92034
