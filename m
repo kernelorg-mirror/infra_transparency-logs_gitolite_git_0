@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 30 May 2019 17:10:01 -0000
-Message-Id: <160435260350.22617.16366882692382640485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 30 May 2019 17:09:52 -0000
+Message-Id: <160435260361.22617.14292242126350484241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/atomics/arch-atomic
-    old: 0000000000000000000000000000000000000000
-    new: 9f61ee8537103bd9690359a7656ad7842129cf76
+  - ref: refs/heads/for-next
+    old: 3c0c3c1418e4430e066500751a5be5500bdb4262
+    new: ef94e8ea94ed6b7e5bc719ece702b37c9d7097c9
