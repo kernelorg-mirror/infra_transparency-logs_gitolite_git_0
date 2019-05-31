@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 31 May 2019 02:11:18 -0000
-Message-Id: <160435261146.22617.12752864556799828057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-4.18.y
+Date: Fri, 31 May 2019 02:12:26 -0000
+Message-Id: <160435261156.22617.14426216570876502235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux-4.18.y
 changes:
-  - ref: refs/heads/for-next/loadpin
-    old: 13523bef1e2154b6d02836cd0f6c0ffc89b2eae6
-    new: 1633a4f04cc171fc638deb5c95af96032d3c591b
+  - ref: refs/heads/linux-4.18.y
+    old: 6417fe8f27dda5ad3ae028aebe4cbf0a4cc8addf
+    new: e7eb94e601313d3941f0d4ca409c1121135f2733
+  - ref: refs/tags/v4.18.40
+    old: 0000000000000000000000000000000000000000
+    new: ce1559ebc3ec27996aae20577ca272d45567bde0
