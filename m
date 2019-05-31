@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 31 May 2019 10:58:11 -0000
-Message-Id: <160435261402.22617.15970632840998442771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Fri, 31 May 2019 11:17:01 -0000
+Message-Id: <160435261410.22617.15541242904168235168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/perf/lib
-    old: 643606510bb319f81ed620e78e3ff98199394963
-    new: 334d1cc9164ca4b645b5f147f91ed7af77a21ae5
+  - ref: refs/tags/isdn-removal
+    old: f299f9d94eb114bc3dc44a17a62154a8e31fa337
+    new: 77a492368802de74da286bd06b4d805acfff65cc
