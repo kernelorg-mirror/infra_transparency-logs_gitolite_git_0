@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Fri, 31 May 2019 19:49:53 -0000
-Message-Id: <160435262237.22617.1838128013790884920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 31 May 2019 20:04:39 -0000
+Message-Id: <160435262244.22617.8396235267660387033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: d99c34f0691a58628094f29cc71568ef43007de6
-    new: 21306874a2318eb17cdd23ec1cb0ed1a193d5971
+  - ref: refs/tags/mlx5-updates-2019-05-31
+    old: 0000000000000000000000000000000000000000
+    new: 6cb73d4867461798da9b1b6126e039b321c5acf7
