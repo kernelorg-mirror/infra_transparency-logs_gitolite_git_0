@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Fri, 31 May 2019 17:39:49 -0000
-Message-Id: <160435261946.22617.7373985914785556721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 31 May 2019 17:48:30 -0000
+Message-Id: <160435261957.22617.4151682835922429403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-5.2-fixes
-    old: 8cfeb385e9ebda784dccd447fe0f784464ca6ee1
-    new: c03cd7738a83b13739f00546166969342c8ff014
-  - ref: refs/heads/for-next
-    old: 8cfeb385e9ebda784dccd447fe0f784464ca6ee1
-    new: c03cd7738a83b13739f00546166969342c8ff014
+  - ref: refs/heads/master
+    old: 2f4c53349961c8ca480193e47da4d44fdb8335a8
+    new: 702c31e8564c386dd5e304e46cf22fcaa40b1a66
