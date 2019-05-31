@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 31 May 2019 22:18:44 -0000
-Message-Id: <160435262378.22617.10883915790993288680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Fri, 31 May 2019 22:21:09 -0000
+Message-Id: <160435262388.22617.8661716503892929402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/master
-    old: 5b8ea92615cd6acf0b7c80544fd19ad33f4cd11f
-    new: ffc20820a12382447ec092684a93d88b2a13cd93
+  - ref: refs/heads/fix-livepatch-ftrace-race
+    old: c54a54ed254085a169e33751373a2336fb24aa67
+    new: a82bb1d81daf008571857e3cb5b41bd088e60f7a
