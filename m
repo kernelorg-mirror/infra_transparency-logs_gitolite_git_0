@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sat, 01 Jun 2019 12:54:35 -0000
-Message-Id: <160435264171.22617.12660695343533320999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Sat, 01 Jun 2019 13:37:01 -0000
+Message-Id: <160435264178.22617.1574366279985161647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: ff9378904d9d7a3fcb8406604e089e535e357b1d
-    new: c8552db31d5e70f0311be031b22292bf256791da
-  - ref: refs/heads/i2c/for-next
-    old: 85135f9341bc25f93d2e592bdaf9548bebf84c1f
-    new: 6e2700c656e54489b6b1909479e3635cbed0ba9e
+  - ref: refs/heads/master
+    old: b9696a4a456f2a4313f0e060ac024ef356ee7c3f
+    new: 70bf01e9fd0deb0ee0e68ca81ad96160cd87ea48
