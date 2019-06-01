@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sat, 01 Jun 2019 11:47:07 -0000
-Message-Id: <160435264164.22617.13056097533737522385@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 01 Jun 2019 12:54:35 -0000
+Message-Id: <160435264171.22617.12660695343533320999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-greg/5.0-2
-    old: c14a10ee4e77c247242cf7d4262b546b30657969
-    new: 21415b06e577a6700e402c5a77dfcdc466f7d939
+  - ref: refs/heads/i2c/for-current
+    old: ff9378904d9d7a3fcb8406604e089e535e357b1d
+    new: c8552db31d5e70f0311be031b22292bf256791da
+  - ref: refs/heads/i2c/for-next
+    old: 85135f9341bc25f93d2e592bdaf9548bebf84c1f
+    new: 6e2700c656e54489b6b1909479e3635cbed0ba9e
