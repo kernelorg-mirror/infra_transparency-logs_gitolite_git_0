@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sat, 01 Jun 2019 00:29:47 -0000
-Message-Id: <160435263943.22617.13020760915706468380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Sat, 01 Jun 2019 00:29:50 -0000
+Message-Id: <160435263950.22617.3261178478704881527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/testing
-    old: 4a68f00fe52e7af57cdfad13c2ac842b8174ee2a
-    new: 924168b2ffc579c28662efa1bbf7283a8849a9d3
+  - ref: refs/heads/linux-4.14.y
+    old: 8cb1239889087368a792c655de99529eec219bfc
+    new: 62cda54b22c9526f64652f7b437a878811e03c0b
