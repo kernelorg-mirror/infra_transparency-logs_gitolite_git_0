@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Sat, 01 Jun 2019 05:23:09 -0000
-Message-Id: <160435264082.22617.6402745121576582683@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Sat, 01 Jun 2019 05:35:14 -0000
+Message-Id: <160435264088.22617.115845941418707326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/master
-    old: cd5385029f1d2e6879b78fff1a7b15514004af17
-    new: 0462eaacee493f7e2d87551a35d38be93ca723f8
+  - ref: refs/heads/mkfs-dev
+    old: 43d92358e444fcf80d42a4d7ddad04fa49a1036c
+    new: a93822d88de8dba553c95ec311f4eb26935d4987
