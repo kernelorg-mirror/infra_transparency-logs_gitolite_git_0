@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Sun, 02 Jun 2019 17:54:46 -0000
-Message-Id: <160435264515.22617.6153372111035635932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 02 Jun 2019 18:11:19 -0000
+Message-Id: <160435264526.22617.3844434397771149193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 298be055a00df10a7206e48d72407c85ca8ce9ca
-    new: 5543924d1378867bb3825c443dd2a09479393a49
+    old: a68dc6188242e1cc6f72eb3361e71633b4bc02a7
+    new: 7bd1d5edd0160b615ab8748cf94dabcab1fb01cb
