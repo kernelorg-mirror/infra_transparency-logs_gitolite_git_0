@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Sun, 02 Jun 2019 06:37:20 -0000
-Message-Id: <160435264337.22617.14633409923694555632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sun, 02 Jun 2019 09:36:34 -0000
+Message-Id: <160435264347.22617.16414478584956589373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/spdx-5.2-rc3-2
-    old: 0000000000000000000000000000000000000000
-    new: 1f6f1b62028f8ce92ca7d6b4355206aa798633c3
+  - ref: refs/tags/for-linus
+    old: 86ed505265772fcfe3c86ed222037eff0c0ee8b8
+    new: a0b1b4c35d09be74274fd379772c7959f63fa250
