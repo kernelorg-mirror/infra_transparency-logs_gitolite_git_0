@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Mon, 03 Jun 2019 08:04:14 -0000
-Message-Id: <160435265193.22617.10959387452811217983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Mon, 03 Jun 2019 08:01:39 -0000
+Message-Id: <160435265200.22617.11749713642299881549@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: mraynal
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/heads/dt-for-v5.3
-    old: 130413736376e299e77328760209fd3307d02201
-    new: 5da28d740548f88e360b9e97fc88ef4562225e57
+  - ref: refs/heads/nand/next
+    old: 84db7797ffd34523b8632fb70aacc7a46faa9b74
+    new: 5dc353d306bf07d7ad5548a4e38835eed320dfc5
