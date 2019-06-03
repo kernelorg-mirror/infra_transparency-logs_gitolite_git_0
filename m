@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 03 Jun 2019 08:01:42 -0000
-Message-Id: <160435265185.22617.4523383598807492628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Mon, 03 Jun 2019 08:04:14 -0000
+Message-Id: <160435265193.22617.10959387452811217983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/master
-    old: a14fca6bc5c01b3ef8767b0c9df2b7eddc2286a4
-    new: 68d2658a8fcaa512f61a2c36699ce9e7bac8fca1
+  - ref: refs/heads/dt-for-v5.3
+    old: 130413736376e299e77328760209fd3307d02201
+    new: 5da28d740548f88e360b9e97fc88ef4562225e57
