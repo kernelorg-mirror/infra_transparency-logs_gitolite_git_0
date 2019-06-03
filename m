@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/gnss
-Date: Mon, 03 Jun 2019 07:37:02 -0000
-Message-Id: <160435265111.22617.12698964164632184137@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Mon, 03 Jun 2019 07:50:33 -0000
+Message-Id: <160435265119.22617.13574824925505460038@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/gnss
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/master
-    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
-    new: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+  - ref: refs/heads/next
+    old: 2ee567d31a5812cf93c0ec943b142de252ce1cff
+    new: 2222355bd976eb8f0a7630c429ce711166d7f03b
