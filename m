@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
-Date: Mon, 03 Jun 2019 21:01:27 -0000
-Message-Id: <160435266568.22617.7736416581377292889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
+Date: Mon, 03 Jun 2019 21:09:43 -0000
+Message-Id: <160435266579.22617.12364169290107342243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/ostr/linux
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/for-linus-5.2b
-    old: d10e0cc113c9e1b64b5c6e3db37b5c839794f3df
-    new: 74c4587f1fead7df6c9700c79b339cc8453b24fa
+  - ref: refs/heads/copy-file-range-fixes
+    old: 0000000000000000000000000000000000000000
+    new: bf4a7440256e3cae9f7d202ff32c7a6f1fe1ddea
+  - ref: refs/tags/copy-file-range-fixes_2019-06-03
+    old: 0000000000000000000000000000000000000000
+    new: 470348d83ad7b3a738b5dae991208945ffbc639b
