@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 03 Jun 2019 19:34:13 -0000
-Message-Id: <160435266457.22617.15705901138750693504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Mon, 03 Jun 2019 19:54:42 -0000
+Message-Id: <160435266464.22617.3467065922896631577@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/socfpga_stratix10_fixes_clk
-    old: 0000000000000000000000000000000000000000
-    new: 7310a39eb075738d9c9bef87398a682a843fe1a4
+  - ref: refs/heads/master
+    old: 56cd0aefa475079e9613085b14a0f05037518fed
+    new: 30d1d92a888d03681b927c76a35181b4eed7071f
