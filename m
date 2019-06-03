@@ -1,25 +1,40 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Mon, 03 Jun 2019 01:34:18 -0000
-Message-Id: <160435264734.22617.3313415605489121927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
+Date: Mon, 03 Jun 2019 01:46:49 -0000
+Message-Id: <160435264741.22617.6279960039443866706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: gerg
+repo: pub/scm/linux/kernel/git/gerg/m68knommu
 changes:
-  - ref: refs/heads/pci
-    old: ab50f22309a17c772c51931940596e707c200739
-    new: 7eede678c06ce7239cd44a6e58af5f16bfa3b077
-  - ref: refs/tags/for_autotest
-    old: d8e34ee073ad653891dd3b79ca48d7972b24df93
-    new: 49796c489a7ae3624c9a89a8fbf7a4b22be7417c
-  - ref: refs/tags/for_autotest_next
-    old: d8e34ee073ad653891dd3b79ca48d7972b24df93
-    new: 49796c489a7ae3624c9a89a8fbf7a4b22be7417c
-  - ref: refs/tags/for_upstream
-    old: d8e34ee073ad653891dd3b79ca48d7972b24df93
-    new: 49796c489a7ae3624c9a89a8fbf7a4b22be7417c
+  - ref: refs/heads/armnommu
+    old: 69f3fec04600634fccdaaf33a93cb5362849c1eb
+    new: 26608e6b1a3340012e6382f958e01dad5d67ab26
+  - ref: refs/heads/cf
+    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+    new: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+  - ref: refs/heads/cfmmu
+    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+    new: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+  - ref: refs/heads/for-linus
+    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+    new: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+  - ref: refs/heads/for-next
+    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+    new: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+  - ref: refs/heads/master
+    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+    new: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+  - ref: refs/remotes/origin/HEAD
+    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+    new: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+  - ref: refs/remotes/origin/master
+    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
+    new: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+  - ref: refs/tags/v5.2-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 98af7fc496808efe10b304e6c817ea300f8fb56b
