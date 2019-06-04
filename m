@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 04 Jun 2019 15:58:47 -0000
-Message-Id: <160435268155.22617.16643396027544817165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Tue, 04 Jun 2019 16:02:20 -0000
+Message-Id: <160435268164.22617.6547325548133395867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/kvm-arm64/vgic-resample-spi
+  - ref: refs/heads/uapi-header-test-v1
     old: 0000000000000000000000000000000000000000
-    new: e5308b41790007740f9367f5c2d3aa62024fa78f
+    new: cd1c5db945772c58d81918c05015780e062591d9
