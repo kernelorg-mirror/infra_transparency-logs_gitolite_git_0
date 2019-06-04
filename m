@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 04 Jun 2019 18:06:02 -0000
-Message-Id: <160435268279.22617.16099376522849984135@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 04 Jun 2019 18:17:47 -0000
+Message-Id: <160435268286.22617.16058840375456360495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: 9c3a020ecffb8a3f7d98425b1fa1a41ada5fece5
-    new: df0faef9ca170f32c4d2b8233e4690a2f5198096
+  - ref: refs/heads/platform_groups
+    old: 764607f4f76922ec0017e49bfd2e4bd65cd76b94
+    new: 7c2f319862795173af4eaf8e37e37411f8d41ba3
