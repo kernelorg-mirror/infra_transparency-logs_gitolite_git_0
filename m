@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Tue, 04 Jun 2019 16:56:25 -0000
-Message-Id: <160435268202.22617.8365546397392591865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Tue, 04 Jun 2019 16:59:25 -0000
+Message-Id: <160435268210.22617.6119199305222098625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 changes:
-  - ref: refs/heads/master
-    old: c442234858a6bf3ee954f5e482dac9486ece5f17
-    new: 4ae441e3d17e129ecf422ce5f65348fb1930cf9f
+  - ref: refs/heads/next
+    old: 432732b801c82b139f8ca72e3b284fb999ac40d2
+    new: be1038846b8063c448baf5ddcdc2387241c4133e
