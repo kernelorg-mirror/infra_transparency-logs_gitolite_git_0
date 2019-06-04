@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/pciutils/pciutils
-Date: Tue, 04 Jun 2019 20:31:26 -0000
-Message-Id: <160435268572.22617.1025309096327347437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leo/linux
+Date: Tue, 04 Jun 2019 20:32:38 -0000
+Message-Id: <160435268583.22617.6989446851217173357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mj
-repo: pub/scm/utils/pciutils/pciutils
+user: leo
+repo: pub/scm/linux/kernel/git/leo/linux
 changes:
-  - ref: refs/heads/master
-    old: 33226851677b92fffd186002d74a1a515fb49413
-    new: caca31a0eea41c7b051705704c1158fddc02fbd2
+  - ref: refs/heads/next
+    old: 5d1d046e2868fc876a69231eb2f24f000b521f1c
+    new: 0c28de9502d73abe3faa821b0ca419955d17696a
