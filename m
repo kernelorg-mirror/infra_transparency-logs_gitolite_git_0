@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Tue, 04 Jun 2019 16:41:59 -0000
-Message-Id: <160435268186.22617.6714199397248367850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Tue, 04 Jun 2019 16:44:15 -0000
+Message-Id: <160435268195.22617.400316515567909505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-next
-    old: ac5bdfdc0e1ccce0f23898f5500874e31198f5c2
-    new: 94383ce9608b0c9aa712aab4b4255114fa1aa19c
+  - ref: refs/heads/for-next/core
+    old: 7b8c87b297a7c1b3badabc1d054b6e0b758952df
+    new: 616810360043183a9db73e39f5aadbe48952c383
