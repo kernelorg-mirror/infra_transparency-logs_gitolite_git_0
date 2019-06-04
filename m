@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Tue, 04 Jun 2019 16:02:20 -0000
-Message-Id: <160435268164.22617.6547325548133395867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Tue, 04 Jun 2019 16:16:17 -0000
+Message-Id: <160435268175.22617.16412334423958654336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/uapi-header-test-v1
-    old: 0000000000000000000000000000000000000000
-    new: cd1c5db945772c58d81918c05015780e062591d9
+  - ref: refs/heads/for-kernelci
+    old: 464894148704c723714eee9e6cbacf25a590c00e
+    new: 94383ce9608b0c9aa712aab4b4255114fa1aa19c
