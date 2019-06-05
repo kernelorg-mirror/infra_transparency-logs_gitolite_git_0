@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
-Date: Wed, 05 Jun 2019 15:21:07 -0000
-Message-Id: <160435269823.22617.11280313671591124255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Wed, 05 Jun 2019 15:25:39 -0000
+Message-Id: <160435269832.22617.15896137519215735849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/bcache-patches
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/master
-    old: efb7a5a6549946af71f445f8bc5189f989552772
-    new: d89fd20daa9a3e982d567d5ce2f097376c259052
+  - ref: refs/heads/v5.3/dt64
+    old: ac50bf5232e2f822ea2d9def131326b7390f7b17
+    new: 0000000000000000000000000000000000000000
