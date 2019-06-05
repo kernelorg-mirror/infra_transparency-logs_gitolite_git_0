@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 05 Jun 2019 22:49:00 -0000
-Message-Id: <160435270427.22617.16434079034101634259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Wed, 05 Jun 2019 23:03:54 -0000
+Message-Id: <160435270439.22617.12802738635874655711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/wip-fsverity
-    old: 0a5b35062f0d913594e1b81919f639d61868aea7
-    new: 7e11e70af8168961ee2faf8a58cd8c9ee22f1841
+  - ref: refs/heads/arm64-for-5.3
+    old: 0000000000000000000000000000000000000000
+    new: 460f13cab09813ea32d190c903fb439e155c32e2
