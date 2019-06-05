@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
-Date: Wed, 05 Jun 2019 16:37:04 -0000
-Message-Id: <160435269941.22617.17075952495528624353@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 05 Jun 2019 16:45:31 -0000
+Message-Id: <160435269947.22617.14769889197497168075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/linux-bcache
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/heads/irq/irqchip-5.2-fixes
     old: 0000000000000000000000000000000000000000
-    new: 4686822868cc21803d751ddadc4aec4ea1e19222
+    new: a050fa5476d418fc16b25abe168b3d38ba11e13c
