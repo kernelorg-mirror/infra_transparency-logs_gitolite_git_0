@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 05 Jun 2019 05:26:18 -0000
-Message-Id: <160435269258.22617.15921681095591626071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 05 Jun 2019 05:59:30 -0000
+Message-Id: <160435269268.22617.8854005002239725611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-linus/gcc-plugins
-    old: 7210e060155b9cf557fb13128353c3e494fa5ed3
-    new: 12ec570bd813797b75f0d63f6f7e92568d5318bf
+  - ref: refs/heads/platform_groups
+    old: 4e90dc216e4aa19d26920f8ae47f7ac7eef99c84
+    new: 0712fe8cf3f4244a1c77f17e1791ab4b43e9a161
