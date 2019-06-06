@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Thu, 06 Jun 2019 15:12:55 -0000
-Message-Id: <160435273510.22617.8872954240793545710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 06 Jun 2019 15:17:15 -0000
+Message-Id: <160435273517.22617.12180803196896496170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/kspp/helpers/struct_size
-    old: 2b63078cfa38e20597488544849ccbe2429b11ff
-    new: 59655e8553c9d777186ca9dce121852e5a5c4ec7
+  - ref: refs/heads/ath11k-bringup
+    old: c8c726b2ea011e32230cd44cbb20dc17647ac251
+    new: 17aca2d9a969788a7f1e3e0c72b5485bf6a432a4
