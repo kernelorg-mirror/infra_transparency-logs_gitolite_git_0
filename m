@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Tue, 23 Apr 2019 10:23:26 -0000
-Message-Id: <160435272182.22617.2994536794121369197@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 06 Jun 2019 13:10:11 -0000
+Message-Id: <160435273238.22617.11832120483606135891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/akpm
-    old: b75c687ac591a915b7f88ea2de81bacb0359b1bc
-    new: b9a14ad3e59674a787432cd0e6145ac13310b7d1
-  - ref: refs/heads/akpm-base
-    old: 43c05f24354f563e2d18324cb59508ec4c42337a
-    new: 65430510beeab27759a4d85968c6bc5aedefc6d0
+  - ref: refs/heads/hwmon-next
+    old: 055d1020a0131ab7048a0e296c979b0b41988e06
+    new: f2a0c27065925b0ba74f5426354de62eff6ce2b2
