@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/linux-spdx
-Date: Thu, 06 Jun 2019 20:13:29 -0000
-Message-Id: <160435274069.22617.10729327744921257342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 06 Jun 2019 20:16:23 -0000
+Message-Id: <160435274081.22617.2657115097389674796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/linux-spdx
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/qlogic
-    old: 0000000000000000000000000000000000000000
-    new: a0094d1aa269da8e7b318c1abd504abcffff0c51
+  - ref: refs/heads/master
+    old: 01047631df813f6247185547c3778c80af088a20
+    new: 16d72dd4891fecc1e1bf7ca193bb7d5b9804c038
