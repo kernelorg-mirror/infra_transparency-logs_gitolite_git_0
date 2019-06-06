@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Thu, 06 Jun 2019 14:36:14 -0000
-Message-Id: <160435273466.22617.10126923201872395155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Thu, 06 Jun 2019 14:42:19 -0000
+Message-Id: <160435273473.22617.14622016293639256972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/kspp/helpers/struct_size
-    old: 922529a8def3a2bb9e8837ff1c65eb0323d3a1f3
-    new: a621651009d734a20abe514acc334d65f944a136
+  - ref: refs/heads/dev
+    old: 9ce57ae11bd43ecd7a195780727e8450cc6f90a6
+    new: 511e0b333448ab9c7ecfa167a2ec4b0c85165ac5
