@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 06 Jun 2019 07:43:37 -0000
-Message-Id: <160435270886.22617.13538263853771390014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 06 Jun 2019 07:47:38 -0000
+Message-Id: <160435270898.22617.5933572893974681288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/notifications
-    old: 16a8aad9519908ebd310fa275c1577466dd79f38
-    new: 46ee6d3b59e0dcaf6f55871b90fd3dbef3cbd083
+  - ref: refs/heads/x86/urgent
+    old: 31e67340cc65edfd9dac5ef26f81de8414ce5906
+    new: e35faeb64146f2015f2aec14b358ae508e4066db
