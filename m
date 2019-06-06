@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kristo/linux
-Date: Thu, 06 Jun 2019 08:36:44 -0000
-Message-Id: <160435270931.22617.1219122120106755032@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Thu, 06 Jun 2019 09:13:29 -0000
+Message-Id: <160435270943.22617.2479793577280158218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kristo
-repo: pub/scm/linux/kernel/git/kristo/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/tags/am654-fixes-for-v5.2
-    old: 0000000000000000000000000000000000000000
-    new: 8a53120340d334b371a1aa299681ee17adb6d48a
+  - ref: refs/heads/notifications
+    old: 46ee6d3b59e0dcaf6f55871b90fd3dbef3cbd083
+    new: adf9d0f1a1a86b78ef7973326526ab4d7d83cade
