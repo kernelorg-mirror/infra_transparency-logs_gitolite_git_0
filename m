@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Fri, 07 Jun 2019 17:32:01 -0000
-Message-Id: <160435275310.22617.4751938182618279409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Fri, 07 Jun 2019 17:32:30 -0000
+Message-Id: <160435275318.22617.7274514107009918497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: mricon
+repo: pub/scm/docs/kernel/website
 changes:
-  - ref: refs/heads/maint
-    old: 6ec2060a291b873ba120aa7cda940c6604eac550
-    new: c2eedf431e13c8bbdfc5bb81e8fec912fdf643cb
   - ref: refs/heads/master
-    old: 6ec2060a291b873ba120aa7cda940c6604eac550
-    new: c2eedf431e13c8bbdfc5bb81e8fec912fdf643cb
-  - ref: refs/heads/next
-    old: 6ec2060a291b873ba120aa7cda940c6604eac550
-    new: c2eedf431e13c8bbdfc5bb81e8fec912fdf643cb
+    old: f355e4c32875cd960f8e76fdf84dda20f985bfe5
+    new: c45433da459acc4250e8e6b817d98c5978061299
+  - ref: refs/tags/v2019-06-07-01
+    old: 0000000000000000000000000000000000000000
+    new: c45433da459acc4250e8e6b817d98c5978061299
