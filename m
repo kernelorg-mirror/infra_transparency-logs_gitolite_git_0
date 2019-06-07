@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Fri, 07 Jun 2019 10:26:31 -0000
-Message-Id: <160435274611.22617.7033975354433846475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Fri, 07 Jun 2019 10:30:29 -0000
+Message-Id: <160435274618.22617.5041543851750556351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/dev
-    old: 6894e919aa9785c3e629cd65120c92fcd4fa7bb0
-    new: f60cda4352a94aa968dc0f575e94047733a61cc5
+  - ref: refs/heads/fixes
+    old: 700ffe3c92c2550424b1563a3865633fa589afcc
+    new: ada28f7b3a97fa720864c86504a7c426ee6f91c1
