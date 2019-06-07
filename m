@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Fri, 07 Jun 2019 23:11:40 -0000
-Message-Id: <160435276040.22617.6426577216686756972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Fri, 07 Jun 2019 23:33:55 -0000
+Message-Id: <160435276048.22617.4005495877553519888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/queue-next
-    old: d9305f8cb7a0d446bcf3864fac8c3b7436abda9c
-    new: 0a493e6d63173ab4663ba4a07f003f8a08908792
+  - ref: refs/heads/devel
+    old: bd383a5e08fa10a169dc19a9a059c59880b4d941
+    new: 6bd1eb6c5d449ecf2e6db4aec1381cd5033f742f
