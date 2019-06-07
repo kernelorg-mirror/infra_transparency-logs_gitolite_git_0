@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 07 Jun 2019 12:30:51 -0000
-Message-Id: <160435274804.22617.14439198212082932959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Fri, 07 Jun 2019 12:32:03 -0000
+Message-Id: <160435274811.22617.4610376402562269583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
-    new: 16d72dd4891fecc1e1bf7ca193bb7d5b9804c038
+  - ref: refs/heads/for-linus
+    old: 38ee2a8cc70e3a80df6c2f620927125144a28229
+    new: 301cd21003159697887825a648cd2abd00da42dc
+  - ref: refs/heads/for-next
+    old: 38ee2a8cc70e3a80df6c2f620927125144a28229
+    new: 594797d70909629e60619b876b518561dcfb4cfe
