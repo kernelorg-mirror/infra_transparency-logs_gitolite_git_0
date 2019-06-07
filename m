@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Fri, 07 Jun 2019 18:24:28 -0000
-Message-Id: <160435275356.22617.7481733877932021006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Fri, 07 Jun 2019 18:47:12 -0000
+Message-Id: <160435275366.22617.16451350694408028619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/for-next
-    old: 5539639c821eed73dd533a9b7653c964e95e3a88
-    new: ec1b42e6d58dcb7cfc5de6fc825832944997e176
+  - ref: refs/heads/ib-leds-mfd-regulator
+    old: 78ef3a597cbe3cc392d3510666417147c6206f62
+    new: 11e1bbc116a75d4a93122ea0a3b2be814922d864
