@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Fri, 07 Jun 2019 20:29:12 -0000
-Message-Id: <160435275571.22617.4919728682023119935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 07 Jun 2019 20:29:33 -0000
+Message-Id: <160435275581.22617.17570363775506135170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/net-next-mlx5-base-tag
-    old: c33b9c4adbae382aa16877150cefa38779ec235e
-    new: ff6dd23aa0d919cfec1d0c9178f742dbb31f86e2
+  - ref: refs/heads/for-next
+    old: ef94e8ea94ed6b7e5bc719ece702b37c9d7097c9
+    new: ff969462b6db5bc89c86949817ceba1e1a40935b
