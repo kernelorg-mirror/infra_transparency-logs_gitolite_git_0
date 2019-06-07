@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
-Date: Fri, 07 Jun 2019 08:57:14 -0000
-Message-Id: <160435274545.22617.13500521610516539881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 07 Jun 2019 09:12:15 -0000
+Message-Id: <160435274555.22617.13432331010584308270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeyu
-repo: pub/scm/linux/kernel/git/jeyu/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/modules-next
-    old: 6e6de3dee51a439f76eb73c22ae2ffd2c9384712
-    new: 8d1b73dd25ff92c3fa9807a20c22fa2b44c07336
+  - ref: refs/heads/pm
+    old: d491f2b75237ef37d8867830ab7fad8d9659e853
+    new: a964d23c94e8177c501fc9a37dcf1f0dd2750527
+  - ref: refs/tags/pm-5.2-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 7f9624aeb21d4715377e8644bbaeb8b7d68cf5fd
