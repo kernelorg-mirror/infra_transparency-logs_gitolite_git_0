@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Fri, 07 Jun 2019 01:27:41 -0000
-Message-Id: <160435274417.22617.15193457254783622667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 07 Jun 2019 03:51:24 -0000
+Message-Id: <160435274428.22617.11238721966137565146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/kspp/compiler/implicit-fallthrough
-    old: eea784e6110a2c85baf3f2a5637ae405c7d5cd8d
-    new: 6627627a709744cff871bc2f771502f2d3e58936
+  - ref: refs/heads/master
+    old: 44a00819736526f4cd1287c3d372c7c128c9035b
+    new: c0f892441993cdd3ae499950095e4824a9dc909f
