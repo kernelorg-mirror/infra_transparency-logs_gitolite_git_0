@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Fri, 07 Jun 2019 18:05:49 -0000
-Message-Id: <160435275347.22617.9097707377179550192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Fri, 07 Jun 2019 18:24:28 -0000
+Message-Id: <160435275356.22617.7481733877932021006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: 06978074a8f2f989f94c9924c67f03c8db0e0af4
-    new: b0ba6d9246baa7b57bd965453d8c425ec0e7c6cd
+  - ref: refs/heads/for-next
+    old: 5539639c821eed73dd533a9b7653c964e95e3a88
+    new: ec1b42e6d58dcb7cfc5de6fc825832944997e176
