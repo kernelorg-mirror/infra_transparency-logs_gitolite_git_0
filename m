@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 09 Jun 2019 09:06:58 -0000
-Message-Id: <160435276973.22617.6215488788685241898@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Sun, 09 Jun 2019 09:23:14 -0000
+Message-Id: <160435276984.22617.2457524773414350812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
   - ref: refs/heads/master
-    old: 932878fd18c02f7fd738c7c6f3589797c85ec282
-    new: 9d91ebb8ad93da18edfa4cf75a567192ab9b5cd6
+    old: e1bef2547defd8eb3c997f17d5234d8451b76810
+    new: 97eaabfcd088897d3226a538a53fdb1ec160c0b1
