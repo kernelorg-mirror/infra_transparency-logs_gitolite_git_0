@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Sun, 09 Jun 2019 11:34:08 -0000
-Message-Id: <160435277202.22617.6824098784001878018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 09 Jun 2019 11:55:22 -0000
+Message-Id: <160435277212.22617.10346113737186552795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
-    new: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+  - ref: refs/heads/for-next
+    old: 9208119be1c32e357213fb2ee8744fc83fcdb73c
+    new: a3dfe2a76497ca5751d8bf3d291d51d9a9ae2ced
