@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 10 Jun 2019 07:55:30 -0000
-Message-Id: <160435277755.22617.10238119252063670683@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Mon, 10 Jun 2019 07:56:49 -0000
+Message-Id: <160435277766.22617.2441810769315418102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 4ee23cd76c0ce8622976b3da0e2bc89e6d94f6d4
-    new: 62ee9926f756f8b3bf7ec93d2f4fe37eafa59967
+  - ref: refs/heads/devel
+    old: ad46e0791a29329de6b9937b84d70ce8e0bdaa94
+    new: 8a14fe1f6f40630a42fa54929802339de97bb8fd
+  - ref: refs/heads/master
+    old: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+    new: d1fdb6d8f6a4109a4263176c84b899076a5f8008
+  - ref: refs/heads/next_master
+    old: 3c09c1950c8483eeeb4bf9615ecdcec7234c6790
+    new: 3f310e51ceb146cfdd4c8872452a1f7fa059af1c
