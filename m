@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
-Date: Mon, 10 Jun 2019 14:41:50 -0000
-Message-Id: <160435278206.22617.9994436282084377392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 10 Jun 2019 14:42:14 -0000
+Message-Id: <160435278213.22617.9860438822126235316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/linux-bcache
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: d1fdb6d8f6a4109a4263176c84b899076a5f8008
+  - ref: refs/heads/master
+    old: 917637a11f477d37eb853943d61b06785db2cd75
+    new: 75cc969a4d2daf47ed474739231e5182385adbc0
