@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 10 Jun 2019 18:27:32 -0000
-Message-Id: <160435278601.22617.5355220851245183239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Mon, 10 Jun 2019 19:15:11 -0000
+Message-Id: <160435278609.22617.7924567568451748437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/topic/fw-decompress-v2
-    old: 0000000000000000000000000000000000000000
-    new: 6f33cf53e50c0d89375e43a5b216a35782fa5bab
+  - ref: refs/heads/master
+    old: 039ae3659b9ac8bbebb1d1e3c7fe5c6ba00aaf02
+    new: 0ec9618b5fbe2e603282df68ed16ef3f90c049cc
