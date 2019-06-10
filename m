@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 10 Jun 2019 12:26:39 -0000
-Message-Id: <160435278008.22617.3991174007634093329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Mon, 10 Jun 2019 13:46:50 -0000
+Message-Id: <160435278015.22617.10787032470022129073@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/for-next
-    old: 62ee9926f756f8b3bf7ec93d2f4fe37eafa59967
-    new: 0430948172d025729cd9359c8d483c362fdcb4ba
+  - ref: refs/tags/usb-serial-5.2-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 769c4328c484b6b694e104c6808b138fe475979f
