@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 10 Jun 2019 15:31:17 -0000
-Message-Id: <160435278259.22617.14610949317631245466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 10 Jun 2019 15:44:55 -0000
+Message-Id: <160435278270.22617.1672734892940056415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/socfpga_dts_updates_for_v5.3
+  - ref: refs/heads/master
+    old: d4425649c63018e96e5402807c9e7bc5272f7b3b
+    new: d1fdb6d8f6a4109a4263176c84b899076a5f8008
+  - ref: refs/tags/v5.2-rc4
     old: 0000000000000000000000000000000000000000
-    new: b155580a380f97d18d9249cb22dbb4e6a240a818
+    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
