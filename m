@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Tue, 11 Jun 2019 22:48:27 -0000
-Message-Id: <160435280543.22617.13947901975592487979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Tue, 11 Jun 2019 22:57:08 -0000
+Message-Id: <160435280551.22617.1101681361128683946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/v5.3/dt64
-    old: 7f7b1aa300e5cd5a2f5a90e4a3374a9e89c61ca7
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/stable-5.2
+    old: 05174c95b83f8aca0c47b87115abb7a6387aafa5
+    new: aff7ed4851680d0d28ad9f52cd2f99213e1371b2
