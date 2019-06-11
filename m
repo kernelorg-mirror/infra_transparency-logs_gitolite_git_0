@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Tue, 11 Jun 2019 18:49:37 -0000
-Message-Id: <160435280068.22617.16953520727089564199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 11 Jun 2019 18:50:34 -0000
+Message-Id: <160435280076.22617.10603850162579825274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-curr
-    old: 46e04c25e72f002d0d14be072300c2dd827d99b6
-    new: ec9b4feb1e41587c15d43d237844193318389dc3
+  - ref: refs/tags/perf-core-for-mingo-5.3-20190611
+    old: 0000000000000000000000000000000000000000
+    new: 2a7cd6a5614b50e31d6c35e507ed1df4d8f08a41
