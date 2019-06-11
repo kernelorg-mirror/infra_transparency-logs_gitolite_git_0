@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Tue, 11 Jun 2019 10:47:23 -0000
-Message-Id: <160435279435.22617.15303576789164497645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Tue, 11 Jun 2019 11:00:23 -0000
+Message-Id: <160435279442.22617.17463998250878418860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bentiss
-repo: pub/scm/linux/kernel/git/hid/hid
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/for-next
-    old: e72e014cd305f4f4668a230824cbfe77491a1536
-    new: f3d8631d6a045882ac7c98b31ce0b5478d01e8fd
+  - ref: refs/tags/v5.2-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 98af7fc496808efe10b304e6c817ea300f8fb56b
+  - ref: refs/tags/v5.2-rc4
+    old: 0000000000000000000000000000000000000000
+    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
