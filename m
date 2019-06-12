@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 12 Jun 2019 11:35:51 -0000
-Message-Id: <160435281357.22617.12433264380289778906@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/queue-3.18
+Date: Wed, 12 Jun 2019 11:38:06 -0000
+Message-Id: <160435281367.22617.8064632384799105960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/queue-3.18
 changes:
   - ref: refs/heads/master
-    old: d1fdb6d8f6a4109a4263176c84b899076a5f8008
-    new: aa7235483a838be79b7c22a86b0dc4cb12ee5dd6
+    old: e83aff3d719a7246e087021feae68d29bb8df699
+    new: 70092c74a63433d6e8bf63f8e11c1d2522cc2048
