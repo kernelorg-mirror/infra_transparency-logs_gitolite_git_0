@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 12 Jun 2019 10:00:32 -0000
-Message-Id: <160435281151.22617.4432465018566018183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 12 Jun 2019 10:04:55 -0000
+Message-Id: <160435281162.22617.5831965846946932853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/debugfs_cleanup
-    old: 38bfd17b38b31dfc13afabb1742a23d5741b16d2
-    new: 2967aa70f514362a11acc9d1851ca67c4f802235
+  - ref: refs/heads/du/group-rework
+    old: 0000000000000000000000000000000000000000
+    new: 6dbfb6d0029be37f0a68ec267a6a27be62eb8d56
