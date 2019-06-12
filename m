@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 12 Jun 2019 16:06:54 -0000
-Message-Id: <160435282015.22617.14117820548714677629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Wed, 12 Jun 2019 16:30:10 -0000
+Message-Id: <160435282026.22617.1184611026899658471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/for-linus
-    old: 412700f47c194f8d7541c932132665f2ca03268f
-    new: 1c31ea6be8d9a1ba71ca61ea7709b3f4bcead42f
-  - ref: refs/heads/for-next
-    old: 8088b0b4056f04d6d764f3eea97c53ec0fb2e934
-    new: b402e9027346e6e9e2bc1cff349a93367eca1ff9
+  - ref: refs/heads/master
+    old: 76c740187b6f939fe4f76464e1d55c2e1309e9c2
+    new: 521d285611475f88f632c22e788f3c04d93748c3
