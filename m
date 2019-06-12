@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 12 Jun 2019 11:35:40 -0000
-Message-Id: <160435281346.22617.6914309026963193750@gitolite.kernel.org>
+Date: Wed, 12 Jun 2019 11:35:51 -0000
+Message-Id: <160435281357.22617.12433264380289778906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sudeep.holla
 repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/kvm_spe
-    old: bdca8f1c3acbfaadbd49e9b0d2be1afb9b37f31b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: d1fdb6d8f6a4109a4263176c84b899076a5f8008
+    new: aa7235483a838be79b7c22a86b0dc4cb12ee5dd6
