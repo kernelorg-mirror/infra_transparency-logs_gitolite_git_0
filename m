@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 12 Jun 2019 05:07:05 -0000
-Message-Id: <160435280785.22617.12282303541831031552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 12 Jun 2019 05:07:51 -0000
+Message-Id: <160435280791.22617.8489947054710868136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/next
-    old: fe333389ccce1f1e9c0807ee904fba0ca79fa3a9
-    new: 83eb5cfcd5e35967d5e136d1266378933372a41a
+  - ref: refs/heads/hwmon-next
+    old: 8807e83b1171ca4e4e325237a764b8b7a0dcb09b
+    new: de262494be7aeadd6490141882abead884c0c06f
