@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 12 Jun 2019 08:10:33 -0000
-Message-Id: <160435281007.22617.7584950438514503280@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 12 Jun 2019 08:18:04 -0000
+Message-Id: <160435281018.22617.14238433073137949856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/for-next
-    old: fc1232566512af1c256c4c6965a6daa3b19d4ce2
-    new: 7a21b443a3f5d367195d78ff2eef869f2bdc8138
+  - ref: refs/heads/ath11k-bringup
+    old: 3676c26226da95d10503c4d9588616f2c719289e
+    new: b23bdcc217526c52884a4ff1ad6b83efa5454166
