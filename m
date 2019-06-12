@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
-Date: Wed, 12 Jun 2019 16:30:10 -0000
-Message-Id: <160435282026.22617.1184611026899658471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Wed, 12 Jun 2019 16:32:59 -0000
+Message-Id: <160435282037.22617.10925567133507383832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/bcache-patches
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/master
-    old: 76c740187b6f939fe4f76464e1d55c2e1309e9c2
-    new: 521d285611475f88f632c22e788f3c04d93748c3
+  - ref: refs/heads/stable-5.2
+    old: aff7ed4851680d0d28ad9f52cd2f99213e1371b2
+    new: fec6375320c6399c708fa9801f8cfbf950fee623
