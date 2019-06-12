@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kuba/linux
-Date: Wed, 12 Jun 2019 16:40:45 -0000
-Message-Id: <160435282101.22617.6188281744521173477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 12 Jun 2019 16:41:37 -0000
+Message-Id: <160435282112.22617.1301677347014225420@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/kuba/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/app-buffered-nic-v4.15
-    old: 0156aadbe04298f261365582fcd1a3d0fdd9c469
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 758a0a4d60ab8a5bfed1e8365c6faa00d8b8dbd5
+    new: 7a096d579e8e2bd8b8ff34d5ef3093cd9bf3f13b
