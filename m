@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 12 Jun 2019 08:32:28 -0000
-Message-Id: <160435281049.22617.6866461540395701473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 12 Jun 2019 08:35:56 -0000
+Message-Id: <160435281059.22617.10265542397455294380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/debugfs_cleanup
-    old: 43271073c7b8f996c3e109219289890853bd78dd
-    new: 38bfd17b38b31dfc13afabb1742a23d5741b16d2
+  - ref: refs/tags/omap-for-v5.3/ti-sysc-signed
+    old: 0000000000000000000000000000000000000000
+    new: 59e8c4e4877da3ed3e40b13090b11f87fb6a0233
