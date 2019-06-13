@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 13 Jun 2019 12:24:20 -0000
-Message-Id: <160435283349.22617.5686181495623367586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 13 Jun 2019 12:29:54 -0000
+Message-Id: <160435283357.22617.1718241557270316552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/debugfs_cleanup
-    old: b0948872f6eefc3c8bf080f5c8ca265cf3efbdcd
-    new: 89fa1f15abacee1b1c0da0594a1ffae03ca4f654
+  - ref: refs/heads/queue
+    old: 018ef4e909769ba3734a6688859b9576d7f9fcc9
+    new: 0d9ce162cf46c99628cc5da9510b959c7976735b
