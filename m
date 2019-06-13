@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 13 Jun 2019 21:49:54 -0000
-Message-Id: <160435284280.22617.9067388984530739286@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 13 Jun 2019 22:04:53 -0000
+Message-Id: <160435284292.22617.14019490013631152719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/pci/enumeration
-    old: 76002d8b48c4b08c9bd414517dd295e132ad910b
-    new: de76cda215d56256ffcda7ffa538b70f9fb301a7
+  - ref: refs/heads/bleeding-edge
+    old: f369db1e9515be39f235c6032d76d9bb82cdcdc1
+    new: 7c7fa08fd88a0a5eb07be308a9242eec479d66a1
