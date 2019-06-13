@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Thu, 13 Jun 2019 21:12:24 -0000
-Message-Id: <160435284251.22617.8684113338620251380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Thu, 13 Jun 2019 21:21:25 -0000
+Message-Id: <160435284262.22617.10827911324781609134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: 07a6d63eb1b54b5fb38092780fe618dfe1d96e23
-    new: 15d5dfaf4adb9e4d38fd6d4c88590817dc32c7cf
+  - ref: refs/heads/subsection-v9
+    old: 42a69f316aa9d87320776ecd212c786c39c212be
+    new: 3f0abb1e2d0713df69161fd400d47ad53ce6ccf2
