@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/queue-3.18
-Date: Thu, 13 Jun 2019 09:22:41 -0000
-Message-Id: <160435283157.22617.12508149615792590209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Thu, 13 Jun 2019 09:31:36 -0000
+Message-Id: <160435283168.22617.14004172144842203024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/queue-3.18
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/master
-    old: b89836eca77486b1a5fcf4350517a1f21a9bb95e
-    new: 2547708b195686b415fe34cc2b773a9798d94231
+  - ref: refs/heads/opp/linux-next
+    old: 03a3e8166524b6ea59c69edb781b7657179a7046
+    new: c0ab9e0812da8e2134dd63d030c8a8abd2112a5a
