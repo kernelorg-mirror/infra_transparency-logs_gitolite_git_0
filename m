@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Thu, 13 Jun 2019 03:21:15 -0000
-Message-Id: <160435282625.22617.14248825608330505356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Thu, 13 Jun 2019 03:29:02 -0000
+Message-Id: <160435282636.22617.8086288680222082639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/for_5.3/driver-soc
-    old: 0000000000000000000000000000000000000000
-    new: fa42da11b285d720af5ccb1a305e76feab26c879
+  - ref: refs/heads/cpufreq/arm/linux-next
+    old: e6abacabb5acb6315e0e9560b2cb50a4d55b6e09
+    new: d3df18a97e586702920337056540267807b23f8e
