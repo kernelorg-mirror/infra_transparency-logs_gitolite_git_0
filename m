@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Thu, 13 Jun 2019 21:21:25 -0000
-Message-Id: <160435284262.22617.10827911324781609134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 13 Jun 2019 21:44:56 -0000
+Message-Id: <160435284269.22617.16736587556225800834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/subsection-v9
-    old: 42a69f316aa9d87320776ecd212c786c39c212be
-    new: 3f0abb1e2d0713df69161fd400d47ad53ce6ccf2
+  - ref: refs/heads/ceph-xattr
+    old: 87296c803b9daa7192a03b83632e09759602dd46
+    new: 12a7de61c29c2d91190f8128b2125d8ed776ecf1
