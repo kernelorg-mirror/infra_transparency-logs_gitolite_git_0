@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 13 Jun 2019 19:54:33 -0000
-Message-Id: <160435284145.22617.2765095405782577565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Thu, 13 Jun 2019 20:05:54 -0000
+Message-Id: <160435284156.22617.14174772089709026564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/master
-    old: 58ba48e40a007cd06cfd8561e8e9b7b1342ce2e6
-    new: e6017d56152189189b965ffcbcd1995bc88d3801
+  - ref: refs/heads/for-next
+    old: f8c9d8cbf3e6c92ec4994d82e6d57564c014a92f
+    new: 0d8bc7b138cb2a78f415b56063acee22445aa25a
+  - ref: refs/heads/next/defconfig
+    old: 9f532d26c75cee9b195e960a6208258ecdc1ee51
+    new: 5a96019ce5cd7a7eaaeffc47e07834e4124bafc6
