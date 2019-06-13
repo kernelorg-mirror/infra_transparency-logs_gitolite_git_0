@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 13 Jun 2019 16:26:09 -0000
-Message-Id: <160435283875.22617.6643362120126275507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Thu, 13 Jun 2019 16:27:28 -0000
+Message-Id: <160435283886.22617.16651284896226150991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/debugfs_cleanup
-    old: 9831e93ace88fcb51c013ceca0b097133c8efb5f
-    new: c193084ba8e7ef5046186a616ac9855b1f94395a
+  - ref: refs/heads/master
+    old: 48d44736d0ba6a1cdf47e5de3c7c6d22de7591c4
+    new: 976a614a91e79dcdb1b63b63f9ccf09fe0f612dc
