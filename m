@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Thu, 13 Jun 2019 03:29:02 -0000
-Message-Id: <160435282636.22617.8086288680222082639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 13 Jun 2019 04:22:53 -0000
+Message-Id: <160435282646.22617.2560544124864258328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/cpufreq/arm/linux-next
-    old: e6abacabb5acb6315e0e9560b2cb50a4d55b6e09
-    new: d3df18a97e586702920337056540267807b23f8e
+  - ref: refs/tags/omap-for-v5.3/soc-signed
+    old: 0000000000000000000000000000000000000000
+    new: 57c32988f1d3683b649e0a539640f5a11909903d
