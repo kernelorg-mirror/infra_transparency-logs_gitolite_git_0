@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
-Date: Fri, 14 Jun 2019 18:45:16 -0000
-Message-Id: <160435285849.22617.256519112119697323@gitolite.kernel.org>
+Date: Fri, 14 Jun 2019 18:47:15 -0000
+Message-Id: <160435285859.22617.16194833591209552441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,276 +11,321 @@ service: git-receive-pack
 user: bleung
 repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
-  - ref: refs/tags/amlogic/v4.10/drm-hdmi-clk-v1
-    old: 385c0d3723834318fbe2087b8ba75ddf6db06e11
+  - ref: refs/tags/clk-fixes-for-linus
+    old: 14d9884e2678389ed478ac425674f502b5fff781
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.10/drm-hdmi-dev-20170130
-    old: 150133b39efd9db34e91da2c1a69f0b2ef12bd73
+  - ref: refs/tags/clk-for-linus
+    old: 5adb121618ce5e0fe7e664bd0a1ce6e45640b3fd
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.10/drm-hdmi-dw-hdmi-v1
-    old: 170e9274a3bc2822d636c0e044bfd80748f8b7ef
+  - ref: refs/tags/clk-for-linus-20151104
+    old: 3d28603362f2000a634703e779bb2716ed329256
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.10/drm-hdmi-pinctrl-v1
-    old: 5c6fa0a0705f9e0e95f0891e7ca68c27d65f22cf
+  - ref: refs/tags/clk-for-linus-3.20
+    old: 9918444e15cc3ca0011b16f46cfcc916d2e9374a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.10/dt-gxm-fixup-v1
-    old: 724d9343ac22e1c62fc987a9af4d9516f24e46ed
+  - ref: refs/tags/clk-for-linus-4.1
+    old: 71dc8c89e7a3d421434423d1fa6925a7162b6b64
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.10/dt-mem-v4
-    old: 1fe39c8cf3f6254da54dee209d7fff8785fd6b9c
+  - ref: refs/tags/clk-for-linus-4.2
+    old: 7b054b11dc9e79cf5d096d5daaa74c9a878ba331
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.10/odroidc2-dvfs-disable-v2
-    old: 33b989b926cd34c0e0fe6e3bfd24402e203cdaae
+  - ref: refs/tags/clk-for-linus-4.3
+    old: 73027060a994459d6bc09946fe1d53330786a0f9
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.10/sar-adc-keys-v1
-    old: 99be90f6b9a563671155bf5d6b8e801d0f06ae6d
+  - ref: refs/tags/clk-for-linus-4.5
+    old: b42aa6e250e072a411d496f8178923c2315dae88
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.10/wetek-v1
-    old: 3a6b322ace57955cb05254cf4a7580332e11017b
+  - ref: refs/tags/drm-misc-fixes-2016-10-27
+    old: 4da5caa6a6f82cda3193bca855235b87debf78bd
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.11/clk-gp0-v1
-    old: 63baefae1e6dd3e5fa519f9f4eb6e0a25629583f
+  - ref: refs/tags/drm-misc-fixes-2016-11-30
+    old: e94bd1736f1f60e916a85a80c0b0ebeaae36cce5
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.11/cpuid-v1
-    old: 7de6e5d82a1ea07f8fdf19271bf832da1f31a7b0
+  - ref: refs/tags/drm-misc-fixes-2016-12-22
+    old: 298360af3dab45659810fdc51aba0c9f4097e4f6
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.11/gpio-line-names-v1
-    old: edc832a333a5af9863daea74eace835990e8b21e
+  - ref: refs/tags/drm-misc-fixes-2017-01-04
+    old: aebe55c2d4b998741c0847ace1b4af47d73c763b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.11/gx-dt-cleanup-v1
-    old: 5c304ef197edddafbfa0b9d4e59dc1e40fefa8cf
+  - ref: refs/tags/drm-misc-fixes-2017-01-09
+    old: f0a8b49c03d22a511a601dc54b2a3425a41e35fa
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.11/gxl-p230-q200-buttons-v1
-    old: b84cd3b98f709e6ffc6bc4625f53c7da60e82a91
+  - ref: refs/tags/drm-misc-fixes-2017-01-13
+    old: 3846fd9b86001bea171943cc3bb9222cb6da6b42
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.11/gxl-pinctrl-v1
-    old: 5fae3244088877f94f50cdb6d03d0b4aec814ca2
+  - ref: refs/tags/drm-misc-fixes-2017-01-23
+    old: 7e9081c5aac73b8a0bc22e0b3e7a12c3e9cf5256
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.11/gxl-pinctrl-v2
-    old: 566b18d6aff0f4be7e6f4623bb81bb23add9a897
+  - ref: refs/tags/drm-misc-fixes-2017-01-31
+    old: 92c715fca907686f5298220ece53423e38ba3aed
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.11/mali-v3
-    old: abd2dc533da54dad019f84935a98172578156c75
+  - ref: refs/tags/drm-misc-fixes-2017-02-09
+    old: ce36c9f6df6178c047bf6b52216792025c8fccf9
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.11/mali-v4
-    old: bc6252514187e10f76cbcdaa84e172df29d95d0c
+  - ref: refs/tags/drm-misc-fixes-2017-02-15
+    old: 8e277b43de16f18baab23fcd5ea74f28a89e2eaa
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.11/odroid-usb-hog-rft
-    old: 0f7ca53371dca7cc1b8f3f947e3027631bad3b2a
+  - ref: refs/tags/drm-misc-fixes-2017-03-06
+    old: 40ebfe5229bcb7ee6d52a0365473aca32ec26f9b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.12/cpuid-3.1
-    old: 5c82327cecfdefb4fb0205c90a6573c47ff46d02
+  - ref: refs/tags/drm-misc-fixes-2017-03-23
+    old: a7c088d2338a4095962495a055deb6efb57059b4
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.12/dt-hdmi-support-v1
-    old: 181473ce86d647bae2f8f2c789535f476d4b049e
+  - ref: refs/tags/drm-misc-fixes-2017-03-31
+    old: a4143f8f9524dfb1f7060a29144d52d8c5e0e65f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.12/pinctrl-fixes-driver-v1
-    old: 1f295cdc89cfd4c53e5f3356394e86fdde3218ed
+  - ref: refs/tags/drm-misc-fixes-2017-04-11
+    old: 9837e04eefc3901f12c32488d76b52bdadcefad6
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.12/pinctrl-fixes-dt-v1
-    old: bc7c0a57ae0433888ad8704a059fab90ad3b6cb0
+  - ref: refs/tags/drm-misc-fixes-2017-05-18
+    old: 4e0437d36288440a287c86fc1db5e34a9acc66fc
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.12/pinctrl-new-pins-dt-v1
-    old: 159afcdd8aaa3c3151c80366451d64f336cf9cba
+  - ref: refs/tags/drm-misc-fixes-2017-05-25
+    old: f245e98317208dc0fe7a743c860c981126ab968f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.12/pinctrl-new-pins-v1
-    old: b0c2f6ecd218b265a384084bbdc99fd8e841cba5
+  - ref: refs/tags/drm-misc-next-2016-11-16
+    old: beaf5af48034c9e2ebb8b2b1fb12dc4d8aeba99e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.12/spicc-clk-v1
-    old: c26c80651d79a2f17baa629731a39b160e2de3b8
+  - ref: refs/tags/drm-misc-next-2016-11-29
+    old: 389f78b361fcdc52a9dbb5382c3922d80b52ed9f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.12/spicc-pinctrl-v1
-    old: ba925e66b679d6d815ddc16ea02635559c2e486a
+  - ref: refs/tags/drm-misc-next-2016-12-08
+    old: 72a93e8dd52c9feea42f1258d555e6070680a347
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.12/spicc-v1
-    old: d93c79dac5825152800788d66c8cd74d191a128d
+  - ref: refs/tags/drm-misc-next-2016-12-30
+    old: 9b8b75de4cb379187c481a5332a12429f31c0887
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.12/uart-gate-v5
-    old: 41caa54da0f681813926a917ef7afff3fe271d0d
+  - ref: refs/tags/drm-misc-next-2017-01-09
+    old: a009e975da5c7d42a7f5eaadc54946eb5f76c9af
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.13/gpio-pin-names-v1
-    old: dc5879577756d7361ff41fc751e788c903b63fba
+  - ref: refs/tags/drm-misc-next-2017-01-23
+    old: 6f897f51c4181397bf811d260eb7fef8d7ccd14f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.13/meson-ao-cec-clk-v3
-    old: 47475016c0d2ccc729ee5b8fc985caff2e639f4f
+  - ref: refs/tags/drm-misc-next-2017-01-30
+    old: 55d6616585363ff2aa9430bfe1ff1345bdc0599a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.13/meson-ao-cec-dt-v2
-    old: 588823f468f012de2c771af1946a1f6e8911fafb
+  - ref: refs/tags/drm-misc-next-2017-02-03
+    old: bb18dfcc640d0551073e756e0af2ff60bea89e6d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.13/meson-ao-cec-media-v3
-    old: 3fe1052851b28b2d7875c7f4595e77e0b29c7656
+  - ref: refs/tags/drm-misc-next-2017-03-06
+    old: 2772aacf5f463e073e2bf093f0ff49646f99f85d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.14/drm-vpu-pm-regulator-v1
-    old: f9e8344988f9833bb646b4955e5c61bdf9f96ce8
+  - ref: refs/tags/drm-misc-next-2017-03-12
+    old: d5f490b18e0a7b3fccf27621bea48311d86b4fa7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.14/kvim2-v1
-    old: bad46b2a2be7fcc0bd1da139e87fea68002d4e74
+  - ref: refs/tags/drm-misc-next-2017-03-20
+    old: e4e2f1ba1b634fa04b637f4a9fb27cde16ed0e3f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.14/reset-level-v1
-    old: 9125dcba5dcd272ee98fbd49d674216ddbd33613
+  - ref: refs/tags/drm-misc-next-2017-03-21
+    old: 554974416e7919a20c86087f9a3d28144705b5de
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.14/vega-S96-v1
-    old: 8c1ef1b0228f42ab3459ed5e0a55f203be5652c6
+  - ref: refs/tags/drm-misc-next-2017-03-31
+    old: b88cbba257f2f73198de6c957ca5563bb6209dcd
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.14/vpu-pm-domain-dt-v1
-    old: 7f88764c765b86c46f79a6adace631831b9c8108
+  - ref: refs/tags/drm-misc-next-2017-04-07
+    old: 2e58b90795093512ff84858d63dd970a05f2dc79
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.14/vpu-pm-domain-dt-v2
-    old: 915654a9a0ed06cd31ac25ce6c368241cf910085
+  - ref: refs/tags/drm-misc-next-2017-05-05
+    old: 11f5b54cf8c4141b7bf0a7cf1c62bfc7d14a5289
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.14/vpu-pm-domains-v2
-    old: 901bbacf60e341eede6b114ce30596bbede0110e
+  - ref: refs/tags/drm-misc-next-2017-05-16
+    old: 56caaca07275f2e22ea3c8f3691e56648dcbf0fa
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.15/drm-vpu-pm-regulator-v1
-    old: d25923c78bbfe066e3171ebeccdb75654dc17ef1
+  - ref: refs/tags/drm-misc-next-2017-05-25
+    old: 0e23ea0d2fd958125d360e2809ced98f9bca84a5
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.16/drm-vesa-v2
-    old: 87d46f6baa97872d8a383d310a0e72d3a9767bce
+  - ref: refs/tags/drm-misc-next-2017-05-26
+    old: 207a6dadbe974a587e2cbea1cbc493824999816f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.16/drm-vsync-fix-v1
-    old: c779578105c60f144b1c3d91ec70328571c0c82f
+  - ref: refs/tags/drm-misc-next-fixes-2016-12-10
+    old: 6449b088dd51dd5aa6b38455888bbf538d21f2fc
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.16/gx-socinfo-v1
-    old: 5fcaec04429da532d7cf27d9b276d53e576b67ce
+  - ref: refs/tags/drm-misc-next-fixes-2017-02-09
+    old: c53688c5a736950e1099276e42ca186dfb4166c4
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.7/aoclk-v0
-    old: 84a0b21513486e0b2f73dd73e90ac871e6faab31
+  - ref: refs/tags/drm-misc-next-fixes-2017-02-15
+    old: b0ab625248a864c0ff91627319d656b1a57890aa
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.7/pwm-v2
-    old: 61d266e294f55b06a3a2efb00813f5c233457228
+  - ref: refs/tags/drm-misc-next-fixes-2017-02-16
+    old: e60cf45cd6cb1f4482fb63fdea49a2c816e60fae
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.7/random-v2
-    old: 5538a290fa6d4aaf136d7b37f9e3fd7b74a77414
+  - ref: refs/tags/drm-misc-next-fixes-2017-02-27
+    old: 5bb5f9a114998e96948fe039fcb67fe243c8381a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.7/reset-v2
-    old: cac1bcd409d50d70b9a36e2ec9df872185ec58e6
+  - ref: refs/tags/drm-misc-next-fixes-2017-04-12
+    old: 48759a59bd529d96fb3ac87069556326047a753e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.7/scpi+fw-v0
-    old: d418d727455ed6e0160b35c66a742a93a8b7e2a8
+  - ref: refs/tags/drm-misc-next-fixes-2017-04-20
+    old: c121f4d44992d32953633efbaf00fdc93b8d012b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.7/scpi-legacy+fw-rfc
-    old: 0e6391d4eabcd28a00a37406924018207c807c14
+  - ref: refs/tags/drm-misc-next-fixes-2017-05-05
+    old: 42e4c56665af5a485b6275277c9c655418b272a1
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.7/watchdog-v3
-    old: 3f09cc2316b8f23c2914330c0c96f787f9e8fa83
+  - ref: refs/tags/fixes-for-linus
+    old: 0d871011294b2fe330f13348f7a74904193a09be
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.8/aoclk-v2
-    old: 9adf7f1fbd3112bc9fedf147010bd72a912e6641
+  - ref: refs/tags/fsl/linux-4.15/dart-mx6-v5-resend
+    old: d537cc20c6a6642dd4839d29bff9b385af092664
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.8/mhu-v1
-    old: 5215d7b50016ee1b9e4f0c390db75c2a807a327c
+  - ref: refs/tags/gpio-h-purge
+    old: 6644b4e7438aafc28e048ebb74710f4176bb1509
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.8/mhu-v2
-    old: 5848d3a2098eb0321f16fa58ff458b7c6ab60730
+  - ref: refs/tags/gpio-v3.12-1
+    old: fac2a02648bca2a7917b09e9f8c9fe118ed2678d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.8/nexbox-a95x-v1
-    old: ff644082c1ece28dfe699f2777c625413e0c2e8f
+  - ref: refs/tags/gpio-v3.12-2
+    old: 57a5eddf7f960ff129397bc2e70dbf8ce4bb2a73
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.8/pwm-clk-v1
-    old: a70945bb5eb5fcd3fa727f7a21bdd4996e7f6bcf
+  - ref: refs/tags/gpio-v3.12-3
+    old: e07860b6dd4fe268e207df2dbc7e5edb0694a006
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.8/pwm-for-next-for-v4
-    old: 369f664f08596e1aa1b754ae459a0d81347aa3e3
+  - ref: refs/tags/gpio-v3.13-1
+    old: 51c98e918b12c5c8bf029790bdbaa13e9a2967e7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.8/pwm-pinctrl-v2
-    old: 796faf7ab1b542496cd8f43cbd5640ec06a84567
+  - ref: refs/tags/gpio-v3.13-2
+    old: 1351ede28bf8bf60a84f648b9a60e12144918672
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.8/spifc-v1
-    old: 32de32a4793b45f6ec52e443289749b5e2dbe9ca
+  - ref: refs/tags/gpio-v3.13-3
+    old: f8cfed44a561196426e1d9ae8bd31e90d7261fee
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/defconfig-mmc-v1
-    old: bdf340377ab52104fbd3187d7ef04f09bb87972a
+  - ref: refs/tags/gpio-v3.13-4
+    old: da8ce20c3082f101ecdc61394b8e10d1490bc8db
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/drm-0.0.0.0.1
-    old: 0a22e338f09eca1390ef4de2dd95e85f2a28fd64
+  - ref: refs/tags/gpio-v3.14-1
+    old: f3c13062a141d82fa6d4109833c13bb69777bb7d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/drm-v1
-    old: 949d9d80fa7ac94b3fc0c719b7cd52872e05625a
+  - ref: refs/tags/gpio-v3.14-2
+    old: cb3a13abbc7a297b0fc36f0d88040781a32028e7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/drm-v3
-    old: 4ffcc7d75f95aa73ecf3bc6a9efc1b29f2f53997
+  - ref: refs/tags/gpio-v3.15-1
+    old: ef4e6c5f5468d28493429f2c089fc23f529a5975
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/gxl-eth-dt-v1
-    old: 4f98b17067b0d515aa3d7ca56880eddc9a041be9
+  - ref: refs/tags/gpio-v3.15-2
+    old: 5a90c7209edaabe336f284fc41096001efb018c1
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/gxl-eth-net-v1
-    old: 44d772dcfa2ade7bc1296f76f16ac04f476941f4
+  - ref: refs/tags/gpio-v3.15-3
+    old: fc38663cb99f6a0165435106913af4c1b0ca13f0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/gxl-gxbb-common-v2-resend-next-20161004
-    old: 71aa3dbf4df81284a02091116e5176d2520c5b79
+  - ref: refs/tags/gpio-v3.16-1
+    old: 17af23dad7a1a4a6fb44717e448bd0faf6d830ed
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/gxl-rfc-v1
-    old: 3fe04f563fda5251e5a7779581f5041e37b1911e
+  - ref: refs/tags/gpio-v3.16-2
+    old: 153bb44ab9ad88b8a5bf35e8cfba2c680753d08d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/gxm-v2
-    old: ce787de9b2578c832417201961482910fcb3e896
+  - ref: refs/tags/gpio-v3.16-3
+    old: 22e0f31191cd984a680281d8865a8c6b97ac6c71
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/mmc-wifi-dt-v1
-    old: b67d97151c58a048b29c84748576a3910addadc4
+  - ref: refs/tags/gpio-v3.17-1
+    old: 7d5447f39e9fc5bb84d2718068f10023d478d81d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/nexbox-a95x-2
-    old: d10573419ac699bcc8f6725d64cd5263c1ac3f0c
+  - ref: refs/tags/gpio-v3.17-2
+    old: 6163e77254d9bf6363cac201fbad83d7f3ce0e51
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/nexbox-a95x-v2
-    old: d10573419ac699bcc8f6725d64cd5263c1ac3f0c
+  - ref: refs/tags/gpio-v3.17-3
+    old: 8e40014fc0480d35373d2a0e28454b25ee8d21a4
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/pm-vrtc-suspend-rfc-v1
-    old: c660e438de79f8637f16b67aa32ebd1df8934ac5
+  - ref: refs/tags/gpio-v3.17-4
+    old: e266db65f7b28489b5646ed5fd91eaf4325ebba8
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/scpi-rework-v1
-    old: 570fafb67053541d6a1b937d83112727788d77be
+  - ref: refs/tags/gpio-v3.18-1
+    old: 282458a29302c814f3f80cf7ce562615696b2084
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/scpi-v4
-    old: f99bc1949ec912ab1c4a0e0256d11c93d9fb856b
+  - ref: refs/tags/gpio-v3.19-1
+    old: b0814c0cc09bb11abe7f335fddbe93427279c332
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/amlogic/v4.9/scpi-v5
-    old: 3eaf88ed785f8919c512e65157cd2dc11643247a
+  - ref: refs/tags/gpio-v3.19-2
+    old: 66133b507da4c2dba4f43b04ffd97b29d4e36314
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-arm64
-    old: c1f41d2c760d261ad8be291dc2980c53fc42fc50
+  - ref: refs/tags/gpio-v3.19-3
+    old: 829d194b1e15609e27c71694de0350ec0fabadb8
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-cleanup
-    old: 3ab799f4ec8ca5f41feb42c51abbb9dbdcdc1a05
+  - ref: refs/tags/gpio-v3.19-4
+    old: 2660a563182812240f948499492eb8c206b325d3
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-cleanups-fixes
-    old: ec4be6fe31b30867d7639f89b00a51b7be49d092
+  - ref: refs/tags/gpio-v3.19-5
+    old: 4cd0b69ea706cea4d461a1cba04e480c88418eb8
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-defconfig
-    old: 85e4985bb1ec0cc10dda6ef5d027a2e2a9ba0dff
+  - ref: refs/tags/gpio-v3.20-1
+    old: 147541ae4e2c17713163b79b1cf6114d74e4e533
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-defconfig64
-    old: 5b2288c9af088af12f944c91cb39751c7cdd689b
+  - ref: refs/tags/gpio-v4.0-2
+    old: fa6c3ff8691db5c9c823df541634cfc07e531dbf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-drivers
-    old: 67e4ec27f5dd79d846996e442871ee53a64d0794
+  - ref: refs/tags/gpio-v4.0-3
+    old: f483d9d560a19e3ad86f6d0e56dfe02e2987a603
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-dt
-    old: a89feff9ce1d1f77ce66875b11b73f20fa0c57b6
+  - ref: refs/tags/gpio-v4.1-1
+    old: 6a7b07a57eeb90a73e9eb003d5e17701b3de6611
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-dt2
-    old: 0bd1a9d723b9135b67bd9abf1a22e522835bd42b
+  - ref: refs/tags/gpio-v4.1-2
+    old: 72151ddd0fcd3d35524cd8f701acb48ed74c4861
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-dt64
-    old: 6f2f125c39839824dd0e94104c7f65519ed60f96
+  - ref: refs/tags/gpio-v4.1-3
+    old: 65123c386ce432ee91070ace5026e4f7cbbfa99e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-fixes
-    old: bed286d5737f564aefc48607f0fc383d7d141b14
+  - ref: refs/tags/gpio-v4.2-1
+    old: 619a98c9b4cbeda9edf8f2c67f7fe83537432d5c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-fixes-nc
-    old: 60da1fe037e106a8bcb366848d7241afa7bf3551
+  - ref: refs/tags/gpio-v4.2-2
+    old: f446d72176b2005915f3531ceb41209aebabcaca
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-for-linus
-    old: 9d53a3062e008cdd4fdce793a1926ad2210f4140
+  - ref: refs/tags/gpio-v4.3-1
+    old: d2dc004fa58927314be46a25ea2b3de363cfe121
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-late
-    old: 80cdbacf1db99d777244caa9ac024ff138ee1f6c
+  - ref: refs/tags/gpio-v4.3-2
+    old: 1f971410b350579d670115c35148ab006494aaaa
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-multiplatform
-    old: 9ac4162f0a17e6d2d78c3a98feacb0e7aa309c55
+  - ref: refs/tags/gpio-v4.4-1
+    old: 3021d5f184a91493a1f5851283a2c4f3f3958f74
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-soc
-    old: 3f6e4ab7be420bffec0a67ad84079342f19ebf63
+  - ref: refs/tags/gpio-v4.4-2
+    old: 0df4c592cb256c74acf555ad6e56752de5fae0dc
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-tegra
-    old: 180e43ce38c083793711f6f07d417d67c1908326
+  - ref: refs/tags/gpio-v4.4-3
+    old: 07c5c689c2dbe6a542f8a2b705bef651e974c518
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.5-1
+    old: d782bce89216deb1a2ff90dcedea8b5af4d9dc9e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.5-2
+    old: 888e314ec1baaaaf32b7b68ebb3cfaa9d1c70bbf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.5-3
+    old: 4c03d29dcd2a8c12485068cd3934bbfbe0adbb81
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.6-1
+    old: a50d35baaf94a72505b6dd91c6322f7ea692c47e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.6-2
+    old: d4bd36b07c637eb90dd6828929f1ed80d0c36043
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.6-3
+    old: 17b2fd5e4b53761d00b3c295b7b868b185ec98f5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.6-4
+    old: 1124daea2512fd0e86d6fad46c405d0ac4d0ba30
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.7-1
+    old: e2695f08ab32171223d066c4de8f2367d9165efc
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.7-2
+    old: f58d91866bc0048c5d63ac11ae9c5901ebf2b1f6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.7-3
+    old: f012616fdd0dfed93fb2e49a11632534b56bd39e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.7-4
+    old: 71e364fb4780961bf896882dcb2457975c4601ec
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.7-5
+    old: 0ba40655947d002cebf5c9fd4eb2096281fb5811
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.7-6
+    old: af4add9070891fefd8355df37b93667383bce1c7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.8-1
+    old: 0d96a249e66d201d99605f0a9db613f9444c94d3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.8-2
+    old: 739cf89f865faca99c7120443d6c42101c4df206
     new: 0000000000000000000000000000000000000000
