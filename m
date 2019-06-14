@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Fri, 14 Jun 2019 17:26:28 -0000
-Message-Id: <160435285712.22617.16983867268318077192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 14 Jun 2019 17:34:51 -0000
+Message-Id: <160435285720.22617.7413394503262985115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/bpf-orc-fix-3
-    old: 0000000000000000000000000000000000000000
-    new: 3d64068bd42a28fe3423463d6523ac501987abf1
+  - ref: refs/heads/pu
+    old: d3545145f9e3f092c0031535c51c6c88e4646c44
+    new: f5a2318efe41bc12fcc531c278fc6e633cc00b81
