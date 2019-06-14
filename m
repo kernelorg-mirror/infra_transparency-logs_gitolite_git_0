@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Thu, 13 Jun 2019 23:40:14 -0000
-Message-Id: <160435284466.22617.2817966778696132887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 14 Jun 2019 00:14:27 -0000
+Message-Id: <160435284474.22617.3225618302170216481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/review-btrfs-cgroup-updates
-    old: 986798565897cdbc4286ccf97c1707449c5c77ee
-    new: 2c88e8ecae44c4f817e9e20a9e08dde0806a17a5
+  - ref: refs/heads/for-rc
+    old: d1fdb6d8f6a4109a4263176c84b899076a5f8008
+    new: cc78076af14e1478c1a8fb18997674b5f8cbe3c8
