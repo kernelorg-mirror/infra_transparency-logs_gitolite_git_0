@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Sat, 15 Jun 2019 03:03:03 -0000
-Message-Id: <160435286639.22617.9987922953379864726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
+Date: Sat, 15 Jun 2019 03:05:29 -0000
+Message-Id: <160435286647.22617.21466802000911924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/heads/experimental-compactedidx
-    old: 9f885793876d836ad6813485b1b5522942f40655
-    new: 5f9ff1239a9c21b1aa5ebf5e71c72f4348749778
+  - ref: refs/heads/erofs-experimental_work
+    old: 473f5e006c9be5a529578ff0e5cb980e14752455
+    new: 0000000000000000000000000000000000000000
