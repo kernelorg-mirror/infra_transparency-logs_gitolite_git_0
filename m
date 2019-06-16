@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 16 Jun 2019 17:33:19 -0000
-Message-Id: <160435288016.22617.14357961267546211328@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Sun, 16 Jun 2019 17:51:16 -0000
+Message-Id: <160435288027.22617.7631068294574362661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/master
-    old: e01e060fe00dca46959bbf055b75d9f57ba6e7be
-    new: 963172d9c7e862654d3d24cbcafb33f33ae697a8
+  - ref: refs/tags/samsung-dt-5.3
+    old: 0000000000000000000000000000000000000000
+    new: 0ce16fd2038c18f5cfce4f97d33528c9ea4ce055
