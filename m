@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Sun, 16 Jun 2019 15:24:31 -0000
-Message-Id: <160435287990.22617.3671138446491328663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 16 Jun 2019 15:46:01 -0000
+Message-Id: <160435287996.22617.16570600931763367783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: f026698361f5c22fdd2494fb71ab3a4463c5b202
-    new: 32148a30e23ddc5fccabf1be889aef82a103a531
+  - ref: refs/heads/testing
+    old: 56cc963cf4c947434a8a777e0b11b84ba10c819c
+    new: cba354b05d9aad5beac13af0c207a11a225193dd
