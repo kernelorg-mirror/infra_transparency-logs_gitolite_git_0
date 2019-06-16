@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Sun, 16 Jun 2019 18:36:39 -0000
-Message-Id: <160435288082.22617.8371839627849131613@gitolite.kernel.org>
+Date: Sun, 16 Jun 2019 18:36:56 -0000
+Message-Id: <160435288092.22617.10329671655931387166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: andersson
 repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/dts-for-5.3
-    old: 15061c3edde48127948f09607ea3603e7409fda9
-    new: 489bacb29818865d2db63d4800f4ddff56929031
+  - ref: refs/heads/ci-next
+    old: 368c484fabe3044df6025205b692cd4c62ea4331
+    new: 7cf38fccda2f53aa32240949f8cfab570f9f4fb4
