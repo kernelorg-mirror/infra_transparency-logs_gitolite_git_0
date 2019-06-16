@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Sun, 16 Jun 2019 17:51:16 -0000
-Message-Id: <160435288027.22617.7631068294574362661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Sun, 16 Jun 2019 18:16:11 -0000
+Message-Id: <160435288037.22617.8425654795958960275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/tags/samsung-dt-5.3
-    old: 0000000000000000000000000000000000000000
-    new: 0ce16fd2038c18f5cfce4f97d33528c9ea4ce055
+  - ref: refs/heads/experimental-dip
+    old: 9f885793876d836ad6813485b1b5522942f40655
+    new: fcccba128e1d5c80c66c590adb9eda6b8f7f323e
