@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 17 Jun 2019 10:46:04 -0000
-Message-Id: <160435288969.22617.16264413184259484337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Mon, 17 Jun 2019 10:48:00 -0000
+Message-Id: <160435288980.22617.9527551972682612485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/pidfd_wait
-    old: 518a1ee71122e4716bd83e017bf1afd6307edf9c
-    new: f9e783e84c5a1a4d260a43785231a6f889e83e7e
+  - ref: refs/heads/for-kernelci
+    old: 3185b85f64fcb5bf521a4093b13ad901569d09c7
+    new: 03185854f890fa05f6ed8e073372068d2fb2c24b
