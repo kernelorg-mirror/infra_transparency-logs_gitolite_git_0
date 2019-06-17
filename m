@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 17 Jun 2019 16:16:11 -0000
-Message-Id: <160435289676.22617.1309739776659376609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 17 Jun 2019 16:37:51 -0000
+Message-Id: <160435289683.22617.17230326371556729254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/ceph-5.3
-    old: fb3142a37e0d55ba58ed74da4c3bdf137973b20e
-    new: d69b18b3966ded6a7f9a372d250205ed7d229f99
+  - ref: refs/heads/pending-ath11k
+    old: 7099178f32588a97b44d29375d4a40d576fe2c46
+    new: 0f82fec5679664bb91d6c167fd1a146f113e4197
