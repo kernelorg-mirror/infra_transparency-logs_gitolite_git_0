@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 17 Jun 2019 07:02:42 -0000
-Message-Id: <160435288484.22617.2442695734187444656@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Mon, 17 Jun 2019 07:07:19 -0000
+Message-Id: <160435288492.22617.16341437239082446274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/tags/ib-mfd-regulator-v5.3
-    old: 0000000000000000000000000000000000000000
-    new: 6e70e9346fc960fdbbe0779bee76b7ad21146faf
+  - ref: refs/heads/master
+    old: b65842025335711e2a0259feb4dbadb0c9ffb6d9
+    new: 6be8e297f9bcea666ea85ac7a6cd9d52d6deaf92
