@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 17 Jun 2019 13:26:27 -0000
-Message-Id: <160435289297.22617.5165178287810715377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+Date: Mon, 17 Jun 2019 13:29:35 -0000
+Message-Id: <160435289305.22617.12927970236604967424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
 changes:
-  - ref: refs/heads/test.2019.06.17a
-    old: 0000000000000000000000000000000000000000
-    new: a4f9bf37fca83c5b8cc720aea8990b018afd0bcb
-  - ref: refs/tags/v5.2-rc2
-    old: 0000000000000000000000000000000000000000
-    new: ba4529a907755b8810bec37ba26a43fe8d9ac1b4
-  - ref: refs/tags/v5.2-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 98af7fc496808efe10b304e6c817ea300f8fb56b
-  - ref: refs/tags/v5.2-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
-  - ref: refs/tags/v5.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 34781703e15434b965474c4b669b2eb603f3778f
+  - ref: refs/heads/vfio-ccw-fixes
+    old: 427e522fc72395a4571b8dd7fe6d116927496bf7
+    new: 11aff183225c5cf48fae074cd99d8f18ba84ed34
