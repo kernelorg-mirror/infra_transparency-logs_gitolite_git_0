@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Mon, 17 Jun 2019 15:52:35 -0000
-Message-Id: <160435289636.22617.17987965143337320128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Mon, 17 Jun 2019 16:15:25 -0000
+Message-Id: <160435289646.22617.8725572339998535473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 7cf38fccda2f53aa32240949f8cfab570f9f4fb4
-    new: 7b901de0a8f33acaca89c94069101ad32d81e15e
+  - ref: refs/heads/ceph-addr2
+    old: 2d9b7bbc7704a6d84140cf05182e9ce0e773054b
+    new: cf351baa2ac668529da9c6a06dc62bad614e1106
