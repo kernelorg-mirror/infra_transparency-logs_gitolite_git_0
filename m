@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Mon, 17 Jun 2019 14:32:12 -0000
-Message-Id: <160435289411.22617.3892934199871484489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Mon, 17 Jun 2019 14:35:39 -0000
+Message-Id: <160435289421.22617.4349610343810041200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/fixes
-    old: bf587caae305ae3b4393077fb22c98478ee55755
-    new: 259931fd3b96e4386b361b7f80c1d89b266234c8
+  - ref: refs/heads/omapdrm-5.2-with-dsi-untested-work-branch
+    old: 7b85e0a95cf3c842fd8df67cda2bf192ec8554db
+    new: 6403b531dae045daab753cf87356428b6411f762
