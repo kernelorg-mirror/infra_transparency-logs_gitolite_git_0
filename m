@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Mon, 17 Jun 2019 04:12:16 -0000
-Message-Id: <160435288390.22617.10847143902118462652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Mon, 17 Jun 2019 04:19:35 -0000
+Message-Id: <160435288397.22617.5877315694032941065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/soc-for-v5.3
-    old: 0000000000000000000000000000000000000000
-    new: e4272af4247f86ffe65a00619f9d9e8dea496b1d
+  - ref: refs/heads/opp/linux-next
+    old: d27093458cbe67556200d19ed8eb05508dda681c
+    new: ded1f28e1df3658c7f5d963d943e6313b9e2204a
