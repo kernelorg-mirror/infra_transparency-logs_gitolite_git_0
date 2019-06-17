@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 17 Jun 2019 18:40:57 -0000
-Message-Id: <160435289992.22617.8204710442524399763@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 17 Jun 2019 18:42:24 -0000
+Message-Id: <160435289999.22617.3071896917329824791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/unpriv_propagation_regression
-    old: 0000000000000000000000000000000000000000
-    new: 1c8881345f4f9dfb0d812553d2d812d3f8877ebe
+  - ref: refs/heads/linux-4.14.y
+    old: e861d0673eb8dc9b616269f70bf8a07d7524877e
+    new: 1ed3ad23f2853e59a94e55528b42112d3e00c842
