@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 17 Jun 2019 09:56:54 -0000
-Message-Id: <160435288901.22617.7922030386387890531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 17 Jun 2019 10:03:21 -0000
+Message-Id: <160435288912.22617.11338899471906284199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/tags/mfd-fixes-5.2
-    old: 0000000000000000000000000000000000000000
-    new: 0477000891eeaf3d38b11e3a7b0f708725e881db
+  - ref: refs/heads/master
+    old: d1fdb6d8f6a4109a4263176c84b899076a5f8008
+    new: 9e0babf2c06c73cda2c0cd37a1653d823adb40ec
