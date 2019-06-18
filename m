@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Tue, 18 Jun 2019 13:13:15 -0000
-Message-Id: <160435291418.22617.1212264947276127441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 18 Jun 2019 13:16:30 -0000
+Message-Id: <160435291429.22617.11679040170047903572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master
-    old: c7d652a21bfd41d6632243419fa16d8a45d376e1
-    new: acb56f2fae3235195bc99ecb7d09742fb4b65e63
+  - ref: refs/heads/overlayfs-next
+    old: 5d3211b651a012bc77410ebf097b7271a7ce5c95
+    new: 253e7483391190c93696bc9710a31b2db9b63d77
