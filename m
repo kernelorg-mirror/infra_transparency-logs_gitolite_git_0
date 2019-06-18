@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/iproute2/iproute2-next
-Date: Tue, 18 Jun 2019 15:55:13 -0000
-Message-Id: <160435291689.22617.15433569997191368183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 18 Jun 2019 15:58:39 -0000
+Message-Id: <160435291700.22617.1375421167355505390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/network/iproute2/iproute2-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: e92d221022b56ad78a831d360c6db8faaec10d30
-    new: ca697cee4cfcb8b0f82b328a8b51ca94ffad0103
+  - ref: refs/heads/debugfs_cleanup
+    old: 4e46d39ee63cce9861caddd39c3b29eac13667af
+    new: b1494ab6cdfdf79167ae2e9054d57e86a4130f5f
