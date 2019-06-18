@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Tue, 18 Jun 2019 10:11:28 -0000
-Message-Id: <160435291102.22617.14605315569525787677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 18 Jun 2019 10:21:17 -0000
+Message-Id: <160435291109.22617.6660538759578945540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/stable/v4.4.y/spectre
-    old: 1e0218d2ca5026bccbad88acba998349fe2195f1
-    new: ca20986c1ac56f661abcdc4f2fa8200673ac52d3
+  - ref: refs/heads/arm/fixes
+    old: 80d1d46525459df73b670b72328d04e9f8d7e0da
+    new: cad47b322da0b67d864180b6fc8e92561890ccec
+  - ref: refs/heads/for-next
+    old: 0a07f225c751749f5755b6480eb0fd57aacf0f47
+    new: cd5b279731686368536c31be64153d6fde5d84e6
