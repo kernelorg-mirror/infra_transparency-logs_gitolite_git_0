@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Tue, 18 Jun 2019 00:23:50 -0000
-Message-Id: <160435290498.22617.11253539677560999458@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Tue, 18 Jun 2019 01:22:45 -0000
+Message-Id: <160435290505.22617.12838664888904595945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/heads/wip-fsverity
-    old: 0000000000000000000000000000000000000000
-    new: 8da74bb5cd52ef37738c4f6a0d12513c6c4e4740
+  - ref: refs/heads/master
+    old: d61d32503f3925de5c7d7c1d2ca4332feb4eafaf
+    new: 81ce1e816a21d4a00a09c3c504b8bcfb57b1fa64
