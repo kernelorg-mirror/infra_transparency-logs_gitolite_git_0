@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 18 Jun 2019 19:39:49 -0000
-Message-Id: <160435292135.22617.12406400632975423833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Tue, 18 Jun 2019 19:46:59 -0000
+Message-Id: <160435292141.22617.3682215033170224178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/essiv
-    old: ed81c144b1b17321fbb591143f21af4d6096f497
-    new: 23567dbc149ad421e4c963a04747adaaa8d17383
+  - ref: refs/heads/for-next
+    old: 9524d3d1adde168957e2ca63157abf6e82a8fa65
+    new: 10671da7e8e154371a4ffe84be6858f5790dfd74
