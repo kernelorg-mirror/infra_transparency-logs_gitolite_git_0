@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Tue, 18 Jun 2019 08:51:02 -0000
-Message-Id: <160435291008.22617.1313569155462002634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Tue, 18 Jun 2019 08:53:17 -0000
+Message-Id: <160435291014.22617.14527051392986796319@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/for-next
-    old: 1fbc6ec2f35e28a23c9f0e9bef199bbbcfb4635e
-    new: 9524d3d1adde168957e2ca63157abf6e82a8fa65
+  - ref: refs/heads/for-usb-linus
+    old: 610034d15d28f2d91f25643e6b51ac85e66d00de
+    new: e108704562a031ccf182d03582f51c5b934c0f50
