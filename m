@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Tue, 18 Jun 2019 10:57:42 -0000
-Message-Id: <160435291151.22617.14989247364500718016@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Tue, 18 Jun 2019 11:02:02 -0000
+Message-Id: <160435291158.22617.10835816333575257348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: olof
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/for-5.3/arm64/dt
-    old: 2532ffe02fc697a504c87d1f9998a0acc7f90cc7
-    new: a6b329c2c696690e7fba647e9411c30bc5d016ca
+  - ref: refs/heads/arm/fixes
+    old: cad47b322da0b67d864180b6fc8e92561890ccec
+    new: 140d90098fed269eac61551b4e84fdbcc917843e
   - ref: refs/heads/for-next
-    old: 0f6a60debcc345f08718cc9d7b8c6155b9a86ecb
-    new: cc79a5f3cef6e89bd2eb090802e0fad85a133a3f
+    old: cd5b279731686368536c31be64153d6fde5d84e6
+    new: e57f4f2c45065bb0cab9c140a07f54e1d109bb87
