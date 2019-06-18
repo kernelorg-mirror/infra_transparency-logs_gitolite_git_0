@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Tue, 18 Jun 2019 12:01:39 -0000
-Message-Id: <160435291262.22617.10524300472853760762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Tue, 18 Jun 2019 12:06:47 -0000
+Message-Id: <160435291271.22617.8890186794845371060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/sunxi-ng-parent-rewrite
-    old: 3edcfc197319b60aebe21ae9d44eca54b76a5d89
-    new: 594d7e8fbe906ad3162ad84ae74acfbdcf8fa3a5
+  - ref: refs/heads/fixes
+    old: 0f7b79a44e7d7dd3ef1f59758c1a341f217ff5e5
+    new: 83293386bc95cf5e9f0c0175794455835bd1cb4a
