@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 18 Jun 2019 15:51:00 -0000
-Message-Id: <160435291659.22617.15360771065506242300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 18 Jun 2019 15:52:50 -0000
+Message-Id: <160435291667.22617.15832694362449930640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/debugfs_cleanup
-    old: 7796dd54c7494782c447b6d811577824025ba817
-    new: 13e71424e523cd0da6095ac037ed2ecdf0424f68
+  - ref: refs/heads/master
+    old: 13091aa30535b719e269f20a7bc34002bf5afae5
+    new: cd4bb2a3344cb53d9234cca232edfb2dce0f0a35
