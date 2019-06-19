@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Wed, 19 Jun 2019 11:14:07 -0000
-Message-Id: <160435293127.22617.14073865458225254797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Wed, 19 Jun 2019 11:20:19 -0000
+Message-Id: <160435293136.22617.6055682417547146395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/tags/powerpc-5.2-5
-    old: 0000000000000000000000000000000000000000
-    new: 17868494cdcdf58c4b602c96e7b5aebf2f54b4a2
+  - ref: refs/heads/stable/v4.4.y/spectre
+    old: ca20986c1ac56f661abcdc4f2fa8200673ac52d3
+    new: 7f06022f0a1009eb9297c5318cd2b4f9cec6b174
