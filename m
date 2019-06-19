@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 19 Jun 2019 17:21:58 -0000
-Message-Id: <160435293958.22617.2160554825647728179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Wed, 19 Jun 2019 17:23:31 -0000
+Message-Id: <160435293969.22617.11300723123862606658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: c61802ee54f2275c0adcce6a17bb06cd5baf991d
-    new: fce677d7e8f0cab84864674d7fc74d1f389eee6f
+  - ref: refs/heads/master
+    old: 69ae4f6aac1578575126319d3f55550e7e440449
+    new: 415b3dd438a4caa1617af0030b9222b6e76ba0be
