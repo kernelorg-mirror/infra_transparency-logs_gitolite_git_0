@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 19 Jun 2019 13:23:51 -0000
-Message-Id: <160435293431.22617.13814811903108626516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Wed, 19 Jun 2019 13:24:02 -0000
+Message-Id: <160435293442.22617.8395473630882081841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/keys-misc
-    old: 46968443ee7aecabf4235253fda5e5ca2713bcba
-    new: 45e0f30c30bb131663fbe1752974d6f2e39611e2
-  - ref: refs/tags/keys-misc-20190619
-    old: 0000000000000000000000000000000000000000
-    new: d5ae2cc40f68162d155be6ae8a5f3e6a5ddde197
+  - ref: refs/heads/master
+    old: f2c7c76c5d0a443053e94adb9f0918fa2fb85c3a
+    new: 9e0babf2c06c73cda2c0cd37a1653d823adb40ec
