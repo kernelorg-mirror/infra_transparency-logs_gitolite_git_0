@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Wed, 19 Jun 2019 17:53:05 -0000
-Message-Id: <160435294076.22617.4010448800784786314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Wed, 19 Jun 2019 17:57:14 -0000
+Message-Id: <160435294086.22617.12603891781672554021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/iwlwifi-sent-for-review-2019-06-19
-    old: 0000000000000000000000000000000000000000
-    new: 4f99f1a18924dab1ded371e5d022eafb16280cdb
+  - ref: refs/heads/for-curr
+    old: d431a90c8a4550be82b4cdb3531e5f6227e32f86
+    new: ec9b4feb1e41587c15d43d237844193318389dc3
