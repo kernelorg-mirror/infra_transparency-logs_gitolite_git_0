@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Wed, 19 Jun 2019 11:20:19 -0000
-Message-Id: <160435293136.22617.6055682417547146395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 19 Jun 2019 11:25:57 -0000
+Message-Id: <160435293145.22617.18334039554708204370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/stable/v4.4.y/spectre
-    old: ca20986c1ac56f661abcdc4f2fa8200673ac52d3
-    new: 7f06022f0a1009eb9297c5318cd2b4f9cec6b174
+  - ref: refs/heads/kvm-arm64/nv-wip-5.2-rc5
+    old: 5c90ee57796040e987fdfddef1c495d97a7b049a
+    new: 3d8ade87e27a475bbefc81f0f0fa629f9b2cddf5
