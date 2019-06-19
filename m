@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Wed, 19 Jun 2019 05:21:41 -0000
-Message-Id: <160435292661.22617.7775152744418709357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Wed, 19 Jun 2019 06:04:37 -0000
+Message-Id: <160435292669.22617.1629272157556683303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+user: agross
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/net/rds-reorder-fix
-    old: 0000000000000000000000000000000000000000
-    new: 73e9c3811c25883f7cc50a360f7af379aba0e0ff
+  - ref: refs/heads/drivers-for-5.3
+    old: 70d22b78d3235303555c921246e3c1ec37b0a29c
+    new: e1068c32c1d413eaf8818ac10497817af9d2f231
