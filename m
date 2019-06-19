@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Wed, 19 Jun 2019 09:19:26 -0000
-Message-Id: <160435293017.22617.17418285315404798015@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 19 Jun 2019 09:37:09 -0000
+Message-Id: <160435293024.22617.920122756015210336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-v5.3/next
-    old: 2f57b95caf8f6db7a1295fc9940f91184ced912b
-    new: 7ef91224c4864202958b018cd5612db5cc9dc67d
+  - ref: refs/heads/pm
+    old: a964d23c94e8177c501fc9a37dcf1f0dd2750527
+    new: 3e26c5feed2add218046ecf91bab3cfa9bf762a6
+  - ref: refs/tags/pm-5.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 9ce0f9889200688d166a064ea383045b0800d42a
