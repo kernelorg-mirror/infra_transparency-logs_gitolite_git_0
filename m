@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 20 Jun 2019 09:09:13 -0000
-Message-Id: <160435295197.22617.2557061949134468206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Thu, 20 Jun 2019 09:19:31 -0000
+Message-Id: <160435295207.22617.13764367016038661611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/tags/fixes-for-v5.2-rc5
+  - ref: refs/tags/davinci-for-v5.3/soc
     old: 0000000000000000000000000000000000000000
-    new: fead2e38f40b8695fba09ec08a48efd966de599e
+    new: 28c2f4fc71a106ad917c635ec3ade5f43ce0426c
+  - ref: refs/tags/davinci-for-v5.3/dt
+    old: 0000000000000000000000000000000000000000
+    new: 5f80a45e51b521fc334a15aff75b08e5130f87e2
