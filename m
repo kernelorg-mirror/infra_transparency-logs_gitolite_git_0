@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Thu, 20 Jun 2019 21:34:23 -0000
-Message-Id: <160435296979.22617.12769242287057820109@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Thu, 20 Jun 2019 21:47:40 -0000
+Message-Id: <160435296989.22617.14835249964338700505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/tags/fsverity_2019-06-20
-    old: 0000000000000000000000000000000000000000
-    new: cfaccc8dfd113aa2d679817bbd9ac7ae71fb19fa
+  - ref: refs/heads/master
+    old: 1b11a5fbe507ac0f6af526f757f38a33808738b6
+    new: fe858525f14bcb4567264e95e6558e01c2b7c3cf
