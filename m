@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Thu, 20 Jun 2019 16:11:17 -0000
-Message-Id: <160435296271.22617.14808862379536237944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 20 Jun 2019 16:17:56 -0000
+Message-Id: <160435296279.22617.9661978913316823481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/testing
-    old: af4541af1b92b836996a8f19c811a982b5e01e76
-    new: eb014e054cba594873b9cf6d464a05a8eab1ea72
+  - ref: refs/heads/hwmon-next
+    old: 5bc282b685332789a0911569d48c686b8517ec52
+    new: 7bdae67c800d58e2858e8b8283dd7fb947943ab9
