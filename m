@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/queue-3.18
-Date: Thu, 20 Jun 2019 14:09:32 -0000
-Message-Id: <160435296045.22617.13596045004603796678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Thu, 20 Jun 2019 14:11:21 -0000
+Message-Id: <160435296053.22617.12002387876575660319@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/queue-3.18
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: e7c92eda3ae0a230d70441599d6b8fd4e2034f4b
-    new: 690bc427ca63a19c48b1e3f993ce12e1f8853743
+  - ref: refs/heads/afs-next
+    old: 6ccb6d94a712323051971a5f3d9621659867340d
+    new: 29ffce5368d47349bb0e31e320520be8b76b330a
