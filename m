@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 20 Jun 2019 16:38:31 -0000
-Message-Id: <160435296333.22617.18210068949412563889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Thu, 20 Jun 2019 16:45:30 -0000
+Message-Id: <160435296340.22617.8870497615456605445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: bcbcd6c4e82241882405979875b6a4335d969839
-    new: c4b132d2eac54c0e0377c64d8e5516969600218e
+  - ref: refs/heads/pci/tegra
+    old: 0000000000000000000000000000000000000000
+    new: 6126ea4344d3cf563dbcc8f0cdd135aa42510c01
