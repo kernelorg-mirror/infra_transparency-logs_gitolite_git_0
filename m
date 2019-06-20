@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Thu, 20 Jun 2019 01:56:27 -0000
-Message-Id: <160435294627.22617.17388148680007747465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Thu, 20 Jun 2019 03:16:07 -0000
+Message-Id: <160435294634.22617.6820276742743577126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/libnvdimm-for-next
-    old: cd6c84d8f0cdc911df435bb075ba22ce3c605b07
-    new: 3b6047778c09037615e7b919c922081ef1a37a7f
+  - ref: refs/heads/maint
+    old: c2eedf431e13c8bbdfc5bb81e8fec912fdf643cb
+    new: 10c5c5e564206197384e794caca3baca6a970c63
+  - ref: refs/heads/master
+    old: c2eedf431e13c8bbdfc5bb81e8fec912fdf643cb
+    new: 10c5c5e564206197384e794caca3baca6a970c63
+  - ref: refs/heads/next
+    old: c2eedf431e13c8bbdfc5bb81e8fec912fdf643cb
+    new: 10c5c5e564206197384e794caca3baca6a970c63
