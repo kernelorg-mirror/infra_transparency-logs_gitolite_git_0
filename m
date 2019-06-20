@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 20 Jun 2019 01:54:59 -0000
-Message-Id: <160435294612.22617.15895439792426856393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Thu, 20 Jun 2019 01:55:54 -0000
+Message-Id: <160435294619.22617.5509576657898546353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/for-next
-    old: cbdc666f3e842b01d4537933e0a64f1e7cf17017
-    new: 696de2e9ccec812eae8c85bd24c75bcb12104750
+  - ref: refs/heads/libnvdimm-pending
+    old: 87f90f63e60563a6d9959671b2e71491741fdfc5
+    new: 3b6047778c09037615e7b919c922081ef1a37a7f
