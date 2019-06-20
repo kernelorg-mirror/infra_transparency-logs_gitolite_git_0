@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
-Date: Thu, 20 Jun 2019 09:04:20 -0000
-Message-Id: <160435295155.22617.18424875033855728663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 20 Jun 2019 09:05:52 -0000
+Message-Id: <160435295165.22617.1345976709658094540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: legion
-repo: pub/scm/linux/kernel/git/legion/kbd
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 6613abc26a853293c12f4e146a27606f02c8dd03
-    new: 65d7e994ccccd3f7a0871e481c60f9ee3d4edb1e
+  - ref: refs/heads/next
+    old: d29fcf7078bc8be2b6366cbd4418265b53c94fac
+    new: aa23ce847ddac1fd5ffe987ff12e12ff48318e45
