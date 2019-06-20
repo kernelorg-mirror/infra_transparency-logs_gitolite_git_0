@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Thu, 20 Jun 2019 12:15:40 -0000
-Message-Id: <160435295631.22617.14560897508790017665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 20 Jun 2019 12:23:40 -0000
+Message-Id: <160435295641.22617.16085870150833238197@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: c072bd13abbe497d28e4235e2cf416f4aee65754
-    new: 40805e393b2fc84551a6705e1890e995e3ee8320
+  - ref: refs/heads/queue
+    old: eceb9973d908cb327372bf0d04f2d1ee0b27bff5
+    new: a251fb90ab8a3e6efb2b4e14923ddb4421317f65
