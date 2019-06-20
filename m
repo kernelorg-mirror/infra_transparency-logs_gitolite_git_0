@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Thu, 20 Jun 2019 20:00:28 -0000
-Message-Id: <160435296855.22617.6352530517158778846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 20 Jun 2019 20:16:11 -0000
+Message-Id: <160435296865.22617.5888148271062193542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/ovl-fixes-5.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 5dc03e1f0ef737b440725fb5d5493092ebf6ac77
+  - ref: refs/heads/renesas/i2c/new_dummy
+    old: 722faac3f5d0cbce2c5e9301e8dabd3227149e30
+    new: 12792ee8650d34140d8936f6950f68db3e03a80a
