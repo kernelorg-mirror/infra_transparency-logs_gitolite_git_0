@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 21 Jun 2019 08:03:10 -0000
-Message-Id: <160435297288.22617.5483282155024107181@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
+Date: Fri, 21 Jun 2019 08:08:13 -0000
+Message-Id: <160435297296.22617.11015331049408456308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/spdx
 changes:
-  - ref: refs/tags/renesas-arm-dt-for-v5.3
+  - ref: refs/tags/spdx-5.2-rc6
     old: 0000000000000000000000000000000000000000
-    new: 2b10c8d7e7811131108ae351deb5e899902d0104
+    new: 35fca2f4c40e06685feba863cbc02d5f3f3c5ca9
