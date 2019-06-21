@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 21 Jun 2019 08:02:56 -0000
-Message-Id: <160435297281.22617.8436768962235636640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 21 Jun 2019 08:03:10 -0000
+Message-Id: <160435297288.22617.5483282155024107181@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/essiv-v4
+  - ref: refs/tags/renesas-arm-dt-for-v5.3
     old: 0000000000000000000000000000000000000000
-    new: 3c4a2c2b89ee1cf34e8973c78443746db52d0b2e
+    new: 2b10c8d7e7811131108ae351deb5e899902d0104
