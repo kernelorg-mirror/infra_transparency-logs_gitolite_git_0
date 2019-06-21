@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 21 Jun 2019 15:50:16 -0000
-Message-Id: <160435298052.22617.15509920814278695748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Fri, 21 Jun 2019 15:51:33 -0000
+Message-Id: <160435298060.22617.8961305745600902428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/x86/cpu
-    old: d6d8c330a77ce5816d2683e3fc58ee8ae8bfa676
-    new: 9a9eb9123e1b0bc282b6a1c8b0b88783d4570176
+  - ref: refs/heads/urgent
+    old: 21599fee71909e41bdc87d4a57f948626884a62e
+    new: a799b2aeced302a7077ec3cc9b88d4dc75c147f4
