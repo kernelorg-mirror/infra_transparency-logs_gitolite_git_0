@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 21 Jun 2019 08:18:11 -0000
-Message-Id: <160435297352.22617.1847863392609908617@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Fri, 21 Jun 2019 08:19:19 -0000
+Message-Id: <160435297360.22617.7706349462154440651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/renesas-arm-soc-for-v5.3
-    old: 0000000000000000000000000000000000000000
-    new: 900f951f4ea2bdbf38fa8fef4a5613b26b280138
+  - ref: refs/heads/tty-testing
+    old: 607ea69d2621b08b03a5c87de099be68a4e2bcf7
+    new: 4a96895f74c9633b51427fd080ab70fa62b65bc4
