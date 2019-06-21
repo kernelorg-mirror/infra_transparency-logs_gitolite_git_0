@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Fri, 21 Jun 2019 12:49:25 -0000
-Message-Id: <160435297558.22617.4740534852996676123@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 21 Jun 2019 12:59:12 -0000
+Message-Id: <160435297565.22617.5042723911769923110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/testing
-    old: b8d6d0079757cbd1b69724cfd1c08e2171c68cee
-    new: 597179b0ba550bd83fab1a9d57c42a9343c58514
+  - ref: refs/heads/kvm-arm64/nv-wip-5.2-rc5
+    old: 817fd413681f8c84d850f0649848b6c39bb37ed9
+    new: 803ab25d1e508defeb0d0995d3127e59183381f1
