@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Fri, 21 Jun 2019 20:19:46 -0000
-Message-Id: <160435298435.22617.10710956425573368523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
+Date: Fri, 21 Jun 2019 20:22:57 -0000
+Message-Id: <160435298444.22617.4575568129667035299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: abelloni
+repo: pub/scm/linux/kernel/git/at91/linux
 changes:
-  - ref: refs/heads/master
-    old: 40c5db206384bb1594961216fe52613a520928c1
-    new: b5e28777f5a46d595ef0a07c0eeb74610d688c0f
+  - ref: refs/tags/at91-5.3-dt
+    old: 0000000000000000000000000000000000000000
+    new: c45518e916e69c7b0d8917b691c54868444de414
