@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Fri, 21 Jun 2019 16:06:48 -0000
-Message-Id: <160435298119.22617.10979745272668386827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
+Date: Fri, 21 Jun 2019 16:07:17 -0000
+Message-Id: <160435298128.22617.11910989688095129195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: ash
+repo: pub/scm/linux/kernel/git/ash/stm
 changes:
-  - ref: refs/heads/urgent
-    old: 919aef44d73d5d0c04213cb1bc31149cc074e65e
-    new: 453684bfabddfd39af86e4a57689bfc7ec7f7aeb
+  - ref: refs/tags/intel_th-fixes-for-greg-20190621
+    old: 0000000000000000000000000000000000000000
+    new: 32eb7f7e93e36fe406c09e339c8f00ead5b791fa
