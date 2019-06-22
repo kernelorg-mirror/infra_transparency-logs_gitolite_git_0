@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Sat, 22 Jun 2019 19:45:12 -0000
-Message-Id: <160435300059.22617.3555074948426494020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 22 Jun 2019 20:17:11 -0000
+Message-Id: <160435300070.22617.7663966129764103802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/iommu-fix-v5.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: ba9fe4eb4034d7019919801ee57a99b9adf53ff0
-  - ref: refs/tags/v5.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 34781703e15434b965474c4b669b2eb603f3778f
+  - ref: refs/heads/auto-latest
+    old: f65f899e31fccb090b95f6a024ef31977e8e953d
+    new: 861c7db57e492d6186cc75c57e8db12f6554acd8
+  - ref: refs/heads/master
+    old: 861c7db57e492d6186cc75c57e8db12f6554acd8
+    new: 113714c10edc77a87ec4752e3316d8cfe9e41984
