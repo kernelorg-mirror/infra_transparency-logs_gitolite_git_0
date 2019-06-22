@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Sat, 22 Jun 2019 17:16:54 -0000
-Message-Id: <160435299985.22617.6595656409110479710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Sat, 22 Jun 2019 17:21:25 -0000
+Message-Id: <160435299997.22617.3468137418542576456@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: c6b7a0c82ca1eabf1cb2edbc1dc02c6ef0f547b9
-    new: 9f0c51982d3b37931eae4e6cd3bfb3d349947305
+  - ref: refs/heads/aes-cleanup-v2
+    old: 03fa8d1c22a5ecc051ae85069e2625604c345d68
+    new: 534f8f926b7ccaa200fd539bbd90010d84ca5f15
