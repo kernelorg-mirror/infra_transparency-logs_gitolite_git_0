@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 22 Jun 2019 08:24:23 -0000
-Message-Id: <160435299323.22617.3460679922133913853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Sat, 22 Jun 2019 08:25:17 -0000
+Message-Id: <160435299333.22617.18280312866580549142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/togreg
-    old: 6d97024dce236619b0bb85bdb5028019ed7fda56
-    new: 8bb0d36cbaeec31787a3062a1c433905d53afec5
+  - ref: refs/heads/urgent
+    old: 453684bfabddfd39af86e4a57689bfc7ec7f7aeb
+    new: 975a6166a8584ee4a1b8bd93098e49dc101d7171
