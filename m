@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-cip
-Date: Sat, 22 Jun 2019 21:54:25 -0000
-Message-Id: <160435300102.22617.17090331831480042043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 22 Jun 2019 21:55:55 -0000
+Message-Id: <160435300113.22617.7262389510187790244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-cip
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/v4.19.50-rt22-cip3-rebase
+  - ref: refs/heads/dev.2019.06.21b
     old: 0000000000000000000000000000000000000000
-    new: e1182ba532a8ccbf99961929e1662f83e6c41d52
+    new: 7d73335a4adbbf5b1e40f90fe3ad25ac527b1038
