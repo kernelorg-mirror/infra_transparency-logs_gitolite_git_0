@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Sun, 23 Jun 2019 10:32:52 -0000
-Message-Id: <160435300482.22617.16620197945843797000@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Sun, 23 Jun 2019 11:27:07 -0000
+Message-Id: <160435300493.22617.6411047519537237579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/tags/v5.2-rc6-dts
-    old: 0000000000000000000000000000000000000000
-    new: 9661e04a3ca238c87e26b36a873e5bc40e064d44
+  - ref: refs/heads/driver-core-next
+    old: 4056e79faa2dc8352634b594991b4b210d724e6f
+    new: 65bbdd49b4722a09901469e57497850311c017dc
