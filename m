@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 24 Jun 2019 09:24:22 -0000
-Message-Id: <160435301579.22617.1587847540154148025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 24 Jun 2019 09:39:14 -0000
+Message-Id: <160435301590.22617.5215788754694675165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 0e9aaf6061217f13397889d9a50bda6fd28378a0
-    new: 0d9758d1afe5f812d5ccfcbb4b7c74f42f50318b
+  - ref: refs/heads/topic/arm64-dummy-boards
+    old: 053803dbf6b931d7e0a34494e11952fe160aad87
+    new: 0000000000000000000000000000000000000000
