@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 24 Jun 2019 12:43:42 -0000
-Message-Id: <160435301902.22617.17722422939001847705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 24 Jun 2019 12:44:20 -0000
+Message-Id: <160435301912.22617.11670888821630027065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/WIP.x86/ipi
-    old: fee1e29b4eba49862c273fb55d5caa00c31b28ab
-    new: 4f3f6d6a7f8e583f92aaedc5fdec3c3a00c8a5e1
+  - ref: refs/heads/ipv4_route_flush_namespacing
+    old: 0000000000000000000000000000000000000000
+    new: 0a0321fd7494df1df4bc5b330117c7894aeacf59
