@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Mon, 24 Jun 2019 09:50:13 -0000
-Message-Id: <160435301622.22617.12157611150206208300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 24 Jun 2019 09:55:19 -0000
+Message-Id: <160435301631.22617.5496359408894529993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/dp-wip
-    old: 1863c2aaef02ffb49c7a83bbc8bef8e1fa84b576
-    new: 57cafc175868b89a20d859cdcd840e1d0eca3568
+  - ref: refs/heads/aes-cleanup-v2
+    old: 534f8f926b7ccaa200fd539bbd90010d84ca5f15
+    new: e7f17e04bbb2f651363c90d5ea9777f297961257
