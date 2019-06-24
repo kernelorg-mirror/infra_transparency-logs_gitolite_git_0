@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 24 Jun 2019 14:32:31 -0000
-Message-Id: <160435302243.22617.12023293658893679707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 24 Jun 2019 14:51:49 -0000
+Message-Id: <160435302250.22617.5231136708770869581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/mfd-fixes-5.2-1
+  - ref: refs/tags/v5.2-rc6
     old: 0000000000000000000000000000000000000000
-    new: 486c11e95c1dd1259374e41bd7b9dc20460cf55e
+    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
