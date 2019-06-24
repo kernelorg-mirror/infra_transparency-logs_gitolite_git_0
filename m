@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 24 Jun 2019 01:41:00 -0000
-Message-Id: <160435301124.22617.18090356074578592124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Mon, 24 Jun 2019 01:49:06 -0000
+Message-Id: <160435301135.22617.167330295107875673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 98f34737c84613ddcbcd91052ebe8e458dac27cb
-    new: 62c786733ddcbe33915ae077687fb5ffa6e1b3ff
+  - ref: refs/heads/master
+    old: dc4060a5dc2557e6b5aa813bf5b73677299d62d2
+    new: 4b972a01a7da614b4796475f933094751a295a2f
