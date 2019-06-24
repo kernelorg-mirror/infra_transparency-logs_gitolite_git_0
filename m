@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 24 Jun 2019 15:13:17 -0000
-Message-Id: <160435302292.22617.11809917072987141844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Mon, 24 Jun 2019 15:13:21 -0000
+Message-Id: <160435302301.22617.17196831866363574274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/for-rc
-    old: 7a5834e456f7fb3eca9b63af2a6bc7f460ae482f
-    new: 4b972a01a7da614b4796475f933094751a295a2f
-  - ref: refs/heads/master
-    old: 4ae004a9bca8bef118c2b4e76ee31c7df4514f18
-    new: 39071cf828b42fa62336849dc910d7b74c905698
-  - ref: refs/tags/v5.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
+  - ref: refs/heads/imx/dt
+    old: 87d09b326b0a92af2f9a4a5ece833d4b83d32328
+    new: 48cbd9ff53b7391111e8460c3d9307ba14a5f8c0
+  - ref: refs/heads/imx/soc
+    old: 1ccac2a8e533c48da234d5224e9cac92de5971e0
+    new: a5a9dffcc9034ec244f68ead4e61c80965cc8d2d
