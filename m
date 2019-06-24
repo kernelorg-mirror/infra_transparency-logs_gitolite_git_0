@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Mon, 24 Jun 2019 13:19:17 -0000
-Message-Id: <160435301968.22617.1043138918837510341@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 24 Jun 2019 13:24:32 -0000
+Message-Id: <160435301975.22617.3435498656944579361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/ftwdt010
-    old: 634bb77efe62b8bdebfb813c350fc9672ac11266
-    new: 484bb02c1a2bdf2d01d2bf74374b6cf50c7deddf
-  - ref: refs/heads/ixp4xx-gpio-hierarchical
-    old: 5cf0d9009d820f2fe213087b681f0499feafc316
-    new: ae6d24f46c3ac4c40ed7f38b465448f9989ff737
+  - ref: refs/heads/exynos-drm-next
+    old: 417f2544f48c19f5958790658c4aa30b0986647f
+    new: b6e71a4506c97e4c86933dc9234e9668d68842ac
