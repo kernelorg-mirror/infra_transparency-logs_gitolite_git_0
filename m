@@ -1,16 +1,97 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Tue, 25 Jun 2019 11:59:41 -0000
-Message-Id: <160435303871.22617.18195082989230364530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Tue, 25 Jun 2019 12:03:02 -0000
+Message-Id: <160435303882.22617.15472637216379759415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: olof
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/master
-    old: 20f6239d494b2ec7fcc9930eaab3e736a6a9419e
-    new: 0eb84fa6e6163fd5e238661b376c959e8cdd549a
+  - ref: refs/heads/arm/defconfig
+    old: 801dd05bbfa4076f5539a732380194043a9d8a91
+    new: e737f13b5077e5ced9c60f19cf9ed586b41826aa
+  - ref: refs/heads/arm/dt
+    old: 4ed7e4e57822d01d887d3eec7e10d8e50c39dd43
+    new: 37937ee73ba4d24850df666261f5243d611d1cc5
+  - ref: refs/heads/arm/fixes
+    old: 2f7da158cc79444ddcd221ed0bcf567a2e3a5190
+    new: 6f7a3bd8faedec1fe79eb5b2ac1ded7027385d46
+  - ref: refs/heads/for-next
+    old: e005156eb4b4542acd19646d10b45c6d768547b0
+    new: 44a02b2abb6c82e90aae40f6a5be42dee853cd9a
+  - ref: refs/heads/amlogic/dt
+    old: 0000000000000000000000000000000000000000
+    new: a2c6e82e5341a283b06b04029f952598e445b159
+  - ref: refs/heads/aspeed/dt
+    old: 0000000000000000000000000000000000000000
+    new: 6084110a0e9c4bff75970f3d68091ceff9e2c2c7
+  - ref: refs/heads/at91/dt
+    old: 0000000000000000000000000000000000000000
+    new: 271839b0a819cbb76ef3ce5c7237d6cb624b3eba
+  - ref: refs/heads/broadcom/dt-v2
+    old: 0000000000000000000000000000000000000000
+    new: dfa84bb99285b4335e5b2a23b772991362e47ee6
+  - ref: refs/heads/davinci/dt
+    old: 0000000000000000000000000000000000000000
+    new: 3a4b44d5c032f03cee71a8f2ad5c10ce18b3519b
+  - ref: refs/heads/hisi/dt32
+    old: 0000000000000000000000000000000000000000
+    new: 06c3cba62b3be0a46427a2a63b2f08c617d14530
+  - ref: refs/heads/hisi/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 9500ff14c4cf0eedf4c5f55175b9046768db5cbd
+  - ref: refs/heads/imx/dt
+    old: 0000000000000000000000000000000000000000
+    new: 48cbd9ff53b7391111e8460c3d9307ba14a5f8c0
+  - ref: refs/heads/imx/dt-bindings
+    old: 0000000000000000000000000000000000000000
+    new: a10ecf624b7b7c1ec6c263d4562bd6631d380d2f
+  - ref: refs/heads/imx/dt-clkdep
+    old: 0000000000000000000000000000000000000000
+    new: 881b54c7e9d97e36b08fa40d46377b3b983e4095
+  - ref: refs/heads/imx/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 01407158e4c7a6ac646901b7b034b5a7d605b480
+  - ref: refs/heads/mvebu/dt
+    old: 0000000000000000000000000000000000000000
+    new: 0e5447626bed837604b21adf3e5cd903db78321e
+  - ref: refs/heads/mvebu/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 200f5c4081e03b068ceac8b5418fb5160274b547
+  - ref: refs/heads/pxa/dt
+    old: 0000000000000000000000000000000000000000
+    new: bea8754e784ef894a7aaf1821a1e8b700cc70f32
+  - ref: refs/heads/qcom/dt
+    old: 0000000000000000000000000000000000000000
+    new: 489bacb29818865d2db63d4800f4ddff56929031
+  - ref: refs/heads/qcom/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 2410fd450c09a126aefefc9106b4652285b5d60f
+  - ref: refs/heads/renesas/dt
+    old: 0000000000000000000000000000000000000000
+    new: 9dd6f7c484fd2aaa468dfdf5087425ea9e4c7bf8
+  - ref: refs/heads/renesas/dt-bindings
+    old: 0000000000000000000000000000000000000000
+    new: 74a22e8f4350a9e096c84fc9e88cf72abf71887c
+  - ref: refs/heads/renesas/dt64
+    old: 0000000000000000000000000000000000000000
+    new: f6130381e2a20b0503838477462a3f55f7672434
+  - ref: refs/heads/stm32/dt
+    old: 0000000000000000000000000000000000000000
+    new: f65aaf8b897efce4df1c3e2498bc48795dc2ba56
+  - ref: refs/heads/sunxi/dt
+    old: 0000000000000000000000000000000000000000
+    new: 2269f0c15191af317d64115176a01bf303532af3
+  - ref: refs/heads/sunxi/dt-h3-h5
+    old: 0000000000000000000000000000000000000000
+    new: 9fbbbb7b8d637f7ca1d5c4e23452bf450c7cb05f
+  - ref: refs/heads/sunxi/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 9164665a390a2a42e9f56094eeec8c4a52748723
+  - ref: refs/heads/tegra/dt64
+    old: 0000000000000000000000000000000000000000
+    new: a586c88eab65619f3654194dc90d46c98e712af2
