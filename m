@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Tue, 25 Jun 2019 21:05:30 -0000
-Message-Id: <160435304817.22617.14200200201743959537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Tue, 25 Jun 2019 21:26:00 -0000
+Message-Id: <160435304827.22617.8338751213419677583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 78c146f82e7e46ac3642bd7e2ada6fdfe84f2c52
-    new: 8bfb5eac0f2856b529bb5bca00cc4a4984be152a
+  - ref: refs/heads/pidfd_wait
+    old: 39551c54941b954e3352678d6582aecb23241425
+    new: 84435a70b6332671283520af7a18ed07d5f6cbb8
