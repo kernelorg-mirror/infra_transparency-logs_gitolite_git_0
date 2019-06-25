@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Tue, 25 Jun 2019 13:00:37 -0000
-Message-Id: <160435303955.22617.17987044885501630876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Tue, 25 Jun 2019 13:03:53 -0000
+Message-Id: <160435303965.22617.6309144816022562378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: olof
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 359ec28efb7d8a1ce1d501464e4171da1ebd4a5f
-    new: e4eb71c525063d976d3ef8fd4e04cb9a0b9fe402
+  - ref: refs/heads/arm/fixes
+    old: 6f7a3bd8faedec1fe79eb5b2ac1ded7027385d46
+    new: e73f65930f8880fafaccf2cc1e5c44272e9523ec
