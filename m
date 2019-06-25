@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Tue, 25 Jun 2019 12:03:02 -0000
-Message-Id: <160435303882.22617.15472637216379759415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 25 Jun 2019 12:03:45 -0000
+Message-Id: <160435303892.22617.18045591111682264049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,23 +9,29 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/arm/defconfig
-    old: 801dd05bbfa4076f5539a732380194043a9d8a91
-    new: e737f13b5077e5ced9c60f19cf9ed586b41826aa
-  - ref: refs/heads/arm/dt
-    old: 4ed7e4e57822d01d887d3eec7e10d8e50c39dd43
-    new: 37937ee73ba4d24850df666261f5243d611d1cc5
+  - ref: refs/heads/arm/drivers
+    old: df767c0a437c9094ca2d79d37c1c5cf559039f53
+    new: 6c249cc7a7e69b2d3c6ad957ab5e02d155508fa6
   - ref: refs/heads/arm/fixes
-    old: 2f7da158cc79444ddcd221ed0bcf567a2e3a5190
+    old: 140d90098fed269eac61551b4e84fdbcc917843e
     new: 6f7a3bd8faedec1fe79eb5b2ac1ded7027385d46
   - ref: refs/heads/for-next
-    old: e005156eb4b4542acd19646d10b45c6d768547b0
+    old: e57f4f2c45065bb0cab9c140a07f54e1d109bb87
     new: 44a02b2abb6c82e90aae40f6a5be42dee853cd9a
   - ref: refs/heads/amlogic/dt
     old: 0000000000000000000000000000000000000000
     new: a2c6e82e5341a283b06b04029f952598e445b159
+  - ref: refs/heads/arm/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: e737f13b5077e5ced9c60f19cf9ed586b41826aa
+  - ref: refs/heads/arm/dt
+    old: 0000000000000000000000000000000000000000
+    new: 37937ee73ba4d24850df666261f5243d611d1cc5
+  - ref: refs/heads/arm/soc
+    old: 0000000000000000000000000000000000000000
+    new: b8ad2985c6ea04fc64d49fcf87c08fcd03c25895
   - ref: refs/heads/aspeed/dt
     old: 0000000000000000000000000000000000000000
     new: 6084110a0e9c4bff75970f3d68091ceff9e2c2c7
@@ -35,6 +41,9 @@ changes:
   - ref: refs/heads/broadcom/dt-v2
     old: 0000000000000000000000000000000000000000
     new: dfa84bb99285b4335e5b2a23b772991362e47ee6
+  - ref: refs/heads/broadcom/dt64
+    old: 0000000000000000000000000000000000000000
+    new: f8526c2d99ca87ccbc0a3da00555d6d08e25d058
   - ref: refs/heads/davinci/dt
     old: 0000000000000000000000000000000000000000
     new: 3a4b44d5c032f03cee71a8f2ad5c10ce18b3519b
@@ -56,12 +65,24 @@ changes:
   - ref: refs/heads/imx/dt64
     old: 0000000000000000000000000000000000000000
     new: 01407158e4c7a6ac646901b7b034b5a7d605b480
+  - ref: refs/heads/integrator/dts
+    old: 0000000000000000000000000000000000000000
+    new: 62a5017bf825c9e4d3176eb975a01c329a9f364b
+  - ref: refs/heads/keystone/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 4c960505df44b94001178575a505dd8315086edc
   - ref: refs/heads/mvebu/dt
     old: 0000000000000000000000000000000000000000
     new: 0e5447626bed837604b21adf3e5cd903db78321e
   - ref: refs/heads/mvebu/dt64
     old: 0000000000000000000000000000000000000000
     new: 200f5c4081e03b068ceac8b5418fb5160274b547
+  - ref: refs/heads/omap/dt
+    old: 0000000000000000000000000000000000000000
+    new: 8f62581f820d32eec9698e477ddff21ebfbe0541
+  - ref: refs/heads/omap/ti-sysc-dt
+    old: 0000000000000000000000000000000000000000
+    new: 22a7fc15cf1e742884fdc11a236fcd755225b4f0
   - ref: refs/heads/pxa/dt
     old: 0000000000000000000000000000000000000000
     new: bea8754e784ef894a7aaf1821a1e8b700cc70f32
@@ -80,6 +101,18 @@ changes:
   - ref: refs/heads/renesas/dt64
     old: 0000000000000000000000000000000000000000
     new: f6130381e2a20b0503838477462a3f55f7672434
+  - ref: refs/heads/rockchip/dts32
+    old: 0000000000000000000000000000000000000000
+    new: b8925b7c2f867df6ce3e20deb4b3e2b9b32b20ff
+  - ref: refs/heads/rockchip/dts64
+    old: 0000000000000000000000000000000000000000
+    new: 45fa7c3838715b34ccea661e4b7b261d91668b17
+  - ref: refs/heads/samsung/dt
+    old: 0000000000000000000000000000000000000000
+    new: d2cac68e0d9b038da7207c0b63e1399c4f9f60c4
+  - ref: refs/heads/socfpga/dts
+    old: 0000000000000000000000000000000000000000
+    new: c946feaabbdd05b949756cd209ac3937f98aa148
   - ref: refs/heads/stm32/dt
     old: 0000000000000000000000000000000000000000
     new: f65aaf8b897efce4df1c3e2498bc48795dc2ba56
@@ -95,3 +128,12 @@ changes:
   - ref: refs/heads/tegra/dt64
     old: 0000000000000000000000000000000000000000
     new: a586c88eab65619f3654194dc90d46c98e712af2
+  - ref: refs/heads/ti/k3-soc-dt
+    old: 0000000000000000000000000000000000000000
+    new: 78eccc2ac98e4166def294f02283f21cefd89591
+  - ref: refs/heads/vexpress/juno
+    old: 0000000000000000000000000000000000000000
+    new: 7f8e78ca90e257e5fc8c1f34be309637fab688cd
+  - ref: refs/heads/vexpress/updates
+    old: 0000000000000000000000000000000000000000
+    new: b8e65c1939ffa49384f2a2dca2057b5a1c8c365a
