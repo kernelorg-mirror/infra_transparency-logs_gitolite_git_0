@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 25 Jun 2019 12:37:33 -0000
-Message-Id: <160435303912.22617.8625995236367537428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Tue, 25 Jun 2019 12:41:14 -0000
+Message-Id: <160435303922.22617.6334696115758325783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
+  - ref: refs/heads/generic-dma-ops
+    old: 1b961423158caaae49d3900b7c9c37477bbfa9b3
+    new: ceedd5f74d8cfe34db4e654a7808e3c5de40d6f5
   - ref: refs/heads/master
-    old: f8d221d2e0e1572d0d60174c118e3554d1aa79fa
-    new: b21e31b253048b7f9768ca7cc270e67765fd6ba2
+    old: a7dbd7571a1df3b71b5669b8401adcaa03f82e69
+    new: 3409a754b56fb656c98ff4bd266c0c49a7d5f9bd
+  - ref: refs/heads/next
+    old: 9f5bd253b728ab356c3c93782880e7d311813f95
+    new: e767251223e3c1cf765b1108400e97967ee4397c
