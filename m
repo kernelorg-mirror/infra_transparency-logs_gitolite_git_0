@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Tue, 25 Jun 2019 19:08:04 -0000
-Message-Id: <160435304601.22617.12195284734165745330@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 25 Jun 2019 19:31:43 -0000
+Message-Id: <160435304609.22617.16313212610939095724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: f41efceb46e697a750e93c19e4579dc50697effe
-    new: cb8338e4fe3a8278cee91f666d2155a0ce1dd82f
+  - ref: refs/tags/samsung-dt-5.3-2
+    old: 0000000000000000000000000000000000000000
+    new: 2c76541afa990762ff2913410cdfdccde0bd609d
+  - ref: refs/tags/samsung-dt64-5.3
+    old: 0000000000000000000000000000000000000000
+    new: 141a2b978f90072e9f118c0358cf3137469e4755
+  - ref: refs/tags/samsung-soc-5.3
+    old: 0000000000000000000000000000000000000000
+    new: 3463980bc007fc7733de0c7c2d139a843f66234c
+  - ref: refs/tags/samsung-defconfig-5.3
+    old: 0000000000000000000000000000000000000000
+    new: f7c60d4e3d5be3f6d1fa11dcc7d83c327aefa0eb
