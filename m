@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 25 Jun 2019 08:19:22 -0000
-Message-Id: <160435303572.22617.15978927746053509196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Tue, 25 Jun 2019 08:20:22 -0000
+Message-Id: <160435303581.22617.16045945146847805495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip-5.2-rc5
-    old: 803ab25d1e508defeb0d0995d3127e59183381f1
-    new: 41bc969794ef40790fa2dc2701866d617b3c45dc
+  - ref: refs/heads/pending
+    old: febcf5ffa89c78f79740e1823be2e0e9e42f8b02
+    new: e5db0ad7563c38b7b329504836c9a64ae025a47a
