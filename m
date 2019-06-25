@@ -1,139 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 25 Jun 2019 12:03:45 -0000
-Message-Id: <160435303892.22617.18045591111682264049@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 25 Jun 2019 12:27:05 -0000
+Message-Id: <160435303903.22617.16150729375574859086@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/arm/drivers
-    old: df767c0a437c9094ca2d79d37c1c5cf559039f53
-    new: 6c249cc7a7e69b2d3c6ad957ab5e02d155508fa6
-  - ref: refs/heads/arm/fixes
-    old: 140d90098fed269eac61551b4e84fdbcc917843e
-    new: 6f7a3bd8faedec1fe79eb5b2ac1ded7027385d46
-  - ref: refs/heads/for-next
-    old: e57f4f2c45065bb0cab9c140a07f54e1d109bb87
-    new: 44a02b2abb6c82e90aae40f6a5be42dee853cd9a
-  - ref: refs/heads/amlogic/dt
-    old: 0000000000000000000000000000000000000000
-    new: a2c6e82e5341a283b06b04029f952598e445b159
-  - ref: refs/heads/arm/defconfig
-    old: 0000000000000000000000000000000000000000
-    new: e737f13b5077e5ced9c60f19cf9ed586b41826aa
-  - ref: refs/heads/arm/dt
-    old: 0000000000000000000000000000000000000000
-    new: 37937ee73ba4d24850df666261f5243d611d1cc5
-  - ref: refs/heads/arm/soc
-    old: 0000000000000000000000000000000000000000
-    new: b8ad2985c6ea04fc64d49fcf87c08fcd03c25895
-  - ref: refs/heads/aspeed/dt
-    old: 0000000000000000000000000000000000000000
-    new: 6084110a0e9c4bff75970f3d68091ceff9e2c2c7
-  - ref: refs/heads/at91/dt
-    old: 0000000000000000000000000000000000000000
-    new: 271839b0a819cbb76ef3ce5c7237d6cb624b3eba
-  - ref: refs/heads/broadcom/dt-v2
-    old: 0000000000000000000000000000000000000000
-    new: dfa84bb99285b4335e5b2a23b772991362e47ee6
-  - ref: refs/heads/broadcom/dt64
-    old: 0000000000000000000000000000000000000000
-    new: f8526c2d99ca87ccbc0a3da00555d6d08e25d058
-  - ref: refs/heads/davinci/dt
-    old: 0000000000000000000000000000000000000000
-    new: 3a4b44d5c032f03cee71a8f2ad5c10ce18b3519b
-  - ref: refs/heads/hisi/dt32
-    old: 0000000000000000000000000000000000000000
-    new: 06c3cba62b3be0a46427a2a63b2f08c617d14530
-  - ref: refs/heads/hisi/dt64
-    old: 0000000000000000000000000000000000000000
-    new: 9500ff14c4cf0eedf4c5f55175b9046768db5cbd
-  - ref: refs/heads/imx/dt
-    old: 0000000000000000000000000000000000000000
-    new: 48cbd9ff53b7391111e8460c3d9307ba14a5f8c0
-  - ref: refs/heads/imx/dt-bindings
-    old: 0000000000000000000000000000000000000000
-    new: a10ecf624b7b7c1ec6c263d4562bd6631d380d2f
-  - ref: refs/heads/imx/dt-clkdep
-    old: 0000000000000000000000000000000000000000
-    new: 881b54c7e9d97e36b08fa40d46377b3b983e4095
-  - ref: refs/heads/imx/dt64
-    old: 0000000000000000000000000000000000000000
-    new: 01407158e4c7a6ac646901b7b034b5a7d605b480
-  - ref: refs/heads/integrator/dts
-    old: 0000000000000000000000000000000000000000
-    new: 62a5017bf825c9e4d3176eb975a01c329a9f364b
-  - ref: refs/heads/keystone/drivers
-    old: 0000000000000000000000000000000000000000
-    new: 4c960505df44b94001178575a505dd8315086edc
-  - ref: refs/heads/mvebu/dt
-    old: 0000000000000000000000000000000000000000
-    new: 0e5447626bed837604b21adf3e5cd903db78321e
-  - ref: refs/heads/mvebu/dt64
-    old: 0000000000000000000000000000000000000000
-    new: 200f5c4081e03b068ceac8b5418fb5160274b547
-  - ref: refs/heads/omap/dt
-    old: 0000000000000000000000000000000000000000
-    new: 8f62581f820d32eec9698e477ddff21ebfbe0541
-  - ref: refs/heads/omap/ti-sysc-dt
-    old: 0000000000000000000000000000000000000000
-    new: 22a7fc15cf1e742884fdc11a236fcd755225b4f0
-  - ref: refs/heads/pxa/dt
-    old: 0000000000000000000000000000000000000000
-    new: bea8754e784ef894a7aaf1821a1e8b700cc70f32
-  - ref: refs/heads/qcom/dt
-    old: 0000000000000000000000000000000000000000
-    new: 489bacb29818865d2db63d4800f4ddff56929031
-  - ref: refs/heads/qcom/dt64
-    old: 0000000000000000000000000000000000000000
-    new: 2410fd450c09a126aefefc9106b4652285b5d60f
-  - ref: refs/heads/renesas/dt
-    old: 0000000000000000000000000000000000000000
-    new: 9dd6f7c484fd2aaa468dfdf5087425ea9e4c7bf8
-  - ref: refs/heads/renesas/dt-bindings
-    old: 0000000000000000000000000000000000000000
-    new: 74a22e8f4350a9e096c84fc9e88cf72abf71887c
-  - ref: refs/heads/renesas/dt64
-    old: 0000000000000000000000000000000000000000
-    new: f6130381e2a20b0503838477462a3f55f7672434
-  - ref: refs/heads/rockchip/dts32
-    old: 0000000000000000000000000000000000000000
-    new: b8925b7c2f867df6ce3e20deb4b3e2b9b32b20ff
-  - ref: refs/heads/rockchip/dts64
-    old: 0000000000000000000000000000000000000000
-    new: 45fa7c3838715b34ccea661e4b7b261d91668b17
-  - ref: refs/heads/samsung/dt
-    old: 0000000000000000000000000000000000000000
-    new: d2cac68e0d9b038da7207c0b63e1399c4f9f60c4
-  - ref: refs/heads/socfpga/dts
-    old: 0000000000000000000000000000000000000000
-    new: c946feaabbdd05b949756cd209ac3937f98aa148
-  - ref: refs/heads/stm32/dt
-    old: 0000000000000000000000000000000000000000
-    new: f65aaf8b897efce4df1c3e2498bc48795dc2ba56
-  - ref: refs/heads/sunxi/dt
-    old: 0000000000000000000000000000000000000000
-    new: 2269f0c15191af317d64115176a01bf303532af3
-  - ref: refs/heads/sunxi/dt-h3-h5
-    old: 0000000000000000000000000000000000000000
-    new: 9fbbbb7b8d637f7ca1d5c4e23452bf450c7cb05f
-  - ref: refs/heads/sunxi/dt64
-    old: 0000000000000000000000000000000000000000
-    new: 9164665a390a2a42e9f56094eeec8c4a52748723
-  - ref: refs/heads/tegra/dt64
-    old: 0000000000000000000000000000000000000000
-    new: a586c88eab65619f3654194dc90d46c98e712af2
-  - ref: refs/heads/ti/k3-soc-dt
-    old: 0000000000000000000000000000000000000000
-    new: 78eccc2ac98e4166def294f02283f21cefd89591
-  - ref: refs/heads/vexpress/juno
-    old: 0000000000000000000000000000000000000000
-    new: 7f8e78ca90e257e5fc8c1f34be309637fab688cd
-  - ref: refs/heads/vexpress/updates
-    old: 0000000000000000000000000000000000000000
-    new: b8e65c1939ffa49384f2a2dca2057b5a1c8c365a
+  - ref: refs/heads/master
+    old: 88091ff56b71d73c5577ebefcd4f0f721a359077
+    new: 9cda7807ee1e25a3771b5357d9fb12991b2550f9
