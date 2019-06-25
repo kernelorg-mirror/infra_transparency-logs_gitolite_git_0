@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 25 Jun 2019 03:39:43 -0000
-Message-Id: <160435303239.22617.17466849149156062242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Tue, 25 Jun 2019 04:01:29 -0000
+Message-Id: <160435303246.22617.1954301803581552305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/tags/v4.14.130
-    old: 0000000000000000000000000000000000000000
-    new: fef2acd139dd1d8d14d2a4de6faa17cb3490cb6f
-  - ref: refs/tags/v4.19.56
-    old: 0000000000000000000000000000000000000000
-    new: 6b00a748c4f4d30d16df9d0dc687f80da5d890b7
-  - ref: refs/tags/v5.1.15
-    old: 0000000000000000000000000000000000000000
-    new: 3b42ee5aa2b93dda1e569f4af717d616c911bdd4
-  - ref: refs/tags/v5.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
+  - ref: refs/heads/for-greg/4.4-6
+    old: 3e91dc632b29dfbae4af141f455c5ca2692c0c82
+    new: 08f6e1519cdab2318c971678fb7e51ef3f54b20b
+  - ref: refs/heads/for-greg/4.9-6
+    old: b406a1bdfacd903c845356248cb0433e893c2af2
+    new: 8fb135ea62e8d1bf25712b5ead430e8eb3b80e57
+  - ref: refs/heads/for-greg/5.1-6
+    old: 997a76ca6e581d05797df76c681ccffb1d7d84d9
+    new: 612bb63f8db2368b4584e546b224886baff34984
