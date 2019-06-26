@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Wed, 26 Jun 2019 12:47:12 -0000
-Message-Id: <160435305777.22617.1498206937481237901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 26 Jun 2019 12:47:44 -0000
+Message-Id: <160435305787.22617.9336244385257496695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/pidfd-fixes-v5.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 949229d7c913966d4b353bafb146f4300fd92173
+  - ref: refs/heads/tip
+    old: a7d0d8940df8b5383fe454497c5baf1f513a8562
+    new: 1c65a355329e7a5bb63a0bd79a0fbda349603004
