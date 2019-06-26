@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 26 Jun 2019 11:40:29 -0000
-Message-Id: <160435305561.22617.85153830162876643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 26 Jun 2019 11:41:24 -0000
+Message-Id: <160435305572.22617.2169938972834914581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-5.2/fixes
-    old: 21acee4ecf9c3d9eff545f50e79c321a0c35d9b3
-    new: dcf768b0ac868630e7bdb6f2f1c9fe72788012fa
+  - ref: refs/heads/for-linus
+    old: 6dd1912307189ca965c4dd29c0c339a4c68a2d66
+    new: 3c4d8340f96038a18fab325586d69cbf175b3b61
   - ref: refs/heads/for-next
-    old: 1eaac472eb6db4320e9a6bb6c238d6e4783397ef
-    new: ad72733d9573eca8ad8df2d7176eb55eb046ec54
+    old: 1e1f214eb0eabc85782fc3f005e2ed735384f9ab
+    new: 0b766a156fab6141858a9c4cb8492bc1f4ebda85
