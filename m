@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
-Date: Wed, 26 Jun 2019 21:31:31 -0000
-Message-Id: <160435306837.22617.8415402919708450541@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Wed, 26 Jun 2019 21:34:13 -0000
+Message-Id: <160435306847.22617.9549906433305269940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/zanussi/linux-trace
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/ftrace-hist-sort-err-msgs-v1
+  - ref: refs/heads/for-next
+    old: d33ee08dd9a5a36b72711460e096710fe0d9de08
+    new: 16f3c329e5e683e6b8c7f2577a67f113b093387a
+  - ref: refs/heads/for-5.3/ish
     old: 0000000000000000000000000000000000000000
-    new: 972493d3f6aeda94d4c84f0bcab72e13254a4745
+    new: eca0f0a6c3fb2f88f123b4a8b57d53de77cdde77
