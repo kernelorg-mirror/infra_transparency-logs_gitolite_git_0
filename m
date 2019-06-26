@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 26 Jun 2019 11:32:57 -0000
-Message-Id: <160435305513.22617.14986843224981956648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
+Date: Wed, 26 Jun 2019 11:33:42 -0000
+Message-Id: <160435305524.22617.3343228403574506028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mbroz
+repo: pub/scm/linux/kernel/git/mbroz/linux
 changes:
-  - ref: refs/heads/for-5.2
-    old: 94613d5ae1091a28b33f38e18d96e8d953ac18df
-    new: 2b947137f2b8f77474dfe77d68c52778bf6ae453
+  - ref: refs/heads/dm-cryptsetup
+    old: a9645afb5b0a8a05fe30e284c05b0faf52e77181
+    new: 90140b49ccbde5f6bc53c846338cb657bf077358
