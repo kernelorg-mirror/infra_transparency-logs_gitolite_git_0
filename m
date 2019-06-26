@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 26 Jun 2019 11:56:42 -0000
-Message-Id: <160435305645.22617.6129421639647521508@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Wed, 26 Jun 2019 12:00:49 -0000
+Message-Id: <160435305656.22617.5582163986265561307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/devel
-    old: 3fe2f17c0ed5ca1a1ed6291499067256dd338f66
-    new: 4cb8df37a74102cfbd4ce4cb470b888f1fc6ae77
+  - ref: refs/heads/for-5.3/wacom
+    old: 15893fa40109f5e7c67eeb8da62267d0fdf0be9d
+    new: 384225c2a7243d073495aa3a6ec07ad25d01bbfe
   - ref: refs/heads/for-next
-    old: 7de3a67d5751daeb43ea7a9c6b571bc3f31e5248
-    new: 8b887727a182c0a2cda5b34d6129efa213a7c827
+    old: ad72733d9573eca8ad8df2d7176eb55eb046ec54
+    new: b7efc7e85284fe3a2305d7996fa600700b311605
