@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Wed, 26 Jun 2019 07:23:27 -0000
-Message-Id: <160435305274.22617.9893547107176027934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Wed, 26 Jun 2019 07:42:20 -0000
+Message-Id: <160435305282.22617.17005544642675222391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/net_local_irq_save
-    old: dda73bc13cd25f2172719986b2d5c02dc18a0824
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/gpio/for-next
+    old: 2674700c4c0ec3bdeb1cd0ff4bf51ede2bc51c16
+    new: 690499d969bc5054ed43a9ef0c96f26d478fff6e
