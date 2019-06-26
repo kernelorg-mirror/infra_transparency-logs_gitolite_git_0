@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Wed, 26 Jun 2019 08:14:38 -0000
-Message-Id: <160435305310.22617.13187041812102483280@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Wed, 26 Jun 2019 08:26:25 -0000
+Message-Id: <160435305317.22617.2359072284306424600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/pending-ath11k
-    old: a5bfc48850519f64fda3e66a734cfde67974e2a0
-    new: 1641a362ba648575cf4fabf846e08ee0df2467d6
+  - ref: refs/heads/extcon-next
+    old: bad5b5e707a58db9a65d59f7706314012a8e3219
+    new: 0937fbb7abeb165ef0ac6a56a3a6f041eca6dbde
