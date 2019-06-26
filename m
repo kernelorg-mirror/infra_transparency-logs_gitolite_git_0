@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 26 Jun 2019 18:30:48 -0000
-Message-Id: <160435306360.22617.11461750899339727831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 26 Jun 2019 18:38:39 -0000
+Message-Id: <160435306367.22617.253200025723974917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/wip-fsverity
-    old: 0000000000000000000000000000000000000000
-    new: d9cdb523d4acdd0ef28e7a33b8a1d7ec42f9f0a9
+  - ref: refs/heads/master
+    old: 701a5cc41ee635bad41290a9b007000bdc359887
+    new: 273f0d358b3206b140d914d5a9672b97fcbafe02
