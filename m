@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Wed, 26 Jun 2019 14:44:54 -0000
-Message-Id: <160435305992.22617.17423554299436071913@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 26 Jun 2019 14:50:02 -0000
+Message-Id: <160435306002.22617.2882566690947967617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
+  - ref: refs/heads/for-5.3/io_uring
+    old: 9e645e1105ca60fbbc6bddf2fd5ef7e57ed3dca8
+    new: 952ab60b5e1278199993976dd2a60bfd8da3e31a
   - ref: refs/heads/for-next
-    old: cb8338e4fe3a8278cee91f666d2155a0ce1dd82f
-    new: 3d25025ce9c2f364ea4ee76f1461c8714b9c0b6d
+    old: bd2c5638be966d75914d6bdf437a7f69311995c1
+    new: 1920ad237e3a7cda8d3921b91b8e1d16f0c2a923
