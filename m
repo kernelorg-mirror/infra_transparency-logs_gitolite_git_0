@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 27 Jun 2019 22:30:39 -0000
-Message-Id: <160435308728.22617.4935243827973674155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Thu, 27 Jun 2019 22:39:36 -0000
+Message-Id: <160435308740.22617.4716960398915215419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: 3b1c667e47e4066cfe61610825ad50bc6b4a57e1
-    new: 2ec1899e99b4959bd2a46fd3993220e4f1a5397f
+  - ref: refs/heads/queue-4.19
+    old: c5e8efb099a9a22f8e27f52e1b017b0c1f011d4b
+    new: f46adcd7b195a6d28e36f157fbca17f101ac65fa
