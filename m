@@ -1,46 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Thu, 27 Jun 2019 11:27:19 -0000
-Message-Id: <160435307784.22617.8624288685449348964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 27 Jun 2019 11:29:57 -0000
+Message-Id: <160435307792.22617.17196474893357860721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/drm-fixes-2019-04-26
-    old: 0000000000000000000000000000000000000000
-    new: 9e9a9c0a28e9fb2bd59e1e313742a0258fd6304b
-  - ref: refs/tags/drm-fixes-2019-05-03
-    old: 0000000000000000000000000000000000000000
-    new: 43a015f56496f204778ae56a185cc0e379547287
-  - ref: refs/tags/drm-fixes-2019-05-24
-    old: 0000000000000000000000000000000000000000
-    new: 0459cb88d930d65cf651d958c08af24207df6616
-  - ref: refs/tags/drm-fixes-2019-05-24-1
-    old: 0000000000000000000000000000000000000000
-    new: bba72592879ba51861d9e3d519ba424a259e5fcf
-  - ref: refs/tags/drm-fixes-2019-05-31
-    old: 0000000000000000000000000000000000000000
-    new: 66d8f005de31dcb3466bb3d7b7e8dc50bb2d88ec
-  - ref: refs/tags/drm-fixes-2019-06-07
-    old: 0000000000000000000000000000000000000000
-    new: 6da104969f9209bc746355a39fbb7cce1bc10aeb
-  - ref: refs/tags/drm-fixes-2019-06-07-1
-    old: 0000000000000000000000000000000000000000
-    new: bb127b83a9c265509dc69fef5275190e824ad454
-  - ref: refs/tags/drm-fixes-2019-06-14
-    old: 0000000000000000000000000000000000000000
-    new: a2402447240d70e89216ea5860986b4772df5628
-  - ref: refs/tags/drm-fixes-2019-06-21
-    old: 0000000000000000000000000000000000000000
-    new: 184360e05ad31b7ec30a3f449fbc50000063235b
-  - ref: refs/tags/drm-next-2019-05-09
-    old: 0000000000000000000000000000000000000000
-    new: 34157f19f0bc50865c8f42950bb3fd55cfb55b77
-  - ref: refs/tags/drm-next-2019-05-16
-    old: 0000000000000000000000000000000000000000
-    new: 5a192a9cc76c270e9db889898517d28f233821de
+  - ref: refs/heads/pending-ath11k
+    old: 70ff0e7134b58bb1a4e7c4c4222854c0b085b110
+    new: 252475759069a40b7a11b8130b74546c057ae80e
