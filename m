@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Thu, 27 Jun 2019 18:54:40 -0000
-Message-Id: <160435308449.22617.15917478328344312646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Thu, 27 Jun 2019 19:20:48 -0000
+Message-Id: <160435308460.22617.2993936784863042770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/master-pending
-    old: ffdec28afe02a312933d37cbb75b70e2ec2535f3
-    new: 84fd759836a143c41865a10f596e6dbf49d91966
-  - ref: refs/heads/pending
-    old: 970be4a60347da362c0889759aa661375a203b41
-    new: eee215cb19a809e333341dc223796456e6dc0727
+  - ref: refs/heads/master
+    old: bfa757e02f8ec4e27a261ff77dbf70188a907666
+    new: b5cf263670dc13a8f56cbe3a45fef08a0420a494
