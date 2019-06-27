@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Thu, 27 Jun 2019 11:15:39 -0000
-Message-Id: <160435307770.22617.9315020633165396164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 27 Jun 2019 11:16:10 -0000
+Message-Id: <160435307777.22617.313938589457639511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/pci/dwc
-    old: 1aa966533b448fab8b6115ebdfddad857ddf0f52
-    new: ca98329d3b58ef636b8f455b0b1b6ac9c89738b2
+  - ref: refs/heads/ath11k-bringup
+    old: 7946054a168062980b69efeea25d8ce3622a576b
+    new: 4c6476d00657feeb8639da49ee9daf428e3093fe
