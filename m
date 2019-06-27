@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Thu, 27 Jun 2019 14:40:52 -0000
-Message-Id: <160435308041.22617.17061595210624052846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Thu, 27 Jun 2019 14:54:02 -0000
+Message-Id: <160435308051.22617.17494685287048207447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/tags/gpio-v5.3-updates-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: fef7582beee6a2dd7ab3190327b0738f27fe1f04
+  - ref: refs/heads/fixes
+    old: 99fd24aa4a45c31275a65e667140a5e027668301
+    new: 9d957a959bc8c3dfe37572ac8e99affb5a885965
+  - ref: refs/heads/for-next
+    old: 8b887727a182c0a2cda5b34d6129efa213a7c827
+    new: bc87d22918b0d658c4441d4b17ecb9c0907dd350
