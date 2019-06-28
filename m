@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 28 Jun 2019 04:28:21 -0000
-Message-Id: <160435309008.22617.11308383219013648188@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 28 Jun 2019 05:15:31 -0000
+Message-Id: <160435309014.22617.16821786039874942810@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/v5.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
+  - ref: refs/heads/x86/boot
+    old: 2238246ff8d533a5f2327d1f953375876d8a013c
+    new: 8ff80fbe7e9870078b1cc3c2cdd8f3f223b333a9
