@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 28 Jun 2019 17:02:55 -0000
-Message-Id: <160435309900.22617.15309976309837594115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Fri, 28 Jun 2019 17:30:28 -0000
+Message-Id: <160435309910.22617.15944204984863746021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: eb6398f27a614dab7211e2c230561b1640bcfd6d
-    new: f2542be09fc36a1d139e05261584568fac5fe20a
   - ref: refs/heads/for-next
-    old: c0b21ad320f710979ddbc473f106b51cbb16caa5
-    new: f5fe536b251a62fb248f648cc3a227fe3858637f
+    old: 0451cc8ce272f50f9fb6569b0ecdedee6e997cea
+    new: c18e6ea1014ca1ade0030aca5e80af33c8873e1e
