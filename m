@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 28 Jun 2019 16:40:53 -0000
-Message-Id: <160435309814.22617.18003545356019825337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 28 Jun 2019 16:45:20 -0000
+Message-Id: <160435309825.22617.10314883094002665967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/kvm-arm64/nv-wip-5.2-rc6
-    old: 3a334bdb4739fd5894d84fa6a92a4fef92b9dcfb
-    new: 65013c515ab36645fc94c98d30c9cc650b9b63d7
+  - ref: refs/heads/master
+    old: 5b18c705a565d476c1c8396f33c1ab8ea84fe768
+    new: fcd71efd5e810d82d03b1b9b3004c2992f8fc406
