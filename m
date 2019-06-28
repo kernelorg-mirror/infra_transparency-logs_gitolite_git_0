@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 28 Jun 2019 16:46:23 -0000
-Message-Id: <160435309835.22617.3844077970789537300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 28 Jun 2019 16:47:43 -0000
+Message-Id: <160435309845.22617.6534362019202831856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/wip-luks2
-    old: cb47548c0d570810704bb4f3c58e7442be8b648c
-    new: 60e9989c31a998ac3e7eccb2c26cdf74ef1860cf
+  - ref: refs/heads/master
+    old: e78557baa6d258b68f8fac56bb15d1d5c4be33f5
+    new: 2c377b5abcfca647046a79feb31ff921bf684858
