@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 28 Jun 2019 17:38:34 -0000
-Message-Id: <160435309948.22617.12584161711836462783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 28 Jun 2019 17:48:55 -0000
+Message-Id: <160435309956.22617.7525905253351783695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/crypto-pending
-    old: 8980adc5909bf1ac5a9d2187f930a966bb3e9e19
-    new: 1b83a5b98b8168851c403d8f882aa7ed5e84287e
+  - ref: refs/heads/core/rcu
+    old: 94e4dcc75a47253c75084524e15735585cd220a1
+    new: 83086d654dd08c0f57381522e6819f421677706e
