@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Fri, 28 Jun 2019 23:04:06 -0000
-Message-Id: <160435310671.22617.14931574312528286728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Fri, 28 Jun 2019 23:11:07 -0000
+Message-Id: <160435310679.22617.6602706201298051572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
-  - ref: refs/tags/mlx5e-updates-2019-06-28
-    old: 0000000000000000000000000000000000000000
-    new: b8a51bb0aaf4ef72e481717326deb1bf7f9b67e3
+  - ref: refs/heads/fsverity
+    old: 41347b1e51485564d476cc10538500b3597832b9
+    new: 7d42e45853385bd6104b2bc590e48940e656f283
