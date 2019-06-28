@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 28 Jun 2019 11:45:36 -0000
-Message-Id: <160435309514.22617.14593082614627131038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Fri, 28 Jun 2019 11:49:28 -0000
+Message-Id: <160435309521.22617.11864295316282359969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/perf/script_guest
+  - ref: refs/tags/pwm/for-5.3-rc1
     old: 0000000000000000000000000000000000000000
-    new: 6878fd9218630dd505b7cb8e03af8635c2937d63
+    new: ab7bdc083cca3c615540e0f1cadfea7429e7e5bb
