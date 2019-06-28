@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Fri, 28 Jun 2019 03:46:05 -0000
-Message-Id: <160435308987.22617.13933242745845250096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Fri, 28 Jun 2019 03:49:46 -0000
+Message-Id: <160435308994.22617.13592248602489664320@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/next-queued-testing
-    old: 91174654e118722a3e019cef2102b8d9b4fce378
-    new: 23083d1085306024ffcbbc825cae4cec7ea16109
+  - ref: refs/heads/master
+    old: 534d4ec41412afd8fabf052685af9eb94859ec4c
+    new: 7a6ddf4dd4f6441edb223e41ec9e912c7b8d55a8
