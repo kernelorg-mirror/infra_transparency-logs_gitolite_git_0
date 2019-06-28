@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 28 Jun 2019 15:16:32 -0000
-Message-Id: <160435309686.22617.7210637927535423229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Fri, 28 Jun 2019 15:20:51 -0000
+Message-Id: <160435309693.22617.7301036562642175149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/essiv-v6
-    old: 0000000000000000000000000000000000000000
-    new: 19a748416a615ab659c43ee1530ed7a2b629778b
+  - ref: refs/heads/usb-linus
+    old: aed2a26283528fb69c38e414f649411aa48fb391
+    new: f8377eff548170e8ea8022c067a1fbdf9e1c46a8
