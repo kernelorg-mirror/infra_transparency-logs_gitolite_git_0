@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Fri, 28 Jun 2019 07:10:34 -0000
-Message-Id: <160435309142.22617.980917231873444610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Fri, 28 Jun 2019 07:14:43 -0000
+Message-Id: <160435309149.22617.12030424443231131829@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/master
-    old: 415b3dd438a4caa1617af0030b9222b6e76ba0be
-    new: 2a92b08b18553c101115423bd34963b1a59a45a3
+  - ref: refs/tags/wireless-drivers-for-davem-2019-06-28
+    old: 0000000000000000000000000000000000000000
+    new: 9bae104e820ea132b782777ca6e71fbb0fd59b20
