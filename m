@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 28 Jun 2019 05:21:39 -0000
-Message-Id: <160435309024.22617.6622700515873439488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Fri, 28 Jun 2019 05:28:58 -0000
+Message-Id: <160435309035.22617.13465516784116943113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: agross
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/x86/cpu
-    old: 203dffacf592317e54480704f569a09f8b7ca380
-    new: fd329f276ecaad7a371d6f91b9bbea031d0c3440
+  - ref: refs/tags/qcom-arm64-for-5.3-2
+    old: 0000000000000000000000000000000000000000
+    new: 136d67b21cfe0fa8a1e3b1e204c1b173c8e7704e
