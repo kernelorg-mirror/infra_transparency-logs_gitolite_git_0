@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 28 Jun 2019 05:38:33 -0000
-Message-Id: <160435309088.22617.12231086253008051325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Fri, 28 Jun 2019 06:34:31 -0000
+Message-Id: <160435309099.22617.4767703293119513689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: olof
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/master
-    old: e9c1a793210f29f32ee4cf048e04d7d9bb3221cc
-    new: ee7dd7733b201c6201174f384a92dbadc9f3129c
+  - ref: refs/heads/arm/dt
+    old: ff3b86096c492ec4ba9f18ff3c6c33a4fbe9dcc1
+    new: 61c615ac53e3d540a98954c9c864c8c8a6ebdcae
+  - ref: refs/heads/for-next
+    old: c9f48ea076e9b7fd3f56a4c42aa3caa1a6c68df4
+    new: f99bcd23eeda0d5a84ce779bed568922481b5c97
+  - ref: refs/heads/qcom/dt-2
+    old: 0000000000000000000000000000000000000000
+    new: e9146339515ece09ee651f122a51a26ae652ab80
+  - ref: refs/heads/qcom/dt64-2
+    old: 0000000000000000000000000000000000000000
+    new: 8291e15108cde33c3e086a34af5381c95cc7aa87
