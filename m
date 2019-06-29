@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Sat, 29 Jun 2019 07:18:15 -0000
-Message-Id: <160435310970.22617.13769799685820245800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Sat, 29 Jun 2019 07:42:11 -0000
+Message-Id: <160435310976.22617.10918405314333021308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/master
-    old: a0eaead41db98c08614c4b1ef453bdfaacde962d
-    new: 940225628652b340b2bfe99f42f3d2db9fd9ce6c
-  - ref: refs/tags/iwlwifi-next-for-kalle-2019-06-29
-    old: 0000000000000000000000000000000000000000
-    new: ba770677b9d9d4ed7562fce9078de85e409e5da1
+  - ref: refs/heads/pending
+    old: 53c8fd513dfe702b1d9d907f0287693045619710
+    new: b8f15df42e711b02ea4d2944c37e38cec318af5f
