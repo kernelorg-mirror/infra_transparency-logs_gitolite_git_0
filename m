@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 29 Jun 2019 08:50:52 -0000
-Message-Id: <160435311005.22617.17904444601459646401@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 29 Jun 2019 08:52:49 -0000
+Message-Id: <160435311017.22617.14252970834301154968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/perf-urgent-for-linus
-    old: 849e96f30068d4f6f8352715e02a10533a46deba
-    new: 8b12b812f5367c2469fb937da7e28dd321ad8d7b
+  - ref: refs/heads/kvm-arm64/nv-wip-5.2-rc6
+    old: 316f184ecac93316df5f255b82ead2e64c3ccfc0
+    new: 212c6d3ba79c3fea6de97dbc49516fbba144c4be
