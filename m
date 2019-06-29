@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Sat, 29 Jun 2019 05:07:21 -0000
-Message-Id: <160435310910.22617.18219205373543655714@gitolite.kernel.org>
+Date: Sat, 29 Jun 2019 05:08:53 -0000
+Message-Id: <160435310921.22617.17693268217285137029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ssantosh
 repo: pub/scm/linux/kernel/git/ssantosh/linux
 changes:
-  - ref: refs/heads/net-next/rds-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 62c71649f0c87badcce07ce196be85edf133f649
+  - ref: refs/heads/net/rds-reorder-fix
+    old: 73e9c3811c25883f7cc50a360f7af379aba0e0ff
+    new: 0000000000000000000000000000000000000000
