@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Sat, 29 Jun 2019 19:29:50 -0000
-Message-Id: <160435311314.22617.6884686894702156915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 29 Jun 2019 19:33:44 -0000
+Message-Id: <160435311325.22617.14792050158239439068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: 3099c59db0f2d6b85389af5ac652569bac3f1ee8
-    new: f072218cca5b076dd99f3dfa3aaafedfd0023a51
+  - ref: refs/heads/renesas/topic/sdhi-manual-calib
+    old: a0b577d9d1154c48757da9a09c18056946832bd7
+    new: 9b86c0e1b944f0b23c95694dfa4e17cb405de92f
