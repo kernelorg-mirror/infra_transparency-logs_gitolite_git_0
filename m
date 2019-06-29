@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rteval/rteval
-Date: Sat, 29 Jun 2019 03:17:02 -0000
-Message-Id: <160435310898.22617.217249463740664818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
+Date: Sat, 29 Jun 2019 05:07:21 -0000
+Message-Id: <160435310910.22617.18219205373543655714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rteval/rteval
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux
 changes:
-  - ref: refs/heads/py3/rteval
-    old: 6a67f6fa6ae9593b5f3ea2bae921dd6ee0faed88
-    new: 39b697822d0ba3e094074fc3ad500f3422e2ed5c
+  - ref: refs/heads/net-next/rds-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 62c71649f0c87badcce07ce196be85edf133f649
