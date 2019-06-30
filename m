@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Sun, 30 Jun 2019 09:05:59 -0000
-Message-Id: <160435311480.22617.9778771099873214796@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Sun, 30 Jun 2019 09:35:29 -0000
+Message-Id: <160435311491.22617.1532942260858654308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/experimental-dip
-    old: 35d9f684833840e1443c5092d622cc0fda03faf7
-    new: 5ae476963722d304d33b7a892b442dc652096986
+  - ref: refs/heads/master
+    old: b741422218efeb76389a307b72ed3afe41671cf7
+    new: 1375da478712369d1af8586768cf476e4f42f0ce
