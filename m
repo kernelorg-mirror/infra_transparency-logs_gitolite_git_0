@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 30 Jun 2019 10:52:49 -0000
-Message-Id: <160435311530.22617.13325233815283820657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sun, 30 Jun 2019 11:46:48 -0000
+Message-Id: <160435311537.22617.13633572844473753748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 6957b38b7390010ec02f43324b9230a57bea8ae4
-    new: def0fe4638d809f2c20bd664886483c79da1b7e8
-  - ref: refs/tags/v5.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
+  - ref: refs/heads/bleeding-edge
+    old: 49287fc170b06e3adbdd7927dbe63333dc1b804b
+    new: 4c18beedaeb085529f60eda14b5cd5ca28c93834
+  - ref: refs/heads/linux-next
+    old: a8c7343951e1ea65c923ac9b78fb642d7aecdf95
+    new: 4c18beedaeb085529f60eda14b5cd5ca28c93834
+  - ref: refs/heads/testing
+    old: a8c7343951e1ea65c923ac9b78fb642d7aecdf95
+    new: 4c18beedaeb085529f60eda14b5cd5ca28c93834
