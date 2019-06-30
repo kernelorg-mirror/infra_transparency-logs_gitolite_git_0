@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Sun, 30 Jun 2019 07:19:06 -0000
-Message-Id: <160435311400.22617.11180744394301715006@gitolite.kernel.org>
+Date: Sun, 30 Jun 2019 07:36:01 -0000
+Message-Id: <160435311411.22617.17429333597821771022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: dtor
 repo: pub/scm/linux/kernel/git/dtor/input
 changes:
   - ref: refs/heads/master
-    old: 002cdb95dc398919bd37d3228c677a22c5ca1498
-    new: d69f62bed792fc0564198f2406151b0ea008b299
+    old: d69f62bed792fc0564198f2406151b0ea008b299
+    new: 8d3c60c7688ec17c084417b7f6ac57a1d5f154e1
   - ref: refs/heads/next
-    old: 002cdb95dc398919bd37d3228c677a22c5ca1498
-    new: d69f62bed792fc0564198f2406151b0ea008b299
+    old: d69f62bed792fc0564198f2406151b0ea008b299
+    new: 8d3c60c7688ec17c084417b7f6ac57a1d5f154e1
