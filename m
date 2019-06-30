@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 30 Jun 2019 20:39:14 -0000
-Message-Id: <160435311731.22617.6815631043086106067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Sun, 30 Jun 2019 22:02:54 -0000
+Message-Id: <160435311738.22617.1110926218829963252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: brauner
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 0570216910b79c85a49c3e1719e842a65f516fc1
-    new: 479a503fa0734a9639fb0b1019f89ce92c8af15d
+  - ref: refs/heads/master
+    old: ddb9d204377addbb7e25f8f38eefc84eac491b40
+    new: 22e60546ebb7b95d2d468d6645e47b5ad7ffd1e6
