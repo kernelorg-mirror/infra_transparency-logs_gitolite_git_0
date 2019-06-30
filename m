@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sun, 30 Jun 2019 16:16:50 -0000
-Message-Id: <160435311646.22617.10082370871149141970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Sun, 30 Jun 2019 16:21:16 -0000
+Message-Id: <160435311653.22617.8508612336687384140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/caesar-v3
-    old: 0000000000000000000000000000000000000000
-    new: 0140668b954fbcbc41edc55e2a4a850e67fdfb88
+  - ref: refs/heads/for-next
+    old: c0546224d7e9c7297794eb17937b97a834b508d2
+    new: b92bf692db01bbeb996a1585162624d3a65dd2ae
