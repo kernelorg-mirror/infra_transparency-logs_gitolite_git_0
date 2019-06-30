@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 30 Jun 2019 06:14:26 -0000
-Message-Id: <160435311389.22617.5627914296924936935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sun, 30 Jun 2019 07:19:06 -0000
+Message-Id: <160435311400.22617.11180744394301715006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/WIP.x86/ipi
-    old: 146a267b52001826fb6156cd256e0549806b4643
-    new: 4b972a01a7da614b4796475f933094751a295a2f
+  - ref: refs/heads/master
+    old: 002cdb95dc398919bd37d3228c677a22c5ca1498
+    new: d69f62bed792fc0564198f2406151b0ea008b299
+  - ref: refs/heads/next
+    old: 002cdb95dc398919bd37d3228c677a22c5ca1498
+    new: d69f62bed792fc0564198f2406151b0ea008b299
