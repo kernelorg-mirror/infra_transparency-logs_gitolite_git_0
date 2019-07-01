@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 01 Jul 2019 13:27:15 -0000
-Message-Id: <160435313737.22617.7829796233627105733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 01 Jul 2019 13:59:16 -0000
+Message-Id: <160435313746.22617.12729190048659045027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/scmi_mhu_dt_changes
-    old: 767cb1b667ab3962ee7425e0d83e97c4be99f5d3
-    new: 80aa81f29ce19da99a80e0848f3bd34157443ad7
+  - ref: refs/heads/fixes
+    old: 30d158b143b6575261ab610ae7b1b4f7fe3830b3
+    new: 6fbc7275c7a9ba97877050335f290341a1fd8dbf
