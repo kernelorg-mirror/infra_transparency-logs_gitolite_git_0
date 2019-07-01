@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/rdma
-Date: Mon, 01 Jul 2019 20:35:00 -0000
-Message-Id: <160435315227.22617.10949234282197046576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Mon, 01 Jul 2019 20:35:42 -0000
+Message-Id: <160435315236.22617.18390344901327570971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/rdma
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/for-next
-    old: aa148f1697f3a552a9d0ccfeb27b5ce02582a662
-    new: 16628715666b984e05934e45649c9e61f8687412
+  - ref: refs/heads/next
+    old: 464c258aa45b09f16aa0f05847ed8895873262d9
+    new: ea74a685ad819aeed316a9bae3d2a5bf762da82d
