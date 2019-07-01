@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 01 Jul 2019 14:21:03 -0000
-Message-Id: <160435313827.22617.14039946729237189242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 01 Jul 2019 14:25:16 -0000
+Message-Id: <160435313838.22617.17684006012451995626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: 249155c20f9b0754bc1b932a33344cfb4e0c2101
-    new: 6fbc7275c7a9ba97877050335f290341a1fd8dbf
-  - ref: refs/tags/v5.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
+  - ref: refs/heads/fixes
+    old: 48fb4b395fd35ae93ace3ec584b78ccf496b503e
+    new: f73a71563c7c7e5324827a5cd5ae61f2993b9883
