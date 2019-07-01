@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 01 Jul 2019 20:33:24 -0000
-Message-Id: <160435315204.22617.4980432179997167013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 01 Jul 2019 20:33:47 -0000
+Message-Id: <160435315212.22617.16092587203484606518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/clone_merge_conflict_20190701203513.2ee7785b@canb.auug.org.au
-    old: 0000000000000000000000000000000000000000
-    new: 5d1ba69356465a0e666cddcf472e291198893f42
+  - ref: refs/heads/master
+    old: 954a5a029472568845a25cd1c59e02e09db3316c
+    new: 6e32a74a6f151c3e64d7d79e54948b8938be2cdc
