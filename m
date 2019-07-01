@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Mon, 01 Jul 2019 08:21:53 -0000
-Message-Id: <160435313328.22617.6510379900045458442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Mon, 01 Jul 2019 08:23:55 -0000
+Message-Id: <160435313334.22617.7628340157979726247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
+  - ref: refs/heads/for-linus
+    old: 9843f3e08e2144724be7148e08d77a195dea257a
+    new: abbe3acd7d72ab4633ade6bd24e8306b67e0add3
   - ref: refs/heads/master
-    old: 2651b381bb36937db73fea4467bb3bcc9686cbcb
-    new: b0e224a9f8326104635bb44f42305bc7c52e1d75
-  - ref: refs/heads/wip-luks2
-    old: b5786e375963df2bd3e40aa880f911bf10473090
-    new: a835538b6cc2386605dac5bddb48cd48c05a7964
-  - ref: refs/heads/wip-tokens
-    old: c9698762bf50625b4b897dccd18cbc84823afa93
-    new: ddc28ccf9204d82b7a74356044c74c42a3c0bfe7
+    old: 8d3c60c7688ec17c084417b7f6ac57a1d5f154e1
+    new: 5cecc2bccc03f5f7b496b43a80fd5b768d44f13c
+  - ref: refs/heads/next
+    old: 8d3c60c7688ec17c084417b7f6ac57a1d5f154e1
+    new: 5cecc2bccc03f5f7b496b43a80fd5b768d44f13c
