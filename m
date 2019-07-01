@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sun, 30 Jun 2019 22:55:22 -0000
-Message-Id: <160435311790.22617.5670714324300780983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Mon, 01 Jul 2019 00:12:32 -0000
+Message-Id: <160435313029.22617.15711507127529200132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/dev
-    old: a1af11a24cb09bcb39e76236fbea51e3f677488c
-    new: 40d514e5b7f25b40a89c6a9fdb89f8bb177e5d64
+  - ref: refs/heads/for-next
+    old: e754c3451b9a69b9d5c53464ddab70eaff4a578d
+    new: 11343d25a03b84fb522fc98a5dccf7f605eff912
