@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Mon, 01 Jul 2019 04:17:31 -0000
-Message-Id: <160435313137.22617.8954510951867773749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Mon, 01 Jul 2019 04:23:17 -0000
+Message-Id: <160435313145.22617.3238012514521795040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/testing
-    old: 8928aa6a007d0a58f500b79812ea8147ec477090
-    new: c7b37c769d2a5e711106a3c793140a4f46768e04
+  - ref: refs/heads/master
+    old: 7a6ddf4dd4f6441edb223e41ec9e912c7b8d55a8
+    new: f21dc9a80de8e6d02687d0c552242ebc64371085
