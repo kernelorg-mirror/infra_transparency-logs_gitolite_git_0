@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 01 Jul 2019 17:22:12 -0000
-Message-Id: <160435314404.22617.2723970687604814098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Mon, 01 Jul 2019 17:22:29 -0000
+Message-Id: <160435314411.22617.11603490473060675234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/testing
-    old: 4d82fbb15d34a27f74a3b1c12677cdaa94254633
-    new: 5d224e5af14ac2202794231eb5684e20ff936282
+  - ref: refs/heads/virtio-ccw
+    old: de061979b14fcd9311eef8eb433b91cf66aa49eb
+    new: 0000000000000000000000000000000000000000
