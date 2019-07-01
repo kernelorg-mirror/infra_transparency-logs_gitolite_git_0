@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 01 Jul 2019 12:37:50 -0000
-Message-Id: <160435313717.22617.15095450659465518695@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 01 Jul 2019 13:05:55 -0000
+Message-Id: <160435313728.22617.7427786491263223810@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 48568d8c7f479ec45b9c3d02b4b1895f3ef61a03
-    new: 48a8a5f9a326d1c1a5505d51fb98086e5003f37e
-  - ref: refs/tags/next-20190701
-    old: 0000000000000000000000000000000000000000
-    new: 6f66d57565bbbe87bfcd62258664b533e03369ff
-  - ref: refs/tags/v5.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
+  - ref: refs/heads/usb-testing
+    old: 90fca074897a6a069408ee99c23f6897095b6d02
+    new: aa9083faa10f6fa42235eb924ca2d45ba95ed45d
