@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 01 Jul 2019 10:12:07 -0000
-Message-Id: <160435313514.22617.16167810595650857037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 01 Jul 2019 10:20:00 -0000
+Message-Id: <160435313524.22617.13449691979765606226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/usb-testing
-    old: f254e65ad694a9189163f5a60707a06225f5db25
-    new: 90fca074897a6a069408ee99c23f6897095b6d02
+  - ref: refs/heads/master
+    old: 4b972a01a7da614b4796475f933094751a295a2f
+    new: 6fbc7275c7a9ba97877050335f290341a1fd8dbf
