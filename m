@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ipvsadm/ipvsadm
-Date: Tue, 02 Jul 2019 10:58:48 -0000
-Message-Id: <160435316105.22617.10284138866178885644@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 02 Jul 2019 11:12:47 -0000
+Message-Id: <160435316115.22617.16118470576368838560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hawk
-repo: pub/scm/utils/kernel/ipvsadm/ipvsadm
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/master
-    old: 9a947723cc9d36c5b92ecb8d506abc923137a72b
-    new: 0c7a7fcaa12414014af9eeccf6274d9fe8315079
+  - ref: refs/heads/for-mfd-next
+    old: b4ddc3e2a3adb7a1d9ed93a33fd1af5d7da1c447
+    new: 7efd105c27fd2323789b41b64763a0e33ed79c08
