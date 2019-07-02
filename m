@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 02 Jul 2019 15:05:56 -0000
-Message-Id: <160435316426.22617.17799807351836007088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Tue, 02 Jul 2019 15:25:44 -0000
+Message-Id: <160435316437.22617.3105980856177818425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/tags/for_autotest
-    old: a67cc721071971727cffda528a924c3c231e52f9
-    new: 5d3d3f3c11aea8ec71a0b2c862c0b2539339ffbe
-  - ref: refs/tags/for_autotest_next
-    old: a67cc721071971727cffda528a924c3c231e52f9
-    new: 5d3d3f3c11aea8ec71a0b2c862c0b2539339ffbe
-  - ref: refs/tags/for_upstream
-    old: a67cc721071971727cffda528a924c3c231e52f9
-    new: 5d3d3f3c11aea8ec71a0b2c862c0b2539339ffbe
+  - ref: refs/heads/fixes
+    old: 894a3b43783b907d070fa6d74b6d456cd8af9e2f
+    new: 4f2fe646770774d02d52a514849c181c9e0970f6
+  - ref: refs/tags/davinci-fixes-for-v5.2-part2
+    old: 0000000000000000000000000000000000000000
+    new: a643f35faaaf754fa41c93e461f4b8f9658e0b5e
