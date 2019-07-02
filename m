@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ipvsadm/ipvsadm
-Date: Tue, 02 Jul 2019 10:09:28 -0000
-Message-Id: <160435316037.22617.7547321497340154201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
+Date: Tue, 02 Jul 2019 10:10:21 -0000
+Message-Id: <160435316044.22617.14650989678318423459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hawk
-repo: pub/scm/utils/kernel/ipvsadm/ipvsadm
+user: jpirko
+repo: pub/scm/linux/kernel/git/jpirko/libteam
 changes:
   - ref: refs/heads/master
-    old: 0dd79e16e53378e9f999d082ac0baae4668a53bf
-    new: 9a947723cc9d36c5b92ecb8d506abc923137a72b
+    old: 5c5e498bff93acec9bdc3b2e3ab5759a97096c50
+    new: 5f351666409ffe05f40012e5bf135807d4d0260c
