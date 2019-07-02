@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
-Date: Tue, 02 Jul 2019 13:16:24 -0000
-Message-Id: <160435316327.22617.18339046190916995935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 02 Jul 2019 13:41:03 -0000
+Message-Id: <160435316338.22617.17372627334103729832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpirko
-repo: pub/scm/linux/kernel/git/jpirko/libteam
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 5f351666409ffe05f40012e5bf135807d4d0260c
-    new: 8c7614abf5993d92e332a800f244bdebd7c9a2c8
+  - ref: refs/heads/hwmon-next
+    old: f4f98f5c9540a49284f1a400a856a0c196a529a0
+    new: 8383a5ee88fd47ce741ac2ea05044326b30d186d
+  - ref: refs/heads/watchdog-next
+    old: 62c786733ddcbe33915ae077687fb5ffa6e1b3ff
+    new: ca49f303dc3d2c9d10af2745df145660ac65485e
