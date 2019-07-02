@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Tue, 02 Jul 2019 04:58:22 -0000
-Message-Id: <160435315633.22617.9997174586336331609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/queue-3.18
+Date: Tue, 02 Jul 2019 05:08:32 -0000
+Message-Id: <160435315643.22617.8233023146783439113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdf
-repo: pub/scm/docs/kernel/ksmap
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/queue-3.18
 changes:
   - ref: refs/heads/master
-    old: 8591d7c48f46268744975a729ecbd3db3673f41e
-    new: ed02130182ca53200c8a8cb823d543754c4b0e64
+    old: a3a89fb7895cac660bc427b169b1f5cd58026791
+    new: f696b93c7cebf5dba80f64f051165ce6efe6f5eb
