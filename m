@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 02 Jul 2019 16:30:29 -0000
-Message-Id: <160435316593.22617.14995203769454551437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 02 Jul 2019 16:58:22 -0000
+Message-Id: <160435316604.22617.14110841633858144420@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/essiv-v7
-    old: 0000000000000000000000000000000000000000
-    new: 678d099145b3d3bb7b1ccf68eae3992ba64c15d1
+  - ref: refs/heads/queue
+    old: a251fb90ab8a3e6efb2b4e14923ddb4421317f65
+    new: 9824c83f92bc8351dfb5c387436cc2816616fb4a
