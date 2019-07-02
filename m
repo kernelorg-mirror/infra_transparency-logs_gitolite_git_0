@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
-Date: Tue, 02 Jul 2019 13:43:36 -0000
-Message-Id: <160435316361.22617.6295926393248890809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 02 Jul 2019 14:03:32 -0000
+Message-Id: <160435316372.22617.14600914624972696135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpirko
-repo: pub/scm/linux/kernel/git/jpirko/libteam
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/v1.29
-    old: 0000000000000000000000000000000000000000
-    new: e897f02bf2403d4859a99e090e34ea768b4c0540
+  - ref: refs/heads/perf/core
+    old: 06c642c0e9fceafd16b1a4c80d44b1c09e282215
+    new: 0c69b93112428d43b8c103d032143ea89b895d43
