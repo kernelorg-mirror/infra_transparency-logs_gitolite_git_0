@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 02 Jul 2019 08:01:35 -0000
-Message-Id: <160435315872.22617.2703052768571253029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 02 Jul 2019 08:09:36 -0000
+Message-Id: <160435315883.22617.11417595474583321904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: 04497578632d49f9d70331eaba37cc6cbf6ab3f3
-    new: a9678fbccb5b2c4fb36f8de03434947d26a87de5
+  - ref: refs/heads/master
+    old: 89a0bd82833071115669f5cba5ea1943eebefad2
+    new: b8cf6c243594f22eb80908159241519cc2f1524c
