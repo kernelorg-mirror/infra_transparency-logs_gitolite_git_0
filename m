@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 02 Jul 2019 11:12:47 -0000
-Message-Id: <160435316115.22617.16118470576368838560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Tue, 02 Jul 2019 11:47:38 -0000
+Message-Id: <160435316125.22617.1030258467477140151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: b4ddc3e2a3adb7a1d9ed93a33fd1af5d7da1c447
-    new: 7efd105c27fd2323789b41b64763a0e33ed79c08
+  - ref: refs/heads/master
+    old: 597179b0ba550bd83fab1a9d57c42a9343c58514
+    new: 52e63a4eabcf6ed9add47aefe86ada31e12e6d39
