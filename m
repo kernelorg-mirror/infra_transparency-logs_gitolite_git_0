@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Tue, 02 Jul 2019 22:31:12 -0000
-Message-Id: <160435317065.22617.18314156552346687581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Tue, 02 Jul 2019 22:31:13 -0000
+Message-Id: <160435317076.22617.18352005184503052936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/master
-    old: 78226f6eaac80bf30256a33a4926c194ceefdf36
-    new: 99f0eae653b2db64917d0b58099eb51e300b311d
+  - ref: refs/tags/v5.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
+  - ref: refs/tags/v5.2-rc7
+    old: 0000000000000000000000000000000000000000
+    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
