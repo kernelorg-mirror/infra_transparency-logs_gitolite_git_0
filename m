@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Tue, 02 Jul 2019 09:57:08 -0000
-Message-Id: <160435316029.22617.5120300959311616472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ipvsadm/ipvsadm
+Date: Tue, 02 Jul 2019 10:09:28 -0000
+Message-Id: <160435316037.22617.7547321497340154201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bentiss
-repo: pub/scm/linux/kernel/git/hid/hid
+user: hawk
+repo: pub/scm/utils/kernel/ipvsadm/ipvsadm
 changes:
-  - ref: refs/heads/for-next
-    old: 5082258906ddc28b5da12e052a2f8202e60ce680
-    new: bf4945efabdf7c797d0a96f254083ae2eac5beb2
+  - ref: refs/heads/master
+    old: 0dd79e16e53378e9f999d082ac0baae4668a53bf
+    new: 9a947723cc9d36c5b92ecb8d506abc923137a72b
