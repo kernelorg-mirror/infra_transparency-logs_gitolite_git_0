@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 03 Jul 2019 21:01:31 -0000
-Message-Id: <160435319274.22617.191839680283494618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
+Date: Wed, 03 Jul 2019 21:20:08 -0000
+Message-Id: <160435319281.22617.12578053093785206834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf
 changes:
-  - ref: refs/heads/next
-    old: 7e3185f69d3a7787a33c0a87c34e609ef9958fe8
-    new: 264f2c817a607c69a1e2b974670ef6b5e9167fea
-  - ref: refs/heads/pu
-    old: 5d18a85215c9d89aa2db8b0003dd5815b001c938
-    new: 5adbd93c77b5f013fa902876fd0068ee1fe7fbcd
+  - ref: refs/heads/master
+    old: 455302d1c9ae9318660aaeb9748a01ff414c9741
+    new: 9d1bc24b52fb8c5d859f9a47084bf1179470e04c
+  - ref: refs/tags/v5.2-rc4
+    old: 0000000000000000000000000000000000000000
+    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
+  - ref: refs/tags/v5.2-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 34781703e15434b965474c4b669b2eb603f3778f
+  - ref: refs/tags/v5.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
