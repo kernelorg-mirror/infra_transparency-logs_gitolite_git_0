@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Wed, 03 Jul 2019 22:37:58 -0000
-Message-Id: <160435319351.22617.18026921185810163497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Wed, 03 Jul 2019 22:52:31 -0000
+Message-Id: <160435319362.22617.6300743051904066212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/399_fix
+  - ref: refs/heads/remove-mfence
     old: 0000000000000000000000000000000000000000
-    new: 138d6c037b503571281359f1730388aa1bcd8606
+    new: cb185bd25a06556d6732eeea8faf6d92823d0809
