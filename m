@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Wed, 03 Jul 2019 14:12:48 -0000
-Message-Id: <160435318349.22617.975722786656279593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Wed, 03 Jul 2019 14:19:43 -0000
+Message-Id: <160435318359.22617.13965613224531181424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: agruen
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/master
-    old: 7829a0c1cb9c80debfb4fdb49b4d90019f2ea1ac
-    new: 21d4120ec6f5b5992b01b96ac484701163917b63
+  - ref: refs/heads/for-next.cleanups
+    old: 0000000000000000000000000000000000000000
+    new: 35af80aef99b34993783c34029d2196717e693c8
