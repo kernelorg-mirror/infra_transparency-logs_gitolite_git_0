@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 03 Jul 2019 14:58:15 -0000
-Message-Id: <160435318421.22617.16248510995901437311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Wed, 03 Jul 2019 15:00:24 -0000
+Message-Id: <160435318430.22617.1027531943486856254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: d03ae4778b3b61fc329615c30972074ee3496b0a
-    new: 56f3364aba8866d0f7f8c965e7acf07f35679701
+  - ref: refs/heads/master
+    old: 72be87cda667f8711fc2e17227930746b1f09852
+    new: 406a79ff02e9288f0a78a9d1d5293acd5009d990
