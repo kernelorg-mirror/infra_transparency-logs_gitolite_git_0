@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Wed, 03 Jul 2019 08:15:42 -0000
-Message-Id: <160435317596.22617.473418989962140731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 03 Jul 2019 08:17:50 -0000
+Message-Id: <160435317603.22617.13244749862891846854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/pending
-    old: bdd04e52ef24b8e9bd067e0f32bd5610303af3af
-    new: a24a27ae0e01b0ca8081658bb1fe16c74d5bbe57
+  - ref: refs/heads/next
+    old: 78efb76ab4dfb8f74f290ae743f34162cd627f19
+    new: 7144afd025b23b042c158582160d7d2b10a754b7
