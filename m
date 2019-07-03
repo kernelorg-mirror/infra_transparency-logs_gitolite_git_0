@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Wed, 03 Jul 2019 11:10:02 -0000
-Message-Id: <160435317866.22617.3172947936032953417@gitolite.kernel.org>
+Date: Wed, 03 Jul 2019 11:10:06 -0000
+Message-Id: <160435317876.22617.12754196636299165818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/for-kbuild-bot/current-stable
-    old: 4876a8d3e2c421b8833a18738fa29ec770b6a94f
-    new: be2dfe4b2e2b891128c82f9194105fcac1b7c07a
-  - ref: refs/heads/for-kbuild-bot/prepare-release
-    old: 4876a8d3e2c421b8833a18738fa29ec770b6a94f
-    new: be2dfe4b2e2b891128c82f9194105fcac1b7c07a
-  - ref: refs/heads/linux-5.0.y-rt-rebase
-    old: 4876a8d3e2c421b8833a18738fa29ec770b6a94f
-    new: be2dfe4b2e2b891128c82f9194105fcac1b7c07a
+  - ref: refs/tags/v5.0.21-rt15
+    old: 0000000000000000000000000000000000000000
+    new: 736b33e3c7c68842d143eb9c23d883aa9b9e030c
+  - ref: refs/tags/v5.0.21-rt15-patches
+    old: 0000000000000000000000000000000000000000
+    new: 4cfcef5a3425704baf47023eb1b276b738c5b1f1
+  - ref: refs/tags/v5.0.21-rt15-rebase
+    old: 0000000000000000000000000000000000000000
+    new: bec25825c67ceab0d8304b40fe65b3c080172f4c
