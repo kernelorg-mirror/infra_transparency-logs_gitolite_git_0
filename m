@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 03 Jul 2019 13:59:10 -0000
-Message-Id: <160435318297.22617.17908883542391956351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Wed, 03 Jul 2019 14:05:58 -0000
+Message-Id: <160435318304.22617.15078059979497642624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/pci/virtualization
-    old: 0000000000000000000000000000000000000000
-    new: 06013b647c708e4f3179b7b0cf3adf28cb8cbfcf
+  - ref: refs/heads/dev
+    old: 927c0aefe3d4182691af711e33db7b999953c1d0
+    new: be8314c31ede102d2534174fdc330daadcc5b3d0
