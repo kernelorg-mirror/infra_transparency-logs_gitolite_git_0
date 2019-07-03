@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 03 Jul 2019 15:33:01 -0000
-Message-Id: <160435318544.22617.12341125192688683082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Wed, 03 Jul 2019 15:33:18 -0000
+Message-Id: <160435318554.22617.18440361542768000669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/fixes
-    old: 240b4cc8fd5db138b675297d4226ec46594d9b3b
-    new: 5dd6c49339126c2c8df2179041373222362d6e49
+  - ref: refs/heads/for-next
+    old: 73d30d48749f883fbaaf68ef5d774e99ffafda5d
+    new: 677717fbd4b020404bf7cbaf4fd00c51f52abdaa
