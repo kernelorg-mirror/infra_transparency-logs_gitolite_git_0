@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 03 Jul 2019 17:36:09 -0000
-Message-Id: <160435318813.22617.1888215894729816070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Wed, 03 Jul 2019 17:38:45 -0000
+Message-Id: <160435318823.22617.13179680557806781287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
-  - ref: refs/heads/tty-testing
-    old: 775b7ffd7d6d5db320d99b0a485c51e04dfcf9f1
-    new: 011bd05d1f5d99eeb91e8a6f81f00654a2b8d3d1
+  - ref: refs/heads/master
+    old: 406a79ff02e9288f0a78a9d1d5293acd5009d990
+    new: 9668e2ddb23bed6058633ce4fd8824393ed53e3c
