@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 03 Jul 2019 11:04:44 -0000
-Message-Id: <160435317844.22617.10951195174966376494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Wed, 03 Jul 2019 11:10:00 -0000
+Message-Id: <160435317856.22617.17659518742280286643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 941ced5b87ef183cab42c683765f557aba8894f5
-    new: f1f680999ececb4ecf5338a27328883d18534ee4
-  - ref: refs/heads/linux-next
-    old: f012a132824fc870b90980540f727c76fc72e244
-    new: 267eacd79cadd5e2d6307320497d66119907c411
-  - ref: refs/heads/testing
-    old: f012a132824fc870b90980540f727c76fc72e244
-    new: 267eacd79cadd5e2d6307320497d66119907c411
+  - ref: refs/heads/linux-5.0.y-rt
+    old: dd6ba7ddf6a4be2190b6d4eacee79ca9b0a36a97
+    new: 020c197d2c2a9fb86bf85bff48dd24d702dea955
+  - ref: refs/heads/linux-5.0.y-rt-patches
+    old: 8ef6644ae2ac8fc18f157c3deb70fa9acb95a486
+    new: 21503db4d134a232e487f26c1b3f4d1486920a1a
