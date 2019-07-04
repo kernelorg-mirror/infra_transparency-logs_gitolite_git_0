@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Thu, 04 Jul 2019 05:00:13 -0000
-Message-Id: <160435319518.22617.5684281695858009639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Thu, 04 Jul 2019 05:00:24 -0000
+Message-Id: <160435319525.22617.760726224393788850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/cpufreq/freq-constraint-pmqos
-    old: 0d4c2a013b32bf18d45817011b028918220580f5
-    new: 13bc8a16758078c872545a2af15b0e17380bd2c9
+  - ref: refs/heads/master
+    old: 1c17714dbb3aa43e5b7927dfc073e5e88ae20655
+    new: b99353474850969a1f856d344d273325ddb069c7
