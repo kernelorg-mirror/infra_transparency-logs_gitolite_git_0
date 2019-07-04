@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 04 Jul 2019 18:18:36 -0000
-Message-Id: <160435320614.22617.16664160877644003664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Thu, 04 Jul 2019 18:39:08 -0000
+Message-Id: <160435320625.22617.16739464996421641959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: 35a72fd7ec4ae7d4207b9c2946bdce9678a80960
-    new: b84e0397821b05a95b2ed4d8eba4bcba436a5b39
+  - ref: refs/heads/mlx5-next
+    old: 0718edf528c552c66a5dc3525ffb145971efa766
+    new: f8efee08dd9d41ab71010e9b16c9ead51753b7d6
