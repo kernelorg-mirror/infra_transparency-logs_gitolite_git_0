@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 04 Jul 2019 11:07:52 -0000
-Message-Id: <160435319991.22617.6073466183932708754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Thu, 04 Jul 2019 11:23:08 -0000
+Message-Id: <160435320002.22617.3145736409062871336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/usb-next
-    old: 65d71f0095f611eb090bb9c1cca086a8967936e5
-    new: 214cc39d175c89cafa5acfe4df22502e8d86c506
+  - ref: refs/tags/sunxi-dt-for-5.3-201907041122
+    old: 0000000000000000000000000000000000000000
+    new: 1f8780448c644b64cf6ff48c92c98d5b493a41d5
