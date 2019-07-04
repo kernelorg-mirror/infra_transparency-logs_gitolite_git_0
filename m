@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Thu, 04 Jul 2019 06:45:28 -0000
-Message-Id: <160435319632.22617.5302243234826681867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Thu, 04 Jul 2019 06:49:58 -0000
+Message-Id: <160435319643.22617.2932112464967158281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 5f3f94ad7710fb5c4b8cd0611af5de3ceed7a86a
-    new: f4ed27e065b31df806f0ae2b9d36929202fe6ae6
+  - ref: refs/tags/sunxi-dt64-for-5.3-round-2
+    old: 0000000000000000000000000000000000000000
+    new: 9e22cd0956eac073998989ad1f8550c151c4d5d4
