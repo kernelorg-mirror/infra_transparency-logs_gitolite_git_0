@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 04 Jul 2019 02:27:48 -0000
-Message-Id: <160435319460.22617.11410917388263742600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Thu, 04 Jul 2019 02:53:40 -0000
+Message-Id: <160435319470.22617.14748752968484827413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/arm/drivers
-    old: 21000823f5571ce65bb150af74b33c24f8c6c10f
-    new: b27aca2e555f87d384cdf60059dd1a1b61c215ef
-  - ref: refs/heads/for-next
-    old: a5380ddda51ec80584481fd57acc49beb560d93d
-    new: a1e7288332147cf8294641f1b2f498c05bc8f43f
+  - ref: refs/heads/master
+    old: ad57e4574a379e8f383058f730e4e8e1939b4fc7
+    new: 1c17714dbb3aa43e5b7927dfc073e5e88ae20655
