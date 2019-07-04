@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 04 Jul 2019 17:57:20 -0000
-Message-Id: <160435320551.22617.16640924353307660283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Thu, 04 Jul 2019 18:04:45 -0000
+Message-Id: <160435320562.22617.9272510330195548388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bgix
-repo: pub/scm/bluetooth/bluez
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: 5764d8bfdb29527cd320cf1f946808dd26527d45
-    new: cf7d8a23325784ffc1fc48aa11171e3068c3ace5
+  - ref: refs/tags/mlx5-updates-2019-07-04
+    old: 0000000000000000000000000000000000000000
+    new: 2dd3ffe9450d963ead3b9c83c01306728a4c8f34
