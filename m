@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Thu, 04 Jul 2019 21:00:35 -0000
-Message-Id: <160435320690.22617.2883221706508070549@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 04 Jul 2019 21:00:47 -0000
+Message-Id: <160435320697.22617.11012604477054849713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/work.misc
-    old: 6ee9706aa22e026f438caabb2982e5f78de2c82c
-    new: 02e5ad973883c36c0868b301b8357d9c455bb91c
+  - ref: refs/heads/master
+    old: e5a3e259ef239f443951d401db10db7d426c9497
+    new: c4cde5804d512a2f8934017dbf7df642dfbdf2ad
+  - ref: refs/tags/v5.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
