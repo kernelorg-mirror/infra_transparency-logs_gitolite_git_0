@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dennis/percpu
-Date: Thu, 04 Jul 2019 04:23:19 -0000
-Message-Id: <160435319511.22617.13169193335715286752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Thu, 04 Jul 2019 05:00:13 -0000
+Message-Id: <160435319518.22617.5684281695858009639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dennis
-repo: pub/scm/linux/kernel/git/dennis/percpu
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/for-next
-    old: a13e0ad8121693e4d949d5a423b0e69b65007a36
-    new: f264ec1244d10a428dd74d18c277aef0554a2e43
+  - ref: refs/heads/cpufreq/freq-constraint-pmqos
+    old: 0d4c2a013b32bf18d45817011b028918220580f5
+    new: 13bc8a16758078c872545a2af15b0e17380bd2c9
