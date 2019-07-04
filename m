@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 04 Jul 2019 06:34:01 -0000
-Message-Id: <160435319624.22617.12000199657518043114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 04 Jul 2019 06:45:28 -0000
+Message-Id: <160435319632.22617.5302243234826681867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 62a6bc3a1e4f4ee9ae0076fa295f9af1c3725ce3
-    new: d71cac5971192049a3a375a2e68b63f4092bd6a1
+  - ref: refs/heads/for-next
+    old: 5f3f94ad7710fb5c4b8cd0611af5de3ceed7a86a
+    new: f4ed27e065b31df806f0ae2b9d36929202fe6ae6
