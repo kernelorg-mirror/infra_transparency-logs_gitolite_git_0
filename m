@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 04 Jul 2019 14:47:46 -0000
-Message-Id: <160435320314.22617.12808319063448639238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dennis/percpu
+Date: Thu, 04 Jul 2019 15:07:23 -0000
+Message-Id: <160435320325.22617.3794719431689919207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: dennis
+repo: pub/scm/linux/kernel/git/dennis/percpu
 changes:
+  - ref: refs/heads/for-5.4
+    old: a13e0ad8121693e4d949d5a423b0e69b65007a36
+    new: 163fa23435cc9c705a71001d4aa15f3f945554a1
   - ref: refs/heads/for-next
-    old: 677717fbd4b020404bf7cbaf4fd00c51f52abdaa
-    new: a7a9250e18b3a6f4243acae4e9be6f455a46effe
-  - ref: refs/heads/xfs-5.3-merge
-    old: 677717fbd4b020404bf7cbaf4fd00c51f52abdaa
-    new: a7a9250e18b3a6f4243acae4e9be6f455a46effe
-  - ref: refs/tags/xfs-5.3-merge-8
-    old: 0000000000000000000000000000000000000000
-    new: b3d2f033e3a28b1805c38847ee717d1c894ef0dd
+    old: f264ec1244d10a428dd74d18c277aef0554a2e43
+    new: e0afe6d4d12ca2106af0c2f8417b384094be355c
