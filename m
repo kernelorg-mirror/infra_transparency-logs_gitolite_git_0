@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Fri, 05 Jul 2019 03:04:27 -0000
-Message-Id: <160435320805.22617.5029002449827606886@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Fri, 05 Jul 2019 03:23:38 -0000
+Message-Id: <160435320812.22617.3723906346554039458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/stable/v4.4.y/spectre
-    old: 900dafb90db1357d68ddc6702dc4555727cafa10
-    new: 6a70fca739422e5a5d386036d68e37829e019496
+  - ref: refs/tags/usb-ci-v5.3-rc1
+    old: 034252e37b313083002e1cb13b4b5d0b6d926b4c
+    new: 71a05cacf59ea989053ac9f0f928aaf2864097d7
