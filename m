@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sat, 06 Jul 2019 15:11:25 -0000
-Message-Id: <160435322719.22617.3846257286264139571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Sat, 06 Jul 2019 15:29:02 -0000
+Message-Id: <160435322729.22617.16783002333897827828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: b3af2fb42170eaa177f8d7486b7e311381bb9167
-    new: 9a74c745c68904c3a7ff2d3a7f385593090780a1
+  - ref: refs/heads/xfs-5.3-merge
+    old: a7a9250e18b3a6f4243acae4e9be6f455a46effe
+    new: 036f463fe15db26c2d90724203e4a7ea8f9b8580
+  - ref: refs/tags/xfs-5.3-merge-10
+    old: 0000000000000000000000000000000000000000
+    new: 50dd84dd5466c423e1cef7a7fe74886b9efd4a32
+  - ref: refs/tags/xfs-5.3-merge-9
+    old: 0000000000000000000000000000000000000000
+    new: 14d747a984b722d5fdbc03387824861742ecedbe
