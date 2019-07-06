@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Sat, 06 Jul 2019 08:13:38 -0000
-Message-Id: <160435322435.22617.10735713344995916394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sat, 06 Jul 2019 08:29:41 -0000
+Message-Id: <160435322446.22617.17734359391211238830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 96646d2ac9cba8160f2d54378706edbfe845b0ac
-    new: f308de188f272040faa1147ffd6895f360d480f1
+  - ref: refs/heads/bleeding-edge
+    old: 1e2a4c9019eb53f62790fadf86c14a54f4cf4888
+    new: 4608e922009e1d6346c049bc816eb1073c9fc3ef
+  - ref: refs/heads/linux-next
+    old: 1e2a4c9019eb53f62790fadf86c14a54f4cf4888
+    new: 4608e922009e1d6346c049bc816eb1073c9fc3ef
+  - ref: refs/heads/testing
+    old: 1e2a4c9019eb53f62790fadf86c14a54f4cf4888
+    new: 4608e922009e1d6346c049bc816eb1073c9fc3ef
