@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sat, 06 Jul 2019 11:25:32 -0000
-Message-Id: <160435322616.22617.14518577997046323578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sat, 06 Jul 2019 13:03:32 -0000
+Message-Id: <160435322627.22617.483511141579406199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for-linus
-    old: 635ea16052484b5a5416f8acc58b8d2d558d4e70
-    new: 0dceaf7c798de953c74073cc77be40b7be49abbc
-  - ref: refs/heads/for-next
-    old: bade6be09b9535830b17b55bc751fa5bde85e958
-    new: a98429acadefc2b36611220f51659ecb3c1f35d2
+  - ref: refs/heads/kconfig
+    old: a94a48b1614118ea6898cf5d4340675f7f6cc976
+    new: baa23ec860920ebf3e897c4bbb3420a88ea80ec1
