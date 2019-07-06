@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/i3c/linux
-Date: Sat, 06 Jul 2019 07:24:15 -0000
-Message-Id: <160435322414.22617.8168047880856124379@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 06 Jul 2019 07:57:45 -0000
+Message-Id: <160435322425.22617.15501817530628179429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bbrezillon
-repo: pub/scm/linux/kernel/git/i3c/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/i3c/for-5.3
-    old: 0000000000000000000000000000000000000000
-    new: feea3939fa8670c707960d093f4950acef29dedc
+  - ref: refs/heads/timers/core
+    old: 042c79988172ec394d62ba762f09b77e14ecc5b6
+    new: 876d00da42ecd4e985e58faa6239f7ee7e01a8b1
