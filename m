@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Sun, 07 Jul 2019 14:55:21 -0000
-Message-Id: <160435323088.22617.4219320697322053287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+Date: Sun, 07 Jul 2019 16:11:25 -0000
+Message-Id: <160435323095.22617.10476240590609775451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
 changes:
-  - ref: refs/heads/for-next/pstore
-    old: a72920efb18faf8e700b6ef63a89f95de2e224d7
-    new: 0ac3735fce80e58b42e21af903e70d21bd489d6d
+  - ref: refs/heads/master
+    old: 19d712dd5be24710996937bd95923c3dbe7b095f
+    new: 33724ffbb2bf03ded06983e4973071ea74d9e815
