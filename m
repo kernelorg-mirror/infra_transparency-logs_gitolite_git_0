@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Sun, 07 Jul 2019 02:57:40 -0000
-Message-Id: <160435322878.22617.13727879289810454981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 07 Jul 2019 04:20:37 -0000
+Message-Id: <160435322885.22617.5634889104946808249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/next-testing
-    old: 33d39f8e06b4b893b9fe22dc0508bff3942a12cb
-    new: 286e47a07799b95d541ef95c906a3f70958dea13
+  - ref: refs/heads/kbuild
+    old: d9a7379becd60f07ff7cbdf4de2d0eedb9995d71
+    new: a7b357e73d1a9e4f6cf059abd6c2ace7ebfa4377
