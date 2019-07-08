@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Mon, 08 Jul 2019 13:38:59 -0000
-Message-Id: <160435324169.22617.4863778585439774578@gitolite.kernel.org>
+Date: Mon, 08 Jul 2019 13:39:27 -0000
+Message-Id: <160435324176.22617.8070951840237196540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,15 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/master
-    old: 88113963281c36b146c1edfe709efc46dd26628a
-    new: 787f7ebb531380687c0f0776df095a69e1947666
-  - ref: refs/tags/v5.2
+  - ref: refs/heads/renesas-arm64-dt-for-v5.4
     old: 0000000000000000000000000000000000000000
-    new: 14817899749faa879ecbeda203c73138c4d65e79
-  - ref: refs/tags/renesas-devel-2019-07-08-v5.2
+    new: cf2fe98db63feaca6aa92b6608796d2712c2a3ee
+  - ref: refs/heads/renesas-dt-bindings-for-v5.4
     old: 0000000000000000000000000000000000000000
-    new: 98d999a1e556a35f37bd2122b76c924894face93
+    new: 4a3ff97a723a45c2fcfd098999a67e0a876de848
+  - ref: refs/heads/renesas-soc-for-v5.4
+    old: 0000000000000000000000000000000000000000
+    new: c23651c70a1bcd57480c69648a5dbcc4afe0f82d
+  - ref: refs/heads/topic/renesas-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 0b6dc3fa04bd1c68a0033f995dc39dd618066c87
