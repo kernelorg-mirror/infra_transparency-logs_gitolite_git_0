@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 08 Jul 2019 11:59:52 -0000
-Message-Id: <160435323910.22617.13108716552608630775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 08 Jul 2019 12:01:25 -0000
+Message-Id: <160435323922.22617.11671744776992103153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 44673f081248472022173c5c8b1edd5bb6a59544
-    new: c903f49249a2b5fa8fc92c4021347c894d771dc7
+  - ref: refs/heads/testing/next
+    old: b2357839c56ab7d06bcd4e866ebc2d0e2b7997f3
+    new: 2bc8bb813cba6e699b29fd0b30720288866a5e5d
