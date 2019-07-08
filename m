@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/ubifs
-Date: Mon, 08 Jul 2019 18:59:10 -0000
-Message-Id: <160435324888.22617.2818159065674269470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 08 Jul 2019 19:02:01 -0000
+Message-Id: <160435324896.22617.6854021178843163587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/ubifs
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
   - ref: refs/heads/next
-    old: 4dd0481584d09221849ac8a3af4cd3cefd58c11e
-    new: 8009ce956c3d28022af6b122e50213ad830fc902
+    old: f4fb8a97dc903cc278feb45cff55622e25360b89
+    new: ee8a84c60bcc1f1615bd9cb3edfe501e26cdc85b
