@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Mon, 08 Jul 2019 14:50:06 -0000
-Message-Id: <160435324353.22617.14856995238020305551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 08 Jul 2019 14:56:53 -0000
+Message-Id: <160435324365.22617.5529106404087338504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: 21d4120ec6f5b5992b01b96ac484701163917b63
-    new: f3880a23564e3172437285ebcb5b8a124539fdae
+  - ref: refs/heads/wip/jgg-for-next
+    old: 1018f8e5380371660573c6055ba906ff7bbaa335
+    new: 0000000000000000000000000000000000000000
