@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 08 Jul 2019 12:23:15 -0000
-Message-Id: <160435323933.22617.8256736797779335213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
+Date: Mon, 08 Jul 2019 12:25:04 -0000
+Message-Id: <160435323944.22617.14626721046673102161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mbroz
+repo: pub/scm/linux/kernel/git/mbroz/linux
 changes:
-  - ref: refs/heads/x86-build-for-linus
-    old: f36e7495dd3990d6848e6d6703c78f1f17a97538
-    new: 87b61864d7ab2aec5c212ff18950d4972f0dfb4e
+  - ref: refs/tags/v5.2
+    old: 0000000000000000000000000000000000000000
+    new: 14817899749faa879ecbeda203c73138c4d65e79
+  - ref: refs/tags/v5.2-rc7
+    old: 0000000000000000000000000000000000000000
+    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
