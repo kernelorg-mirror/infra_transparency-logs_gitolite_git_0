@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Mon, 08 Jul 2019 08:26:44 -0000
-Message-Id: <160435323628.22617.4624493220890413732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 08 Jul 2019 08:46:29 -0000
+Message-Id: <160435323639.22617.9569767935391717173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-curr
-    old: 38211d42cf74a34c902768a432d3b15bcef5287a
-    new: 24a20b0a443fd485852d51d08e98bbd9d212e0ec
+  - ref: refs/heads/driver-core-testing
+    old: 0979cf95d201f7e9c7c060b96795f39733d2ed6e
+    new: c33d442328f556460b79aba6058adb37bb555389
