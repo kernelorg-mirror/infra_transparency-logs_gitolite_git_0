@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Mon, 08 Jul 2019 13:53:05 -0000
-Message-Id: <160435324184.22617.7949955846760052434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 08 Jul 2019 13:55:01 -0000
+Message-Id: <160435324191.22617.12799511409032115364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/master
-    old: c3ec002e633e25f6e0ce6f97346dd6f38afcbd6a
-    new: d2850ce0bdd772a85043b1f07af99205b96e6e2a
+  - ref: refs/tags/v4.20
+    old: 0000000000000000000000000000000000000000
+    new: 012caf0bb40788cf3c7b876bababe810007b9996
+  - ref: refs/tags/v5.0
+    old: 0000000000000000000000000000000000000000
+    new: cfb40dbadb669988d32ec0f4f716f541902c7895
+  - ref: refs/tags/v5.1
+    old: 0000000000000000000000000000000000000000
+    new: b0854f56c54832584b1173b997fa665328b50afd
+  - ref: refs/tags/v5.2
+    old: 0000000000000000000000000000000000000000
+    new: 14817899749faa879ecbeda203c73138c4d65e79
