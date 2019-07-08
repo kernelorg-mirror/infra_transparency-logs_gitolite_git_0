@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 08 Jul 2019 16:03:07 -0000
-Message-Id: <160435324652.22617.18195516796193504271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Mon, 08 Jul 2019 16:04:36 -0000
+Message-Id: <160435324659.22617.9594815974871547274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/x86-cleanups-for-linus
-    old: 15854edd193ae5d9daf8f50ce5f9f1724cebe344
-    new: 53b7607382b0b99d6ae1ef5b1b0fa042b00ac7f4
+  - ref: refs/heads/testing
+    old: 395a6eb5fd34e32cadb8c1fef8b9b598e8d8d5fb
+    new: 5231f09464a0ef3c5bb988ec19ef056a141a934e
