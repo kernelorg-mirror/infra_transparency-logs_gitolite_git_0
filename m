@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Mon, 08 Jul 2019 15:30:47 -0000
-Message-Id: <160435324559.22617.6190070970015702620@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 08 Jul 2019 15:33:23 -0000
+Message-Id: <160435324570.22617.3515164727244237678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/next
-    old: fbe48cf5597150c262a36b0e4f1d31a4373cab14
-    new: 1e0cf16cdad1ba53e9eeee8746fe57de42f20c97
+  - ref: refs/heads/scmi_updates
+    old: 4f6d2945c408c82cfe0b8620be857c7dc6ab43ea
+    new: b9b3540e4bbfb8b45667715c8ae3de40379e1335
