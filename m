@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Mon, 08 Jul 2019 15:22:15 -0000
-Message-Id: <160435324512.22617.8097940638964659510@gitolite.kernel.org>
+Date: Mon, 08 Jul 2019 15:22:21 -0000
+Message-Id: <160435324519.22617.14752074466821068175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: shemminger
 repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/master
-    old: d0272f5404773a60cbc17c2277affdbbf8d99c67
-    new: f6d3668b69c7fbbdf836e0c51da4adc78b43b0fa
+  - ref: refs/tags/vv5.2.0
+    old: 0000000000000000000000000000000000000000
+    new: 6c9b2293622c6a68e830e9f2d58811f7a2f82138
