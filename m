@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Tue, 09 Jul 2019 16:33:34 -0000
-Message-Id: <160435326162.22617.10612209679414368742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Tue, 09 Jul 2019 16:50:53 -0000
+Message-Id: <160435326169.22617.7427420055649452718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/pci/misc
-    old: 81cb4203a5fec7d3f8cf4f145e8e7077b2dcbc78
-    new: af3366308ea4c5473dfa5d2ace66b45cd3b1aec0
+  - ref: refs/heads/for-kernelci
+    old: f308de188f272040faa1147ffd6895f360d480f1
+    new: 0fe7e9d7d5a3126f97189fc3a97573904312ddeb
