@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Tue, 09 Jul 2019 16:29:08 -0000
-Message-Id: <160435326141.22617.14079959473382649184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Tue, 09 Jul 2019 16:30:25 -0000
+Message-Id: <160435326152.22617.8708155352594913433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/pci/dwc
-    old: 7e8ab1b268b1ab2d2956823f93c7f3c62b9c2b26
-    new: 381ed79c8655a40268ee7391f716edd90c5c3a97
+  - ref: refs/heads/ceph-inline-write
+    old: e0bd2cf3a9b10fc8f1cfb16d5c7f88f841008eda
+    new: 34e6ca64b902318ef5819bb9a733050bda765592
