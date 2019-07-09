@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Tue, 09 Jul 2019 09:21:01 -0000
-Message-Id: <160435325604.22617.3067408624662831917@gitolite.kernel.org>
+Date: Tue, 09 Jul 2019 09:24:07 -0000
+Message-Id: <160435325614.22617.7216607288281821865@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,18 @@ service: git-receive-pack
 user: pmladek
 repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/heads/for-linus
-    old: 0f46c78391e1348fe45af86a0cd52795726695af
-    new: 4ca96aa99f3e1e530f63559c0cc63ae186ecd677
+  - ref: refs/tags/printk-for-5.3
+    old: 0000000000000000000000000000000000000000
+    new: 797c3170ae7dd5754c4c0f88d58bb2a5844944f9
+  - ref: refs/tags/v5.2-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 311e1ea1b63dc428575270b9d4801e3e6f96457b
+  - ref: refs/tags/v5.2-rc2
+    old: 0000000000000000000000000000000000000000
+    new: ba4529a907755b8810bec37ba26a43fe8d9ac1b4
+  - ref: refs/tags/v5.2-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 98af7fc496808efe10b304e6c817ea300f8fb56b
+  - ref: refs/tags/v5.2-rc4
+    old: 0000000000000000000000000000000000000000
+    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
