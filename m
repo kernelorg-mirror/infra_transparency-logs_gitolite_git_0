@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 09 Jul 2019 11:41:46 -0000
-Message-Id: <160435325721.22617.141358345468665833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Tue, 09 Jul 2019 11:41:59 -0000
+Message-Id: <160435325731.22617.721305741313127871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: cohuck
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/auto-latest
-    old: ba1a1e6257c2241ec660bf22e4aad7dfb5e3e0e3
-    new: e3d33e9c91acb5ab38de0a35ea18c2c718432015
+  - ref: refs/heads/master
+    old: ed02130182ca53200c8a8cb823d543754c4b0e64
+    new: b89a97fe38f048cffffba996b3ab0f842954adda
