@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 09 Jul 2019 13:09:55 -0000
-Message-Id: <160435325957.22617.10798136730172433502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Tue, 09 Jul 2019 13:21:00 -0000
+Message-Id: <160435325967.22617.588951860237442166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 7a54f78d9387b75d8e64bac18e84cd65f639121f
-    new: 390d57728d8e6f7283030cb20d3b5459771a32f1
+  - ref: refs/remotes/origin/perf/pin
+    old: 0000000000000000000000000000000000000000
+    new: 35b749650cc72402ae47beb5e0048c36636a4002
