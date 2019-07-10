@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Wed, 10 Jul 2019 06:42:04 -0000
-Message-Id: <160435327120.22617.3983501692247691235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-cip
+Date: Wed, 10 Jul 2019 06:42:39 -0000
+Message-Id: <160435327131.22617.5075503586194956579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/iwamatsu/linux-cip
 changes:
-  - ref: refs/tags/net-next-mlx5-base-tag
-    old: 3d66e89504d27a91dfdebc5df19c2944668836b4
-    new: f81e23ee287e89df7fc04c5ef4bd8d8ccbb9643f
+  - ref: refs/heads/linux-4.4.y-cip
+    old: f70ae212791f2a559cc32ea0fc6f92f60b1c8fbb
+    new: e91775c849dca69ed51d5f0f0093a3573af71e13
