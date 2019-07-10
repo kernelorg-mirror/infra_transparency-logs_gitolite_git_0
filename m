@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Wed, 10 Jul 2019 20:55:18 -0000
-Message-Id: <160435328458.22617.5631998709288977495@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 10 Jul 2019 21:01:49 -0000
+Message-Id: <160435328467.22617.13300734010186448345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/erofs-outofstaging
+  - ref: refs/heads/master
+    old: 4b972a01a7da614b4796475f933094751a295a2f
+    new: e9a83bd2322035ed9d7dcf35753d3f984d76c6a5
+  - ref: refs/tags/v5.2
     old: 0000000000000000000000000000000000000000
-    new: 9a6478425a30ef5169e7c49c5a6b0e8a2efff135
+    new: 14817899749faa879ecbeda203c73138c4d65e79
