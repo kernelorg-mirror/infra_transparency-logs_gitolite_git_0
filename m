@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 10 Jul 2019 18:38:17 -0000
-Message-Id: <160435328332.22617.14031799801238863477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Wed, 10 Jul 2019 19:05:24 -0000
+Message-Id: <160435328340.22617.13108187818337724492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/timers/urgent
-    old: 510c12149954eb9db6a30c2b9f7526af71afb7a4
-    new: 0df1c9868c3a1916198ee09c323ca5932a0b8a11
+  - ref: refs/heads/ceph-uninline-race
+    old: 3a3a410fd8c1183c0c1348e9285c6381e57063f7
+    new: f5d3e038afc9ce6eae69027b639e20785fcb5ce3
