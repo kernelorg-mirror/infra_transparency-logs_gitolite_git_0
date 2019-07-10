@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 10 Jul 2019 22:02:03 -0000
-Message-Id: <160435328520.22617.12276997609326047390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 10 Jul 2019 22:02:40 -0000
+Message-Id: <160435328530.22617.13900241699200644200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/tags/gfs2-for-5.3
-    old: 0000000000000000000000000000000000000000
-    new: b0ca8fa7a20f287aa68b1e9b594901ac66a92912
+  - ref: refs/heads/master
+    old: 38099f75d6a5b8cfff1e088ced26b52f570158ff
+    new: b62691e8a9750a940e7344a16c8224db3d1e3d82
