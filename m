@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 10 Jul 2019 16:08:49 -0000
-Message-Id: <160435328278.22617.10208240543827807733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Wed, 10 Jul 2019 16:20:25 -0000
+Message-Id: <160435328289.22617.5637132892511457979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/perf/core
-    old: c3e78a3403dabcb7115c2fb7b538a1095d168cd5
-    new: 56789f3dc127d4f8c07ce2bb48629ba75e8ef16c
+  - ref: refs/tags/for_v5.3-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 4b89016d51fcf48f8092d39005e45b7b798252d1
