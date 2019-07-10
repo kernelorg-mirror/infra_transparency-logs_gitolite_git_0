@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 10 Jul 2019 10:43:52 -0000
-Message-Id: <160435327709.22617.17446191847776959171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 10 Jul 2019 10:45:15 -0000
+Message-Id: <160435327717.22617.3956756626283790451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/topic/bpw-check
-    old: e6f3f7e4dc76eb8d8a546dc66621a02c5c84f4ac
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pump-rt
-    old: 924b5867e7bd6a6a98014f0517b747465b108011
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi
+    old: 64372c0b7dcbc9ad08b1bad877ae8d8cddb62e45
+    new: 6cf7fb5a95dec9743f4bfd96f9ece580a355cdd1
+  - ref: refs/tags/acpi-5.3-rc1-2
+    old: 0000000000000000000000000000000000000000
+    new: 65833c073fa0fd685238be63b0835befcd82bd21
