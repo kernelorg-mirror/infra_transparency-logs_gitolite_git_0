@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Wed, 10 Jul 2019 20:25:26 -0000
-Message-Id: <160435328443.22617.14912804898521806196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 10 Jul 2019 20:50:07 -0000
+Message-Id: <160435328450.22617.17254108710633125249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/master
-    old: 3c9b46cf9ae15a9be98fc47e2080bd9494496246
-    new: b06815989179e0f153e44e4336290e655edce9a1
+  - ref: refs/heads/for-linus
+    old: 3a10f999ffd464d01c5a05592a15470a3c4bbc36
+    new: b49773e7bcf316f238f6709ad9e1999dcc3ed433
+  - ref: refs/heads/for-next
+    old: fa5659bcbc8be1be3d71ccc21ebc464fbfb4a4dc
+    new: b8b02e6f0e0e6899270ac42d43e1db1f46b1e7ba
