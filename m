@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 11 Jul 2019 13:48:28 -0000
-Message-Id: <160435329169.22617.10582400101008940512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Thu, 11 Jul 2019 14:35:13 -0000
+Message-Id: <160435329179.22617.6311276608258578644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/ceph-uninline-race
-    old: 18edb31c1d3bd6512f9291a96aaf6a2e58642234
-    new: 9b06dc9a29259628f03f05cd9f05f7ddae14af8d
+  - ref: refs/heads/master
+    old: c903f49249a2b5fa8fc92c4021347c894d771dc7
+    new: 357f3662b93f856780e1fc7f054caf772f8c0bf0
