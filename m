@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Thu, 11 Jul 2019 10:57:57 -0000
-Message-Id: <160435328936.22617.16743771790234114704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 11 Jul 2019 11:00:03 -0000
+Message-Id: <160435328943.22617.4756295719779983052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/linux-4.4.y-cip
-    old: 54a43ed2ddd9e6c7cd11b5d0304007abd5e9627b
-    new: 69d7bc3a0ae06d7acac2338200fe7d3dd985e094
+  - ref: refs/heads/rdma-next
+    old: 5a3c21eb0f6c2181188286c509e193a8a241a93d
+    new: a328567073698316f1f58dc5c2b3326b0d60b4c7
+  - ref: refs/heads/testing/rdma-next
+    old: 43406460d3d1804c154cd114578c12682417b3a6
+    new: e87d498b7525123e12aefcf75b98edaa8bb01ac6
+  - ref: refs/tags/mlx-next
+    old: 4c7d6dcd364843e408a60952ba914bb72bafc6cc
+    new: 85de5d53366f02dd0f81c9be8f435b27fb82b1f7
