@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
-Date: Thu, 11 Jul 2019 16:19:10 -0000
-Message-Id: <160435329351.22617.3543160386231849764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 11 Jul 2019 16:37:22 -0000
+Message-Id: <160435329362.22617.13911636158578441527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-bsp
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
   - ref: refs/heads/master
-    old: 6a19e34ad5285672703d18bec8cc93cd3debe7a5
-    new: 1d76a004d3a19367669b861559c1fbbf546b3065
+    old: e9a83bd2322035ed9d7dcf35753d3f984d76c6a5
+    new: 5450e8a316a64cddcbc15f90733ebc78aa736545
