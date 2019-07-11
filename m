@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 11 Jul 2019 08:36:44 -0000
-Message-Id: <160435328875.22617.11188232225230383894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Thu, 11 Jul 2019 08:39:33 -0000
+Message-Id: <160435328883.22617.14434763402323087535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/master
-    old: de02cf259b67707072973eea2efdd8afa9098e89
-    new: 721c1779e715a3ef33001c1563a6006e99dae09d
+  - ref: refs/heads/j1939-individual
+    old: c11343f141001c9c453a900ae3190dc16460b4fc
+    new: f459ed020571c8167c9e22c2f7b2c0aef1eb5277
