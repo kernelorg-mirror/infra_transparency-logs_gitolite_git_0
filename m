@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 11 Jul 2019 11:00:06 -0000
-Message-Id: <160435328950.22617.2514129207837106937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 11 Jul 2019 11:31:00 -0000
+Message-Id: <160435328957.22617.18184075079568651288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/queue-next
-    old: 9418cb585d7c27569d6dde1d74b582a67314af67
-    new: 7000bf4ea7bf833b36804a8ec9205bba457a6e07
-  - ref: refs/heads/queue-rc
-    old: 572a44a716742716e56108d27ebbee31a280b3ee
-    new: 46720f2f2711aea1bbc6986653746f0d15893244
+  - ref: refs/heads/rawhide
+    old: 9058fcbb21242b7f2eaf1da12cdf7bdbbc06d3a4
+    new: 4c8338850cac75b98a39c96605e2e0612e3ecc45
+  - ref: refs/tags/kernel-5.3.0-0.rc0.git2.1.fc31
+    old: 0000000000000000000000000000000000000000
+    new: 4c8338850cac75b98a39c96605e2e0612e3ecc45
