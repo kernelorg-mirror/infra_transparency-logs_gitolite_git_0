@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 11 Jul 2019 10:07:36 -0000
-Message-Id: <160435328921.22617.7487415346231900780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Thu, 11 Jul 2019 10:55:18 -0000
+Message-Id: <160435328929.22617.14714413223956654410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/ceph-uninline-race
-    old: 5540aec221da35adb5b6ec1c851d78c9d01ae804
-    new: 18edb31c1d3bd6512f9291a96aaf6a2e58642234
+  - ref: refs/heads/linux-4.19.y-cip
+    old: 5b7dee96a2b4fffe481be81edc72fd104ed047ab
+    new: bf193fc5207aaa58ab41cf6cb54d0f6e0b0756c6
