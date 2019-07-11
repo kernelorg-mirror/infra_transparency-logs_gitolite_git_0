@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Thu, 11 Jul 2019 14:38:31 -0000
-Message-Id: <160435329196.22617.3779300683461858374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Thu, 11 Jul 2019 14:41:37 -0000
+Message-Id: <160435329209.22617.10630790761244457764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/kconfig
-    old: baa23ec860920ebf3e897c4bbb3420a88ea80ec1
-    new: e3cd5136a4ecece6a7599a07add0dfb811a7f49d
+  - ref: refs/heads/master
+    old: 357f3662b93f856780e1fc7f054caf772f8c0bf0
+    new: 6c8a36ae1ba3f4ebc86e496fb9c961aeb3f12e28
