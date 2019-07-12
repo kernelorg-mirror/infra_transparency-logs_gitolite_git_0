@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Fri, 12 Jul 2019 21:20:46 -0000
-Message-Id: <160435331839.22617.16179693476314521517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Fri, 12 Jul 2019 21:29:44 -0000
+Message-Id: <160435331847.22617.8382836779497686318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/dev
-    old: d5bec9021f50f3d1e05aee3fe76160dc234c1735
-    new: 7080c9c0ee29053f0f34130f0efd96f9b824350f
+  - ref: refs/heads/linux-4.4.y-cip-rebase
+    old: f9492dcb8df7a133f66373036efb453b181555ef
+    new: ecb661433f37fc57347f323a380494b07fc066f6
