@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 12 Jul 2019 17:24:50 -0000
-Message-Id: <160435331489.22617.7423613254456048937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 12 Jul 2019 17:37:02 -0000
+Message-Id: <160435331501.22617.2116285948732691732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bgix
-repo: pub/scm/bluetooth/bluez
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: 721c1779e715a3ef33001c1563a6006e99dae09d
-    new: 47a07dd39d4ee2d14cf2e6b9a5a7ee8c2525aa67
+  - ref: refs/tags/kbuild-v5.3
+    old: 0000000000000000000000000000000000000000
+    new: 0c4ee6921367cd9f2119170d712791252da29703
+  - ref: refs/tags/kconfig-v5.3
+    old: 0000000000000000000000000000000000000000
+    new: 8bef9315b6baa0b575036974d06745c5ad94d3b4
