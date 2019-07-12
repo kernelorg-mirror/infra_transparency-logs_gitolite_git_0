@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Fri, 12 Jul 2019 03:35:36 -0000
-Message-Id: <160435330028.22617.5345865801474431915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Fri, 12 Jul 2019 03:38:25 -0000
+Message-Id: <160435330040.22617.1140537009899597521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/cpufreq/cleanup
-    old: 0000000000000000000000000000000000000000
-    new: ee8cf5fb4b4a01fdf9199037ff6d835b935cfd13
+  - ref: refs/heads/master
+    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
+    new: d7d170a8e357bd9926cc6bfea5c2385c2eac65b2
