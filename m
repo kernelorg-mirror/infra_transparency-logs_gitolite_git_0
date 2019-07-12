@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Fri, 12 Jul 2019 13:50:35 -0000
-Message-Id: <160435331062.22617.15390310330519629068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Fri, 12 Jul 2019 13:55:23 -0000
+Message-Id: <160435331069.22617.51956697774017880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-devel
+user: gor
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/renesas-arm64-dt-for-v5.4
-    old: cf2fe98db63feaca6aa92b6608796d2712c2a3ee
-    new: ed2648dd4d50a5d363a6b2e79613586ebe03da11
+  - ref: refs/heads/fixes
+    old: 11aff183225c5cf48fae074cd99d8f18ba84ed34
+    new: 9a159190414d461fdac7ae5bb749c2d532b35419
