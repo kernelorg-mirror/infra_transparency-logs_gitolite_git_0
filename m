@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Fri, 12 Jul 2019 16:17:43 -0000
-Message-Id: <160435331298.22617.6348230383443489433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Fri, 12 Jul 2019 16:37:44 -0000
+Message-Id: <160435331306.22617.13739882349001750661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/master
-    old: 47021f99504e6b98f9a02c93fe85231a4d3df3d7
-    new: e41252d00be587c12ef026f376aa4fa68eb54ecc
+  - ref: refs/heads/perf/urgent
+    old: 8b12b812f5367c2469fb937da7e28dd321ad8d7b
+    new: 3cb9f20820ae20dd19d1b4d3c9f7b371eaf78273
