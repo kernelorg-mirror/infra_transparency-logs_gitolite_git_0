@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
-Date: Fri, 12 Jul 2019 07:34:02 -0000
-Message-Id: <160435330380.22617.5305652253530477405@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
+Date: Fri, 12 Jul 2019 07:52:10 -0000
+Message-Id: <160435330387.22617.11214351325097916553@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/linux/kernel/git/mbroz/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux
 changes:
-  - ref: refs/heads/dm-cryptsetup
-    old: 52d928abc16fde3907a47ae9e05fecddd152c5b5
-    new: bea1d5d4bc8495d6ff59c0190fd67de993a79686
+  - ref: refs/heads/master
+    old: 0ecfebd2b52404ae0c54a878c872bb93363ada36
+    new: d7d170a8e357bd9926cc6bfea5c2385c2eac65b2
