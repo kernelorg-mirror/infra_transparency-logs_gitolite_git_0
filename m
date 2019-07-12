@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
-Date: Fri, 12 Jul 2019 06:56:58 -0000
-Message-Id: <160435330353.22617.9769920190711861346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Fri, 12 Jul 2019 06:57:25 -0000
+Message-Id: <160435330363.22617.10435044057285931539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/linux/kernel/git/mbroz/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
   - ref: refs/heads/master
-    old: 5ad18b2e60b75c7297a998dea702451d33a052ed
-    new: d7d170a8e357bd9926cc6bfea5c2385c2eac65b2
+    old: 593fdd4fb44ef2cbf4ec53ec2c6eb60eb079bb4c
+    new: cc95527cceb3d1aaadd5cc1cf601d466af2e53f2
+  - ref: refs/heads/next
+    old: 593fdd4fb44ef2cbf4ec53ec2c6eb60eb079bb4c
+    new: cc95527cceb3d1aaadd5cc1cf601d466af2e53f2
