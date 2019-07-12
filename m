@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Fri, 12 Jul 2019 17:37:02 -0000
-Message-Id: <160435331501.22617.2116285948732691732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 12 Jul 2019 17:37:31 -0000
+Message-Id: <160435331512.22617.11893433706037281507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/kbuild-v5.3
+  - ref: refs/tags/for-linus
+    old: fa707a7fddde189ea0bc04c63f3181198170ce7f
+    new: 1ef568a250b73aa2c9506f64548663b8d207edd1
+  - ref: refs/tags/tags/kvm-5.3-1
     old: 0000000000000000000000000000000000000000
-    new: 0c4ee6921367cd9f2119170d712791252da29703
-  - ref: refs/tags/kconfig-v5.3
-    old: 0000000000000000000000000000000000000000
-    new: 8bef9315b6baa0b575036974d06745c5ad94d3b4
+    new: 1ef568a250b73aa2c9506f64548663b8d207edd1
