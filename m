@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Fri, 12 Jul 2019 01:58:38 -0000
-Message-Id: <160435329959.22617.10244992836756931142@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Fri, 12 Jul 2019 02:03:11 -0000
+Message-Id: <160435329966.22617.6503734024521856404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 65dcd3bc30ecda90728cd8ceceebc028f7feb47b
-    new: f5de3c760fb3e9a1ddb07beabad99e2ab8b18cf1
+  - ref: refs/tags/mkp-scsi-fixes
+    old: f0c1d62fe8ff95a3b0917afaa8104b45de04e0aa
+    new: 7b8aaf411296fb13855a162f12732e5bc6b44b4e
