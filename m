@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 12 Jul 2019 09:04:22 -0000
-Message-Id: <160435330530.22617.15432595514159749667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 12 Jul 2019 09:11:09 -0000
+Message-Id: <160435330541.22617.16619244304305730629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/pinctrl-v5.3-1
-    old: 0000000000000000000000000000000000000000
-    new: ee2c8c31ad99e86046b6837ae73553273f0291fb
+  - ref: refs/heads/master
+    old: 71164b6baf2fa614a9b8e11b1658990d1e9eee02
+    new: e2251b2b8abcffc40eb41de20bb039a7b9900f4c
