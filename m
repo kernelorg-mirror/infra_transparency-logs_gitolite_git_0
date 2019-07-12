@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Fri, 12 Jul 2019 15:20:50 -0000
-Message-Id: <160435331150.22617.14455571521800264600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 12 Jul 2019 15:24:51 -0000
+Message-Id: <160435331157.22617.17270626585481896742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/v4.19.58-cip6
-    old: 0000000000000000000000000000000000000000
-    new: e9a5f71fb81c3e7d0008bbba1ab3d3283c82e3bf
+  - ref: refs/heads/master
+    old: 1ff2f0fa450ea4e4f87793d9ed513098ec6e12be
+    new: a131c2bf165684315f606fdd88cf80be22ba32f3
