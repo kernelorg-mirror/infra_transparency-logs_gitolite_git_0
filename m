@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 14 Jul 2019 17:58:25 -0000
-Message-Id: <160435333562.22617.2212617677862895346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Sun, 14 Jul 2019 18:17:16 -0000
+Message-Id: <160435333571.22617.7545593515410565791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: 7d059370d24a606227a6f1e96f30f2f334e0dcc5
-    new: 968c531cbe58290f7863fb6d3b6814db2c807a7b
+  - ref: refs/heads/fixes
+    old: 2cf51f85711c33a6ddce6683cc9adf8cb795ba63
+    new: c9c2c5b3b3e3e23dcb2e86c3cb69e6e580839574
