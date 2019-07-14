@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Sun, 14 Jul 2019 06:04:19 -0000
-Message-Id: <160435333014.22617.13546222749727017144@gitolite.kernel.org>
+Date: Sun, 14 Jul 2019 06:06:40 -0000
+Message-Id: <160435333025.22617.14279171345972978280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jpoimboe
 repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
   - ref: refs/heads/objtool-many-fixes
-    old: af65258d2df4f15e77c40a126d5966ed331ed0e6
-    new: f8aa4c385605b0e3218321e3b630a015fa5e7c91
+    old: f8aa4c385605b0e3218321e3b630a015fa5e7c91
+    new: 5e1fca552d371ed5d9ec5e57f9533bdd0d8ee818
