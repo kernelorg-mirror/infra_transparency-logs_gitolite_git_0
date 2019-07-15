@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Mon, 15 Jul 2019 17:22:42 -0000
-Message-Id: <160435334871.22617.1809763745820512424@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Mon, 15 Jul 2019 17:26:34 -0000
+Message-Id: <160435334880.22617.6495370660054031891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
-  - ref: refs/heads/pending-ath11k
-    old: 252475759069a40b7a11b8130b74546c057ae80e
-    new: 1ded2ad9422d9975f0ed0bb983b1bbff6c2b0a07
+  - ref: refs/heads/master
+    old: 12b7dddbc265fcb77e3ded3082854e8649553645
+    new: 968c531cbe58290f7863fb6d3b6814db2c807a7b
