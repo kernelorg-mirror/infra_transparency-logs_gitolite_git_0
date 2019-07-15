@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Mon, 15 Jul 2019 06:46:28 -0000
-Message-Id: <160435333956.22617.12028703211706318522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 15 Jul 2019 06:56:57 -0000
+Message-Id: <160435333963.22617.10677025705584588706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/j1939
-    old: 37c4c3bbb0cb337418557c18658c79ad02ac6515
-    new: ddef32a3cbd9274df18fa86ecc8e44f94dd13b75
+  - ref: refs/heads/for-linus
+    old: 0dcb4efb1095d0a1f5f681c2b94e98b009cc5d77
+    new: 2f235d92ac225361a9c653cb76c7ca8ef99621de
+  - ref: refs/heads/for-next
+    old: b89b889a326a7abf1c9ceef7ddbe06dbaf8c2520
+    new: 2f235d92ac225361a9c653cb76c7ca8ef99621de
+  - ref: refs/heads/master
+    old: acf6ffefebb4423935e7595413effe3153ec714c
+    new: df6262c93811daade5cd45a33c4fb5148df44b19
