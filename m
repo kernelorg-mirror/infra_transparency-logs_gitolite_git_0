@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Mon, 15 Jul 2019 17:19:32 -0000
-Message-Id: <160435334850.22617.17627557733256228191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Mon, 15 Jul 2019 17:20:03 -0000
+Message-Id: <160435334860.22617.3051368525304910520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
   - ref: refs/heads/master
-    old: b70d0fe9a4142bbc6d7c1a506c133657028829f9
-    new: ca79436afa43555092a01fb34b125b2cd792c4c0
+    old: e2c063c8970044033dac9cedc686db27008e4bb1
+    new: 7e4935ccc3236751e5fe4bd6846f86e46bb2e427
+  - ref: refs/heads/next
+    old: e2c063c8970044033dac9cedc686db27008e4bb1
+    new: 7e4935ccc3236751e5fe4bd6846f86e46bb2e427
