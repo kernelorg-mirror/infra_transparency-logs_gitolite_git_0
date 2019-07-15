@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Mon, 15 Jul 2019 07:18:09 -0000
-Message-Id: <160435333976.22617.5488643890102904252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 15 Jul 2019 07:45:48 -0000
+Message-Id: <160435333986.22617.1667003001842663545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/wip-luks2
-    old: f5ed1fac983b3041cf69ce4a6faffdeaae2f552b
-    new: 353382f3c691c3814b765933fcc63ae488f71d6a
+  - ref: refs/tags/mfd-next-5.3
+    old: 0000000000000000000000000000000000000000
+    new: 1b48105172aa33b673ac587a9af8a89cabd1cf96
