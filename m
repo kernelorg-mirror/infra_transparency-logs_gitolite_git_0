@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 15 Jul 2019 16:43:15 -0000
-Message-Id: <160435334798.22617.15512059540458537153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Mon, 15 Jul 2019 17:01:45 -0000
+Message-Id: <160435334808.22617.15559994164769861477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/for-linus
-    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
-    new: 5c274ca4cfb22a455e880f61536b1894fa29fd17
-  - ref: refs/tags/dmaengine-5.3-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 960c85b8d01e35ecda1e22340790cbd07722f384
+  - ref: refs/heads/iomap-5.3-merge
+    old: 53ff3ac994fecdbecd9a5968f9e00858d326fd51
+    new: 2d0ede6fe1080e471f0aebd6ddfed491b5e84fd9
+  - ref: refs/heads/iomap-for-next
+    old: 53ff3ac994fecdbecd9a5968f9e00858d326fd51
+    new: 2d0ede6fe1080e471f0aebd6ddfed491b5e84fd9
