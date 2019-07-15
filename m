@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Mon, 15 Jul 2019 17:20:03 -0000
-Message-Id: <160435334860.22617.3051368525304910520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 15 Jul 2019 17:22:42 -0000
+Message-Id: <160435334871.22617.1809763745820512424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/master
-    old: e2c063c8970044033dac9cedc686db27008e4bb1
-    new: 7e4935ccc3236751e5fe4bd6846f86e46bb2e427
-  - ref: refs/heads/next
-    old: e2c063c8970044033dac9cedc686db27008e4bb1
-    new: 7e4935ccc3236751e5fe4bd6846f86e46bb2e427
+  - ref: refs/heads/pending-ath11k
+    old: 252475759069a40b7a11b8130b74546c057ae80e
+    new: 1ded2ad9422d9975f0ed0bb983b1bbff6c2b0a07
