@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Tue, 16 Jul 2019 20:10:06 -0000
-Message-Id: <160435336797.22617.8532711756412489999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Tue, 16 Jul 2019 20:10:10 -0000
+Message-Id: <160435336808.22617.313455695490114288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/tags/arc-5.3-rc1
     old: 0000000000000000000000000000000000000000
-    new: 8438983b001f7704247e4fe84fad38749d37956a
+    new: 3eec06f1e9e58eec4457d13f8a0aa0ceee1f0c8a
