@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 16 Jul 2019 19:15:15 -0000
-Message-Id: <160435336649.22617.15055963610900618898@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 16 Jul 2019 19:19:42 -0000
+Message-Id: <160435336660.22617.6520477762632487672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-next
-    old: 730a95953b1f4816cc50793c2de1f339b4c2818c
-    new: 0aeb1def44169cbe7119f26cf10b974a2046142e
+  - ref: refs/heads/debugfs_cleanup
+    old: 8702d82d8de82f524b58def84446e3845319e22c
+    new: e1b58c1031e00b7530c136d770b15fff28fe127e
