@@ -1,16 +1,58 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Tue, 16 Jul 2019 09:24:27 -0000
-Message-Id: <160435336113.22617.5547782290924491093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Tue, 16 Jul 2019 09:28:40 -0000
+Message-Id: <160435336125.22617.9399610909788473945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/tags/rtc-5.3
+  - ref: refs/tags/v5.1
     old: 0000000000000000000000000000000000000000
-    new: 99b324f2c9657b597f98595b51c57a0350907b31
+    new: b0854f56c54832584b1173b997fa665328b50afd
+  - ref: refs/tags/v5.1-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 046cca6fd4d3017c1dc7463d795c706ca09724a6
+  - ref: refs/tags/v5.1-rc3
+    old: 0000000000000000000000000000000000000000
+    new: e40bc7462f998035ea03e93daab2e5b27ed22149
+  - ref: refs/tags/v5.1-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 1f3a6c30348e2205f75969e38c02f7d211fa01a9
+  - ref: refs/tags/v5.1-rc5
+    old: 0000000000000000000000000000000000000000
+    new: e55675cb6f80500a8aa6db808643f8b66a84bd38
+  - ref: refs/tags/v5.1-rc6
+    old: 0000000000000000000000000000000000000000
+    new: cd9f1e5b687b85a321f0a9c0bbf95eaf9b8a6b3d
+  - ref: refs/tags/v5.1-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 460ea0a56a22ae104fa81a09cd5e9e510cdc4d71
+  - ref: refs/tags/v5.2
+    old: 0000000000000000000000000000000000000000
+    new: 14817899749faa879ecbeda203c73138c4d65e79
+  - ref: refs/tags/v5.2-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 311e1ea1b63dc428575270b9d4801e3e6f96457b
+  - ref: refs/tags/v5.2-rc2
+    old: 0000000000000000000000000000000000000000
+    new: ba4529a907755b8810bec37ba26a43fe8d9ac1b4
+  - ref: refs/tags/v5.2-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 98af7fc496808efe10b304e6c817ea300f8fb56b
+  - ref: refs/tags/v5.2-rc4
+    old: 0000000000000000000000000000000000000000
+    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
+  - ref: refs/tags/v5.2-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 34781703e15434b965474c4b669b2eb603f3778f
+  - ref: refs/tags/v5.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
+  - ref: refs/tags/v5.2-rc7
+    old: 0000000000000000000000000000000000000000
+    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
