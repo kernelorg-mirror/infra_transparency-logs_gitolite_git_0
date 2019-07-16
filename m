@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 16 Jul 2019 05:44:45 -0000
-Message-Id: <160435336037.22617.9349945616154942023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Tue, 16 Jul 2019 06:03:25 -0000
+Message-Id: <160435336048.22617.11762290755539532550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/master
-    old: e689ed79e479fb754a28957a7a58218893d57cb1
-    new: 1438cde7c87cb5d59c4caa292f3d32e4ee06b763
-  - ref: refs/tags/next-20190716
-    old: 0000000000000000000000000000000000000000
-    new: a4771eb096caee993dfa6c8cfecc102b6b478eed
+  - ref: refs/heads/cpufreq/freq-constraint-pmqos
+    old: 0ea768e16623efc6143b278d86c1504521d7516a
+    new: 437a6b7e7876b6edee52f7ef829ee905b14d89a5
