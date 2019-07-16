@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 16 Jul 2019 02:10:02 -0000
-Message-Id: <160435335525.22617.12359150515754836022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 16 Jul 2019 02:49:16 -0000
+Message-Id: <160435335535.22617.6922710791180627816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: fec88ab0af9706b2201e5daf377c5031c62d11f7
-    new: be8454afc50f43016ca8b6130d9673bdd0bd56ec
+  - ref: refs/heads/debugfs_cleanup
+    old: 5e602f20f85d7c84dd7f94607eae398e48bdd7de
+    new: a0738df2bf14f1a7151465012ab48e55c317a4f6
