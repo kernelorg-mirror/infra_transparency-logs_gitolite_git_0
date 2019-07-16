@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Tue, 16 Jul 2019 04:06:32 -0000
-Message-Id: <160435335662.22617.16640869910730236390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-rt-devel
+Date: Tue, 16 Jul 2019 04:20:10 -0000
+Message-Id: <160435335669.22617.520830787410494487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/iwamatsu/linux-rt-devel
 changes:
-  - ref: refs/heads/cpufreq/cleanup
-    old: 1435f5d66bcbc29a03593e31c6149259c5b5c64b
-    new: 770b46d99e2fa88bc8cdfd95388374284c8b3cf8
+  - ref: refs/heads/linux-4.4.y-rt-devel
+    old: 0000000000000000000000000000000000000000
+    new: 5c8307cf2de08e9fa7a44aed5f29928dd2774e06
