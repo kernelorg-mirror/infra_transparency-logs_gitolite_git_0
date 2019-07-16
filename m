@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Tue, 16 Jul 2019 16:23:27 -0000
-Message-Id: <160435336476.22617.13781942370283502447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
+Date: Tue, 16 Jul 2019 16:23:40 -0000
+Message-Id: <160435336485.22617.5053999257724450900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: hubcap
+repo: pub/scm/linux/kernel/git/hubcap/linux
 changes:
-  - ref: refs/heads/master
-    old: d5e1db990fcce571a4af2434d6fc2b312d94b45e
-    new: 3461a0a02141b2612f2916e9250a430de41b0290
+  - ref: refs/tags/for-linus-5.3-ofs1
+    old: 0000000000000000000000000000000000000000
+    new: 30c28fdaa5fcba2aa158056b497811259bb3c05e
