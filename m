@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 16 Jul 2019 18:18:50 -0000
-Message-Id: <160435336588.22617.11387714544965057948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Tue, 16 Jul 2019 18:21:13 -0000
+Message-Id: <160435336599.22617.118103463363307086@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/for-linus
-    old: 174bc9941d7d1e8fceadd8fb91fb4ccc7ad01750
-    new: 9b955dd030c368fe2fa335f0b7c07f42081b20d0
-  - ref: refs/heads/for-next
-    old: 097ba891307c26edda3aa7a904429c3091ed4ed9
-    new: e571e17488d4ae77d17e372912bc15418726ddb2
+  - ref: refs/heads/for-5.4
+    old: 6915e81c014663b2d17368d69b3a2a9693fa1ac2
+    new: fd3e55797720797aa6b691b56a043b488c3494a7
