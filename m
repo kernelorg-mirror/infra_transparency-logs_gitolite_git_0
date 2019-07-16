@@ -1,31 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Tue, 16 Jul 2019 14:27:23 -0000
-Message-Id: <160435336368.22617.6177675127330720928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 16 Jul 2019 14:40:45 -0000
+Message-Id: <160435336381.22617.17716635830630741882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/master
-    old: 16d72dd4891fecc1e1bf7ca193bb7d5b9804c038
-    new: 9637d517347e80ee2fe1c5d8ce45ba1b88d8b5cd
-  - ref: refs/tags/v5.2
-    old: 0000000000000000000000000000000000000000
-    new: 14817899749faa879ecbeda203c73138c4d65e79
-  - ref: refs/tags/v5.2-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
-  - ref: refs/tags/v5.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 34781703e15434b965474c4b669b2eb603f3778f
-  - ref: refs/tags/v5.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
-  - ref: refs/tags/v5.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
+  - ref: refs/heads/pending-ath11k
+    old: e3291a0e5e94db3130426a3d08eee92a1d762ba1
+    new: 817452e4143d3485538379226b8b324055902a8f
