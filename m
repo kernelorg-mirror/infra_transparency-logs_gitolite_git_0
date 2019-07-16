@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 16 Jul 2019 08:05:45 -0000
-Message-Id: <160435336069.22617.1570989128730671028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 16 Jul 2019 08:22:26 -0000
+Message-Id: <160435336080.22617.578293703448227403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-linus
-    old: 2f235d92ac225361a9c653cb76c7ca8ef99621de
-    new: 4b4e0e32e4b09274dbc9d173016c1a026f44608c
-  - ref: refs/heads/for-next
-    old: 2f235d92ac225361a9c653cb76c7ca8ef99621de
-    new: 4b4e0e32e4b09274dbc9d173016c1a026f44608c
-  - ref: refs/heads/master
-    old: df6262c93811daade5cd45a33c4fb5148df44b19
-    new: 86d272f4adc68424056b23083ddbdd22fb3158fe
+  - ref: refs/heads/bleeding-edge
+    old: 9eb1b2216ddd83a349cf925dc8bc444ffe61482c
+    new: 16360401781855397ca045e0272c0918f825f4a0
+  - ref: refs/heads/linux-next
+    old: 7306bb5296f7b3346b10abce80897ddf18f393e1
+    new: b7ad0607bda82cc6cbf35e32e879b784cc3faaf4
+  - ref: refs/heads/pm-s2idle-rework
+    old: 0000000000000000000000000000000000000000
+    new: 80646626b02a49dc757555836cdf8556f60297c1
