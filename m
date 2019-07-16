@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 16 Jul 2019 14:50:02 -0000
-Message-Id: <160435336392.22617.8975366743442332844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 16 Jul 2019 15:08:40 -0000
+Message-Id: <160435336403.22617.8378271210671389635@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 787c79d6393fc028887cc1b6066915f0b094e92f
-    new: c56cbfae62b7d572c7994c927202d337633cc7d9
-  - ref: refs/heads/master
-    old: fec88ab0af9706b2201e5daf377c5031c62d11f7
-    new: 9637d517347e80ee2fe1c5d8ce45ba1b88d8b5cd
+  - ref: refs/tags/iomap-5.3-merge-3
+    old: 0000000000000000000000000000000000000000
+    new: 489d065f009d3d80d89ae4c8be0935784bcfdde0
+  - ref: refs/tags/v5.2
+    old: 0000000000000000000000000000000000000000
+    new: 14817899749faa879ecbeda203c73138c4d65e79
+  - ref: refs/tags/v5.2-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 34781703e15434b965474c4b669b2eb603f3778f
+  - ref: refs/tags/v5.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
+  - ref: refs/tags/v5.2-rc7
+    old: 0000000000000000000000000000000000000000
+    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
