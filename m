@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Wed, 17 Jul 2019 04:50:39 -0000
-Message-Id: <160435337112.22617.121156157546738420@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Wed, 17 Jul 2019 04:55:40 -0000
+Message-Id: <160435337119.22617.17754080869763637985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/cpufreq/freq-constraint-pmqos
-    old: 437a6b7e7876b6edee52f7ef829ee905b14d89a5
-    new: c0cbb7ce7a86ff23e7c09af036288d405945c730
+  - ref: refs/heads/for-linus-5.3a
+    old: 0000000000000000000000000000000000000000
+    new: 976634fb10b41c8521018f69afaaccc4d24d5f2d
