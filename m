@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
-Date: Wed, 17 Jul 2019 12:51:52 -0000
-Message-Id: <160435337355.22617.7408985467928325340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 17 Jul 2019 12:51:55 -0000
+Message-Id: <160435337366.22617.14980927376864546843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/linux/kernel/git/mbroz/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/dm-cryptsetup
-    old: 307a72783055071b5772f41cb1422aa6d0ec297d
-    new: acda9d973106c220f820cd22aede7deeb9f8e3b7
+  - ref: refs/heads/pending-ath11k
+    old: 817452e4143d3485538379226b8b324055902a8f
+    new: 2964864944bddb8241616cb2e2f824d86bb219b8
