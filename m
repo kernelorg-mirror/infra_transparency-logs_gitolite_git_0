@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
-Date: Wed, 17 Jul 2019 12:48:52 -0000
-Message-Id: <160435337344.22617.9981705612512874441@gitolite.kernel.org>
+Date: Wed, 17 Jul 2019 12:51:52 -0000
+Message-Id: <160435337355.22617.7408985467928325340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mbroz
 repo: pub/scm/linux/kernel/git/mbroz/linux
 changes:
-  - ref: refs/heads/master
-    old: 192f0f8e9db7efe4ac98d47f5fa4334e43c1204d
-    new: 0a8ad0ffa4d80a544f6cbff703bf6394339afcdf
+  - ref: refs/heads/dm-cryptsetup
+    old: 307a72783055071b5772f41cb1422aa6d0ec297d
+    new: acda9d973106c220f820cd22aede7deeb9f8e3b7
