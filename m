@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Wed, 17 Jul 2019 14:53:24 -0000
-Message-Id: <160435337599.22617.16982674880737093220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Wed, 17 Jul 2019 14:54:29 -0000
+Message-Id: <160435337608.22617.17528453136120752885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: holtmann
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/for-next
-    old: fc173761aeed6cd6cf850c768fdc76395bde8f7c
-    new: ac3287f3a9ad73ca72f32c09d933a0947804c447
+  - ref: refs/heads/master
+    old: b839b3150efdbfde0cf60b9629dcbf01f8fb0468
+    new: 9056c74157a34d06fda51737ccbdd7f3d9822202
