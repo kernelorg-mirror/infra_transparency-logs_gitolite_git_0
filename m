@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Wed, 17 Jul 2019 15:07:02 -0000
-Message-Id: <160435337626.22617.8566085836061267383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Wed, 17 Jul 2019 15:08:56 -0000
+Message-Id: <160435337635.22617.18237371547846904317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/mips_5.3
-    old: 0000000000000000000000000000000000000000
-    new: 242f3338e204dc97f7b5155b11cbcedd2cab2c07
+  - ref: refs/heads/next-fixes
+    old: 02252ea054b8c529406655e2e2f4fc60da5b28c9
+    new: 5560015d753751dd7cab021d0d4b1db784372050
