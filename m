@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Wed, 17 Jul 2019 01:11:52 -0000
-Message-Id: <160435336977.22617.9035432479193534477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 17 Jul 2019 01:31:48 -0000
+Message-Id: <160435336984.22617.12099012652941372999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/fchmodat4
-    old: 81b95c8d7a904813f29f4182adce7acf834cb59b
-    new: 1268415081d56b25cc2861b7ae31bc57e8f1585f
+  - ref: refs/heads/kbuild
+    old: fc173761aeed6cd6cf850c768fdc76395bde8f7c
+    new: 23c11f731ac514e902513ccf52f18e44d2c0b407
