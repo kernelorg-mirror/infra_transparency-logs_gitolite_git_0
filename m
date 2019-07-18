@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/konrad/swiotlb
-Date: Thu, 18 Jul 2019 00:25:33 -0000
-Message-Id: <160435338178.22617.14689348693395452897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 18 Jul 2019 00:44:57 -0000
+Message-Id: <160435338189.22617.9366919505823330052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/konrad/swiotlb
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-linus-5.2
-    old: 0000000000000000000000000000000000000000
-    new: 8492101e15f9e2d30ab3533563d94590bb01c09c
+  - ref: refs/heads/debugfs_cleanup
+    old: e1b58c1031e00b7530c136d770b15fff28fe127e
+    new: 88ff756ea1e770a5a0dab006b06b969c4cda7a24
