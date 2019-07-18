@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 18 Jul 2019 13:08:37 -0000
-Message-Id: <160435338708.22617.363735056488908868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Thu, 18 Jul 2019 13:18:50 -0000
+Message-Id: <160435338716.22617.17281822707778988029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: a1a8367098ac0b2ea43d6826cfed985abc53cda3
-    new: 7e62617188421d83ea79a27ef4e854b9270e5f57
-  - ref: refs/heads/queue-rc
-    old: b93106b9e389588e8d094f68a4b108d7aaaa423c
-    new: 9abdc2f635d9c0645f1e30e3ea4c06f4f046b780
+  - ref: refs/heads/fixes
+    old: 192f0f8e9db7efe4ac98d47f5fa4334e43c1204d
+    new: 03800e0526ee25ed7c843ca1e57b69ac2a5af642
+  - ref: refs/heads/master
+    old: 9637d517347e80ee2fe1c5d8ce45ba1b88d8b5cd
+    new: 22051d9c4a57d3b4a8b5a7407efc80c71c7bfb16
+  - ref: refs/heads/merge
+    old: 937bce6a0f32473cd3c5408c7d13c3bcc080d7d5
+    new: de74fecca6a4981321b4be70f72150fe84b5182d
+  - ref: refs/heads/next-test
+    old: f5a9e488d62360c91c5770bd55a0b40e419a71ce
+    new: 192f0f8e9db7efe4ac98d47f5fa4334e43c1204d
