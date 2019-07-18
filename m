@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 18 Jul 2019 12:25:10 -0000
-Message-Id: <160435338682.22617.7655097779802250483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 18 Jul 2019 12:28:52 -0000
+Message-Id: <160435338691.22617.14331896758084760167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/irq/gic-v3.1-ext-ranges
-    old: 191f4d96d575e0b90efbb0cc839596ac41edf98e
-    new: 7b2c577cb12845db4f748a0042478e0990df9f82
+  - ref: refs/heads/topic/hda-acomp
+    old: b9a4d3bd7414a7ee557f876307aede4bc7bcbe37
+    new: 60cacff734de5391898ac7c83a570918c8f92df4
