@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 18 Jul 2019 14:47:46 -0000
-Message-Id: <160435338771.22617.1620921835661747323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Thu, 18 Jul 2019 15:18:22 -0000
+Message-Id: <160435338780.22617.7680486066651196858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pjw
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/core/urgent
-    old: 8e144797f1a67c52e386161863da4614a23ad913
-    new: cac9b9a4b08304f11daace03b8b48659355e44c1
+  - ref: refs/heads/for-next
+    old: 0f327f2aaad6a87356cbccfa390d4d3b64d0d3b6
+    new: 2d69fbf3d01a5b71e98137e2406d4087960c512e
