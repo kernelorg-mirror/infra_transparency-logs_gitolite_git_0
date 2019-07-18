@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Thu, 18 Jul 2019 18:59:24 -0000
-Message-Id: <160435339119.22617.14629242357300428746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Thu, 18 Jul 2019 19:03:32 -0000
+Message-Id: <160435339127.22617.10032426576437119258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: pjw
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/for-greg/4.14-2
-    old: 6906ff50d9445706e27ae13f3ad46421ea0caa09
-    new: a9138eeb8dfa1b69bb5fe414c802f075753470ab
-  - ref: refs/heads/for-greg/5.2-2
-    old: f6d60619b1671b62e9c4d223554c18512bb0ca9f
-    new: 7bfc51c863e129bdc77309c5d211f0f2eddd2787
+  - ref: refs/tags/riscv/for-v5.3-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 40ae92d1005495f313cca1391daf47a457164c52
