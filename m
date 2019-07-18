@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Thu, 18 Jul 2019 11:19:38 -0000
-Message-Id: <160435338597.22617.12461042627696332433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Thu, 18 Jul 2019 11:27:39 -0000
+Message-Id: <160435338607.22617.6954411533342544573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/for-greg/4.14-2
-    old: bd0a57442fece28836df27e64a79666cd643cf9b
-    new: 6906ff50d9445706e27ae13f3ad46421ea0caa09
+  - ref: refs/heads/net-next-mlx4
+    old: 60f97516388a0fc63bcaf31a1cb81d22d4b765b4
+    new: 05872b6028b7a4251eba76f377b479882dc55183
