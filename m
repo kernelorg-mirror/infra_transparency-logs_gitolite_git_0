@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Fri, 19 Jul 2019 20:55:26 -0000
-Message-Id: <160435340799.22617.2893577222602433328@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/konrad/swiotlb
+Date: Fri, 19 Jul 2019 21:13:45 -0000
+Message-Id: <160435340807.22617.14622097422800257107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: konrad
+repo: pub/scm/linux/kernel/git/konrad/swiotlb
 changes:
-  - ref: refs/heads/fixes
-    old: 9191a72d70f41eda9a80f0ab81bf18e1c620a1e7
-    new: 8bb31074bc42bfde37e83336db0fc1163ed24971
+  - ref: refs/heads/for-linus-5.3
+    old: 0000000000000000000000000000000000000000
+    new: 4cdfb27ba80d29aa04bc340b2e4b59e9ae74004c
+  - ref: refs/heads/stable/for-linus-5.3
+    old: 0000000000000000000000000000000000000000
+    new: 4cdfb27ba80d29aa04bc340b2e4b59e9ae74004c
