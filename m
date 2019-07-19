@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Fri, 19 Jul 2019 13:49:07 -0000
-Message-Id: <160435340143.22617.824642771366022813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
+Date: Fri, 19 Jul 2019 13:49:41 -0000
+Message-Id: <160435340154.22617.774654160699848401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
 changes:
-  - ref: refs/heads/master
-    old: ebe1821635dd99f07c817179ee5358d27aab53c5
-    new: 3e67623ab5dda41dd2660616681d976c75922877
+  - ref: refs/tags/chromeos-4.19__release/core45-2019-07-19
+    old: 5cee813450625552e14c1bb2021278be7f8ca571
+    new: 0000000000000000000000000000000000000000
