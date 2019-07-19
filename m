@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 19 Jul 2019 14:01:56 -0000
-Message-Id: <160435340240.22617.6364159373268343944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
+Date: Fri, 19 Jul 2019 14:07:26 -0000
+Message-Id: <160435340251.22617.6625674787434637399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
 changes:
-  - ref: refs/tags/for-5.1-part1-tag
-    old: af52a4cf9cad9b49f22ade70f201292d3cbb1cc2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/for-5.1-part2-tag
-    old: 49aef6496afb1f4d4545b0a749b53cd03f350f22
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/chromeos-4.4__release/core43-159
+    old: 359e6f37b00f248a780302574213dfce3122ed1f
+    new: e3404b22efba63c26d43d16b41ecd164fc36f302
+  - ref: refs/tags/chromeos-4.4__release/core43-2019-07-19
+    old: 359e6f37b00f248a780302574213dfce3122ed1f
+    new: e3404b22efba63c26d43d16b41ecd164fc36f302
