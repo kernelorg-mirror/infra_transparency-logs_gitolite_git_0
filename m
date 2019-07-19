@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Fri, 19 Jul 2019 17:51:37 -0000
-Message-Id: <160435340486.22617.1518303454640870421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Fri, 19 Jul 2019 18:21:18 -0000
+Message-Id: <160435340494.22617.7162078723032587298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
+  - ref: refs/heads/for-next
+    old: f5de3c760fb3e9a1ddb07beabad99e2ab8b18cf1
+    new: 48507bd4510a78731506890901e4c53c4b13380d
   - ref: refs/heads/master
-    old: d035cc1b4e83e2589ea2115cdc2fa7c6d3693a5a
-    new: ca084842dac457538ea3068ce0bcab046e2024e7
+    old: f5de3c760fb3e9a1ddb07beabad99e2ab8b18cf1
+    new: 48507bd4510a78731506890901e4c53c4b13380d
+  - ref: refs/tags/v5.1.0
+    old: 0000000000000000000000000000000000000000
+    new: 260bfb2a6fbab5a6832c8e249b29b3c9e6f7d810
