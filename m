@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 19 Jul 2019 09:41:32 -0000
-Message-Id: <160435340024.22617.10343085267777701237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 19 Jul 2019 10:13:41 -0000
+Message-Id: <160435340031.22617.11212847046119569335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 49e6979e7e92cf496105b5636f1df0ac17c159c0
-    new: 771a081e44a9baa1991ef011cc453ef425591740
-  - ref: refs/heads/next
-    old: 49e6979e7e92cf496105b5636f1df0ac17c159c0
-    new: 771a081e44a9baa1991ef011cc453ef425591740
+  - ref: refs/heads/topic/hda-acomp
+    old: e649b3ad5a0875dd357dc22618fd0192637efaba
+    new: c4ff6d210cd092d3f8ac285e1e559778c186d409
