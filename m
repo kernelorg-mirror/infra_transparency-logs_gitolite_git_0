@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/konrad/swiotlb
-Date: Fri, 19 Jul 2019 21:13:45 -0000
-Message-Id: <160435340807.22617.14622097422800257107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/konrad/ibft
+Date: Fri, 19 Jul 2019 21:31:40 -0000
+Message-Id: <160435340815.22617.11799478435619064397@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: konrad
-repo: pub/scm/linux/kernel/git/konrad/swiotlb
+repo: pub/scm/linux/kernel/git/konrad/ibft
 changes:
   - ref: refs/heads/for-linus-5.3
     old: 0000000000000000000000000000000000000000
-    new: 4cdfb27ba80d29aa04bc340b2e4b59e9ae74004c
-  - ref: refs/heads/stable/for-linus-5.3
-    old: 0000000000000000000000000000000000000000
-    new: 4cdfb27ba80d29aa04bc340b2e4b59e9ae74004c
+    new: 94bccc34071094c165c79b515d21b63c78f7e968
