@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Fri, 19 Jul 2019 11:29:56 -0000
-Message-Id: <160435340064.22617.9350053782661247856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 19 Jul 2019 12:34:25 -0000
+Message-Id: <160435340071.22617.1169551719304271439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: b4c0bea460c94c4ebf799255d9f1e08103927db9
-    new: a9cf5916a9e0c7a5279dd88b3428fa39b38124ae
+  - ref: refs/heads/arm64/tsclock
+    old: 22732b2bda218421a201507dd658592266a1c99c
+    new: 145784b65b97f861ccae8a2c6e94cca0da99fab9
