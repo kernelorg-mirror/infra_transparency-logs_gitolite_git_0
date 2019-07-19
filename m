@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 19 Jul 2019 08:22:48 -0000
-Message-Id: <160435339975.22617.13047173421916621250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Fri, 19 Jul 2019 08:31:06 -0000
+Message-Id: <160435339985.22617.12697173170373320940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/topic/hda-acomp
-    old: 60cacff734de5391898ac7c83a570918c8f92df4
-    new: e649b3ad5a0875dd357dc22618fd0192637efaba
+  - ref: refs/heads/perf/lib
+    old: d50ade45e3034a7312cee0233911be2eb15cc9d8
+    new: 0000000000000000000000000000000000000000
