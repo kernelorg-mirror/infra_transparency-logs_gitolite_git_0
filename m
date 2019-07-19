@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 19 Jul 2019 14:35:04 -0000
-Message-Id: <160435340293.22617.6055844430827012522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 19 Jul 2019 14:36:37 -0000
+Message-Id: <160435340304.22617.4058162155664134224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/topic/hda-acomp
-    old: c4ff6d210cd092d3f8ac285e1e559778c186d409
-    new: 1d46a6d39ef14223c8d1ef2e21931cff5e7d9d0d
+  - ref: refs/heads/master
+    old: 65491453099437b07e84c07bd62b78f437ed2042
+    new: 3b13efed75e67da9c4d501bedd77a30052afa7be
