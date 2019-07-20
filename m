@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sat, 20 Jul 2019 20:02:22 -0000
-Message-Id: <160435341458.22617.12533096733536143554@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Sat, 20 Jul 2019 20:06:17 -0000
+Message-Id: <160435341469.22617.11606309470648197173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/master
-    old: abdfd52a295fb5731ab07b5c9013e2e39f4d1cbe
-    new: f1a3b43cc1f50c6ee5ba582f2025db3dea891208
+  - ref: refs/tags/mac80211-for-davem-2019-07-20
+    old: 0000000000000000000000000000000000000000
+    new: 30f0eec62ddcd0f60fe90c2543824782c876e79e
