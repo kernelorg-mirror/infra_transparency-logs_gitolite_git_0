@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Sun, 21 Jul 2019 17:43:06 -0000
-Message-Id: <160435342174.22617.10983044370174816914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 21 Jul 2019 18:11:40 -0000
+Message-Id: <160435342185.22617.3649336405846925127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/erofs-outofstaging
-    old: 43c51c596eaed31210f853ddb66890a3c544bdf9
-    new: d01b8615f6f057da1ac18075037f89ff4ce55226
+  - ref: refs/heads/testing
+    old: eb7ecb5192b2dcf2992f39156aacf72f6e78eae3
+    new: c7fdc77960fa8543afda6e6a8b46f77e37a68c0c
