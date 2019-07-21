@@ -1,34 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sun, 21 Jul 2019 23:05:11 -0000
-Message-Id: <160435342317.22617.607721241722768941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Sun, 21 Jul 2019 23:05:26 -0000
+Message-Id: <160435342327.22617.5782450244485598477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/master
-    old: 249155c20f9b0754bc1b932a33344cfb4e0c2101
-    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-  - ref: refs/tags/v5.2
+  - ref: refs/heads/locks-5.4
     old: 0000000000000000000000000000000000000000
-    new: 14817899749faa879ecbeda203c73138c4d65e79
-  - ref: refs/tags/v5.2-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
-  - ref: refs/tags/v5.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 34781703e15434b965474c4b669b2eb603f3778f
-  - ref: refs/tags/v5.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
-  - ref: refs/tags/v5.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
-  - ref: refs/tags/v5.3-rc1
-    old: 0000000000000000000000000000000000000000
-    new: cc8d7c0499f1b15ae71a54981dd1b441888b0e08
+    new: 9a20ab6507a86e79b13c2c88a32ea2bbcb176483
