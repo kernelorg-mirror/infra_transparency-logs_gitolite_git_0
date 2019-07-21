@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 21 Jul 2019 17:00:42 -0000
-Message-Id: <160435342122.22617.9964030211611745148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Sun, 21 Jul 2019 17:15:22 -0000
+Message-Id: <160435342131.22617.8308768356541877666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
-  - ref: refs/heads/master
-    old: 968c531cbe58290f7863fb6d3b6814db2c807a7b
-    new: 69c6da403991e9ebbcfee29e80a831079f817cf0
+  - ref: refs/tags/v2.10
+    old: 0000000000000000000000000000000000000000
+    new: 1379ca7c31c1a20b50f2c4793f99308d72874cb6
