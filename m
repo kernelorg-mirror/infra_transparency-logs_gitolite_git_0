@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Mon, 22 Jul 2019 00:01:59 -0000
-Message-Id: <160435342391.22617.8700059645819681736@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 22 Jul 2019 00:55:50 -0000
+Message-Id: <160435342399.22617.18323310039104893867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/erofs-outofstaging
-    old: c2423124c7a01c4d7ef87e0cfe627b71e3e7e43c
-    new: 8b0d6a71e6cf6c2b4b9e6275dc43e21145d0bba5
+  - ref: refs/heads/master
+    old: 798b82ae691d2cf0d7b158ba4fecbd6e8b1e4d4f
+    new: 5a254086ad9c10324e90c163842d2144c2f3c64b
