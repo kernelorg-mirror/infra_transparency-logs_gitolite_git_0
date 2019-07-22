@@ -1,16 +1,115 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Mon, 22 Jul 2019 17:31:24 -0000
-Message-Id: <160435345140.22617.540421621577670085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Mon, 22 Jul 2019 17:38:49 -0000
+Message-Id: <160435345147.22617.12366477175036108307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/tags/v5.3-rc1
-    old: 0000000000000000000000000000000000000000
-    new: cc8d7c0499f1b15ae71a54981dd1b441888b0e08
+  - ref: refs/heads/clk-allwinner
+    old: 11f6c2307caee89370d7752eb6f404f1ed73faaf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-at91
+    old: ecbcc2aa655744363647b91dee09096918e41eaf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-bcm
+    old: 789bc177f828d37506ee11a92ff88e3065d572d7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-bcm63xx
+    old: 1c099779c1e2e8e0e10cdb2aecd4b35f428e9f00
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-bulk-optional
+    old: 179175d389c7aad4c7b7276f772d04cfc92864b1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-debugfs
+    old: e5e89247a74bf35f0bbfd180a46f5bf75c086885
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-docs
+    old: 65e2218d10064d1143572584251f8599dd09290a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-fixes
+    old: 74684cce5ebd567b01e9bc0e9a1945c70a32f32f
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+  - ref: refs/heads/clk-imx
+    old: 76b77f1dbb16b89b8fca18d51ccee77433a3bde0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-ingenic
+    old: 4abf9adc12c6ed4df158029a7381a0004d10117a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-kirkwood
+    old: 88aa7af9c180381d9612ebbb5c8b0b3f96514373
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-lochnagar
+    old: f9d3fb22ab27aaee8748480fe3fa8cc17875ee30
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-meson
+    old: afa88bdbf19314494415d622d50730b5d854dd91
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-mtk
+    old: 860690a93ef23b567f781c1b631623e27190f101
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-next
+    old: b1511f7a48c3ab28ae10b7ea1e9eae1481525bbe
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+  - ref: refs/heads/clk-pwm-duty
+    old: 4c34282fb7d7a1d47a4d901554b574ea6b256cd5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-gdsc-warn
+    old: f02fba3aa8feeee0a9f9c82c6db2ae9dda7825cd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-msm8998-gpu
+    old: 072a551fd5cff2329ad151c7c25b7958afc0f149
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom-qcs404-reset
+    old: e5bbbff5b7d7e76ccfe922a014ba628c558eff2f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qoriq
+    old: 78a5ba8f9126047ca2478fdbbd1d4ab4d97d30e6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-refactor
+    old: df095f996b8f39a0f968ea2060dcf65e95a65faf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-renesas
+    old: 5b68f22c3e1352f59b960ff5d69358f292c3b727
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-rockchip
+    old: 55692cedf3af29039381e3dbf1b598ab21709d1e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-rpi-cpufreq
+    old: e2bb18347c8e5c4187831f3700c380e3c759601a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-samsung
+    old: c0bc660c906821acfbfde9dbdea15e6d843d982a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-silabs
+    old: 3044a860fd09f02f5609449d93d8ea6084215768
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-simplify-provider.h
+    old: 1df379924304b687263942452836db1d725155df
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-socfpga
+    old: 16e3c572cdc91d7e26489f3be8338da936c08495
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-sprd
+    old: c974c48deeb969c5e4250e4f06af91edd84b1f10
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-tegra
+    old: e3527dca15c853daaacddc3f95461e8a02190114
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-ti
+    old: 0b88bc9292515550b4f7b30ac7d7ecd80f5bc1aa
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-unused
+    old: da642427bd7710ec4f4140f693f59aa8521a358c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-xgene-limit
+    old: ce9a1046434caee1d4c33a63712fdb18e6904a02
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
