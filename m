@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 22 Jul 2019 19:02:44 -0000
-Message-Id: <160435345344.22617.7687968273370637733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
+Date: Mon, 22 Jul 2019 19:03:03 -0000
+Message-Id: <160435345351.22617.8288419991218250051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: gustavoars
+repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
-  - ref: refs/heads/master
-    old: 6b95897c53c85942caf1bdfc49170e464d61396a
-    new: 049a81f9671c891a8806d44aa5d4db7e6afb78cc
+  - ref: refs/tags/Wimplicit-fallthrough-5.3-rc2
+    old: 0ec2fa2fbbec43dd6bb5aeacce9cb7259aaf5041
+    new: 0000000000000000000000000000000000000000
