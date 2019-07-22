@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 22 Jul 2019 16:23:22 -0000
-Message-Id: <160435345030.22617.3001765218254650932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Mon, 22 Jul 2019 16:34:40 -0000
+Message-Id: <160435345039.22617.17020537622575244639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/pidfd_no_waitid
-    old: 12bcadbe04956f46fae5c29c9f91bafb079c46cc
-    new: 66514a3834f4119db30449aef4fc50fb0efe298a
+  - ref: refs/heads/ceph-smutex
+    old: 0d3c1556f712085f35ddb5de42b0b6c96a800429
+    new: 5019a95ee016681fa3ebd4a9556fda1430bb112e
