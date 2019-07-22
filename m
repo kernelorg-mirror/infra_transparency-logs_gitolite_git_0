@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
-Date: Mon, 22 Jul 2019 16:54:33 -0000
-Message-Id: <160435345097.22617.11838342968391684130@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 22 Jul 2019 17:28:48 -0000
+Message-Id: <160435345104.22617.8184853563679175955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/fs/fscrypt/fscrypt
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/fsverity
-    old: 4f31b677d0fc4ddfd03137a15c51bce74c913d42
-    new: ca76a1e1ee8e5371c0c418b3e9d682b64c7ffc09
+  - ref: refs/heads/wip/jgg-for-rc
+    old: 0000000000000000000000000000000000000000
+    new: 3b8c9bb5d562fa2e247bd2b09bd7d2a95fa603b2
