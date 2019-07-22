@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 22 Jul 2019 21:45:05 -0000
-Message-Id: <160435345995.22617.2312364727192942960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Mon, 22 Jul 2019 21:45:03 -0000
+Message-Id: <160435346005.22617.14869368474332783213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/wip-fscrypt-key-mgmt-improvements
-    old: caabcb9f9c3e221bd2b8cfe44e4c03681726eef8
-    new: 90bc58fc8201a8d602738d8374a0b85be89e4df0
+  - ref: refs/heads/queue-rc
+    old: 52539de08856d937a4acb0dd8c61db3a6885d104
+    new: 34a240df58f90a8faa9f4fecd434aaf0537eb67a
