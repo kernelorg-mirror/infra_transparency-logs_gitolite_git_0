@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Mon, 22 Jul 2019 16:04:12 -0000
-Message-Id: <160435344963.22617.7679051242329225675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 22 Jul 2019 16:05:45 -0000
+Message-Id: <160435344974.22617.5802894129630995984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/drivers-for-5.4
-    old: 0000000000000000000000000000000000000000
-    new: cc8d7c0499f1b15ae71a54981dd1b441888b0e08
+  - ref: refs/heads/sched/urgent
+    old: 5733c4762c9a66fb35b31614bf3117eccefc8078
+    new: b8d3349803ba34afda429e87a837fd95a99b2349
