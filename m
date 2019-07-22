@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 22 Jul 2019 04:17:45 -0000
-Message-Id: <160435342720.22617.3859229286130153185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Mon, 22 Jul 2019 04:40:37 -0000
+Message-Id: <160435342731.22617.18001386654483214370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/misc
-    old: c6a3eb86c2bdebe1e98d691893fac361a07f3bff
-    new: e0a6fde5dedc3af961315c6fb589a6072d339ef1
+  - ref: refs/heads/fixes
+    old: 0ecfebd2b52404ae0c54a878c872bb93363ada36
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+  - ref: refs/heads/for-linus
+    old: 5c274ca4cfb22a455e880f61536b1894fa29fd17
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+  - ref: refs/heads/master
+    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+  - ref: refs/heads/next
+    old: 5c274ca4cfb22a455e880f61536b1894fa29fd17
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
