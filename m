@@ -1,25 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 22 Jul 2019 02:19:18 -0000
-Message-Id: <160435342494.22617.13346888863326468903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Mon, 22 Jul 2019 02:28:57 -0000
+Message-Id: <160435342502.22617.13943078724885970983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/hwmon
-    old: 5696e4aaabf2a6bae0fe8b4abf17fe17c2b03beb
-    new: 223b2b5030f370f219c23c2c4678b419a72434d9
-  - ref: refs/heads/hwmon-next
-    old: 9f7546570bcb20debfaa97bcf720fa0fcb8fc05a
-    new: 597e7626b83a574ae84ca5297262bd1f363dc118
+  - ref: refs/heads/fixes
+    old: 03800e0526ee25ed7c843ca1e57b69ac2a5af642
+    new: c7ce5fe9288c5692fa456a804cf5ea5976d842f1
+  - ref: refs/heads/fixes-test
+    old: 03800e0526ee25ed7c843ca1e57b69ac2a5af642
+    new: c7ce5fe9288c5692fa456a804cf5ea5976d842f1
   - ref: refs/heads/master
-    old: f1a3b43cc1f50c6ee5ba582f2025db3dea891208
+    old: 22051d9c4a57d3b4a8b5a7407efc80c71c7bfb16
     new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-  - ref: refs/tags/v5.3-rc1
-    old: 0000000000000000000000000000000000000000
-    new: cc8d7c0499f1b15ae71a54981dd1b441888b0e08
+  - ref: refs/heads/merge
+    old: de74fecca6a4981321b4be70f72150fe84b5182d
+    new: caa345f178ddec4eeb03a8f0d67531d8caacc6d4
