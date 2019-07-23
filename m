@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 23 Jul 2019 16:26:12 -0000
-Message-Id: <160435347564.22617.9662374472778360902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 23 Jul 2019 16:26:44 -0000
+Message-Id: <160435347573.22617.12240884586223105612@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 9cbd0d64180c71069d1b1afb5fd1d4dd790e05f8
-    new: 8798e2cd5202a830479fd806d523dd8b98f2c10f
+  - ref: refs/heads/fixes
+    old: e2e88325f4bcaea51f454723971f7b5ee0e1aa80
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
