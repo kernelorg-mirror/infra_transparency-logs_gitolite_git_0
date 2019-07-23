@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 23 Jul 2019 18:17:17 -0000
-Message-Id: <160435347929.22617.304577296697885542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 23 Jul 2019 18:19:02 -0000
+Message-Id: <160435347940.22617.2724269040093654049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/clk-fixes
-    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-    new: e1f1ae8002e4b06addc52443fcd975bbf554ae92
-  - ref: refs/heads/clk-next
-    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-    new: 03d7036efa4aa4a2ffbfd196fe716d8e1c532646
+  - ref: refs/heads/perf/core
+    old: c4a8e6c39d5b1861367d2e67d7021003f1922df9
+    new: 5bd9c10957b0ab05e612c9e78a7531dd3af86c22
