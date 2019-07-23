@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 23 Jul 2019 16:29:51 -0000
-Message-Id: <160435347600.22617.10650775742606695354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 23 Jul 2019 16:32:07 -0000
+Message-Id: <160435347608.22617.11985110907318288051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/pidfd_no_waitid
-    old: bcd1a237ae0e744419ea4ec91c9a27fc39e209a4
-    new: 68d574a6236fba87c33daf6519c51b2725aba77c
+  - ref: refs/heads/kvm-arm64/its-translation-cache
+    old: 8a1fd8465a6881215b3b4867ae134bf93271b2dd
+    new: 5dc232f42967e92fbc43f7fee5a85031734e3de8
