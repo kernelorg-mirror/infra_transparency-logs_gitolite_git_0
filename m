@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
-Date: Tue, 23 Jul 2019 18:45:24 -0000
-Message-Id: <160435347994.22617.5179164375182326723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 23 Jul 2019 18:45:50 -0000
+Message-Id: <160435348004.22617.5096559767434348474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/linux-3.16.y
-    old: cf2df8f10789ca4ad27ad0217332c2bfe6fe4c26
-    new: 8eb43aebcde79ccadf76d80f20d8b3e60663e940
   - ref: refs/heads/master
-    old: cf2df8f10789ca4ad27ad0217332c2bfe6fe4c26
-    new: 8eb43aebcde79ccadf76d80f20d8b3e60663e940
-  - ref: refs/tags/v3.16.71
-    old: 0000000000000000000000000000000000000000
-    new: 916e5ae07446eb12461cb995e220cbff366008de
+    old: 955315b0dc8c8641311430f40fbe53990ba40e33
+    new: 084323f62b0b976c9fd931d86c5d2553af5eb9f7
