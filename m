@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 23 Jul 2019 15:42:54 -0000
-Message-Id: <160435347440.22617.1085673538566636025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Tue, 23 Jul 2019 15:53:17 -0000
+Message-Id: <160435347451.22617.13112762988934093782@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/pidfd_no_waitid
-    old: 6c89d2eaf9994dfa3e6a7cbd4b4b8a56a29476d1
-    new: f1602f40e45be3b4588e633924716a541d6b441f
+  - ref: refs/heads/review-andy
+    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+    new: cfc1c34585492179e9e74a0b64d1be285646be67
