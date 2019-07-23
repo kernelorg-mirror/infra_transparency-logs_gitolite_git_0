@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 23 Jul 2019 16:18:15 -0000
-Message-Id: <160435347501.22617.15588473180418972095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 23 Jul 2019 16:19:18 -0000
+Message-Id: <160435347511.22617.6583142688893394455@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/pidfd_no_waitid
-    old: cfd64bbd5fd6406becbe11cb0711374f85f346a3
-    new: 6d3f80dac04cba8ff81ec269b44eee3c2402cade
+  - ref: refs/heads/afs-next
+    old: 1258af096fc68bacf1ebede6a9cf307e31911eb7
+    new: 579cb95f6d3a8f7db0ee361d6e8ed0c448c7a244
