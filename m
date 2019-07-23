@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 23 Jul 2019 11:23:33 -0000
-Message-Id: <160435347002.22617.16897303865402208300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 23 Jul 2019 11:29:08 -0000
+Message-Id: <160435347010.22617.12436993728977251952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/pidfd_no_waitid
-    old: 74f3f388b11b67075a81077225a9bd243ae4c2f7
-    new: 62f5c23249c35f342dec1836ff81f82700ecc947
+  - ref: refs/heads/for-5.3
+    old: 62ec3d13601bd626ca7a0edef6d45dbb753d94e8
+    new: 717dedb1dcee92788b81233aa0a221573c95daff
+  - ref: refs/heads/for-5.4
+    old: b6319b061ba279577fd7030a9848fbd6a17151e3
+    new: a789adae592e3d28ae87902c0012a8b11c96eb79
