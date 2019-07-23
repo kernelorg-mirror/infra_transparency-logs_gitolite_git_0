@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Tue, 23 Jul 2019 18:49:16 -0000
-Message-Id: <160435348021.22617.7490064984421290767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Tue, 23 Jul 2019 18:50:22 -0000
+Message-Id: <160435348028.22617.16008975494404451478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: 192f0f8e9db7efe4ac98d47f5fa4334e43c1204d
-    new: 038029c03e21be3bab44ff9d8005b51b597a5bf2
+  - ref: refs/heads/libxfs-5.2-sync
+    old: 0000000000000000000000000000000000000000
+    new: b0c2e33a55f1c076ce23abc6461a5aecaad47f6a
