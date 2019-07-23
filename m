@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Tue, 23 Jul 2019 19:00:27 -0000
-Message-Id: <160435348059.22617.9958102282603843771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Tue, 23 Jul 2019 19:01:20 -0000
+Message-Id: <160435348066.22617.16697875605072221116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/for-next
-    old: 60439711b69b893e84d5bab56de66f9433e68a30
-    new: 7d9d60bdfa45181e439b50bb067e97168b99f89e
+  - ref: refs/heads/v4.19-rt-rebase
+    old: 5c91c8aa215972d97ad25e9aab774b0532c088af
+    new: bfbf9b36800f945fc7bd6bf934e65b59831aa03d
+  - ref: refs/tags/v4.19.59-rt24
+    old: 0000000000000000000000000000000000000000
+    new: d49d1912e9788d7ace41eaf691f15cfb62b2e893
+  - ref: refs/tags/v4.19.59-rt24-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 907d6ea93938dc2823e02d9441b68db9af8340ff
