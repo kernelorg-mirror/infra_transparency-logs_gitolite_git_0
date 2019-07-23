@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 23 Jul 2019 07:19:22 -0000
-Message-Id: <160435346459.22617.8154846320892584258@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jth/linux
+Date: Tue, 23 Jul 2019 07:57:50 -0000
+Message-Id: <160435346468.22617.5007035237808215424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: jth
+repo: pub/scm/linux/kernel/git/jth/linux
 changes:
-  - ref: refs/heads/pidfd_no_waitid
-    old: 9507fd3f356d4b59fc5a90fe6e11934f8f75b164
-    new: c7b081ec9be3cf51e459e417371871615497cd2f
+  - ref: refs/heads/btrfs_xxhash64
+    old: 0000000000000000000000000000000000000000
+    new: 26104a6c2025fda7d12f5b4426ff255360daa3d4
