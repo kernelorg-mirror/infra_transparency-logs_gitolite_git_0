@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 23 Jul 2019 10:56:28 -0000
-Message-Id: <160435346924.22617.13294875812287002657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Tue, 23 Jul 2019 11:00:01 -0000
+Message-Id: <160435346932.22617.15205740995799225493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/pidfd_no_waitid
-    old: ef6bd0851afbf986a0289d7f0aab39998770fbd9
-    new: 3aa04e6c41f084f1e3bef32a50155ecdefe1628f
+  - ref: refs/heads/pending
+    old: 331e84c34ced93fabf42a63626581d9c5cc207ee
+    new: 0a47d19c74f6bc392bdd3370da4150282ada5538
+  - ref: refs/tags/iwlwifi-sent-for-review-2019-07-23
+    old: 0000000000000000000000000000000000000000
+    new: 0a47d19c74f6bc392bdd3370da4150282ada5538
