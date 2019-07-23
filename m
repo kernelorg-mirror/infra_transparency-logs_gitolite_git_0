@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Tue, 23 Jul 2019 18:29:36 -0000
-Message-Id: <160435347951.22617.16862174679664301658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dennis/percpu
+Date: Tue, 23 Jul 2019 18:30:21 -0000
+Message-Id: <160435347962.22617.5233032061248716674@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: dennis
+repo: pub/scm/linux/kernel/git/dennis/percpu
 changes:
-  - ref: refs/tags/v5.3-rc1
-    old: 0000000000000000000000000000000000000000
-    new: cc8d7c0499f1b15ae71a54981dd1b441888b0e08
+  - ref: refs/heads/for-5.4
+    old: 163fa23435cc9c705a71001d4aa15f3f945554a1
+    new: 5c6c595ca773b76b90ce889d0e5bfa44338520f8
