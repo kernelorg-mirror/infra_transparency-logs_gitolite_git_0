@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Wed, 24 Jul 2019 20:29:52 -0000
-Message-Id: <160435350965.22617.2899581634451201389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Wed, 24 Jul 2019 20:32:54 -0000
+Message-Id: <160435350972.22617.12118630938172729367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/tags/riscv/for-v5.3-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 1d0821bc20c70dec147d003250df1410f7db10f0
+  - ref: refs/heads/for-next
+    old: 7d9d60bdfa45181e439b50bb067e97168b99f89e
+    new: 20f149863d9a0c03ee8e8234d5c1d84e1fb14ddb
