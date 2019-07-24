@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Wed, 24 Jul 2019 12:55:01 -0000
-Message-Id: <160435349454.22617.16099255264883305522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-cip
+Date: Wed, 24 Jul 2019 13:04:36 -0000
+Message-Id: <160435349464.22617.12130151348219699475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/iwamatsu/linux-cip
 changes:
-  - ref: refs/heads/testing
-    old: fba76a58452694b9b13c07e48839fa84c75f57af
-    new: a97c433920d9585fed5154ac7464f8ced5848dfb
+  - ref: refs/heads/linux-4.19.y-cip
+    old: 632eadcee359afa64ac0c5ceb1aacbe2c68a3edd
+    new: 8db548b9e45526d771f4edc86c7665c403e8c57f
