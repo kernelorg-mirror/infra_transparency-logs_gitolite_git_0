@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-cip
-Date: Wed, 24 Jul 2019 13:04:36 -0000
-Message-Id: <160435349464.22617.12130151348219699475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 24 Jul 2019 13:11:12 -0000
+Message-Id: <160435349474.22617.18438276724902795284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/iwamatsu/linux-cip
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/linux-4.19.y-cip
-    old: 632eadcee359afa64ac0c5ceb1aacbe2c68a3edd
-    new: 8db548b9e45526d771f4edc86c7665c403e8c57f
+  - ref: refs/heads/wip-luks2
+    old: 5a25d8fe220e53eaff763e7650fd206e9e7e8fa0
+    new: b03549be4ce1099845edba0f14ed15c05316cdd0
+  - ref: refs/heads/wip-tokens
+    old: f55fe1bc288dba38c0228fe058ff70bba430628f
+    new: c8ca31c81a30a932ea5ccebe5bba8d641d39f136
