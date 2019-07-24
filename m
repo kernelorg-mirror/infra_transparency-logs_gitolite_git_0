@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Wed, 24 Jul 2019 17:58:44 -0000
-Message-Id: <160435350353.22617.5325603305925620851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 24 Jul 2019 18:16:20 -0000
+Message-Id: <160435350365.22617.13162546337959531649@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/fixes
-    old: 399ea57a4c8bc5fdb71a024a6870b5767b2ef6d8
-    new: 2e05ec4834f9bb7fe3575e4c48acebebfa1e24d9
+  - ref: refs/heads/for-linus
+    old: 607975b30db41aad6edc846ed567191aa6b7d893
+    new: 49c459d26dd3ceae885b5ba49e235b50814b7f03
+  - ref: refs/heads/master
+    old: 815d63850fb54fdeb382407ccd90b88ff91b8222
+    new: 79fd8c3c9ab6aa31de6d3bd872510c68f9b9b482
