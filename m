@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Wed, 24 Jul 2019 19:39:11 -0000
-Message-Id: <160435350791.22617.16446415563433837725@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-ktest
+Date: Wed, 24 Jul 2019 19:42:32 -0000
+Message-Id: <160435350800.22617.16687251370490377975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-ktest
 changes:
-  - ref: refs/tags/erofs_2019-07-25
-    old: aa3e2a6596b5bfc1788b84f38d7c7ddacf0748ad
-    new: db8785d5f51064f574ead68b9f4a7cf1534e8d39
+  - ref: refs/heads/for-next
+    old: d20f6b41b7c2715b3d900f2da02029dbc14cd60a
+    new: aecea57f84b0586b62c010bea946468d77f6bf0f
