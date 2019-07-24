@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Wed, 24 Jul 2019 11:59:05 -0000
-Message-Id: <160435349385.22617.11456291710093216645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Wed, 24 Jul 2019 11:59:09 -0000
+Message-Id: <160435349392.22617.5193327253113650737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
   - ref: refs/heads/master
-    old: 2091de2221e9640b2816c7896ece7c6cb1a108b7
-    new: 9f25e6fd0a66e9fca814e45c28bd97f3bc15c99f
+    old: d5c3a62d0bb9b763e9378fe8f4cd79502e16cce8
+    new: 15e830e90fde81b32c96490fb9ff1a26097609eb
