@@ -1,34 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Wed, 24 Jul 2019 14:37:05 -0000
-Message-Id: <160435349795.22617.13626683213827130454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 24 Jul 2019 14:42:35 -0000
+Message-Id: <160435349804.22617.10395354533154709827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/v5.2
-    old: 0000000000000000000000000000000000000000
-    new: 14817899749faa879ecbeda203c73138c4d65e79
-  - ref: refs/tags/v5.2-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 98af7fc496808efe10b304e6c817ea300f8fb56b
-  - ref: refs/tags/v5.2-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
-  - ref: refs/tags/v5.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 34781703e15434b965474c4b669b2eb603f3778f
-  - ref: refs/tags/v5.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
-  - ref: refs/tags/v5.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
-  - ref: refs/tags/v5.3-rc1
-    old: 0000000000000000000000000000000000000000
-    new: cc8d7c0499f1b15ae71a54981dd1b441888b0e08
+  - ref: refs/heads/master
+    old: 084323f62b0b976c9fd931d86c5d2553af5eb9f7
+    new: 3e3bb69589e482e0783f28d4cd1d8e56fda0bcbb
