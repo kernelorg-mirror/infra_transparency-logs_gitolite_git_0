@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Wed, 24 Jul 2019 21:11:55 -0000
-Message-Id: <160435351057.22617.5100634091346298968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 24 Jul 2019 21:12:49 -0000
+Message-Id: <160435351067.22617.6727921161420580227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/objtool-uaccess-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 5359166aad2d53f3145cd442d83d0e5115e0cd17
+  - ref: refs/heads/master
+    old: 92493a2f8a8d5a5bc1188fc71ef02df859ebd932
+    new: 2ec0a8909189cb801ded3428d66cdc1ea7e4578b
