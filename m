@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 25 Jul 2019 20:54:44 -0000
-Message-Id: <160435353990.22617.15389981785461225398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 25 Jul 2019 20:55:36 -0000
+Message-Id: <160435353997.22617.17270924083177704374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/queue-next
-    old: ca0f08bc8325d3d9961d17d7fda48c67ad3d7ccc
-    new: 92e66f95ca27565f8796f11785bbc1a3ef9c6798
+  - ref: refs/heads/dev-queue
+    old: d01a47f5083735f7f893a114fdb3a83d3e8a77f4
+    new: f3580d76dbb4ad8c9fd35f6610cc86aeae78a0f7
