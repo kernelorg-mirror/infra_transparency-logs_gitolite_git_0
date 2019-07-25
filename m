@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 25 Jul 2019 21:34:47 -0000
-Message-Id: <160435354146.22617.17694297360203843370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Thu, 25 Jul 2019 21:54:18 -0000
+Message-Id: <160435354158.22617.16717206768081937733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/v5.4-armsoc/dts32
-    old: 123643e5c40a9c7d77649e306ccb5b0354938d49
-    new: 4a11458611fb17b4f21e5e7b2f24445c00e900e1
-  - ref: refs/heads/v5.4-armsoc/dts64
-    old: 84ebd2da6d046781a67430cf3e6a138afe2ce15e
-    new: 5882d65c169152178e6fb2fa2e5e3a72fcb08248
+  - ref: refs/heads/for-next
+    old: e20cbd12bc6baf912bc552b4b60845dd98d22f9d
+    new: 3a3f5b14a49182d345a061eaff198aa22e7444c7
