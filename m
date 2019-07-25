@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux-fpga
-Date: Thu, 25 Jul 2019 20:51:39 -0000
-Message-Id: <160435353963.22617.8456702061263648574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 25 Jul 2019 20:51:48 -0000
+Message-Id: <160435353970.22617.16822977467921978113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdf
-repo: pub/scm/linux/kernel/git/mdf/linux-fpga
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-5.3
-    old: c3aefa0b8f54e8c7967191e546a11019bc060fe6
-    new: 7721f61d2e76095113824e2ed06ccc98fdc8f1d7
+  - ref: refs/heads/dev-queue
+    old: 2d30635fa6a16e9bf23b1628df5bdacf1f9dc57c
+    new: 5a6dd38e4121812c92a36ab3a0e8fbaecad9a630
