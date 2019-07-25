@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Thu, 25 Jul 2019 16:02:33 -0000
-Message-Id: <160435353380.22617.7620281324302765222@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 25 Jul 2019 16:20:27 -0000
+Message-Id: <160435353390.22617.6600308652323579274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/barriers
-    old: 8fbdcda8adf3fa0c9fa241dca0df5494fa7d4a8d
-    new: f78de82d355e21ab4826e99b5def112f4abf61b8
+  - ref: refs/heads/master
+    old: bed38c3e2dca01b358a62b5e73b46e875742fd75
+    new: 6789f873ed373319cbf83b56455baf00769bb79a
