@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 25 Jul 2019 13:48:10 -0000
-Message-Id: <160435353061.22617.6925525976392324904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Thu, 25 Jul 2019 13:48:58 -0000
+Message-Id: <160435353069.22617.4055709371698808071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/for-next/futex
-    old: 427503519739e779c0db8afe876c1b33f3ac60ae
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/mitigations
-    old: 4ad499c94264a2ee05aacc518b9bde658318e510
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/mmiowb
-    old: 9726840d9cf0d42377e1591263d7c1d9ae0988ac
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/timers
-    old: 0ea415390cd345b7d09e8c9ebd4b68adfe873043
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fixes
+    old: 5d6fb560729a5d5554e23db8d00eb57cd0021083
+    new: d105ef8120dd522c3233a1395ee0b318ed0929e8
+  - ref: refs/heads/next
+    old: 72503b25ee363827aafffc3e8d872e6a92a7e422
+    new: f4c255f1a747497a21748619d909cadabcfa060e
