@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Thu, 25 Jul 2019 17:28:24 -0000
-Message-Id: <160435353488.22617.14762176228613836601@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 25 Jul 2019 17:36:07 -0000
+Message-Id: <160435353498.22617.13228713542271830552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/ras/ras
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/edac-for-next
-    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-    new: 1c38bdc96941fcf8ce9c32d1c45eca5547abd45e
+  - ref: refs/tags/hwmon-for-v5.3-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 3cfb6414cb160a771a1a4a61323090a9e855888b
