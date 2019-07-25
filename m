@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Thu, 25 Jul 2019 01:50:47 -0000
-Message-Id: <160435351410.22617.5994796683057607169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 25 Jul 2019 03:10:06 -0000
+Message-Id: <160435351418.22617.3290046590676214786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/pidfd_clone_wait_pid
-    old: e2401f8849b997694d2196d72a4ba9b48bcf26e6
-    new: 6866ffd1738a0b27724d786925faea0d6ab2c370
+  - ref: refs/heads/untested.autofs
+    old: 0000000000000000000000000000000000000000
+    new: ff09297ec9964b3fe4bade77c92c75fde34fa8e9
