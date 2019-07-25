@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Thu, 25 Jul 2019 08:58:24 -0000
-Message-Id: <160435352243.22617.4368771682000501399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
+Date: Thu, 25 Jul 2019 09:00:15 -0000
+Message-Id: <160435352257.22617.3594859302320308067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/spdx
 changes:
-  - ref: refs/heads/xts-cts
-    old: 20ccda0c369fd17add2352461839de954d70f090
-    new: c3562fd486d16f3c4de9da9d9d1636ae28ed9248
+  - ref: refs/heads/spdx
+    old: c891f3b97964a07c5797569126c90a3865a6ba18
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
