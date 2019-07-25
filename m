@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 25 Jul 2019 15:13:24 -0000
-Message-Id: <160435353214.22617.2742132300177496373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 25 Jul 2019 15:19:57 -0000
+Message-Id: <160435353223.22617.15803418160691656059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 795130b31986e7dcb9682a37f962f49df5a25e82
-    new: 9beac3eac15249f51ad70dd47407e1213dd73f58
-  - ref: refs/heads/wip/jgg-for-rc
-    old: af0653d56657340a80622aeb96707f7fc8506225
-    new: c01bfdad73909fd3c511b562dfbb34087fc8bd64
+  - ref: refs/heads/pci
+    old: ac9f1ea607a601f02357e31215f9ef73b381139a
+    new: 1b47b37c33ec01ae1efc527f4c97f97f93723bc4
+  - ref: refs/tags/for_autotest
+    old: 319c0d5b91fc9477552fa8106ba502dffa0d475f
+    new: cc1f312ae2138eb67d1bc553452b1bc74fb4b383
+  - ref: refs/tags/for_autotest_next
+    old: 319c0d5b91fc9477552fa8106ba502dffa0d475f
+    new: cc1f312ae2138eb67d1bc553452b1bc74fb4b383
+  - ref: refs/tags/for_upstream
+    old: 319c0d5b91fc9477552fa8106ba502dffa0d475f
+    new: cc1f312ae2138eb67d1bc553452b1bc74fb4b383
