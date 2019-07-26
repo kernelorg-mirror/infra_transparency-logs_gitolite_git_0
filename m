@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 26 Jul 2019 22:36:51 -0000
-Message-Id: <160435356376.22617.9615958702045369698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 26 Jul 2019 22:39:03 -0000
+Message-Id: <160435356384.22617.9000294183601634575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/fscrypt-key-mgmt-improvements-v7
-    old: 0000000000000000000000000000000000000000
-    new: 7b4329a17097d763f511617bdccba859448c61f0
+  - ref: refs/heads/pu
+    old: be907049743e241b47b61c1f33f14957aba672d2
+    new: 96438211c6b6838546a3ab985d4a21234777261f
