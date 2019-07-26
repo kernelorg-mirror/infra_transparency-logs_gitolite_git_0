@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Thu, 25 Jul 2019 23:50:16 -0000
-Message-Id: <160435354511.22617.3133816726581754098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux-fpga
+Date: Fri, 26 Jul 2019 00:05:32 -0000
+Message-Id: <160435354518.22617.5177848250891780790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: mdf
+repo: pub/scm/linux/kernel/git/mdf/linux-fpga
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/heads/fixes
     old: 0000000000000000000000000000000000000000
-    new: 7671b33bcaa8c29633b86c6e0a4c24ea69c4f025
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
