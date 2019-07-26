@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-stable
-Date: Fri, 26 Jul 2019 20:16:07 -0000
-Message-Id: <160435356139.22617.12088475887928989671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Fri, 26 Jul 2019 20:22:17 -0000
+Message-Id: <160435356151.22617.11665855521486978545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-stable
+user: pjw
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/20190726-linux-xfs-4.19.y-v1
-    old: 0000000000000000000000000000000000000000
-    new: 591360d318aa0524b24d0d1794d7c4ba8eb23ffc
+  - ref: refs/heads/fixes
+    old: d91385a7bcfa445576b2fe20da143241fa37f3a1
+    new: 2f0f80fd9227c1c90abf92925f9c5b5d8e8e2c32
