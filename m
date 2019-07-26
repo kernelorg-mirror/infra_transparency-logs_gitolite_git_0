@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 26 Jul 2019 11:59:37 -0000
-Message-Id: <160435355199.22617.13221849521319877876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 26 Jul 2019 12:10:03 -0000
+Message-Id: <160435355207.22617.5295985989363817126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/fixes
-    old: 2085eeffbc6d012edfea405b26ef1b789db3d695
-    new: 19a1c4092e7ca1ad1a72ac5535f902c483372cd5
+  - ref: refs/heads/for-5.3
+    old: 72ea86391cd3249638fbef340b865c4bfa31465b
+    new: e51b69808b7ec06fc61f5a332f338d94b64b0537
