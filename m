@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Fri, 26 Jul 2019 21:05:48 -0000
-Message-Id: <160435356228.22617.17693979404868455634@gitolite.kernel.org>
+Date: Fri, 26 Jul 2019 21:05:59 -0000
+Message-Id: <160435356237.22617.8011677861079405183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,39 +11,6 @@ service: git-receive-pack
 user: mdesnoyers
 repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/tags/v5.2
-    old: 0000000000000000000000000000000000000000
-    new: 14817899749faa879ecbeda203c73138c4d65e79
-  - ref: refs/tags/v5.2-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 311e1ea1b63dc428575270b9d4801e3e6f96457b
-  - ref: refs/tags/v5.2-rc2
-    old: 0000000000000000000000000000000000000000
-    new: ba4529a907755b8810bec37ba26a43fe8d9ac1b4
-  - ref: refs/tags/v5.2-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 98af7fc496808efe10b304e6c817ea300f8fb56b
-  - ref: refs/tags/v5.2-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
-  - ref: refs/tags/v5.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 34781703e15434b965474c4b669b2eb603f3778f
-  - ref: refs/tags/v5.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
-  - ref: refs/tags/v5.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
-  - ref: refs/tags/v5.2.1
-    old: 0000000000000000000000000000000000000000
-    new: 4aca3390f9a55563097c28dd7c10348ca022ef70
-  - ref: refs/tags/v5.2.2
-    old: 0000000000000000000000000000000000000000
-    new: f6ebeb2ed6c0f9788fa4e30fe790e7b2c9e00f69
-  - ref: refs/tags/v5.2.3
-    old: 0000000000000000000000000000000000000000
-    new: 5ab129bdded4802ffefd8ef064e0a67aabcd95e1
-  - ref: refs/tags/v5.2.3-rseq-20190726
-    old: 0000000000000000000000000000000000000000
-    new: 7618fb4fe6069fb85f384e77488e53b5e6e8dca0
+  - ref: refs/heads/rseq/dev
+    old: 2ad992e483703a65a4b9415127b511fa99af9b47
+    new: 3f0d87376a1c65c151e74546628bddc4a4f8e15b
