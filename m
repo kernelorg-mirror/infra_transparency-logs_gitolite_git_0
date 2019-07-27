@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Sat, 27 Jul 2019 08:39:42 -0000
-Message-Id: <160435356575.22617.8202957364638544809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/i3c/linux
+Date: Sat, 27 Jul 2019 09:25:10 -0000
+Message-Id: <160435356584.22617.454139213658202975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: bbrezillon
+repo: pub/scm/linux/kernel/git/i3c/linux
 changes:
-  - ref: refs/heads/waitpid_p_pidfd
-    old: 426c38f97a44403cc1560ace8ad062afbc16a7ea
-    new: 6b832e0d666e73956f24228d1eb236d2a02aa4ab
+  - ref: refs/heads/i3c/next
+    old: ede2001569c32e5bafd2203c7272bbd3249e942e
+    new: 934d24a5e1508e73c0001afb54a3916e4270428f
