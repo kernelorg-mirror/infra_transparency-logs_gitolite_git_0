@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 27 Jul 2019 22:02:55 -0000
-Message-Id: <160435357010.22617.9062332508258165691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Sat, 27 Jul 2019 22:11:54 -0000
+Message-Id: <160435357017.22617.9856866617939427333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/locking-urgent-for-linus
-    old: 68d41d8c94a31dfb8233ab90b9baf41a2ed2da68
-    new: 6c11c6e3d5e9e5caf8686cd6a5e4552cfc3ea326
+  - ref: refs/heads/waitpid_p_pidfd
+    old: 2613c223c90a30ed906aeb67ae254505725a2f55
+    new: d986e6c1c8fc591465c5db652d58386b711a699b
