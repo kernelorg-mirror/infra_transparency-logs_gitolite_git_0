@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Sat, 27 Jul 2019 19:38:53 -0000
-Message-Id: <160435356834.22617.6692706440189359874@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Sat, 27 Jul 2019 19:53:22 -0000
+Message-Id: <160435356842.22617.14097643125474014520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/waitpid_p_pidfd_v1
-    old: 0000000000000000000000000000000000000000
-    new: 6b832e0d666e73956f24228d1eb236d2a02aa4ab
+  - ref: refs/heads/next
+    old: ce247c6c94ed2ab76fe64d0692cdbb5dab5ffc4a
+    new: dec49279153d534a12c9452580a2436c3d7f89fd
