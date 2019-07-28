@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 28 Jul 2019 09:28:46 -0000
-Message-Id: <160435357555.22617.13312666671522775982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Sun, 28 Jul 2019 09:31:42 -0000
+Message-Id: <160435357564.22617.4559995688720644935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/staging-linus
-    old: 8f9e86ee795971eabbf372e6d804d6b8578287a7
-    new: 09f6109ff4f8003af3370dfee0f73fcf6d20087a
+  - ref: refs/heads/ux500-thermal
+    old: b7f014666ce09d910d10f2ab83eb36d9f4c7f0f8
+    new: 43e5a1f86c86a0b3eafb2c220b50e5ce56f57521
