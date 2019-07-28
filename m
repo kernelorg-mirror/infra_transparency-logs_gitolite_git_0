@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 28 Jul 2019 12:25:51 -0000
-Message-Id: <160435357715.22617.16507375817250486613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sun, 28 Jul 2019 13:14:25 -0000
+Message-Id: <160435357726.22617.13883198019480978467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 69c6da403991e9ebbcfee29e80a831079f817cf0
-    new: ea7ab13c6190fe8b3e32ac735b5a9a682e936196
+    old: bed38c3e2dca01b358a62b5e73b46e875742fd75
+    new: a9815a4fa2fd297cab9fa7a12161b16657290293
