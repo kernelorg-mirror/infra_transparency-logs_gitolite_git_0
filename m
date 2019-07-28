@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Sun, 28 Jul 2019 08:34:15 -0000
-Message-Id: <160435357491.22617.655086051113631549@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 28 Jul 2019 08:52:39 -0000
+Message-Id: <160435357503.22617.12126942155313119428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/tags/for_linus
-    old: 6338f7fffd9d06359e3413331c84fd72f6ce5d02
-    new: 8271449ca57c16ad551551aef870fb8c49c10686
+  - ref: refs/tags/iio-fixes-for-5.3a
+    old: 0000000000000000000000000000000000000000
+    new: d127e5a5af0571e49a3cdda44c0011d2645a633d
