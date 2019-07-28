@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Sun, 28 Jul 2019 09:31:42 -0000
-Message-Id: <160435357564.22617.4559995688720644935@gitolite.kernel.org>
+Date: Sun, 28 Jul 2019 09:31:48 -0000
+Message-Id: <160435357573.22617.8797429348010370515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/ux500-thermal
-    old: b7f014666ce09d910d10f2ab83eb36d9f4c7f0f8
-    new: 43e5a1f86c86a0b3eafb2c220b50e5ce56f57521
+  - ref: refs/tags/ux500-dts-v5.4-1
+    old: 0000000000000000000000000000000000000000
+    new: c00ffe4ccff579e02ace11872b0b1f5b5f11902b
