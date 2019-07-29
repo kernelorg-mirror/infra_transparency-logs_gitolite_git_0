@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
-Date: Mon, 29 Jul 2019 06:29:46 -0000
-Message-Id: <160435358342.22617.4573251773203297349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Mon, 29 Jul 2019 06:31:09 -0000
+Message-Id: <160435358353.22617.10409821870406228743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/spdx
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/spdx-linus
-    old: 0ce38c5f929c83dff8ea805f6c6ef2eb97b66431
-    new: 609488bc979f99f805f34e9a32c1e3b71179d10b
+  - ref: refs/heads/dev-test
+    old: a633ed36a036ee0b7bd2d3240cc69cb1e8eade5c
+    new: 2032f8884252f91a1c195649535f6c234ff031cc
