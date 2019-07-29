@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 29 Jul 2019 12:39:40 -0000
-Message-Id: <160435358737.22617.18410902584143162596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
+Date: Mon, 29 Jul 2019 12:55:36 -0000
+Message-Id: <160435358748.22617.8523934747043625828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/heads/xts-cts
-    old: e2daf9423e975c584106357012b9b7afa59057e0
-    new: 560658c1f4c87be1f9541e7d86829b09526ca55d
+  - ref: refs/heads/erofs-outofstaging
+    old: 6191de7d7c70ea4015f5905a2cefd11c8f602fc5
+    new: fd206c024690d2b5685eb739af0dd51ff0b34f2d
