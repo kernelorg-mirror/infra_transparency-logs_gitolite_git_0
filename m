@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 29 Jul 2019 21:53:37 -0000
-Message-Id: <160435360094.22617.17286964954575092411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mce-test
+Date: Mon, 29 Jul 2019 22:01:39 -0000
+Message-Id: <160435360102.22617.2658286551278806532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: aegl
+repo: pub/scm/utils/cpu/mce/mce-test
 changes:
-  - ref: refs/heads/net-next-mlx5
-    old: fffb2e77ad63868daa91cfbedad8adff823b5202
-    new: e9002a1acb04ad8401627e99f1c82eb253dad2d2
+  - ref: refs/heads/master
+    old: 08ee5962fadfad11a256edcd92d7a71d55db6890
+    new: 3760e34c5e68b5b42437b3adf444d595eb2feb1e
