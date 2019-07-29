@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Mon, 29 Jul 2019 10:57:20 -0000
-Message-Id: <160435358623.22617.17472337901059551143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Mon, 29 Jul 2019 11:04:44 -0000
+Message-Id: <160435358630.22617.15116509295264811145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/next
-    old: 5206026404190125436f81088eb3667076e56083
-    new: 609488bc979f99f805f34e9a32c1e3b71179d10b
+  - ref: refs/heads/for-mfd-next
+    old: 7b94bdb4cf2b5120686b9d086d97505badbfd009
+    new: 4ff0eaf4eb98b45f0b6ae0813836c197b5b06d43
