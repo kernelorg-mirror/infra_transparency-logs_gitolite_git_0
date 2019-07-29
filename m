@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 29 Jul 2019 13:19:13 -0000
-Message-Id: <160435358806.22617.10543525033955980217@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 29 Jul 2019 13:56:45 -0000
+Message-Id: <160435358815.22617.6027276450152864396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/perf/urgent
-    old: 5c36ce9ec8528f836b07ed6c7ee2684991fb2e5a
-    new: 8aa259b10a6a759c50137bbbf225df0c17ca5d27
+  - ref: refs/heads/xts-cts
+    old: 560658c1f4c87be1f9541e7d86829b09526ca55d
+    new: 54be0839f1070152815d5518f3e596b715852281
