@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 29 Jul 2019 17:47:24 -0000
-Message-Id: <160435359424.22617.6750500074696603836@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 29 Jul 2019 17:56:35 -0000
+Message-Id: <160435359435.22617.7418219276628403550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for-next
-    old: 4bff6587eaecebc21a15a2a1a48b3c917ece3359
-    new: 0f4239aa45e0045ce640862b5531b46f4bb8e08b
+  - ref: refs/heads/kbuild
+    old: f294a9dea3f101194276314c13f69429acd7762e
+    new: 1a288d0d920dfb9747bbefc8d601a971885f470f
