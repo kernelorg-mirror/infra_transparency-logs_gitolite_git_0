@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 30 Jul 2019 12:14:44 -0000
-Message-Id: <160435360845.22617.17658985494142147833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 30 Jul 2019 12:16:28 -0000
+Message-Id: <160435360852.22617.6147893610574845584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: fe4e1de56639f1e6851ff8e47729f703a25dece4
-    new: 1d59ae9aa9201aa7ac2939aece2a1ec8447c82fb
+  - ref: refs/heads/for-next
+    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+    new: 0058eb589881056b49a4ba15dfa3f1b8db53991c
