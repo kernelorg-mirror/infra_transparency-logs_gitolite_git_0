@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Tue, 30 Jul 2019 20:42:57 -0000
-Message-Id: <160435362105.22617.18022298207183588501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Tue, 30 Jul 2019 20:51:16 -0000
+Message-Id: <160435362112.22617.8392436331089713877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
   - ref: refs/heads/for-next
-    old: e008227eb34fe14eb5fdb1ca2a07ac018dd9f22a
-    new: c1030cd456198a2c58f718c3c4b215698d635553
+    old: af7b65054952a9898534d966f2e548d7692b7016
+    new: be7fc2cc86170bea31e1db8d596f35df52254971
