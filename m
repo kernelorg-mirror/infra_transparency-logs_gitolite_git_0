@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Tue, 30 Jul 2019 05:56:50 -0000
-Message-Id: <160435360480.22617.15473297116775086529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 30 Jul 2019 06:26:38 -0000
+Message-Id: <160435360491.22617.843379891443511384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/boot-constraint
-    old: 6c019e8711d667c7c2c09c99207e841d0318425c
-    new: 36bf11e4bf62ed83d4843fe92110931a3dd462b3
+  - ref: refs/heads/master
+    old: 0610c6f1f8a302366aedb347d2e10995c0f9cf2a
+    new: fd6307c47f32b91f691bedd7ff451630c3a8f5c5
