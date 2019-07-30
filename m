@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 30 Jul 2019 15:53:27 -0000
-Message-Id: <160435361099.22617.17294962858855822685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Tue, 30 Jul 2019 16:03:06 -0000
+Message-Id: <160435361108.22617.11435944417492125467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/tty-testing
-    old: 97a3124ddf45396dded1a136ef6b529f5a3e5d81
-    new: a912275d322e1f76bbedac2805b7d359acf0cf6e
+  - ref: refs/heads/fixes
+    old: 609488bc979f99f805f34e9a32c1e3b71179d10b
+    new: 5241ab4cf42d3a93b933b55d3d53f43049081fa1
