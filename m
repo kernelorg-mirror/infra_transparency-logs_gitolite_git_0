@@ -1,16 +1,61 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Tue, 30 Jul 2019 05:25:42 -0000
-Message-Id: <160435360459.22617.1210427253508182080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sfr/next-fixes
+Date: Tue, 30 Jul 2019 05:39:33 -0000
+Message-Id: <160435360466.22617.17536073789565763726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/sfr/next-fixes
 changes:
-  - ref: refs/heads/for-next/kspp
-    old: 2ca60a92c9dd147e33de11fcec20300e50551d20
-    new: 50235e41ab354a558f4b1dfcc2d1b9bb07afb607
+  - ref: refs/heads/master
+    old: 15ade5d2e7775667cf191cf2f94327a4889f8b9d
+    new: e1f0e7b5fd7912c9390d4a77bc63a7e2a45c1e4e
+  - ref: refs/remotes/origin/master
+    old: 869e3305f23dfeacdaa234717c92ccb237815d90
+    new: 2a11c76e5301dddefcb618dac04f74e6314df6bc
+  - ref: refs/tags/v5.1
+    old: 0000000000000000000000000000000000000000
+    new: b0854f56c54832584b1173b997fa665328b50afd
+  - ref: refs/tags/v5.1-rc5
+    old: 0000000000000000000000000000000000000000
+    new: e55675cb6f80500a8aa6db808643f8b66a84bd38
+  - ref: refs/tags/v5.1-rc6
+    old: 0000000000000000000000000000000000000000
+    new: cd9f1e5b687b85a321f0a9c0bbf95eaf9b8a6b3d
+  - ref: refs/tags/v5.1-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 460ea0a56a22ae104fa81a09cd5e9e510cdc4d71
+  - ref: refs/tags/v5.2
+    old: 0000000000000000000000000000000000000000
+    new: 14817899749faa879ecbeda203c73138c4d65e79
+  - ref: refs/tags/v5.2-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 311e1ea1b63dc428575270b9d4801e3e6f96457b
+  - ref: refs/tags/v5.2-rc2
+    old: 0000000000000000000000000000000000000000
+    new: ba4529a907755b8810bec37ba26a43fe8d9ac1b4
+  - ref: refs/tags/v5.2-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 98af7fc496808efe10b304e6c817ea300f8fb56b
+  - ref: refs/tags/v5.2-rc4
+    old: 0000000000000000000000000000000000000000
+    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
+  - ref: refs/tags/v5.2-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 34781703e15434b965474c4b669b2eb603f3778f
+  - ref: refs/tags/v5.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
+  - ref: refs/tags/v5.2-rc7
+    old: 0000000000000000000000000000000000000000
+    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
+  - ref: refs/tags/v5.3-rc1
+    old: 0000000000000000000000000000000000000000
+    new: cc8d7c0499f1b15ae71a54981dd1b441888b0e08
+  - ref: refs/tags/v5.3-rc2
+    old: 0000000000000000000000000000000000000000
+    new: d450c62c027d1e6c171e3ac86011c226e396d2cf
