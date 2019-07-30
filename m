@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 30 Jul 2019 16:07:57 -0000
-Message-Id: <160435361116.22617.1726918610021314086@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
+Date: Tue, 30 Jul 2019 16:26:03 -0000
+Message-Id: <160435361126.22617.7259092064786056264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/ethtool
 changes:
-  - ref: refs/heads/pci
-    old: 22235bb609c18547cf6b215bad1f9d2ec56ad371
-    new: c8557f1b4873549fc231496f00003a9e5389c8dd
-  - ref: refs/tags/for_autotest
-    old: acf7707b37838b885fb5411bb344bfdd39cfe574
-    new: acca45c7038e18271a4db32ba15daee86dc536c6
-  - ref: refs/tags/for_autotest_next
-    old: acf7707b37838b885fb5411bb344bfdd39cfe574
-    new: acca45c7038e18271a4db32ba15daee86dc536c6
-  - ref: refs/tags/for_upstream
-    old: acf7707b37838b885fb5411bb344bfdd39cfe574
-    new: acca45c7038e18271a4db32ba15daee86dc536c6
+  - ref: refs/heads/master
+    old: 2bce6d9cb08eb05d32f5aa1a8b938e18061a55a2
+    new: 49d140193508135475b8927d536533b5232f4675
