@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Tue, 30 Jul 2019 16:44:47 -0000
-Message-Id: <160435361368.22617.14794019716028572449@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 30 Jul 2019 16:46:01 -0000
+Message-Id: <160435361375.22617.1620975373027328720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/fixes
-    old: 5241ab4cf42d3a93b933b55d3d53f43049081fa1
-    new: 492b048e0a53da0c99d49c02bf481cee7fd0c6fc
+  - ref: refs/heads/driver-core-linus
+    old: 46c42d844211ef5902e32aa507beac0817c585e9
+    new: ac43432cb1f5c2950408534987e57c2071e24d8f
