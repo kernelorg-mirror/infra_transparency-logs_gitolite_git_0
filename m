@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 30 Jul 2019 20:38:07 -0000
-Message-Id: <160435362096.22617.15746045422958510418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Tue, 30 Jul 2019 20:42:57 -0000
+Message-Id: <160435362105.22617.18022298207183588501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/master
-    old: 2a11c76e5301dddefcb618dac04f74e6314df6bc
-    new: 629f8205a6cc63d2e8e30956bad958a3507d018f
+  - ref: refs/heads/for-next
+    old: e008227eb34fe14eb5fdb1ca2a07ac018dd9f22a
+    new: c1030cd456198a2c58f718c3c4b215698d635553
