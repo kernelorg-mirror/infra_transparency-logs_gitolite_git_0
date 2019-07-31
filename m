@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Wed, 31 Jul 2019 11:30:06 -0000
-Message-Id: <160435363262.22617.8667975912624337731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 31 Jul 2019 11:30:26 -0000
+Message-Id: <160435363272.22617.16999367759488118442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 931c940fa5643d3d8cd62ba7bfa0c61077eb7b59
-    new: 82cb54856874b1b374f18420be013ff4057700a9
+  - ref: refs/heads/for-linus
+    old: a853c0a0b013af3fee0f028cff3c44e275ce9abd
+    new: 3630a287d13cb086434a2787bdccf13dccdacd4c
+  - ref: refs/heads/for-next
+    old: 43b84b2883b156fd668a6baafe3638d049dd58d5
+    new: 6b7c449ffaa0544e7e9742ea66789eb9a16072b5
