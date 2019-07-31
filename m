@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Wed, 31 Jul 2019 01:14:56 -0000
-Message-Id: <160435362497.22617.16248651477728320813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Wed, 31 Jul 2019 01:16:45 -0000
+Message-Id: <160435362506.22617.16883260812267596686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/maint
-    old: cfb073a4d4f37768b0be81660054044162dd8766
-    new: 7525e8bc125702baf480717fe67e111e5ebb63cc
-  - ref: refs/heads/master
-    old: cfb073a4d4f37768b0be81660054044162dd8766
-    new: 7525e8bc125702baf480717fe67e111e5ebb63cc
-  - ref: refs/heads/next
-    old: cfb073a4d4f37768b0be81660054044162dd8766
-    new: 7525e8bc125702baf480717fe67e111e5ebb63cc
+  - ref: refs/heads/testing
+    old: 3f267fd519154ce3ad993b5a8589ab9d2696fa27
+    new: 3194421692c239168226236c64857db7e85a32e3
