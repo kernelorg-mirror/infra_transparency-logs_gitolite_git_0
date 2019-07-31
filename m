@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 31 Jul 2019 10:05:46 -0000
-Message-Id: <160435363051.22617.4637185281880359235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Wed, 31 Jul 2019 10:06:12 -0000
+Message-Id: <160435363061.22617.12982972457811197347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/for_next
-    old: 5450e8a316a64cddcbc15f90733ebc78aa736545
-    new: 2ef23227a6914f1f6a4ba4720f0ea8f3f86670ac
+  - ref: refs/heads/gpio/for-next
+    old: d9e5ebac18a122f53ee87671f62d42b0d9e9a491
+    new: 61059b7048ee1d635673f3014ea9f7e3e4b1532f
