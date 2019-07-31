@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 31 Jul 2019 00:53:44 -0000
-Message-Id: <160435362485.22617.10112059951760635875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Wed, 31 Jul 2019 01:14:56 -0000
+Message-Id: <160435362497.22617.16248651477728320813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
+  - ref: refs/heads/maint
+    old: cfb073a4d4f37768b0be81660054044162dd8766
+    new: 7525e8bc125702baf480717fe67e111e5ebb63cc
   - ref: refs/heads/master
-    old: 5168afe6ef596eaf2ff7a533b780c79ce14445e4
-    new: 4010b622f1d2a6112244101f38225eaee20c07f2
-  - ref: refs/tags/v5.3-rc2
-    old: 0000000000000000000000000000000000000000
-    new: d450c62c027d1e6c171e3ac86011c226e396d2cf
+    old: cfb073a4d4f37768b0be81660054044162dd8766
+    new: 7525e8bc125702baf480717fe67e111e5ebb63cc
+  - ref: refs/heads/next
+    old: cfb073a4d4f37768b0be81660054044162dd8766
+    new: 7525e8bc125702baf480717fe67e111e5ebb63cc
