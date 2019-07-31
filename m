@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 31 Jul 2019 16:28:23 -0000
-Message-Id: <160435363965.22617.18375594298508969742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 31 Jul 2019 16:29:54 -0000
+Message-Id: <160435363973.22617.6120374576090807133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: f61b5d80bbfaa5820eddeb363b965c6e175974d0
-    new: 49d1c2e96b7891914c40702a379f1c4b936aae62
+  - ref: refs/heads/gmsl/bsp/v4.14/backporting
+    old: ae72478eee4ad9731a99683a7d6536d9e4b8220b
+    new: 825c3b7d6fd449c22efae9c6381b3c8510828d31
