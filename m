@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 31 Jul 2019 16:38:08 -0000
-Message-Id: <160435363984.22617.1594124915293809803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Wed, 31 Jul 2019 16:43:01 -0000
+Message-Id: <160435363994.22617.12646313148259254411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/gmsl/bsp/v4.14/backporting
-    old: 825c3b7d6fd449c22efae9c6381b3c8510828d31
-    new: 3a2019cdc67d51241cd3d7b3146f75750d965256
+  - ref: refs/heads/for_next
+    old: 2ef23227a6914f1f6a4ba4720f0ea8f3f86670ac
+    new: 56db1991690f076c2a7e3b2a226629cd10901690
