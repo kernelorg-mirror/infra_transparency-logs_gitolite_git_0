@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 01 Aug 2019 18:53:22 -0000
-Message-Id: <160435367213.22617.10995782904036151153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 01 Aug 2019 18:55:15 -0000
+Message-Id: <160435367223.22617.6022571993754186106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/queue-next
-    old: 10e1a09eeb5aafb25680543cdf6502899a84a369
-    new: 746dd1aa5da758b6f1fa61ad276d906db9086f5a
+  - ref: refs/heads/timers/core
+    old: 3a839db3eaeeef31520de45f3b078204d068e3d0
+    new: 08a3c192c93f4359a94bf47971e55b0324b72b8b
