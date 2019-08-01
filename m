@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Thu, 01 Aug 2019 20:26:34 -0000
-Message-Id: <160435367428.22617.611278287716469110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 01 Aug 2019 20:27:16 -0000
+Message-Id: <160435367435.22617.1754164841770217498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: 1efa087354310c026f629ed44140e77b60e36108
-    new: 18fb0118246971df669a66f5111b5deffcc17b41
+  - ref: refs/heads/i2c/for-next
+    old: 69cb9191be5a852e685eba09deebbc9ef4347722
+    new: 8928120661ac70d7bb23bc0b78c64ba9a21fde8a
