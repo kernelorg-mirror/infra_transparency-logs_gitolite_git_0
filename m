@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Thu, 01 Aug 2019 10:36:15 -0000
-Message-Id: <160435366243.22617.12149883317147541847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Thu, 01 Aug 2019 10:40:08 -0000
+Message-Id: <160435366254.22617.3410769080331193916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/for-next
-    old: 753f08fde162f92cd6973ebbeb6490b5e14f018e
-    new: a565b7c526923853c8d5c01b65df3d58cd7aecba
+  - ref: refs/tags/mmc-v5.3-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 77923600a880dc90ebab12820879b717a62c7c30
+  - ref: refs/tags/v5.3-rc2
+    old: 0000000000000000000000000000000000000000
+    new: d450c62c027d1e6c171e3ac86011c226e396d2cf
