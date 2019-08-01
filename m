@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 01 Aug 2019 09:58:24 -0000
-Message-Id: <160435366225.22617.88742190768944190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Thu, 01 Aug 2019 10:33:48 -0000
+Message-Id: <160435366233.22617.4447358365155913079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/master
-    old: e7027e3d40bd986d44e2d5ce8dc94d947fbc17bd
-    new: b96ce0b76475b1e8ddca5c95cec7950d3e6c0ec6
-  - ref: refs/heads/wip-luks2
-    old: 5b3d01935b030e825183b09dcfa4ee222129cbcb
-    new: f095f6c60095e7b9a9b27ff93bc2c9cb288594ab
+  - ref: refs/heads/for-next
+    old: 766741fcaa1fe5da2cb1e33ae458a5630ff7f667
+    new: 753f08fde162f92cd6973ebbeb6490b5e14f018e
