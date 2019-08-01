@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 01 Aug 2019 06:51:55 -0000
-Message-Id: <160435366019.22617.215102758307194465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 01 Aug 2019 06:55:31 -0000
+Message-Id: <160435366029.22617.1272645035829371103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: heiko
-repo: pub/scm/linux/kernel/git/s390/linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/zlib
-    old: 0000000000000000000000000000000000000000
-    new: cd020aae5488f8576ee8c289b7c32fb4a05f60bb
+  - ref: refs/heads/master
+    old: 236211af60028900e95409d8061649d0383f22da
+    new: 07cee0e202af92de005564299c86e7f97dd5e7db
