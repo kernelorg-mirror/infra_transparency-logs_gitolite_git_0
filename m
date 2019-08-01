@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Thu, 01 Aug 2019 12:21:20 -0000
-Message-Id: <160435366353.22617.2346469489264885262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Thu, 01 Aug 2019 12:34:24 -0000
+Message-Id: <160435366360.22617.18217451219580759770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: f2c5ed0dd5004c2cff5c0e3d430a107576fcc17f
+  - ref: refs/heads/master
+    old: d4985e4ef9b2f37fd9602d99c9734cfe854eea18
+    new: 0985ed2cb68c06a242430f694e03f1bab5cb16e5
