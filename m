@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 01 Aug 2019 15:13:13 -0000
-Message-Id: <160435366672.22617.7441996239027411660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 01 Aug 2019 15:14:32 -0000
+Message-Id: <160435366682.22617.9344388963348974668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/tty-testing
-    old: 6492a4c12c658caca7d3e0ab12f2280aa62747a8
-    new: 99710869174e97fe85962f4575fd2aa401d34248
+  - ref: refs/heads/master
+    old: 6a7ce95d752efa86a1a383385d4f8035c224dc3d
+    new: 3247b272048ffefc12c7dcfa3169bd03047a49bc
