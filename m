@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Thu, 01 Aug 2019 19:32:16 -0000
-Message-Id: <160435367309.22617.8980074816631624119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Thu, 01 Aug 2019 19:33:43 -0000
+Message-Id: <160435367315.22617.13708202404657599666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: c515915db6d142c870c537e622d50f9108145449
-    new: c4297dd96c9ef6ab1dd5327488706fd754417539
+  - ref: refs/tags/mlx5-updates-2019-08-01
+    old: 0000000000000000000000000000000000000000
+    new: 1f635401dc8b7abdf791df58a8f22483346c5c58
