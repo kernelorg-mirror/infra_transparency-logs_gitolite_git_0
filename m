@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Fri, 02 Aug 2019 14:25:38 -0000
-Message-Id: <160435370951.22617.11242613653135480890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 02 Aug 2019 14:26:29 -0000
+Message-Id: <160435370963.22617.8038809696156865953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: dledford
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/stm32-defconfig-for-v5.4
-    old: 739fdbe4e5c137c167bb62060e0a688566801473
-    new: b5deabd439ed644c7e22e3217883550d86791851
+  - ref: refs/heads/for-rc
+    old: 708637e65abd487ebb75fb55401c36a466c3135b
+    new: 020fb3bebc224dfe9353a56ecbe2d5fac499dffc
