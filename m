@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Fri, 02 Aug 2019 14:18:44 -0000
-Message-Id: <160435370885.22617.4902702108292513534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Fri, 02 Aug 2019 14:23:13 -0000
+Message-Id: <160435370896.22617.4749478086350639669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/stm32-dt-for-v5.4
+  - ref: refs/heads/next-integrity-queued
     old: 0000000000000000000000000000000000000000
-    new: 49490d51743cedad368f3d76f76406bc4b75fd51
+    new: cd3553a6a5047b7a759803ae3ba3991a901b89f8
