@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Fri, 02 Aug 2019 10:50:32 -0000
-Message-Id: <160435370268.22617.11416460866316757788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 02 Aug 2019 10:54:04 -0000
+Message-Id: <160435370279.22617.3153023394969917644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/erofs_2019-08-02
-    old: 0000000000000000000000000000000000000000
-    new: 0c5ee1a01ef90a5adad6a7c09047c4f2c8d1e316
+  - ref: refs/heads/linux-next
+    old: 36c01003fc590a2f6e2876447f80767e349f31fe
+    new: 802a5065c6abf67c946203baca1169ca530baa66
+  - ref: refs/heads/testing
+    old: 36c01003fc590a2f6e2876447f80767e349f31fe
+    new: 802a5065c6abf67c946203baca1169ca530baa66
