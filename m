@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 02 Aug 2019 13:33:47 -0000
-Message-Id: <160435370805.22617.13294210045708114182@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Fri, 02 Aug 2019 13:40:30 -0000
+Message-Id: <160435370812.22617.3377549974629114266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/parisc-5.3-4
-    old: 0000000000000000000000000000000000000000
-    new: f2c5ed0dd5004c2cff5c0e3d430a107576fcc17f
+  - ref: refs/heads/next
+    old: 8343ba2d4820b1738bbb7cb40ec18ea0a3b0b331
+    new: d86ae34101f19a098e6b5ee70fc37c220a5497e6
