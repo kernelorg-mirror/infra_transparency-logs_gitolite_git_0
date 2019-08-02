@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Fri, 02 Aug 2019 14:08:22 -0000
-Message-Id: <160435370869.22617.14791567425878188860@gitolite.kernel.org>
+Date: Fri, 02 Aug 2019 14:08:27 -0000
+Message-Id: <160435370877.22617.5757757983294738924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
   - ref: refs/tags/renesas-arm64-dt-for-v5.4-tag1
-    old: 7b420808efb4792f7b9ee6e3a7706141759a1c0e
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: a0f7d604ae5ee2bd2f41c191b75d74f5e9190d21
