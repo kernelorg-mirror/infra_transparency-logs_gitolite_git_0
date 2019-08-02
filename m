@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Fri, 02 Aug 2019 15:15:46 -0000
-Message-Id: <160435371090.22617.4135769049079334463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 02 Aug 2019 15:18:20 -0000
+Message-Id: <160435371099.22617.12318044293776186168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/next
-    old: 979f97f2771b3470b658f9360c546a76dd44d4f3
-    new: f3fedeb5ce789e2e1d6850b87046f26c2b3b0971
+  - ref: refs/heads/dev
+    old: 0df132c0183f9bb9a983b0b8b113cc863d41003c
+    new: c31cdc36836d1af21f37fe348c432867d940b902
