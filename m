@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Fri, 02 Aug 2019 13:10:12 -0000
-Message-Id: <160435370759.22617.2774952072052825573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 02 Aug 2019 13:11:51 -0000
+Message-Id: <160435370770.22617.7994677554447818877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gor
-repo: pub/scm/linux/kernel/git/s390/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/s390-5.3-4
-    old: 0000000000000000000000000000000000000000
-    new: b408d46637edb13af21cbf7c6590503833734c32
+  - ref: refs/heads/for-next-v5.4-new
+    old: 766d6f39112ad565535130825b132d9bb97a242d
+    new: 0000000000000000000000000000000000000000
