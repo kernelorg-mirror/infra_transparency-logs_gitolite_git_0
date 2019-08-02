@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Fri, 02 Aug 2019 12:24:01 -0000
-Message-Id: <160435370689.22617.11068165171491163766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Fri, 02 Aug 2019 12:24:08 -0000
+Message-Id: <160435370696.22617.4233266968611288979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 changes:
+  - ref: refs/heads/fixes
+    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+    new: 664b16589f882202b8fa8149d0074f3159bade76
   - ref: refs/heads/next
-    old: 9c5a6f31ebff6de4c4745bd18795585e51c24c74
-    new: 054b77e5ea2f6c9225617224d0e224e25c312f67
+    old: be46cfba5452f7d0ccb1e74c32d44457bc34833e
+    new: 68acd85996f6456ad95b458f19bc7309ed530a4b
