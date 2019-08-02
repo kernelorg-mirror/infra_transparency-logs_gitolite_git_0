@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Fri, 02 Aug 2019 12:24:08 -0000
-Message-Id: <160435370696.22617.4233266968611288979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Fri, 02 Aug 2019 12:34:01 -0000
+Message-Id: <160435370704.22617.8229474728590330372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/fixes
-    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-    new: 664b16589f882202b8fa8149d0074f3159bade76
-  - ref: refs/heads/next
-    old: be46cfba5452f7d0ccb1e74c32d44457bc34833e
-    new: 68acd85996f6456ad95b458f19bc7309ed530a4b
+  - ref: refs/heads/tty-testing
+    old: 2205d920f4ada49013d63ca58dfd74dcf53df38b
+    new: 8f0df898b27926e443d13770adfd828cc0f50148
