@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Fri, 02 Aug 2019 11:58:59 -0000
-Message-Id: <160435370599.22617.7972294047275179377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 02 Aug 2019 12:00:23 -0000
+Message-Id: <160435370607.22617.4749618247049904366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/linux-can-fixes-for-5.3-20190802
-    old: b25be05b63cd5e0197042fb86dfcff8565d9eb72
-    new: 2f08f71c96b807b44df1348b13b0a782cdbba7c3
+  - ref: refs/heads/staging-testing
+    old: 9104688c321a7e82ec95fddff6c98729f4e4fefd
+    new: 6250a57e6cf45440e2230bda226162532b0130e4
