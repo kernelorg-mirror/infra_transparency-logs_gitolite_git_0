@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Fri, 02 Aug 2019 20:17:22 -0000
-Message-Id: <160435371459.22617.9683019199268437877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 02 Aug 2019 20:22:16 -0000
+Message-Id: <160435371468.22617.13142453890205228078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for_next_primecell_reset_v2
-    old: 0000000000000000000000000000000000000000
-    new: be4b7cba3f0c1b7f4c2f37346d0cc66f4eb1887f
+  - ref: refs/heads/dev-queue
+    old: 5f66ed2a1c61fad8669844ea569e21feefbc6159
+    new: 8302d341d20d64b38ab613f54b9664befdc6c584
