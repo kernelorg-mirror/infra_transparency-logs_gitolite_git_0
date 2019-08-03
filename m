@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Sat, 03 Aug 2019 16:31:05 -0000
-Message-Id: <160435372295.22617.1566587680274527470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Sat, 03 Aug 2019 16:35:29 -0000
+Message-Id: <160435372305.22617.1689358163120190938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/next
-    old: bd68950c352b5c9350fe8be22f5dc5d9f1ce2707
-    new: ff9e792636206dbcbc5814f1ded8891139fd0145
+  - ref: refs/heads/clk/hi3798cv200
+    old: d1b0399543cec5fa5d3a2d33b525a7cd7912e635
+    new: 0000000000000000000000000000000000000000
