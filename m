@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sat, 03 Aug 2019 12:27:54 -0000
-Message-Id: <160435372132.22617.6131334068998472772@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mani/linux-bitmain
+Date: Sat, 03 Aug 2019 12:31:35 -0000
+Message-Id: <160435372142.22617.657710691918321047@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: mani
+repo: pub/scm/linux/kernel/git/mani/linux-bitmain
 changes:
-  - ref: refs/heads/imx/dt64
-    old: 42fb867705217ae0792e93e14f8b520a38e93dcc
-    new: 0d9df5815ccc9c5e4822b4e52e0a2da63e9c1adb
+  - ref: refs/tags/bitmain-soc-5.4
+    old: 0000000000000000000000000000000000000000
+    new: e32015f2b4632570cdc63c4c00af4167a6c23613
