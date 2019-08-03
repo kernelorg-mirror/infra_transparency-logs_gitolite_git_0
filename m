@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sat, 03 Aug 2019 07:20:38 -0000
-Message-Id: <160435372039.22617.17069838042350190147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Sat, 03 Aug 2019 07:48:34 -0000
+Message-Id: <160435372048.22617.8253406505804707059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/clk/imx
-    old: 09a4b12a5910a94416709c28e8d351ad605f268b
-    new: 053a4ffe298836bb973d2cba59f82fff60c7db5b
+  - ref: refs/heads/master
+    old: 30821979f671b73a46a11455aa2a86f1ca29eb0e
+    new: a8faa23de67f79fed5965e8e6a4033931b2d1cc3
