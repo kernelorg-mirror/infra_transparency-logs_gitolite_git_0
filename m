@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Sun, 04 Aug 2019 11:41:06 -0000
-Message-Id: <160435372843.22617.5342166158827661798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Sun, 04 Aug 2019 11:43:26 -0000
+Message-Id: <160435372853.22617.13825658435760051835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/powerpc-5.3-3
-    old: 0000000000000000000000000000000000000000
-    new: f465f5deae7cdea302df276b068d59edaeb7f9c8
+  - ref: refs/heads/100GbE
+    old: df87b8fcf8fe658518fa8e75c9379e5bdfaf908c
+    new: 1fa475fee4909777a83f1c46832dde1141b09364
