@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Sun, 04 Aug 2019 16:00:34 -0000
-Message-Id: <160435372912.22617.5323251482853578055@gitolite.kernel.org>
+Date: Sun, 04 Aug 2019 16:03:44 -0000
+Message-Id: <160435372919.22617.5880033258907062174@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: masahiroy
 repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
   - ref: refs/tags/kbuild-fixes-v5.3-2
-    old: 4346d099e8d42154afc1dde2fbb503b946fa140f
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 04c1b1557393388c72022660c70888d42c73622e
