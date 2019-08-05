@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Mon, 05 Aug 2019 19:33:03 -0000
-Message-Id: <160435374694.22617.13077829647233770285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
+Date: Mon, 05 Aug 2019 19:33:24 -0000
+Message-Id: <160435374702.22617.8368259007624190382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: gustavoars
+repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
-  - ref: refs/heads/linux-4.19.y-cip
-    old: a8ebb1a795b5c624ebbec914f2616df90799b788
-    new: 89489858240b7c53335cf856054acbc0d328df24
+  - ref: refs/heads/for-next/kspp
+    old: 614125bd6e64a1e0b1181003af8fd2826022e6d1
+    new: c96220e0b08442842075905bff87d6830bc15963
