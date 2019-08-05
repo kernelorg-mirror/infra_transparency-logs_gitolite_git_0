@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Mon, 05 Aug 2019 22:42:21 -0000
-Message-Id: <160435375555.22617.4270359087430243089@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
+Date: Mon, 05 Aug 2019 23:59:10 -0000
+Message-Id: <160435375565.22617.6344124558875632913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: vishal
+repo: pub/scm/utils/kernel/ndctl/ndctl
 changes:
-  - ref: refs/heads/next-integrity
-    old: 650b29dbdf2caf7db27cdc8bfa8fc009b28a6ce3
-    new: 4ece3125f21b1d42b84896c5646dbf0e878464e1
+  - ref: refs/heads/pending
+    old: 478aaccb21f91d84cc8be27b7fab569e92b99fab
+    new: 93c91256ab136421a9f51dcc5a1462b2f0a26419
