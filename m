@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 05 Aug 2019 22:00:21 -0000
-Message-Id: <160435375470.22617.7983153126643202467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Mon, 05 Aug 2019 22:08:22 -0000
+Message-Id: <160435375477.22617.6877880863169160210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/master
-    old: d934423ac26ed373dfe089734d505dca5ff679b6
-    new: f7813d5c637e43209ffdc20a9b25a13fcbb86eef
+  - ref: refs/heads/for-next
+    old: 0000000000000000000000000000000000000000
+    new: 5f2581d1bbf1ae4e98a90359226f32ae1d0f3c6a
