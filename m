@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
-Date: Mon, 05 Aug 2019 16:06:26 -0000
-Message-Id: <160435374271.22617.9324840271515243308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 05 Aug 2019 16:09:53 -0000
+Message-Id: <160435374279.22617.16953347073091953250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/spdx
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/spdx-linus
-    old: fac7b714c514fcc555541e1d6450c694b0a5f8d3
-    new: 0dda5907b0fc60f72f67f479f224e02c95d06e21
+  - ref: refs/heads/for-5.4
+    old: cf9441adb1a35506d7606866c382b9d8614169b5
+    new: 79776da0989733a5bac0a1e635e3a284c3f5c745
