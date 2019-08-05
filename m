@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Mon, 05 Aug 2019 19:36:36 -0000
-Message-Id: <160435374738.22617.9593900931677459402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Mon, 05 Aug 2019 19:38:06 -0000
+Message-Id: <160435374749.22617.10499687178795075547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/heads/linux-4.4.y-cip-rt
-    old: afebb55be456f66aeac1a92ca0ec69be4ae872ec
-    new: 5ff8b96d20528ff29ce49ab096aae1c8fc88f483
+  - ref: refs/heads/master
+    old: 9a048f85625d2ab496d76d81ccd2e8288795c0e3
+    new: b2e8a232c6341c4ba7c2028bb7c3b21b2e9a3e91
