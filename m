@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 05 Aug 2019 14:48:35 -0000
-Message-Id: <160435374105.22617.4848577635742672917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 05 Aug 2019 15:10:35 -0000
+Message-Id: <160435374112.22617.301952536021464260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for_next_primecell_reset_v2
-    old: 0000000000000000000000000000000000000000
-    new: a01b2695f4b5fe6d3f74dd36230bff262db6f64a
+  - ref: refs/heads/staging-testing
+    old: 9fd827c699aaaac8521a3246638850913d140854
+    new: d8ba499d53d92fbee87638f3313b2281d04300bd
