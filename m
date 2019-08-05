@@ -1,82 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
-Date: Sun, 04 Aug 2019 23:58:54 -0000
-Message-Id: <160435373074.22617.13668869293548732167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 05 Aug 2019 00:02:35 -0000
+Message-Id: <160435373085.22617.13676540017502774018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/tags/bmap-utils_2019-08-04
+  - ref: refs/heads/bpf/perms
     old: 0000000000000000000000000000000000000000
-    new: 612e2ad454eceec3db79ddba06547c5074d531df
-  - ref: refs/tags/bulkstat-v5_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: b25fc3e1838cf0c36021373f73c952bd201f455c
-  - ref: refs/tags/djwong-wtf_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 588bd1d6605b5320407e2e57180c562d8339c6b4
-  - ref: refs/tags/health-tracking_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: a6c6ad9897178cee9a26f56fa175bbd800ddf445
-  - ref: refs/tags/inode-refactor_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 364b1d3b985a66a7bc38d59284091aee2c9ebac9
-  - ref: refs/tags/libfrog-error-handling_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: f3ac443d177434277e7e8f6b43e80c4e7ec9d8cc
-  - ref: refs/tags/libxfs-5.3-sync_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 1d18f764fff9a4101e42a058b3662908fed16457
-  - ref: refs/tags/metadir_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: be72d7afb176c0a925ff3e850a8f8ea12a976214
-  - ref: refs/tags/mkfs-refactor_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 9f13a8d35df5360020a2e747b95973ea48cf9c1b
-  - ref: refs/tags/parallel-iwalk_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: fcbf091456489f55d6ccc8754c2e0bd7065e5691
-  - ref: refs/tags/random-cleanups_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 4df2a080be582d658ebfb65219cdaf2d8d34812d
-  - ref: refs/tags/realtime-rmap_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 83a08f4be37bb142ac11647040305bc2ab9569e8
-  - ref: refs/tags/repair-part-one_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: fd462d9008c19b7c5e4fee021b9b41146d31eb37
-  - ref: refs/tags/repair-part-two_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: a529b9dfc9975448686fc4079d2a51ed25695af1
-  - ref: refs/tags/scrub-deferred-descriptions_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 192f8dc423817c1df6f24afab096e3f01089f853
-  - ref: refs/tags/scrub-fix-vfs-walk_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 5bf3c21969babe4c48afc8875500419061e8cae6
-  - ref: refs/tags/scrub-media-error-detection_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 79e5f0eebe4a426bb65181237d4e7e1edb3e8a5a
-  - ref: refs/tags/scrub-media-error-reporting_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 6b2c67c6b0a415d35b8171995bc9f5f5064a00cf
-  - ref: refs/tags/scrub-scan-everything_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: f3b77d37eb53c5221460bd75a72edbe057c9d9b2
-  - ref: refs/tags/scrub-summary-counters_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 7113a429e5c0ddd6558f34314b4988c7bd7884e9
-  - ref: refs/tags/stale-exposure_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 3bd331f3769c92e3f0d31a44a6a115ba042024ff
-  - ref: refs/tags/xfsprogs-5.2-fixes_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: 352b47d7962442e5bc6a1aa7466933aecb0f5b9a
-  - ref: refs/tags/xfsprogs-5.3-fixes_2019-08-04
-    old: 0000000000000000000000000000000000000000
-    new: ae5a2b50a0abaf0517fe7a68a2201044ffaaba19
+    new: 9598e6d19eac34a4a77216da6192f8efa78f7005
