@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 05 Aug 2019 11:12:56 -0000
-Message-Id: <160435373528.22617.14868538838495263899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Mon, 05 Aug 2019 11:13:00 -0000
+Message-Id: <160435373536.22617.1944990431296718193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/fixes
-    old: c2c44ec20a8496f7a3b3401c092afe96908eced1
-    new: b101f818ceafcd11b3595b0513833630a38fd252
+  - ref: refs/heads/locking/core
+    old: 8c779229d0f4fe83ead90bdcbbf08b02989aa200
+    new: 7d7a572a2fb272069dcd5b76e266c8fb90c018ed
