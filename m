@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Mon, 05 Aug 2019 12:08:33 -0000
-Message-Id: <160435373718.22617.2965659851943356510@gitolite.kernel.org>
+Date: Mon, 05 Aug 2019 12:12:31 -0000
+Message-Id: <160435373725.22617.14926431080869657271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: jikos
 repo: pub/scm/linux/kernel/git/hid/hid
 changes:
+  - ref: refs/heads/for-5.3/upstream-fixes
+    old: 6fb08f1a5f7e5cdde1ce00104788e602f4299b99
+    new: 7bc74853fd61432ec59f812a40425bf6d8c986a4
   - ref: refs/heads/for-next
-    old: 1cc4792cca8dd3bbfb98ad9b8636339ba69bf530
-    new: eef83d533e28a0049fc66b60d953e139171a162b
-  - ref: refs/heads/for-5.4/hidraw-hiddev-epoll
-    old: 0000000000000000000000000000000000000000
-    new: c801aff1a57697d79618ea3e84dc8ff79617669d
+    old: eef83d533e28a0049fc66b60d953e139171a162b
+    new: 910514a8d598bcbd8addcdb3326d8e8035bff26a
