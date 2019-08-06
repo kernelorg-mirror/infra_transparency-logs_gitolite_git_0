@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Tue, 06 Aug 2019 20:50:13 -0000
-Message-Id: <160435377375.22617.4992400033196903786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Tue, 06 Aug 2019 20:54:45 -0000
+Message-Id: <160435377385.22617.9530323637062407991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/master
-    old: 589e33d98a3574e987507684710dbc10fc5bcbf2
-    new: 352732967a05dc51f1a769b632a1dff996ce2ef5
+  - ref: refs/heads/randconfig-5.3-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 87519a6730a069a713febc9d9153a5bac7110a1a
