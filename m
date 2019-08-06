@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Tue, 06 Aug 2019 14:52:43 -0000
-Message-Id: <160435376585.22617.9691970093286368993@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 06 Aug 2019 15:01:30 -0000
+Message-Id: <160435376595.22617.7029853695668260161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/next
-    old: 9226854632c6b2d8419b16aa79c20e769f9f2150
-    new: 2d3723aa009ebdf173d674585cc089e05709503a
+  - ref: refs/heads/irq/alloc_fwnode_pa
+    old: 0000000000000000000000000000000000000000
+    new: d5865f5879f6f9e9653b5f2256dcf41059301d56
