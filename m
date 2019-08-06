@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 06 Aug 2019 15:08:47 -0000
-Message-Id: <160435376616.22617.17543053771943319530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 06 Aug 2019 15:20:45 -0000
+Message-Id: <160435376625.22617.572569759803195197@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/irq/directlpi-inval
-    old: 0000000000000000000000000000000000000000
-    new: fdc57e2caa6cc1479bc959aff6481fb0d9fe4f7c
+  - ref: refs/heads/master
+    old: 02bc2b64940e00cf1e2809600498433f1fbc698a
+    new: 8c30396074c131765b19eb3cb7ff764a4f2f2913
