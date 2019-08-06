@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Tue, 06 Aug 2019 19:01:16 -0000
-Message-Id: <160435377308.22617.5411770483304350306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Tue, 06 Aug 2019 19:17:25 -0000
+Message-Id: <160435377315.22617.3117104621328504201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/next-integrity
-    old: 4ece3125f21b1d42b84896c5646dbf0e878464e1
-    new: 70433f67ec3a54710744902d782f8954325e25b8
+  - ref: refs/tags/mips_fixes_5.3_1
+    old: 0000000000000000000000000000000000000000
+    new: 2bb43c621c6d834d35d01e5cf5f59ad80dff2b4b
