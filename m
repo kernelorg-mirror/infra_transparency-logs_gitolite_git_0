@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 06 Aug 2019 20:15:40 -0000
-Message-Id: <160435377353.22617.5172693948072104545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Tue, 06 Aug 2019 20:36:17 -0000
+Message-Id: <160435377364.22617.4763423864291541941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/i2c/for-current-fixed
-    old: 8eb9a2dff019055e4ff307bb7f8c64a7a20e79c8
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/libnvdimm-fixes
+    old: 61c30c98ef17e5a330d7bb8494b78b3d6dffe9b8
+    new: d75996dd022b6d83bd14af59b2775b1aa639e4b9
