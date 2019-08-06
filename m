@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 06 Aug 2019 10:16:11 -0000
-Message-Id: <160435376034.22617.3369614980432316876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 06 Aug 2019 10:26:29 -0000
+Message-Id: <160435376041.22617.219150810858901511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/tags/asoc-fix-v5.3-rc3-2
-    old: 0000000000000000000000000000000000000000
-    new: 158c906f66523552c2fed6abc3182a1c0ca4d090
+  - ref: refs/heads/master
+    old: 3661aab4cf7509b03f749477082553f4eee7dc0e
+    new: cb74ebad253c6aaaf81b8f5fcdee8be71c956dbf
