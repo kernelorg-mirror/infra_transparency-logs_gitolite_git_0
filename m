@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 06 Aug 2019 21:01:33 -0000
-Message-Id: <160435377459.22617.16731483060831703994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Tue, 06 Aug 2019 21:05:14 -0000
+Message-Id: <160435377470.22617.5681122284025143484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/mlx5-next
-    old: 7084ed30ae2aba4efb4d3ef72c0e7042644e7637
-    new: 694a296024d4cd5e637fa679c4c7e4c63a7c24f3
+  - ref: refs/heads/randconfig-5.3-rc2
+    old: 87519a6730a069a713febc9d9153a5bac7110a1a
+    new: 6bd068885b1e664f7299b0fa990bd1135824220a
