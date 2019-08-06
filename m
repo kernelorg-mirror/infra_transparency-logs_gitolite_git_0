@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Tue, 06 Aug 2019 15:26:27 -0000
-Message-Id: <160435376633.22617.1766260478117500710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Tue, 06 Aug 2019 15:29:33 -0000
+Message-Id: <160435376640.22617.15396393780055534617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/fixes
-    old: 0c5b6c28ed68becb692b43eae5e44d5aa7e160ce
-    new: 8bf63e8da5e5b7eb60fd8a7a7133c188fcefca0c
+  - ref: refs/tags/v5.2.5-rseq-20190806
+    old: 0000000000000000000000000000000000000000
+    new: 162fd0b64fc5f7ae84433e98cf2511ce38827ca2
