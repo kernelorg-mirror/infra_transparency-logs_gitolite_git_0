@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Tue, 06 Aug 2019 10:46:33 -0000
-Message-Id: <160435376142.22617.13230487477049538644@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 06 Aug 2019 10:50:00 -0000
+Message-Id: <160435376153.22617.12760753011629020270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-5.3/upstream-fixes
-    old: 6d4472d7bec39917b54e4e80245784ea5d60ce49
-    new: e0f6974a54d3f7f1b5fdf5a593bd43ce9206ec04
+  - ref: refs/heads/for-linus
+    old: 5d78e1c2b7f4be00bbe62141603a631dc7812f35
+    new: a67060201b746a308b1674f66bf289c9faef6d09
   - ref: refs/heads/for-next
-    old: b8049091c3631ee744f7bf1a24586ea6291ff6ab
-    new: 7773e1130551fdcee5a6c3e9efb730b36df74c58
+    old: 74f94e41825549638a5b24410c1f62d5ea57134e
+    new: f7f530181461aaf6afa0b3f0be4d239dea410896
+  - ref: refs/heads/master
+    old: 342c181d0075ee7388738d7bbf6c36384f523d69
+    new: 802cbe1cf9f8e60e5aa02e947c663ffd53b6bc02
