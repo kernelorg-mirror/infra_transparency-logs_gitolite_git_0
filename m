@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
-Date: Tue, 06 Aug 2019 09:05:43 -0000
-Message-Id: <160435375999.22617.15314076805457676976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 06 Aug 2019 09:29:51 -0000
+Message-Id: <160435376006.22617.10020312850433123602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: srini
-repo: pub/scm/linux/kernel/git/srini/nvmem
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next
-    old: 341f8ae0f8202b3f6bbaf93a579d179fc9e3ec7d
-    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+  - ref: refs/heads/x86/build
+    old: 701010532164eaacd415ec5683717da03f4b822d
+    new: eabbbd2247cae6c54bdba59d7857b5a254e2df9d
