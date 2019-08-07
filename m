@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 07 Aug 2019 17:13:05 -0000
-Message-Id: <160435378701.22617.16713062713236958485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Wed, 07 Aug 2019 17:14:17 -0000
+Message-Id: <160435378709.22617.3989012784723246973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/tty-next
-    old: 480a98c7380799de1f1836526b4894d649e2e619
-    new: a4ba050dbc8825ce52657ba5837e8ef92bd4835c
+  - ref: refs/heads/next
+    old: ba4a7de32f5a517adcea531e11b84d6dc1965854
+    new: b652d8f74b87ef8e73713c1c724e71c502ef0c3e
