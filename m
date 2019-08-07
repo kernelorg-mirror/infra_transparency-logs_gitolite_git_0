@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 07 Aug 2019 13:16:10 -0000
-Message-Id: <160435378321.22617.12758616759075214751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/ndiv
+Date: Wed, 07 Aug 2019 13:14:38 -0000
+Message-Id: <160435378332.22617.4003223274623750004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: wtarreau
+repo: pub/scm/linux/kernel/git/wtarreau/ndiv
 changes:
-  - ref: refs/heads/x86/boot
-    old: 8ff80fbe7e9870078b1cc3c2cdd8f3f223b333a9
-    new: 610666f0581557944c3abec93a7c125b8303442c
+  - ref: refs/heads/v6-4.19-xdp-ndiv-slhttpd-1
+    old: 0000000000000000000000000000000000000000
+    new: e89c7f785b2ee30d8618ac3cbc4260f830003d45
