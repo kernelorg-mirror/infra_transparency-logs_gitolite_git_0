@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 07 Aug 2019 16:21:07 -0000
-Message-Id: <160435378665.22617.12609541045110277154@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
+Date: Wed, 07 Aug 2019 16:26:43 -0000
+Message-Id: <160435378672.22617.17524292284276567781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: snawrocki
+repo: pub/scm/linux/kernel/git/snawrocki/clk
 changes:
-  - ref: refs/heads/master
-    old: 8a88011b7f46194e8dc0a23aa2fe0e5a86ff9463
-    new: 420f8f35e57cb722c3e66d6dde8f77287aab9ad9
+  - ref: refs/heads/for-v5.3/clk/fixes
+    old: 0000000000000000000000000000000000000000
+    new: b4b1e9d4f6f587a7c5daeae4de74d67ded3aea16
