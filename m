@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 07 Aug 2019 00:28:43 -0000
-Message-Id: <160435377752.22617.8033687222680625428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Wed, 07 Aug 2019 00:44:14 -0000
+Message-Id: <160435377759.22617.10499005697819421095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: pjw
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/master
-    old: 76d7961ff4ee02cc70365600a52fb59ca544dc7c
-    new: 33920f1ec5bf47c5c0a1d2113989bdd9dfb3fae9
+  - ref: refs/heads/fixes
+    old: 0828268f2478fe9a6a0b4de352b635943f4203dc
+    new: df01b264815cd1f9a68fbeb47bc566e5103bee4c
