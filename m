@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Thu, 08 Aug 2019 15:08:05 -0000
-Message-Id: <160435380346.22617.973281813015690047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 08 Aug 2019 15:24:10 -0000
+Message-Id: <160435380359.22617.3407586833671885760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/next
-    old: b652d8f74b87ef8e73713c1c724e71c502ef0c3e
-    new: 25591339089735d7974da105c4bd6ad059783638
+  - ref: refs/tags/sound-5.3-rc4
+    old: 0000000000000000000000000000000000000000
+    new: ec74bf2dbefe8dd7aa6c1ccb2c2524a8800d3486
