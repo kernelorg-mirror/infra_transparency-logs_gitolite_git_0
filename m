@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Thu, 08 Aug 2019 18:34:58 -0000
-Message-Id: <160435380618.22617.6846559584057275129@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Thu, 08 Aug 2019 18:41:09 -0000
+Message-Id: <160435380625.22617.17205438810447816048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/master
-    old: 13dfb3fa494361ea9a5950f27c9cd8b06d28c04f
-    new: b3a598eb0d6b5c88ef8284c5dc95986eea365054
+  - ref: refs/heads/for-next
+    old: be7fc2cc86170bea31e1db8d596f35df52254971
+    new: 3881a72f8d0657ca998b217d0a183974ea800401
