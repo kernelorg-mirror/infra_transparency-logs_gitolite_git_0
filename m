@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 08 Aug 2019 14:39:09 -0000
-Message-Id: <160435380219.22617.16175846558266206454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 08 Aug 2019 14:39:13 -0000
+Message-Id: <160435380237.22617.14324303857409394960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/topic/hda-bus-ops-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: d4ff1b3917a529bdc75592af6b1504ad6c4029f7
+  - ref: refs/heads/dev-queue
+    old: 737197d1c2893bee54d8228c2aa3d631c9002504
+    new: d843772eccc9a8b06cc9a09ee5ee69241835c0c7
