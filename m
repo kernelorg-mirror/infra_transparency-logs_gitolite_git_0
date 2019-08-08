@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Thu, 08 Aug 2019 11:19:52 -0000
-Message-Id: <160435380011.22617.16796936947436318465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 08 Aug 2019 11:38:01 -0000
+Message-Id: <160435380019.22617.17874387606431698862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/fixes
-    old: 33cdcee04be3b4482be97393167e7561b2584e1e
-    new: 6cf9481b440da6d6d86bd8e4c99a8b553b9d1271
-  - ref: refs/heads/for-next
-    old: 3d25025ce9c2f364ea4ee76f1461c8714b9c0b6d
-    new: 6cf9481b440da6d6d86bd8e4c99a8b553b9d1271
+  - ref: refs/heads/droid4-pending-mdm-v5.1
+    old: b5de5bd920a448b2ca35f6b6113259beddeda873
+    new: aabdb01e92e2d84f4eb68962dab64aeab4da7be9
