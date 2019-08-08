@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
-Date: Thu, 08 Aug 2019 17:02:24 -0000
-Message-Id: <160435380532.22617.5973454220622145319@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 08 Aug 2019 17:02:49 -0000
+Message-Id: <160435380539.22617.13806329160489936692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: f372ef8ab96a0b3c32d445ec7e4c3fdd9b5dca79
-    new: 0003f5b5e090ab0745a0f1f9ec221947f18da395
+  - ref: refs/heads/for-hch
+    old: 0000000000000000000000000000000000000000
+    new: 86dfa2da48e1f04153dc3db325243a61c9390ed6
