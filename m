@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Thu, 08 Aug 2019 07:52:01 -0000
-Message-Id: <160435379679.22617.13902577724198918809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 08 Aug 2019 08:07:22 -0000
+Message-Id: <160435379690.22617.367320401813842411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/urgent
-    old: 975a6166a8584ee4a1b8bd93098e49dc101d7171
-    new: 4dac4387e90c3094d7416e4a27fdf310c65bce13
+  - ref: refs/heads/master
+    old: ea4945ecb1ae7259e6c86477c23b1e0f7d71a8a5
+    new: ad23462a2887382859906750ba0f875635d044eb
