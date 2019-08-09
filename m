@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 09 Aug 2019 09:27:06 -0000
-Message-Id: <160435381664.22617.10959773508883208131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Fri, 09 Aug 2019 09:30:14 -0000
+Message-Id: <160435381671.22617.4419578930574032078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 1be3c1fae6c1e1f5bb982b255d2034034454527a
-    new: de768ce45466f3009809719eb7b1f6f5277d9373
-  - ref: refs/heads/master
-    old: 21395195f8905c3f0f70f6846b7b89bc7365638d
-    new: 992773cfc590ff45df14ab34dcc1722d2e34ddf4
+  - ref: refs/heads/kasan/vmalloc
+    old: 22e3059fdaeb97894b8b3dcf9304171f109358b9
+    new: 84f902ca93964dea05bdaa0d63afcbd9b9960bac
