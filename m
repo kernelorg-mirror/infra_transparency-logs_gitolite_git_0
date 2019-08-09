@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Fri, 09 Aug 2019 11:08:04 -0000
-Message-Id: <160435381819.22617.14017064129029291305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
+Date: Fri, 09 Aug 2019 11:35:55 -0000
+Message-Id: <160435381826.22617.15057708328563405227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: snawrocki
+repo: pub/scm/linux/kernel/git/snawrocki/clk
 changes:
-  - ref: refs/heads/master
-    old: ecb095bff5d4b8711a81968625b3b4a235d3e477
-    new: b678c568c561cf7e4ed40f4bcc3e85d2b50310a2
-  - ref: refs/tags/media/v5.3-3
-    old: 0000000000000000000000000000000000000000
-    new: 3aba62ed052eed05e2fa46f90ac86a1e46cedd66
+  - ref: refs/heads/for-v5.3/clk/fixes
+    old: b4b1e9d4f6f587a7c5daeae4de74d67ded3aea16
+    new: 0000000000000000000000000000000000000000
