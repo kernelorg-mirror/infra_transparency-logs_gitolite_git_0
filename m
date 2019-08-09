@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Fri, 09 Aug 2019 11:35:55 -0000
-Message-Id: <160435381826.22617.15057708328563405227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Fri, 09 Aug 2019 11:38:14 -0000
+Message-Id: <160435381833.22617.542187166040652857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/for-v5.3/clk/fixes
-    old: b4b1e9d4f6f587a7c5daeae4de74d67ded3aea16
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/cpuidle/psci-driver-v2
+    old: 0000000000000000000000000000000000000000
+    new: 7c275b0733141e09a7c783efabad1ef45dcfe58c
