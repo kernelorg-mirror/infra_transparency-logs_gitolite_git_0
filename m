@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/linux-mcp2210
-Date: Fri, 09 Aug 2019 20:04:02 -0000
-Message-Id: <160435382637.22617.6086091809970014073@gitolite.kernel.org>
+Date: Fri, 09 Aug 2019 20:04:29 -0000
+Message-Id: <160435382644.22617.1402935185701009361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sschmidt
 repo: pub/scm/linux/kernel/git/sschmidt/linux-mcp2210
 changes:
-  - ref: refs/heads/mcp2210-driver
+  - ref: refs/heads/mcp2210-new
     old: 0000000000000000000000000000000000000000
-    new: 27b245b8f69f2d60d72e845e6afef9efdaaf0841
+    new: 4f1797c75888136e6e0d920145d72c6eb65f6657
