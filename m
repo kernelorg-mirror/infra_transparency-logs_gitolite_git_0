@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Fri, 09 Aug 2019 19:27:54 -0000
-Message-Id: <160435382630.22617.12431557602939012686@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/linux-mcp2210
+Date: Fri, 09 Aug 2019 20:04:02 -0000
+Message-Id: <160435382637.22617.6086091809970014073@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: sschmidt
+repo: pub/scm/linux/kernel/git/sschmidt/linux-mcp2210
 changes:
-  - ref: refs/heads/fuse-cleanup
+  - ref: refs/heads/mcp2210-driver
     old: 0000000000000000000000000000000000000000
-    new: 680041e934c7bf8f83cf1f91fa3fc62de69867a6
+    new: 27b245b8f69f2d60d72e845e6afef9efdaaf0841
