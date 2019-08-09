@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 09 Aug 2019 12:39:51 -0000
-Message-Id: <160435381904.22617.14243259003910254652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Fri, 09 Aug 2019 12:55:09 -0000
+Message-Id: <160435381913.22617.9573898228721696166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/master
-    old: 73b890edba534a7eae654cc579bed73fc565887a
-    new: d0d43eada33c021a3ec28ead299e4dbb14f0213a
+  - ref: refs/heads/next
+    old: 2967e9455694defafe616c3c38149408c915b61f
+    new: 452696601ae5e1b1498fe1109cff2146e5424514
