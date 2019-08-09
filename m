@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Fri, 09 Aug 2019 10:50:45 -0000
-Message-Id: <160435381773.22617.9871357346840341369@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Fri, 09 Aug 2019 10:51:46 -0000
+Message-Id: <160435381781.22617.15427783540376611247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: gor
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/tags/media/v5.3-3
+  - ref: refs/tags/s390-5.3-5
     old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
+    new: dd8ccaf51580a790c7c80b4e7dad63cd34195f9b
