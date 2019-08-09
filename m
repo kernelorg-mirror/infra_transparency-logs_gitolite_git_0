@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 09 Aug 2019 07:02:26 -0000
-Message-Id: <160435381450.22617.14109007459563892291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Fri, 09 Aug 2019 07:03:35 -0000
+Message-Id: <160435381460.22617.11777308553023245923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/master
-    old: ed296074204b344c168c541b34ba411ad565cf1c
-    new: 6b27c7a5432f248e2128fd87e2d1d52adc10a26b
+  - ref: refs/heads/ath11k-post-bringup
+    old: 3e3ee3d1b5ee6a6c7781a74b030168a208798923
+    new: 9770f67ff7fe3cb42d442640b78a8372bbda5d0c
