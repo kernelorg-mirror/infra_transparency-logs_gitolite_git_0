@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sat, 10 Aug 2019 08:22:05 -0000
-Message-Id: <160435383217.22617.314854962675056377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Sat, 10 Aug 2019 08:53:58 -0000
+Message-Id: <160435383228.22617.17126706655923929424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/essiv-v9
-    old: 0000000000000000000000000000000000000000
-    new: 0ab9219b1d3d374b6510948bf8848112cf9398fe
+  - ref: refs/heads/devel
+    old: f2ae04c45b1a9d6c61faa8a946d515f81876e703
+    new: 76837e02a2b78c7170819131b1df9fa9e8db2f70
+  - ref: refs/heads/for-next
+    old: b0f0e8f55fa8d8a573022573d6629a3f3fe98234
+    new: dcd12a00f45fdfa13a62362c874c76eab83fc5b3
