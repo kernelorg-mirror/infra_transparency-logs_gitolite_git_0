@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 06 Nov 2019 04:33:44 -0000
-Message-Id: <160435536499.22617.15764307556624764463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Sat, 10 Aug 2019 07:06:01 -0000
+Message-Id: <160435537632.22617.16363622052639712913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/devfreq-testing-for-5.5
-    old: b0f9c83c40445d127189f313368ea0e6e9d656de
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/tty-testing
+    old: 7e9e6c1f446cf98e5e59d065f43428a9e1046fed
+    new: abd627f8031b1199608a7d5d92c19d61960d552d
