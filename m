@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Sun, 11 Aug 2019 16:57:25 -0000
-Message-Id: <160435384006.22617.3149878969280156304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 11 Aug 2019 17:47:15 -0000
+Message-Id: <160435384013.22617.881063967634004914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/experimental-xattr
-    old: cbc0c3a61ef8c9111699f5d93c69daa939c317cc
-    new: 945cde23a05c467e7f67ef8622b8f21dc1689ca6
+  - ref: refs/heads/master
+    old: 296d05cb0d3c9f4648e31abb8ce404ac6915d66c
+    new: f6192cb7429211bfaac1178c35607b0c989900b8
