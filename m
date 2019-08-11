@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Sun, 11 Aug 2019 18:49:47 -0000
-Message-Id: <160435384027.22617.129917325759252661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Sun, 11 Aug 2019 18:57:03 -0000
+Message-Id: <160435384036.22617.16534005695096065172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/tags/dax-fixes-5.3-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 2209239a2e11d91b42bc306d3fab19c6707bc52b
+  - ref: refs/heads/master
+    old: 2cc2743d8feec87b0bc0c9c1106136852d97f566
+    new: 6e5ee483397aa02e5656191cb9f59e4095b4d249
