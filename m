@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Sun, 11 Aug 2019 16:15:28 -0000
-Message-Id: <160435383968.22617.7298437289397488241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Sun, 11 Aug 2019 16:21:37 -0000
+Message-Id: <160435383975.22617.14293357963556669267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/ili2xxx-touchscreen
-    old: 21d6aaf806563e27e7a06d2364069c07734acbd8
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/idtentry
+    old: deb8daefb7aead546145e57584758a8df2170646
+    new: 73dee46705d4dd8ebab9318bcbadfdc4a484afd7
