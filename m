@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 12 Aug 2019 09:10:39 -0000
-Message-Id: <160435384695.22617.3873442217000907865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Mon, 12 Aug 2019 09:14:00 -0000
+Message-Id: <160435384702.22617.14229159270332952283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/urgent
-    old: b61fbc887af7a13a1c90c84c1feaeb4c9780e1e2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/efi-urgent
-    old: 9e4475bac565f9b4e2c94b06e7a32a5a2a7bae88
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/next
+    old: 1c5fecb61255aa12a16c4c06335ab68979865914
+    new: b194a77fcc4001dc40aecdd15d249648e8a436d1
+  - ref: refs/tags/efi-next
+    old: 58fb46944476bac269926b15f16ffa25baec4d4b
+    new: ad85ad2c539a5ae658fa2a9fdb498b419ca5afa3
