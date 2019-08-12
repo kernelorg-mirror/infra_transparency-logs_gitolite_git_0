@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/rdma
-Date: Mon, 12 Aug 2019 14:59:59 -0000
-Message-Id: <160435385552.22617.12396048236290019534@gitolite.kernel.org>
+Date: Mon, 12 Aug 2019 15:00:07 -0000
+Message-Id: <160435385559.22617.14117172433022982574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jkirsher
 repo: pub/scm/linux/kernel/git/jkirsher/rdma
 changes:
-  - ref: refs/heads/master
-    old: 609488bc979f99f805f34e9a32c1e3b71179d10b
-    new: 33920f1ec5bf47c5c0a1d2113989bdd9dfb3fae9
+  - ref: refs/tags/v5.3-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 16a223436c28816262794acf683e095965607762
