@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Mon, 12 Aug 2019 17:53:35 -0000
-Message-Id: <160435386048.22617.1621260092678730703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Mon, 12 Aug 2019 17:54:05 -0000
+Message-Id: <160435386055.22617.17930735065947109565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: holtmann
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/review-andy
-    old: 3d05e8527e0a8f4143a6f59c07579f6ed2a5188a
-    new: f87408874b04b728139882b3a801657aea7bb466
+  - ref: refs/heads/master
+    old: 80b1d6a6eeab8409e42d94a995ef3fc463314e4b
+    new: a4e267cb3a593662dba5795374d0c325f25c440b
