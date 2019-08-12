@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Mon, 12 Aug 2019 14:47:21 -0000
-Message-Id: <160435385435.22617.12307857285482112340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 12 Aug 2019 14:48:52 -0000
+Message-Id: <160435385445.22617.13022448494290843268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/next
-    old: 3212e5797a4996fecfa24e4ed996569cdff507b2
-    new: 262d3dd46cc3db0b9b586df017430d0a15848559
+  - ref: refs/heads/staging-linus
+    old: d45331b00ddb179e291766617259261c112db872
+    new: 8e2a589a3fc36ce858d42e767c3bcd8fc62a512b
