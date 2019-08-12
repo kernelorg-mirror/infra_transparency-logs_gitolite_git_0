@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 12 Aug 2019 14:52:10 -0000
-Message-Id: <160435385488.22617.3145077855454081572@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
+Date: Mon, 12 Aug 2019 14:59:24 -0000
+Message-Id: <160435385499.22617.1803236107311870544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/ethtool
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: d45331b00ddb179e291766617259261c112db872
-    new: 7ea33253e910647876c9ccab720b662ae240a157
+  - ref: refs/heads/master
+    old: 49d140193508135475b8927d536533b5232f4675
+    new: 3870efcb5bf4a09567aec5157b65581bc8461ea0
