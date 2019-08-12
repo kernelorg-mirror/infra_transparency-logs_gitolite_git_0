@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Mon, 12 Aug 2019 07:10:20 -0000
-Message-Id: <160435384602.22617.15869160943890927408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Mon, 12 Aug 2019 07:13:23 -0000
+Message-Id: <160435384610.22617.15876901920612861848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: f4160faac98c36556231621b03b44b646508b08e
-    new: f2ee73147a3f23cc4b032a76b5677b4b8441ba74
+  - ref: refs/heads/master
+    old: 656d29ce0f44163dbb12ff30b5a1a50644040500
+    new: f5d4c647d0ddcf4ffcb9ff584fba87a976addcbd
+  - ref: refs/heads/next
+    old: 656d29ce0f44163dbb12ff30b5a1a50644040500
+    new: f5d4c647d0ddcf4ffcb9ff584fba87a976addcbd
