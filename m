@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 12 Aug 2019 15:40:46 -0000
-Message-Id: <160435385623.22617.4935756068305563271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 12 Aug 2019 15:45:11 -0000
+Message-Id: <160435385632.22617.5419196832165785489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/imx/drivers
-    old: 77266e722feabb6eefc8a7e84ac2415837d91c5f
-    new: ffbf23d50353915dc2622a3b7b4ddc678165f92d
+  - ref: refs/heads/dev-queue
+    old: dd18d5c96ce1e813f4257cbde0d73d3972b08ba5
+    new: 3d09357016fd3116e7454b4c95eb7e101146300a
