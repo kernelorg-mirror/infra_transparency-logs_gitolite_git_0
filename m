@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 12 Aug 2019 12:08:08 -0000
-Message-Id: <160435384933.22617.1620969768251576034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
+Date: Mon, 12 Aug 2019 12:34:26 -0000
+Message-Id: <160435384942.22617.1513826517208245022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/hda-emu
 changes:
-  - ref: refs/heads/ceph-5.4
-    old: 38e4195b0473e47ec36abfe2655e23e1ebdc7bd7
-    new: 2dcc4f14830d127cdf7bfde66bf296135a4e7c5e
+  - ref: refs/heads/master
+    old: 25312b3b71886dc9354d2f4934499258e5663994
+    new: 9d79ba45c0630143b31d05f86ebe6d58e7c03ecf
