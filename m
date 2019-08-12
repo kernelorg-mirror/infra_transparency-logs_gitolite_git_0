@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 12 Aug 2019 15:11:06 -0000
-Message-Id: <160435385589.22617.15027935680319237598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 12 Aug 2019 15:12:31 -0000
+Message-Id: <160435385596.22617.1776371531852290119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/for-next
-    old: cdc923284cb3f86bad9d16267f14329ff4c60bdc
-    new: f97504ed8161218dc41da7ef91178eadd5c390ee
+  - ref: refs/heads/ath11k-bringup
+    old: f9a2e76b257ea206fda18e88cd03da6cf9601213
+    new: 2e1a3ed0437e5586675da5ecedf2cd567cc1cdf2
