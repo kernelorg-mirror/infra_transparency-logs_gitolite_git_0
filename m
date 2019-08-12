@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 12 Aug 2019 21:30:48 -0000
-Message-Id: <160435386402.22617.2271350155510853179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
+Date: Mon, 12 Aug 2019 21:45:20 -0000
+Message-Id: <160435386409.22617.2965796243266126129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: aegl
+repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
-  - ref: refs/tags/next-20190812
-    old: 0000000000000000000000000000000000000000
-    new: 64f36886ea177e67b49c5de7b95e73e4154f3b2c
+  - ref: refs/heads/next
+    old: c5e5c48c16422521d363c33cfb0dcf58f88c119b
+    new: 4189ff23489e6688ef4c7f5109df0cebbad425b1
