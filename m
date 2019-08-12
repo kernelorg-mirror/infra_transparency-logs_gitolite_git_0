@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/i3c/linux
-Date: Mon, 12 Aug 2019 20:22:35 -0000
-Message-Id: <160435386261.22617.11918313636845368483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 12 Aug 2019 20:29:07 -0000
+Message-Id: <160435386268.22617.10338629888351264003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bbrezillon
-repo: pub/scm/linux/kernel/git/i3c/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/i3c/next
-    old: b1ac3a4b9aa2f68d498824f1235788e67b51b486
-    new: 7afe9a4e56658bd659660ea10671831664469e5f
+  - ref: refs/heads/tmp.perf/cap
+    old: d3f2c75985d44fc490d4b7189c3e918c74ddb906
+    new: 1cc4f6529cd09963db66a78fba125fc96f97dd4d
