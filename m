@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
-Date: Mon, 12 Aug 2019 14:59:26 -0000
-Message-Id: <160435385510.22617.6791537346425663232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/iproute2
+Date: Mon, 12 Aug 2019 14:59:31 -0000
+Message-Id: <160435385520.22617.18016336412715212856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/ethtool
+repo: pub/scm/linux/kernel/git/jkirsher/iproute2
 changes:
-  - ref: refs/heads/dev-queue
-    old: 49d140193508135475b8927d536533b5232f4675
-    new: 3870efcb5bf4a09567aec5157b65581bc8461ea0
+  - ref: refs/heads/master
+    old: 067925e2e1acd476420c746d8032582248bb75b1
+    new: 2d7cb22240b5b52294fc04ee3545694e5fe35605
