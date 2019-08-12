@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Mon, 12 Aug 2019 16:36:54 -0000
-Message-Id: <160435385743.22617.17458616227322037184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Mon, 12 Aug 2019 16:47:07 -0000
+Message-Id: <160435385751.22617.10548825691437663057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
-  - ref: refs/heads/for-next
-    old: afa1d96d1430c2138c545fb76e6dcb21222098d4
-    new: 8612de3f7ba6e900465e340516b8313806d27b2d
+  - ref: refs/heads/testing
+    old: 7dc277714df24407ad3098e595a24ab703d05169
+    new: 43d96649027782bcbbf2717e619e89f0c1d6e111
