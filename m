@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/quota/quota-tools
-Date: Mon, 12 Aug 2019 14:33:25 -0000
-Message-Id: <160435385372.22617.8908621093885070470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 12 Aug 2019 14:34:42 -0000
+Message-Id: <160435385382.22617.2642755545293588288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/utils/quota/quota-tools
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 61e57e73a6c63ad50825182ca80bc2a5fcb3e1e2
-    new: 1ae10f8692981285ad52af9e9ae3e5f16201b187
+  - ref: refs/heads/essiv-v10
+    old: 0000000000000000000000000000000000000000
+    new: 77247e44c1453f19d1fa55182375700adc9d4852
