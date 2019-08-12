@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 12 Aug 2019 05:55:53 -0000
-Message-Id: <160435384524.22617.17149626793133349054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 12 Aug 2019 06:28:10 -0000
+Message-Id: <160435384531.22617.5539858811176801566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/fixes
-    old: a4c230f9d065e7a64370620c5092b37f9286bc73
-    new: 4a56a478a525d6427be90753451c40e1327caa1a
+  - ref: refs/heads/for-mfd-next
+    old: b5e29aa880be84c271be8d0726cec4018bfbfd74
+    new: ed075453d527a2635f245e0a91b92252ad3d1c8a
