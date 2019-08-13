@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 13 Aug 2019 21:19:52 -0000
-Message-Id: <160435388093.22617.3743856158190939118@gitolite.kernel.org>
+Date: Tue, 13 Aug 2019 21:19:58 -0000
+Message-Id: <160435388101.22617.8903389317535629314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,9 @@ service: git-receive-pack
 user: robh
 repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/master
-    old: 4010b622f1d2a6112244101f38225eaee20c07f2
-    new: d45331b00ddb179e291766617259261c112db872
-  - ref: refs/tags/v5.3-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 16a223436c28816262794acf683e095965607762
-  - ref: refs/tags/v5.3-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 4ca8eeb2a6203f252a8572aa640b88cd9736ccef
+  - ref: refs/heads/dt/linus
+    old: 740ce365a4dccc1df4d05219cd5bf68f01359196
+    new: 2fc17e77b603e9cb79e61e1cd46130e7c0c8bbfa
+  - ref: refs/heads/dt/next
+    old: bf1c0ac6a8bcad8eb2e610971e81877cc1570387
+    new: 41f97788c1159ff9bc68f9ba8122996b0c42b0f1
