@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Tue, 13 Aug 2019 13:31:55 -0000
-Message-Id: <160435387256.22617.17917775812633950732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 13 Aug 2019 13:35:26 -0000
+Message-Id: <160435387266.22617.17984466994770949617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: dledford
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/ux500/dt
-    old: 0000000000000000000000000000000000000000
-    new: 07523a6cb6f868dfb3202a7fd5c7db2a43194f24
+  - ref: refs/heads/wip/dl-for-rc
+    old: e7e6c6320c8c9ed923250cd019e5f9ca0f59b4b8
+    new: 5a0fdecf242b3f09f0a5920c77cf8bcb2f4fe0ba
