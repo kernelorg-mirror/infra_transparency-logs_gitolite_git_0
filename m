@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 13 Aug 2019 14:41:14 -0000
-Message-Id: <160435387526.22617.17359799086647341223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 13 Aug 2019 14:53:37 -0000
+Message-Id: <160435387537.22617.11314270438454380673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/pending-ath11k
-    old: 3a96dda149c48dbe018d1ac479bdd3b6b72f4391
-    new: 2e1a3ed0437e5586675da5ecedf2cd567cc1cdf2
+  - ref: refs/heads/master
+    old: e3d5ac1f166668e111d80f8a7fa0211978b5ad7d
+    new: 61cca1809aca8ab486297712676885880f64b2b5
