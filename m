@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 13 Aug 2019 07:46:04 -0000
-Message-Id: <160435386844.22617.16279677377316432063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 13 Aug 2019 08:15:10 -0000
+Message-Id: <160435386853.22617.10985652878890791490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/tgpio/introduce-new-ioctls
-    old: 0000000000000000000000000000000000000000
-    new: bc2aa511d4c2e2228590fb29604c6c33b56527ad
+  - ref: refs/heads/staging-next
+    old: 1aee09b8fa5b872d5fde8f23a26bd775aff908f7
+    new: 6aed51d8912460cab375f7fc4ea834851e107b7a
