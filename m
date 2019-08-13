@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Tue, 13 Aug 2019 07:05:40 -0000
-Message-Id: <160435386807.22617.3338814879678149227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 13 Aug 2019 07:24:40 -0000
+Message-Id: <160435386814.22617.14236809550793242686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/v4.4-rt
-    old: bc22d8bc8f5566ba4fe13115fb11d843d140f37c
-    new: 12dd762f155a19cdcf5cb50ce68b5d6f664fc4a1
-  - ref: refs/heads/v4.4-rt-rebase
-    old: 22c72e776ca67a6e87212b26d9d3021fb7a783e5
-    new: 36b591d064b05096a203d5f834619e833b8a5f13
-  - ref: refs/tags/v4.4.189-rt186
-    old: 0000000000000000000000000000000000000000
-    new: f43b48d07bab20614d619226467fe399912c60cd
-  - ref: refs/tags/v4.4.189-rt186-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 7b99605a4f6d610e4320e0db5510e3858715427c
+  - ref: refs/heads/coverity_scan
+    old: d77230a30f8368762d3c7ca4f70b7c08715273cf
+    new: 50ae7674a3019702315fd38d7718751c35715e16
+  - ref: refs/heads/master
+    old: a23e1cf729bf530313d3993aa2072c7900153b66
+    new: 54d757a4c7de1e3fc1d4a13be05db2c7f9c40a94
