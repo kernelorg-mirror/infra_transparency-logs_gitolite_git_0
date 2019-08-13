@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Tue, 13 Aug 2019 08:53:00 -0000
-Message-Id: <160435386896.22617.10874452447239782309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Tue, 13 Aug 2019 09:04:12 -0000
+Message-Id: <160435386907.22617.9673815834836498850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/for-5.3/upstream-fixes
-    old: e0f6974a54d3f7f1b5fdf5a593bd43ce9206ec04
-    new: 7cdf6e40537f4f287c8e21b99cb4cd082a33bef0
-  - ref: refs/heads/for-next
-    old: 7773e1130551fdcee5a6c3e9efb730b36df74c58
-    new: 07c20e845a3a6de9a473178134ad45d23b977eb6
+  - ref: refs/heads/for-5.4
+    old: 65ee96e58aba01860a0ff78dfca6ad383c76053a
+    new: 44ab93d0641f9a07e3a69990906580e1100bba4e
