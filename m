@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 14 Aug 2019 10:40:48 -0000
-Message-Id: <160435388717.22617.17647972597807077269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 14 Aug 2019 10:43:28 -0000
+Message-Id: <160435388727.22617.11868036194704398794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/rxrpc-fixes
-    old: 845c5b494a6e00cab2a99d4ac035b8d3e898fa35
-    new: 06d9532fa6b34f12a6d75711162d47c17c1add72
-  - ref: refs/tags/rxrpc-fixes-20190814
-    old: 0000000000000000000000000000000000000000
-    new: 1848e00ef38e8347503696a42912741e209384fd
+  - ref: refs/heads/master
+    old: 7aa197be7d15e205d108b833a823428f6bd7af8c
+    new: 725720dfc31ff26c4a60089a478fe5e882925ef3
+  - ref: refs/merge-requests/47/merge
+    old: 8a38ce6b91298933ed7449aeb69137fa9b3632ce
+    new: 8bdd46b980c337ebdd1ea3830c201803465f0e2c
