@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Wed, 14 Aug 2019 10:29:51 -0000
-Message-Id: <160435388657.22617.11769385819051644819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Wed, 14 Aug 2019 10:29:44 -0000
+Message-Id: <160435388665.22617.11386203470992834183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 97112e283da5398bb7741d8e5354030edcd6fb7b
-    new: 5ff6cc1d2ff7bb8267b75dc2cca72c487e9b2f76
+  - ref: refs/heads/sched/kthread-cleanup
+    old: 0633c651f968d141af91b0d80e995a6f8f0915a6
+    new: 6272c309564557ad5b6639affbdc982ac5e928a5
