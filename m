@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 14 Aug 2019 07:03:41 -0000
-Message-Id: <160435388493.22617.14459953225238433492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 14 Aug 2019 07:39:36 -0000
+Message-Id: <160435388500.22617.11314128539040813310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/rxrpc-fixes
-    old: 77d3a6b6016874bf1534ed24a1ad991a22e57eac
-    new: 845c5b494a6e00cab2a99d4ac035b8d3e898fa35
+  - ref: refs/heads/staging-testing
+    old: de43c1f3b4b9b1a90800bb48e9a0d46ec77719ab
+    new: 31664caaf4d8f4f6771ca33744297d420f579ed8
