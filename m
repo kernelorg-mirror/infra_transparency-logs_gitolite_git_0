@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 14 Aug 2019 16:58:07 -0000
-Message-Id: <160435389395.22617.2298633680765676886@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Wed, 14 Aug 2019 16:58:11 -0000
+Message-Id: <160435389405.22617.4122677408700190171@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/linux-5.2.y
-    old: d36a8d2fb62c7c9415213bea9cf576d8b1f9071f
-    new: 2440e485aeda5f36eaf2050eb1bb61be46275b39
+  - ref: refs/heads/master
+    old: 18a1d97142e458575412bfe56d063f24e32f1181
+    new: d38cc59c844c41b3e53b35735298dcca7b82799e
