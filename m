@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Wed, 14 Aug 2019 13:00:19 -0000
-Message-Id: <160435388876.22617.13175837119029971294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 14 Aug 2019 13:07:01 -0000
+Message-Id: <160435388887.22617.4054255725261980485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/fixes
-    old: f2ecc16aefa255e7b983a8730fb174350f23a0d6
-    new: 620597264d3c8b0f124acdcde54403513d5343ca
+  - ref: refs/heads/ux500/soc
+    old: 0000000000000000000000000000000000000000
+    new: 163ce24a435061f9ff7e1673fec5be0868bdb7d3
