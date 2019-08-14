@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 14 Aug 2019 18:39:12 -0000
-Message-Id: <160435389504.22617.4757934113239246807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
+Date: Wed, 14 Aug 2019 18:56:20 -0000
+Message-Id: <160435389511.22617.8978002891242209099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: aegl
+repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
-  - ref: refs/heads/master
-    old: 725720dfc31ff26c4a60089a478fe5e882925ef3
-    new: 686744e48e492c80cfc46ada1647ddbeef2a976d
+  - ref: refs/heads/hch_remove_sn
+    old: 0000000000000000000000000000000000000000
+    new: 530f6a1422d48c97bc0e473fcd4a3e75539fa0dc
