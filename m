@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 14 Aug 2019 09:29:11 -0000
-Message-Id: <160435388561.22617.8603977787557985118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 14 Aug 2019 09:33:43 -0000
+Message-Id: <160435388571.22617.10957689314534838708@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/devel
-    old: 40b0bcd3e0e258cff3382717fb287f8be161a398
-    new: 470219c619e9f76e41497b9a90f2ec61dbedf3f2
-  - ref: refs/heads/fixes
-    old: 29c778ca612b3462529fdf3f094843dbf4778c27
-    new: 68e03b85474a51ec1921b4d13204782594ef7223
+  - ref: refs/heads/bleeding-edge
+    old: a8bb17a76ee93faf072461af17d9bf886c575fb0
+    new: 8011345f71fffa7866bea85ea1379a99103d4f8b
+  - ref: refs/heads/linux-next
+    old: ebb7d535879a303c861150b025dfbba4d5b36f25
+    new: 16c7e74669ce03334364acc15c54f28d3196b70a
+  - ref: refs/heads/testing
+    old: ebb7d535879a303c861150b025dfbba4d5b36f25
+    new: 16c7e74669ce03334364acc15c54f28d3196b70a
