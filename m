@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Wed, 14 Aug 2019 09:10:21 -0000
-Message-Id: <160435388554.22617.18415218192738313971@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 14 Aug 2019 09:29:11 -0000
+Message-Id: <160435388561.22617.8603977787557985118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: 656c8e9cc1badbc18eefe6ba01d33ebbcae61b9a
-    new: dfe42be15fde16232340b8b2a57c359f51cc10d9
+  - ref: refs/heads/devel
+    old: 40b0bcd3e0e258cff3382717fb287f8be161a398
+    new: 470219c619e9f76e41497b9a90f2ec61dbedf3f2
+  - ref: refs/heads/fixes
+    old: 29c778ca612b3462529fdf3f094843dbf4778c27
+    new: 68e03b85474a51ec1921b4d13204782594ef7223
