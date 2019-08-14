@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 14 Aug 2019 18:24:44 -0000
-Message-Id: <160435389491.22617.9894016258806880510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
+Date: Wed, 14 Aug 2019 18:37:27 -0000
+Message-Id: <160435389498.22617.18007227141138487496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: gustavoars
+repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
-  - ref: refs/heads/master
-    old: ee1c7bd33e66376067fd6306b730789ee2ae53e4
-    new: a8dba0531bc0ba8b65e77a4a858da4b6eeaa1b92
+  - ref: refs/tags/Wimplicit-fallthrough-5.3-rc5
+    old: 0000000000000000000000000000000000000000
+    new: c1eecc1527546ce2054674331a079bf849a5d595
