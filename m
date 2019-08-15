@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Thu, 15 Aug 2019 09:32:07 -0000
-Message-Id: <160435390117.22617.15853764573374921094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Thu, 15 Aug 2019 09:37:34 -0000
+Message-Id: <160435390125.22617.17815784263125941198@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/linux-4.19.y-cip
-    old: e68719ce48d5c4b1b761d1d67d5c33fef1153c88
-    new: d5fc8e02b9c7453bfcea5dff5a62d9096bc1fbc8
+  - ref: refs/heads/next-RT
+    old: 0000000000000000000000000000000000000000
+    new: 65416fce6753609b8b04705d1f067b916f8094e3
+  - ref: refs/tags/next-20190814
+    old: 0000000000000000000000000000000000000000
+    new: ba494bcc413ac0544fbbea3fb440ed392f4fb1ff
