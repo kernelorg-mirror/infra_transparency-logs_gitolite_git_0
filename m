@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 15 Aug 2019 20:15:29 -0000
-Message-Id: <160435391379.22617.6692014088432189728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 15 Aug 2019 20:19:42 -0000
+Message-Id: <160435391390.22617.9073973804261351748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/v5.3-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 4ca8eeb2a6203f252a8572aa640b88cd9736ccef
+  - ref: refs/heads/dm-5.4
+    old: 5729b6e5a1bcb0bbc28abe82d749c7392f66d2c7
+    new: 644332ceab355edd68a6fa2a8896c56b93d41038
