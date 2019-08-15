@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 15 Aug 2019 12:31:48 -0000
-Message-Id: <160435390313.22617.12236567547262504929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 15 Aug 2019 12:45:28 -0000
+Message-Id: <160435390320.22617.1550377889188950287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: a9cf5916a9e0c7a5279dd88b3428fa39b38124ae
-    new: cdd746b8eee5d579b5cf2e9194c4d89b9461b6f6
+  - ref: refs/heads/staging-testing
+    old: ff784a78af11712c7fa97c292be5390e45b50639
+    new: 81e0da703fdba1ee126868bf8350592c79cdba13
