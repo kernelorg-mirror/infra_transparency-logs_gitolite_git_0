@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 15 Aug 2019 19:39:15 -0000
-Message-Id: <160435391194.22617.6859270688992443637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Thu, 15 Aug 2019 19:39:30 -0000
+Message-Id: <160435391201.22617.923031597190825776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: 017e8399e08ed385878d49bcff417456efffef4d
-    new: abb1bb8b9ba6c66716095994039bed6c81200787
+  - ref: refs/heads/arm/drivers
+    old: 738590a3fe053929815fb71122c2519431807130
+    new: 157eed91b374c42eb264157366daf3dabc8bc816
+  - ref: refs/heads/arm/fixes
+    old: ebc526233b9dd2a5aefdc012048b56f09481e460
+    new: 305cd70ec311be420cc9154e77427dd9aaa0b7bc
+  - ref: refs/heads/arm/soc
+    old: 3584be9ec3bfe2c12bcb40da13fa185d237bff7d
+    new: d64a1fd852abc4e5905ddd5b5d8ccbe3360868bd
+  - ref: refs/heads/for-next
+    old: b8450d5218dde8112d990a1f17026709e8e67752
+    new: 50e5bf56ba2fbbce3da74fb93aebb8e13f8eb8fc
