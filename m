@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Thu, 15 Aug 2019 11:30:08 -0000
-Message-Id: <160435390220.22617.14255202327525807202@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 15 Aug 2019 11:36:30 -0000
+Message-Id: <160435390227.22617.17715512355230978377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: d3e17e9ab605a7d580e3994bcff3f48f301b80be
-    new: d3d000d3db29bb310f430f552b8b0fe603a76237
+    old: 1a1aeb5be0e803b42c3e67e1e35beb4030195705
+    new: cf80618a840247882910dc654c2f58d8025739c5
