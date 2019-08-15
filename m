@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Thu, 15 Aug 2019 07:05:27 -0000
-Message-Id: <160435389990.22617.12394617237701847921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 15 Aug 2019 07:12:41 -0000
+Message-Id: <160435389997.22617.354308849577872173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-kernelci
-    old: ebded81b06a54a9828ce915617bff11198fbfefa
-    new: 2b2bfe7617faf617100f528c8eb4626cd3182e2d
+  - ref: refs/heads/usb-next
+    old: 115f3bad1a36791b5293aeebde342a95a516198e
+    new: 4ed3350539aa931f58c939fcd803c7510584e143
