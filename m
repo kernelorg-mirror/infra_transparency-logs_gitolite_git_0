@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Thu, 15 Aug 2019 12:58:12 -0000
-Message-Id: <160435390347.22617.9634745876873107177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 15 Aug 2019 12:58:08 -0000
+Message-Id: <160435390357.22617.17379765703407745880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/notes/signatures/tar
-    old: 5120889d22fe7039bd7f736184fe0c8c4ce2b463
-    new: c1764a819d462983a152846f95434f3429e952d4
+  - ref: refs/heads/usb_dev_groups
+    old: 6a5c11d9e4ebdbfc4271eaa389213457b335a7f6
+    new: 126d89876d563625f24f2cd13767782c57a8a1b3
