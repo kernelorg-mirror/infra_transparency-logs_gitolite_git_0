@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbusch/linux
-Date: Thu, 15 Aug 2019 20:28:37 -0000
-Message-Id: <160435391420.22617.4312993758765337797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 15 Aug 2019 20:33:39 -0000
+Message-Id: <160435391430.22617.5058367835245733157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbusch
-repo: pub/scm/linux/kernel/git/kbusch/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/lru-promote
-    old: 17ea30b09cb662c0ee139bc47db75c9c2db16afd
-    new: 6616afe9a722f6ebedbb27ade3848cf07b9a3af7
+  - ref: refs/heads/locks-next
+    old: 43e4cb942e88e756b41ea4d30249a47973880508
+    new: 06da5a37b8ea14cc22370312ced50dbfd7ca5374
