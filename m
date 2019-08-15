@@ -1,19 +1,46 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Thu, 15 Aug 2019 13:02:37 -0000
-Message-Id: <160435390385.22617.7414509268110964554@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Thu, 15 Aug 2019 13:03:21 -0000
+Message-Id: <160435390397.22617.8196677526600226319@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
-  - ref: refs/heads/merge
-    old: 207d1e4ce3fa481330967036e991ce37bb79902e
-    new: 61bca62255f1b8ade95ae958a25d987b2804c682
-  - ref: refs/heads/next
-    old: a26c29a00f20015a30e618caf7c0720a351e1d03
-    new: 2b87a2553aa04105724d6c844e223415985246ed
+  - ref: refs/tags/v0.96
+    old: 0000000000000000000000000000000000000000
+    new: a8abb457bba5fc1b3164496e7d00adb7250f8b47
+  - ref: refs/tags/v0.97
+    old: 0000000000000000000000000000000000000000
+    new: 157fc336ad77d03bd7e9e844ccc7f5e3aec74b28
+  - ref: refs/tags/v0.99
+    old: 0000000000000000000000000000000000000000
+    new: 693e8152037f1f8a8e654840cf7bbe27619ce12a
+  - ref: refs/tags/v1.1
+    old: 0000000000000000000000000000000000000000
+    new: e6ab44900698e69f5b1e5b58914b3be1c92e995d
+  - ref: refs/tags/v1.14
+    old: 0000000000000000000000000000000000000000
+    new: 01b7bede41343805e8c0ded03ef8b1f4b96b13f7
+  - ref: refs/tags/v1.15
+    old: 0000000000000000000000000000000000000000
+    new: 5d956d27982d4a4e25c8fb75c3b35d5d9809c68d
+  - ref: refs/tags/v1.5
+    old: 0000000000000000000000000000000000000000
+    new: eb767542b71a398a4165c0a8129b770b8f5c1a7a
+  - ref: refs/tags/v1.6
+    old: 0000000000000000000000000000000000000000
+    new: d6d50485381dc37cf87ef760714b8bdf242ed440
+  - ref: refs/tags/v1.7
+    old: 0000000000000000000000000000000000000000
+    new: 21e645db1d0ccfdb24ad577343d63a33a843b49c
+  - ref: refs/tags/v1.9
+    old: 0000000000000000000000000000000000000000
+    new: dc52e85aff9294e9a49a25c019de6b9cda20192f
+  - ref: refs/tags/v1.90
+    old: 0000000000000000000000000000000000000000
+    new: bf8c0fdc10fe35da80149277f403887024e25f4f
