@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 15 Aug 2019 10:38:36 -0000
-Message-Id: <160435390167.22617.11615116535512669474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 15 Aug 2019 10:40:06 -0000
+Message-Id: <160435390178.22617.18087273881691207530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/kvm_spe
-    old: cc0390479b40755b425362b44cc90fec219352ad
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/klp-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 49da42cca616ba59c4ab2f80611ab3fd6f0ee766
