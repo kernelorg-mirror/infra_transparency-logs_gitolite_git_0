@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Thu, 15 Aug 2019 23:28:21 -0000
-Message-Id: <160435391660.22617.16955155576054528459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 15 Aug 2019 23:30:42 -0000
+Message-Id: <160435391671.22617.2647856264912460858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/dev-queue
-    old: a8fa8c4320bf7d8657914a77282061e2106d0d74
-    new: 954f72f4dc205b05fc0b1747348ecf8fa4f8ef54
+  - ref: refs/heads/master
+    old: 32d3182cd2cd29b2e7e04df7b0db350fbe11289f
+    new: 12ed60151345f92d788ee2693824c1831c6c6cb2
