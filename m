@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Thu, 15 Aug 2019 23:32:57 -0000
-Message-Id: <160435391682.22617.13364768968693345085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kuba/linux
+Date: Thu, 15 Aug 2019 23:49:34 -0000
+Message-Id: <160435391693.22617.423697178056272144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: kuba
+repo: pub/scm/linux/kernel/git/kuba/linux
 changes:
-  - ref: refs/heads/master
-    old: 8ce2cfd42e29b90158757c5154fb8f88f2dd1630
-    new: 459c5fb44379335c966d98c7fdc4e8ebe2d2b93f
+  - ref: refs/heads/tls-test
+    old: 0000000000000000000000000000000000000000
+    new: 5eed4bd7426f2c4f64467e1f32db3e2dadbe2e5c
