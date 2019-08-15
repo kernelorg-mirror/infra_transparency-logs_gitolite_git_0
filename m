@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Thu, 15 Aug 2019 19:08:57 -0000
-Message-Id: <160435391042.22617.5438245280250810554@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Thu, 15 Aug 2019 19:09:08 -0000
+Message-Id: <160435391049.22617.11382810927765367223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/panfrost/fixes
-    old: 0000000000000000000000000000000000000000
-    new: cd3d42f11886f7b48598e5a42b636b4b8f93c2a0
+  - ref: refs/heads/master
+    old: 873343e7d4964fa70cac22e2f7653f510bfaaa11
+    new: 4b58c9b127f04bb3eea5a2a9ab8ef039b9fe9b71
