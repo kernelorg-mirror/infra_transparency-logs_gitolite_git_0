@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Thu, 15 Aug 2019 20:46:44 -0000
-Message-Id: <160435391451.22617.15830021983900207466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 15 Aug 2019 20:49:24 -0000
+Message-Id: <160435391462.22617.4136272248208224130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: 8714652fcd327df170e241394d5c83c38a2f0e27
-    new: 8ce2cfd42e29b90158757c5154fb8f88f2dd1630
+  - ref: refs/heads/devel-hierarchical-irqchip
+    old: 9b22e3be56602f4f7b2a1a05414d093ed607e6cf
+    new: 0000000000000000000000000000000000000000
