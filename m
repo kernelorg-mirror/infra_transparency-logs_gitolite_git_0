@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/quota/quota-tools
-Date: Thu, 15 Aug 2019 09:24:21 -0000
-Message-Id: <160435390093.22617.14008379881594113753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 15 Aug 2019 09:28:35 -0000
+Message-Id: <160435390102.22617.13790396314876711551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/utils/quota/quota-tools
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: 1ae10f8692981285ad52af9e9ae3e5f16201b187
-    new: 6e631074330aa6ea210b05dae3a2dcf5223b311f
+  - ref: refs/heads/for-linux-next
+    old: 33b8315201b72659a678d3388eb795f4558773f5
+    new: 9ad5b02d9466cf3626e9aa514a2a5d93d41728f5
