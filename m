@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Thu, 15 Aug 2019 12:20:16 -0000
-Message-Id: <160435390263.22617.11672048476116060308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 15 Aug 2019 12:25:04 -0000
+Message-Id: <160435390274.22617.1669071072834132716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 5621bfcde3676bfe5b48c2cc7325eabec999a8be
-    new: 07b925b450bfb4cf3e141c612ec5b104658cd020
+  - ref: refs/heads/staging-testing
+    old: c391818a10def7f5aa989842892a4306e75c917d
+    new: ff784a78af11712c7fa97c292be5390e45b50639
