@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 15 Aug 2019 17:39:44 -0000
-Message-Id: <160435390757.22617.10651946335805329966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Thu, 15 Aug 2019 17:57:50 -0000
+Message-Id: <160435390767.22617.6725383033092752267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/wireless/iwd
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
   - ref: refs/heads/master
-    old: f41d85112e34f66d656fbc2b5bca3ea43bcc62cf
-    new: 42cd872994df8d18dd9ca725a71350ab81ed1ae1
+    old: 4a2100277155525b1fa10faa427aaf1e25dd1adb
+    new: 190049d5cea949f79fd50beacc5cf3cee98b573d
