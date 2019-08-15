@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Thu, 15 Aug 2019 08:32:14 -0000
-Message-Id: <160435390041.22617.13249350777753512103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 15 Aug 2019 08:36:34 -0000
+Message-Id: <160435390048.22617.14193706462556836701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/kbuild
-    old: d9cdce13325bca1e3d49051a7aca0ad9b1547c8f
-    new: d2ee3df32aa609f4e1ee68d648d70f4dbabc9050
+  - ref: refs/heads/devel
+    old: 470219c619e9f76e41497b9a90f2ec61dbedf3f2
+    new: e00fae7d82ec1267633fc2fc29d77c650d4a1229
