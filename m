@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 16 Aug 2019 15:46:33 -0000
-Message-Id: <160435392643.22617.11148650108034612315@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 16 Aug 2019 15:57:43 -0000
+Message-Id: <160435392654.22617.4235829080469643659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/rawhide
-    old: 3f53289f11fb5c1c901321e73fef058f588094d6
-    new: ba1bb27c1c9d4fea93113af8b78cf8af791918cd
+  - ref: refs/heads/master
+    old: 636bf5749f6b2d41fa7ef78353edbe626f73e598
+    new: 1921990acd2c6caccad3c8d9e536f2032123dd2d
