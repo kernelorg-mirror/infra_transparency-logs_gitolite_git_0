@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 16 Aug 2019 10:42:06 -0000
-Message-Id: <160435392235.22617.4298676294127971650@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Fri, 16 Aug 2019 11:19:42 -0000
+Message-Id: <160435392243.22617.4564027672192898980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: 9a2a343109e5f5850c69bbaf3a8f0171e6508698
-    new: 755768e31f44af5c418e8ce04246488639106b8a
+  - ref: refs/heads/cgroup
+    old: 0000000000000000000000000000000000000000
+    new: 769ddb75507861bcd95e376018280cf283809d79
