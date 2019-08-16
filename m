@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Fri, 16 Aug 2019 11:46:15 -0000
-Message-Id: <160435392251.22617.14943689394016613474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 16 Aug 2019 12:14:49 -0000
+Message-Id: <160435392263.22617.7086782351506772399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/sunxi/clk-for-5.4
-    old: f9429c1fba87ee820cd31e8eaa2e4c64e27d6439
-    new: 0ed4c252bf80b35fe768ec6506b2e58986f99687
-  - ref: refs/heads/sunxi/dt-for-5.4
-    old: 754c3cfcf76bda4afe99ed658a496870ea0a7eea
-    new: 2c2b7e3782132e741faf280fde35c64475b3071a
+  - ref: refs/heads/for-5.3
+    old: 554b75bde64bcad9662530726d1483f7ef012069
+    new: 8661ab5b23d6d30d8687fc05bc1dba8f9a64b444
+  - ref: refs/heads/for-5.4
+    old: 6173269038e98408c27cfb438ff07d463fbd0b33
+    new: 6e3360cd07ec2d4a53919dc62947f9769d8fdac4
