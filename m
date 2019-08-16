@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 16 Aug 2019 17:24:28 -0000
-Message-Id: <160435392864.22617.14955679978578767014@gitolite.kernel.org>
+Date: Fri, 16 Aug 2019 17:27:44 -0000
+Message-Id: <160435392871.22617.6845387667459724150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: sboyd
 repo: pub/scm/linux/kernel/git/clk/linux
 changes:
   - ref: refs/heads/clk-init-destroy
-    old: ac590aa1c2ff42caa8469fe1b024d241d7687b33
-    new: fcd0c95ce99abd64be10f4499607be507cc306ba
+    old: fcd0c95ce99abd64be10f4499607be507cc306ba
+    new: 0214f33c4e0e1f5a9a9c3f4881310c61713294e6
   - ref: refs/heads/clk-next
-    old: c12c7fb33b5e0d5b78e54ac0deadbb43e837580d
-    new: 56c88629e10ce59d54dc9f5675392ed04f57229d
+    old: 56c88629e10ce59d54dc9f5675392ed04f57229d
+    new: ea145f659baf84a23c6d3893e2afccd6681eb10d
