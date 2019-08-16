@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 16 Aug 2019 12:23:10 -0000
-Message-Id: <160435392315.22617.8244631351778279516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Fri, 16 Aug 2019 12:28:41 -0000
+Message-Id: <160435392323.22617.8212795818800761533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/auto-latest
-    old: 3bd029370a75584d5821cce51617fd5d951a23e4
-    new: 5059e021f4e62e38407bd5842b76618da2fcf0b9
+  - ref: refs/heads/experimental-xattr
+    old: 945cde23a05c467e7f67ef8622b8f21dc1689ca6
+    new: 27d60156e0666ddc9d0b821697bb85703fd46c93
