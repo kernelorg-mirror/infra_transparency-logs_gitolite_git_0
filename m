@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Fri, 16 Aug 2019 15:45:05 -0000
-Message-Id: <160435392635.22617.15819234688420840444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 16 Aug 2019 15:46:33 -0000
+Message-Id: <160435392643.22617.11148650108034612315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/sched
-    old: ae9f560da9e06b79d879792da90ec5fb0d480c91
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rawhide
+    old: 3f53289f11fb5c1c901321e73fef058f588094d6
+    new: ba1bb27c1c9d4fea93113af8b78cf8af791918cd
