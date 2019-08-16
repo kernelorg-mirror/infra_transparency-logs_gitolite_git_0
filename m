@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leo/linux
-Date: Fri, 16 Aug 2019 19:46:52 -0000
-Message-Id: <160435393069.22617.611071443003375340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Fri, 16 Aug 2019 19:55:49 -0000
+Message-Id: <160435393076.22617.2652574258627535199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leo
-repo: pub/scm/linux/kernel/git/leo/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/tags/soc-fsl-next-v5.4
-    old: 0000000000000000000000000000000000000000
-    new: 657269ca5e2dda8282487628279b8414281b01b9
+  - ref: refs/heads/master
+    old: 480fd998bdcd7f77ea601303144811099a12a442
+    new: 5a69e4980258c56f6d4c2048a1b9c260218785b7
