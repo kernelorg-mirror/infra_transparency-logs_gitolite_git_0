@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Fri, 16 Aug 2019 17:34:15 -0000
-Message-Id: <160435392908.22617.4322443304102010452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Fri, 16 Aug 2019 17:42:05 -0000
+Message-Id: <160435392915.22617.8046823378689258051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 2976bfe2fa957a2ccf7237aba09a1efb7e0dbe6e
-    new: 7c3f1611923194950e2195b070b5faad9c215aa3
-  - ref: refs/tags/v5.3.0-rc0
-    old: 0000000000000000000000000000000000000000
-    new: fba8e2dae56347f117cc048754f3d5fb67a30943
+  - ref: refs/heads/clk-next
+    old: 8051a00252d598bb4e0e1083cad99877ed8ee329
+    new: 92c90f38b17cb2b9a72ea027749b746f60fd6be3
+  - ref: refs/heads/clk-unused
+    old: e2f2402f3be89e4407d94d92d326204f70261754
+    new: b0740d71cb56149aae04adad1746c3565ac5b278
