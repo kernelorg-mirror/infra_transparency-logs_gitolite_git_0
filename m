@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 16 Aug 2019 05:23:32 -0000
-Message-Id: <160435391811.22617.16030943102365692278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Fri, 16 Aug 2019 06:11:42 -0000
+Message-Id: <160435391818.22617.7963686965516648077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/master
-    old: 82c4c3b7c76720672b84c849ffe7367801278b26
-    new: e03250061b54041d3502696db421c44a4a8039f4
+  - ref: refs/heads/testing
+    old: ead16e53c2f0ed946d82d4037c630e2f60f4ab69
+    new: 125b7e0949d4e72b15c2b1a1590f8cece985a918
