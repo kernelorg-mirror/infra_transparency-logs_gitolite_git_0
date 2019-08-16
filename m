@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 16 Aug 2019 13:31:05 -0000
-Message-Id: <160435392437.22617.11346537864899713318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 16 Aug 2019 13:41:52 -0000
+Message-Id: <160435392445.22617.4334109443104654356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/renesas-fixes-for-v5.3
-    old: 0000000000000000000000000000000000000000
-    new: 370c67d39b8998f658d265aa39b88f8ec9fa6279
+  - ref: refs/heads/hwmon-next
+    old: 8ae17b2c2e469de592d7bbdc22d117d74b2210b5
+    new: c69c9498b78922806b665a3da2322356fd0d3c95
