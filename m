@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Sun, 18 Aug 2019 20:02:04 -0000
-Message-Id: <160435397054.22617.7378706000705017325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Sun, 18 Aug 2019 20:03:24 -0000
+Message-Id: <160435397065.22617.4474468522734863015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/master
-    old: 4a4d2d372fb9b9229327e2ed01d5d9572eddf4de
-    new: 1eca92eef18719027d394bf1a2d276f43e7cf886
+  - ref: refs/heads/experimental-fuzzer
+    old: e70151b08258c8a2db3cee84676ce0f1e581fb60
+    new: 70f0cab72e86c1b3a54db5a989efc8a4b325ccd3
