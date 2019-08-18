@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Sun, 18 Aug 2019 19:28:34 -0000
-Message-Id: <160435396879.22617.16994575928796682025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Sun, 18 Aug 2019 19:40:57 -0000
+Message-Id: <160435396890.22617.14038583023162911894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: rw
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/heads/experimental-fuzzer
+  - ref: refs/tags/fixes-for-5.3-rc5
     old: 0000000000000000000000000000000000000000
-    new: 870ffdbb64b64e64eceafbbefb54223cb1646a4d
+    new: db284be41be097938f0c22d0f8a3a8858dbcf4db
