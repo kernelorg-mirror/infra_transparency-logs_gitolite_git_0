@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sun, 18 Aug 2019 11:28:41 -0000
-Message-Id: <160435396525.22617.10865464716471787763@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/vminstall
+Date: Sun, 18 Aug 2019 11:35:08 -0000
+Message-Id: <160435396534.22617.8912260288917028528@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: maz
+repo: pub/scm/linux/kernel/git/maz/vminstall
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: fcaf3d933926e36a264939e6d3d3cb62b42695b8
-    new: a3c59cf2971088c4bf889d8c093990ebf59fb789
+  - ref: refs/heads/master
+    old: 8d61c8c69dea1a7696ca449db767e36048f1baf5
+    new: f40f038d98893d24044f203938c78ee059feb9d0
