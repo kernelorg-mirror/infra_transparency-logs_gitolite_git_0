@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 19 Aug 2019 09:35:56 -0000
-Message-Id: <160435397884.22617.10610492954542902275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 19 Aug 2019 09:43:16 -0000
+Message-Id: <160435397895.22617.10764718510026152720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/scmi_mhu_dt_changes
-    old: 915ba095d476281785559cdbdf287b9c0e3c289d
-    new: 7e7651dc8217a0f94cb0e9b23a2b64cde7ef9810
+  - ref: refs/heads/review-andy
+    old: 0a1c3a93a6d20206e723468429b3eb1bd0490adf
+    new: 6cb0880f08229360c6c57416de075aa96930be78
