@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
-Date: Mon, 19 Aug 2019 05:17:35 -0000
-Message-Id: <160435397678.22617.5812808847072701840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Mon, 19 Aug 2019 05:34:27 -0000
+Message-Id: <160435397686.22617.5292361172946320029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/spdx
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/spdx-linus
-    old: 0dda5907b0fc60f72f67f479f224e02c95d06e21
-    new: d1abaeb3be7b5fa6d7a1fbbd2e14e3310005c4c1
+  - ref: refs/heads/testing
+    old: 615b71b5227a8a9eb60435cc84b1bed5bddae276
+    new: d17b4fc8b8f6da99ac7da427b0dd5b91b1e9d5a3
