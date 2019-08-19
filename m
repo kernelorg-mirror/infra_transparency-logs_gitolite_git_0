@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Mon, 19 Aug 2019 09:46:00 -0000
-Message-Id: <160435397914.22617.3093936455783420723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 19 Aug 2019 09:49:07 -0000
+Message-Id: <160435397926.22617.4669124235685877335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next
-    old: 0a1c3a93a6d20206e723468429b3eb1bd0490adf
-    new: 1bd231538c21d1cd691e71cbeeb4100fabc58068
+  - ref: refs/heads/sched/urgent
+    old: 04e048cf09d7b5fc995817cdc5ae1acd4482429c
+    new: b0fdc01354f45d43f082025636ef808968a27b36
+  - ref: refs/heads/x86/cpu
+    old: be261ffce6f13229dad50f59c5e491f933d3167f
+    new: 342061c53a049569fc7f56d237753c26b4b2166d
