@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Mon, 19 Aug 2019 12:00:05 -0000
-Message-Id: <160435398112.22617.11328306330022727886@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Mon, 19 Aug 2019 12:03:48 -0000
+Message-Id: <160435398123.22617.13372205000488395917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/tags/panfrost-locking-fixes
+  - ref: refs/heads/for-next
+    old: f28b8da266a6905d98dfa4a4062f36716dcf8160
+    new: bbe17d7045e3097622bff02eed824073791a80fa
+  - ref: refs/heads/for-5.4/ish
     old: 0000000000000000000000000000000000000000
-    new: 1b44e1861523abce05e190cf312ec8da6ee8fb32
+    new: fc19a57dd4834a939b5eef574c61cd4f81af6cf8
