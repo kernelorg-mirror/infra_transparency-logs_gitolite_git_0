@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Mon, 19 Aug 2019 21:16:42 -0000
-Message-Id: <160435399231.22617.9916896645510877629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 19 Aug 2019 21:19:47 -0000
+Message-Id: <160435399241.22617.12033483715121015864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/mips-next
-    old: c59ae0a1055127dd3828a88e111a0db59b254104
-    new: 8084499bd7d44b2c96658d788e329f3c232eb050
+  - ref: refs/heads/x86/irq
+    old: 2c4645439e8f2f6e7c37f158feae6f6a82baa910
+    new: 8725fcd99a3084a7a15a6e70882bfa3fe7925f52
