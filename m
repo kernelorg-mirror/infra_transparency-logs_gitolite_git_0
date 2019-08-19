@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Mon, 19 Aug 2019 15:05:22 -0000
-Message-Id: <160435398417.22617.11807707721793974373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+Date: Mon, 19 Aug 2019 15:10:16 -0000
+Message-Id: <160435398425.22617.509511613847371316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: andy
+repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
 changes:
-  - ref: refs/heads/test/kallsyms
-    old: 27df5c7068bf23cab282dc64b1c9894429b3b8a0
-    new: 8feec59816b4163c80f19e5ea1fd31aef1ce8625
+  - ref: refs/heads/for-next
+    old: 8f86a5b4ad679e4836733b47414226074eee4e4d
+    new: a7db285664dda63e066b943e6ec3c5f69473bf77
