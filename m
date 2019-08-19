@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Mon, 19 Aug 2019 19:06:51 -0000
-Message-Id: <160435398956.22617.15676536803595477959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Mon, 19 Aug 2019 19:08:33 -0000
+Message-Id: <160435398966.22617.8755544662111660099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/test/kallsyms
-    old: 8feec59816b4163c80f19e5ea1fd31aef1ce8625
-    new: 3e744f5d04f7bb8d5100859fce3d51b3c47b9e6f
+  - ref: refs/heads/arm64-for-5.4
+    old: 54d895bea43c94f31304d59f82d755b7f4b59e7c
+    new: a87fa5bcf86df2f232ee8b69e64a46825bcf6cc6
