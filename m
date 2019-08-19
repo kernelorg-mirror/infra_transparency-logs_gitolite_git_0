@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Mon, 19 Aug 2019 15:10:16 -0000
-Message-Id: <160435398425.22617.509511613847371316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 19 Aug 2019 15:11:52 -0000
+Message-Id: <160435398434.22617.15430882344537211059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for-next
-    old: 8f86a5b4ad679e4836733b47414226074eee4e4d
-    new: a7db285664dda63e066b943e6ec3c5f69473bf77
+  - ref: refs/heads/kbuild
+    old: d2ee3df32aa609f4e1ee68d648d70f4dbabc9050
+    new: 18a6db97f1233dd4d7578870a3d76206458d0a08
