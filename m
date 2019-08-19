@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Mon, 19 Aug 2019 16:04:04 -0000
-Message-Id: <160435398507.22617.1932484894547911085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 19 Aug 2019 16:15:21 -0000
+Message-Id: <160435398518.22617.3353728189998332669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/tags/panfrost-locking-fixes-v2
-    old: 0000000000000000000000000000000000000000
-    new: 15eb75a2dfa2b6ac4de37f5074a4bd00393009ef
+  - ref: refs/heads/for-next
+    old: 1bd231538c21d1cd691e71cbeeb4100fabc58068
+    new: 6cb0880f08229360c6c57416de075aa96930be78
