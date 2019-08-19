@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Mon, 19 Aug 2019 20:33:23 -0000
-Message-Id: <160435399177.22617.13943799279563962847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 19 Aug 2019 20:38:56 -0000
+Message-Id: <160435399188.22617.723382255344233141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/mktme/wip
-    old: b93b106cb6d17bc1966cb988996578259dce947b
-    new: b9bb45b4eec619782759ab0134378fc57a30d672
+  - ref: refs/heads/WIP.timers/core
+    old: b16101077c4444bc7e0dde91e7ffb258ce1f979b
+    new: a02f7a97117d8952028b4253d4681a4b6a7ae80b
