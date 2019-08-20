@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 20 Aug 2019 22:39:08 -0000
-Message-Id: <160435402048.22617.17352019805447950125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 20 Aug 2019 23:10:19 -0000
+Message-Id: <160435402059.22617.6837813000416467436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 7ef7638568d10a6d363925c6ab16a4ab298888c0
-    new: 202c8437391e320c5d1d4ba580babf8f7d3a0787
+  - ref: refs/heads/master
+    old: 8be2725561cd8c5f0cccd45abc1b3f2bb7a0e5a9
+    new: f93e2b7d1028e4e478ac940a638992ed0fbc13c8
