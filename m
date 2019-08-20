@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Tue, 20 Aug 2019 10:10:42 -0000
-Message-Id: <160435399906.22617.13339193038938189332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 20 Aug 2019 10:11:44 -0000
+Message-Id: <160435399918.22617.16119274345741719084@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/core
-    old: 086f9efae7e96ac2c829d33ca3d513caa3bbb225
-    new: fe427e373d9fa300145c1a03d097f12b6a40fb89
-  - ref: refs/heads/next
-    old: 6cd27422a626759c1243c374fdfda523f9363442
-    new: cebc919f05bf3e6607d0942d1f02d986c4f81a19
+  - ref: refs/heads/ath11k-post-bringup
+    old: 10cd3c1cf3ad5add19d31cd933c92c403b70b6be
+    new: cb5865bd254d37fbe0a73acec1cabe35a05f1f4d
