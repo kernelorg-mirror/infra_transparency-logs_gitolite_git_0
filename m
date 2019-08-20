@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Tue, 20 Aug 2019 09:51:52 -0000
-Message-Id: <160435399844.22617.537060984920007579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Tue, 20 Aug 2019 10:05:44 -0000
+Message-Id: <160435399850.22617.7958176207041941811@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/locks-next
-    old: df2474a22c42ce419b67067c52d71da06c385501
-    new: cfddf9f4c9f038c91c6c61d5cf3a161731b5c418
+  - ref: refs/heads/master
+    old: 1f66072503316134873060b24b7895dbbcccf00e
+    new: d1abaeb3be7b5fa6d7a1fbbd2e14e3310005c4c1
