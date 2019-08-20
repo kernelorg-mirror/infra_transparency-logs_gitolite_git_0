@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Tue, 20 Aug 2019 15:28:40 -0000
-Message-Id: <160435400545.22617.893779607355363043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Tue, 20 Aug 2019 15:32:31 -0000
+Message-Id: <160435400556.22617.10578232026131565764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: sashal
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 5d888b481e6abc726b36c86f0bf13af1583bb336
-    new: b68271609c4f16a79eae8069933f64345afcf888
-  - ref: refs/heads/xfs-5.3-fixes
-    old: 5d888b481e6abc726b36c86f0bf13af1583bb336
-    new: b68271609c4f16a79eae8069933f64345afcf888
-  - ref: refs/tags/xfs-5.3-fixes-4
-    old: 0000000000000000000000000000000000000000
-    new: 4ba7ba30af6a9d2a514fd9d4bbc3d4ec1ace81f2
+  - ref: refs/heads/hyperv-fixes
+    old: bafe1e79e05de725e26b3f60c90b49e635b686b9
+    new: 89eb4d8d25722a0a0194cf7fa47ba602e32a6da7
+  - ref: refs/heads/hyperv-next
+    old: 221f6df008ab39151600d4b09c85fcc730716bcb
+    new: 9b543419652917f048310d0863c47c107c26fb0c
