@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Tue, 20 Aug 2019 14:40:45 -0000
-Message-Id: <160435400365.22617.14261006931839805200@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Tue, 20 Aug 2019 14:58:22 -0000
+Message-Id: <160435400378.22617.17245908499405509680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tudor.ambarus
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/spi-nor/next
-    old: 3123db1d2651853a963d38c8290b9443c23f2242
-    new: 6dc944db29ba9c1e9a50e5a16f28f8373fe0f5d5
+  - ref: refs/heads/for-next
+    old: a870fc4cd1cae223a065169f7807874d872bb498
+    new: ca85eeb92932ec49ec45fe0575d5d66310ea0c5f
+  - ref: refs/heads/for-5.4/wacom
+    old: 0000000000000000000000000000000000000000
+    new: 073b50bccbbf99a3b79a1913604c656d0e1a56c9
