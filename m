@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Tue, 20 Aug 2019 18:02:35 -0000
-Message-Id: <160435400962.22617.11607254911225660479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
+Date: Tue, 20 Aug 2019 18:02:54 -0000
+Message-Id: <160435400973.22617.15806555275131826934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable
 changes:
-  - ref: refs/heads/for-next/kspp
-    old: 78c0755e969657382962b95dd12c32c8940a710b
-    new: 1fef6b447d15b0417cee73b4075ce1bb7bb42ce8
+  - ref: refs/heads/linux-3.16.y
+    old: 01de23e3018bc24808c658a8399f3896a7f9fbaf
+    new: a3d313e3302feca0b4fc0660c05f94010f133552
+  - ref: refs/heads/master
+    old: 01de23e3018bc24808c658a8399f3896a7f9fbaf
+    new: a3d313e3302feca0b4fc0660c05f94010f133552
+  - ref: refs/tags/v3.16.73
+    old: 0000000000000000000000000000000000000000
+    new: 7dd0ae97088286ffa55963f2e70812236dfd33f5
