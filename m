@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Tue, 20 Aug 2019 10:30:53 -0000
-Message-Id: <160435399942.22617.8016527003670478850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Tue, 20 Aug 2019 10:34:18 -0000
+Message-Id: <160435399951.22617.15728604885340688098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/tags/v5.3-rc2
-    old: 0000000000000000000000000000000000000000
-    new: d450c62c027d1e6c171e3ac86011c226e396d2cf
-  - ref: refs/tags/v5.3-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 16a223436c28816262794acf683e095965607762
-  - ref: refs/tags/v5.3-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 4ca8eeb2a6203f252a8572aa640b88cd9736ccef
+  - ref: refs/heads/master
+    old: d38cc59c844c41b3e53b35735298dcca7b82799e
+    new: c435d8a502aafa090103345ecc4a94228c4d1152
