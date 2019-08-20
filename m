@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Tue, 20 Aug 2019 06:38:15 -0000
-Message-Id: <160435399716.22617.12724856730810859713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Tue, 20 Aug 2019 07:07:17 -0000
+Message-Id: <160435399724.22617.3595449128175647120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/next-testing
-    old: 0ecfebd2b52404ae0c54a878c872bb93363ada36
-    new: b602614a81078bf29c82b2671bb96a63488f68d6
+  - ref: refs/heads/next
+    old: e79194cf916340dca78970fe33ab83c744d20640
+    new: eb7df6648c090e5734b4e45ebc630089896b9e74
