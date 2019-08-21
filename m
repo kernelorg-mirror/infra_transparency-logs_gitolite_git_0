@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Wed, 21 Aug 2019 06:40:24 -0000
-Message-Id: <160435402488.22617.14951361427805483259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 21 Aug 2019 07:04:05 -0000
+Message-Id: <160435402497.22617.17442655075035704320@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/master
-    old: 22d6552f827ef76ade3edf6bbb3f05048a0a7d8b
-    new: 769a807d0b41df4201dbeb01c22eaeb3e5905532
+  - ref: refs/heads/devel
+    old: 2295f64645cbc4f9ca3002f12d1b36cff3d04ac5
+    new: 954fc5d20454b6d1c14ea5177c72a9b7d22b8e13
+  - ref: refs/heads/for-next
+    old: 2295f64645cbc4f9ca3002f12d1b36cff3d04ac5
+    new: 954fc5d20454b6d1c14ea5177c72a9b7d22b8e13
