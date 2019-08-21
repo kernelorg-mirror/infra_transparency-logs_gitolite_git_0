@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Wed, 21 Aug 2019 12:31:42 -0000
-Message-Id: <160435402919.22617.6939309333054549649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Wed, 21 Aug 2019 12:31:55 -0000
+Message-Id: <160435402931.22617.18229798861101644482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-devel
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/renesas-arm-dt-for-v5.4
-    old: a03fa77d85a736d3edef1a0b93100902b6db58c0
-    new: 57012813f1ba82412cdcc3665b04d4353b357378
-  - ref: refs/heads/renesas-arm64-dt-for-v5.4
-    old: 62a17029611af92ff447bfe2677b24438ebcbbad
-    new: 38290431d56d7d3928ac89e9f8d3d6b3c8df4c6e
-  - ref: refs/heads/renesas-dt-bindings-for-v5.4
-    old: ddc8cd7d92b333e787f34a5ee3f40ba2f1a31087
-    new: ac3b5c464a344f005a3534d0f9fb99f6753c3a55
-  - ref: refs/heads/renesas-arm-soc-for-v5.4
-    old: 0000000000000000000000000000000000000000
-    new: e9670ccb39dbcfc934ae9533163e81a769d2cb82
+  - ref: refs/heads/clk-renesas
+    old: e96a9261043243fcfaf8934a44aa6ab70cea4365
+    new: b7c73b12b8944bd7be76076e25de84efc01fd374
+  - ref: refs/heads/sh-pfc
+    old: f55e1dfdacea306c2e444c9968ec6782672458e6
+    new: 5ad98fa8560afaecade5737421361ba37dfbf9bd
