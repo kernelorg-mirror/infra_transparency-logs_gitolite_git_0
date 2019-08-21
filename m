@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Wed, 21 Aug 2019 09:34:37 -0000
-Message-Id: <160435402696.22617.16164827654063511719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 21 Aug 2019 09:46:38 -0000
+Message-Id: <160435402707.22617.3507632027117288025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/sunxi/for-next
-    old: 3f049a94ffceaec6be49aeba196a266c9924df67
-    new: 2a85689ae6e6bec8e5d91fef3931f6049ae2c1f8
+  - ref: refs/heads/ath11k-post-bringup
+    old: cb5865bd254d37fbe0a73acec1cabe35a05f1f4d
+    new: 6f3212fb9eafc1a5b86a3fdb4d745542b2db123c
