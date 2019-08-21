@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Wed, 21 Aug 2019 16:46:54 -0000
-Message-Id: <160435403541.22617.13365173357227352169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Wed, 21 Aug 2019 16:52:40 -0000
+Message-Id: <160435403550.22617.17261574201896548271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/usb-linus
-    old: d1abaeb3be7b5fa6d7a1fbbd2e14e3310005c4c1
-    new: 08d676d1685c2a29e4d0e1b0242324e564d4589e
+  - ref: refs/heads/pci/mobiveil
+    old: 0000000000000000000000000000000000000000
+    new: df901c85cc28b538c62f6bc20b16a8bd05fcb756
