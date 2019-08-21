@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
-Date: Wed, 21 Aug 2019 07:44:51 -0000
-Message-Id: <160435402539.22617.3263915531009164012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Wed, 21 Aug 2019 07:56:41 -0000
+Message-Id: <160435402550.22617.1633990935005010515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/stm
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/tags/stm-intel_th-fixes-for-greg-20190821
-    old: 0000000000000000000000000000000000000000
-    new: 8d55226d8b20c7b6d8327fa9c59043481296f2df
+  - ref: refs/heads/master
+    old: eb7df6648c090e5734b4e45ebc630089896b9e74
+    new: ab5b56bb25ade756cb8392bd182fa0d32e44dab6
