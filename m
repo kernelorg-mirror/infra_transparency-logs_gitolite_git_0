@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Wed, 21 Aug 2019 17:42:01 -0000
-Message-Id: <160435403725.22617.9324807922997588798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Wed, 21 Aug 2019 17:56:50 -0000
+Message-Id: <160435403738.22617.6142491691465713870@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/for-joerg/arm-smmu/smmu-v3
-    old: 0bf403b0b3518b203ff5bae2949f1482f7cb8169
-    new: afaeb22fa885e655bd13ef62e72c672587ffbc46
+  - ref: refs/heads/for-next
+    old: 1bccc7798f03d3f2140b566558ead8b1a6896105
+    new: d2cf56ef3887d7870ec20bb0d5740ad9440b81fb
+  - ref: refs/heads/next/soc
+    old: 1fa70c7f49132513fb0da4afa7643395eedc7d35
+    new: d1dec5ca5fb87d64d1e7405bd6006728915ea5c6
