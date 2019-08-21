@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 21 Aug 2019 14:12:30 -0000
-Message-Id: <160435403198.22617.8960511066913599030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Wed, 21 Aug 2019 14:14:46 -0000
+Message-Id: <160435403205.22617.4899974569011450347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/WIP.timers/core
-    old: 622b3ab65c51f72e3504c673fa9e2b4ce3bfdc8b
-    new: 68b2c8c1e421096f4b46ac2ac502d25ca067a2a6
+  - ref: refs/heads/for-joerg/arm-smmu/refactoring
+    old: d720e64150c79d14f4faf931604faa1f0755134d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/iommu/cmdq
+    old: 71b8fe8607fb20b712b614410809d91e6a146bac
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/iommu/devel
+    old: 943f5d78a3e9a6f82337594497a67e2793fad773
+    new: 0000000000000000000000000000000000000000
