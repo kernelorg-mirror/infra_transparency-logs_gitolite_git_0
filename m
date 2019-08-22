@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 22 Aug 2019 09:24:36 -0000
-Message-Id: <160435404922.22617.11746584697021209944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
+Date: Thu, 22 Aug 2019 09:25:07 -0000
+Message-Id: <160435404931.22617.1259065506254051745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: matthias.bgg
+repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
-  - ref: refs/tags/sunxi-fixes-for-5.3-2
-    old: 0000000000000000000000000000000000000000
-    new: dda9707d735b45372dd775a0a1f88a56b0b5f15f
+  - ref: refs/heads/master
+    old: a188339ca5a396acc588e5851ed7e19f66b0ebd9
+    new: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
