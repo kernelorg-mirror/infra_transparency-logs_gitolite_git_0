@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Thu, 22 Aug 2019 14:52:38 -0000
-Message-Id: <160435405398.22617.14546625319151831748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rteval/rteval
+Date: Thu, 22 Aug 2019 15:02:49 -0000
+Message-Id: <160435405407.22617.7410324706802869016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: jkacur
+repo: pub/scm/utils/rteval/rteval
 changes:
-  - ref: refs/heads/ci-next
-    old: cf071382cedb767ad9bd417402d05bf3b0f76901
-    new: 0145244b7ab96feec87008b668757b6a0697f9dc
+  - ref: refs/heads/py2/rteval
+    old: 923e2ccf8938f306d0906cf65f7984fc34db6f8c
+    new: 2c3438d1c9596a92a013168dfc956fa5a4b0e3ee
