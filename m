@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 22 Aug 2019 14:12:09 -0000
-Message-Id: <160435405315.22617.14232897382220112109@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 22 Aug 2019 14:12:08 -0000
+Message-Id: <160435405327.22617.2033984517362675157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/sunxi/dt-for-5.4
-    old: e72837f994e37aca12a9d02c01e7d481eb0b13b9
-    new: 02bb66b347ff8115f53948f86b884e008ba385b9
-  - ref: refs/heads/sunxi/for-next
-    old: 2a85689ae6e6bec8e5d91fef3931f6049ae2c1f8
-    new: 59d3b0d0bb040e4991631f99d0ef204d9120fff8
+  - ref: refs/heads/for-mingo
+    old: b989ff070574ad8b8621d866de0a8e9a65d42c80
+    new: 07f038a408fb215fd656de78304b6ff4c7e4e490
+  - ref: refs/heads/master
+    old: 994c0e992522c123298b4a91b72f5e67ba2d1123
+    new: 07f038a408fb215fd656de78304b6ff4c7e4e490
