@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Thu, 22 Aug 2019 15:29:29 -0000
-Message-Id: <160435405435.22617.11337665690282291098@gitolite.kernel.org>
+Date: Thu, 22 Aug 2019 15:29:41 -0000
+Message-Id: <160435405443.22617.18408768548416652038@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,18 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/ab8500-gpadc
-    old: ffa16bfa98d3a9fceb45de7a7d82a99271322324
-    new: b9fc9832627e121832ebbcb26426f700f4fde9db
-  - ref: refs/heads/master
-    old: 7b5cf701ea9c395c792e2a7e3b7caf4c68b87721
-    new: d1abaeb3be7b5fa6d7a1fbbd2e14e3310005c4c1
-  - ref: refs/heads/ux500-dts
-    old: 07523a6cb6f868dfb3202a7fd5c7db2a43194f24
-    new: 547c9983f2fb5240780d1a1d1235e7334d33dc0a
-  - ref: refs/heads/ab8500-gpadc-old
+  - ref: refs/tags/ux500-dts-v5.4-2
     old: 0000000000000000000000000000000000000000
-    new: ffa16bfa98d3a9fceb45de7a7d82a99271322324
-  - ref: refs/heads/bu21015
+    new: 58e138c5a5c07a8f6a97f99111a3a3fb15cf3ea5
+  - ref: refs/tags/v5.3-rc2
     old: 0000000000000000000000000000000000000000
-    new: 86c36cd2c42f4837e737f0a02badb9322e30e8b2
-  - ref: refs/heads/ux500-devel-all
+    new: d450c62c027d1e6c171e3ac86011c226e396d2cf
+  - ref: refs/tags/v5.3-rc3
     old: 0000000000000000000000000000000000000000
-    new: a0f498417ba91caea3f8eb342590ae176426d02c
+    new: 16a223436c28816262794acf683e095965607762
+  - ref: refs/tags/v5.3-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 4ca8eeb2a6203f252a8572aa640b88cd9736ccef
+  - ref: refs/tags/v5.3-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 88f8355483766c4361228939b5a4d3aaab48f9a6
