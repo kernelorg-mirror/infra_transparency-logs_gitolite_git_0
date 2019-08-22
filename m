@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 22 Aug 2019 09:48:36 -0000
-Message-Id: <160435405006.22617.6037182944792030932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 22 Aug 2019 09:49:29 -0000
+Message-Id: <160435405013.22617.2011612618613162780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: e53ce72218d852dcd9ceafa59f164943aaa40dc7
-    new: 5a47542ce9a7540a1c3d88b80ad0dd31ffc1b265
+  - ref: refs/heads/devfreq-testing
+    old: 87d09f3b57691839a6a7be2a3fef3c3b32d6cacd
+    new: 1aadf44d8bb141ab1bf02b56845c0209ebf62692
