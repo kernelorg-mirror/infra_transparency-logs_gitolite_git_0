@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 22 Aug 2019 13:34:13 -0000
-Message-Id: <160435405199.22617.3732857689505225063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Thu, 22 Aug 2019 13:38:21 -0000
+Message-Id: <160435405205.22617.12566482242272278876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/for-next/tbi
-    old: 413235fcedc7f61e925fe9818bc3f5eff8ad2494
-    new: e1b832503e8f29ea6e20c30db9c3176576c0fc78
+  - ref: refs/heads/dev
+    old: d87d6131d8972a69a7135ff199c0e3ce7eb5cdd1
+    new: 2a3072e41adcb88626af14721939144ff64be771
