@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Thu, 22 Aug 2019 16:22:45 -0000
-Message-Id: <160435405527.22617.3460796579423371293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 22 Aug 2019 16:26:14 -0000
+Message-Id: <160435405534.22617.12979162623998929909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 4ff0eaf4eb98b45f0b6ae0813836c197b5b06d43
-    new: cad30e775c2925418d1c2e346e10816ef55bf74b
+  - ref: refs/heads/master
+    old: 2677771866b8001fcb7fe8c4baecfe03ad506da2
+    new: e024e329c489c5d3c108d60370027b61c9815dfc
