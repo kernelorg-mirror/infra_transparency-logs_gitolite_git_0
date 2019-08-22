@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Thu, 22 Aug 2019 16:22:06 -0000
-Message-Id: <160435405520.22617.13488354053531938604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Thu, 22 Aug 2019 16:22:45 -0000
+Message-Id: <160435405527.22617.3460796579423371293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bentiss
-repo: pub/scm/linux/kernel/git/hid/hid
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 2d37fa555f1f002697a52a2c0af5c02e347532d3
-    new: f92fe6c5456ce126f57e34a0cbf0528bcc084ef0
+  - ref: refs/heads/for-mfd-next
+    old: 4ff0eaf4eb98b45f0b6ae0813836c197b5b06d43
+    new: cad30e775c2925418d1c2e346e10816ef55bf74b
