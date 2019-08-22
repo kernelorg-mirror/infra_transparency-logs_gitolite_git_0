@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rzhang/linux
-Date: Thu, 22 Aug 2019 12:47:28 -0000
-Message-Id: <160435405169.22617.13541176009149429454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Thu, 22 Aug 2019 12:56:32 -0000
+Message-Id: <160435405178.22617.14188544508900532661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rzhang
-repo: pub/scm/linux/kernel/git/rzhang/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-    new: d1abaeb3be7b5fa6d7a1fbbd2e14e3310005c4c1
-  - ref: refs/heads/next
-    old: a0bf1acbe7cb68fbcebdeb047601c7fd0763e8b7
-    new: a640c5c90f12821754b960c5ee697578e69f36ef
-  - ref: refs/heads/thermal-core
-    old: 6a47a2cd0d4c1c352a471d2599c5af0160f9c4b2
-    new: 4aa6cf8b6bd12ebb137710164bb0e40589bdd3a1
+  - ref: refs/heads/afs-fixes
+    old: 9dd0b82ef530cdfe805c9f7079c99e104be59a14
+    new: 7533be858f5b9a036b9f91556a3ed70786abca8e
+  - ref: refs/tags/afs-fixes-20190822
+    old: 0000000000000000000000000000000000000000
+    new: ebe22297acac8669f8b05fafb77abb22c3d57a42
