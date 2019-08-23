@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Fri, 23 Aug 2019 11:50:57 -0000
-Message-Id: <160435407047.22617.15907314866774609996@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Fri, 23 Aug 2019 11:54:20 -0000
+Message-Id: <160435407056.22617.16073526066023905129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/sunxi/dt-for-5.4
-    old: f606aa48984347c6c8cb6477529378ca8a2c7ba5
-    new: 15ede97054889c0bec09f1f9b71beffecf06fc67
-  - ref: refs/heads/sunxi/for-next
-    old: fd7908cbf4aca5e752500fb358c26832c941c611
-    new: 15ea63583bfb82c93bc9d6b21321b4133c0b8482
+  - ref: refs/tags/renesas-arm-dt-for-v5.4-tag1
+    old: 0000000000000000000000000000000000000000
+    new: 9de69e3a815d635bb981d3d86476eb60cd2427ad
+  - ref: refs/tags/renesas-arm-soc-for-v5.4-tag1
+    old: 0000000000000000000000000000000000000000
+    new: 07cfa47b85b0d6cf384fc8f5623bcdcb733838cb
+  - ref: refs/tags/renesas-arm64-dt-for-v5.4-tag2
+    old: 0000000000000000000000000000000000000000
+    new: b05672cc91fdaf98420fc3a85be2899b554d1316
+  - ref: refs/tags/renesas-drivers-for-v5.4-tag2
+    old: 0000000000000000000000000000000000000000
+    new: db5f91f4d0e48aac7bd53d1c86028ab52c740f66
+  - ref: refs/tags/renesas-dt-bindings-for-v5.4-tag2
+    old: 0000000000000000000000000000000000000000
+    new: 554dc9ebb762b1c185043237f27fd0d14158acb1
