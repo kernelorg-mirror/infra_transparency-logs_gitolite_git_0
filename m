@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 23 Aug 2019 08:16:36 -0000
-Message-Id: <160435406639.22617.13228951008957471250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Fri, 23 Aug 2019 08:20:51 -0000
+Message-Id: <160435406650.22617.5237531925485491881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 6e753a02cf2230c9fd79ec0e7ed2701d2500d2a8
-    new: 32001de2b990429a27ca7856910b57aa6cfa23af
+  - ref: refs/heads/sunxi/dt-for-5.4
+    old: d2b9c64443013197fbb71984e85f4c9551ffe26c
+    new: 4cdc12a3ef424361f81bb30a34a3148b03df640c
+  - ref: refs/heads/sunxi/for-next
+    old: 719366e304962d65405087c84625edaba4cbba0f
+    new: 39b0d6fbea8810c8412d0c94f57e998444b80c4c
