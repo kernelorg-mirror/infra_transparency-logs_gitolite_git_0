@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 23 Aug 2019 17:58:04 -0000
-Message-Id: <160435407680.22617.10997358641928418472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 23 Aug 2019 18:10:40 -0000
+Message-Id: <160435407691.22617.17642162748873902848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: dledford
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: e3fb13b7e47cd18b2bd067ea8a491020b4644baf
-    new: dd469a456047af5eb1ee0bcfc8fe61f5940ef0e0
+  - ref: refs/heads/for-rc
+    old: 2323d7baab2b18d87d9bc267452e387aa9f0060a
+    new: c536277e0db1ad2e9fbb9dfd940c3565a14d9c52
