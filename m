@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Fri, 23 Aug 2019 13:12:39 -0000
-Message-Id: <160435407172.22617.12115693123956962715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 23 Aug 2019 13:25:10 -0000
+Message-Id: <160435407183.22617.15005128378659867121@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/dev
-    old: 2a3072e41adcb88626af14721939144ff64be771
-    new: 8f9ec5f92a447db0e1877f030bfc618d3bff8d12
+  - ref: refs/heads/perf/core
+    old: d9c5c083416500e95da098c01be092b937def7fa
+    new: 49c46457caadb8c170fd841bd8051e03062d9b8b
