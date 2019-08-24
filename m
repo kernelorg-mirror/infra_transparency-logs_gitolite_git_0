@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Sat, 24 Aug 2019 02:18:18 -0000
-Message-Id: <160435407957.22617.11091679663597654038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Sat, 24 Aug 2019 03:01:34 -0000
+Message-Id: <160435407965.22617.1313381122685915719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/heads/for-next
-    old: fe3807a04cd2c6d74d9272546b677a69b24641b1
-    new: 1fb254aa983bf190cfd685d40c64a480a9bafaee
-  - ref: refs/heads/xfs-5.3-fixes
-    old: fe3807a04cd2c6d74d9272546b677a69b24641b1
-    new: 1fb254aa983bf190cfd685d40c64a480a9bafaee
-  - ref: refs/tags/xfs-5.3-fixes-6
-    old: 0000000000000000000000000000000000000000
-    new: f2446902e3d111070b535112e55fdb518e431dd7
+  - ref: refs/heads/dev
+    old: 7a14826ede1d714f0bb56de8167c0e519041eeda
+    new: 86b1201d7f8a3cf8a0b803fad05a788a85363040
