@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sun, 25 Aug 2019 08:13:45 -0000
-Message-Id: <160435408417.22617.3786232703348805561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sun, 25 Aug 2019 08:26:02 -0000
+Message-Id: <160435408424.22617.16978280953091947262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/upstream
-    old: 06821504fd47a5e5b641aeeb638a0ae10a216ef8
-    new: e67095fd2f727c35e510d831c588696f2138a1bb
+  - ref: refs/heads/staging-testing
+    old: 47e4937a4a7ca4184fd282791dfee76c6799966a
+    new: 5e718a12e1a125045b451678faf6ceffc7591e3b
