@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sun, 25 Aug 2019 14:33:25 -0000
-Message-Id: <160435408912.22617.13442603206326338164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 25 Aug 2019 14:37:29 -0000
+Message-Id: <160435408923.22617.13526684397934001350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/imx-dt-5.4
-    old: 0000000000000000000000000000000000000000
-    new: 704b0b5b4e01e87f8923fa3b3fe828ba14b2de3f
+  - ref: refs/heads/master
+    old: cc88f4442e505e9f1f21c8c119debe89cbf63ab2
+    new: af2f46e26e770b3aa0bc304a13ecd24763f3b452
