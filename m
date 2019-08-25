@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfsprogs-dev
-Date: Sun, 25 Aug 2019 16:41:01 -0000
-Message-Id: <160435409010.22617.15838614399799281635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Sun, 25 Aug 2019 17:03:36 -0000
+Message-Id: <160435409017.22617.14178665692391440799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfsprogs-dev
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/fscrypt-key-mgmt-improvements
-    old: 189981e606159e7e69e0d0f8ee28ca95a1070947
-    new: 2bbf2e4b90e645880b09f0dfb2794adfde2eae3f
+  - ref: refs/heads/master
+    old: 15d289b760538f5885128a34a58160677bd7ebd6
+    new: a96f9d3c1207e8df50ecfe5f86f88a5c776e72e3
