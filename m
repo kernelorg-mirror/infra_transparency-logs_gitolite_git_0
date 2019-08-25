@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 25 Aug 2019 14:38:46 -0000
-Message-Id: <160435408935.22617.9574040011913218633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 25 Aug 2019 14:40:51 -0000
+Message-Id: <160435408945.22617.8768052936686047805@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/master
-    old: 3b8ea0d760d440caf24307bce9d688596f4e9b18
-    new: c9adaa192f17a779c88f73477b6d2fee2595fc7a
+  - ref: refs/tags/v5.2.10
+    old: 0000000000000000000000000000000000000000
+    new: b438bba7a6a207ed5c80702c5277f4b12254e38e
