@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Mon, 26 Aug 2019 12:56:40 -0000
-Message-Id: <160435409952.22617.13062486136421942009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Mon, 26 Aug 2019 12:58:34 -0000
+Message-Id: <160435409960.22617.16795298346905693231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: mraynal
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/heads/ab8500-gpadc
-    old: b9fc9832627e121832ebbcb26426f700f4fde9db
-    new: ac3ba28b126513bc39e31155e049865fba632a92
+  - ref: refs/heads/nand/next
+    old: 80107e764846a6f9b40fc2a78306329ed9052733
+    new: 419a7a1f167176d60d036d8002b6e3661fde9707
