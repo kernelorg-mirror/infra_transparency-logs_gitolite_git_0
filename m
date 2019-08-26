@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/pgpkeys
-Date: Mon, 26 Aug 2019 22:29:06 -0000
-Message-Id: <160435411291.22617.15361582402037994257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 26 Aug 2019 22:31:58 -0000
+Message-Id: <160435411299.22617.15897543908627990102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/kernel/pgpkeys
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 124986ff6e300006206ff558e12429fd08e64ee8
-    new: 1ed284d78aec0b709d7da060f88d5eae12354b5f
+    old: 07b8105859da3327c3b9ed84acd39ede74368b7c
+    new: 4f306938e2275d96b56b66313c15313259fa6389
