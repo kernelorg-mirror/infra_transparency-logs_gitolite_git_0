@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Mon, 26 Aug 2019 15:55:12 -0000
-Message-Id: <160435410352.22617.14087356052666402569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Mon, 26 Aug 2019 15:58:43 -0000
+Message-Id: <160435410364.22617.1759411889646836550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/for-next
-    old: a7db285664dda63e066b943e6ec3c5f69473bf77
-    new: 85af79659f455ddbdc5b6b6e2a888a430cb58948
+  - ref: refs/heads/dev
+    old: 567b85bf58c2a5f2f265489c73a1442055ed7484
+    new: 3d45c540d24c38aed7ff916000a1c5f5fd282f5c
