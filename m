@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 27 Aug 2019 12:38:30 -0000
-Message-Id: <160435412464.22617.14578022926981477656@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 27 Aug 2019 12:49:48 -0000
+Message-Id: <160435412471.22617.13479394114836213926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 751fae0d96385230ed3c7109a0345d869db17be3
-    new: 71210f5babd0666494ac649374c47a0dd6db8546
+  - ref: refs/heads/perf/core
+    old: 74a1e863eb73dcc9f069b671dfb40650f3832116
+    new: 794b8bedca9341569e1081bc880e7ea209dbca5c
