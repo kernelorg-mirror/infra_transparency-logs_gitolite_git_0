@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/korg/wotmate
-Date: Tue, 27 Aug 2019 13:55:13 -0000
-Message-Id: <160435412567.22617.4733694368229736349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 27 Aug 2019 14:32:33 -0000
+Message-Id: <160435412574.22617.5938278975057849716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/korg/wotmate
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: 6ee82b011f95e6f53954dc17d2ec580b763d5755
+  - ref: refs/heads/irq/core
+    old: b6a32bbd8735def2d0d696ba59205d1874b7800f
+    new: b1a5a73e64e99faa5f4deef2ae96d7371a0fb5d0
