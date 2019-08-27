@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dennis/percpu
-Date: Tue, 27 Aug 2019 21:33:25 -0000
-Message-Id: <160435413119.22617.12270367516666015737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Tue, 27 Aug 2019 21:51:16 -0000
+Message-Id: <160435413127.22617.16907082161099524655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dennis
-repo: pub/scm/linux/kernel/git/dennis/percpu
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 03ed70fb0e5e94a645c3872f9a73662c789bf7d7
-    new: 7eebb3ad9742f9e663c8fba182f8d286af4749cc
+  - ref: refs/heads/mlx5-next
+    old: e6806e9a63a759e445383915bb9d2ec85a90aebf
+    new: bb487d29ce005416ed355dea213bbc39c03dabe7
