@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Tue, 27 Aug 2019 16:13:06 -0000
-Message-Id: <160435412665.22617.7657056934742805442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 27 Aug 2019 16:22:14 -0000
+Message-Id: <160435412673.22617.7985711172745841427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/ci-next
-    old: cf91a29012cc94a2ee2a6e3040e75cc847f2ca89
-    new: e7f4902c80775b435c1b1d9e3a6ec9cac2229217
+  - ref: refs/heads/omap-for-v5.4/ti-sysc-drop-pdata
+    old: af055ade3490958ddd24608c93f3b796b04aebde
+    new: 1170f235834bfb858f691670b127f8673af5923b
