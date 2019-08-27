@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
-Date: Tue, 27 Aug 2019 06:14:08 -0000
-Message-Id: <160435411879.22617.8089142604929418092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 27 Aug 2019 06:19:29 -0000
+Message-Id: <160435411890.22617.15357438044439726066@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/andersson/remoteproc
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 162675775f33639081563b46ce73672593c95f88
-    new: b45c54c9a301a567f52b4a8da1d931fb7338db22
+  - ref: refs/heads/master
+    old: 4f306938e2275d96b56b66313c15313259fa6389
+    new: fdc85c0ab37e0a7037723207b47108c2c576e0ca
