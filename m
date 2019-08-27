@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 27 Aug 2019 13:31:49 -0000
-Message-Id: <160435412549.22617.8830457530089057762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Tue, 27 Aug 2019 13:48:00 -0000
+Message-Id: <160435412560.22617.2184506379176386163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/master
-    old: 12e50d80798a19f5c4481eef54c81dab65c2fd1b
-    new: b6088873aefe5b6e5beafac6e09cb37f68012f72
+  - ref: refs/heads/next
+    old: 09eed7fffd335fedacf8f07ea3caef3da2a41e48
+    new: 04f718389ab15d49138a59f921cab1e0c25af98b
