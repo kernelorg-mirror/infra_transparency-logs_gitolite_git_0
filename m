@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 28 Aug 2019 16:56:17 -0000
-Message-Id: <160435414936.22617.2652551424241995097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 28 Aug 2019 17:11:15 -0000
+Message-Id: <160435414943.22617.14065497004082733158@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/for-next
-    old: 0067e154b11e236d62a7a8205f321b097c21a35b
-    new: 67d94c21361959668da5b32ba1b1c1d4a3ddba21
-  - ref: refs/heads/master
-    old: 3471497e44a3ef9f2051ec21e36547d8191b82ae
-    new: 654cc4264b7e079ec06b76e4430d24632f9051a3
+  - ref: refs/heads/keys-acl
+    old: 3ee2aded2ccc896cc49f5a8e78513e9f3d7a1488
+    new: 9e913fad711d7384962a1a6c1fafdf3ff452907f
+  - ref: refs/heads/keys-next
+    old: 8cf8684e0d249c507c258aa3992d984c713d690c
+    new: 52d8655347946c209e4a7f7c5e6cfc04e454e882
+  - ref: refs/heads/notifications-core
+    old: 070a583b817021db7c58a32a65b7b3e9fad18281
+    new: 469ce7f909e9751d238a9d0e9966e459c21a2fd8
