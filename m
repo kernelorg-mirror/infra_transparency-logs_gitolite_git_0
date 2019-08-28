@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Wed, 28 Aug 2019 11:34:51 -0000
-Message-Id: <160435414282.22617.18019362110787932985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 28 Aug 2019 12:03:11 -0000
+Message-Id: <160435414290.22617.8485751714625862348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/topic/rcar3-sysc-extmask-v2
-    old: 0000000000000000000000000000000000000000
-    new: 24614c0b10974f498e1305d805b2e71e13022e93
+  - ref: refs/heads/next
+    old: d071fd294f2474118629f4021a6a3dedef28e09f
+    new: f5e84eae7956c694d27ddaba7113fe7d1174eff7
