@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Wed, 28 Aug 2019 22:01:30 -0000
-Message-Id: <160435415666.22617.7927444833158554577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Wed, 28 Aug 2019 22:20:36 -0000
+Message-Id: <160435415673.22617.4918658689108170936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/block/for-next
-    old: 51af912e51dd356f7441ead47cf5a3b8b4c2c858
-    new: 53fc55c817c34df33afeed262a0c0cb01751f84c
-  - ref: refs/heads/review-iocost-v2
-    old: fc9d45986b413e641f7aceb70bfc0ba8c07c4109
-    new: deaaabcc443b8e576ad5a9cde55e87f67e5ae467
+  - ref: refs/heads/for-greg/4.14-9
+    old: 31dde8693d14422f5d4cbe0f0eefa852cc35bbc7
+    new: 3255b38bdd45bfcd6b92b4c1bc4b1cd16210ba3c
+  - ref: refs/heads/for-greg/4.19-9
+    old: f84ab48e2c1db0e5f7cdedf7f2ba029e411b280e
+    new: bd01e84ce2fc8cf1da5de4f84fb76377cef3f314
