@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 28 Aug 2019 12:57:57 -0000
-Message-Id: <160435414338.22617.8942916549379527361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/quilttools
+Date: Wed, 28 Aug 2019 13:02:04 -0000
+Message-Id: <160435414347.22617.9747760516352490321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/tip/tip
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/quilttools
 changes:
-  - ref: refs/heads/x86/cpu
-    old: 26ee9ccc117b9c4179f0a1c65c67f71a0a5a0afe
-    new: a3d8c0d13bdedf84fe74259f6949b2cdffd80e55
+  - ref: refs/heads/master
+    old: e3a2424c111e9c88cc518b1f1dc3ff30b32e92a8
+    new: ffcfdbbf9c63ac2b10976970171ce07f20455e63
