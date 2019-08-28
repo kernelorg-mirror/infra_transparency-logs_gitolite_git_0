@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 28 Aug 2019 10:55:42 -0000
-Message-Id: <160435414216.22617.12552374160629933531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Wed, 28 Aug 2019 10:59:39 -0000
+Message-Id: <160435414224.22617.2095075940711499920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/gpio/for-current
-    old: 6a9793c375889c9182468218bf6fd3f958dd398b
-    new: 438b6c20e6161a1a7542490baa093c86732f77d6
+  - ref: refs/heads/fixes
+    old: 7871aa60ae0086fe4626abdf5ed13eeddf306c61
+    new: f93be8a7a366f603d71cb3d64eb3a4bc3f78d9b9
