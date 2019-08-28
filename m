@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 28 Aug 2019 08:18:43 -0000
-Message-Id: <160435413826.22617.2967689254849518405@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Wed, 28 Aug 2019 08:32:36 -0000
+Message-Id: <160435413837.22617.15320762114234695718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/perf/fixes
-    old: cf9090e28a8ec13aef969b6c556a3638c76f41dd
-    new: 8a9b923755d2ceb2b8cc5ffc354108ad45270fbc
+  - ref: refs/heads/cpufreq/freq-constraint-pmqos
+    old: 0a044570e4a39c6d819d00a5f408f7d9f884f210
+    new: 0d9d9cca832b2366099ba9440ace9383dd5ec7d4
