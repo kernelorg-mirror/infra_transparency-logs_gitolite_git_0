@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 28 Aug 2019 08:45:09 -0000
-Message-Id: <160435413857.22617.17933112393542195666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/quilttools
+Date: Wed, 28 Aug 2019 08:45:58 -0000
+Message-Id: <160435413865.22617.15502796788439145216@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/quilttools
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: f2ee73147a3f23cc4b032a76b5677b4b8441ba74
-    new: 3e5638a5aab92ffbef4a176ddeca12abfae95f32
+  - ref: refs/heads/master
+    old: 0000000000000000000000000000000000000000
+    new: e3a2424c111e9c88cc518b1f1dc3ff30b32e92a8
