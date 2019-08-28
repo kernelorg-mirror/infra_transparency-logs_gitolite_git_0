@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Wed, 28 Aug 2019 15:35:49 -0000
-Message-Id: <160435414713.22617.12155625388556083479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+Date: Wed, 28 Aug 2019 15:45:31 -0000
+Message-Id: <160435414720.22617.3107367812091763647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
 changes:
-  - ref: refs/heads/erofs-experimental
-    old: c10bf3921e743dadb11a6cf59ffaf38cdbeb281b
-    new: e003f9af9b8dc110dd62b7eaa3a796fd81d4d256
+  - ref: refs/tags/vfio-ccw-20190828
+    old: 0000000000000000000000000000000000000000
+    new: 989443f5bc9c76d787f511f51deea600702c6e8b
