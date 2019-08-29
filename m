@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Thu, 29 Aug 2019 06:59:29 -0000
-Message-Id: <160435416092.22617.18369820838191520034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 29 Aug 2019 07:03:35 -0000
+Message-Id: <160435416100.22617.9717125918369171869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/linux-4.4.y-cip
-    old: 1425fbca32aa82d4a81303cd7c8e0f1aac0ed746
-    new: 7b0f2e14121f74f2bcc52fd7b6220c09e4bf87da
+  - ref: refs/heads/bleeding-edge
+    old: f9b8fad55c4180318611b8b8aeb9f03dc5ef8df6
+    new: 352537e415bfcc0c95e78254c9c4f80db809e041
