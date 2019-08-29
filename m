@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 29 Aug 2019 23:10:55 -0000
-Message-Id: <160435417312.22617.5658172403565154098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Thu, 29 Aug 2019 23:12:48 -0000
+Message-Id: <160435417320.22617.14307633490707344426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/queue-next
-    old: 8d1e82509d4d4d069fe56c181d82a82cb6527a8a
-    new: 332a2696c3c82164a140ecf7cb2264856c14ec2b
+  - ref: refs/tags/mkp-scsi-fixes
+    old: af426d5faf8bc088761243bc16fe9365a52598ba
+    new: f096d16944eaf021430f4dfbd92feebc8875b137
