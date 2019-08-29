@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 29 Aug 2019 18:09:39 -0000
-Message-Id: <160435416857.22617.803040325056745988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Thu, 29 Aug 2019 18:12:17 -0000
+Message-Id: <160435416865.22617.11435337823462905215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/for-next
-    old: d8abe88450beb96a66e434323eb6ab737654b840
-    new: a0d8994b305b76fb38448b5b8961fafbe37b7abe
-  - ref: refs/heads/master
-    old: 9e8312f5e160ade069e131d54ab8652cf0e86e1a
-    new: 4a64489cf8e21a17fd6dd88935818ba7307ba996
+  - ref: refs/heads/next
+    old: 2bb7d461b2940d6c96a3021cc15b7a937639734d
+    new: 847712bf5abd921a2b05a09eb33db4da5b382e35
