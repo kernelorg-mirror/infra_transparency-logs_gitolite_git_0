@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 29 Aug 2019 13:34:31 -0000
-Message-Id: <160435416480.22617.10724510456764108072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Thu, 29 Aug 2019 13:36:03 -0000
+Message-Id: <160435416487.22617.1235499340306154856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/next
-    old: fe05152a73de0dfedc94c8a920abd5dfdd55e9e1
-    new: 08d7864cb320e055247170b2524f69ce5857b76c
+  - ref: refs/heads/for-next
+    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+    new: 058bf149b92a735b2b17a3797938fa455f9ed189
