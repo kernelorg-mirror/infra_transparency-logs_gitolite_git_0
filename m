@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 29 Aug 2019 16:13:10 -0000
-Message-Id: <160435416712.22617.15334796040185899236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
+Date: Thu, 29 Aug 2019 16:22:27 -0000
+Message-Id: <160435416719.22617.9814289321957637701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux
 changes:
-  - ref: refs/heads/master
-    old: 9cf6b756cdf2cd38b8b0dac2567f7c6daf5e79d5
-    new: 4e73079d39f62a5a46fbc30260acb0bd890c28df
+  - ref: refs/heads/cpupower
+    old: a73f6e2fbe8077811ea9546e0d44a7533111f0ba
+    new: 87ce243206944a57383309dcbcdcc5750e6c905b
