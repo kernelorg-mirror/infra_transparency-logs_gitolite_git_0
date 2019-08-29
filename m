@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
-Date: Thu, 29 Aug 2019 15:51:59 -0000
-Message-Id: <160435416669.22617.16144774019583456442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Thu, 29 Aug 2019 15:53:45 -0000
+Message-Id: <160435416676.22617.10125600681675193289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/cpupower
-    old: a55aa89aab90fae7c815b0551b07be37db359d76
-    new: a73f6e2fbe8077811ea9546e0d44a7533111f0ba
+  - ref: refs/heads/rtc-next
+    old: 28abbba36a5a9f35bfaa75bf8ee0ebf2fe40b9e3
+    new: 313481ec9347022c2ab65db8d175b453c4ae03fe
