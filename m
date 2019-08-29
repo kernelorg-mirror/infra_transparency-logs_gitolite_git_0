@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Thu, 29 Aug 2019 11:36:23 -0000
-Message-Id: <160435416305.22617.10465373044331510717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 29 Aug 2019 11:41:15 -0000
+Message-Id: <160435416313.22617.4433864538838504029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 5abf713c6137227a55fdf82952397998c9736da5
-    new: 999e36f42c162a05e2c4c2d173bc39848448e267
+  - ref: refs/heads/driver-core-next
+    old: 6e7e5c7fbc1c84e4ac657e0cb5bf9ca24492cc8f
+    new: d9430f96c051ede4e4a3d5a20e68518181e9cd3c
