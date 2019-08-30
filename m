@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 30 Aug 2019 21:04:25 -0000
-Message-Id: <160435418683.22617.15684650793381620345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Fri, 30 Aug 2019 21:10:34 -0000
+Message-Id: <160435418694.22617.5605223726455350967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/master
-    old: 19828bd3d1a05ea23fc93d1add606173055e118e
-    new: 1f99fc7fffa5beab7b5dddf666b8036ba95f95c5
+  - ref: refs/heads/for-next
+    old: 7f313eda8fcc6a250803abb1aef3d6dc5c32f9ad
+    new: c897a57372b0399c3c75a92b44e84d63880e5066
+  - ref: refs/heads/xfs-5.4-merge
+    old: 7f313eda8fcc6a250803abb1aef3d6dc5c32f9ad
+    new: c897a57372b0399c3c75a92b44e84d63880e5066
+  - ref: refs/tags/xfs-5.4-merge-2
+    old: 0000000000000000000000000000000000000000
+    new: f51c1c3b9422af3b9f0e3765c4f7c726d02fed28
