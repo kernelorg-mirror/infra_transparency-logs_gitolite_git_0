@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 30 Aug 2019 12:29:57 -0000
-Message-Id: <160435418170.22617.15971620934852126890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kristo/linux
+Date: Fri, 30 Aug 2019 12:32:11 -0000
+Message-Id: <160435418180.22617.11338471360932230919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: kristo
+repo: pub/scm/linux/kernel/git/kristo/linux
 changes:
-  - ref: refs/heads/master
-    old: fe7c37cbabbc3cd170f3b73c7a04acdd2ca45aae
-    new: 1d6db1eb67b71a6ad2ac6130831353e373033107
+  - ref: refs/tags/ti-k3-soc-for-v5.4
+    old: 0000000000000000000000000000000000000000
+    new: d952d7cf08c62e8622a7331bbca187d976739113
