@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 30 Aug 2019 14:33:20 -0000
-Message-Id: <160435418316.22617.13226223140676895089@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/pgpkeys
+Date: Fri, 30 Aug 2019 14:46:43 -0000
+Message-Id: <160435418327.22617.2715625561797296703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: mricon
+repo: pub/scm/docs/kernel/pgpkeys
 changes:
   - ref: refs/heads/master
-    old: 64c1a9f4736656edf16d41714bea5caab1234a2c
-    new: 6d028043b55e54f48fbdf62ea8ce11a4ad830cac
-  - ref: refs/tags/next-20190830
-    old: 0000000000000000000000000000000000000000
-    new: 69ea1c6c641867ee3ddfd67f97a3353f4bf231f5
+    old: 599d4f42fd1b53f2b6325f71d1ebc79980130fdc
+    new: 1479592c0781637c5bffdd82832fa76b6d538c40
