@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
-Date: Fri, 30 Aug 2019 07:46:15 -0000
-Message-Id: <160435417723.22617.14224967736752312601@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Fri, 30 Aug 2019 07:55:02 -0000
+Message-Id: <160435417730.22617.6117061866549870988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/master
-    old: 8693265329560af4d1190aaa195ad767a05ceeab
-    new: 1ffdb51f28e8ec6be0a2b812c1765b5cf5c44a8f
+  - ref: refs/tags/gpio-v5.3-rc7-fixes-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 65a93509314f62f8b1091681b144adde55c8e8dd
