@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 30 Aug 2019 14:23:55 -0000
-Message-Id: <160435418285.22617.1793216229579610180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Fri, 30 Aug 2019 14:25:48 -0000
+Message-Id: <160435418295.22617.2701694018586386329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: will
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: 6c9050a73469268c4c82129e2c840f33d4333bd5
-    new: 2178add02238f8352f5b3294a79f4763183aade6
+  - ref: refs/heads/master
+    old: ff3fedcb657589fcaaa99ae20a1111b516a3b974
+    new: e925e69e2c389c111515eca072a281a47fc0f357
