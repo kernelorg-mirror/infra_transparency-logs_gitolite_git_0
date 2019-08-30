@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 30 Aug 2019 16:00:01 -0000
-Message-Id: <160435418434.22617.7784711684484510386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 30 Aug 2019 16:06:05 -0000
+Message-Id: <160435418445.22617.7947125630007090618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: 2bdcb964aebefee6c67eae18515e8820ef895879
-    new: df94d6307b3f6572353840a4343c015559d406e7
+  - ref: refs/heads/for-5.4
+    old: 37638af8135c44e9c9e4b2744eadfd3839efc023
+    new: 497144a5b7af12097c09b0ca30409ee7122499a0
