@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 30 Aug 2019 10:17:08 -0000
-Message-Id: <160435417887.22617.1545325073411189693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
+Date: Fri, 30 Aug 2019 10:17:36 -0000
+Message-Id: <160435417900.22617.6547020252838435375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/hda-emu
 changes:
-  - ref: refs/heads/for-next
-    old: e2e73febeae8a25ad14c34a695e0999ac5aabdb9
-    new: 22d48c3e8eb4c1c82cb7983216d8978adf7f33b7
+  - ref: refs/heads/master
+    old: 9d79ba45c0630143b31d05f86ebe6d58e7c03ecf
+    new: 482cc83c0e34cf07fa0ff167aef12a03347399dc
