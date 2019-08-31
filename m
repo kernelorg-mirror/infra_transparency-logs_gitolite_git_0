@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 31 Aug 2019 08:58:23 -0000
-Message-Id: <160435419201.22617.3422038340809004275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Sat, 31 Aug 2019 09:35:43 -0000
+Message-Id: <160435419212.22617.8089255742278670745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/tip/tip
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/perf/urgent
-    old: f1c6ece23729257fb46562ff9224cf5f61b818da
-    new: 0f4cd769c410e2285a4e9873a684d90423f03090
+  - ref: refs/heads/fixes-for-v5.3
+    old: 45f5d5a9e34d3fe4140a9a3b5f7ebe86c252440a
+    new: ae688e1720fd387de34f2140a735917411672bf1
+  - ref: refs/heads/next
+    old: 45f5d5a9e34d3fe4140a9a3b5f7ebe86c252440a
+    new: ae688e1720fd387de34f2140a735917411672bf1
