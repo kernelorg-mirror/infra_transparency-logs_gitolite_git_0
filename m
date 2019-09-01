@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Sun, 01 Sep 2019 12:38:27 -0000
-Message-Id: <160435421120.22617.12083232534896041131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Sun, 01 Sep 2019 12:45:43 -0000
+Message-Id: <160435421130.22617.9415946085263720542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/pidfd_clone_wait_pid
-    old: d12d106f4a1047274c97a3eba6a1c95a4e39164b
-    new: ea4f7ca536a69c22e9188516f44e2c0f41db4873
+  - ref: refs/heads/master
+    old: 26538100499460ee81546a0dc8d6f14f5151d427
+    new: eea173097dfbb44855e3cf03c09eb5a665c20438
+  - ref: refs/heads/merge
+    old: 5ba8e736ba8ce8829ec3bd0fc95e2f19c7808224
+    new: 5533f0e450ffcef7cad10fd4a12b362a1859c809
