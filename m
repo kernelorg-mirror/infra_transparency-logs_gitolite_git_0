@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 02 Sep 2019 14:07:54 -0000
-Message-Id: <160435422303.22617.14858943531608541940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
+Date: Mon, 02 Sep 2019 14:55:38 -0000
+Message-Id: <160435422313.22617.11406135525511646560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/heads/master
-    old: e67095fd2f727c35e510d831c588696f2138a1bb
-    new: 9f159ae07f07fc540290f21937231034f554bdd7
+  - ref: refs/heads/for-backlight-next
+    old: 73fbfc499448455f1e1c77717040e09e25f1d976
+    new: c0b64faf0fe6ca2574a00faed1ae833130db4e08
