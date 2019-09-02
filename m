@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 02 Sep 2019 19:13:31 -0000
-Message-Id: <160435422877.22617.18176403036238154034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Mon, 02 Sep 2019 19:14:03 -0000
+Message-Id: <160435422885.22617.9412291621696350553@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/hmm
-    old: 2c95df148d523a6cbf93400d0292151d7fb53722
-    new: a2ea3cd78abd0dfdc0b39decb4a74870a2a47dbf
+  - ref: refs/heads/for-next
+    old: 0e063317d579d0a7fca957461332b6832da69850
+    new: 72e538f6ee883dde0925c89d288d16070f3286e4
