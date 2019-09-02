@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 02 Sep 2019 12:24:48 -0000
-Message-Id: <160435422014.22617.9205351377032850021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Mon, 02 Sep 2019 12:24:54 -0000
+Message-Id: <160435422021.22617.12307568004857464091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/for-linus
-    old: 443929295edc5e30bf8d4d32836accdafb4a05cb
-    new: 12e0a6314389e2a97e17b020c728d74f2775e1e2
-  - ref: refs/heads/for-next
-    old: 3b69a15d29527a62dfa9044ae37ef53e227095c8
-    new: a27a6bb4fac72c471a7871fd8a859598196919c9
+  - ref: refs/heads/sched/rt
+    old: 09c7e8b21d67c3c78ab9701dbc0fb1e9f14a0ba5
+    new: ba65d033c2c87230c1c7adfedaabb5911a2d0199
