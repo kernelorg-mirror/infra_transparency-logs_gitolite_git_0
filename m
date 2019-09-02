@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 02 Sep 2019 07:16:21 -0000
-Message-Id: <160435421582.22617.16002225089929279528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 02 Sep 2019 07:23:54 -0000
+Message-Id: <160435421592.22617.11145935881807725367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/mlx5-updates-2019-09-01
-    old: ef188429ba6f4547538edc594acbb649a26680a5
-    new: 781de7c66e89550d7ec45116a9a61d753f929a0b
+  - ref: refs/heads/x86/urgent
+    old: 7af0145067bc429a09ac4047b167c0971c9f0dc7
+    new: 29d9a0b50736768f042752070e5cdf4e4d4c00df
