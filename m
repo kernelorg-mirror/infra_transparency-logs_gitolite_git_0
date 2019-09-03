@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Tue, 03 Sep 2019 13:15:14 -0000
-Message-Id: <160435424501.22617.8392382042437192854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 03 Sep 2019 13:16:02 -0000
+Message-Id: <160435424511.22617.10296744914300317846@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/testing
-    old: d0b53616716e5ceff809ec04162bb13c90347ce4
-    new: 2f6abf64dfa3fe3bec745ac4dd20b2712d0e9a46
+  - ref: refs/heads/amlogic/dt64
+    old: 0000000000000000000000000000000000000000
+    new: e9a12e14322d7ddafeed6aec0d3fb02c0b5dc03c
