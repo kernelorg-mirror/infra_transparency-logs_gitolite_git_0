@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Tue, 03 Sep 2019 06:33:48 -0000
-Message-Id: <160435423231.22617.8299696275441275851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Tue, 03 Sep 2019 06:33:37 -0000
+Message-Id: <160435423240.22617.5457043055405411227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/tags/usb-ci-v5.4-rc1
-    old: 753ab59f4d4fc15ef6edb3d50cdd7f2ef1311479
-    new: 0294d39f2d188514c0df133a14fd008704700f00
+  - ref: refs/heads/devel
+    old: f856f8e82ff383eeb85492d3de2879545387d11b
+    new: 356e2f81e7c6c14ececba535d2af72aa9fb027ce
+  - ref: refs/heads/master
+    old: a55aa89aab90fae7c815b0551b07be37db359d76
+    new: 089cf7f6ecb266b6a4164919a2e69bd2f938374a
+  - ref: refs/heads/next_master
+    old: ed858b88e6cbcb2664667f571a3df7165d36b798
+    new: b5f466091e130caaf0735976648f72bd5e09aa84
