@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Tue, 03 Sep 2019 08:47:44 -0000
-Message-Id: <160435423769.22617.629423598771476342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
+Date: Tue, 03 Sep 2019 09:14:23 -0000
+Message-Id: <160435423779.22617.1066000093023741457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: jdelvare
+repo: pub/scm/utils/i2c-tools/i2c-tools
 changes:
-  - ref: refs/heads/mips-next
-    old: 42344113ba7a1ed7b5654cd5270af0d5698d8521
-    new: 813cafc4109c63a666e244c89f080ae27e4310b4
+  - ref: refs/heads/master
+    old: 3ec23ced30f80e365c60cacf620a5847231c3ceb
+    new: ecd987aa6d126830bb0b5bfbd67240c9568b441f
