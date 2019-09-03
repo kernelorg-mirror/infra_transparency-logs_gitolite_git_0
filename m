@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 03 Sep 2019 11:58:35 -0000
-Message-Id: <160435424064.22617.1555538087028149227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Tue, 03 Sep 2019 11:59:43 -0000
+Message-Id: <160435424074.22617.10861983196281164412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 12e0a6314389e2a97e17b020c728d74f2775e1e2
-    new: 180395ee3ee1fc4d0ee1395ab48777402bcb01a3
-  - ref: refs/heads/for-next
-    old: a27a6bb4fac72c471a7871fd8a859598196919c9
-    new: f7007d1c5dd773f9af8d8a6284e824ed06d3f275
+  - ref: refs/tags/gpio-v5.4-updates-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 94225407b15a1af9fbd761059578a38c6b3cf5ff
