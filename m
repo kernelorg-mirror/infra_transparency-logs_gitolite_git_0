@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 03 Sep 2019 12:25:41 -0000
-Message-Id: <160435424337.22617.12716902687858759506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Tue, 03 Sep 2019 12:30:29 -0000
+Message-Id: <160435424348.22617.5819524153115127169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: a55aa89aab90fae7c815b0551b07be37db359d76
-    new: 089cf7f6ecb266b6a4164919a2e69bd2f938374a
-  - ref: refs/heads/queue-next
-    old: 2deb5352de150632447bf39e1c9391509fa7ff65
-    new: 475b5334ed80731516b5b23595f51036d9504470
-  - ref: refs/heads/queue-rc
-    old: baff372f45aa232dcadbf18dfa63f700a6947ac6
-    new: a9d30095c0caa4c644b2300a752125bd6ee53d90
+  - ref: refs/heads/queue-4.14
+    old: c63e9c2a9ecd90df7a073322a5d90ed9fad19196
+    new: ced967ce0097e755d65cf61aa01bf1236406be08
+  - ref: refs/heads/queue-4.19
+    old: 1d2db5c882c0cd48f6c9535eacfd98a41013e85e
+    new: 8c8476ce52b448b3598bcc8fdc8288cbf7123a44
+  - ref: refs/heads/queue-4.4
+    old: 763926ed4a403e97c969a8fae136f31d7ffc662e
+    new: c016532f95355f95804209ea5e6efaf6ee8153af
+  - ref: refs/heads/queue-4.9
+    old: 1d30127334c751070832ef2138717186cb765fa7
+    new: 73185c5db135e2733c94cf57f392cee00b841c99
+  - ref: refs/heads/queue-5.2
+    old: 62cd3bd1c955fe39db728319e7eb8dfbdbf13fee
+    new: 527201cd2fd0daa4a1e1c58ad1f8a81eda03ce83
