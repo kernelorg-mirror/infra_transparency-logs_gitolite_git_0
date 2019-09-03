@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 03 Sep 2019 05:52:35 -0000
-Message-Id: <160435423208.22617.1482568744548389756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Tue, 03 Sep 2019 06:25:53 -0000
+Message-Id: <160435423218.22617.4108437331810329022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/tags/v5.3-rc6
-    old: 0000000000000000000000000000000000000000
-    new: add840e44afed5b308140f6d3383921335ce0a59
-  - ref: refs/tags/v5.3-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 980d0783eab87f4dea7f03737641ead5121ec738
+  - ref: refs/heads/ci-for-usb-next
+    old: 05559f10ed797b79f7fa47313682c48919a2b111
+    new: ecd55e367f3d706788632e176ec6b94e1a72a07c
