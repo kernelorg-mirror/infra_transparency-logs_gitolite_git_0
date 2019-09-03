@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Tue, 03 Sep 2019 13:17:13 -0000
-Message-Id: <160435424554.22617.4328793360979814032@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Tue, 03 Sep 2019 13:17:15 -0000
+Message-Id: <160435424563.22617.8005885207373490289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/testing
-    old: 047a18b2c2cd042be7b921f94698dad88b76335c
-    new: f06f02926af8cedea30da2ab781642299b8ecef8
+  - ref: refs/tags/v5.3-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 980d0783eab87f4dea7f03737641ead5121ec738
