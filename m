@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 03 Sep 2019 12:44:33 -0000
-Message-Id: <160435424383.22617.6111368507737498367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Tue, 03 Sep 2019 12:44:38 -0000
+Message-Id: <160435424391.22617.14878613576827433527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,7 +9,7 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
   - ref: refs/heads/rockchip/dt32-1
     old: 0000000000000000000000000000000000000000
