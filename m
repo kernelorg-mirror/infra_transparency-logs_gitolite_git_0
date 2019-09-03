@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/danielt/linux
-Date: Tue, 03 Sep 2019 10:20:29 -0000
-Message-Id: <160435423861.22617.14293714275663876620@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 03 Sep 2019 10:20:44 -0000
+Message-Id: <160435423872.22617.7058395660960253697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: danielt
-repo: pub/scm/linux/kernel/git/danielt/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/kgdb/for-next
-    old: f12dc871e3ec1269b65080853fc295a831b2fa5f
-    new: d8a050f5a3e8242242df6430d5980c142350e461
+  - ref: refs/heads/perf/lib
+    old: bf30acd53a927b5646f7e36b943aff1fc9d416bf
+    new: 2fe7071dbaf77f5188a987730def5af264488d55
