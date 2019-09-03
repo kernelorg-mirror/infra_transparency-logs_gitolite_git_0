@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Tue, 03 Sep 2019 18:10:40 -0000
-Message-Id: <160435425770.22617.5144765348427490957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Tue, 03 Sep 2019 18:13:04 -0000
+Message-Id: <160435425781.22617.5041928617633014673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: d45331b00ddb179e291766617259261c112db872
-    new: 089cf7f6ecb266b6a4164919a2e69bd2f938374a
-  - ref: refs/tags/v5.3-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 88f8355483766c4361228939b5a4d3aaab48f9a6
-  - ref: refs/tags/v5.3-rc6
-    old: 0000000000000000000000000000000000000000
-    new: add840e44afed5b308140f6d3383921335ce0a59
-  - ref: refs/tags/v5.3-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 980d0783eab87f4dea7f03737641ead5121ec738
+  - ref: refs/heads/togreg
+    old: 9df0a664e30a8777ba93343f8994090bf4c0d2b4
+    new: 90ff60239e9dae03aa8f518afccf79d77f6a6645
