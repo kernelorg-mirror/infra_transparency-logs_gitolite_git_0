@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Tue, 03 Sep 2019 14:19:05 -0000
-Message-Id: <160435425146.22617.9000231073029440626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Tue, 03 Sep 2019 14:20:03 -0000
+Message-Id: <160435425156.22617.10442571661074654684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/ux500/dt-3
+  - ref: refs/heads/sdio_irq_suspend_next
     old: 0000000000000000000000000000000000000000
-    new: b786a05f6ce4ff29ff9ef438c6111f339672f88d
+    new: 9d64a020fc805d4348c393ba25be4e4a0bdcfe44
