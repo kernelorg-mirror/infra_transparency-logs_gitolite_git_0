@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Wed, 04 Sep 2019 19:59:34 -0000
-Message-Id: <160435428869.22617.8585576705410371493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 04 Sep 2019 20:31:49 -0000
+Message-Id: <160435428876.22617.11728278355715003899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/j1939-individual
-    old: c4f2b2b6029a3cf3b9ecf7312dcab7ca8c8c087e
-    new: a126c80c495af073b05d8b1ed28a904e27842ee1
+  - ref: refs/heads/samsung/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 86759eeb32f70193ca7ebd50cc9b70ccb73d3d89
