@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Wed, 04 Sep 2019 05:13:07 -0000
-Message-Id: <160435427089.22617.4124066214413756914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 04 Sep 2019 05:13:24 -0000
+Message-Id: <160435427098.22617.326229899976721638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/usb-next
-    old: 7a81146204859c6f8d8daf3ab7a25af17dfecd5f
-    new: 815cdcc334048fcc2383d24d5122e58ba4b1fd3f
+  - ref: refs/heads/next
+    old: f5e84eae7956c694d27ddaba7113fe7d1174eff7
+    new: 402096cb5b7d9ae9c69b851f5ec6289d249a9ed5
