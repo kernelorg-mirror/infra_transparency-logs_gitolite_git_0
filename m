@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Wed, 04 Sep 2019 17:06:16 -0000
-Message-Id: <160435428503.22617.13388945533670761055@gitolite.kernel.org>
+Date: Wed, 04 Sep 2019 17:06:47 -0000
+Message-Id: <160435428510.22617.10768930018945348477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: andersson
 repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/drivers-pending
-    old: 370544164fd43066f3396752cfeec87ae79e00fd
-    new: 8f18a08f9fbc4e78bd5b8d5f0cd1193209dc1b19
+  - ref: refs/heads/arm64-pending
+    old: f087003b37aba064096984c49ffe81c1b33ce5d8
+    new: 586a34a3228f9cd756b68eff181eee116bff4d92
