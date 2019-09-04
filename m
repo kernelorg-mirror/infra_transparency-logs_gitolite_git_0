@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
-Date: Wed, 04 Sep 2019 14:06:30 -0000
-Message-Id: <160435428027.22617.10365454390884235256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 04 Sep 2019 14:07:32 -0000
+Message-Id: <160435428034.22617.7668830959410365568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: 1ffdb51f28e8ec6be0a2b812c1765b5cf5c44a8f
-    new: 31fb1bbdabb34d53e3d83f0353085d9b79977786
+  - ref: refs/heads/for-next
+    old: 579799e057fbd8e24d79a50aa4a60a9f8a3e0b23
+    new: 31362e9226b0833443852a69f8a2dbaa1845aba3
