@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 04 Sep 2019 05:48:24 -0000
-Message-Id: <160435427119.22617.5241669857337571896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 04 Sep 2019 06:12:57 -0000
+Message-Id: <160435427130.22617.10717803363450269518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: ec13c78d7b45851d21786127ae17193f9a1446fb
-    new: b8bf2681dce1105e9d30bfcc17abf1bb444b0ccf
+  - ref: refs/heads/fixes
+    old: 962411b05a6d3342aa649e39cda1704c1fc042c6
+    new: cf24aac38698bfa1d021afd3883df3c4c65143a4
+  - ref: refs/heads/next
+    old: 402096cb5b7d9ae9c69b851f5ec6289d249a9ed5
+    new: d17d9ea9572796f13f4aa2fed6cfb9e7fdf44406
