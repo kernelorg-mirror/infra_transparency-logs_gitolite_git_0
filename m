@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 04 Sep 2019 18:36:47 -0000
-Message-Id: <160435428724.22617.1454755036391786846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Wed, 04 Sep 2019 18:39:25 -0000
+Message-Id: <160435428735.22617.7690798205537600168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/for-next
-    old: 51d298ebd09aef3ca154eb31ad0580cde58d7b99
-    new: 0c9a4b0dc7d03817372967a4b7d253df0204c1fb
-  - ref: refs/heads/for-v5.4-5.5/memory-samsung-dmc
-    old: 0000000000000000000000000000000000000000
-    new: 976c57f6a9a9a8a381bd259c58fad2c251f803eb
+  - ref: refs/heads/master
+    old: a4745a460ac522c5e4d0bb74a5d8981b0526240c
+    new: f1b23db062d4529751c2d430120a3f6356358a71
