@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 04 Sep 2019 12:31:42 -0000
-Message-Id: <160435427774.22617.12202158983981281359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Wed, 04 Sep 2019 12:31:58 -0000
+Message-Id: <160435427782.22617.14124015677812581146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/for-5.3/upstream-fixes
-    old: 8ccff2843fb4e6d9d26e5ae9ffe9840b38b92638
-    new: b20bef4b4be8a0a031049cc552c52e9d4e70ef00
-  - ref: refs/heads/for-next
-    old: 395ccafa58eaf22d8cedc255bdcadbe9bede640d
-    new: 7454450ce6f392a7fc2d2aab821652085cc67c0c
+  - ref: refs/heads/char-misc-next
+    old: b8bf2681dce1105e9d30bfcc17abf1bb444b0ccf
+    new: c165d8947bc41ebd3b0de3f520490cffb627af90
