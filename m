@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Wed, 04 Sep 2019 19:42:05 -0000
-Message-Id: <160435428852.22617.13169408506208284192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 04 Sep 2019 19:57:09 -0000
+Message-Id: <160435428862.22617.1251019416769362136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/block/for-next
-    old: 53fc55c817c34df33afeed262a0c0cb01751f84c
-    new: 35e7ae82f62b9c612565dab993d3955a21499293
-  - ref: refs/heads/iocost-vdebt
-    old: 0000000000000000000000000000000000000000
-    new: ae131848c694c0faae4c5ac672d929436a32e72a
+  - ref: refs/heads/j1939-individual
+    old: 258b02c284424797f11e9e7d4140866ce3fd0a51
+    new: c4f2b2b6029a3cf3b9ecf7312dcab7ca8c8c087e
