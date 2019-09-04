@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Wed, 04 Sep 2019 18:39:42 -0000
-Message-Id: <160435428746.22617.10056749662189983812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 04 Sep 2019 18:49:26 -0000
+Message-Id: <160435428757.22617.11380289029621112552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/tags/wt-2019-09-04
-    old: 0000000000000000000000000000000000000000
-    new: 4961e61f945533b34d06eb6d887351392f737482
+  - ref: refs/heads/notifications-core
+    old: 5301fef8ca60b6c19acb60df3c181d282b92a7f0
+    new: 14ee6297bf65cb6117c76feb92420449c827063f
