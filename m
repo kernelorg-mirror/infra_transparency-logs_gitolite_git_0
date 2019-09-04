@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 04 Sep 2019 09:35:36 -0000
-Message-Id: <160435427321.22617.14476624799378982263@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 04 Sep 2019 09:53:04 -0000
+Message-Id: <160435427329.22617.6177544338701357802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
   - ref: refs/heads/next
-    old: a2dc559c78c6bca995b9f53500a340a6db630069
-    new: 36d3bae29d476eaf7d0e4cfeb746978cdfe0a1c8
+    old: d17d9ea9572796f13f4aa2fed6cfb9e7fdf44406
+    new: c5c6faaee6e0c374c7dfaf053aa23750f5a68e20
