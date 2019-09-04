@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 04 Sep 2019 15:10:02 -0000
-Message-Id: <160435428234.22617.11799134698177142980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 04 Sep 2019 15:11:29 -0000
+Message-Id: <160435428242.22617.15500540686520041362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/qcom/drivers
+  - ref: refs/heads/brcm/dt
     old: 0000000000000000000000000000000000000000
-    new: 1709510221c57fd566479c228434ff9edd6435be
+    new: f1bace1efd6fa5d516b045379f34f6d736ec3bf0
