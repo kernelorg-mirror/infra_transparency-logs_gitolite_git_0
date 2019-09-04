@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Wed, 04 Sep 2019 17:06:47 -0000
-Message-Id: <160435428510.22617.10768930018945348477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 04 Sep 2019 17:08:52 -0000
+Message-Id: <160435428516.22617.14634977588984563415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/arm64-pending
-    old: f087003b37aba064096984c49ffe81c1b33ce5d8
-    new: 586a34a3228f9cd756b68eff181eee116bff4d92
+  - ref: refs/heads/xts-cts-v2
+    old: 0000000000000000000000000000000000000000
+    new: 87951d879b47227c9e41dc44aa6edeb3825226f1
