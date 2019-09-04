@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Wed, 04 Sep 2019 14:11:30 -0000
-Message-Id: <160435428054.22617.12284478140680283218@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
+Date: Wed, 04 Sep 2019 14:12:04 -0000
+Message-Id: <160435428061.22617.14106538065390587374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
 changes:
-  - ref: refs/heads/dev
-    old: 25f76f5f4870639e702ceeb09df20b730cc9dfdd
-    new: 52715ad6bd1273eab11f98b521281f85c1e93a73
+  - ref: refs/heads/master
+    old: 31fb1bbdabb34d53e3d83f0353085d9b79977786
+    new: d94dfd798c4839b642f534580109dc6dfc3901a9
