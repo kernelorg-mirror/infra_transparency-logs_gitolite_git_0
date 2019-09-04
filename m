@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 04 Sep 2019 21:33:18 -0000
-Message-Id: <160435429133.22617.17065509781438974991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 04 Sep 2019 21:40:44 -0000
+Message-Id: <160435429143.22617.2688880030182515708@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/ceph-5.4
-    old: bcfe9a6b75cbf68becd1c981ad7a2b76944269d0
-    new: 3a56c218c9ab020d48b2bc188b66ac426c6e4017
+  - ref: refs/heads/i2c/for-next
+    old: fbd9bdb540fda029f5ef766a043183ccc54811a9
+    new: 9dd8de4f5d991cb5b3d5e22549575e1e92f4d207
