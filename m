@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 05 Sep 2019 13:20:36 -0000
-Message-Id: <160435430139.22617.7301817093914598570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Thu, 05 Sep 2019 13:34:32 -0000
+Message-Id: <160435430149.22617.18402525022456453923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gor
-repo: pub/scm/linux/kernel/git/s390/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/features
-    old: 512222789ce8aba54295854c4641aa6f680c1897
-    new: 9e323d45ba94262620a073a3f9945ca927c07c71
+  - ref: refs/tags/v5.2.2
+    old: 0000000000000000000000000000000000000000
+    new: 012e3d6ff25c7c54d229afeea228555701a0bc22
