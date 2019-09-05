@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 05 Sep 2019 09:31:34 -0000
-Message-Id: <160435429750.22617.12926328895101404068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 05 Sep 2019 09:32:03 -0000
+Message-Id: <160435429757.22617.1620306956156294640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-next
-    old: ae0755b56da9db4190288155ea884331993ed51b
-    new: aef5545e1343fe08f0b5e290d6ce44c7fcee787c
+  - ref: refs/tags/renesas-next-for-next
+    old: f74b91523f3159ba1b987e1c6f176ddd6b06b490
+    new: 0000000000000000000000000000000000000000
