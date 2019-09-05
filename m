@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 05 Sep 2019 17:07:08 -0000
-Message-Id: <160435430524.22617.17337001204414146280@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 05 Sep 2019 17:17:52 -0000
+Message-Id: <160435430534.22617.15707280176021057393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 2d868fac1f30a0e18104311a289ac4845370200d
-    new: b73a6819728b332587cb8b26896ff80a94a7568f
+  - ref: refs/heads/100GbE
+    old: c2e5037831683f16838a1cedc494576e9ae72b3e
+    new: 5c875c1af8dc69e64e0e457956b4271eac792733
