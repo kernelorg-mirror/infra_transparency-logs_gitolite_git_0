@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 05 Sep 2019 08:37:25 -0000
-Message-Id: <160435429647.22617.2768281226309281720@gitolite.kernel.org>
+Date: Thu, 05 Sep 2019 08:39:35 -0000
+Message-Id: <160435429654.22617.13532289068573089152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: tglx
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
   - ref: refs/heads/timers/core
-    old: e3d1524d7270d1c4b59021031743f507f49eb707
-    new: a2ed4fd685cd23e98922f933d5dbccfbe82a4f08
+    old: a2ed4fd685cd23e98922f933d5dbccfbe82a4f08
+    new: 5d2295f3a93b04986d069ebeaf5b07725f9096c1
