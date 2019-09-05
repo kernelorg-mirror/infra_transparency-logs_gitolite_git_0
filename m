@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 05 Sep 2019 16:03:09 -0000
-Message-Id: <160435430467.22617.2650006458989757251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Thu, 05 Sep 2019 16:04:15 -0000
+Message-Id: <160435430474.22617.29754251519571531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/kvm-arm64/kvm-irq-line-api
-    old: d363b8942322097c5248b5d5d97ca97d02d11624
-    new: a5f1d67c0984a6fe44509f8610033298fd6b0204
+  - ref: refs/heads/arm/drivers
+    old: b8580b283197cf6c355b0ccc8128777dcf8375d4
+    new: ef92bfdaa7123bc8bdaed3f0f6e008500dd555da
+  - ref: refs/heads/arm/dt
+    old: 72146720dd640081532649d52208492ebe6519f9
+    new: 44acee207844789514233341ccbb3ec5086a6f7b
+  - ref: refs/heads/arm/fixes
+    old: d9a2b63ca9175015672e2a294b143fdc6e4d7a4c
+    new: 13212a648f3142a5fa893b1f66baa7eb95f3e3a8
+  - ref: refs/heads/for-next
+    old: 5600d5662b7694e1b975e9645374fcbbd8388b6b
+    new: e84740aec31bc2d5e1464f0099311e91e41ec7c3
