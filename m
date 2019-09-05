@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
-Date: Thu, 05 Sep 2019 19:14:55 -0000
-Message-Id: <160435430753.22617.10311329028949438045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 05 Sep 2019 19:19:35 -0000
+Message-Id: <160435430764.22617.3950125182110044946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/zanussi/linux-trace
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/ftrace/in-kernel-events-v0
-    old: 0000000000000000000000000000000000000000
-    new: f5420fe9b395decb31ff7600fdd4d9188bd400dc
+  - ref: refs/heads/timers/urgent
+    old: b99328a60a482108f5195b4d611f90992ca016ba
+    new: f18ddc13af981ce3c7b7f26925f099e7c6929aba
