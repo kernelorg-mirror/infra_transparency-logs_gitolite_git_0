@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 04 Sep 2019 23:44:56 -0000
-Message-Id: <160435429308.22617.3043631551681179490@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Thu, 05 Sep 2019 00:04:52 -0000
+Message-Id: <160435429315.22617.6090066673001252510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/queue-next
-    old: 021e42740d252e09987837c0dca33b53b5f9fe95
-    new: c8e7712d078b45cef76d326e312af7387dd85256
+  - ref: refs/heads/libnvdimm-pending
+    old: b9393c3e3d271643cf9fa0d13a7982002083d485
+    new: d45fae30691f4817fbf8d833321f8adec4bc1da1
