@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
-Date: Fri, 06 Sep 2019 22:03:17 -0000
-Message-Id: <160435432752.22617.5296014562920402734@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Fri, 06 Sep 2019 22:46:34 -0000
+Message-Id: <160435432763.22617.11619490141346007206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/palo
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/ENTRY_IO_BBLOCK_IN
-    old: 00c80ba736da6a9eb2cb88c26ddbce220f76467e
-    new: 656d3fae23d50804d300a602d88712310486a491
+  - ref: refs/heads/for-linus
+    old: 849f5ae3a513c550cad741c68dd3d7eb2bcc2a2c
+    new: 0c043d70d04711fe6c380df9065fdc44192c49bf
