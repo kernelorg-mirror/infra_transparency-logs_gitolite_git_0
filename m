@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 06 Sep 2019 09:59:26 -0000
-Message-Id: <160435431662.22617.4340123877978468065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 06 Sep 2019 10:09:01 -0000
+Message-Id: <160435431673.22617.6285963556438854618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/irqchip-5.4
-    old: 0000000000000000000000000000000000000000
-    new: 47e5e4e2a3c8e86ed7dc93aab1f1a3d3544d338e
+  - ref: refs/heads/devel-cleanup-basic
+    old: 4cd9299144c4e256e5bfeefaee3115a13db536dc
+    new: 0000000000000000000000000000000000000000
