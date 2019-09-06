@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 06 Sep 2019 09:08:42 -0000
-Message-Id: <160435431612.22617.12907043404080433743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 06 Sep 2019 09:43:14 -0000
+Message-Id: <160435431623.22617.13786107498186768562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/arm/fixes
-    old: 13212a648f3142a5fa893b1f66baa7eb95f3e3a8
-    new: 8928e917aeafaf38d65cc5cbc1f11e952dbed062
-  - ref: refs/heads/for-next
-    old: e84740aec31bc2d5e1464f0099311e91e41ec7c3
-    new: a06495009fb7aace10b76b9b20097ed02a301a44
+  - ref: refs/heads/master
+    old: 883b6006170e782e61a693ec9e07640aecdef2ca
+    new: 0395e8935a64c51f64269182cad78a59b4872cb9
+  - ref: refs/merge-requests/47/merge
+    old: 8df474464263de5f6ad7c01c7a349ebc79a2f616
+    new: 86369d1c51ccc093992ed7384046828dae15f7ea
+  - ref: refs/tags/v2.2.1
+    old: 0000000000000000000000000000000000000000
+    new: bf89bd32ba2011e7c7b9cbd4588e30bd988b4e62
