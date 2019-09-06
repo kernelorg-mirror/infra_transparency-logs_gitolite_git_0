@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
-Date: Fri, 06 Sep 2019 18:56:51 -0000
-Message-Id: <160435432501.22617.16007213561997363909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Fri, 06 Sep 2019 19:26:27 -0000
+Message-Id: <160435432509.22617.9503553041518268722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/hyperv/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/hyperv-next
-    old: 345f0254e5b2f4090e4a00ebc996e07e9bdcd070
-    new: d8bd2d442bb2688b428ac7164e5dc6d95d4fa65b
+  - ref: refs/heads/ceph-5.4
+    old: 3a56c218c9ab020d48b2bc188b66ac426c6e4017
+    new: e49c723a155ba89a124a4f9b2cdd0d5c1354cd00
