@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 06 Sep 2019 07:49:09 -0000
-Message-Id: <160435431319.22617.8398242362602259189@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Fri, 06 Sep 2019 08:10:50 -0000
+Message-Id: <160435431330.22617.15044963007836013725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/tgpio/introduce-new-ioctls
-    old: 33e85889b810b29c95ff1e2ea4c543e87685fc2b
-    new: b24bb2775c872cdc11b26b63085c1f2319196c89
+  - ref: refs/heads/driver-core-testing
+    old: 1d5a013f9c0f5b4ef3cf64ac61e9c1f386c7b750
+    new: ca7ce5a2710ad2a57bf7d0c4c712590bb69a5e1c
