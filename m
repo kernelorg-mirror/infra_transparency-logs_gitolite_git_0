@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sat, 07 Sep 2019 14:33:54 -0000
-Message-Id: <160435432889.22617.4413203529317580862@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Sat, 07 Sep 2019 15:06:59 -0000
+Message-Id: <160435432896.22617.2048871524391040554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/master
-    old: 6938843dd8bba53147c12b625a567e2ea7e4e263
-    new: b8f6a0eeb9b99f5f0df7ee34d775b9a3a63b53a3
+  - ref: refs/heads/for-next
+    old: 7e0bb52d0df9bbe4aa82847c243644848d914872
+    new: 018711397950b6ceeb26cbbd09023e6e2dd2b27f
