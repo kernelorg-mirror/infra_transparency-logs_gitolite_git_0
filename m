@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 09 Sep 2019 09:36:05 -0000
-Message-Id: <160435434101.22617.14060659074739121564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Mon, 09 Sep 2019 09:39:01 -0000
+Message-Id: <160435434110.22617.15946475795469100345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/dev-test
-    old: 497dd8f203e6d5384f5d2bab0508db112f7e3665
-    new: 45717e02c6f1a856c974e6e1c2f0ae1db0baa10c
+  - ref: refs/tags/v5.3-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 980d0783eab87f4dea7f03737641ead5121ec738
+  - ref: refs/tags/v5.3-rc8
+    old: 0000000000000000000000000000000000000000
+    new: ed9a681803ae0aac98b7932541dde8f17e3da543
