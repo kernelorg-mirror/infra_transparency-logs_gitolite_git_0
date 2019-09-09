@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Mon, 09 Sep 2019 16:29:11 -0000
-Message-Id: <160435434501.22617.14252817744589154241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 09 Sep 2019 16:59:09 -0000
+Message-Id: <160435434507.22617.5090108934833909961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/next
-    old: ef79c5868dc5434db303cef7c0142fefc7efee2f
-    new: 7f2613ca83618e96aaa600995331d1aa12e2778b
+  - ref: refs/heads/dev-queue
+    old: d81f91ec2da96681505f244f38ea27fc265c8c5e
+    new: 353a2b83bd95f16955b603b0073eacd151c16d97
