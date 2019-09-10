@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
-Date: Tue, 10 Sep 2019 09:28:19 -0000
-Message-Id: <160435434905.22617.2658675157694718105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Tue, 10 Sep 2019 09:29:45 -0000
+Message-Id: <160435434915.22617.11436784043915499498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/random
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
   - ref: refs/heads/master
-    old: 58be0106c5306b939b07b4b8bf00669a20593f4b
-    new: bde8612f1de8ac807c4d7fba0f6b9d46046bf063
+    old: d7d170a8e357bd9926cc6bfea5c2385c2eac65b2
+    new: f74c2bb98776e2de508f4d607cd519873065118e
