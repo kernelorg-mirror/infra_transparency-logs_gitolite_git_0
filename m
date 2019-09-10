@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 10 Sep 2019 22:28:31 -0000
-Message-Id: <160435436024.22617.6921737626449036303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 10 Sep 2019 22:42:06 -0000
+Message-Id: <160435436035.22617.14335020174121844946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-kernelci
-    old: fad5aa35c91f287e9e42e2ffa9460c763c3456d2
-    new: ae34048a23adfccd1c88dcf1991207146755dbd9
+  - ref: refs/heads/rawhide
+    old: 68bb50a6e577a3bf0fc7767638bf0df01e061dfd
+    new: 1581c155f78e7dce8af56fa074d6dd78a8c7f8d8
+  - ref: refs/tags/kernel-5.3.0-0.rc8.git0.1.fc32
+    old: 0000000000000000000000000000000000000000
+    new: 1581c155f78e7dce8af56fa074d6dd78a8c7f8d8
