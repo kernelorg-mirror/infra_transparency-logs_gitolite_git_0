@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 10 Sep 2019 12:22:54 -0000
-Message-Id: <160435435484.22617.13672737042639889360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Tue, 10 Sep 2019 12:28:45 -0000
+Message-Id: <160435435492.22617.8703066100194786314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/linux-5.2.y
-    old: 997fee5473ce59c9b1461f54dd2975c57b258a6e
-    new: d24ce912b21e825b08eeba218bbac826a581b68a
+  - ref: refs/heads/next-lockdown
+    old: b602614a81078bf29c82b2671bb96a63488f68d6
+    new: 45893a0abee6b5fd52994a3a1095735aeaec472b
