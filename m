@@ -1,28 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 10 Sep 2019 11:41:42 -0000
-Message-Id: <160435435382.22617.4736840271394454849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 10 Sep 2019 11:44:07 -0000
+Message-Id: <160435435388.22617.6698215729274126813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/wip-bitlocker
-    old: 325adcf931de6bc62bb022376e7b135fb352c985
-    new: b4b0f765c6723f483ab6f4575f5e619440db6570
-  - ref: refs/heads/wip-luks2
-    old: 883b6006170e782e61a693ec9e07640aecdef2ca
-    new: 583d05e32a3579225875f72f51b70b9fa15c7f23
-  - ref: refs/merge-requests/47/merge
-    old: 86369d1c51ccc093992ed7384046828dae15f7ea
-    new: 2be276feddd35c72f662ab794a7c0577a6bdee02
-  - ref: refs/merge-requests/62/head
+  - ref: refs/heads/master
+    old: b6d6ed723bd6f9792ed14f6dc276cad6e2f1ea2b
+    new: 7f40f59074f799edadb558fc77fcf7e16f44287a
+  - ref: refs/tags/renesas-drivers-2019-09-10-v5.3-rc8
     old: 0000000000000000000000000000000000000000
-    new: 8d65c07a87e8ac275ad35f2c3e25435f24a75931
-  - ref: refs/merge-requests/62/merge
+    new: 7e8466507769f40ebf6b47fc81e169d2750c1410
+  - ref: refs/tags/renesas-devel-2019-09-09-v5.3-rc8
     old: 0000000000000000000000000000000000000000
-    new: 0443b0b995a6850d51bb14b239b628581b6db8d8
+    new: d5234b011656501668f2ac8d31119097a30ee781
+  - ref: refs/tags/v5.3-rc8
+    old: 0000000000000000000000000000000000000000
+    new: ed9a681803ae0aac98b7932541dde8f17e3da543
