@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Tue, 10 Sep 2019 15:45:28 -0000
-Message-Id: <160435435705.22617.4828502839361816382@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 10 Sep 2019 15:50:58 -0000
+Message-Id: <160435435714.22617.16291922452355355534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/y2038
-    old: 910a006375184ccedc8678d4ff394d7d0df7736c
-    new: 7b02712a203cf34d67fcaa80e8f0727e3f056af7
+  - ref: refs/heads/40GbE
+    old: 1b5f5d388b2b4fcb3324914bc90b3956e50ac2b0
+    new: 53e22ea43eee29585fc11780a5413c4f958fcc4c
