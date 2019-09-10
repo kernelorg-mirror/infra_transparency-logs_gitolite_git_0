@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Tue, 10 Sep 2019 10:50:56 -0000
-Message-Id: <160435435260.22617.5776635833501523726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 10 Sep 2019 11:13:26 -0000
+Message-Id: <160435435269.22617.14639590201149649065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/for_linus
-    old: 4343c69123ddcd5529434756266851cb78fb84ac
-    new: f7df9f8cdb1d3588079ec6bc718c35f5b3e56781
+  - ref: refs/heads/timers/core
+    old: 00d9e47f8ec2a293db9ebed86aab0583d9a49533
+    new: 77b4b5420422fc037d00b8f3f0e89b2262e4ae29
