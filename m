@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Tue, 10 Sep 2019 19:36:17 -0000
-Message-Id: <160435435822.22617.12884452597152913824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 10 Sep 2019 19:38:34 -0000
+Message-Id: <160435435832.22617.1501427423055806586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-next
-    old: e74aec5bdca799a09a7e1b65cd0a6c01599ace62
-    new: ac8b6c3808652720abf42e40df27a03f49ee0a4b
+  - ref: refs/heads/hwmon-next
+    old: cf48d17623281c2b3185030ed23f148bd47e15de
+    new: ffd96868ac5d4c22bba1ba2175d124cb2775f3f7
