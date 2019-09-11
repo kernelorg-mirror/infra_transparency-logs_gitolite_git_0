@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 11 Sep 2019 12:30:22 -0000
-Message-Id: <160435436518.22617.7843147914344419245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 11 Sep 2019 13:00:56 -0000
+Message-Id: <160435436525.22617.11225410799087820928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/kspp/linker/cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 4512469f624b74b5fa2472d7ac509c2846751829
+  - ref: refs/heads/master
+    old: 7fd5cf65c4e27a7ba357221275f760d778ce23ee
+    new: 5f0922e7a0bd8fb0af1a58e077deb373c9eec311
