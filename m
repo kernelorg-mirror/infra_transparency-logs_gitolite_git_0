@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 11 Sep 2019 17:56:15 -0000
-Message-Id: <160435436995.22617.5000679694899327660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Wed, 11 Sep 2019 18:32:13 -0000
+Message-Id: <160435437006.22617.16701603609715126723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: e87ede75bc916e31967530380b7609d58e2d6a5f
-    new: ab8505c357f70c502b533d7e334f4b92b4c48bf6
+  - ref: refs/tags/samsung-soc-5.4-3
+    old: 0000000000000000000000000000000000000000
+    new: e0936c427ae22fd8a3ecf70ad2c75991e9838a1b
+  - ref: refs/tags/samsung-dt64-5.4
+    old: 0000000000000000000000000000000000000000
+    new: 520ed4586b1d183bbab0790156f164256205357c
