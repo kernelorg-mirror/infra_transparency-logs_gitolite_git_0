@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Wed, 11 Sep 2019 14:32:34 -0000
-Message-Id: <160435436725.22617.12741313694488134925@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 11 Sep 2019 14:52:40 -0000
+Message-Id: <160435436736.22617.6299064715427021006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/intel-pinctrl-v5.4-2
-    old: 0000000000000000000000000000000000000000
-    new: 7596fdef3bc0b8dbb6de978537bc00fe81b730ce
+  - ref: refs/heads/for-next
+    old: 2b7aa6bde032c56e00245ed438922529251c9e13
+    new: e87ede75bc916e31967530380b7609d58e2d6a5f
