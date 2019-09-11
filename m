@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Wed, 11 Sep 2019 20:53:39 -0000
-Message-Id: <160435437090.22617.5069176252492980996@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 11 Sep 2019 20:54:16 -0000
+Message-Id: <160435437099.22617.1521120097646002779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/y2038
-    old: 7b02712a203cf34d67fcaa80e8f0727e3f056af7
-    new: 870e0167cd9cff1246746bd163db90df60d1dd61
+  - ref: refs/heads/samsung/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 266cf9826de38efac416e744d42364ac7fa9dc5b
