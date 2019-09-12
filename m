@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Thu, 12 Sep 2019 13:42:11 -0000
-Message-Id: <160435437928.22617.14727138678948615833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 12 Sep 2019 13:51:17 -0000
+Message-Id: <160435437939.22617.15489556807336976963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master-pending
-    old: 0023eeebe5e36b6898531d56d2c10a3ffc4899e3
-    new: b5b8c1c56401c9a1a6bda0a822d9ed03f9efa4a7
-  - ref: refs/heads/pending
-    old: f252a5932f6616ab503bd1bb363ba1efaa471fda
-    new: df32bdd724dc286762552e876fdb33d0eb2a84cd
+  - ref: refs/heads/for-next
+    old: 5fa1659105fac63e0f3c199b476025c2e04111ce
+    new: fcc16a9e24ba6a2bb9f3af43d892eeec2a435d18
