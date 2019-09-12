@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 12 Sep 2019 10:11:48 -0000
-Message-Id: <160435437474.22617.6192799624370544468@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 12 Sep 2019 10:14:15 -0000
+Message-Id: <160435437486.22617.13659358145519903175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/armsoc-drivers
-    old: bb9aa595ec7a8021ebe28131e5d0bf424e7f9088
-    new: 6c3c2178dbb15d9eea556081c0b394808656808d
+  - ref: refs/heads/master
+    old: 3120b9a6a3f7487f96af7bd634ec49c87ef712ab
+    new: ad32b4800c2b59a303e337ec1f6c2f122418cebe
