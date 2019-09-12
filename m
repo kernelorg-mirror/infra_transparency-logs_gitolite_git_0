@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 12 Sep 2019 08:06:36 -0000
-Message-Id: <160435437294.22617.4895906884843996558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/quota/quota-tools
+Date: Thu, 12 Sep 2019 08:20:13 -0000
+Message-Id: <160435437301.22617.17942467262342311463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: jack
+repo: pub/scm/utils/quota/quota-tools
 changes:
-  - ref: refs/tags/gpio-v5.3-6
-    old: 0000000000000000000000000000000000000000
-    new: 81897e1f8ae099116b030a1a6b5f39e5cfa82cb8
+  - ref: refs/heads/master
+    old: 6e631074330aa6ea210b05dae3a2dcf5223b311f
+    new: 769f46743d11a4723ef59b018cef0aa6b6c062a6
