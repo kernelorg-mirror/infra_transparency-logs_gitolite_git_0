@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Thu, 12 Sep 2019 09:17:35 -0000
-Message-Id: <160435437383.22617.12688182646984946352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 12 Sep 2019 09:28:52 -0000
+Message-Id: <160435437391.22617.15613767863399493641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/ovl-fixes-5.3
-    old: 0000000000000000000000000000000000000000
-    new: c0a868b9c48c9f11c511574d01d309c624caa6a1
+  - ref: refs/heads/staging-testing
+    old: b33f56a1e40588214320926293585f088fb390b0
+    new: 56a583d264b97e34d3c6009f50f113450e63a1de
