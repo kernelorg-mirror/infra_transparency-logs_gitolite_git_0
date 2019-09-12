@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Thu, 12 Sep 2019 16:48:14 -0000
-Message-Id: <160435438203.22617.7277155765251450781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 12 Sep 2019 17:01:40 -0000
+Message-Id: <160435438210.22617.13638790152139049360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/ci-next
-    old: eab6f6a9700fc649f4deda8d5a37846ab8349fb5
-    new: 1c823b5b1722e612182a971497154f47d3479091
+  - ref: refs/heads/linux-next
+    old: 2f8f2c5a7d6c5b919b8029ee5d19483a517fa934
+    new: 315ea754a4c4b180c262041dbba6c8c9808d53c5
+  - ref: refs/heads/testing
+    old: 2f8f2c5a7d6c5b919b8029ee5d19483a517fa934
+    new: 315ea754a4c4b180c262041dbba6c8c9808d53c5
