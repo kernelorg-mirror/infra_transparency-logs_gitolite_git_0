@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 12 Sep 2019 13:54:01 -0000
-Message-Id: <160435437950.22617.5691955317407391303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 12 Sep 2019 14:04:18 -0000
+Message-Id: <160435437960.22617.10965315907741897014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/ceph-5.4
-    old: 1a489845067d473bbf1385ac49f5ce8a27b7329e
-    new: bc19dc559122fd3909cac6d987f406d15197e6f4
+  - ref: refs/heads/master
+    old: ad32b4800c2b59a303e337ec1f6c2f122418cebe
+    new: 505a8ec7e11ae5236c4a154a1e24ef49a8349600
