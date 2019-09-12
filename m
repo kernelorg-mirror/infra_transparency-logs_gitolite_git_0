@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Thu, 12 Sep 2019 14:49:33 -0000
-Message-Id: <160435438022.22617.3782626911322232974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 12 Sep 2019 14:50:01 -0000
+Message-Id: <160435438032.22617.905182973622773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/devel
-    old: 4f5c72096439ad868af54f97c136aff772e79a69
-    new: 5a85bd8e3af3a78fd05d059835a52f5a7ee2cbc9
+  - ref: refs/heads/for-5.4/block
+    old: f7c4ce890dd23f2d41ad9630263aad6e9720af58
+    new: 0a67b5a926e63ff5492c3c675eab5900580d056d
   - ref: refs/heads/for-next
-    old: 2c3f9e7fe8f9ae199b7f3af8bbc3932089869c61
-    new: 5a85bd8e3af3a78fd05d059835a52f5a7ee2cbc9
+    old: 2844a11269516fdf5de857752ccc071a058bd32b
+    new: 34013f869c76a1e01415e2eb252ffb890d868559
