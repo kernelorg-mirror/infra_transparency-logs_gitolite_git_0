@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-4.18.y
-Date: Thu, 12 Sep 2019 20:46:58 -0000
-Message-Id: <160435438373.22617.5793243823490619025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.18
+Date: Thu, 12 Sep 2019 20:47:15 -0000
+Message-Id: <160435438382.22617.3453465950129501027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux-4.18.y
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.18
 changes:
-  - ref: refs/heads/linux-4.18.y
-    old: c4ae65f907c6232e26cc29cd38bec5ba48840943
-    new: 0466cef84dbdbc11c4972a68ab86626ec2e175b0
+  - ref: refs/heads/master
+    old: 52d6d0fec455c0de5633bf021e10875de08f49a3
+    new: 8e3aa9336d06d5ae659cd2676d72bc53edc2b895
   - ref: refs/tags/v4.18.43
     old: 0000000000000000000000000000000000000000
-    new: 0714908fa7e5edaf3d52af7141c7a0e3373e4a36
+    new: 8e3aa9336d06d5ae659cd2676d72bc53edc2b895
