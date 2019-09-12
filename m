@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 12 Sep 2019 11:31:47 -0000
-Message-Id: <160435437648.22617.16130757076019055365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 12 Sep 2019 11:37:47 -0000
+Message-Id: <160435437655.22617.9046389729117314361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/armsoc-drivers
-    old: 6c3c2178dbb15d9eea556081c0b394808656808d
-    new: 75dd7ff242344905514eff2d6887d75db9a6c1b7
+  - ref: refs/heads/next-fixes
+    old: 2384eefd74b809a97645971c19bd144f69e25b3a
+    new: 43271a33245c764c647e940205c27eb362850976
