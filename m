@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Thu, 12 Sep 2019 14:18:29 -0000
-Message-Id: <160435437979.22617.6314194643738220081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Thu, 12 Sep 2019 14:40:28 -0000
+Message-Id: <160435437989.22617.11628045176451806831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/tags/virtiofs-v6
-    old: 0000000000000000000000000000000000000000
-    new: c97915f80b683ce7289238c5fcd33ae5401a9128
+  - ref: refs/heads/drivers-pending
+    old: 8f18a08f9fbc4e78bd5b8d5f0cd1193209dc1b19
+    new: e91e9d0ee4185ade26abf7c44fdd216829d6149a
