@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Fri, 13 Sep 2019 07:36:24 -0000
-Message-Id: <160435438564.22617.15153591325157453569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 13 Sep 2019 07:54:53 -0000
+Message-Id: <160435438571.22617.10662700400924218625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/edac_for_5.4
+  - ref: refs/heads/tip/ras-core-for-linus
     old: 0000000000000000000000000000000000000000
-    new: 27b9ce44cc942e9fa66c9af5f1a5247c780d7113
+    new: b6ff24f7b5101101ff897dfdde3f37924e676bc2
