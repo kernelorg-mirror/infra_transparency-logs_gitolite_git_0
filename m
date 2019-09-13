@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 13 Sep 2019 07:55:11 -0000
-Message-Id: <160435438579.22617.12829150890358614689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Fri, 13 Sep 2019 08:09:34 -0000
+Message-Id: <160435438587.22617.7392200714420928608@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/ras-core-for-linus
-    old: 6e4f929ea8b2097b0052f6674de839a3c9d477e9
-    new: b6ff24f7b5101101ff897dfdde3f37924e676bc2
+  - ref: refs/heads/fixes
+    old: 94aced6c38ecf55b5b50e93007599a32883d4315
+    new: 49baa01c8b99ef92958e18fb58ebeb5dfdcde8af
