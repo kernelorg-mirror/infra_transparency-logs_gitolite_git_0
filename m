@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Fri, 13 Sep 2019 12:43:55 -0000
-Message-Id: <160435438843.22617.13065879683856773476@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 13 Sep 2019 12:44:32 -0000
+Message-Id: <160435438851.22617.12699949305043906467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/devel
-    old: ac78c1e21478f0522c74d04c962efffcfd416e0b
-    new: d4a056d4e1e41b30efa786d32cc8cdc569204b23
+  - ref: refs/heads/hwmon-next
+    old: 9b0cffa6c46239b64c60e8c4484a41310708bcec
+    new: 4e19e72f45d360975c59df8272f98bff59f6b748
