@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
-Date: Fri, 13 Sep 2019 23:59:20 -0000
-Message-Id: <160435439453.22617.16451058159274868709@gitolite.kernel.org>
+Date: Fri, 13 Sep 2019 23:59:54 -0000
+Message-Id: <160435439462.22617.16378058236210137543@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,48 +11,9 @@ service: git-receive-pack
 user: jaegeuk
 repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: 94472d527e3b6d7f313349b01f0279da5a25bd6b
-    new: a0efa0dc02386db939f8911d5ebae2ded5554eb4
-  - ref: refs/tags/5.3-rc1-4.19-fscrypt
+  - ref: refs/heads/linux-4.14.y
+    old: 0893ab2940aca3ccab03f8695cf1bdab3316ea6e
+    new: 73ef71f77b9e6b20317b54f15314f09e5cf2c4fe
+  - ref: refs/tags/5.3-rc1-4.14-fscrypt
     old: 0000000000000000000000000000000000000000
-    new: a0efa0dc02386db939f8911d5ebae2ded5554eb4
-  - ref: refs/tags/f2fs-for-5.4-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 2cc760d895c64f6f97d0b5272d50e7d77ce29c86
-  - ref: refs/tags/v5.2
-    old: 0000000000000000000000000000000000000000
-    new: 14817899749faa879ecbeda203c73138c4d65e79
-  - ref: refs/tags/v5.2-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 311e1ea1b63dc428575270b9d4801e3e6f96457b
-  - ref: refs/tags/v5.2-rc2
-    old: 0000000000000000000000000000000000000000
-    new: ba4529a907755b8810bec37ba26a43fe8d9ac1b4
-  - ref: refs/tags/v5.2-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 98af7fc496808efe10b304e6c817ea300f8fb56b
-  - ref: refs/tags/v5.2-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a09f513e2ab90f4f5636f024dd2222763b98a5b1
-  - ref: refs/tags/v5.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 34781703e15434b965474c4b669b2eb603f3778f
-  - ref: refs/tags/v5.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: ef2678862915da4aa7bb2dd8c9608859b358fc9a
-  - ref: refs/tags/v5.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: dde2fa21d081aa5152511f1b70d53dfa0bdc0556
-  - ref: refs/tags/v5.3-rc1
-    old: 0000000000000000000000000000000000000000
-    new: cc8d7c0499f1b15ae71a54981dd1b441888b0e08
-  - ref: refs/tags/v5.3-rc2
-    old: 0000000000000000000000000000000000000000
-    new: d450c62c027d1e6c171e3ac86011c226e396d2cf
-  - ref: refs/tags/v5.3-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 16a223436c28816262794acf683e095965607762
-  - ref: refs/tags/v5.3-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 4ca8eeb2a6203f252a8572aa640b88cd9736ccef
+    new: 73ef71f77b9e6b20317b54f15314f09e5cf2c4fe
