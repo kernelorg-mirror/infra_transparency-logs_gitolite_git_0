@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Sat, 14 Sep 2019 13:34:28 -0000
-Message-Id: <160435439566.22617.10029400062350967545@gitolite.kernel.org>
+Date: Sat, 14 Sep 2019 13:47:44 -0000
+Message-Id: <160435439578.22617.4963225639751107073@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pjw
 repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/fixes
-    old: d9568bb323266895b7edccc76e40d0232c703dd8
-    new: 474efecb65dceb15f793b6e2f2b226e952f0f8e9
+  - ref: refs/tags/riscv/for-v5.3
+    old: 0000000000000000000000000000000000000000
+    new: cff603d4ccdce9163f8e6fa41cf21fc55aef3fd9
