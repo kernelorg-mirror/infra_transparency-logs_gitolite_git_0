@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 16 Sep 2019 16:50:02 -0000
-Message-Id: <160435442234.22617.4445776026038640315@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 16 Sep 2019 16:53:21 -0000
+Message-Id: <160435442242.22617.11097675582628474402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-next
-    old: d97bc2e55de7b0e58b3beeadd3cb4319d458cc76
-    new: 6e5f4c097e0fecf64ced408e60c5d8f5a9d9e8f9
+  - ref: refs/tags/tags/kvm-5.4-1
+    old: 0000000000000000000000000000000000000000
+    new: b3802b4a407d8c8124dce944451e097b9c0da607
