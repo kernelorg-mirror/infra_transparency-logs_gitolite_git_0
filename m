@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 16 Sep 2019 08:34:57 -0000
-Message-Id: <160435440903.22617.16523563478373734511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 16 Sep 2019 08:40:22 -0000
+Message-Id: <160435440913.22617.14789119127896652161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/master
-    old: 9245c84dfdd1949a67d9247971e65d4ff64a6f65
-    new: e56ca0681514dcf0846225cd67a72d1ab260b8a6
+  - ref: refs/heads/for-linus
+    old: f28a1f16135c9c6366f3d3f20f2e58aefc99afa0
+    new: 0f1979b402df5f0dd86425830ddaa191d70f3655
