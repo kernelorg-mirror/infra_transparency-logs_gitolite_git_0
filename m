@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Mon, 16 Sep 2019 10:57:50 -0000
-Message-Id: <160435441243.22617.2284767838437943308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 16 Sep 2019 11:01:11 -0000
+Message-Id: <160435441253.22617.13593724086012699954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/pci
-    old: eeb39263aa9b05b4ac3f8d8e957958071834a7b6
-    new: 5dbf335968faa45e5a1ee3083fb6816d90dc6ff3
+  - ref: refs/heads/master
+    old: 375dac4fd4669e0b778f674ef573c0785534ce66
+    new: 27b1422f286a85ad1660615b64d206173aabe2d3
