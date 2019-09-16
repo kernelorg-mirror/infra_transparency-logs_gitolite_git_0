@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 16 Sep 2019 12:58:45 -0000
-Message-Id: <160435441624.22617.2698805893924676147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Mon, 16 Sep 2019 12:59:00 -0000
+Message-Id: <160435441635.22617.13959451188490955259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/x86-hyperv-for-linus
-    old: 5140a6f471137205687428b0b8f12f7187bffd18
-    new: 83527ef7abf7c02c33a90b00f0954db35415adbd
+  - ref: refs/tags/armsoc-dt
+    old: 33371b86d9c75b19ce74fdd2886b3c99da9e1f58
+    new: 36502f8e28418e80d4960037a4790caa23ee8b50
