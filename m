@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 16 Sep 2019 19:28:25 -0000
-Message-Id: <160435442437.22617.6574146174362943397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/queue-3.18
+Date: Mon, 16 Sep 2019 19:28:58 -0000
+Message-Id: <160435442444.22617.13413390912648426729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+repo: pub/scm/linux/kernel/git/gregkh/queue-3.18
 changes:
-  - ref: refs/heads/linux-5.2.y
-    old: 6e282ba6ff6bb52afa545d4a29a45bd2eb8a7f4c
-    new: 08e7f5e8f180bcd94e3cd96ffd6f0bb9df43ca13
+  - ref: refs/heads/master
+    old: 2f2387e5223e1aa80876261d423f8ce7242ebe89
+    new: b498eaeb80bda9693a5158b3c13924f71aae7afa
