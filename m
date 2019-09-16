@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 16 Sep 2019 20:42:43 -0000
-Message-Id: <160435442527.22617.14252931623914845917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 16 Sep 2019 21:24:39 -0000
+Message-Id: <160435442535.22617.14835351852727951085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: e97efe26dbc3c12fde72736fa2d3b2624b1d81d8
-    new: e54ed93c00d2f7e5a35ddebb0ff8f8ad3027e14e
+  - ref: refs/heads/pcie/d05-acs
+    old: 0000000000000000000000000000000000000000
+    new: 8103286e7b24b4275afab34fe73545d1562aa78d
