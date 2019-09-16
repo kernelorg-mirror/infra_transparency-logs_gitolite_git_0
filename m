@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 16 Sep 2019 12:39:42 -0000
-Message-Id: <160435441547.22617.15710026758926390934@gitolite.kernel.org>
+Date: Mon, 16 Sep 2019 12:40:04 -0000
+Message-Id: <160435441554.22617.7371087814333735607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
+user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/irq-core-for-linus
-    old: 3a1d24ca9573fbc74a3d32c972c333b161e0e9dc
-    new: 9cc5b7fba57919a7d96f89ce79ba99d1dd1af965
+  - ref: refs/heads/x86-build-for-linus
+    old: 87b61864d7ab2aec5c212ff18950d4972f0dfb4e
+    new: eabbbd2247cae6c54bdba59d7857b5a254e2df9d
