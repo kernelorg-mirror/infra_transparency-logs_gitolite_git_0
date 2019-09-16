@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Mon, 16 Sep 2019 15:14:03 -0000
-Message-Id: <160435442012.22617.9126523969074630407@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 16 Sep 2019 15:17:02 -0000
+Message-Id: <160435442022.22617.581512656973217415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/tags/for_autotest
-    old: 0b55e7c21147b0a6e667e66f0a218ad65fd38519
-    new: 29c1114801ffc46a660c698b7194e69f6e3ea65e
-  - ref: refs/tags/for_autotest_next
-    old: 0b55e7c21147b0a6e667e66f0a218ad65fd38519
-    new: 29c1114801ffc46a660c698b7194e69f6e3ea65e
-  - ref: refs/tags/for_upstream
-    old: 0b55e7c21147b0a6e667e66f0a218ad65fd38519
-    new: 29c1114801ffc46a660c698b7194e69f6e3ea65e
+  - ref: refs/heads/seccomp_syscall_continue
+    old: 5b2b2bbcdc3a19966c6972f8ede2ea2710e5456d
+    new: fc684b5d6251a96e562668dae9838df611bcc237
