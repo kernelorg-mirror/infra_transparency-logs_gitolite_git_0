@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 17 Sep 2019 13:03:40 -0000
-Message-Id: <160435443374.22617.5060039471863695829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Tue, 17 Sep 2019 13:09:28 -0000
+Message-Id: <160435443381.22617.968704448383411876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/tags/for-linus
-    old: cf618cb7b8b29b4fd1f06121a2767abe7ea561cb
-    new: 17fa92fe5c31ce8fd195de3c6e4697c50379c974
+  - ref: refs/meta/cgit
+    old: 0000000000000000000000000000000000000000
+    new: 6912f692fae485af8a279d29b506af35f393f553
