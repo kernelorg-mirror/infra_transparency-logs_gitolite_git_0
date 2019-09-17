@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Tue, 17 Sep 2019 16:06:29 -0000
-Message-Id: <160435443556.22617.17679032709931420609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Tue, 17 Sep 2019 16:07:32 -0000
+Message-Id: <160435443563.22617.8108597428007601511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/experimental
-    old: 1530200afd95d4e39f43a02105ee35032ee2a10b
-    new: 9fbbac3ab3352ba26ed523b86aa685ca6b620136
+  - ref: refs/heads/master
+    old: 4029c34f5c90b47653fa518fec8e54d0ef47b03d
+    new: c0b1d924a3203dbfa94d50dda27131b455703d11
