@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Tue, 17 Sep 2019 08:15:31 -0000
-Message-Id: <160435442969.22617.4361701706907374451@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
+Date: Tue, 17 Sep 2019 08:18:37 -0000
+Message-Id: <160435442977.22617.9286974515068006252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: srini
+repo: pub/scm/linux/kernel/git/srini/nvmem
 changes:
-  - ref: refs/heads/fixes
-    old: f74c2bb98776e2de508f4d607cd519873065118e
-    new: 4d856f72c10ecb060868ed10ff1b1453943fc6c8
+  - ref: refs/heads/for-next
+    old: 8555b95dbd8b781b8c87076fd50d5b54b76fd092
+    new: e5e4fa15b99ac89c9cc2377a286779e7ae708fe0
