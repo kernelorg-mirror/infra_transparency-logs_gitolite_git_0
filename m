@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Tue, 17 Sep 2019 07:34:21 -0000
-Message-Id: <160435442852.22617.8835285126185654552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Tue, 17 Sep 2019 07:45:37 -0000
+Message-Id: <160435442859.22617.8753215132780726455@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/gpio/for-current
-    old: 5ca2f54b597c816df54ff1b28eb99cf7262b955d
-    new: 4d856f72c10ecb060868ed10ff1b1453943fc6c8
+  - ref: refs/heads/for-next
+    old: c97915f80b683ce7289238c5fcd33ae5401a9128
+    new: 5ec5f6197c9a34e9e9ea8aedd02f4ea443bc6364
