@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 18 Sep 2019 15:33:44 -0000
-Message-Id: <160435444969.22617.15228494764787528918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/firmware
+Date: Wed, 18 Sep 2019 15:41:06 -0000
+Message-Id: <160435444979.22617.1936952403796707594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bentiss
-repo: pub/scm/linux/kernel/git/hid/hid
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/firmware
 changes:
-  - ref: refs/heads/for-next
-    old: 5b5273d070bcf56cae12e9b9ce70265bc533ba8e
-    new: 8c97be0a0aa0844b7972358318a230ab2deb6b41
+  - ref: refs/heads/dev-queue
+    old: 6c6918ad8ae0dfb2cb591484eba525409980c16f
+    new: 96e4b4b6483af5e6b7a82e2b2b10e0b1bd254b21
