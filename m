@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Wed, 18 Sep 2019 00:49:55 -0000
-Message-Id: <160435444250.22617.7772885222655634967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 18 Sep 2019 01:36:05 -0000
+Message-Id: <160435444258.22617.14756884746143076747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: a75c46c6e3f57ed794fa6ef42b508bb36e15d97a
-    new: 8458f75723353f22c132a7c44ad8f562eb348441
+  - ref: refs/heads/agilex_for_next_clks_v1
+    old: 0000000000000000000000000000000000000000
+    new: 44887d8d359f503064712fea19c799917966ea8b
