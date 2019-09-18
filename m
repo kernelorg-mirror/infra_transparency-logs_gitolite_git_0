@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 18 Sep 2019 13:17:08 -0000
-Message-Id: <160435444701.22617.10873516719231729123@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Wed, 18 Sep 2019 13:19:47 -0000
+Message-Id: <160435444708.22617.1680501576681564888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/next
-    old: c6a9bc1e7678fa564990c1ba3d44dc0a66c087d8
-    new: 42055e9cc44bd237ad42b0ee9b99c0585f5c3e98
+  - ref: refs/heads/master
+    old: 5a8c31aa63578cb0ff390a57537f1cb4b312a1ed
+    new: 8b51dc7291473093c821195c4b6af85fadedbc2f
