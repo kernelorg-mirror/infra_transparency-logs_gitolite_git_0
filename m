@@ -1,31 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 18 Sep 2019 21:19:50 -0000
-Message-Id: <160435445405.22617.15691203941429321248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 18 Sep 2019 21:21:36 -0000
+Message-Id: <160435445416.22617.13501666147675504350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/socfpga-4.14-ltsi
-    old: b894b5008949db0457dcda436291c70d74f04512
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga-4.14-ltsi_v2
-    old: c773385cb8661a397d87a3db14e743e361538896
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga-4.1_ecc
-    old: 5f1fbdf41e2787eb40eaf101de62c3639c69498e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga-4.4
-    old: ee7928f57d576a6c4a0432e19cf3739134efb92d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga-4.5
-    old: b5fcd69bb7b0f4a45983a3ec83098775a02b3015
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga-4.8-rebased-by-alan
-    old: 4a3e31c8a6021f015808c088376c5928550d06a3
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-armada
+    old: baf4c10f8878d44912070561d542a74c09f05adf
+    new: c0448dce56a49812c889e5f670745c9f49176b00
+  - ref: refs/heads/clk-at91
+    old: 69a6bcde7fd3fe6f3268ce26f31d9d9378384c98
+    new: 81a6b601f9f49be4e5972c351ad27cb13265c225
+  - ref: refs/heads/clk-imx
+    old: 9ea67d14a87c4901a6d1cc26110cb721690a9388
+    new: 60a8a148b2fb494981ba07474d1828d450053225
+  - ref: refs/heads/clk-next
+    old: cad70ca4e42589521b605989d8fa2388669ca121
+    new: dc3305783a94b6dbdda34c62b703189b985c7e49
+  - ref: refs/heads/clk-sprd
+    old: 0000000000000000000000000000000000000000
+    new: 5e75ea9c67433a065b0e8595ad3c91c7c0ca0d2d
