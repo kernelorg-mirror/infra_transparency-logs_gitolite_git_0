@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 18 Sep 2019 20:44:39 -0000
-Message-Id: <160435445389.22617.3377147907858723939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 18 Sep 2019 21:14:50 -0000
+Message-Id: <160435445395.22617.6132059355243835554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: e170eb27715fc9253ae031297d0638a3ef51b5da
-    new: d013cc800a2a41b0496f99a11f3cff724cf65941
+  - ref: refs/heads/socfpga_for_next-dt
+    old: da29d824a6709116dd4dc50b82400547447a4f53
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/socfpga_for_next-dt_part2
+    old: 8508452e57f7d50216338c28db6d42dfe585389a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/socfpga_for_next-dt_part3
+    old: 2018b1df5fcad38723dd385774887c0abf7c55e3
+    new: 0000000000000000000000000000000000000000
