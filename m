@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Wed, 18 Sep 2019 14:08:41 -0000
-Message-Id: <160435444906.22617.17242115213284147712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 18 Sep 2019 14:40:57 -0000
+Message-Id: <160435444912.22617.14862543920287525966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/master-pending
-    old: 0e8832c2fb909cd63a78cd504728df493978bbbb
-    new: bb2206d9a38eefb2a1d210c43ab1076a9cbafb17
-  - ref: refs/heads/pending
-    old: 7a0d3ff3b518f231463f96dbca37ae3759639841
-    new: 770c371bd66799d65cff39f1a37ac795fddb3ee3
+  - ref: refs/heads/master
+    old: 505a8ec7e11ae5236c4a154a1e24ef49a8349600
+    new: 35f7a95266153b1cf0caca3aa9661cb721864527
+  - ref: refs/heads/merge
+    old: 75b90c3f7d6a376d6f01b0e36cbc57b5f391ac89
+    new: be57aceaf54d95d2e781a4fd2b5793d7c5f819e2
+  - ref: refs/heads/next
+    old: 6ccb4ac2bf8a35c694ead92f8ac5530a16e8f2c8
+    new: 7c1bb6bbf75d8ca5ec878627d3170effcaf54f27
+  - ref: refs/heads/next-test
+    old: 4fead715c62a5196fa57218a1992e5eb8437dd8a
+    new: 7c1bb6bbf75d8ca5ec878627d3170effcaf54f27
