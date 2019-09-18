@@ -1,25 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 18 Sep 2019 22:07:21 -0000
-Message-Id: <160435445560.22617.6807587756727382309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 18 Sep 2019 22:08:10 -0000
+Message-Id: <160435445566.22617.17237670434598947522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/arria10_timer_reset_v4_2
-    old: 1cd8659cc6ac038ff7b69e5c128a83cdf3c93ae7
+  - ref: refs/heads/akpm
+    old: 0acf72e3d55bda41eeff6de9fdaeaa113ecded96
+    new: f5db910ddc18416a0bbaa84a7063e5faf33c3b76
+  - ref: refs/heads/akpm-base
+    old: aaaf0f1d5f312aa6a1024b11baf3b937401d17a7
+    new: 6976412e6f61d8d060b24550ea5a35890f95dbcb
+  - ref: refs/heads/master
+    old: a4b5b2e06e424454b690b31a9a965990b9eb60c1
+    new: 288b9117de5cc1b7fb80f54b7c17deed6f018641
+  - ref: refs/heads/stable
+    old: ad062195731bea1624ce7160e79e0fcdaa25c1b5
+    new: 35f7a95266153b1cf0caca3aa9661cb721864527
+  - ref: refs/tags/next-20190618
+    old: 3136f9042b6e2f4f576f133135ee8f88496d5e6e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/arria10_timer_reset_v5
-    old: 241ad88ae9c6e9741dbd3354b8ff55bb8766ea83
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_v4.20_fixes
-    old: fd5ba6ee3187617287fb9cb187e3d6b3631210a3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.9.124_optional_reset
-    old: 0e8d1b2cad52a0ee2afbba31ea3b38a70197b313
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20190918
+    old: 0000000000000000000000000000000000000000
+    new: 33ea58a4feea766fd2a5247aa108c99efb8982a5
