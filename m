@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 18 Sep 2019 21:27:00 -0000
-Message-Id: <160435445447.22617.5034615261615004434@gitolite.kernel.org>
+Date: Wed, 18 Sep 2019 21:32:23 -0000
+Message-Id: <160435445454.22617.10804749775213677938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,24 @@ service: git-receive-pack
 user: dinguyen
 repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/edac_linux_for_next
-    old: 64d405ef83647682a8072f7680b0341c64a45f6e
+  - ref: refs/heads/socfpga-3.10-87-ltsi-rt
+    old: c738770773a8e347a0ad7aa66b7e76ca69345d1f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_arria10
-    old: d44a92eb044f4cc1abf34a790d647e9fa356d7b0
+  - ref: refs/heads/socfpga_for_next_cleanup
+    old: 0cdbec626e2e936a7db43d6a697e70673d4478bf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_clks
-    old: 92b449f2de5b0196429d08e2b99ccfbf6182042c
+  - ref: refs/heads/socfpga_for_next_v4.4_defconfig
+    old: b97cecc7a61df121f2c1e350e09fc784a1706ef0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_v4.2_rc
-    old: 93abc72bc7901cfc61a2871da7a565c9fdb26108
+  - ref: refs/heads/socfpga_for_next_v4.4_dts
+    old: ebb251030bf25b27b05f0e4204e27b85c5664364
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_v4.3_1
-    old: cd871d517d46f26943f3c8f61c0d2ac6665da6a2
+  - ref: refs/heads/socfpga_for_next_v4.5_defconfig
+    old: 93699220ecace65e5385511f9f7119fd49837adb
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_v4.3_1_dts
-    old: aa2c61833b47583be9f813a274843876f4f7384f
+  - ref: refs/heads/socfpga_for_next_v4.5_dts
+    old: 91f69147d681e47e2aa2ff7dbf4c5468befa8a1b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/v4.1_ltsi_socfpga
+    old: 41d251e155fb401b459c88e58b0182f3b3a87ca5
     new: 0000000000000000000000000000000000000000
