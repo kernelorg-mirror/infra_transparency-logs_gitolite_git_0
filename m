@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 18 Sep 2019 21:32:23 -0000
-Message-Id: <160435445454.22617.10804749775213677938@gitolite.kernel.org>
+Date: Wed, 18 Sep 2019 21:34:36 -0000
+Message-Id: <160435445460.22617.13725599093024745879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,24 +11,18 @@ service: git-receive-pack
 user: dinguyen
 repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/socfpga-3.10-87-ltsi-rt
-    old: c738770773a8e347a0ad7aa66b7e76ca69345d1f
+  - ref: refs/heads/linux-next_atlas_dma
+    old: 359715fbc162a5430a20cc7fc1869cdb468da40f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_cleanup
-    old: 0cdbec626e2e936a7db43d6a697e70673d4478bf
+  - ref: refs/heads/linux-next_debug_atlas_uart_dma
+    old: 083f4e91b8da5483154cec0971dd59597fe06e2a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_v4.4_defconfig
-    old: b97cecc7a61df121f2c1e350e09fc784a1706ef0
+  - ref: refs/heads/linux-next_debug_pl330
+    old: d9c1d07aa4afda916d9b8def2f91a4024db0e79b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_v4.4_dts
-    old: ebb251030bf25b27b05f0e4204e27b85c5664364
+  - ref: refs/heads/socfpga-4.1-ltsi
+    old: 817f199f252a907c7a0a30a336dba0b355fdd23a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_v4.5_defconfig
-    old: 93699220ecace65e5385511f9f7119fd49837adb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_v4.5_dts
-    old: 91f69147d681e47e2aa2ff7dbf4c5468befa8a1b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.1_ltsi_socfpga
-    old: 41d251e155fb401b459c88e58b0182f3b3a87ca5
+  - ref: refs/heads/socfpga_for_next_defconfig
+    old: 6a733febc1b6575a7b5cf72377fc341fafa130ae
     new: 0000000000000000000000000000000000000000
