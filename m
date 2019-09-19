@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Thu, 19 Sep 2019 13:18:13 -0000
-Message-Id: <160435446995.22617.6187855312916913762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Thu, 19 Sep 2019 13:24:48 -0000
+Message-Id: <160435447004.22617.906440656918748743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: pjw
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/tags/gfs2-for-5.4
-    old: 0000000000000000000000000000000000000000
-    new: c75a948499cb8e2717ac763f55e1372e89054a40
+  - ref: refs/heads/fixes
+    old: f9d3b93bd24b85e2d762939dd7d00b49c224f02e
+    new: 4c250fa8d9889958fe4fbbe206ef87b45c96c408
