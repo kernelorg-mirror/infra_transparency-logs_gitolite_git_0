@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/l2md
-Date: Wed, 18 Sep 2019 23:53:35 -0000
-Message-Id: <160435445600.22617.9614387810615662991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
+Date: Thu, 19 Sep 2019 00:05:39 -0000
+Message-Id: <160435445607.22617.6114638089441668265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/l2md
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: afd79234b97a38ff1bed67db1b9e664b461914fa
+  - ref: refs/heads/erofs-experimental
+    old: 618f40ea026bda2866b2b1bc8ae2c7343a3d7a22
+    new: d013cc800a2a41b0496f99a11f3cff724cf65941
