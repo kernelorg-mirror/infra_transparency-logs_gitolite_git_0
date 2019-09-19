@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Thu, 19 Sep 2019 12:23:52 -0000
-Message-Id: <160435446908.22617.2810738049826442800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Thu, 19 Sep 2019 12:28:00 -0000
+Message-Id: <160435446919.22617.8057451865018663593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/master
-    old: 280ceaed79f18db930c0cc8bb21f6493490bf29c
-    new: 733ef7f056a5e23b66e8e7bb3508ca882db388f0
+  - ref: refs/heads/for-next
+    old: 6f2263f4a5cefb4c855c8badb33286d8c1030c1a
+    new: 3a4807386a52682efc6a49cb7adab321955c10ad
