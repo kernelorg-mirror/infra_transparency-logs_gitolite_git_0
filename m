@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Thu, 19 Sep 2019 06:24:12 -0000
-Message-Id: <160435446189.22617.7811458049638888430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Thu, 19 Sep 2019 06:24:53 -0000
+Message-Id: <160435446197.22617.16586781666838159546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/master
-    old: 4d856f72c10ecb060868ed10ff1b1453943fc6c8
-    new: b41dae061bbd722b9d7fa828f35d22035b218e18
+  - ref: refs/heads/iomap-5.4-merge
+    old: f4faaff1ac37631a1a03f1aa4a3dac719e6fc476
+    new: 1b4fdf4f30db02f24c0021190d864d1697556631
+  - ref: refs/heads/iomap-for-next
+    old: f4faaff1ac37631a1a03f1aa4a3dac719e6fc476
+    new: 1b4fdf4f30db02f24c0021190d864d1697556631
