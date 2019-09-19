@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Thu, 19 Sep 2019 18:16:44 -0000
-Message-Id: <160435447564.22617.12184417090693241466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 19 Sep 2019 18:21:47 -0000
+Message-Id: <160435447571.22617.2737192539934688215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-v5.4-5.5/memory-samsung-dmc
-    old: bef33d54e109ae7bbbc41a4332e6465b789e0409
-    new: cef4b25b9a16eef460ea121d78f757ddf3d641ae
-  - ref: refs/heads/for-v5.4-5.5/memory-samsung-dmc-dt
-    old: e8c9c28cae828f4f016472e99a958e0eaac1b167
-    new: 76cfb36a2a5aac2dbdbde40f08a4a08a6003a7f8
+  - ref: refs/heads/master
+    old: 8ab0f188768beb70f84ab8a0c4c8906e83ee3b29
+    new: 6de4bdb957cdc85d89851420ab06ca8e226f8d4e
