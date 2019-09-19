@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 19 Sep 2019 22:26:18 -0000
-Message-Id: <160435448005.22617.4981680749609331524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Thu, 19 Sep 2019 22:32:50 -0000
+Message-Id: <160435448012.22617.12836367485721840369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/vfs-5.4-merge
-    old: cfb864757d8690631aadf1c4b80022c18ae865b3
-    new: dc617f29dbe5ef0c8ced65ce62c464af1daaab3d
-  - ref: refs/heads/vfs-for-next
-    old: cfb864757d8690631aadf1c4b80022c18ae865b3
-    new: dc617f29dbe5ef0c8ced65ce62c464af1daaab3d
+  - ref: refs/heads/clk-debugfs
+    old: 9ae8539a5913ba6909c162a1ebe184c23e40e328
+    new: 7f4804665b58ced5d09848785d835af0f7a51b3e
+  - ref: refs/heads/clk-next
+    old: dc3305783a94b6dbdda34c62b703189b985c7e49
+    new: ebd47c8434064687ab6641e837144e0a3ea3872d
