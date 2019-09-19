@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Thu, 19 Sep 2019 11:55:50 -0000
-Message-Id: <160435446822.22617.13797823992997003286@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/l2md
+Date: Thu, 19 Sep 2019 11:56:47 -0000
+Message-Id: <160435446829.22617.3556925346747181935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/l2md
 changes:
-  - ref: refs/heads/seccomp_notify_filter_empty
-    old: d681bdc9e06f5312c946fbb0558b8d01a01d7bf4
-    new: aaad2dca9c25dab2a5506bc879a08da37477b54f
+  - ref: refs/heads/master
+    old: 26dba8942ab4ef14b3644db6a85951bb2ae9c820
+    new: 289ba555d91f7d035ec87ca04a8733530a1a3b79
