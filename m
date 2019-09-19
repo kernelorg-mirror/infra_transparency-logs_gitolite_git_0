@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 19 Sep 2019 01:52:37 -0000
-Message-Id: <160435445668.22617.12672283575949898657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Thu, 19 Sep 2019 02:13:47 -0000
+Message-Id: <160435445674.22617.13961078381487872762@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/master
-    old: f60c55a94e1d127186566f06294f2dadd966e9b4
-    new: b41dae061bbd722b9d7fa828f35d22035b218e18
+  - ref: refs/heads/imx/bindings
+    old: 8d5fc0b95fd1542c575ac64457bd17d74a206497
+    new: 78d47c92e60febfbbf1ed398df20de2b0bd9545e
+  - ref: refs/heads/imx/dt
+    old: b04f537caab4deae1b839438e8fd5ed4bc598b43
+    new: cc61002e5310574d0f21d5f7e50b15b8092f7e6c
