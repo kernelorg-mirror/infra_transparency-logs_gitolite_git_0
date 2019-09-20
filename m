@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Fri, 20 Sep 2019 10:13:06 -0000
-Message-Id: <160435448363.22617.17745052403724405085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 20 Sep 2019 10:31:55 -0000
+Message-Id: <160435448370.22617.9726127219510100659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/seccomp-notify-syscall-continue-v5.5
-    old: ab4b3e550f08573b51be10405ea8bfd2762b6381
-    new: 079be05fba1040459fbbaedfe946dac0172cafce
+  - ref: refs/heads/scmi_mhu_dt_changes
+    old: d4a7ee19cc0449935792ad93c1b20ba4403309f4
+    new: df31e61861ce161350cda6eb8f753db8e71551c2
