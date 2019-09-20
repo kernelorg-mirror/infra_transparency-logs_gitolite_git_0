@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/srini/slimbus
-Date: Fri, 20 Sep 2019 14:09:33 -0000
-Message-Id: <160435448633.22617.7612871589472344368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 20 Sep 2019 14:16:26 -0000
+Message-Id: <160435448640.22617.9701936258333812143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: srini
-repo: pub/scm/linux/kernel/git/srini/slimbus
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/slim/next
-    old: 0a43bffb7e21345444cd09302808b75cd8b6f9d5
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 026f7d302066a4e6f5a69dc9818ec3180939f4a3
+    new: dc626a7586f99e4ba4e103203bee6a595acc5449
