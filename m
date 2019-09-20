@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 20 Sep 2019 20:16:46 -0000
-Message-Id: <160435449064.22617.1979151097176931211@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/pulseaudio
+Date: Fri, 20 Sep 2019 20:22:16 -0000
+Message-Id: <160435449074.22617.11310888148840294561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/pulseaudio
 changes:
-  - ref: refs/heads/dev-queue
-    old: 2c73b6f7569c5cf7a2a145448f579c7794cd5d22
-    new: 493aa0b87f7da8a4397f399907715d932e161787
+  - ref: refs/heads/master
+    old: 43e6ef5c7b05d1013a1eb0c05db34a40c367b892
+    new: 3dff31e19ca627fc4e0a8f13aeb44923118ecfa1
