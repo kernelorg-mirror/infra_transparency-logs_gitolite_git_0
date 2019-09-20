@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 20 Sep 2019 19:27:25 -0000
-Message-Id: <160435448947.22617.9445675042591225652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Fri, 20 Sep 2019 19:27:08 -0000
+Message-Id: <160435448955.22617.15866197681125379163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/next
-    old: 42055e9cc44bd237ad42b0ee9b99c0585f5c3e98
-    new: 8687cfc8cf891ecc413fded17df174c09a0c6c01
+  - ref: refs/tags/next-20190916
+    old: 0000000000000000000000000000000000000000
+    new: 50a1b04651ee64918ef3d0acb07951107f0edfc7
+  - ref: refs/tags/v5.3
+    old: 0000000000000000000000000000000000000000
+    new: 4dba490412e7f6c9f17a0afcf7b08f110817b004
+  - ref: refs/tags/v5.3-rc8
+    old: 0000000000000000000000000000000000000000
+    new: ed9a681803ae0aac98b7932541dde8f17e3da543
