@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
-Date: Fri, 20 Sep 2019 03:48:32 -0000
-Message-Id: <160435448278.22617.14895154119429652570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 20 Sep 2019 04:04:43 -0000
+Message-Id: <160435448285.22617.15205589784594051379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/andersson/remoteproc
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/for-next
-    old: 0431e0d0926da18f0f3ef45280f3e7dcbdb8d9cb
-    new: 741dc0aa4122c5e1ec8c6b576503284281e29960
+  - ref: refs/heads/master
+    old: 1fc480c00704f2271a5387dacbeace15e543570a
+    new: 73f6e0b43b086d661bd7919b51979df0f646109e
