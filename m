@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Fri, 20 Sep 2019 21:00:11 -0000
-Message-Id: <160435449211.22617.16881160541589467592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+Date: Fri, 20 Sep 2019 21:07:08 -0000
+Message-Id: <160435449218.22617.6249178091905622647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
 changes:
-  - ref: refs/heads/libnvdimm-for-next
-    old: 5a852248b320f498589b86dd8fa1d6dff03821b7
-    new: 5b26db95fee3f1ce0d096b2de0ac6f3716171093
+  - ref: refs/heads/linux-3.16.y-rc
+    old: 0cc598fa4a79ac1f4ac97c46bf40b1bb51fe217a
+    new: 43369ed745bc819a912c76ffab7bf307c08dfcb8
