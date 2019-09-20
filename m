@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 20 Sep 2019 21:10:41 -0000
-Message-Id: <160435449224.22617.17105994556343830970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Fri, 20 Sep 2019 21:11:13 -0000
+Message-Id: <160435449231.22617.7836291693037338566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/tags/clk-for-linus
-    old: 7881eecf8e3d18b955a49e64b958427409429e3c
-    new: a2b2c3991088aabaa76153f751149a4e7dca61a9
+  - ref: refs/heads/kvm-mono1
+    old: 0000000000000000000000000000000000000000
+    new: 9776ade1a1cf804291562a4f3eb8e6b904bb13ff
