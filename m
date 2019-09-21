@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 21 Sep 2019 17:06:49 -0000
-Message-Id: <160435449986.22617.10491294570598728727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-4.18.y
+Date: Sat, 21 Sep 2019 17:29:00 -0000
+Message-Id: <160435449994.22617.2461755883073428928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux-4.18.y
 changes:
-  - ref: refs/heads/master
-    old: f97c81dc6ca5996560b3944064f63fc87eb18d00
-    new: 227c3e9eb5cf3552c2cc83225df6d14adb05f8e8
+  - ref: refs/heads/linux-4.18.y
+    old: 0c9e80029bed9a3fd16ba4034005bf96c4bf0777
+    new: 6bf4f23f8d873f2794099eb56204a694e8835b4b
+  - ref: refs/tags/v4.18.45
+    old: 0000000000000000000000000000000000000000
+    new: 92ca3a038e6cb7515bcc960687de9e9c4121ae72
