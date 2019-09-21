@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Sat, 21 Sep 2019 16:34:41 -0000
-Message-Id: <160435449956.22617.18008770758139187353@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
+Date: Sat, 21 Sep 2019 16:41:15 -0000
+Message-Id: <160435449965.22617.5350939802547635706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: andersson
+repo: pub/scm/linux/kernel/git/andersson/remoteproc
 changes:
-  - ref: refs/heads/kvm-mono
-    old: 9776ade1a1cf804291562a4f3eb8e6b904bb13ff
-    new: cc3dd874cde3097160321de26bcbec7ea5dd3f6e
+  - ref: refs/tags/rproc-v5.4
+    old: 0000000000000000000000000000000000000000
+    new: 835b2b8e5c8a8e7b4361596053561c44dbbdedd3
