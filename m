@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Sun, 22 Sep 2019 18:07:51 -0000
-Message-Id: <160435450444.22617.13878595648644292193@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Sun, 22 Sep 2019 18:56:12 -0000
+Message-Id: <160435450454.22617.6635749089432719521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/droid4-pending-v5.3
-    old: fe03fa58f3f4ad0e483814fafcd0f671379d30bb
-    new: dbf15da19856150fe4b30212c962e032f731007f
+  - ref: refs/heads/for-next
+    old: 3a4807386a52682efc6a49cb7adab321955c10ad
+    new: 44cee3965ca8b9848d56d67d625fe21950cd097e
