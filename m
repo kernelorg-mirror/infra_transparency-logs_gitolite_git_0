@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 23 Sep 2019 09:43:52 -0000
-Message-Id: <160435450849.22617.13001213999171325521@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Mon, 23 Sep 2019 09:51:49 -0000
+Message-Id: <160435450856.22617.9006044743197753496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/draft_pidfd
-    old: 018a8bd93af1bf58543688c914ee56e96e6a6b4d
-    new: 561de15a25c1a95d59a5a52d4db7a8fcdd00727c
+  - ref: refs/heads/for-next
+    old: 0c8f0c60aa51e5b96b42271e43ce2c614a0c4962
+    new: f8152e35443953be71de6e17c18c5fcabf1ba11a
