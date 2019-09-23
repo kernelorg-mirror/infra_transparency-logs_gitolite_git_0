@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 23 Sep 2019 23:07:38 -0000
-Message-Id: <160435451717.22617.13411177154982080627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 23 Sep 2019 23:13:50 -0000
+Message-Id: <160435451725.22617.8104562233439914021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/tags/mfd-next-5.4
-    old: 0000000000000000000000000000000000000000
-    new: ef37b1b2b80cca83a63c5ceaf7564ecb5334e7fc
+  - ref: refs/heads/kbuild
+    old: fc3898d4bba565c86f720851ce89a35a06af6aa1
+    new: b0c0ac6fb4e610d3559cf6cbdeff1cc61416cb5a
