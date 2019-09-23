@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/storage/autofs/autofs
-Date: Mon, 23 Sep 2019 04:40:21 -0000
-Message-Id: <160435450585.22617.7470532998725146854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Mon, 23 Sep 2019 07:02:58 -0000
+Message-Id: <160435450596.22617.10454093151414289941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: raven
-repo: pub/scm/linux/storage/autofs/autofs
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/master
-    old: c578e5b37c3cf3ff17a4284f9d9269040cb1d975
-    new: 428829431fb3df31675bb19e1fa23b2635e78890
+  - ref: refs/heads/for-next
+    old: 44cee3965ca8b9848d56d67d625fe21950cd097e
+    new: 0c8f0c60aa51e5b96b42271e43ce2c614a0c4962
