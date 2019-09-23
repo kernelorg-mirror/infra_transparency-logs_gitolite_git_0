@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Mon, 23 Sep 2019 23:03:54 -0000
-Message-Id: <160435451689.22617.2608347815765401497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Mon, 23 Sep 2019 23:07:18 -0000
+Message-Id: <160435451699.22617.17500568750027638700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/tags/backlight-next-5.4
-    old: 0000000000000000000000000000000000000000
-    new: 2e1959bd9c26111812c26c0c84ffd172bfda101e
+  - ref: refs/heads/master
+    old: 4d856f72c10ecb060868ed10ff1b1453943fc6c8
+    new: 9f7582d15f82e86b2041ab22327b7d769e061c1f
