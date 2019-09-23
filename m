@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
-Date: Mon, 23 Sep 2019 20:13:09 -0000
-Message-Id: <160435451484.22617.9580251581290974928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 23 Sep 2019 20:18:35 -0000
+Message-Id: <160435451491.22617.10786738619660001221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/linux-3.16.y
-    old: a3d313e3302feca0b4fc0660c05f94010f133552
-    new: aa8ea1016ef1b1e5f1c2f4dc55149b48dd524178
-  - ref: refs/heads/master
-    old: a3d313e3302feca0b4fc0660c05f94010f133552
-    new: aa8ea1016ef1b1e5f1c2f4dc55149b48dd524178
-  - ref: refs/tags/v3.16.74
-    old: 0000000000000000000000000000000000000000
-    new: 473c66b89f607e21d1a0d94a0caf5d7579bb55c1
+  - ref: refs/heads/draft_pidfd
+    old: 561de15a25c1a95d59a5a52d4db7a8fcdd00727c
+    new: 2d0cc0250f67d8ecdb2777d9900d5a0782165195
