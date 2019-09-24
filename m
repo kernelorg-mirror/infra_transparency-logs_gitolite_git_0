@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Tue, 24 Sep 2019 20:29:30 -0000
-Message-Id: <160435453070.22617.3377044572175033751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 24 Sep 2019 20:35:09 -0000
+Message-Id: <160435453081.22617.9656910289742916700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/extent-io-rearranging
-    old: 1bc667ac329c91f3825a8ab987333915cad26c4b
-    new: f3241e49f0c1f612ef2f57bdd093a4b7adf916ef
+  - ref: refs/heads/master
+    old: 77f9a0a696b7d2f07c4f216aecc677b3e83d7a02
+    new: 7fac3d81304522a128ca23c83e906b86eab2e453
