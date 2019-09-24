@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 24 Sep 2019 20:08:08 -0000
-Message-Id: <160435453055.22617.6311289613589753183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 24 Sep 2019 20:17:14 -0000
+Message-Id: <160435453062.22617.208772068378380457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-5.4
-    old: 6fe7ab3837bdbc4830addac9898a5e4bc0783dcc
-    new: bf390d25e03b38248a0a4f7d0002bbb495a82fe9
+  - ref: refs/heads/master
+    old: bd1ec22f479a7fb2d644b17e5a72a94c06e9a0fc
+    new: 77f9a0a696b7d2f07c4f216aecc677b3e83d7a02
