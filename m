@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
-Date: Tue, 24 Sep 2019 09:28:30 -0000
-Message-Id: <160435452289.22617.6174598146521177471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Tue, 24 Sep 2019 09:31:59 -0000
+Message-Id: <160435452297.22617.4044509503620195807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/livepatching/livepatching
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: db0457338ece7482378d88e50ad298191c3e6947
-    new: 9f7582d15f82e86b2041ab22327b7d769e061c1f
+  - ref: refs/tags/mlx5-fixes-2019-09-24
+    old: 576168ddddc1a96526c8163623b45d7558a095c7
+    new: cbb562bb5629514cbf1e6cb8868d154cc0c07851
