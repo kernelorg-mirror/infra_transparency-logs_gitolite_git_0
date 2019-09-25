@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Wed, 25 Sep 2019 22:17:35 -0000
-Message-Id: <160435454449.22617.1980806299145745823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Wed, 25 Sep 2019 22:20:10 -0000
+Message-Id: <160435454459.22617.8999958122209524517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/master
-    old: 2b96cd804dc7e4b5f6a0aae62c1962bd6b2caae9
-    new: 3c748099b5a79d74461c142248920316504c5cb0
+  - ref: refs/heads/v5.5/dt64
+    old: 483c75cc63bc1e605f7d8a7cb7db590cec3a001e
+    new: 1188f7740dc3fd28b7f68a2bdff8eb445455d99e
