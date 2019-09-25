@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Wed, 25 Sep 2019 22:20:31 -0000
-Message-Id: <160435454495.22617.6675051371670546073@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse-dev
+Date: Wed, 25 Sep 2019 22:49:59 -0000
+Message-Id: <160435454504.22617.15246350048968911775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: lucvoo
+repo: pub/scm/devel/sparse/sparse-dev
 changes:
-  - ref: refs/heads/to-build
-    old: 8e6bf968d6c6c6469693723dd42953f04a9d8666
-    new: 703794e8e6bfe9ccc46253ab27e6ce518e9cbb6c
+  - ref: refs/heads/relax-constexpr
+    old: 0000000000000000000000000000000000000000
+    new: b8c706f3d0116b79f3935f36162fae610311c163
