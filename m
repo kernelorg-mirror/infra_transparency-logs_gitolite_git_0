@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 25 Sep 2019 03:02:51 -0000
-Message-Id: <160435453336.22617.10816276388614397238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Wed, 25 Sep 2019 03:19:33 -0000
+Message-Id: <160435453343.22617.14363485364642242141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 8808cf8cbc4da1ceef9307fba7e499563908c211
-    new: 351c8a09b00b5c51c8f58b016fffe51f87e2d820
+  - ref: refs/heads/devfreq-testing
+    old: 4ba496554c0ae220ac8ccb2b5b683c846de5b784
+    new: 4deae2d0057f2e837566c9028c38d3a47994ccda
