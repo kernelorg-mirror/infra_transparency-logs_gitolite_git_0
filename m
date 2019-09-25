@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
-Date: Wed, 25 Sep 2019 14:05:22 -0000
-Message-Id: <160435454079.22617.4291485536774793097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Wed, 25 Sep 2019 14:11:34 -0000
+Message-Id: <160435454089.22617.7517486649107906470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lftan
-repo: pub/scm/linux/kernel/git/lftan/nios2
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/tags/nios2-v5.4-rc1
+  - ref: refs/heads/lr/mmp3-v4
     old: 0000000000000000000000000000000000000000
-    new: 5764e19d16fe2a42200c996b58b39d2b0f268824
+    new: 1dbc6501bd7f250e29f4cf3ab5ba59fa62f02038
