@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dborkman/pw
-Date: Thu, 26 Sep 2019 12:02:33 -0000
-Message-Id: <160435455076.22617.17384771400138268790@gitolite.kernel.org>
+Date: Thu, 26 Sep 2019 12:09:27 -0000
+Message-Id: <160435455083.22617.15100286812178057443@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: dborkman
 repo: pub/scm/linux/kernel/git/dborkman/pw
 changes:
   - ref: refs/heads/master
-    old: 6a9ccf53c0efedf217577ddcb3495a4a8cb9a701
-    new: 75e7d429adb66e6690e699fa429b8cf351202584
+    old: 75e7d429adb66e6690e699fa429b8cf351202584
+    new: 4bc70c0ddef224078390ffc9ade1af398a05b494
