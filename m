@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Thu, 26 Sep 2019 02:36:26 -0000
-Message-Id: <160435454637.22617.12119527011278432647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 26 Sep 2019 02:37:59 -0000
+Message-Id: <160435454644.22617.6291865845061139396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: 9f7582d15f82e86b2041ab22327b7d769e061c1f
-    new: f41def397161053eb0d3ed6861ef65985efbf293
+    old: 4e4c209c0b33754ee08c22b7680b52a176267056
+    new: 388248d6a1c10c5412785f55276b1f7dde0ac1a3
