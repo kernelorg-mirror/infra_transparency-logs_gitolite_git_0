@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Thu, 26 Sep 2019 15:13:46 -0000
-Message-Id: <160435455306.22617.4187903407826572120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 26 Sep 2019 15:24:08 -0000
+Message-Id: <160435455314.22617.5480750325547366047@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 417a9c6e197a8d3eec792494efc87a2b42f76324
-    new: c0590d8300dda251b7e9291a4c9f1693436c2793
+  - ref: refs/heads/for-5.4
+    old: 901e822b2e365dac4727e0ddffb444a2554b0a89
+    new: 752c938a5c14b8cbf0ed3ffbfa637fb166255c3f
