@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 26 Sep 2019 20:08:40 -0000
-Message-Id: <160435455549.22617.5121136845885264960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 26 Sep 2019 20:16:25 -0000
+Message-Id: <160435455560.22617.14106204361413983552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/ceph-5.5
-    old: 0000000000000000000000000000000000000000
-    new: 9d0e6f015142696d5b6cc81839973903164b4126
+  - ref: refs/heads/dev-queue
+    old: 9d4c039100f63c29c4370f2f8ae2679dcdca57d9
+    new: 929966bdaf7f3bb1fde1f726650b60b0ec37c62d
