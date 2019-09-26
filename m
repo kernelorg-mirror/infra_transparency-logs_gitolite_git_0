@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
-Date: Thu, 26 Sep 2019 08:30:53 -0000
-Message-Id: <160435454953.22617.11029057812197542332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Thu, 26 Sep 2019 08:50:36 -0000
+Message-Id: <160435454964.22617.9326817152898510914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/heads/mmp3-5.5-for-arnd
-    old: 0000000000000000000000000000000000000000
-    new: e0ecee2867930f26463a56f1507a7684f688f37f
+  - ref: refs/heads/master
+    old: 26c759eb9145ae6edfab9aabb9ec8413a414ec2b
+    new: 5ac120c23753c371572db74781166bf760a919b4
