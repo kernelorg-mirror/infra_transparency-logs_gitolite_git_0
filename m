@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
-Date: Thu, 26 Sep 2019 22:54:15 -0000
-Message-Id: <160435455782.22617.5707234285779062298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 26 Sep 2019 22:59:34 -0000
+Message-Id: <160435455789.22617.9732929822909570960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/erofs-for-5.4-rc1-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 84725019b83034cc5ae5a1922d0eb08dcc6e8ad9
+  - ref: refs/heads/master
+    old: 7897c04ad09f815aea1f2dbb05825887d4494a74
+    new: da05b5ea12c1e50b2988a63470d6b69434796f8b
