@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 26 Sep 2019 08:58:44 -0000
-Message-Id: <160435454974.22617.4508911618393755255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Thu, 26 Sep 2019 09:12:22 -0000
+Message-Id: <160435454985.22617.2111597881704859627@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: lkundrak
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/pci
-    old: 3fc4a64cbaed2ddee4c60ddc06740b320e18ab82
-    new: 14ae6e0ef8d9f355e2b42473acf838b1451afabd
+  - ref: refs/heads/master
+    old: ecf6441cce0ba17ddf91cf833f5bf2dd295c0bd0
+    new: e08f83873ce7b5c4233061979d6964f11ad5fdba
