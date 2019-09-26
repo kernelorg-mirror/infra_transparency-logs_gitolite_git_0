@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 26 Sep 2019 22:49:05 -0000
-Message-Id: <160435455774.22617.8279016541542218509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Thu, 26 Sep 2019 22:54:15 -0000
+Message-Id: <160435455782.22617.5707234285779062298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/master
-    old: c96031dda5df0f541b8ab4abb2d3c33f1057ab33
-    new: c8fdff395adf8c0f0dbdc47ac31703e41141ed77
+  - ref: refs/tags/erofs-for-5.4-rc1-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 84725019b83034cc5ae5a1922d0eb08dcc6e8ad9
