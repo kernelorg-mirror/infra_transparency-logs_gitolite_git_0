@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/pw
-Date: Fri, 27 Sep 2019 09:15:27 -0000
-Message-Id: <160435456029.22617.13523218448267836231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Fri, 27 Sep 2019 09:17:13 -0000
+Message-Id: <160435456036.22617.15749863458070315924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/pw
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: cd1cf4a1579523f4d5dd0855f516e5dc5e3004fa
-    new: ed0e19ef88e4847d065f124ebf3924f3a6a0d3a1
+  - ref: refs/heads/for-next
+    old: 028bc338e5849a6f4068593b946ae6d870fc3a80
+    new: da635e7abe3f4ec9a8270ca4f5ba946d1a43f678
