@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 27 Sep 2019 18:38:22 -0000
-Message-Id: <160435456671.22617.15303137231920107628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Fri, 27 Sep 2019 18:48:43 -0000
+Message-Id: <160435456682.22617.993615850073023050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/master
-    old: da05b5ea12c1e50b2988a63470d6b69434796f8b
-    new: d0e00bc5ada53bda296ce8bfffc2f2be9eb22632
+  - ref: refs/heads/fixes
+    old: b960bc448a252428bacca271f3416a8bda3b599b
+    new: e51df6ce668a8f75ce27f83ce0f60103c568c375
