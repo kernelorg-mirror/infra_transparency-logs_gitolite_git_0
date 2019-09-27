@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Fri, 27 Sep 2019 20:20:42 -0000
-Message-Id: <160435456796.22617.14930125230198050452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Fri, 27 Sep 2019 20:42:29 -0000
+Message-Id: <160435456806.22617.18176114096742114035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/master
-    old: 3cca2d354b9957f319a4f616a3a72fefe5d6cb63
-    new: 9e001db2440951552fb28a118b6a0be194c6a260
+  - ref: refs/heads/linux-4.19.y-cip
+    old: 1c09e1593c1b80dffd94e32fed74da1ad6e546af
+    new: 9937c814fa755c87a625c9de4fce7743338bbe35
