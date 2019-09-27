@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Fri, 27 Sep 2019 17:24:22 -0000
-Message-Id: <160435456554.22617.2784892982074673159@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Fri, 27 Sep 2019 17:50:22 -0000
+Message-Id: <160435456563.22617.12794151744181408300@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/master
-    old: c6ad9bb7cc29ac75ae8a455e38bd82e81d6d4df2
-    new: 87757db3d4177bcbee0d60ab2ebb47f08ce18c66
+  - ref: refs/heads/for-next
+    old: 99aec9f2dc9a5479cf851929d9c6f54cd5051225
+    new: d1150f2a0bbabc7d6295a174b94a2f5ae55ad004
