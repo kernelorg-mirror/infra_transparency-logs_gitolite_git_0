@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Fri, 27 Sep 2019 09:17:13 -0000
-Message-Id: <160435456036.22617.15749863458070315924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Fri, 27 Sep 2019 09:22:42 -0000
+Message-Id: <160435456044.22617.5991875470943611007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/for-next
-    old: 028bc338e5849a6f4068593b946ae6d870fc3a80
-    new: da635e7abe3f4ec9a8270ca4f5ba946d1a43f678
+  - ref: refs/heads/ci-for-usb-next
+    old: ecd55e367f3d706788632e176ec6b94e1a72a07c
+    new: f14ac41f977fffd13971ad2dd63f348c112cf133
