@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 30 Sep 2019 11:32:46 -0000
-Message-Id: <160435458422.22617.2611086572152196321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 30 Sep 2019 12:06:58 -0000
+Message-Id: <160435458428.22617.8924565737860136408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/clone3_kernel_doc
-    old: 3306735fe8d8538ef9e4220a7522104f3dfc45dc
-    new: 29381c01748314eb1ba094895ce7571b1981e8e4
+  - ref: refs/heads/master
+    old: 619e17cf75dd58905aa67ccd494a6ba5f19d6cc6
+    new: 97f9a3c4eee55b0178b518ae7114a6a53372913d
