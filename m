@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Mon, 30 Sep 2019 16:34:35 -0000
-Message-Id: <160435458645.22617.3842578565729821360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 30 Sep 2019 16:40:52 -0000
+Message-Id: <160435458655.22617.4599819448833801253@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: b9da075d638e933721c823f62a04f35c719041b8
-    new: 26fb0623dc3beb0223bf5e3422b7bdee2b30679b
+  - ref: refs/heads/fixes
+    old: 1d70ded8567ccf70353ff97e3b13f267c889f934
+    new: f90ec6cdf674248dcad85bf9af6e064bf472b841
