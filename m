@@ -1,52 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 30 Sep 2019 03:41:06 -0000
-Message-Id: <160435458070.22617.8464733587747928826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 30 Sep 2019 05:23:50 -0000
+Message-Id: <160435458078.22617.13775316288639416643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: junio
+repo: pub/scm/git/git
 changes:
   - ref: refs/heads/master
-    old: 35394d031b710e832849fca60d0f53b513f0c390
-    new: 8b0eed9f6e36a5488967b0acc51444d658dd711b
-  - ref: refs/tags/next-20190915
-    old: 0000000000000000000000000000000000000000
-    new: debc02c93f540a6218bcd6f4baec5e10ec5b3f2c
-  - ref: refs/tags/next-20190916
-    old: 0000000000000000000000000000000000000000
-    new: 50a1b04651ee64918ef3d0acb07951107f0edfc7
-  - ref: refs/tags/next-20190917
-    old: 0000000000000000000000000000000000000000
-    new: a2f259decead1b639a1ddbabe3b6f05ed4c6690f
-  - ref: refs/tags/next-20190918
-    old: 0000000000000000000000000000000000000000
-    new: 33ea58a4feea766fd2a5247aa108c99efb8982a5
-  - ref: refs/tags/next-20190919
-    old: 0000000000000000000000000000000000000000
-    new: 481585bfff101c0741c850fe66eef746e3b6058b
-  - ref: refs/tags/next-20190920
-    old: 0000000000000000000000000000000000000000
-    new: f2988f10836cc93d526be2947dd408e1724cf73b
-  - ref: refs/tags/next-20190924
-    old: 0000000000000000000000000000000000000000
-    new: 10fad248f0a7e278d4621f7763a43aa304956e5d
-  - ref: refs/tags/next-20190925
-    old: 0000000000000000000000000000000000000000
-    new: fff806d38b1c9998b9fcf1a542793e347af1e69b
-  - ref: refs/tags/next-20190926
-    old: 0000000000000000000000000000000000000000
-    new: d20e56ef7151bc21645a39c54e088ddee85bfcd6
-  - ref: refs/tags/next-20190930
-    old: 0000000000000000000000000000000000000000
-    new: 9f2b75e23c964fc26b2e006fbb2fa4b164955d03
-  - ref: refs/tags/v5.3
-    old: 0000000000000000000000000000000000000000
-    new: 4dba490412e7f6c9f17a0afcf7b08f110817b004
-  - ref: refs/tags/v5.3-rc8
-    old: 0000000000000000000000000000000000000000
-    new: ed9a681803ae0aac98b7932541dde8f17e3da543
+    old: 4c86140027f4a0d2caaa3ab4bd8bfc5ce3c11c8a
+    new: bc12974a897308fd3254cf0cc90319078fe45eea
+  - ref: refs/heads/next
+    old: 8ccfaed27d6c89e154e3108c800de8de15b1981d
+    new: 78d2f28ef79dd8b18c8ea7192d6050994a240e47
+  - ref: refs/heads/pu
+    old: 8bf932fb8b14e888fd28bb134bda02d51d94da4a
+    new: e4dff993753404a5ccad01b4fe6ee5e6220ce476
