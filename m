@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Mon, 30 Sep 2019 20:52:16 -0000
-Message-Id: <160435459506.22617.5273798394413309357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Mon, 30 Sep 2019 20:56:37 -0000
+Message-Id: <160435459516.22617.18266069202975851779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/tags/fsverity_2019-09-30
+  - ref: refs/tags/v5.4-rc1
     old: 0000000000000000000000000000000000000000
-    new: ca37000ef6e68f7e0479b3de8b57b9d912928ce1
+    new: 24cb7d7282e06bdeced7f657dff650d3e02f5716
