@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulburton/linux
-Date: Mon, 30 Sep 2019 22:14:02 -0000
-Message-Id: <160435459647.22617.854677346846518333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Mon, 30 Sep 2019 22:22:43 -0000
+Message-Id: <160435459657.22617.16439300389980430355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: paulburton
-repo: pub/scm/linux/kernel/git/paulburton/linux
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/master
-    old: dd52cb879063ca5470d5a093c32180ba74fa528e
-    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+  - ref: refs/heads/mips-fixes
+    old: 74034a09267c1f48d5ce7ae4c4a317fac7d43418
+    new: 0889d07f3e4b171c453b2aaf2b257f9074cdf624
