@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 30 Sep 2019 06:21:27 -0000
-Message-Id: <160435458274.22617.17885411771280164670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 30 Sep 2019 07:50:49 -0000
+Message-Id: <160435458282.22617.1891424746441485222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/staging-next
-    old: 02dc96ef6c25f990452c114c59d75c368a1f4c8f
-    new: 97f9a3c4eee55b0178b518ae7114a6a53372913d
+  - ref: refs/heads/wireguard-crypto-library-api
+    old: 8c70e966a096ea84d7a360bf13dc93b5f9385602
+    new: 2dcd6aa8929967b204b45539e460273ff58faeb0
