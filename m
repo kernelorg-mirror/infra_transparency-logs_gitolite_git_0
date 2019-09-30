@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
-Date: Mon, 30 Sep 2019 16:47:49 -0000
-Message-Id: <160435458665.22617.12785029590023276868@gitolite.kernel.org>
+Date: Mon, 30 Sep 2019 16:48:46 -0000
+Message-Id: <160435458676.22617.6083596581735271427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,63 +11,9 @@ service: git-receive-pack
 user: jaegeuk
 repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: 21096d6c1c96fd3a7a6ec97038665bd0fed4baae
-    new: 656350955ba2a1720e90695abf2db07402f04101
-  - ref: refs/tags/5.4-rc1-4.9
+  - ref: refs/heads/linux-4.14.y
+    old: 73ef71f77b9e6b20317b54f15314f09e5cf2c4fe
+    new: d9b27dd376e27be210cb2feef6da84c31adcd986
+  - ref: refs/tags/5.4-rc1-4.14
     old: 0000000000000000000000000000000000000000
-    new: 656350955ba2a1720e90695abf2db07402f04101
-  - ref: refs/tags/f2fs-for-5.4
-    old: 0000000000000000000000000000000000000000
-    new: a58db21cb897174668a4d36dbfaec1d0c733c96c
-  - ref: refs/tags/fsverity-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 1d07c09ed62df60a7622372d4d8fa09a0bcea83f
-  - ref: refs/tags/v3.16.7-ckt1
-    old: 0000000000000000000000000000000000000000
-    new: d5d0321ddd8917efa9948e1915548ba4997e33d3
-  - ref: refs/tags/v3.16.7-ckt10
-    old: 0000000000000000000000000000000000000000
-    new: b0274afa8a959fbe485bb9aeac500a04e40346db
-  - ref: refs/tags/v3.16.7-ckt11
-    old: 0000000000000000000000000000000000000000
-    new: 872b1c38ca8596f2c83c1ddcdd42f23a8a49c2c5
-  - ref: refs/tags/v3.16.7-ckt2
-    old: 0000000000000000000000000000000000000000
-    new: f2d4d835bdd0dad8f499eeb2affb52fb2477325c
-  - ref: refs/tags/v3.16.7-ckt3
-    old: 0000000000000000000000000000000000000000
-    new: f7fdcaa3e30d6e62e502bc0a3b81db4490bd1457
-  - ref: refs/tags/v3.16.7-ckt4
-    old: 0000000000000000000000000000000000000000
-    new: 1bd0e3774bb798aa02beabd236e6ef9d991a5376
-  - ref: refs/tags/v3.16.7-ckt5
-    old: 0000000000000000000000000000000000000000
-    new: b41d607683ffe85e250f8589ee25ce73764ea625
-  - ref: refs/tags/v3.16.7-ckt6
-    old: 0000000000000000000000000000000000000000
-    new: 0c88a506acadbec069297c46c108260547ca1e11
-  - ref: refs/tags/v3.16.7-ckt7
-    old: 0000000000000000000000000000000000000000
-    new: 02722b7e2b1e04ea8a7093b296afa30d0326ac50
-  - ref: refs/tags/v3.16.7-ckt8
-    old: 0000000000000000000000000000000000000000
-    new: c1a78417757462f365ac4bfb3762feb0807b1245
-  - ref: refs/tags/v3.16.7-ckt9
-    old: 0000000000000000000000000000000000000000
-    new: c3fc212dbfbb114c8d0a5853a72fc4ddb78cd950
-  - ref: refs/tags/v5.3
-    old: 0000000000000000000000000000000000000000
-    new: 4dba490412e7f6c9f17a0afcf7b08f110817b004
-  - ref: refs/tags/v5.3-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 88f8355483766c4361228939b5a4d3aaab48f9a6
-  - ref: refs/tags/v5.3-rc6
-    old: 0000000000000000000000000000000000000000
-    new: add840e44afed5b308140f6d3383921335ce0a59
-  - ref: refs/tags/v5.3-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 980d0783eab87f4dea7f03737641ead5121ec738
-  - ref: refs/tags/v5.3-rc8
-    old: 0000000000000000000000000000000000000000
-    new: ed9a681803ae0aac98b7932541dde8f17e3da543
+    new: d9b27dd376e27be210cb2feef6da84c31adcd986
