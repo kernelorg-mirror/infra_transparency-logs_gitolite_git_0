@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 30 Sep 2019 20:06:04 -0000
-Message-Id: <160435459419.22617.14186239108310170866@gitolite.kernel.org>
+Date: Mon, 30 Sep 2019 20:07:31 -0000
+Message-Id: <160435459429.22617.727628932754288164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,30 +11,33 @@ service: git-receive-pack
 user: mmind
 repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/v5.3-rockchip-clk1
-    old: 428a85f68c1907ae64d32591f00b7ca6f7c2f42a
+  - ref: refs/tags/v4.21-rockchip-clk-1
+    old: 57ef54f17449b3916e915f1d236e0792bbec8751
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v5.3-rockchip-dts32-2
-    old: ae6766ba442abb95cc88f30065da0b0a207eea62
+  - ref: refs/tags/v4.21-rockchip-drivers-1
+    old: 93fa87efdf8377d7a58e0f93f6871277cb5c66c3
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v5.3-rockchip-dts64-2
-    old: 4aad0a30ebbd39f9dc8e26e0a5219160be873dce
+  - ref: refs/tags/v4.21-rockchip-dts32-1
+    old: 0ffe89de0f5ef2ac5f8efa8f24ffcf06661a3c03
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v5.3-rockchip-soc32-1
-    old: 176b6a2c4bf3eeff888b52995daa5a645665ddde
+  - ref: refs/tags/v4.21-rockchip-dts32-2
+    old: dfc09fe6f5faae13072d866c0b4ec1002ab6f9cd
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v5.4-rockchip-clk1
-    old: 76b175b4ac022d9b31a554d5a048be459d735ac4
+  - ref: refs/tags/v4.21-rockchip-dts64-1
+    old: db5a7927265022ab7555dc43cdef18be25e3fcb0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v5.4-rockchip-dts32-1
-    old: ad96750458a949a38ff17ee14a1351808f8fb1af
+  - ref: refs/tags/v4.21-rockchip-dts64-2
+    old: 0abc3f334357abf48b4478c40d8280b62d095947
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v5.4-rockchip-dts32-2
-    old: dd85a5662ef1f06d14570225cfa12e46361c5745
+  - ref: refs/tags/v5.0-rockchip-dts32fixes-1
+    old: 7c0b28cdd80a7c874601be3299c1c340273c1bc1
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v5.4-rockchip-dts64-1
-    old: ffd4f0adcef8d6f34ef239ccd1807901d0920dc2
+  - ref: refs/tags/v5.0-rockchip-dts64fixes-1
+    old: be2668548b0033a69c97dcd15e5c1e0afb2a110e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v5.4-rockchip-dts64-2
-    old: 0d4127dd57e40537819ae4919ea8ea30af826287
+  - ref: refs/tags/v5.3-rockchip-dts32-1
+    old: 749b47a03f5e712869b84a88470165ce52e32a80
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/v5.3-rockchip-dts64-1
+    old: 0498a60a7239cdacd0a33b9beda69f1d524bc25a
     new: 0000000000000000000000000000000000000000
