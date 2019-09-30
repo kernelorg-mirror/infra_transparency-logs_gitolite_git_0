@@ -1,100 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Mon, 30 Sep 2019 17:57:55 -0000
-Message-Id: <160435458745.22617.18418983678904398487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Mon, 30 Sep 2019 18:07:09 -0000
+Message-Id: <160435458755.22617.4039267108757571123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/clk-actions
-    old: ed309bfb4812e8b31a3eb877e157b8028a49e50c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-allwinner
-    old: 924a8c6edaed6152711975a06d5ce73b99c486f9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-armada
-    old: c0448dce56a49812c889e5f670745c9f49176b00
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-aspeed
-    old: d3d04f6c330a60ce7170a1076b06f31c77ba7873
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-at91
-    old: 81a6b601f9f49be4e5972c351ad27cb13265c225
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-bcm
-    old: 5c5ba218c6dc1e469b2796345935b8b758162b66
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-bulk-fix
-    old: 7f81c2426587b34bf73e643c1a6d080dfa14cf8a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-cdce-regulator
-    old: d69d0b4384ba803dfe625cfa420e2ebb7e8f9b3b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-const
-    old: f5c009dbf1730801c1741f1ed4638b38ea32a2a6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-const-bulk-data
-    old: 570aaec7e9436eae5ffe4588d08e5262731e1b75
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-debugfs
-    old: 7f4804665b58ced5d09848785d835af0f7a51b3e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-doc
-    old: 863e53e6ed7ac1071c58abbe2438b70f86e6a1f8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-evict-parent-cache
-    old: bdcf1dc253248542537a742ae1e7ccafdd03f2d3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-fixes
-    old: 24876f09a7dfe36a82f53d304d8c1bceb3257a0f
-    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-  - ref: refs/heads/clk-imx
-    old: 60a8a148b2fb494981ba07474d1828d450053225
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ingenic
-    old: 03d570e1a4dc669457af2888999ecc9548fc0d2a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-init-destroy
-    old: 0214f33c4e0e1f5a9a9c3f4881310c61713294e6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-meson
-    old: 5a85a642575c8c19e1229350bd3c767eb81fa381
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-min-max-debugfs
-    old: 1ccc0ddf046a0197f2f9acca02a64da10aa6112d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mtk
-    old: 327aa741563806f8b67fbf5e665be203acf5f4f5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-next
-    old: ebd47c8434064687ab6641e837144e0a3ea3872d
-    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-  - ref: refs/heads/clk-of-node-put
-    old: b684702f6e471d5e7dd80dfbb926489b87f60bd8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qcom
-    old: 21ea4b62e1f3dc258001a68da98c9663a9dbd6c7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-renesas
-    old: 339bc7c020653a4ccbf0a132ea00262b81540ea5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-rockchip
-    old: af8fc26f66e0fafde0e01019fa391384702c6f22
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-simplify
-    old: 81b94f1477575eb9613822f2baef321e7e547119
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-sprd
-    old: 5e75ea9c67433a065b0e8595ad3c91c7c0ca0d2d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-unused
-    old: 8863a5bf689adbf676702cd291f53a86f5a4e1ad
-    new: 0000000000000000000000000000000000000000
   - ref: refs/heads/master
-    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+    old: 02dc96ef6c25f990452c114c59d75c368a1f4c8f
+    new: 7ae6d93c8f052b7a77ba56ed0f654e22a2876739
