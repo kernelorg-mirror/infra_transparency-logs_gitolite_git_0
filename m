@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
-Date: Tue, 01 Oct 2019 20:18:33 -0000
-Message-Id: <160435469336.22617.14493962988472042658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 01 Oct 2019 20:22:39 -0000
+Message-Id: <160435469343.22617.10809981598969649563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/ostr/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-linus-5.4
-    old: 880380f27096192ca0f99613db8e9dd8ae01e0f5
-    new: 04ccbdc390b14d8fdc4612abbf023ff49cdc5cd8
+  - ref: refs/heads/master
+    old: 64af9703b0c514a0b32135668b3fbc2996beb992
+    new: 62a4b1254250a1141e8f65ed113d13008457f3b4
