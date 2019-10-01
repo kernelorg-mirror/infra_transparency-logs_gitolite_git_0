@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Tue, 01 Oct 2019 04:46:10 -0000
-Message-Id: <160435461180.22617.7467702625292884344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 01 Oct 2019 05:09:34 -0000
+Message-Id: <160435461187.22617.1163066447220501460@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 990925fad5c227269c3fcb76c7c46811b1e86c73
-    new: 02dc96ef6c25f990452c114c59d75c368a1f4c8f
+  - ref: refs/tags/mkp-scsi-fixes
+    old: bf6a73a1089a51bb2273575566d408739ea32d58
+    new: 31ad78019549c12ca75ab55ed954881b54183c47
