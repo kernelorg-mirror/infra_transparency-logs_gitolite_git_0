@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
-Date: Tue, 01 Oct 2019 17:33:38 -0000
-Message-Id: <160435468962.22617.17997008137261515631@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Tue, 01 Oct 2019 17:35:28 -0000
+Message-Id: <160435468973.22617.365187116128530878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: srini
-repo: pub/scm/linux/kernel/git/srini/nvmem
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/for-next
-    old: 744cb39feb521b78129dd3009c1d4600b713f87f
-    new: b76e01ccc28737ecd36e22beb05e6a42fff0238a
+  - ref: refs/heads/master
+    old: d8dec42b5c2d2b273bc30b0e073cfbe832d69902
+    new: 569aad4fcd82cba64eb10ede235d330a00f0aa09
