@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/iproute2/iproute2-next
-Date: Tue, 01 Oct 2019 15:29:34 -0000
-Message-Id: <160435468619.22617.14477237426281312466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 01 Oct 2019 15:30:41 -0000
+Message-Id: <160435468630.22617.12934565375460622330@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/network/iproute2/iproute2-next
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
   - ref: refs/heads/master
-    old: 4ecefff3cf250c1e4499dff14c80ed38bec6d7de
-    new: 62842362370b5d49c8543423aa60b83d003afeb0
+    old: a6b879285ab8c26c6192ccf8fa2d7d2d18417683
+    new: d44e75175b2fff5b403aff26080afc7d548e0b9a
+  - ref: refs/tags/renesas-drivers-2019-10-01-v5.4-rc1
+    old: 0000000000000000000000000000000000000000
+    new: c6b4189d00105db668b68147df21328bfba3e753
+  - ref: refs/tags/renesas-devel-2019-10-01-v5.4-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 10571d92063165cff4f5ed6844056d68b7b4aa7a
+  - ref: refs/tags/v5.4-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 24cb7d7282e06bdeced7f657dff650d3e02f5716
