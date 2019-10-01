@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
-Date: Tue, 01 Oct 2019 10:27:00 -0000
-Message-Id: <160435463247.22617.10200163944914286952@gitolite.kernel.org>
+Date: Tue, 01 Oct 2019 10:27:03 -0000
+Message-Id: <160435463254.22617.16057004491515506347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: lkundrak
 repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/tags/v4.19-rc2
-    old: f703a4f77147a05a73d889992bd6b02a152d84d6
+  - ref: refs/tags/v4.19-rc1
+    old: 0eaf7a1a2dcfb1d287af95e4a5d4fb7d7be94cbf
     new: 0000000000000000000000000000000000000000
