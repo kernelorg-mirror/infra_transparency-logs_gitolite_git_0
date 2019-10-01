@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 01 Oct 2019 10:30:54 -0000
-Message-Id: <160435463891.22617.16359823379446468320@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Tue, 01 Oct 2019 10:30:57 -0000
+Message-Id: <160435463898.22617.11684786717092359835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/heads/x86/boot
-    old: d5a1baddf1585885868cbab55989401fb97118c6
-    new: 3f5f909bc331a7ff9120b11c8e0e320d60b01c89
+  - ref: refs/tags/v4.10-rc5
+    old: 01a49c26cbeb8c074c5e5ea212a67d92d62307dc
+    new: 0000000000000000000000000000000000000000
