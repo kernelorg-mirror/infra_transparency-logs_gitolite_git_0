@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 01 Oct 2019 11:03:45 -0000
-Message-Id: <160435467464.22617.8561584116619208344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Tue, 01 Oct 2019 11:03:47 -0000
+Message-Id: <160435467472.22617.14740798435710277237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo-5.4-20191001
-    old: 0000000000000000000000000000000000000000
-    new: 738989aa5d41bc044dd2fe7ebfbb2806b124e268
+  - ref: refs/tags/v2.6.21-rc1
+    old: 2eb1ae149a28c1b8ade687c5fbab3c37da4c0fba
+    new: 0000000000000000000000000000000000000000
