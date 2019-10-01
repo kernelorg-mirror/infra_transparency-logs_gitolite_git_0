@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Tue, 01 Oct 2019 21:41:20 -0000
-Message-Id: <160435469480.22617.626700781431469185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Tue, 01 Oct 2019 21:46:46 -0000
+Message-Id: <160435469490.22617.12892104372020047211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/for_next_pl330_release_resource
-    old: 5f8b0e22712591ac95df89064c54da1a3f99466c
-    new: 4b28b5babdc224989c3ad299348e2e7b4e79018b
+  - ref: refs/heads/master
+    old: 5be5515a8ea198de6eb204a0ff25faf98b8ff719
+    new: be2644aac3e1db02d09f45d56206bbdafca582a2
