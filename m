@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 01 Oct 2019 23:05:36 -0000
-Message-Id: <160435469601.22617.1066134676649403809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/song/md
+Date: Tue, 01 Oct 2019 23:18:38 -0000
+Message-Id: <160435469612.22617.12551461146027189380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: song
+repo: pub/scm/linux/kernel/git/song/md
 changes:
-  - ref: refs/heads/master
-    old: 37a2fce0900119bd5e8b2989970578a34584da97
-    new: 03bd4773d898783fe3bc321287e4838e515fea92
+  - ref: refs/heads/md-next
+    old: 067df25c83902e2950ef24fed713f0fa38282f34
+    new: 0b6a63f6cf5af3506e7e2a4d3810a6ca0989ac5a
