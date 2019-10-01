@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Tue, 01 Oct 2019 10:07:46 -0000
-Message-Id: <160435462251.22617.11275965206827479534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Tue, 01 Oct 2019 10:12:02 -0000
+Message-Id: <160435462261.22617.12354523610182197701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: c8f3d144004dd3f471ffd414690d15a005e4acd6
-    new: bcc6d99ac913e3115cfa564534c432b950408e21
+  - ref: refs/heads/topic/renesas-defconfig
+    old: 622ebff0c00fc4f54dfd3ce5f05c9df2dbcff0d7
+    new: 4ac2a608b5dc7c38e914341347ac13158d1686ab
