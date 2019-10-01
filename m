@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/iproute2/iproute2-next
-Date: Tue, 01 Oct 2019 15:13:01 -0000
-Message-Id: <160435468547.22617.17485253611424339063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Tue, 01 Oct 2019 15:19:12 -0000
+Message-Id: <160435468557.22617.8712070094267926509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/network/iproute2/iproute2-next
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/master
-    old: 8c2093e5d20cb36b564ce229595b2e76e07cc30b
-    new: 4ecefff3cf250c1e4499dff14c80ed38bec6d7de
+  - ref: refs/heads/for-next
+    old: 6290ae1fb7e26c04b4eddc8aa4c99d1af3dbc556
+    new: 9e97dcb975bd4eb28b45b20055db159ddfd8043e
+  - ref: refs/heads/for-5.5/firmware
+    old: 0000000000000000000000000000000000000000
+    new: befc1bab91171d25de22dbcbf41309582a63ecd7
+  - ref: refs/heads/for-5.5/soc
+    old: 0000000000000000000000000000000000000000
+    new: 0a728e0bda7c14921723362af86b0ba30e5d6c79
+  - ref: refs/heads/for-5.5/arm/dt
+    old: 0000000000000000000000000000000000000000
+    new: 5dd8a0b15025466d1065d31ce316f5e08d01d52c
+  - ref: refs/heads/for-5.5/arm64/dt
+    old: 0000000000000000000000000000000000000000
+    new: 9a11152569bfb5ce9d06ae7c5a0eb216f7dd635a
