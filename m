@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Tue, 01 Oct 2019 01:33:19 -0000
-Message-Id: <160435461105.22617.14584523472376897281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rzhang/linux
+Date: Tue, 01 Oct 2019 02:00:12 -0000
+Message-Id: <160435461111.22617.4494032021855458179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: rzhang
+repo: pub/scm/linux/kernel/git/rzhang/linux
 changes:
   - ref: refs/heads/master
-    old: 68501df92d116b760777a2cfda314789f926476f
-    new: 68ce6688a5baefde30914fc07fc27292dbbe8320
+    old: f1f2f614d535564992f32e720739cb53cf03489f
+    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+  - ref: refs/heads/next
+    old: f1f2f614d535564992f32e720739cb53cf03489f
+    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+  - ref: refs/heads/thermal-core
+    old: bf8ca04d8bfdb64b10a8fc8a08013aeb8ad1fb10
+    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
