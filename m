@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan
-Date: Tue, 01 Oct 2019 07:04:17 -0000
-Message-Id: <160435461520.22617.17382638085280571053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/l2md
+Date: Tue, 01 Oct 2019 07:21:08 -0000
+Message-Id: <160435461527.22617.17029740920150690719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sschmidt
-repo: pub/scm/linux/kernel/git/sschmidt/wpan
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/l2md
 changes:
   - ref: refs/heads/master
-    old: 6402939ec86eaf226c8b8ae00ed983936b164908
-    new: 68ce6688a5baefde30914fc07fc27292dbbe8320
+    old: 74fb35981f37b37ba43b20f97784049f85ef49f0
+    new: 4b8f027664f015478b1dbcc977eccdfcace0f86c
