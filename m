@@ -1,28 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Tue, 01 Oct 2019 15:19:12 -0000
-Message-Id: <160435468557.22617.8712070094267926509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 01 Oct 2019 15:22:44 -0000
+Message-Id: <160435468568.22617.14572291793826349944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/for-next
-    old: 6290ae1fb7e26c04b4eddc8aa4c99d1af3dbc556
-    new: 9e97dcb975bd4eb28b45b20055db159ddfd8043e
-  - ref: refs/heads/for-5.5/firmware
+  - ref: refs/heads/wip/jgg-for-rc
+    old: df791c54d627bae53c9be3be40a69594c55de487
+    new: b66f31efbdad95ec274345721d99d1d835e6de01
+  - ref: refs/heads/wip/jgg-for-next
     old: 0000000000000000000000000000000000000000
-    new: befc1bab91171d25de22dbcbf41309582a63ecd7
-  - ref: refs/heads/for-5.5/soc
-    old: 0000000000000000000000000000000000000000
-    new: 0a728e0bda7c14921723362af86b0ba30e5d6c79
-  - ref: refs/heads/for-5.5/arm/dt
-    old: 0000000000000000000000000000000000000000
-    new: 5dd8a0b15025466d1065d31ce316f5e08d01d52c
-  - ref: refs/heads/for-5.5/arm64/dt
-    old: 0000000000000000000000000000000000000000
-    new: 9a11152569bfb5ce9d06ae7c5a0eb216f7dd635a
+    new: 050dbddf249eee3e936b5734c30b2e1b427efdc3
