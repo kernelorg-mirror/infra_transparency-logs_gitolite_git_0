@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 01 Oct 2019 14:02:51 -0000
-Message-Id: <160435468320.22617.2171738515983937339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 01 Oct 2019 14:04:21 -0000
+Message-Id: <160435468331.22617.17263657887250878289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 542f1b3bbac937a9ec08366d4db553458d664c04
-    new: 9e3990fe8521411a71962ad79e9f2f15aecdd733
+  - ref: refs/heads/wireguard-crypto-library-api-v2
+    old: f10618d17c0303e91ba79ca30b4ff99cff2883a3
+    new: 69c5c33c84746ffee488b334ac2d3d877123bd44
