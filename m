@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/l2md
-Date: Tue, 01 Oct 2019 18:56:18 -0000
-Message-Id: <160435469124.22617.14379323117155796302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Tue, 01 Oct 2019 18:57:14 -0000
+Message-Id: <160435469131.22617.3987730275490739651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/l2md
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
   - ref: refs/heads/master
-    old: 4740bcd111b9c106b426a4bb9807917e9a17d4fe
-    new: 20d4421a5686afccbe0568f1ecca6992b8fcf2d7
+    old: 9e001db2440951552fb28a118b6a0be194c6a260
+    new: 088b5672824b4ee858a548b3c4f5ce5c99831738
