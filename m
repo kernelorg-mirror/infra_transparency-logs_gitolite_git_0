@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Tue, 01 Oct 2019 13:47:41 -0000
-Message-Id: <160435468288.22617.3152044977150379115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Tue, 01 Oct 2019 13:55:57 -0000
+Message-Id: <160435468299.22617.6253638450588813497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/next
-    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-    new: 3e3e24b42043eceb97ed834102c2d094dfd7aaa6
+  - ref: refs/heads/numab-avoidmigrate-v1r1
+    old: 0000000000000000000000000000000000000000
+    new: 6fc196a4ca0130f1c5879965d5e5d4d647d32d56
