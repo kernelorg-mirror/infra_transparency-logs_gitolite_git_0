@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Tue, 01 Oct 2019 14:34:49 -0000
-Message-Id: <160435468474.22617.894211215760649917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Tue, 01 Oct 2019 14:38:21 -0000
+Message-Id: <160435468482.22617.12768749137688488251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: westeri
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/sym-ns
-    old: 49d1787fd7c0dea419c6326f5418b96cac79967d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fixes
+    old: a3e8a61965e5261fca6b661d3d99704bba29a8c4
+    new: 260996c30f4f3a732f45045e3e0efe27017615e4
