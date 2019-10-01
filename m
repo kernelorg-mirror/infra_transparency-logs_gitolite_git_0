@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Tue, 01 Oct 2019 06:26:59 -0000
-Message-Id: <160435461424.22617.5096756989859252355@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 01 Oct 2019 06:27:05 -0000
+Message-Id: <160435461434.22617.18399605643955849679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/notes/signatures/tar
-    old: 6825f03815756640266a65d1ecc68435b1d1306a
-    new: 64a04d52fab513a230e9eda21fe6ef7b52a6bec2
+  - ref: refs/heads/for-kernelci
+    old: 2dcd6aa8929967b204b45539e460273ff58faeb0
+    new: 113d333d2e0e18c4904f6b3697208ff1f71696dc
