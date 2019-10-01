@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 01 Oct 2019 19:42:51 -0000
-Message-Id: <160435469279.22617.11151450763302860696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Tue, 01 Oct 2019 19:44:04 -0000
+Message-Id: <160435469286.22617.16291476734275785082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: sstabellini
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/linux-5.2.y
-    old: 0a9d6a58b4acfa52384b3175bd3d0742467bcf65
-    new: 92d573180e7e14ebb9ab362667123b087f7563ec
+  - ref: refs/heads/for-linus-5.4
+    old: df359f0d09dc029829b66322707a2f558cb720f7
+    new: ade77a2da81efb5eaff1f7cc1b1bc14cd9380faa
