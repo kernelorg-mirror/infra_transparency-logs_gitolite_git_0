@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 02 Oct 2019 16:05:48 -0000
-Message-Id: <160435470732.22617.13027857116371992197@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 02 Oct 2019 16:06:03 -0000
+Message-Id: <160435470744.22617.9986858904570582109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/tmp.perf/trace.augmented_syscalls
+  - ref: refs/heads/debugfs_namespaces
     old: 0000000000000000000000000000000000000000
-    new: 78142a59853a49783d7b45240f55d5960506bdbd
+    new: ad23ea92bb6b71c09f3cb9361d3e48e86f6f1d78
