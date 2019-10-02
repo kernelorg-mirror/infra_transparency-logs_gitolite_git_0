@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 02 Oct 2019 17:40:30 -0000
-Message-Id: <160435471020.22617.12579580438576887743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 02 Oct 2019 17:48:12 -0000
+Message-Id: <160435471028.22617.8228331806187380612@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/for-next
-    old: a93bea712c514d815977c25108608dbe9ad614cd
-    new: 2924a93b4c2b1934c0ec59d28f46814a83259f11
-  - ref: refs/heads/for-v5.5/memory-samsung-dmc
-    old: d51e6a69f4e9e81cf75bbfdccce60d47e31ad901
-    new: bbf918863e183d66adf00ca1b24fb641149a0d3d
-  - ref: refs/heads/next/defconfig
-    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-    new: 7e088276923b0b2038987bcf766ced8fe9f72d04
+  - ref: refs/heads/master
+    old: 8fbf590bead1743a80315de61e932a11197c95c3
+    new: a26fa0cf085fc1389d606bd3e8bf56035084a6c5
+  - ref: refs/tags/ath-201910021725
+    old: 0000000000000000000000000000000000000000
+    new: a26fa0cf085fc1389d606bd3e8bf56035084a6c5
