@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Wed, 02 Oct 2019 16:18:05 -0000
-Message-Id: <160435470798.22617.6135667013699720118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Wed, 02 Oct 2019 16:20:09 -0000
+Message-Id: <160435470812.22617.8802929423107448291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/debugfs_namespaces
-    old: ad23ea92bb6b71c09f3cb9361d3e48e86f6f1d78
-    new: 09ad8159e9c04a43cf03625579de34cbc2d16bd1
+  - ref: refs/heads/stm32-next
+    old: 739fdbe4e5c137c167bb62060e0a688566801473
+    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
