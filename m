@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
-Date: Wed, 02 Oct 2019 11:47:22 -0000
-Message-Id: <160435470396.22617.8682479746265933602@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 02 Oct 2019 12:00:57 -0000
+Message-Id: <160435470407.22617.17810798925896900051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/utils/i2c-tools/i2c-tools
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: ecd987aa6d126830bb0b5bfbd67240c9568b441f
-    new: fde115730417ff24025f6f0f54d879f6b0789aca
+  - ref: refs/tags/copy-struct-from-user-v5.4-rc2
+    old: 0000000000000000000000000000000000000000
+    new: b0dab0225f70efedcc6e852f95f19dad9ca44454
