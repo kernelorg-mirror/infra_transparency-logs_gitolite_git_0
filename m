@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 02 Oct 2019 13:50:07 -0000
-Message-Id: <160435470559.22617.14641663906990940357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Wed, 02 Oct 2019 13:55:20 -0000
+Message-Id: <160435470570.22617.14835160957906287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/perf/lib
-    old: da5b54d7f3371ba7b3c8639789a902e98810321c
-    new: c2d4b6870162f996bc799eb3df7636c2410918d1
+  - ref: refs/heads/for-next
+    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+    new: e6679fd1e2fc253f62bbea13b76d9b6a8f90c68e
