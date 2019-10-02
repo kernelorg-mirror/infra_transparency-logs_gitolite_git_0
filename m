@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Wed, 02 Oct 2019 18:07:59 -0000
-Message-Id: <160435471074.22617.7955137853074561500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 02 Oct 2019 18:19:33 -0000
+Message-Id: <160435471086.22617.1404164134372643554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/mktme/wip-noanon
-    old: 4cf9421324808550300550d731ebb7e3853c4aac
-    new: 8ec8a3009fae344046a2b5e00f4ebb0be5ba6e73
+  - ref: refs/tags/omap-for-v5.4/fixes-rc1-signed
+    old: 0000000000000000000000000000000000000000
+    new: 09f0124ec7159f892675307ccf1f300d623972ba
