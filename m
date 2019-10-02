@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Wed, 02 Oct 2019 11:13:53 -0000
-Message-Id: <160435470299.22617.1931970227872521669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Wed, 02 Oct 2019 11:17:51 -0000
+Message-Id: <160435470308.22617.10147821587052498818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/usb-testing
-    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-    new: 3055c92c7d4024d1fb540d0946e82c97235c8479
+  - ref: refs/heads/linux-4.19.y-cip-rt
+    old: b5c5309ce09742219ab7f54a6b0e00ff342ee434
+    new: 2c7eef0cfbb904f96032adea865661799a912e04
