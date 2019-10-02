@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Wed, 02 Oct 2019 12:00:57 -0000
-Message-Id: <160435470407.22617.17810798925896900051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Wed, 02 Oct 2019 12:02:54 -0000
+Message-Id: <160435470418.22617.9495398629288206991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/tags/copy-struct-from-user-v5.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: b0dab0225f70efedcc6e852f95f19dad9ca44454
+  - ref: refs/heads/linux-4.4.y-cip-rt
+    old: 13c10f85976e3c7883d7a5b208f697c131f52e5c
+    new: 49a4f66f73659d585fc890c2c3f8344df9f32d7f
