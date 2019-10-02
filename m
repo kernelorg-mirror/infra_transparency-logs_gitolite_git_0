@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 02 Oct 2019 19:59:48 -0000
-Message-Id: <160435471198.22617.12590222596043779654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 02 Oct 2019 20:02:19 -0000
+Message-Id: <160435471209.22617.717060434138812257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/nd/android-10-dns
-    old: 0dd38e27b38ad7528b5b8b05cd7aa18742ad14d6
-    new: 4cbe3f8a8ad116fb7d4bf45e67aeae0e04f99fe4
+  - ref: refs/heads/pci/virtualization
+    old: e50992e80279daeefd1025ee7674f273e5fb841b
+    new: 608443e7c0996bbef3f8859577f4e4af798f5ba1
