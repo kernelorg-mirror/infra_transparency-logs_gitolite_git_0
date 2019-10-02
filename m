@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 02 Oct 2019 10:38:29 -0000
-Message-Id: <160435470238.22617.14744636713100315943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Wed, 02 Oct 2019 10:39:32 -0000
+Message-Id: <160435470248.22617.9728571721378065088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/wireguard-crypto-library-api-v2
-    old: 2dc866348a929d090995f20fd6f8d2d403e8e915
-    new: 521af018ef031ac6696b4bdcc50f6fbe5c3d29e7
+  - ref: refs/heads/for-next
+    old: da635e7abe3f4ec9a8270ca4f5ba946d1a43f678
+    new: 81420020e6918ead1b224c09288a350ad37404ad
