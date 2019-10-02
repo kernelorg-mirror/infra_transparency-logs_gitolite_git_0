@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/l2md
-Date: Wed, 02 Oct 2019 08:27:33 -0000
-Message-Id: <160435470120.22617.8381204572191043540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 02 Oct 2019 08:40:34 -0000
+Message-Id: <160435470132.22617.15164622371559070001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/l2md
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 45981b81bbbab84c9aefdb17340cc534b3ad5808
-    new: fe7845cbe445802a1069b5e0eb8f7d823c2b5fed
+  - ref: refs/heads/arm64/gic-v3-pmhe
+    old: edaba7b7515bf0d0898718d407744a3e8bfc863c
+    new: 8e13a4d07ba56f80ed9c025df986dd7ed4102c1f
