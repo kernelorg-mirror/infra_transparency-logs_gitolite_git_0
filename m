@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Thu, 03 Oct 2019 18:47:38 -0000
-Message-Id: <160435473063.22617.10670365417687406822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Thu, 03 Oct 2019 18:49:37 -0000
+Message-Id: <160435473071.22617.4742342614179853132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/stable-5.4
-    old: 15322a0d90b6fd62ae8f22e5b87f735c3fdfeff7
-    new: f782c4926dccf66a5b2761964db468caeab52b55
+  - ref: refs/heads/for-next
+    old: d789dc30163d1d10c3e0e0088bf461abdfc53582
+    new: e4dfa33d8c6e996dc25421c5dd871bcbcabd3d6f
+  - ref: refs/heads/for-5.5/logitech
+    old: 0000000000000000000000000000000000000000
+    new: 4682bb8e050e2f2f1eb5527b85bbe95366de5427
