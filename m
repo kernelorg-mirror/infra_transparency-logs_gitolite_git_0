@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Thu, 03 Oct 2019 07:41:39 -0000
-Message-Id: <160435471815.22617.11331244278531662559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 03 Oct 2019 07:47:41 -0000
+Message-Id: <160435471823.22617.6538275527177892431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/erofs-outofstaging
-    old: 5df6dd722a1c342a598cea16358435cc535b9b04
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: c4ecf969421f8c44930310819591cf4eab1f7dbe
+    new: 69583191de3196080fcd5b9292dd1edf90154dc8
