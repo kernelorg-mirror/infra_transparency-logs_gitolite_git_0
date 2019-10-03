@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 03 Oct 2019 20:38:42 -0000
-Message-Id: <160435473346.22617.12488951072954767888@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Thu, 03 Oct 2019 20:39:36 -0000
+Message-Id: <160435473355.22617.8912145246622537690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/wireless/iwd
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/master
-    old: 95f2bc09a64340c99cfc6b4f7864cc854242fd4b
-    new: 6476d68aed1e51dfb73d528545a70365caf0878d
+  - ref: refs/heads/for-mfd-next
+    old: 8391c6cb2414d9a75bbe247a838d28cb0cee77ee
+    new: 81281b0a477cfe4da7389c092f27d9bfec24efed
