@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Thu, 03 Oct 2019 12:30:02 -0000
-Message-Id: <160435472412.22617.3463644790178612752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/pgpkeys
+Date: Thu, 03 Oct 2019 12:42:01 -0000
+Message-Id: <160435472420.22617.9222614666487771545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: mricon
+repo: pub/scm/docs/kernel/pgpkeys
 changes:
   - ref: refs/heads/master
-    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-    new: 0f1a7b3fac0583083ca19d4de47403511ced3521
+    old: 0d122aee263104397c80482202678306a5c3111b
+    new: eb115a37a980b1ce61b453c319631c21e82967bb
