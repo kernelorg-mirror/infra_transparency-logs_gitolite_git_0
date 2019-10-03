@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Thu, 03 Oct 2019 19:14:22 -0000
-Message-Id: <160435473190.22617.12067011704163190848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 03 Oct 2019 19:19:49 -0000
+Message-Id: <160435473198.22617.14143078325075895454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/copy-struct-from-user-v5.4-rc2
-    old: 9c4f15af5175dd13013b1ff500636cf2b45e69b4
-    new: f405c45fc8cf9bde24d0e5cde753013d61505a0e
+  - ref: refs/heads/master
+    old: 529db9f2ebd8eb68cca9dc778cc2c821e65456af
+    new: 3a61bc4fe320df8259416a804e2ba05b2bde2d3d
