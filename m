@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Thu, 03 Oct 2019 20:01:12 -0000
-Message-Id: <160435473313.22617.18203576257315257533@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/l2md
+Date: Thu, 03 Oct 2019 20:03:54 -0000
+Message-Id: <160435473321.22617.299396075587207555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/l2md
 changes:
-  - ref: refs/heads/rtc-next
-    old: eaa6ef563d1a60fbfe6c128bf8fdb74405035b0c
-    new: 1e2c8aadedbe19e369a4e5fb9ae383f695ed78a2
+  - ref: refs/heads/master
+    old: 96dc4476417ce0455369480052396c4e0be7210f
+    new: 817767a385c083b672be3d3f72ad619719254d2d
