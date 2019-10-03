@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 03 Oct 2019 18:29:01 -0000
-Message-Id: <160435473055.22617.5746322651651729410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Thu, 03 Oct 2019 18:47:38 -0000
+Message-Id: <160435473063.22617.10670365417687406822@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/master
-    old: 0f1a7b3fac0583083ca19d4de47403511ced3521
-    new: c1053cd122b23519322c8256ca24487e3b9695ce
+  - ref: refs/heads/stable-5.4
+    old: 15322a0d90b6fd62ae8f22e5b87f735c3fdfeff7
+    new: f782c4926dccf66a5b2761964db468caeab52b55
