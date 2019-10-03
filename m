@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
-Date: Thu, 03 Oct 2019 22:48:42 -0000
-Message-Id: <160435473503.22617.12969762250757779720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Thu, 03 Oct 2019 22:49:23 -0000
+Message-Id: <160435473512.22617.8760542193094652474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/linux-3.16.y-rc
-    old: 7236850e91a230bb643ab144f92da167ce919f56
-    new: 4af7efeff83fe5c6845706371a72031877dbae86
+  - ref: refs/heads/mips-fixes
+    old: 25b69a889b638b0b7e51e2c4fe717a66bec0e566
+    new: 437450cf09c382ff26c14c868d3a1e82c269be12
