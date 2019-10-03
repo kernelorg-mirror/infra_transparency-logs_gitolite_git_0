@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/l2md
-Date: Thu, 03 Oct 2019 20:03:54 -0000
-Message-Id: <160435473321.22617.299396075587207555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Thu, 03 Oct 2019 20:04:51 -0000
+Message-Id: <160435473330.22617.17893083710823459015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/l2md
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 96dc4476417ce0455369480052396c4e0be7210f
-    new: 817767a385c083b672be3d3f72ad619719254d2d
+  - ref: refs/heads/linux-4.19.y
+    old: 319532606385c7221dfbfba6f857bd03e97e20d0
+    new: 45830aebf3fc94937285ed325fdb97043f6b6108
