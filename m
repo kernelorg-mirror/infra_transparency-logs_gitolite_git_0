@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Fri, 04 Oct 2019 18:22:17 -0000
-Message-Id: <160435475122.22617.13232702919707995420@gitolite.kernel.org>
+Date: Fri, 04 Oct 2019 18:25:02 -0000
+Message-Id: <160435475131.22617.1416900615341399575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: luto
 repo: pub/scm/utils/kernel/virtme/virtme
 changes:
   - ref: refs/heads/master
-    old: 49043d5fb2115818439490757ffe302fa3b7dcea
-    new: c36d03107b0fc20d67f823c94f29481ecefcefac
+    old: c36d03107b0fc20d67f823c94f29481ecefcefac
+    new: e6a86f7ea54b68a791a81dfc7245127331f1a101
