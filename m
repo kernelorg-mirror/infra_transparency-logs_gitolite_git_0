@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Fri, 04 Oct 2019 18:25:02 -0000
-Message-Id: <160435475131.22617.1416900615341399575@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 04 Oct 2019 18:32:08 -0000
+Message-Id: <160435475138.22617.9965156448662950889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
   - ref: refs/heads/master
-    old: c36d03107b0fc20d67f823c94f29481ecefcefac
-    new: e6a86f7ea54b68a791a81dfc7245127331f1a101
+    old: 9077f052abd5391a866dd99e27212213648becef
+    new: 97bfe0e05ceb8ff91a331765bff384876ebd5f5e
