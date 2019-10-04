@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Fri, 04 Oct 2019 06:25:34 -0000
-Message-Id: <160435473800.22617.4748624087143838107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 04 Oct 2019 07:35:23 -0000
+Message-Id: <160435473810.22617.8852019576118251879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: b1dca36b60f6bb9de4a2dae84f457cbba8105351
-    new: f53a80907aa3cc09752a5754328a09ca171edb62
+  - ref: refs/heads/usb-next
+    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+    new: 3055c92c7d4024d1fb540d0946e82c97235c8479
