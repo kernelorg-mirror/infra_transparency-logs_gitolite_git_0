@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Fri, 04 Oct 2019 06:12:31 -0000
-Message-Id: <160435473791.22617.16563898019928333830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Fri, 04 Oct 2019 06:25:34 -0000
+Message-Id: <160435473800.22617.4748624087143838107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/usb-linus
-    old: d7904374410dd4ace2ddced75be5d4bd6d3fbfe5
-    new: 403d1ffc7399186753e3fbf4e728255f2b6cc84f
+  - ref: refs/heads/for-usb-linus
+    old: b1dca36b60f6bb9de4a2dae84f457cbba8105351
+    new: f53a80907aa3cc09752a5754328a09ca171edb62
