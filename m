@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 04 Oct 2019 14:02:28 -0000
-Message-Id: <160435474509.22617.14796615915265970187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Fri, 04 Oct 2019 14:03:26 -0000
+Message-Id: <160435474519.22617.3011490090588291753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/next
-    old: 1aea31dfc41a02e56f6d8ca55ec067f230021640
-    new: adc8fa21228519cde197e3e706681bd2ac68b39a
+  - ref: refs/heads/stm32-next
+    old: 857967a01f125181a1c9ed8f1ef7e342c71dee60
+    new: 7ee3541cc3707550b211ce665e728b4351594a4b
