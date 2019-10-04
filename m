@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Fri, 04 Oct 2019 14:13:21 -0000
-Message-Id: <160435474530.22617.13527757536511123955@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 04 Oct 2019 14:18:31 -0000
+Message-Id: <160435474539.22617.18128916858284987841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/omapdrm-5.4-dsi-dev
-    old: 0000000000000000000000000000000000000000
-    new: 4166490647eab8456c77cdf1e845971137dea035
+  - ref: refs/heads/memopts
+    old: 3d05fc82482aebb88f9794210c185f6b01e6e1de
+    new: 0000000000000000000000000000000000000000
