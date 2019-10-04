@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Fri, 04 Oct 2019 07:41:39 -0000
-Message-Id: <160435473819.22617.17671320000029906834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 04 Oct 2019 07:55:17 -0000
+Message-Id: <160435473826.22617.4255525847663467047@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/workqueue
-    old: 9e562c9623ef77061cfd2f0453d7f0411dd2202d
-    new: 0012dd57f2f409ec0a7ef9ca177dc9c1f73529e9
+  - ref: refs/heads/for-kernelci
+    old: d64b891b6d4aa107795a0237a1125afa0d18d040
+    new: 96fc3b02f0139d6dfbd5814981bcedb4776645f5
