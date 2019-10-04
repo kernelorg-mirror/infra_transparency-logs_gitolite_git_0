@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Fri, 04 Oct 2019 08:54:03 -0000
-Message-Id: <160435473938.22617.3216170378894999709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 04 Oct 2019 08:54:08 -0000
+Message-Id: <160435473945.22617.11090012856073346259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/mm_swap
-    old: aee405655b29ded06c38aed589ae61d52534d92a
-    new: 1e667e94ce8fcb2a52e460416a8810fe97b652e5
+  - ref: refs/heads/usb-linus
+    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+    new: 015664d15270a112c2371d812f03f7c579b35a73
