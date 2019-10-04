@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Fri, 04 Oct 2019 15:34:05 -0000
-Message-Id: <160435474654.22617.12022575324859164120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Fri, 04 Oct 2019 15:34:39 -0000
+Message-Id: <160435474663.22617.15034759913035080473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-    new: d4387cd117414ba80230f27a514be5ca4a09cfcc
+  - ref: refs/heads/master
+    old: eff9771d51529acf7f6f58a60b2923b98da28f0e
+    new: 4fd7d7befdb531920cae8f78afd4938e4a25e421
