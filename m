@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Fri, 04 Oct 2019 18:07:48 -0000
-Message-Id: <160435475108.22617.15871466024594390560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 04 Oct 2019 18:21:00 -0000
+Message-Id: <160435475115.22617.7858424997185052296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/pending
-    old: 86ac9852f9f7319556ff8ce296014d198b9d4960
-    new: 37d550557e7af2f7c202db1679a7a2d041f0f6b3
+  - ref: refs/heads/master
+    old: cc3a7bfe62b947b423fcb2cfe89fcba92bf48fa3
+    new: b145b0eb2031a620ca010174240963e4d2c6ce26
