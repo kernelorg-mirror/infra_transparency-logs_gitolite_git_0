@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 05 Oct 2019 16:50:02 -0000
-Message-Id: <160435478711.22617.13243772868959338781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Sat, 05 Oct 2019 16:59:50 -0000
+Message-Id: <160435478719.22617.11424001736112786156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: cc3a7bfe62b947b423fcb2cfe89fcba92bf48fa3
-    new: 4ea655343ce4180fe9b2c7ec8cb8ef9884a47901
+  - ref: refs/heads/devel
+    old: f8b410e3695a86686f4075b997bc53c8a178e4e2
+    new: 8c550e94b8835170593169a45b5ba30d3fc72a70
+  - ref: refs/heads/fixes
+    old: b8cd253a06dc1d06dfed5c0ed1ec886e1706d3fe
+    new: fffa6af94894126994a7600c6f6f09b892e89fa9
