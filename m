@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Sat, 05 Oct 2019 22:39:09 -0000
-Message-Id: <160435478860.22617.9236965130762352698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Sat, 05 Oct 2019 22:40:54 -0000
+Message-Id: <160435478867.22617.16080196075919280799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: e45d5415e47af28846648700e4fb8c4fe2150a30
-    new: 7193613e1d571199ac2dd3c9238182909b971619
+  - ref: refs/heads/stable-next
+    old: ee9ecfe4515ad4d54db03262407dc0fc8a8860f5
+    new: a0d348242a240a88f0c7e095f988b73b9f91ee45
