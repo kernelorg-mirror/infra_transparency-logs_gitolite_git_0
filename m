@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Sat, 05 Oct 2019 21:10:25 -0000
-Message-Id: <160435478821.22617.3501973594996853335@gitolite.kernel.org>
+Date: Sat, 05 Oct 2019 21:21:33 -0000
+Message-Id: <160435478832.22617.15455198583906154117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: bigeasy
 repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
   - ref: refs/heads/arm-locking-v2
-    old: 97d3d4a8199abc56d3976f8aa5829ee939af20f1
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: c6339276cd4a34957bd9ba40e0a415c8755b54aa
