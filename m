@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Sun, 06 Oct 2019 22:07:42 -0000
-Message-Id: <160435479906.22617.13070398065522832725@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Sun, 06 Oct 2019 23:18:17 -0000
+Message-Id: <160435479917.22617.11553694190876055800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
   - ref: refs/heads/for-next
-    old: cb0438e4436085d89706b5ccfce4d5da531253de
-    new: 4afb0edace6047d46ca5d9bfd70d9cfd93228edd
+    old: f3fceba5da5e149ecd8e58c1e1c60464629de27b
+    new: 909624d8db5bbd369690749eb4c4392766f39f94
+  - ref: refs/heads/for-rc
+    old: b66f31efbdad95ec274345721d99d1d835e6de01
+    new: 0417791536ae1e28d7f0418f1d20048ec4d3c6cf
