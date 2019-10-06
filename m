@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 06 Oct 2019 22:04:29 -0000
-Message-Id: <160435479875.22617.14616342403893353990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Sun, 06 Oct 2019 22:04:46 -0000
+Message-Id: <160435479885.22617.130001471423272453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/tags/v5.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a09a4100c0de95f0c617c7ed2f4b8b45271cd4d5
+  - ref: refs/heads/master
+    old: 7cd3acfdae5788ef156702eb06088187025ada4d
+    new: 9a0ed9f43dbb2a510c802d8afe92f39f66e5d156
