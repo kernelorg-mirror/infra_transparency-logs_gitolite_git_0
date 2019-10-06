@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Sun, 06 Oct 2019 13:55:49 -0000
-Message-Id: <160435479414.22617.11624624706930886939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Sun, 06 Oct 2019 13:59:11 -0000
+Message-Id: <160435479421.22617.17455425606630872449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 2d00aee21a5d4966e086d98f9d710afb92fb14e8
-    new: c763ac436b668d7417f0979430ec0312ede4093d
+  - ref: refs/heads/wireguard-crypto-library-api-v3
+    old: 85b07ab20b08d29c8008106bda798ae677ebe394
+    new: d6ed7efacc64b5d56434e104cfc0a70004e7116d
