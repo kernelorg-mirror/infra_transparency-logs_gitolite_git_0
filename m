@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Mon, 07 Oct 2019 08:04:46 -0000
-Message-Id: <160435480255.22617.13684047549418185671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Mon, 07 Oct 2019 08:45:43 -0000
+Message-Id: <160435480266.22617.11074428462855895823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mraynal
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/mtd/fixes
-    old: 41e086e1550646344dd47d3462ca2d19caabb943
-    new: df8fed831cbcdce7b283b2d9c1aadadcf8940d05
+  - ref: refs/heads/master
+    old: 7b41ae5b4ecbff8c2a01da2cd29d858cdf33ed50
+    new: a7f9588745f34f5973eecf33d1c7e8aec04666d2
