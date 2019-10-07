@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Mon, 07 Oct 2019 17:12:50 -0000
-Message-Id: <160435481648.22617.630185905240574456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 07 Oct 2019 17:32:20 -0000
+Message-Id: <160435481659.22617.10221356282725115682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/mips-fixes
-    old: 6822c29ddbbdeafd8d1b79ebe6c51b83efd55ae1
-    new: 88356d09904bc606182c625575237269aeece22e
+  - ref: refs/heads/driver-core-next
+    old: d4387cd117414ba80230f27a514be5ca4a09cfcc
+    new: 201e91091b1d47047f55580b5474e1239f4d17aa
