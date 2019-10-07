@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Mon, 07 Oct 2019 09:56:05 -0000
-Message-Id: <160435480348.22617.17159589271534968195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Mon, 07 Oct 2019 10:08:32 -0000
+Message-Id: <160435480359.22617.17091133706821574014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/queue
-    old: 7dfde982caf0f52a797d9ded1417ccc5df3e1232
-    new: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
+  - ref: refs/heads/rxrpc-fixes
+    old: 37932e658d77ff16d67f5e3cd24096d48931c2be
+    new: 91fcfbe8852edb929ff8702534525031a15d0aa6
+  - ref: refs/tags/rxrpc-fixes-20191007
+    old: 0000000000000000000000000000000000000000
+    new: ee186076ee677819b01b6e4ae53027b6840dca11
