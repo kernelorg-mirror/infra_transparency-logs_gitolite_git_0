@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Mon, 07 Oct 2019 22:50:18 -0000
-Message-Id: <160435482350.22617.17824246983173906205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 07 Oct 2019 23:03:27 -0000
+Message-Id: <160435482359.22617.7881129870037315349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: fbe3d0c77c83722d7f1c00924e0ed39df2d1d041
-    new: f8615bf8a3dabd84bf844c6f888929495039d389
+  - ref: refs/heads/test
+    old: 741a98d022362c90609ac9dcd8ad56314d8e68b3
+    new: d460623c5fa126dc51bb2571dd7714ca75b0116c
