@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 07 Oct 2019 11:03:07 -0000
-Message-Id: <160435480587.22617.9058058929017759796@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 07 Oct 2019 11:03:11 -0000
+Message-Id: <160435480596.22617.9574416310208321914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/fixes
-    old: f25ec72de3903e7a211bf6f07b8787ab6ecf7822
-    new: 5ca3d87b3828a797b1a0126d2806650f72a4b6c1
+  - ref: refs/heads/master
+    old: 0b6cf5d26e0c65bc5573f4f226bfc87cdaedc281
+    new: 93cc3b3827d2d2421bdf989df347c690acf808a2
