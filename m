@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 07 Oct 2019 22:25:49 -0000
-Message-Id: <160435482318.22617.16198662528122324400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 07 Oct 2019 22:41:51 -0000
+Message-Id: <160435482328.22617.5639018511955843959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/v5.4-rc2-dts
-    old: 0000000000000000000000000000000000000000
-    new: 78574b549053350e61bdded4a335165aa21849f0
+  - ref: refs/heads/dev-queue
+    old: 595976cc5e9ef6d1fc75bee6f26d760b06cdc197
+    new: 323a1df83ad321a97f14766b1c918564b7b81d33
