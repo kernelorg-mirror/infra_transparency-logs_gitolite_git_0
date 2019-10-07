@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/klibc-maint
-Date: Mon, 07 Oct 2019 18:59:09 -0000
-Message-Id: <160435481971.22617.11897166872995811665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 07 Oct 2019 19:01:24 -0000
+Message-Id: <160435481978.22617.15304967579719481479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/klibc-maint
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 03aa5f8d27b2134b6540f3f597534fbcd8fc2805
-    new: 132c8809b45c8ab9f0be7f15fff69a4b7f35407c
+    old: 4edf13d04c6124983f5f1566ff74c784729a944c
+    new: 5fc0c8a1db606dc9682de3f608e3c23f211349b9
