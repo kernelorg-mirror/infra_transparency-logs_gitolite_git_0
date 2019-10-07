@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 07 Oct 2019 11:03:11 -0000
-Message-Id: <160435480596.22617.9574416310208321914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Mon, 07 Oct 2019 11:18:13 -0000
+Message-Id: <160435480603.22617.3589409873239389679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/master
-    old: 0b6cf5d26e0c65bc5573f4f226bfc87cdaedc281
-    new: 93cc3b3827d2d2421bdf989df347c690acf808a2
+  - ref: refs/heads/ux500-href520
+    old: 0000000000000000000000000000000000000000
+    new: 3b650585005b8bd9c73db330c23d0f14dce67799
