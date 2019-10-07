@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Mon, 07 Oct 2019 13:36:55 -0000
-Message-Id: <160435480911.22617.2867340363669641703@gitolite.kernel.org>
+Date: Mon, 07 Oct 2019 13:37:16 -0000
+Message-Id: <160435480920.22617.16358554882007006943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: mkl
 repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
   - ref: refs/heads/c_can
-    old: bb08c108fac41e647ce4f547ab629127f97f80f7
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 0f88d77df8b49441558569373d2f57a58621f6f1
