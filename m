@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Mon, 07 Oct 2019 00:26:40 -0000
-Message-Id: <160435479985.22617.7771165426769451063@gitolite.kernel.org>
+Date: Mon, 07 Oct 2019 00:26:52 -0000
+Message-Id: <160435479996.22617.12486931217287267455@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: xiang
 repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/heads/master
-    old: 4ea655343ce4180fe9b2c7ec8cb8ef9884a47901
-    new: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
+  - ref: refs/tags/v5.4-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a09a4100c0de95f0c617c7ed2f4b8b45271cd4d5
