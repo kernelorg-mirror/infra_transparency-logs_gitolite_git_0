@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Mon, 07 Oct 2019 08:58:14 -0000
-Message-Id: <160435480276.22617.13982914115332475607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 07 Oct 2019 09:05:27 -0000
+Message-Id: <160435480287.22617.8758522131711621615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 38eda538ece3b9b2d25a2fedcd3b5915ea7b03ba
-    new: 0ccb3b4f73805d49a266a23f11d640cef8c47553
-  - ref: refs/tags/v0.6.1-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 8a44b622db5fcd31112ef0c9893a17ab7a4c8265
+  - ref: refs/heads/kvm-arm64/pmu-fixes
+    old: 7edfecffa14bcc9902617a80288c7d350d6dd374
+    new: 2bb6d2c7d9ff573726cde369c0e1a83ac364e2a0
