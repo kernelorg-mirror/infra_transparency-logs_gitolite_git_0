@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Mon, 07 Oct 2019 18:14:56 -0000
-Message-Id: <160435481843.22617.8734221176093586190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/klibc/klibc
+Date: Mon, 07 Oct 2019 18:17:23 -0000
+Message-Id: <160435481850.22617.14763199268316339195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: bwh
+repo: pub/scm/libs/klibc/klibc
 changes:
   - ref: refs/heads/master
-    old: 0f1a7b3fac0583083ca19d4de47403511ced3521
-    new: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
-  - ref: refs/tags/v5.4-rc2
+    old: b86cd0ef3f225b0e68a7c49de2460829f6bfe2be
+    new: 9d80ec1518dd3e1180002c8fef197e3b7d28a1c7
+  - ref: refs/tags/klibc-2.0.7
     old: 0000000000000000000000000000000000000000
-    new: a09a4100c0de95f0c617c7ed2f4b8b45271cd4d5
+    new: b959a4311c0faa6990beb1e9888961045eafded0
