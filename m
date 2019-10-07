@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Mon, 07 Oct 2019 04:49:42 -0000
-Message-Id: <160435480126.22617.12325508016681724698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Mon, 07 Oct 2019 05:34:17 -0000
+Message-Id: <160435480134.22617.7685562517400018823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/tags/v5.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a09a4100c0de95f0c617c7ed2f4b8b45271cd4d5
+  - ref: refs/heads/master
+    old: a9eb048d5615152dc4b8aedb7e704a4e59bc2205
+    new: 05949f63055fcf53947886ddb8e23c8a5d41bd80
