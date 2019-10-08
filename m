@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Tue, 08 Oct 2019 18:06:57 -0000
-Message-Id: <160435485035.22617.1957784015752152990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 08 Oct 2019 18:09:46 -0000
+Message-Id: <160435485044.22617.13950318810746302624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/for-next
-    old: 4dc538911c4d9ab8b7ce59b212d12a1932581a5e
-    new: 633b1613b2a49304743c18314bb6e6465c21fd8a
+  - ref: refs/heads/for-5.5
+    old: 9306a733f8eac86400b9149db6d047dc371e46a2
+    new: be446f183ae35a8c76687ea8203fdd86f3f9678e
