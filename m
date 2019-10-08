@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Tue, 08 Oct 2019 16:29:48 -0000
-Message-Id: <160435484882.22617.7178598762604553569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 08 Oct 2019 16:38:49 -0000
+Message-Id: <160435484893.22617.3597538798990771708@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 609488bc979f99f805f34e9a32c1e3b71179d10b
-    new: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
+  - ref: refs/tags/spi-ptp-api
+    old: 0000000000000000000000000000000000000000
+    new: 2c9cd0cdf3fd1ad7ce5b9d51031f78161820166e
