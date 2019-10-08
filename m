@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 08 Oct 2019 13:12:09 -0000
-Message-Id: <160435484587.22617.1079336250430172145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Tue, 08 Oct 2019 13:17:47 -0000
+Message-Id: <160435484598.22617.3565081705520092361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/dev
-    old: 4e4fefe0630dcf7415d62e6d9171c8f209444376
-    new: fe300893d8cb5d2132b6c535e4d981f3df220184
+  - ref: refs/heads/clone3_reset_signals
+    old: 0000000000000000000000000000000000000000
+    new: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
