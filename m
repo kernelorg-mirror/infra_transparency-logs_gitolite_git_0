@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Tue, 08 Oct 2019 14:07:08 -0000
-Message-Id: <160435484639.22617.15329753139099600223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Tue, 08 Oct 2019 14:11:55 -0000
+Message-Id: <160435484646.22617.4426916141894309067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/flexcan
-    old: c249caecccbda7eacaba2d4071887589b69fd334
-    new: d9aaef1c69cdcdae9b8d3cd64eed7b462ac0393e
+  - ref: refs/heads/clone3_reset_signals
+    old: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
+    new: 12bcfbb6447a81a1e8b55215da7cb34570afa8b8
