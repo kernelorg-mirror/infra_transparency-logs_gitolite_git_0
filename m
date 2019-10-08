@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Tue, 08 Oct 2019 00:05:24 -0000
-Message-Id: <160435482425.22617.8228106910881987344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Tue, 08 Oct 2019 00:31:18 -0000
+Message-Id: <160435482436.22617.8634144082198481765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for-next/kspp
-    old: 0000000000000000000000000000000000000000
-    new: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
+  - ref: refs/heads/fixes
+    old: da6221f246f94216d9f3ae82d539868695886b5b
+    new: b8d5e105ebbf2e3e314cb79b67733bd998df6039
