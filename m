@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Tue, 08 Oct 2019 09:09:22 -0000
-Message-Id: <160435484073.22617.13115686479400413321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Tue, 08 Oct 2019 09:27:45 -0000
+Message-Id: <160435484084.22617.17193866157851041457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/fixes
-    old: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
-    new: 747125db6dcd8bcc21f13d013f6e6a2acade21ee
+  - ref: refs/heads/master
+    old: 34a4c95abd25ab41fb390b985a08a651b1fa0b0f
+    new: 503c9addef613c872679e24fc8a78f3febeb5a08
