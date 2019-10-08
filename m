@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 08 Oct 2019 20:05:19 -0000
-Message-Id: <160435485184.22617.2171456409269356264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Tue, 08 Oct 2019 20:12:06 -0000
+Message-Id: <160435485195.22617.1141857823312910263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: kuba
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/ssbs-v4.14-stable
-    old: 8e464563009fd4e8a1286c1f28044752ddaaf242
-    new: f74a487be929aaab4b559abc28d2e891a34c078d
+  - ref: refs/heads/master
+    old: f9867b51d268d6fabcc4477d877f04aaad9299ae
+    new: 11fc7d5a0a2d458cae8ce5d5ee3ebfdabe2cb35a
