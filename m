@@ -1,37 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 08 Oct 2019 05:59:44 -0000
-Message-Id: <160435483879.22617.16626491032504050116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Tue, 08 Oct 2019 06:22:51 -0000
+Message-Id: <160435483889.22617.18005327048828731854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/tags/v3.16.75
-    old: 0000000000000000000000000000000000000000
-    new: 63005d63b5197d3404baf94382c0bc81b14e0ef2
-  - ref: refs/tags/v4.14.148
-    old: 0000000000000000000000000000000000000000
-    new: fde52b820c9cf36fb72a9c7ac338094a8556539f
-  - ref: refs/tags/v4.19.78
-    old: 0000000000000000000000000000000000000000
-    new: 31838e690dde9eb28e14fe56bc5932f1601819c3
-  - ref: refs/tags/v4.4.196
-    old: 0000000000000000000000000000000000000000
-    new: f6b21ea0c8f30eb4233acdf94c30ddac5518d35d
-  - ref: refs/tags/v4.9.196
-    old: 0000000000000000000000000000000000000000
-    new: 2359064290bf0148c79cc0eb32e0506ed585dae6
-  - ref: refs/tags/v5.2.20
-    old: 0000000000000000000000000000000000000000
-    new: 0579246ca97190dbb9faf377d64efd6c52fcface
-  - ref: refs/tags/v5.3.5
-    old: 0000000000000000000000000000000000000000
-    new: 52020d3f66337a0672724510155e1cd963648ea1
-  - ref: refs/tags/v5.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a09a4100c0de95f0c617c7ed2f4b8b45271cd4d5
+  - ref: refs/heads/for-greg/4.14-5
+    old: f008fbeba2e9ad61c9f0ce85390d4025dfc496e8
+    new: 2752ffb6881256ab330301e7834be9011927c088
+  - ref: refs/heads/for-greg/4.19-5
+    old: db89a99fcf25ea78cd7646326f0633bd0a6d3213
+    new: 6a0d7663870fdbf01730fab509e0c2aed1349a24
+  - ref: refs/heads/for-greg/4.4-5
+    old: 165bb212da4dc6ff44f369504ce667082a746d13
+    new: c367f1ecf9cdc9e685823cc51c1d13513a4be0e5
+  - ref: refs/heads/for-greg/4.9-5
+    old: 7e7f9a3d787c3c23e40d4973bb5cb90ee882cfa5
+    new: dfb98db1cb6501e2a068bbe5f5848f87486b317f
+  - ref: refs/heads/for-greg/5.2-5
+    old: 0caace6d0cd9c5fd459e8a4786028041d595ca58
+    new: 1f4680104f54590bc5818dbf53ba3883445ac95d
+  - ref: refs/heads/for-greg/5.3-5
+    old: f5ce204e493306f2f7e109c5e1df21fad6c80b71
+    new: c831d1fdff86ab137790aefb1b744bfeb219371b
