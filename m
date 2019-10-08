@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 08 Oct 2019 11:20:19 -0000
-Message-Id: <160435484342.22617.11847462041056335392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Tue, 08 Oct 2019 11:23:20 -0000
+Message-Id: <160435484354.22617.5875761832171741805@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/fuzzing/5.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: c6cd116e61fad35f1ea55e75125d15f9b5e6877e
+  - ref: refs/heads/master
+    old: c1ce20e56e81bffa48209793754001fc7afff7a5
+    new: aa95e90b2c638f1ca6647d12b2d1b18284428f9c
