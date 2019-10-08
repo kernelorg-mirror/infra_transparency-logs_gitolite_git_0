@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 08 Oct 2019 15:10:53 -0000
-Message-Id: <160435484728.22617.12508307726239396105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 08 Oct 2019 15:13:17 -0000
+Message-Id: <160435484738.22617.8833359660348163402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/ssbs-v4.19-stable
-    old: 0ac58a5bae043b6ff948139d250872e7c68329ca
-    new: e6da75d1b3b73da93a3d32bafffeb5cf46972871
+  - ref: refs/heads/staging-testing
+    old: 53eb81706461fb2ecfbb3ad76d4402327d2d7ea6
+    new: d76c3db8338b3b823e1a3baf2beccf7b5fc6a767
