@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 08 Oct 2019 13:17:47 -0000
-Message-Id: <160435484598.22617.3565081705520092361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 08 Oct 2019 13:39:38 -0000
+Message-Id: <160435484608.22617.15412647827209457656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/clone3_reset_signals
-    old: 0000000000000000000000000000000000000000
-    new: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
+  - ref: refs/heads/master
+    old: ca2f5a8160f213f40649f1b4e014ea78fad6e756
+    new: c9a7e6e4ecbaf93ab31a0a1810fdf72b34477e63
+  - ref: refs/heads/wip-luks2
+    old: ca2f5a8160f213f40649f1b4e014ea78fad6e756
+    new: c9a7e6e4ecbaf93ab31a0a1810fdf72b34477e63
