@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 09 Oct 2019 16:32:43 -0000
-Message-Id: <160435486955.22617.15260191110568023845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+Date: Wed, 09 Oct 2019 16:34:38 -0000
+Message-Id: <160435486963.22617.3187186171358410961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: andy
+repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
 changes:
-  - ref: refs/heads/master
-    old: cc7808d94b8d4d0dcbe84d9cd589ead09524eeae
-    new: 0a9f51931637b0f5223c4ccf40759c119f514873
+  - ref: refs/tags/intel-gpio-v5.4-2
+    old: 0000000000000000000000000000000000000000
+    new: 77e26b278d5341a818cbea947f90af4f1106600e
