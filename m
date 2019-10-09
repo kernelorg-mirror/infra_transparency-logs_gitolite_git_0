@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Wed, 09 Oct 2019 07:53:51 -0000
-Message-Id: <160435485717.22617.7301094372853362583@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Wed, 09 Oct 2019 07:57:03 -0000
+Message-Id: <160435485727.22617.9818618230240695504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/testing
-    old: ac2a800bb4cae7f8a343b6be13d8fde1cb5f9964
-    new: 1f909730407d3462a0b1f96ede107d31f99bad57
+  - ref: refs/heads/for-next
+    old: be82ab1a942d6558cd5471596072a54905405fba
+    new: 195fa3f34b02f647b6285534a4d4e886900ecee1
