@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 09 Oct 2019 14:09:28 -0000
-Message-Id: <160435486720.22617.4852049219529037280@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Wed, 09 Oct 2019 14:11:03 -0000
+Message-Id: <160435486730.22617.14383979317867730806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/arm64-poly1305
-    old: d2667bb1195c3cbde12ce6742db97884f51fffdd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/gcm-wip
-    old: d72c08d483380357ada06c73492300e5cc9d8b2f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pending
+    old: b0a4e053f99ce492c6e4f3d5726fc39cf6f34934
+    new: f04fbc20e28ebf7a2cf64364d495a5caabc26ccf
