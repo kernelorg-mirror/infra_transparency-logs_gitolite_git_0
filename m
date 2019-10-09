@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Wed, 09 Oct 2019 13:49:51 -0000
-Message-Id: <160435486698.22617.14675005437231039301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 09 Oct 2019 14:01:20 -0000
+Message-Id: <160435486709.22617.13030192195209556954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/debugfs_namespaces
-    old: 467310d7657050ecb58ec7505be3d66221ac3f41
-    new: 3cb1c80afa52d687238ee7b66cd1794479aa6c8f
+  - ref: refs/heads/auto-latest
+    old: 80bb240ac08b3475cb9d82d4aff1f921e0a284a4
+    new: 7d698727fda5dc4fa0d8e00a92fdc0b01049fbe4
+  - ref: refs/heads/master
+    old: c40c760149d42c6b927bf5c18fa7905930f61c08
+    new: 7d698727fda5dc4fa0d8e00a92fdc0b01049fbe4
