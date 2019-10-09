@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 09 Oct 2019 04:24:16 -0000
-Message-Id: <160435485570.22617.1552686625025541146@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Wed, 09 Oct 2019 04:54:25 -0000
+Message-Id: <160435485578.22617.13643967480424671792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/master
-    old: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
-    new: e3280b54afed870d531571212f1fc375df39b7d2
+  - ref: refs/heads/testing
+    old: 5374d99ba41893b4bb1ddbe35a88b1f08e860903
+    new: 4361f5b6118ad77872f54f813321aa4905a7e9c1
