@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Wed, 09 Oct 2019 10:50:26 -0000
-Message-Id: <160435486110.22617.7722018646799868042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 09 Oct 2019 10:52:49 -0000
+Message-Id: <160435486118.22617.10695287634496172997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 2728dd9beba304e377391650497f145292987f69
-    new: fae7992b9fc7066df86ecebde42dee3ce0df148d
+  - ref: refs/heads/ssbs-v4.14-stable
+    old: 7a1bf143390634a211982c49a4ff94750c9294fd
+    new: c9b717f3327aed0b19def57fd234d6d686adc095
