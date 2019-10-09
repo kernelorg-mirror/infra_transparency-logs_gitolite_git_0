@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 09 Oct 2019 19:33:12 -0000
-Message-Id: <160435487306.22617.7156536935383415526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 09 Oct 2019 19:44:48 -0000
+Message-Id: <160435487314.22617.11685746624584510814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: beca75830c33b986251a8496b7bd988155402f69
-    new: e39bb6bfa058de6bf0506cb6f0afe2e9967cf287
+  - ref: refs/heads/clone3_extensions
+    old: 0000000000000000000000000000000000000000
+    new: 7d08fe5f52f507381f6d89368983036b551d19ec
