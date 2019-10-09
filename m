@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Wed, 09 Oct 2019 11:07:05 -0000
-Message-Id: <160435486126.22617.7298808371692848563@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 09 Oct 2019 11:07:36 -0000
+Message-Id: <160435486137.22617.11452770485476889114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/edac-for-next
-    old: f05390d30e20cccd8f8de981dee42bcdd8d2d137
-    new: 9816b4af4351bf9d33c2e635b6f14327823a9c2a
+  - ref: refs/heads/queue
+    old: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
+    new: f0574a1cea5b66b06fc7d81948f732d54ab8e236
