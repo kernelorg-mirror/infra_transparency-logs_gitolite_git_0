@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Wed, 09 Oct 2019 11:37:37 -0000
-Message-Id: <160435486159.22617.10388577675061289726@gitolite.kernel.org>
+Date: Wed, 09 Oct 2019 11:39:21 -0000
+Message-Id: <160435486169.22617.6189815478133582050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: brauner
 repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/taskstats_syzbot
-    old: a0eb41efef3b0cc5f03cdb7877b464659a34cce3
-    new: 860c28008a67648b1582237256ce5d21dd581676
+  - ref: refs/heads/copy_struct_from_user
+    old: 464729e3d3a5488f72789c7274769aef858fdd91
+    new: c90012ac85c24547e5c3468ef00aabf44aa7332d
