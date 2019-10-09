@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Wed, 09 Oct 2019 00:28:54 -0000
-Message-Id: <160435485440.22617.12334414281287737052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Wed, 09 Oct 2019 00:38:20 -0000
+Message-Id: <160435485447.22617.1238471139381796596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/master
-    old: 11fc7d5a0a2d458cae8ce5d5ee3ebfdabe2cb35a
-    new: 48423dd7e683dadcfacc2bfb3bc0e57e7c8b9cb2
+  - ref: refs/heads/drivers-for-5.5
+    old: b1d522443b4b000974e48f27d4ee77dbfc67962d
+    new: 89da2ba947b1080199f4a6413686569a75fc2e7d
