@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Thu, 10 Oct 2019 10:44:10 -0000
-Message-Id: <160435488195.22617.1678026503296760923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 10 Oct 2019 10:46:07 -0000
+Message-Id: <160435488202.22617.11230305092785201328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/cpufreq/ti/oppv2
-    old: 0000000000000000000000000000000000000000
-    new: 09865094536c759d84aa0b9ce9a27ffed1f2bd9e
+  - ref: refs/heads/usb-linus
+    old: 93ddb1f56ae102f14f9e46a9a9c8017faa970003
+    new: ebb2fe57a51c630e0f852becbbdd295ad5d60514
