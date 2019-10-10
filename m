@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Thu, 10 Oct 2019 10:49:46 -0000
-Message-Id: <160435488217.22617.14198406200926742566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 10 Oct 2019 11:03:23 -0000
+Message-Id: <160435488226.22617.8916292123921941305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/erofs-experimental
-    old: 26e7cdc684895f90bf60f037c3ca0a197b8ea479
-    new: 6b42c3370e83f9d7b350b53fd07b34c2441be46d
+  - ref: refs/heads/staging-testing
+    old: 161ca4c0feeb983245e40355d9eb1101529326a8
+    new: d13cf9eae44414120e67d83229d981408c5ddafa
