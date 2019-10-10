@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Thu, 10 Oct 2019 08:17:27 -0000
-Message-Id: <160435488019.22617.17763598803282906060@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Thu, 10 Oct 2019 08:34:21 -0000
+Message-Id: <160435488027.22617.17683215773124644909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/testing
-    old: 096949e966325e0c602821b175853a6f260b05b0
-    new: 07be0319976deca19f037e6f22913fe010cb8f92
+  - ref: refs/heads/linux-4.4.y
+    old: c61ebb668f2ce3c22d1cfe6df28bd3198eabbdd7
+    new: c03a561a29698dec1e1dba6ac96ea4a46d7ee18e
