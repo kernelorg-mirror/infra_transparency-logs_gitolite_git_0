@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Thu, 10 Oct 2019 17:03:14 -0000
-Message-Id: <160435488837.22617.2980207804047914630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Thu, 10 Oct 2019 17:03:40 -0000
+Message-Id: <160435488847.22617.15135490615998328936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
-  - ref: refs/heads/next
-    old: 7a03bc4893f58702b5adf96377c60574662ea16e
-    new: 544c0ad85424ab73c7f2e8179eb2cc5f4ffbd78a
+  - ref: refs/heads/testing
+    old: 8b2988f5db12c82a564f8411e0fcaaac809c6579
+    new: e8855e78c39489d5a448ed47515264f3b8192588
