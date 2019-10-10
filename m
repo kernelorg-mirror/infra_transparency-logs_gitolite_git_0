@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
-Date: Thu, 10 Oct 2019 17:29:15 -0000
-Message-Id: <160435488894.22617.8133215868413042302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Thu, 10 Oct 2019 17:29:20 -0000
+Message-Id: <160435488901.22617.13021222097429036700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/hyperv/linux
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/tags/hyperv-fixes-signed
-    old: df3e838c270cff0f845a3b620b609150a974b830
-    new: a6e19747c985958acf47ac3c6ad16c5d620bd014
+  - ref: refs/heads/master
+    old: c6c61c5c68e38d3d8163cb035052e0dff2906ed7
+    new: 3345a7a76e773ceba1334759e25b35e6d656fb34
