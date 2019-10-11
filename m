@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Fri, 11 Oct 2019 07:13:56 -0000
-Message-Id: <160435489728.22617.1986389796270502410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 11 Oct 2019 07:30:38 -0000
+Message-Id: <160435489736.22617.12147654116240969560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/wireless/iwd
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/tags/0.22
-    old: 0000000000000000000000000000000000000000
-    new: 2c6addfe0b8bb97d5390e93a8fa21bb343f3415a
+  - ref: refs/heads/wireguard-crypto-library-api-v3
+    old: d795966b9c7e6c02c38da120649c443f8fa92d2f
+    new: 537479f5f35466c0e3c049690a16ebcf332347ff
