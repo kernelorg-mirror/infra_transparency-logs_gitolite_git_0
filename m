@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 11 Oct 2019 11:19:32 -0000
-Message-Id: <160435490083.22617.10862214679160128078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Fri, 11 Oct 2019 11:22:07 -0000
+Message-Id: <160435490091.22617.16616995833826726196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
   - ref: refs/heads/master
-    old: 7de2dc676d45315d24dbd196c3c9f74c52a79bba
-    new: 1e9422c573d831bbc212fa64d8e0f12391f8344e
+    old: d14526f58296505bc7726a5a99c3375a62473f1c
+    new: 5a12b4e005dcac320ba67b0a8a24780ef632f9a6
+  - ref: refs/heads/next
+    old: aca0770d9702b007a9dc8d5ec5adc2f6df5c5c01
+    new: f26f3d76dbb52bc2ae8cae22258be571826bb284
