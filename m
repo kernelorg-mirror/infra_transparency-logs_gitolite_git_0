@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Fri, 11 Oct 2019 11:57:58 -0000
-Message-Id: <160435490203.22617.391251956507233772@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Fri, 11 Oct 2019 11:59:14 -0000
+Message-Id: <160435490215.22617.13048851865340914933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/testing
-    old: 3fb21ef360738f6ef166cb75c269dd4feaa594af
-    new: 96c6d44c42cf93a036a56ef16571845aa8be2888
+  - ref: refs/heads/debugfs_namespaces
+    old: d036a09de5402549174b5cee6a01d6ad7f3bd19b
+    new: 419c04202f02459628ebb1c3325cdce1d6dceb7f
