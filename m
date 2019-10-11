@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 11 Oct 2019 11:28:17 -0000
-Message-Id: <160435490120.22617.15982863755545617370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Fri, 11 Oct 2019 11:32:55 -0000
+Message-Id: <160435490131.22617.14500974126749374938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/wireguard-crypto-library-api-v3
-    old: 537479f5f35466c0e3c049690a16ebcf332347ff
-    new: 34a58be82a05bf29c9e0c22a920b727de0e3048c
+  - ref: refs/heads/flexcan
+    old: d9aaef1c69cdcdae9b8d3cd64eed7b462ac0393e
+    new: d01f358aeb360d6b7c3b5a997333ec70195ff1d0
