@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Fri, 11 Oct 2019 16:37:58 -0000
-Message-Id: <160435490788.22617.4235530490280900438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Fri, 11 Oct 2019 16:42:10 -0000
+Message-Id: <160435490796.22617.15584733514910016223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/notes/signatures/tar
-    old: e8c4e38f6a53183300d930cdf97e3b7100f38874
-    new: eaab38e0f158db10223a8e83b538640a270b7da3
+  - ref: refs/heads/dev/blake2b-v4
+    old: 0000000000000000000000000000000000000000
+    new: 18e554eeb260937de67871b81737430d9397cbac
