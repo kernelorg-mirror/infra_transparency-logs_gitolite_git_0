@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Fri, 11 Oct 2019 12:14:15 -0000
-Message-Id: <160435490277.22617.10542179414907153551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Fri, 11 Oct 2019 12:25:00 -0000
+Message-Id: <160435490284.22617.4422474203112306728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/testing
-    old: dbc433b57efbe29ad8c9e96a614a7b2543f137fb
-    new: 04910e267b2da9723f4b675b71e81359894a7b1f
+  - ref: refs/heads/clear_tt_fix
+    old: 0000000000000000000000000000000000000000
+    new: bc4801b5d2ac7ecc42e60b7bdd8bc5a80c1fb057
