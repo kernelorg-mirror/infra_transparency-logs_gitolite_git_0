@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-test
-Date: Fri, 11 Oct 2019 10:22:31 -0000
-Message-Id: <160435490024.22617.7174900153068388717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Fri, 11 Oct 2019 10:24:45 -0000
+Message-Id: <160435490031.22617.17217466935274428004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-test
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/test-demo-ignore
-    old: 0000000000000000000000000000000000000000
-    new: b92a7e065a5081a92411993f7b1f4fe7337ab908
+  - ref: refs/heads/for-linus
+    old: c3ab349dc42f72efb7fb8d4564b0c6af5d406989
+    new: 6735ab500b8915182127a9030f04683b8f8b1431
