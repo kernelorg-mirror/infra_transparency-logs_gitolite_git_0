@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
-Date: Fri, 11 Oct 2019 11:46:57 -0000
-Message-Id: <160435490182.22617.17145734835899372142@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Fri, 11 Oct 2019 11:57:51 -0000
+Message-Id: <160435490192.22617.6621353719773675637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: boqun
-repo: pub/scm/linux/kernel/git/boqun/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/arm64-hyperv
-    old: ee3f0bed226b23e596f113afca8236ee9fb43bc8
-    new: cdcc1c48950ef55ab6ee24a4a1913245dc8cb8c2
+  - ref: refs/heads/master
+    old: 056ddc38e94105a7ee982ca06cc19448fc927f6f
+    new: 41441d85b671ee8d096e8a316dc8e072c210a62f
