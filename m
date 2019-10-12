@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 12 Oct 2019 11:53:26 -0000
-Message-Id: <160435493870.22617.2710425262318743180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Sat, 12 Oct 2019 12:10:26 -0000
+Message-Id: <160435493880.22617.1293030754083643692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: hauke
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/efi-urgent-for-linus
-    old: cbd32a1c56e36fedaa93a727699188bd3e6e6f67
-    new: be59d57f98065af0b8472f66a0a969207b168680
+  - ref: refs/heads/linux-4.19.y
+    old: 354501daefdf4105f859fc2009033cd6a24b57c0
+    new: 0c303298c748675b4ba3c815e73983d85beacba6
+  - ref: refs/tags/v4.19.79-1
+    old: 0000000000000000000000000000000000000000
+    new: 829238f2e9cd802eb5579a0089cec0ba8ed386f1
