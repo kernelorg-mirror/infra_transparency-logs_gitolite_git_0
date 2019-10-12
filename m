@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Sat, 12 Oct 2019 10:11:01 -0000
-Message-Id: <160435493762.22617.82287007003892340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Sat, 12 Oct 2019 10:18:01 -0000
+Message-Id: <160435493768.22617.561107620292111880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: gor
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/pidfd_fdinfo
-    old: a3615c3b6eb694cb49a8cd6bd43d2acb5c6ab62c
-    new: c03de55d7e2669042d451c92f37f1f511cddc305
+  - ref: refs/tags/s390-5.4-4
+    old: 0000000000000000000000000000000000000000
+    new: 4dbd4e84df9b2d5c9c2bb48c06d7b5782549ab27
