@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Sat, 12 Oct 2019 15:38:52 -0000
-Message-Id: <160435494046.22617.12446759166537948201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Sat, 12 Oct 2019 15:52:22 -0000
+Message-Id: <160435494053.22617.17575409235388984708@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/master
-    old: f4e1708bff8077aa3aba55fdb0de823e3d358be1
-    new: 55ba43e7a2eda0cb7436d803b234ef354b0332e2
+  - ref: refs/heads/pending
+    old: 1dce7eb37333a5e1b155a381d8b517c5e2d2bc39
+    new: ab63f52cd8142042a4f8870259e4f2519e0e28c9
+  - ref: refs/tags/iwlwifi-next-sent-for-review-2019-10-12
+    old: 0000000000000000000000000000000000000000
+    new: ab63f52cd8142042a4f8870259e4f2519e0e28c9
