@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Fri, 11 Oct 2019 23:07:59 -0000
-Message-Id: <160435493500.22617.6569379916477337291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Sat, 12 Oct 2019 00:01:36 -0000
+Message-Id: <160435493508.22617.14825693967383223840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/linux-5.3.y
-    old: 0000000000000000000000000000000000000000
-    new: 9c79b1d3e551d6d35ab28627b3d6d3d232c5faef
-  - ref: refs/tags/v5.3.6-1
-    old: 0000000000000000000000000000000000000000
-    new: 3da937e4bab65ff7838ff51bf5536a9a3be83c16
+  - ref: refs/heads/dev
+    old: 6a61ce1450c542d66fde1cdfc34fa39223beb710
+    new: a95eba6c5549a90056af72db1639284906f4ee7f
