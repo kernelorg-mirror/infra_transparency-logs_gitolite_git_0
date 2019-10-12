@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Sat, 12 Oct 2019 09:49:55 -0000
-Message-Id: <160435493747.22617.11054172006492158612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Sat, 12 Oct 2019 09:56:25 -0000
+Message-Id: <160435493755.22617.14611860811830806487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/perf/map_shared
-    old: eba05cea7b3278cc2b17204818175a30dbf20a17
-    new: 929335d8f17c1e1e011f449f3f5de3fa2eea9e1f
+  - ref: refs/heads/pending
+    old: 8ee9fca7dc89ddf10e4eaa07e595517c01201228
+    new: 1dce7eb37333a5e1b155a381d8b517c5e2d2bc39
