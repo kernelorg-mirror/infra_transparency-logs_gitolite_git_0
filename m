@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sun, 13 Oct 2019 18:34:04 -0000
-Message-Id: <160435494852.22617.6460051194700202475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Sun, 13 Oct 2019 19:31:50 -0000
+Message-Id: <160435494863.22617.12171995877329876538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/master
-    old: cb0ce18aaf4c08f1c5c60d8a09fcba34f63f6f51
-    new: 7e0d15ee0d8ba28a41ed02c8d2c1c17124b13234
+  - ref: refs/heads/arm-locking-v2
+    old: c6339276cd4a34957bd9ba40e0a415c8755b54aa
+    new: 6d18461b24ceaa7a73d0c15eb45a4e7f91ceaf66
