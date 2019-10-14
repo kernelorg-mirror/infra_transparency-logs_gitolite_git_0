@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
-Date: Mon, 14 Oct 2019 18:27:05 -0000
-Message-Id: <160435496463.22617.6213798600544174246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 14 Oct 2019 18:28:14 -0000
+Message-Id: <160435496474.22617.10552088736728215084@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/utils/kernel/ndctl/ndctl
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/pending
-    old: b167536a6c7f5dfbd76bd61cbbb04733ab2a572f
-    new: 7438ce43d0371a3b90f333a93a85dcfa2799b4d9
+  - ref: refs/heads/dev-queue
+    old: 65fc77dd62e0ee2daaf6d5696f007a51814a084e
+    new: f97d710e82808f754875050cc5c3d3bc25c76731
