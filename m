@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Mon, 14 Oct 2019 04:58:59 -0000
-Message-Id: <160435495025.22617.11591561384075989415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Mon, 14 Oct 2019 05:00:34 -0000
+Message-Id: <160435495034.22617.14633317005776709531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,17 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/fixes
-    old: d1abaeb3be7b5fa6d7a1fbbd2e14e3310005c4c1
-    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-  - ref: refs/heads/master
-    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
   - ref: refs/heads/next
-    old: dfcff3f8a5f18a0cfa233522b5647c2e6035fcb5
-    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+    new: 6735ab500b8915182127a9030f04683b8f8b1431
   - ref: refs/tags/v5.3
     old: 0000000000000000000000000000000000000000
     new: 4dba490412e7f6c9f17a0afcf7b08f110817b004
+  - ref: refs/tags/v5.3-rc1
+    old: 0000000000000000000000000000000000000000
+    new: cc8d7c0499f1b15ae71a54981dd1b441888b0e08
   - ref: refs/tags/v5.3-rc2
     old: 0000000000000000000000000000000000000000
     new: d450c62c027d1e6c171e3ac86011c226e396d2cf
@@ -44,12 +41,3 @@ changes:
   - ref: refs/tags/v5.3-rc8
     old: 0000000000000000000000000000000000000000
     new: ed9a681803ae0aac98b7932541dde8f17e3da543
-  - ref: refs/tags/v5.4-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 24cb7d7282e06bdeced7f657dff650d3e02f5716
-  - ref: refs/tags/v5.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a09a4100c0de95f0c617c7ed2f4b8b45271cd4d5
-  - ref: refs/tags/v5.4-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 3ad6a0c75d5b889c3c010429d4a7c985ff7a0da9
