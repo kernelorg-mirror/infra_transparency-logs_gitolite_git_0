@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 14 Oct 2019 13:42:32 -0000
-Message-Id: <160435495821.22617.74103409593043606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 14 Oct 2019 13:42:50 -0000
+Message-Id: <160435495830.22617.9286019505506358850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/debugfs_namespaces
-    old: e3c1e9a7108aa3b2fa24e69e94a3632e4d812773
-    new: a2690e52372eb889cb6ef6e5f9fd454ce8c0bd70
+  - ref: refs/heads/staging-linus
+    old: 4f5cafb5cb8471e54afdc9054d973535614f7675
+    new: 153c5d8191c26165dbbd2646448ca7207f7796d0
