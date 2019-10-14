@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 14 Oct 2019 10:29:02 -0000
-Message-Id: <160435495509.22617.17595083646693884372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Mon, 14 Oct 2019 10:50:16 -0000
+Message-Id: <160435495520.22617.6495821563338692187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 594258c4b4140326bc2207fdcc2a489eefa92b57
-    new: f3be5df95c54847457df8021df46ba3102ecd0dc
+  - ref: refs/heads/fuzzing/5.4-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 38d426dba191a152f787d4be28f0ee579d5a8aa4
