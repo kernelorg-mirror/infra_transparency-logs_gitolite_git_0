@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Mon, 14 Oct 2019 13:41:48 -0000
-Message-Id: <160435495814.22617.7867499995569838983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 14 Oct 2019 13:42:32 -0000
+Message-Id: <160435495821.22617.74103409593043606@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: 55ba43e7a2eda0cb7436d803b234ef354b0332e2
-    new: 5e2a748d93c8df4d7aec7db2f405b5f5cf6cd5e5
+  - ref: refs/heads/debugfs_namespaces
+    old: e3c1e9a7108aa3b2fa24e69e94a3632e4d812773
+    new: a2690e52372eb889cb6ef6e5f9fd454ce8c0bd70
