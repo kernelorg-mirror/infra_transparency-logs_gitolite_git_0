@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Mon, 14 Oct 2019 11:47:09 -0000
-Message-Id: <160435495669.22617.17759803161203528765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 14 Oct 2019 12:04:54 -0000
+Message-Id: <160435495675.22617.797087367244932621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/experimental
-    old: 5b37e1cf567a2465f0fc9622666af515eb057f6a
-    new: 567b72b7224b89b54723e9b62ab4b4d3deefddc5
+  - ref: refs/heads/for-5.5
+    old: c173dba44c2d2ec2adaa4e607e9729b74236bd57
+    new: 8a3ab38c36926ddbda3d2a3086c0a741fa175cff
