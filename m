@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 15 Oct 2019 22:33:17 -0000
-Message-Id: <160435499217.22617.11974096637894031721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 15 Oct 2019 22:50:02 -0000
+Message-Id: <160435499224.22617.4085788407096227536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/v5.4-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 24cb7d7282e06bdeced7f657dff650d3e02f5716
+  - ref: refs/heads/for-5.5/io_uring
+    old: a0908ae19763d911014adb5cb67b19266a2645cf
+    new: 867570bdead299e07e13b1bfb3277d0f07591fce
