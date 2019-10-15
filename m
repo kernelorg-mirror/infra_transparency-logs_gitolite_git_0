@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/openfirmware
-Date: Tue, 15 Oct 2019 12:56:06 -0000
-Message-Id: <160435497914.22617.6826586179412191028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 15 Oct 2019 13:03:30 -0000
+Message-Id: <160435497923.22617.9987745527080908495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/openfirmware
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/lr/olpc-xo4
-    old: 0000000000000000000000000000000000000000
-    new: 5e006a3afa3855f978d42976bb1dbf4c59ed66f7
+  - ref: refs/heads/pending-ath11k
+    old: 727f4796623292eb33ce560a3e25ba0040d17871
+    new: 4dc613aeef4243ee4053972656f6932b5f6a614c
