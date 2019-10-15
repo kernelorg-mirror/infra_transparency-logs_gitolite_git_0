@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Tue, 15 Oct 2019 10:46:35 -0000
-Message-Id: <160435497733.22617.8477412302567897443@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 15 Oct 2019 11:04:52 -0000
+Message-Id: <160435497742.22617.6147315578955334162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/fixes
-    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-    new: 0f8c0f8a7782178c40157b2feb6a532493cbadd3
+  - ref: refs/heads/cmm/3dclu
+    old: 11f2e4f5a5c826faa072b8a11a860b2f1354d830
+    new: a29ff8ebc19a32af2d6e0055ef0ce95232d5cef5
