@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Tue, 15 Oct 2019 13:05:31 -0000
-Message-Id: <160435497931.22617.16381161415776908119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Tue, 15 Oct 2019 13:17:28 -0000
+Message-Id: <160435497938.22617.9788885008725435447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/pci/meson
+  - ref: refs/heads/edac-urgent
     old: 0000000000000000000000000000000000000000
-    new: 4dcdcdc01551b7e1216aab6fdcb66e33cd02868d
+    new: 5064a0813fe8bdfacf2cc53839055ff556887d0f
