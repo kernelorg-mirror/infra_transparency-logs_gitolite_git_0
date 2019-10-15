@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/song/md
-Date: Tue, 15 Oct 2019 18:45:50 -0000
-Message-Id: <160435498636.22617.13225205847666942207@gitolite.kernel.org>
+Date: Tue, 15 Oct 2019 18:46:20 -0000
+Message-Id: <160435498643.22617.531077654518397572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: song
 repo: pub/scm/linux/kernel/git/song/md
 changes:
-  - ref: refs/heads/md-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 15899e7fdde70ac26d38dd8edcb2e3c3b2652ca9
+  - ref: refs/heads/md-next
+    old: 54390573a32d4e66f5274ef0ff9ef3d40c9c001a
+    new: fa0eae5ce3f617f5a6ed078ee8e84dc89f077c18
