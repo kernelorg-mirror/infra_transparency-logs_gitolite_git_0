@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
-Date: Tue, 15 Oct 2019 07:38:56 -0000
-Message-Id: <160435497515.22617.9410632213126044234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 15 Oct 2019 08:28:21 -0000
+Message-Id: <160435497526.22617.3324601264124324818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: de7d5a2bfcaa1cb5f62d5bb4dfbbb066ff7dd06e
-    new: 4f5cafb5cb8471e54afdc9054d973535614f7675
+  - ref: refs/heads/bleeding-edge
+    old: 872675b4b749bd9369f8e1f7110992e5e0828d6b
+    new: 059ccbb9ba4f2f01eb930232de026e4363f9e52b
+  - ref: refs/heads/linux-next
+    old: 40b344a78507d7ffa73ffe83350b86c0cd78396f
+    new: 059ccbb9ba4f2f01eb930232de026e4363f9e52b
+  - ref: refs/heads/testing
+    old: 40b344a78507d7ffa73ffe83350b86c0cd78396f
+    new: 059ccbb9ba4f2f01eb930232de026e4363f9e52b
