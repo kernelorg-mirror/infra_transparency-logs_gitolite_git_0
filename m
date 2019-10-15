@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 15 Oct 2019 20:45:10 -0000
-Message-Id: <160435498907.22617.17127743612908089998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/pgpkeys
+Date: Tue, 15 Oct 2019 20:46:07 -0000
+Message-Id: <160435498919.22617.14925319988274886295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: mricon
+repo: pub/scm/docs/kernel/pgpkeys
 changes:
-  - ref: refs/heads/queue-next
-    old: d0ea05ce532f244242bab0350a9336e33d9f29d9
-    new: 16651d92141b136cf2da96262bda507fb7e07b38
+  - ref: refs/heads/master
+    old: b2eb77e668479290004e2c6b35ad24d746d837c3
+    new: 2e045d8725cb2ec923a9bc297d032949e781e44e
