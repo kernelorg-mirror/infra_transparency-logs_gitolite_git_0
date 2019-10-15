@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 15 Oct 2019 11:13:04 -0000
-Message-Id: <160435497765.22617.10189560464544714019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Tue, 15 Oct 2019 11:13:11 -0000
+Message-Id: <160435497777.22617.4784934578460190130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/for-linus
-    old: c04d019ea6fffa89c8b6c04bee9f147b8c122055
-    new: 09ee9e1664ba3d73d1a585fbe8a158aafa8060bb
-  - ref: refs/heads/for-next
-    old: c274c845f10378a8fa971afc24ed1f4e36b155fd
-    new: 11724a5ec0d9d998a00242772218fbc545104e50
+  - ref: refs/heads/pci/aardvark
+    old: c0f05a6ab52535c1bf5f43272eede3e11c5701a5
+    new: 7fbcb5da811be7d47468417c7795405058abb3da
