@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Wed, 16 Oct 2019 17:00:42 -0000
-Message-Id: <160435500661.22617.7238915812077253964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Wed, 16 Oct 2019 17:01:41 -0000
+Message-Id: <160435500672.22617.3634379868046203019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/v5.5/dt64
-    old: ea84ce5d6b3b912dfd670933484eee0ea02028e8
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/testing
+    old: cd376943ac255b0b0b299307c12f6bdb28b825a2
+    new: a0f75549be0e5e8988a9be84b839d082629e159a
