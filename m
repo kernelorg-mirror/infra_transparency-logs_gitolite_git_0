@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Wed, 16 Oct 2019 12:13:25 -0000
-Message-Id: <160435500004.22617.738741234413909508@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 16 Oct 2019 12:24:15 -0000
+Message-Id: <160435500013.22617.7192180373629151111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/for-next
-    old: 4f5cafb5cb8471e54afdc9054d973535614f7675
-    new: 09eae66f032078cf4f252c9989bc26689784e09b
+  - ref: refs/heads/master
+    old: 8eb8443709cc7636c57ecb203acedc8e47bc772e
+    new: 0b27b1d315e9d1e6edd0c5eadbd2010abd1746cd
