@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Wed, 16 Oct 2019 19:26:28 -0000
-Message-Id: <160435501047.22617.15379770205455257592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 16 Oct 2019 19:31:13 -0000
+Message-Id: <160435501057.22617.14787262973806213731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: d2438fe1ba0c379a50bcd01bd310c7a310242ca6
-    new: 8a914171ac633ad4b88ac704b6a5693c2e2e6164
+    old: 8812296c864ad96ba0c9f238b21ca1e59f0f3e2a
+    new: 12f29e685c99c90622b2cd4c6af4b3708a0df730
