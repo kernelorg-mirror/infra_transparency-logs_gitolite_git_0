@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Wed, 16 Oct 2019 18:15:41 -0000
-Message-Id: <160435500879.22617.12273873913038260547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
+Date: Wed, 16 Oct 2019 18:34:56 -0000
+Message-Id: <160435500888.22617.15174090527676613034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
 changes:
-  - ref: refs/heads/testing
-    old: a0f75549be0e5e8988a9be84b839d082629e159a
-    new: 124d92b700811381a477ca6b38d1c98417894f0e
+  - ref: refs/heads/master
+    old: 68d19d7d995759b96169da5aac313363f92a9075
+    new: bd74708cd979f4934f0744055ce3b47da68733ce
