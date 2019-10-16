@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 16 Oct 2019 05:11:28 -0000
-Message-Id: <160435499610.22617.6073081497686328297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Wed, 16 Oct 2019 05:59:37 -0000
+Message-Id: <160435499618.22617.6228035116751374630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: pjw
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/next
-    old: 75c0f4853af2bb694809b26e5840ced649a83e49
-    new: 2c448f1149eea4c1b4cac8f25f65832df3310c2f
-  - ref: refs/heads/pu
-    old: a7144d4bc5ab58f306a1e5c73b27196fb999a63d
-    new: 036c09fa6d8c91c521ac1aeb666bedbb5edcdea2
+  - ref: refs/heads/fixes
+    old: 4c8eb19cf9dc5fcc489757acbf93be90baf25848
+    new: c6cc17088be607d27cb8e298641eb9fe73648fe3
