@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Wed, 16 Oct 2019 05:07:18 -0000
-Message-Id: <160435499593.22617.16684037555240775327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
+Date: Wed, 16 Oct 2019 05:06:55 -0000
+Message-Id: <160435499601.22617.3353853851653850786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next-history
 changes:
-  - ref: refs/heads/next
-    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-    new: 2948d192169356b9361331a62e09bae5219a37f4
+  - ref: refs/heads/master
+    old: 0e9d28bc6c81f47f94979ec7d0ab6ac42345fcee
+    new: 78662bffde37ccbb66ac3311fa709d8960435e98
+  - ref: refs/tags/next-20191016
+    old: 0000000000000000000000000000000000000000
+    new: e19b549c65f97353371f8094a0da1e91548e8606
