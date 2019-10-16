@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 16 Oct 2019 20:50:22 -0000
-Message-Id: <160435501175.22617.2677693090636618987@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Wed, 16 Oct 2019 21:00:29 -0000
+Message-Id: <160435501186.22617.17502615255575142849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/master
-    old: 6917f75c6acf4203fd0b80a1228a91521b39e208
-    new: a5928f0e4c28d467b25f7a11d13ff1d6c16a1b17
+  - ref: refs/tags/v5.3
+    old: 0000000000000000000000000000000000000000
+    new: 156530ddba5670a859f0e3314c7f63a587857a68
