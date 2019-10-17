@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 17 Oct 2019 20:12:09 -0000
-Message-Id: <160435505509.22617.8551930563353214823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 17 Oct 2019 20:13:19 -0000
+Message-Id: <160435505516.22617.8920428958058554761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 0864c408fb1e5b02d817cc8cd5b794d4cb491d50
-    new: a3caeb8ffe5d2bbe01da66081f0ef28c26302d99
+  - ref: refs/heads/dev-queue
+    old: 10da1dea4a9dae5dd4b12149d2a5506add8fe799
+    new: 538f0bb66fc3245c744baab29e1c7737165a82ef
