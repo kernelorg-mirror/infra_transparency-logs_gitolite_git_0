@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Thu, 17 Oct 2019 08:18:19 -0000
-Message-Id: <160435504115.22617.7205994745203574476@gitolite.kernel.org>
+Date: Thu, 17 Oct 2019 08:18:26 -0000
+Message-Id: <160435504123.22617.17553166712321676551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: peterz
 repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/sched/wip-deadline
+  - ref: refs/heads/locking/more
     old: 0000000000000000000000000000000000000000
-    new: 95169197681113869f2e1848af4f7962bb73731d
+    new: 2b4d173cb0766e5312b098f9091cd83d16764344
