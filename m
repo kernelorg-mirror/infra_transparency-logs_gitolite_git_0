@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Thu, 17 Oct 2019 11:43:07 -0000
-Message-Id: <160435504391.22617.12362125791469971118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Thu, 17 Oct 2019 11:47:05 -0000
+Message-Id: <160435504401.22617.16289439502185664396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/pci/aardvark
-    old: 7fbcb5da811be7d47468417c7795405058abb3da
-    new: e0d9d30b73548fbfe5c024ed630169bdc9a08aee
+  - ref: refs/heads/edac-urgent
+    old: 5064a0813fe8bdfacf2cc53839055ff556887d0f
+    new: 1e72e673b9d102ff2e8333e74b3308d012ddf75b
