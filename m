@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 17 Oct 2019 11:19:19 -0000
-Message-Id: <160435504383.22617.4248356714544658655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Thu, 17 Oct 2019 11:43:07 -0000
+Message-Id: <160435504391.22617.12362125791469971118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/for-next/core
-    old: 485fadf618d96c512ce437d0e484a71e29395395
-    new: 42d229ab190e0161b74b0a5281546840371f2a67
-  - ref: refs/heads/for-next/cortex-strings
-    old: 0000000000000000000000000000000000000000
-    new: 99aa2abe95ef6b015a1336aa4f61a2663fb900b5
+  - ref: refs/heads/pci/aardvark
+    old: 7fbcb5da811be7d47468417c7795405058abb3da
+    new: e0d9d30b73548fbfe5c024ed630169bdc9a08aee
