@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Thu, 17 Oct 2019 14:38:02 -0000
-Message-Id: <160435504664.22617.901165550821434557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Thu, 17 Oct 2019 14:38:57 -0000
+Message-Id: <160435504671.22617.17315651868066732836@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/heads/for-next
-    old: 6040b5d560b84373769244ffdc856a13fb490a56
-    new: cac2b8b0a2bc343c3846299f544396add813e691
+  - ref: refs/tags/mmp-soc-for-v5.5-2
+    old: 0000000000000000000000000000000000000000
+    new: be64b5751c35cd24cb790b72700547fe789c430d
