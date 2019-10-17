@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
-Date: Thu, 17 Oct 2019 10:18:44 -0000
-Message-Id: <160435504308.22617.11634913986796331327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Thu, 17 Oct 2019 10:19:18 -0000
+Message-Id: <160435504316.22617.3773923164114540927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/vfio-ccw
-    old: 60e05d1cf0875f0cf73472f7dff71d9933c5b697
-    new: 8529888070f15e7c784b1c93bad358bf1d08045f
+  - ref: refs/heads/wireguard-crypto-library-api-v4
+    old: 3ffb6fc94d2be32d69944587a44e57348e8f42a7
+    new: c52e707416ec132935338beab1215bad2e5d4ae5
