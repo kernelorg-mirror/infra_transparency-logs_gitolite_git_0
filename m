@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Thu, 17 Oct 2019 14:14:29 -0000
-Message-Id: <160435504619.22617.16594702295294781409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Thu, 17 Oct 2019 14:18:34 -0000
+Message-Id: <160435504629.22617.12062524759924762625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/tags/imx-fixes-5.4
-    old: 0000000000000000000000000000000000000000
-    new: ff84b8af8fd69dd27b4f6b25359499d2bdb8a570
+  - ref: refs/heads/mmp/dt
+    old: f4b9fb91f3a3c359cae427ead6c7df5ec787fd98
+    new: 5c272bee843e12e4a3a2cc38881fdf31874806e0
