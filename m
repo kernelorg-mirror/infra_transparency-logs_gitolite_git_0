@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
-Date: Thu, 17 Oct 2019 14:43:44 -0000
-Message-Id: <160435504685.22617.16165723549402632023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 17 Oct 2019 14:45:57 -0000
+Message-Id: <160435504692.22617.10146073288588567717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/mmp/drivers
-    old: 6c5ebd77a7311d849c17ef3d8aff816b5c378131
-    new: 13bec6d6822ca0349dbba14e2e8e2f80e1aacbd7
+  - ref: refs/heads/master
+    old: eac9153f2b584c702cea02c1f1a57d85aa9aea42
+    new: 0142fdc8186ea15e0bff03422ddc7d23b2e71dfc
