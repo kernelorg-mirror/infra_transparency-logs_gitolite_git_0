@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Thu, 17 Oct 2019 15:49:57 -0000
-Message-Id: <160435504894.22617.16015005072802061641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Thu, 17 Oct 2019 15:52:16 -0000
+Message-Id: <160435504905.22617.9461774058713617393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/to-build
-    old: 4e444eb9a4036ae66cc1671a73e072ebc708b8f3
-    new: bd698ae03eef9b1b5fe986416b83c981799ce262
+  - ref: refs/heads/master
+    old: fde89de97aa1729ad833e0c786f1eb9814cbc8cc
+    new: 4cca492c424c53948c74aec2ac4d51cdffe0d896
