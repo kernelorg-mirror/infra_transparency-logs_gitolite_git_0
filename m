@@ -1,37 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Fri, 18 Oct 2019 14:55:47 -0000
-Message-Id: <160435507004.22617.11822779137714132991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Fri, 18 Oct 2019 15:02:58 -0000
+Message-Id: <160435507012.22617.2444876184668929682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/tags/v5.2.20
-    old: 0000000000000000000000000000000000000000
-    new: 0579246ca97190dbb9faf377d64efd6c52fcface
-  - ref: refs/tags/v5.2.21
-    old: 0000000000000000000000000000000000000000
-    new: 09849c1a6fe18a4205a818f393bc3856e3116080
-  - ref: refs/tags/v5.2.21-rt12
-    old: 0000000000000000000000000000000000000000
-    new: 48bc5a20ec56b1e3e3b53d9066f493039a7ff42e
-  - ref: refs/tags/v5.2.21-rt12-patches
-    old: 0000000000000000000000000000000000000000
-    new: d4adb07950ef35d964e04f63449cdfb0f03c09b4
-  - ref: refs/tags/v5.2.21-rt12-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 30fd78969042001b24a4661c3240c8e0c14bf7f6
-  - ref: refs/tags/v5.2.21-rt13
-    old: 0000000000000000000000000000000000000000
-    new: ca7f648e8d27c85f82b99263add828cfd68e5bf3
-  - ref: refs/tags/v5.2.21-rt13-patches
-    old: 0000000000000000000000000000000000000000
-    new: 4db8323f7722d3b755c210d0bad31c7ff756619f
-  - ref: refs/tags/v5.2.21-rt13-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 1af0db8330bc991be4929acabe2634a3aed3ade4
+  - ref: refs/heads/arm/tegra
+    old: 43d957b1334670a9b232f9a4a027d51e05155c83
+    new: 96d3ab802e4930a29a33934373157d6dff1b2c7e
+  - ref: refs/heads/iommu/fixes
+    old: ec21f17a9437e11bb29e5fa375aa31b472793c15
+    new: 46ac18c347b00be29b265c28209b0f3c38a1f142
+  - ref: refs/heads/next
+    old: 3c573edfb4db6fc2c44560e0a4bdb530c047e003
+    new: 313df38144c81adc7398cc63e672f7dc6959d726
+  - ref: refs/heads/x86/amd
+    old: 470eb3b31134ada545dcb41e94a0c97b42c95803
+    new: 3057fb9377eb5e73386dd0d8804bf72bdd23e391
