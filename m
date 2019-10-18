@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Fri, 18 Oct 2019 08:18:13 -0000
-Message-Id: <160435506473.22617.5125817311045082166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Fri, 18 Oct 2019 08:24:31 -0000
+Message-Id: <160435506481.22617.14557222831713813602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 9ce06497c2722a0f9109e4cc3ce35b7a69617886
-    new: 06aab885d13cfb2dc9e9d4d6741f138142d4d97e
+  - ref: refs/heads/mm-percpubatch-v1r1
+    old: 0000000000000000000000000000000000000000
+    new: b57ff8ab79a258abadf9cb2a1f7d4de300ad959d
