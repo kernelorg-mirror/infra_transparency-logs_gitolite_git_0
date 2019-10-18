@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Fri, 18 Oct 2019 07:59:29 -0000
-Message-Id: <160435506440.22617.5842557229733187311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Fri, 18 Oct 2019 08:03:56 -0000
+Message-Id: <160435506449.22617.13416326822404328721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: cde9dde6e11a5ab54b6462cd46d82878926783bc
-    new: a9314e76da966da8101eb0f9f6a8ee10675e3aee
+  - ref: refs/heads/fixes
+    old: ec1ac309596a7bdf206743b092748205f6cd5720
+    new: 7667819385457b4aeb5fac94f67f52ab52cc10d5
+  - ref: refs/heads/next
+    old: 7fdf9b05c73b79c4d9a85b5a9905efa10ee482a6
+    new: a6e9be055d47fecdb090c2fb6cd2fdeaf820353c
