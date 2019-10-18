@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 18 Oct 2019 07:18:52 -0000
-Message-Id: <160435506374.22617.10065117813175551089@gitolite.kernel.org>
+Date: Fri, 18 Oct 2019 07:20:24 -0000
+Message-Id: <160435506381.22617.3464746563240812370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/inline-encryption-wip
-    old: d38425bcaf5a8602cde52c3025707f8c04f7340e
-    new: 3c6b72f06a93c9b9103e861ed9873d5ed454a8e9
+  - ref: refs/heads/testing
+    old: 8fdb0dbb70e7432231907f2e7ff481bd30e5ef8a
+    new: 1e0a9e6e7b5d1c934729eabd6436f5156f788c03
