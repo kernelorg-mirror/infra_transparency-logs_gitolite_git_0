@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 18 Oct 2019 09:23:40 -0000
-Message-Id: <160435506619.22617.12767916437047422933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Fri, 18 Oct 2019 09:32:19 -0000
+Message-Id: <160435506627.22617.5147888209528670462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/ablkcipher-removal-v2
-    old: 400a46c3f2d2d874d97c8923e480789b59580a96
-    new: 1a8215c6fbdcbb45ea511284dae4d95ef5ca8379
+  - ref: refs/tags/renesas-arm-dt-for-v5.5-tag1
+    old: 0000000000000000000000000000000000000000
+    new: c26ed85931f078831bafd19293e1bbe69f545153
+  - ref: refs/tags/renesas-arm64-defconfig-for-v5.5-tag1
+    old: 0000000000000000000000000000000000000000
+    new: c6330d76542b3347feba65bc303901c2ba74c5b9
+  - ref: refs/tags/renesas-arm64-dt-for-v5.5-tag1
+    old: 0000000000000000000000000000000000000000
+    new: 0d19ee61c160d72edec7f0f46d7e3bb69219d4a3
+  - ref: refs/tags/renesas-drivers-for-v5.5-tag1
+    old: 0000000000000000000000000000000000000000
+    new: 83bd1810c4aae1b88d3c9e4f02433079dc96baa1
+  - ref: refs/tags/renesas-dt-bindings-for-v5.5-tag1
+    old: 0000000000000000000000000000000000000000
+    new: 105454aae35e0d8d9c6aaa8bfa1ad708c544bfcd
