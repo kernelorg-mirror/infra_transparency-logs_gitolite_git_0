@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 18 Oct 2019 09:08:52 -0000
-Message-Id: <160435506611.22617.2820450615807522632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 18 Oct 2019 09:23:40 -0000
+Message-Id: <160435506619.22617.12767916437047422933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/kvm-arm64/erratum-1319367
-    old: 302da7d90d9e1725acbb0073aeff1a21908d0371
-    new: 408b188bd4cf2d7bb6936186ad9cc82709670a21
+  - ref: refs/heads/ablkcipher-removal-v2
+    old: 400a46c3f2d2d874d97c8923e480789b59580a96
+    new: 1a8215c6fbdcbb45ea511284dae4d95ef5ca8379
