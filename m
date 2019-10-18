@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 18 Oct 2019 07:20:24 -0000
-Message-Id: <160435506381.22617.3464746563240812370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Fri, 18 Oct 2019 07:34:24 -0000
+Message-Id: <160435506390.22617.7733552645896770807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/testing
-    old: 8fdb0dbb70e7432231907f2e7ff481bd30e5ef8a
-    new: 1e0a9e6e7b5d1c934729eabd6436f5156f788c03
+  - ref: refs/heads/master
+    old: aa0cc7dde17bb6b8cc533bbcfe3f53d70e0dd269
+    new: d79749f7716d9dc32fa2d5075f6ec29aac63c76d
