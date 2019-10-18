@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 18 Oct 2019 21:19:01 -0000
-Message-Id: <160435507785.22617.17111749973798871804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Fri, 18 Oct 2019 21:22:43 -0000
+Message-Id: <160435507792.22617.13673608553557100227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/kvm-arm64/pmu-fixes
-    old: 0320e20199c9b91057dfc4b379ff521b3a08dd96
-    new: 35b2bb81cef99784f3d46e27079f6009b58d3a4c
+  - ref: refs/heads/1GbE
+    old: 529eb362a3477189224e7b7d24983d49448a85db
+    new: 38b4fe320119859c11b1dc06f6b4987a16344fa1
