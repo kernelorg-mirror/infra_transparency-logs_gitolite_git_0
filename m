@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 18 Oct 2019 21:15:39 -0000
-Message-Id: <160435507776.22617.18216288087292029118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 18 Oct 2019 21:19:01 -0000
+Message-Id: <160435507785.22617.17111749973798871804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: d303de1fcf344ff7c15ed64c3f48a991c9958775
-    new: 2ef25f256180de0195c5172c88485c1e945091ee
+  - ref: refs/heads/kvm-arm64/pmu-fixes
+    old: 0320e20199c9b91057dfc4b379ff521b3a08dd96
+    new: 35b2bb81cef99784f3d46e27079f6009b58d3a4c
