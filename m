@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 18 Oct 2019 13:31:51 -0000
-Message-Id: <160435506873.22617.12830099674499487536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Fri, 18 Oct 2019 13:46:55 -0000
+Message-Id: <160435506880.22617.1865097926417945368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/for-next
-    old: 1b513cb52fbc9a3ff1c124e145c3b45cd2f47266
-    new: 253c0dec9496099694c03d4bde0d8d643f76bfcb
+  - ref: refs/heads/for-usb-next
+    old: 86e42ac65c71f7c3fbc9e8f8cadc368aab1ed06d
+    new: 6bde8ec7f53f32cb2710c6ebfa6844225af7d990
