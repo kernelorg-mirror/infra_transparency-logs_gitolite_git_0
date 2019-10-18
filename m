@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Fri, 18 Oct 2019 13:08:27 -0000
-Message-Id: <160435506858.22617.3494642522796004290@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 18 Oct 2019 13:31:14 -0000
+Message-Id: <160435506865.22617.10506580526750419359@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/mm-percpubatch-v1r2
-    old: 0000000000000000000000000000000000000000
-    new: 7a617f265a324b85ee21fff1cd2cbb68566400ce
+  - ref: refs/heads/fixes
+    old: 6a0990eaa768dfb7064f06777743acc6d392084b
+    new: 1052b41b25cbadcb85ff04c3b46663e21168dd3e
