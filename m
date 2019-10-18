@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 18 Oct 2019 21:04:21 -0000
-Message-Id: <160435507755.22617.11689178921807847294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 18 Oct 2019 21:13:32 -0000
+Message-Id: <160435507767.22617.5005738494360789746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/inline-encryption-wip
-    old: 826eeb3d13778729f74fe1b50e6b974e34acda05
-    new: 2eae435fd269770081e061c44d1d10c370eff741
+  - ref: refs/heads/1GbE
+    old: 987040a845cd28119188ec44d13643ff60a5c2e5
+    new: c0ef4facf4d15fe5578019352851ccef8fa0db74
