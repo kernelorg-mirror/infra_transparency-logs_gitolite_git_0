@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 18 Oct 2019 22:49:49 -0000
-Message-Id: <160435507841.22617.7270739756270036569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/queue-3.18
+Date: Fri, 18 Oct 2019 22:54:04 -0000
+Message-Id: <160435507849.22617.11385250049027397918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/queue-3.18
 changes:
   - ref: refs/heads/master
-    old: 7571438a4868e7cb09d698ab52e54f9722020eef
-    new: b9959c7a347d6adbb558fba7e36e9fef3cba3b07
+    old: a57e5e25f2b76581dd6ff093a898e3bc02a4fcdd
+    new: 10a6a38dcedbab393ed52621b2b3f2ecb6a1a0bd
