@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Fri, 18 Oct 2019 10:34:18 -0000
-Message-Id: <160435506727.22617.16196491127289869797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Fri, 18 Oct 2019 10:46:32 -0000
+Message-Id: <160435506737.22617.3089473735205798352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/tc2_spc
-    old: ec42532d5193e4fea80e8feaa444fae766260a02
-    new: 4b5db0f201041920a54e7c4c616dfbf146589f19
+  - ref: refs/heads/fixes
+    old: 28c9fac09ab0147158db0baeec630407a5e9b892
+    new: 8d84dfa2df53e92aeac56f308804390241dc9ef3
