@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 18 Oct 2019 08:37:43 -0000
-Message-Id: <160435506496.22617.10126939279712023344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Fri, 18 Oct 2019 08:41:20 -0000
+Message-Id: <160435506503.22617.8328831692298906908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/heads/ablkcipher-removal-v2
+  - ref: refs/heads/mmp
     old: 0000000000000000000000000000000000000000
-    new: 400a46c3f2d2d874d97c8923e480789b59580a96
+    new: 738865d89d376d30eecdb50cdd136526f831f9ec
