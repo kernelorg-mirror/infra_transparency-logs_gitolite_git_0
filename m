@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 18 Oct 2019 18:07:50 -0000
-Message-Id: <160435507405.22617.2232770782502592749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/pgpkeys
+Date: Fri, 18 Oct 2019 18:10:11 -0000
+Message-Id: <160435507416.22617.2712693941999000981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mricon
+repo: pub/scm/docs/kernel/pgpkeys
 changes:
-  - ref: refs/heads/for-linus
-    old: 09ee9e1664ba3d73d1a585fbe8a158aafa8060bb
-    new: fed8d8c7a6dc2a76d7764842853d81c770b0788e
-  - ref: refs/heads/for-next
-    old: 11724a5ec0d9d998a00242772218fbc545104e50
-    new: c673f2d99c3d644733cc1b0ceabdec47047bbe80
+  - ref: refs/heads/master
+    old: 2e045d8725cb2ec923a9bc297d032949e781e44e
+    new: ae7d77845fdf6792eb7a3a2a62f87650baa3eaf0
