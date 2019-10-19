@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sat, 19 Oct 2019 07:21:10 -0000
-Message-Id: <160435508035.22617.17141530726534953741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Sat, 19 Oct 2019 07:30:04 -0000
+Message-Id: <160435508042.22617.7850020866681401975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/for-next
-    old: f706df4f42b1b9f5acb6641eb6818d85b6856476
-    new: acfedcbe1ce4c69e1da914f39c02d945c80198d4
-  - ref: refs/heads/master
-    old: 641c197a3956647a46f9c158df6485f1081d02cb
-    new: 815ee2f2e6c3e8f0ce5f315ce11875bccd7ebf96
+  - ref: refs/heads/pending
+    old: 31f85ac87f327d4978e72b4dad57682d5ddc276e
+    new: af52fd41162700c1f1b880d7b3104c17e273eaef
