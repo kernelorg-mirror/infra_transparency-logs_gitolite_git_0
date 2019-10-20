@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 20 Oct 2019 16:47:40 -0000
-Message-Id: <160435508673.22617.11436446867513663193@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Sun, 20 Oct 2019 17:13:26 -0000
+Message-Id: <160435508683.22617.14569497308725671277@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 21a7b58ab3627c0ad3271fbc8246b3a57efd582e
-    new: ce94d84d98fbc1be48f83cd54c99a64620e05f35
+  - ref: refs/tags/inline-encryption_2019-10-18
+    old: 0000000000000000000000000000000000000000
+    new: 7b38e06154b3ccb3afbc008542e5b37ec0aca660
