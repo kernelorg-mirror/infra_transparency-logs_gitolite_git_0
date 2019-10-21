@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Mon, 21 Oct 2019 08:43:31 -0000
-Message-Id: <160435509323.22617.17148365169668659255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 21 Oct 2019 09:01:50 -0000
+Message-Id: <160435509330.22617.3430019355907564468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/mm-percpubatch-v2r3
-    old: 0000000000000000000000000000000000000000
-    new: 3cc6c810f1164b7da6835b6fc36f643ce11c128f
+  - ref: refs/heads/seccomp_syscall_continue
+    old: 29422225e08986df033f9c5dea801a0566499443
+    new: 12d9f787fbdb0ece4d15917672476ad6fb5d4057
