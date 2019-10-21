@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Mon, 21 Oct 2019 10:54:10 -0000
-Message-Id: <160435509523.22617.4677499068538172083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 21 Oct 2019 11:07:14 -0000
+Message-Id: <160435509529.22617.520495780413072898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/cpufreq/arm/linux-next
-    old: 09865094536c759d84aa0b9ce9a27ffed1f2bd9e
-    new: e318d2c8f32d409f304ece12e50a759b2ed78d1b
+  - ref: refs/heads/rawhide
+    old: 943f0f79210dbb1f3d3914cdb314f8c980317d9f
+    new: 6ca1c6bebaab5c6d75ebf69ca0fc48c71a3d59ea
+  - ref: refs/tags/kernel-5.4.0-0.rc3.git2.1.fc32
+    old: 0000000000000000000000000000000000000000
+    new: 6ca1c6bebaab5c6d75ebf69ca0fc48c71a3d59ea
