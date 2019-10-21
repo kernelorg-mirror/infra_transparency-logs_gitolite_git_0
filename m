@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Mon, 21 Oct 2019 21:28:01 -0000
-Message-Id: <160435510857.22617.18342410644564892556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Mon, 21 Oct 2019 21:49:58 -0000
+Message-Id: <160435510868.22617.16959857983543775148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 061fbdeb65c1a5808d6dae328a569ec47bec7d61
-    new: 3457026941ecd9d404458d25c51831475c7ec21f
+  - ref: refs/heads/inline-crypt-optimized
+    old: 0000000000000000000000000000000000000000
+    new: 3f036611733516c7ecd9368c072304e3b65668fc
