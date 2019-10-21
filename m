@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Mon, 21 Oct 2019 12:09:39 -0000
-Message-Id: <160435509658.22617.6401934621984543916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 21 Oct 2019 12:11:09 -0000
+Message-Id: <160435509669.22617.11532570542140475303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
   - ref: refs/heads/master
-    old: 55a8c9626fb906c20c3206f8fd39b9a8fb259b79
-    new: de7856cee5907938441f765ebab7cc106b7faf70
+    old: da0c9ea146cbe92b832f1b0f694840ea8eb33cce
+    new: 7d194c2100ad2a6dded545887d02754948ca5241
