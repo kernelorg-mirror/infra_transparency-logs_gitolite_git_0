@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Mon, 21 Oct 2019 23:26:18 -0000
-Message-Id: <160435511114.22617.3454375546438784360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 21 Oct 2019 23:43:36 -0000
+Message-Id: <160435511120.22617.18188024631017219723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/pr/bpf-tracing
-    old: a91dfcfbf913ce05f13423f0eb08c7baec3269af
-    new: 2b346a07dc485971bab9e830741d901ff9fc25c9
+  - ref: refs/heads/droid4-pending-v5.3
+    old: c9398fb6aebbbb4e1c1fbb564732778213a64305
+    new: 49a5cdabda772f6b9a71b72a64c5cde2cafea4ba
