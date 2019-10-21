@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Mon, 21 Oct 2019 14:46:55 -0000
-Message-Id: <160435510073.22617.5502525657599638256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Mon, 21 Oct 2019 14:49:33 -0000
+Message-Id: <160435510079.22617.6666776661763376518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: 2e97fa1b0d76edc6517fa4a8a4f6e0792b458e8c
-    new: f6830780c2022a607b252191d4a5a1c6804e7513
+  - ref: refs/heads/fixes
+    old: 4238188df61083597ba3fa640eacd664a97ffe84
+    new: 40a6b9a00930fd6b59aa2eb6135abc2efe5440c3
