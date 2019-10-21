@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 21 Oct 2019 13:33:24 -0000
-Message-Id: <160435509898.22617.2849294341605764367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 21 Oct 2019 13:40:57 -0000
+Message-Id: <160435509909.22617.18175814573054863094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/tags/perf-core-for-mingo-5.5-20191021
-    old: 0000000000000000000000000000000000000000
-    new: 5a4a00be78026e6f53bba09cb715362cc91636d2
+  - ref: refs/heads/master
+    old: d891cf578aaca92015d7b5dad2137b762fe9c37c
+    new: c2a9a7b49e171dcd5e77592e5cc272d6ec65841b
