@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Mon, 21 Oct 2019 09:44:39 -0000
-Message-Id: <160435509413.22617.14961028691230219206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 21 Oct 2019 09:47:36 -0000
+Message-Id: <160435509423.22617.7311183667852411335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/fsnotify
-    old: ba38e358907e45691441793b1ac1113d604f24fa
-    new: ddd06c36bdb3ceed09c5fee3c8cf5ef7d1d9f6c9
+  - ref: refs/heads/tc2_spc
+    old: 4b5db0f201041920a54e7c4c616dfbf146589f19
+    new: 2d89f2e8ffe472231d2d9a338551aabb7d4122f5
