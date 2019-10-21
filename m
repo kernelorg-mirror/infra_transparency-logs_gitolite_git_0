@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Mon, 21 Oct 2019 18:06:03 -0000
-Message-Id: <160435510496.22617.16649149653917349238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Mon, 21 Oct 2019 18:21:02 -0000
+Message-Id: <160435510507.22617.11646643063620184524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/testing
-    old: 49b32a837a5b8205cb7bb4ee26822326e5462710
-    new: 4c9eb8c7d9c153f7f29fc1b313971ff549cf1ebb
+  - ref: refs/heads/master
+    old: 40c5b2bd2473d54b5e274e877fa7bd32fc814f7a
+    new: e7a409c3f46cb0dbc7bfd4f6f9421d53e92614a5
