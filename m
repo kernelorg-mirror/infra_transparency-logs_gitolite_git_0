@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 21 Oct 2019 09:33:43 -0000
-Message-Id: <160435509402.22617.17300819654266380645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Mon, 21 Oct 2019 09:44:39 -0000
+Message-Id: <160435509413.22617.14961028691230219206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: a3fccd2899de7e551f035059bfa3eb6e05b214f9
-    new: d54af8dc270c34afd13fdf53dce0f48ee04e387d
+  - ref: refs/heads/fsnotify
+    old: ba38e358907e45691441793b1ac1113d604f24fa
+    new: ddd06c36bdb3ceed09c5fee3c8cf5ef7d1d9f6c9
