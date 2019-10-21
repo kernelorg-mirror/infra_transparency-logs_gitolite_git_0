@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
-Date: Mon, 21 Oct 2019 13:53:57 -0000
-Message-Id: <160435509931.22617.9671550522398801402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Mon, 21 Oct 2019 13:57:18 -0000
+Message-Id: <160435509941.22617.5489419511277439553@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/palo
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/master
-    old: 354c5b59ae81fe008e20f9118ce28b47c2454da9
-    new: fe4887aa5ee6b3296978c659884bc109c23545e7
+  - ref: refs/heads/for-next
+    old: 2b319d1f6f92a4ced9897678113d176ee16ae85d
+    new: a9bfd9dd3417561d06c81de04f6d6c1e0c9b3d44
