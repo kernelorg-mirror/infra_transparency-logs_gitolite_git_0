@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Mon, 21 Oct 2019 13:57:18 -0000
-Message-Id: <160435509941.22617.5489419511277439553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 21 Oct 2019 13:58:18 -0000
+Message-Id: <160435509948.22617.7956901727372634068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: westeri
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/for-next
-    old: 2b319d1f6f92a4ced9897678113d176ee16ae85d
-    new: a9bfd9dd3417561d06c81de04f6d6c1e0c9b3d44
+  - ref: refs/heads/fixes
+    old: 11b63f24c9fd8669eb28dfc1aeb9872f4a93542a
+    new: 63bdef6cd6941917c823b9cc9aa0219d19fcb716
