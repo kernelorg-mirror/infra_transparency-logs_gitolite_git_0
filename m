@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Mon, 21 Oct 2019 08:15:50 -0000
-Message-Id: <160435509255.22617.5877258535547068454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Mon, 21 Oct 2019 08:24:06 -0000
+Message-Id: <160435509264.22617.13641473769742891588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/mm-percpubatch-v2r1
-    old: 394f5b1c13625f830f5462f1887e614144768c2e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rtc-next
+    old: f583c341a515fcb5305520053d2ae51f89f67f59
+    new: 8b7d159b61abbebf3c6ffac5844caaf1c608093f
