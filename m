@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 21 Oct 2019 13:14:49 -0000
-Message-Id: <160435509856.22617.6599110249722204577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Mon, 21 Oct 2019 13:19:05 -0000
+Message-Id: <160435509864.22617.17556140711912496580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/for-next
-    old: acfedcbe1ce4c69e1da914f39c02d945c80198d4
-    new: bacd861452d2be86a4df341b12e32db7dac8021e
-  - ref: refs/heads/master
-    old: 8e9b65e88f88bc53a7b252203f06ef26b57c4ed4
-    new: 9be2ff2b915350814658f3d2e20e73ada0cb984a
+  - ref: refs/heads/testing
+    old: 124d92b700811381a477ca6b38d1c98417894f0e
+    new: e63721e1b4bdd6c24968e9de950b29cecb7409ee
