@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 22 Oct 2019 05:20:19 -0000
-Message-Id: <160435511386.22617.6731605917997992966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Tue, 22 Oct 2019 06:31:24 -0000
+Message-Id: <160435511396.22617.4498793702115759209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/master
-    old: a6fcdcd94927a1b24dea6a9951ffa7c64545ecfb
-    new: a722f75b2923b4fd44c17e7255e822ac48fe85f0
-  - ref: refs/tags/next-20191022
-    old: 0000000000000000000000000000000000000000
-    new: 4c1affd7675941e4dbaabe8e648d5a623e2bfcc5
+  - ref: refs/heads/urgent
+    old: b0d07aff9a805b6395b7c8eddb6ca766b728de06
+    new: bad9907c6d7ce85bd177427a233edaee41f61357
