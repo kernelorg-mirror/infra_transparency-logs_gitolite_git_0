@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 22 Oct 2019 15:48:29 -0000
-Message-Id: <160435512105.22617.14566151464648499592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Tue, 22 Oct 2019 15:50:55 -0000
+Message-Id: <160435512113.22617.333503848793045244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/for-linus
-    old: c8d2dcb3e94106395811ac86681a4439c560cbca
-    new: ba8bf0967a154796be15c4983603aad0b05c3138
   - ref: refs/heads/master
-    old: ac40f581fd8435a81e7c364ffb6111320a0bf494
-    new: 0e63d2fb036045a6da85c666bf6d23607a6f332e
+    old: 085338fec0f62e4c7f58b589726c508ee9b8401d
+    new: f27e3ea363b1917a9195ac7176a44622e0f357fd
