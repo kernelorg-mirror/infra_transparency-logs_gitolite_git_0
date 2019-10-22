@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Tue, 22 Oct 2019 08:12:08 -0000
-Message-Id: <160435511497.22617.14451742439457898843@gitolite.kernel.org>
+Date: Tue, 22 Oct 2019 08:12:29 -0000
+Message-Id: <160435511507.22617.10882155713776250392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,21 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/consumer-links
-    old: 5b5309611a5241e55175c3ba930950ed43cb085b
-    new: 2539608d23e9c71b7bf9766315adf04b2428993e
-  - ref: refs/heads/devel-chained-irqchip
-    old: e85b05f1984dda7a286918721bdd4c42bbce688c
-    new: 966573752ce38fe84573521b08c7d0a5df788a84
-  - ref: refs/heads/for-next
-    old: 659e175ff44d1ef65a84190fd8ce81729800cfb4
-    new: 551d5106b7325bb736ba26776db3dd2e114d7766
-  - ref: refs/heads/master
-    old: d1abaeb3be7b5fa6d7a1fbbd2e14e3310005c4c1
-    new: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+  - ref: refs/tags/pinctrl-v5.4-2
+    old: 0000000000000000000000000000000000000000
+    new: c64ecd62b1a7332f7b8aafeebcaa5d7ddd8a7a64
+  - ref: refs/tags/v5.3
+    old: 0000000000000000000000000000000000000000
+    new: 4dba490412e7f6c9f17a0afcf7b08f110817b004
+  - ref: refs/tags/v5.3-rc6
+    old: 0000000000000000000000000000000000000000
+    new: add840e44afed5b308140f6d3383921335ce0a59
+  - ref: refs/tags/v5.3-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 980d0783eab87f4dea7f03737641ead5121ec738
+  - ref: refs/tags/v5.3-rc8
+    old: 0000000000000000000000000000000000000000
+    new: ed9a681803ae0aac98b7932541dde8f17e3da543
+  - ref: refs/tags/v5.4-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 24cb7d7282e06bdeced7f657dff650d3e02f5716
