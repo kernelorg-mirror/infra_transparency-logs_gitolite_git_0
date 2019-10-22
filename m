@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 22 Oct 2019 11:28:09 -0000
-Message-Id: <160435511787.22617.705225478549643147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Tue, 22 Oct 2019 11:29:25 -0000
+Message-Id: <160435511794.22617.11945468666239773185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/arm64/ftrace-with-regs
-    old: 4102a71694517bdd2aa4ab83a821ce488ac93359
-    new: acedbd980cd6e2a74a5a8cf9efc120ba8b2daf25
+  - ref: refs/heads/master
+    old: 4c3e853c757c5df035e72ee7203124e54230d74c
+    new: 2b016afc348ba4b5fb2016ffcb2822f4a293da0c
