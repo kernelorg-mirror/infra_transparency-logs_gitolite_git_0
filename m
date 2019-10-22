@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Tue, 22 Oct 2019 21:35:51 -0000
-Message-Id: <160435512660.22617.14349515010355136440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 22 Oct 2019 21:45:33 -0000
+Message-Id: <160435512668.22617.13017896317119300490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/omap1-multiplatform-2
+  - ref: refs/heads/gpio-descriptors-iio
     old: 0000000000000000000000000000000000000000
-    new: 01b705dadb58b0102b93a3ef0824ae0a7459d54a
+    new: 69d5b7e62114d07a5bc75fbdf180cf70af73a936
