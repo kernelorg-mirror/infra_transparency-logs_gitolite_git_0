@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 22 Oct 2019 16:42:38 -0000
-Message-Id: <160435512205.22617.10649103433909324807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 22 Oct 2019 16:43:17 -0000
+Message-Id: <160435512217.22617.15189188239850909317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-next
-    old: 45b268543a8d720e929c71dff7302eed5f7dfed4
-    new: 5a0d523781075529e9c2ff3ba7312ddf4e32609a
+  - ref: refs/heads/omap-for-v5.5/ti-sysc-drop-pdata
+    old: 0000000000000000000000000000000000000000
+    new: bdd2f4427968faf591b016e9124b17ef15b05f7e
