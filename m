@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Tue, 22 Oct 2019 20:13:34 -0000
-Message-Id: <160435512565.22617.8527775321042310276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Tue, 22 Oct 2019 20:27:49 -0000
+Message-Id: <160435512572.22617.17134130543686772873@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: kuba
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/pxa-multiplatform
-    old: ffc04671e2cb8f4470cfe75caee322dfef3b8395
-    new: 396285f1d89f708122e622d21929b6f26df71dd9
+  - ref: refs/heads/master
+    old: b3060531979422d5bb18d80226f978910284dc70
+    new: 682fa9fb6095b629776320766540140707b7137a
