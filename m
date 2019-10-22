@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Tue, 22 Oct 2019 11:21:04 -0000
-Message-Id: <160435511772.22617.9874931546731430039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Tue, 22 Oct 2019 11:22:24 -0000
+Message-Id: <160435511780.22617.16985911918312308819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/next
-    old: 954a862665455a25876e1113bd865d43a26facce
-    new: eafa01fb62947103d721c1ea88dc0d866047e272
-  - ref: refs/heads/pu
-    old: 936d5c92bfb989d706cc1899b1cd6afc5bc9c0df
-    new: 154b80c5622caa96f7dde16b8b6162ff818942f0
+  - ref: refs/heads/arm64/ftrace-with-regs
+    old: fad76ec79032b6744dce1742ba5e63960ace4770
+    new: 4102a71694517bdd2aa4ab83a821ce488ac93359
