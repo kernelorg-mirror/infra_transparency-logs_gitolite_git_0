@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Wed, 23 Oct 2019 21:41:11 -0000
-Message-Id: <160435514410.22617.16184267549389271093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 23 Oct 2019 21:43:18 -0000
+Message-Id: <160435514421.22617.842215273041319486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/ch/dynamic-aging
-    old: 045d2fd04c2586c698635e6e43c9fb04bf98947a
-    new: 21940c7ee84df6cc4b94bebfa6252d7a139a2cea
+  - ref: refs/heads/droid4-pending-v5.4
+    old: 0000000000000000000000000000000000000000
+    new: 3efaedc5ef6cde5bfde516b6db455b306b5ce5b7
