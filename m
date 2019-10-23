@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 23 Oct 2019 14:50:07 -0000
-Message-Id: <160435513594.22617.6661815193208120055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 23 Oct 2019 14:54:26 -0000
+Message-Id: <160435513601.22617.16452912900330647691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/for_next_arm64_v5.5_defconfig
-    old: c2877b59c1c45bee97f1fc70df0f1527921288e3
-    new: 2996547c0203c99aa7596f711a84adfea9d0bfcd
+  - ref: refs/heads/master
+    old: cdc9eb13aafc89eea709096ad65c7f5413846d07
+    new: 45bd459711c4aa754142eb02069497716fcbe9dc
