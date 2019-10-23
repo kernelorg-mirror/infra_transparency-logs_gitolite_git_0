@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Wed, 23 Oct 2019 13:25:26 -0000
-Message-Id: <160435513515.22617.2520149356439170235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Wed, 23 Oct 2019 13:36:43 -0000
+Message-Id: <160435513526.22617.5565711772032596651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/master
-    old: b27d12383e7a3049812007cded2f44e7e8769742
-    new: ad7a8b22b1d00a859a33f1de87ab4a617270dbb9
+  - ref: refs/heads/s3c-multiplatform
+    old: 03941283bdd373b9226fc88d521437f105cfc43e
+    new: 3b967d3530fe879dac4445a571596a2e374e33f0
