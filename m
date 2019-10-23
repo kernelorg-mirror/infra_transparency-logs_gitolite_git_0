@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Wed, 23 Oct 2019 22:21:33 -0000
-Message-Id: <160435514502.22617.2708960656174658212@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 23 Oct 2019 22:50:14 -0000
+Message-Id: <160435514512.22617.7753092139989697393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/ch/dynamic-aging
-    old: 21940c7ee84df6cc4b94bebfa6252d7a139a2cea
-    new: a8dc20f89c760a19bb898d7d2835eb44d853aff5
+  - ref: refs/heads/master
+    old: bf3b403e9062a43183dfbba51c7bd3b7305e58d9
+    new: 13bb8c1afe5ab57c6e9ebe08d0b91dd93df9e976
