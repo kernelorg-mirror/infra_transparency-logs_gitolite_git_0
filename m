@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Wed, 23 Oct 2019 16:15:50 -0000
-Message-Id: <160435513767.22617.15015676810744273908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 23 Oct 2019 16:17:56 -0000
+Message-Id: <160435513775.22617.9403080515094156697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-joerg/arm-smmu/updates
-    old: 1554240ff864da9eb99e2233d3faf191c567c47a
-    new: bdde4718aba368c33705ccff8f3e29586d41b69b
+  - ref: refs/heads/master
+    old: 685df9c39f70964482a1a5d1742b8cecb2606bb7
+    new: 406715df933ad6a1b8b0545e7689aa5f4ac27922
