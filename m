@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 23 Oct 2019 17:18:22 -0000
-Message-Id: <160435513959.22617.11580455818953021804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 23 Oct 2019 17:20:02 -0000
+Message-Id: <160435513967.22617.473807141794922786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: e0e4f8e938c48b7c5377661fa3e4738901e6a19b
-    new: 58eeb2289ab9bd8acad41a589431bbdbf7622595
+  - ref: refs/heads/omap-for-v5.5/pm
+    old: c145649bf262a0614fbe5955bdffdfaba9023fce
+    new: 0a4818c19221569b1877ededb3ed991aba35c1e8
