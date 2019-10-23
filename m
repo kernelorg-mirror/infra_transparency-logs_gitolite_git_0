@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
-Date: Wed, 23 Oct 2019 07:14:48 -0000
-Message-Id: <160435513128.22617.14364705173901604440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Wed, 23 Oct 2019 07:15:54 -0000
+Message-Id: <160435513135.22617.17058089128285761215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/linux
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/perf-aux-dev
-    old: d1f97c3e2169ac8cb52e8f57716b3e21d524536d
-    new: a09de902e2d4bb01adbcbf67393f1a4f9111d8fa
+  - ref: refs/tags/edac_urgent_for_5.4
+    old: 0000000000000000000000000000000000000000
+    new: 39aaea9026cfb3d65fa56e4044fcd4bc166582c0
