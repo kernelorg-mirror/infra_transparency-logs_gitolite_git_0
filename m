@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 23 Oct 2019 16:38:02 -0000
-Message-Id: <160435513853.22617.16784108372299026667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 23 Oct 2019 16:38:09 -0000
+Message-Id: <160435513861.22617.10491837489939436229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/regulator-fix-v5.4-rc4
+  - ref: refs/tags/omap-for-v5.4/fixes-rc4-signed
     old: 0000000000000000000000000000000000000000
-    new: 0d772c3f42322f52c5581cfcdb7f6450998db051
+    new: ac086753c27fa20e0cdf113fa72dacc48f5213a6
