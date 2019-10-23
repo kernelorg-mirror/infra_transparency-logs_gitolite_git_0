@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 23 Oct 2019 12:11:17 -0000
-Message-Id: <160435513401.22617.12072194407092202658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kristo/linux
+Date: Wed, 23 Oct 2019 12:17:52 -0000
+Message-Id: <160435513410.22617.18242874944310692310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: kristo
+repo: pub/scm/linux/kernel/git/kristo/linux
 changes:
-  - ref: refs/heads/fscache-fixes
-    old: 994f6471854dea07accf8637f67c440dc3ffca7c
-    new: 0271fdb740eec3e921a5dde590c2cd52c2cc039b
+  - ref: refs/tags/ti-clk-fixes-for-5.4
+    old: 0000000000000000000000000000000000000000
+    new: 27517337ef9213d9ccab7b24d849f220cf0e0a1b
