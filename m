@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Wed, 23 Oct 2019 08:55:10 -0000
-Message-Id: <160435513217.22617.8470050817095979887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Wed, 23 Oct 2019 09:03:53 -0000
+Message-Id: <160435513227.22617.9296774948597569424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/heads/usb-next
-    old: 4f5cafb5cb8471e54afdc9054d973535614f7675
-    new: ebd09f1cd417fce9c85de3abcabf51eadf907a2a
+  - ref: refs/heads/master
+    old: 074766aea97a4f378a20b38313e255f951b77d50
+    new: ac033c9a2cb287c1bb5ebe414c63067563a05bbb
