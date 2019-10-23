@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/rdma
-Date: Wed, 23 Oct 2019 23:06:36 -0000
-Message-Id: <160435514591.22617.9276803150489795769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 23 Oct 2019 23:07:15 -0000
+Message-Id: <160435514601.22617.11309936054908608787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/rdma
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-next
-    old: 1a1989474889d2776b27205f7a4202d62d5e8594
-    new: ac80fa36c71ff1471ed5a3a7078fe99a4dd4be84
+  - ref: refs/heads/master
+    old: 688f1dfb69b4efd111121d0b185c7eec1b184a00
+    new: a2c2b183135c54da0f1593906cc5b359c9b369c6
+  - ref: refs/heads/next
+    old: 688f1dfb69b4efd111121d0b185c7eec1b184a00
+    new: a2c2b183135c54da0f1593906cc5b359c9b369c6
