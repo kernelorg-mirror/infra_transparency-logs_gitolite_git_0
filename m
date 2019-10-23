@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 23 Oct 2019 14:56:52 -0000
-Message-Id: <160435513608.22617.6595597686668038585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Wed, 23 Oct 2019 15:04:41 -0000
+Message-Id: <160435513616.22617.11030451421165445500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/for_next_v5.5_dts_updates
-    old: b4697b127257a3b898a8b62ea787d83f5a6a34d5
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 2af3691521288dd158002da1b7f773dde64ddb1c
+    new: 0914606bb89cf55e02b60b150867b53876bea968
