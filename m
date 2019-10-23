@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Wed, 23 Oct 2019 06:13:35 -0000
-Message-Id: <160435513012.22617.6113891775715347945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Wed, 23 Oct 2019 06:45:01 -0000
+Message-Id: <160435513023.22617.11156679657989939296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/libnvdimm-fixes
-    old: 4c806b897d6075bfa5067e524fb058c57ab64e7b
-    new: 6370740e5f8ef12de7f9a9bf48a0393d202cd827
+  - ref: refs/tags/sunxi-fixes-for-5.4-2
+    old: 0000000000000000000000000000000000000000
+    new: 402c4945b36fb609ad658c2154f992ca79d1c22b
