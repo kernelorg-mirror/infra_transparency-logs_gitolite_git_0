@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 23 Oct 2019 07:54:26 -0000
-Message-Id: <160435513155.22617.17553894711669026473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Wed, 23 Oct 2019 08:07:47 -0000
+Message-Id: <160435513164.22617.12576434300808114402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/perf/map_shared
-    old: 6235784b7f4e2c504c79e311c46482d18abcde83
-    new: a0f5c78ffcb283f1323ad21f1297d0903ae22bd1
+  - ref: refs/heads/review-andy
+    old: 6cb0880f08229360c6c57416de075aa96930be78
+    new: 39a6af488b45037270ccaf544e56408f472521fc
