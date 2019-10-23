@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Wed, 23 Oct 2019 08:48:22 -0000
-Message-Id: <160435513211.22617.17480961597775659757@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Wed, 23 Oct 2019 08:55:10 -0000
+Message-Id: <160435513217.22617.8470050817095979887@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/master
-    old: 1510fd40471a5fe7cfae2f476138b4832ff45ea1
-    new: e9fc36719b529b89614e0238cf32d32732593551
+  - ref: refs/heads/usb-next
+    old: 4f5cafb5cb8471e54afdc9054d973535614f7675
+    new: ebd09f1cd417fce9c85de3abcabf51eadf907a2a
