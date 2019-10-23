@@ -1,22 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 23 Oct 2019 04:34:08 -0000
-Message-Id: <160435512911.22617.17353538768761370850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 23 Oct 2019 04:45:26 -0000
+Message-Id: <160435512918.22617.10944342372914196244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-linus
-    old: ba8bf0967a154796be15c4983603aad0b05c3138
-    new: 4750c212174892d26645cdf5ad73fb0e9d594ed3
-  - ref: refs/heads/for-next
-    old: 46b4bff6572b0552b1ee062043621e4b252638d8
-    new: cc8f81c7e625168a60843b2b39e3a327cf5170fe
+  - ref: refs/heads/akpm
+    old: c530918e87750ef0f8839a3227d2057557d05939
+    new: 2edc778fe4c3ad07947f6210cb1db26ef79012f2
+  - ref: refs/heads/akpm-base
+    old: 63be6144c86250ac6f209c7d1d7aaea71e83a38f
+    new: 4f8d22db731ceb7fb7f802243de97062b1fa4cbf
   - ref: refs/heads/master
-    old: 0e63d2fb036045a6da85c666bf6d23607a6f332e
-    new: 827c587fd675a7000e046a09d9b055ec5a9ef7cb
+    old: a722f75b2923b4fd44c17e7255e822ac48fe85f0
+    new: f3c452cfc59c817950b150b51ec2b33409d7640b
+  - ref: refs/heads/stable
+    old: 7d194c2100ad2a6dded545887d02754948ca5241
+    new: 3b7c59a1950c75f2c0152e5a9cd77675b09233d6
+  - ref: refs/tags/next-20190723
+    old: 564c08fd0437e6adc55c1a7566984a00e48d85ff
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20191023
+    old: 0000000000000000000000000000000000000000
+    new: c057eebeb13a8414d8c4bc9648963603fe6429df
