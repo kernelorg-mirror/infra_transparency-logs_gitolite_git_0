@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Wed, 23 Oct 2019 16:04:04 -0000
-Message-Id: <160435513742.22617.1893072343685015716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 23 Oct 2019 16:04:27 -0000
+Message-Id: <160435513750.22617.15253555789006060899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/heads/notifications-pipe-prep
     old: 0000000000000000000000000000000000000000
-    new: b51eb9033cf1ec077ce6d7ae5733545f66839a51
+    new: 48045df7b3191f476ef0095ec30d6fcbe4411940
