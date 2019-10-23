@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Wed, 23 Oct 2019 22:14:02 -0000
-Message-Id: <160435514493.22617.15509927520792189240@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Wed, 23 Oct 2019 22:21:33 -0000
+Message-Id: <160435514502.22617.2708960656174658212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/pending-fixes
-    old: b115640def2ec107ca19d9c428eca28f03f6f3ab
-    new: 489045e345575c7c9872670f3291cd4222f33bb9
+  - ref: refs/heads/ch/dynamic-aging
+    old: 21940c7ee84df6cc4b94bebfa6252d7a139a2cea
+    new: a8dc20f89c760a19bb898d7d2835eb44d853aff5
