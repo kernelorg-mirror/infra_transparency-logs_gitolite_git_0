@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Wed, 23 Oct 2019 15:16:40 -0000
-Message-Id: <160435513623.22617.14410904791809481357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Wed, 23 Oct 2019 15:22:22 -0000
+Message-Id: <160435513631.22617.12952014788512466596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: sstabellini
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/tags/compat-ioctl-5.5
-    old: 904f22eaab1b78ae15e9f6ffd964b64bb42147be
-    new: 424c9838bbbd7c6f91f42891fbbfd5badd10c8cf
+  - ref: refs/heads/for-linus-5.5
+    old: 0000000000000000000000000000000000000000
+    new: c1777035805afb40c9565f859c942bbccf5fa3ec
