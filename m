@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Wed, 23 Oct 2019 06:50:34 -0000
-Message-Id: <160435513061.22617.12423653316866911046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Wed, 23 Oct 2019 06:50:29 -0000
+Message-Id: <160435513072.22617.6168688641961056493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/tags/sunxi-fixes-for-5.4-2
-    old: 402c4945b36fb609ad658c2154f992ca79d1c22b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/urgent
+    old: 947f214995248e265948e5f5f1d4ed4a84074811
+    new: 60ba62e444259d52486de82cddcbae46b28541bd
