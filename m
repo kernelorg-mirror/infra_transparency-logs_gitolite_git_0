@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 23 Oct 2019 14:29:33 -0000
-Message-Id: <160435513580.22617.14908222245759882714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Wed, 23 Oct 2019 14:50:07 -0000
+Message-Id: <160435513588.22617.13995023495514484774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: 8459958cda209197ada86036360c3e1b59d3c601
-    new: a76a97715bacdc7fa33fddb667e638e472ee4136
-  - ref: refs/heads/queue-rc
-    old: 51f8857e7ce55b22e821e51fd4cb47970ade6e17
-    new: 3aa07544d505371662d604c45b0bb7a5c43779c7
+  - ref: refs/heads/gpio/for-next
+    old: 228fc01040704f55fd884ab41daf3eafd2644b54
+    new: f3a93e087e8732864a5f8bffbe5251f3dafa8ac3
