@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
 Date: Wed, 23 Oct 2019 14:50:07 -0000
-Message-Id: <160435513588.22617.13995023495514484774@gitolite.kernel.org>
+Message-Id: <160435513594.22617.6661815193208120055@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: 228fc01040704f55fd884ab41daf3eafd2644b54
-    new: f3a93e087e8732864a5f8bffbe5251f3dafa8ac3
+  - ref: refs/heads/for_next_arm64_v5.5_defconfig
+    old: c2877b59c1c45bee97f1fc70df0f1527921288e3
+    new: 2996547c0203c99aa7596f711a84adfea9d0bfcd
