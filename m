@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 24 Oct 2019 01:03:24 -0000
-Message-Id: <160435514706.22617.15303955029680278779@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Thu, 24 Oct 2019 01:38:17 -0000
+Message-Id: <160435514717.22617.9221619776631339407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/ftrace/direct
-    old: 5229cfbefd176181ef701ecabde197bfdcdbdb45
-    new: 55a126a7dd387d745cd079c562fd51bbeb85246b
+  - ref: refs/tags/v1.0
+    old: 0000000000000000000000000000000000000000
+    new: 4d1874b0f170056cf9b6e879b28128407eae5648
