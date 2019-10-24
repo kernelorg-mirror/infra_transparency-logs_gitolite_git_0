@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Thu, 24 Oct 2019 12:28:32 -0000
-Message-Id: <160435515350.22617.811033082269657167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Thu, 24 Oct 2019 13:03:10 -0000
+Message-Id: <160435515361.22617.3074310580197702092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/for-next
-    old: bac5fa02453ab839002ddae300096b6fae2eaea0
-    new: 2b80955d845174e637430073bd1ec67fff6c1e79
+  - ref: refs/heads/ablkcipher-removal-v2
+    old: 881bc4c6deae36c30e6a62c658d382dbbb6bb43b
+    new: 41f016f340e053d7f987721bec958682484371d0
