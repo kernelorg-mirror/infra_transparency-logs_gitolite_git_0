@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
-Date: Thu, 24 Oct 2019 22:18:30 -0000
-Message-Id: <160435516425.22617.11062427882164898716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/song/md
+Date: Thu, 24 Oct 2019 22:22:49 -0000
+Message-Id: <160435516435.22617.6344020925588682806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/fs/fscrypt/fscrypt
+user: song
+repo: pub/scm/linux/kernel/git/song/md
 changes:
-  - ref: refs/tags/inline-encryption-v5
-    old: 0000000000000000000000000000000000000000
-    new: 1df07f5912c6311b45903d47407025696c06f8b3
+  - ref: refs/heads/md-next
+    old: 58075d924cf9fbdd4e96108a7bb973c8304ffcb4
+    new: 6a5cb53aaa4ef515ddeffa04ce18b771121127b4
