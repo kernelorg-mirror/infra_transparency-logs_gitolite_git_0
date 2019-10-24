@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Thu, 24 Oct 2019 17:33:15 -0000
-Message-Id: <160435515816.22617.3646833364137218261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 24 Oct 2019 17:38:06 -0000
+Message-Id: <160435515825.22617.9949578830833805843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/omapdrm-5.4-dsi-dev
-    old: 4166490647eab8456c77cdf1e845971137dea035
-    new: f68b809bd55b30f2e0b1aa3deebd0c74c5aa97e4
+  - ref: refs/heads/master
+    old: 2521830d3e45ad29f9516210d312f815d61aeae7
+    new: 3ef565e31f2ac5a83d5f6815c0036eaca61fd439
