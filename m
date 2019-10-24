@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/song/md
-Date: Thu, 24 Oct 2019 19:44:07 -0000
-Message-Id: <160435516052.22617.5297891262356867608@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 24 Oct 2019 19:50:02 -0000
+Message-Id: <160435516063.22617.13872552892042944219@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: song
-repo: pub/scm/linux/kernel/git/song/md
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/md-next
-    old: 558cbd38280d13a1d0da2ba902868d1e5ea8e9fd
-    new: 58075d924cf9fbdd4e96108a7bb973c8304ffcb4
+  - ref: refs/heads/for-5.5/io_uring-test
+    old: 553229f4426bcb34bd0266282b87479035dbd8c1
+    new: 2277e166fdae39996ebcd07ec2236e8d21f28d55
+  - ref: refs/heads/for-5.5/io_uring-wq
+    old: d5f773aba1186142d52aef8242a426310a39fa86
+    new: 05bbe6cbf8efdeae02439f0d90c17edc629b14dc
