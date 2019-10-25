@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Fri, 25 Oct 2019 08:21:53 -0000
-Message-Id: <160435516866.22617.868570803487849475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Fri, 25 Oct 2019 08:22:02 -0000
+Message-Id: <160435516874.22617.5686755787853035004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/pr/bpf-tracing2
-    old: cd3e63c5afa2bb414d853f46a622f178d78fa8f9
-    new: e070fe9cf10668b56144aab697a5b7220a30db5e
+  - ref: refs/heads/pending-ath11k
+    old: 38435a3970d5f909fce4a526eca24b6a9ecd1d39
+    new: f32c20066753a8386fb472967c455145de0d70ac
