@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Fri, 25 Oct 2019 12:29:05 -0000
-Message-Id: <160435517424.22617.1589203319509952904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Fri, 25 Oct 2019 12:29:08 -0000
+Message-Id: <160435517433.22617.10164768270591968968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/next
-    old: 4bd5ead82d4b877ebe41daf95f28cda53205b039
-    new: a88c85ee2ea30d3c3a8210f793b2b1e1301b76e6
+  - ref: refs/heads/stm32-dt-for-v5.5
+    old: 0000000000000000000000000000000000000000
+    new: c34cbe24cfd512eff3bbfc09d1334f348ace5067
