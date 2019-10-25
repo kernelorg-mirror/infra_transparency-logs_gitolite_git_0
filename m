@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 25 Oct 2019 01:36:52 -0000
-Message-Id: <160435516602.22617.12240959218514623023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 25 Oct 2019 01:40:18 -0000
+Message-Id: <160435516609.22617.11751646982860406892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/crypto-pending
-    old: 212a80be1448ba4e757d36239dd831131985314b
-    new: 8025b26200d964fed463d340f5de605449742ef4
+  - ref: refs/heads/master
+    old: 52ace8edd39a4a114b0afc918ec7509d47d468a5
+    new: b536e633e23b19cd7943e9143238ff10c247b3d1
