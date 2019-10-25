@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Fri, 25 Oct 2019 12:11:33 -0000
-Message-Id: <160435517394.22617.12320005303095194964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 25 Oct 2019 12:26:15 -0000
+Message-Id: <160435517401.22617.9484963693732532532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: de7856cee5907938441f765ebab7cc106b7faf70
-    new: f82e569b33c3c1cfd4f8f405085ff8d439a0a915
+  - ref: refs/heads/irq/urgent
+    old: c9b59181c2b09261056757f3f27db2b6c606952f
+    new: 1486b7b42bd79799cc62aa2c65af03e103802b40
