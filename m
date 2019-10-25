@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 25 Oct 2019 01:44:49 -0000
-Message-Id: <160435516615.22617.15462975779969130073@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Fri, 25 Oct 2019 01:48:43 -0000
+Message-Id: <160435516622.22617.16788548949323323170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/master
-    old: 58eeb2289ab9bd8acad41a589431bbdbf7622595
-    new: 3820729160440158a014add69cc0d371061a96b2
+  - ref: refs/heads/nohz/kcpustat-v3
+    old: 0000000000000000000000000000000000000000
+    new: 9f4c6ca790dc178b6468dd80112a9edc63649794
