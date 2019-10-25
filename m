@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Fri, 25 Oct 2019 10:37:18 -0000
-Message-Id: <160435517223.22617.6492430631275337872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Fri, 25 Oct 2019 10:47:50 -0000
+Message-Id: <160435517234.22617.10899892517169717308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/fscache-5.4
-    old: ad2096d87511320be1b781e08b8608c6286eb1d7
-    new: 5e3eb40b34bf77a32ce9bca9b6061fe888fd92cd
+  - ref: refs/heads/master
+    old: 65b9425ce9aa107f758ad0a491af5ef635567315
+    new: 03029ed42f01bd146062d597fc7f3e738f91be88
