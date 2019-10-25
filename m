@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Fri, 25 Oct 2019 11:26:23 -0000
-Message-Id: <160435517300.22617.8726511428477098469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 25 Oct 2019 11:32:18 -0000
+Message-Id: <160435517308.22617.14297288616956314223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/close_range
-    old: be5572d2520dc13dd722899ab076fd0cc80a4604
-    new: 2f7b3ca00a59d5d3e1ee368ff252c62d733e1f73
+  - ref: refs/heads/ovl-unpriv
+    old: 0000000000000000000000000000000000000000
+    new: ac0bd758c4e4820419727e9c6c204dcfc6b3fd43
