@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
-Date: Fri, 25 Oct 2019 18:05:13 -0000
-Message-Id: <160435517974.22617.12141599886894425383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 25 Oct 2019 18:20:10 -0000
+Message-Id: <160435517983.22617.13065674269992174525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/linux-3.16.y-rc
-    old: 4af7efeff83fe5c6845706371a72031877dbae86
-    new: a5ef90f5983a249e5928da206a3ff92d5b9e3548
+  - ref: refs/heads/master
+    old: e915156be1c62cf78efe1ace3cd03deeb7965ae6
+    new: 75b7d18e0ca8d42775cc565f91e6b86e1eea7f7a
