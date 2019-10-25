@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Fri, 25 Oct 2019 16:08:18 -0000
-Message-Id: <160435517817.22617.6131659939392522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Fri, 25 Oct 2019 16:17:08 -0000
+Message-Id: <160435517828.22617.12579882778796462958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/review-andy
-    old: 2a97ebc5ede0812e15683e36144e888030d19710
-    new: e72cbc1e8d514566b91bee9560a2667b648995e3
+  - ref: refs/heads/crypto-pending
+    old: 8025b26200d964fed463d340f5de605449742ef4
+    new: 0658919eda400c3f1b0f80e87b78dd5f2d89cd55
