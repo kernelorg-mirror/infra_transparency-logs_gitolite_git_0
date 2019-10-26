@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Fri, 25 Oct 2019 23:55:47 -0000
-Message-Id: <160435518255.22617.14847169216828934502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
+Date: Sat, 26 Oct 2019 00:09:50 -0000
+Message-Id: <160435518263.22617.1217523102989745902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
 changes:
-  - ref: refs/heads/wip/kvm
-    old: 0000000000000000000000000000000000000000
-    new: dc484d9608e81601bab36c4df9d59c77bbfdd4b1
+  - ref: refs/heads/v5.5/arm64
+    old: 3a828f5eda306af55ac4abd581cbf0753db8f731
+    new: e3ca9556f75cb7188f82dabad3aff14a5a10e9dc
