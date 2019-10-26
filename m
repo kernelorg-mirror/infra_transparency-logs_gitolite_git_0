@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
-Date: Sat, 26 Oct 2019 00:09:53 -0000
-Message-Id: <160435518272.22617.16923391990964987674@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
+Date: Sat, 26 Oct 2019 00:10:23 -0000
+Message-Id: <160435518283.22617.774204204287298702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
+user: vishal
+repo: pub/scm/utils/kernel/ndctl/ndctl
 changes:
-  - ref: refs/heads/for-next
-    old: dac6491ec7b98ec2d778dd0737026a61415f3f22
-    new: ba37ee709a7b0588aa7dacc0bbd3fcb0ad992cfd
+  - ref: refs/heads/pending
+    old: 2b1ae1e3bc2eb8a9f6acf88f298b3a10e39d2a3e
+    new: 17e13ab193a131ff3c966f4393fcdab8e3d92294
