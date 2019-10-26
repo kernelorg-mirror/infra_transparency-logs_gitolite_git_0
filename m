@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Sat, 26 Oct 2019 05:17:45 -0000
-Message-Id: <160435518356.22617.4267809180053171796@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sat, 26 Oct 2019 05:22:59 -0000
+Message-Id: <160435518363.22617.4657069977349211431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: holtmann
-repo: pub/scm/network/wireless/iwd
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 3b937424db9009e3978fdcb1295f25088ffc48b6
-    new: 5a473a755cd09d3eb38cbda414bcfadad7e04113
+    old: 3347a80965b38f096b1d6f995c00c9c9e53d4b8b
+    new: 0629d2456ae3bfb374fdc686abb30b73294e4f99
