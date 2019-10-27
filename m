@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Sun, 27 Oct 2019 18:15:14 -0000
-Message-Id: <160435519683.22617.3358872330508925851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sun, 27 Oct 2019 18:22:16 -0000
+Message-Id: <160435519693.22617.7820556247227528800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: cb3efd5a38855eabd26c2b631dd027169678d60f
-    new: 78e45917bf7a066fffbeb3d87f4031109df6da55
-  - ref: refs/heads/next
-    old: cb3efd5a38855eabd26c2b631dd027169678d60f
-    new: 78e45917bf7a066fffbeb3d87f4031109df6da55
+  - ref: refs/tags/usb-5.4-rc5
+    old: 35faef210d3a4a3a0394653e3cff335134f06a4f
+    new: 0000000000000000000000000000000000000000
