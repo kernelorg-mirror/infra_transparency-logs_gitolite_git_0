@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Mon, 28 Oct 2019 23:09:09 -0000
-Message-Id: <160435521393.22617.5607005670828838982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Mon, 28 Oct 2019 23:10:59 -0000
+Message-Id: <160435521400.22617.4346716215413178328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/master
-    old: 480d678a85cbcd1f10ee1b3a2d81d350b7993af7
-    new: 22cba31c8b15beef5d11bf486e46340c629c8a63
+  - ref: refs/tags/xfs-5.5-merge-5
+    old: 0000000000000000000000000000000000000000
+    new: 27c779d0625ea542b8e85a90f5d4d4d7b21b7116
