@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan-next
-Date: Mon, 28 Oct 2019 16:30:08 -0000
-Message-Id: <160435520794.22617.10161522683993006868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 28 Oct 2019 16:43:48 -0000
+Message-Id: <160435520804.22617.7270807510031316613@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sschmidt
-repo: pub/scm/linux/kernel/git/sschmidt/wpan-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: b2f97f7de2f6a4df8e431330cf467576486651c5
-    new: 693463e8340d55af4baed3b0721f9d8f5350a18a
+  - ref: refs/heads/usb-linus
+    old: d6d5df1db6e9d7f8f76d2911707f7d5877251b02
+    new: 4ae8beac0abb9c3bbbb8340bab46eb287aea3001
