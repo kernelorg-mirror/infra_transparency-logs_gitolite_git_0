@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 28 Oct 2019 21:38:00 -0000
-Message-Id: <160435521202.22617.7863951247569733434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Mon, 28 Oct 2019 21:40:10 -0000
+Message-Id: <160435521211.22617.2895982044824690643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/tmp.perf/core
-    old: 96329fe3efb0367db08e4631ada07fc9924b651f
-    new: eb3bb3be235dcc0cec7791aa0f866902bfa13e22
+  - ref: refs/heads/pending-fixes
+    old: 3d437c59b0f472a312cb68f8e5a5a8f654df6b6f
+    new: 1ee65270bd965f2ae100854006f359ca43de76a1
