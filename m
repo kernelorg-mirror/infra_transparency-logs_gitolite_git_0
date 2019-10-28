@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Mon, 28 Oct 2019 00:02:12 -0000
-Message-Id: <160435519938.22617.5549532863759531060@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 28 Oct 2019 00:47:12 -0000
+Message-Id: <160435519945.22617.5870958285841835003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-next
-    old: e3da2ce04e120b4b035793f6eb87b459a505e88b
-    new: 9480029fe5c24d482efad38dc631bd555fc7afe2
+  - ref: refs/heads/rcu/test
+    old: 4b56598ad2b5715686b91389cadbc03d4dd23c99
+    new: 70ef7eb9567f1039205d4d9984997c51a5f2392b
+  - ref: refs/tags/v5.4-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a09a4100c0de95f0c617c7ed2f4b8b45271cd4d5
+  - ref: refs/tags/v5.4-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 3ad6a0c75d5b889c3c010429d4a7c985ff7a0da9
+  - ref: refs/tags/v5.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: ec0c8d6258a65ee84f63cd0507aa444f54507d54
+  - ref: refs/tags/v5.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 9e8d1fa52a51b42513fcba3b8aab4fa36d234e99
