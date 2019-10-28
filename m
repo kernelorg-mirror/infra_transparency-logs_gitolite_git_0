@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 28 Oct 2019 08:25:37 -0000
-Message-Id: <160435520127.22617.12965898746363849746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Mon, 28 Oct 2019 08:41:14 -0000
+Message-Id: <160435520138.22617.3515341283204469183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: pjw
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: c69f648e1214b53328f18fc1c0199912b34a2468
-    new: 309ec777f3d2962a7fecf001092d8c78eeced831
-  - ref: refs/heads/vhost
-    old: c69f648e1214b53328f18fc1c0199912b34a2468
-    new: 309ec777f3d2962a7fecf001092d8c78eeced831
-  - ref: refs/tags/for_linus
-    old: da31524e20b47a65df53aed6a68315b4a5e6bc23
-    new: 484ca77511a5968f59e627841094da54ada78580
+  - ref: refs/heads/fixes
+    old: 601a2b660eeb6e590169de4f8c83ddb487b93d2b
+    new: f307307992bf63e609fe5395953048e81c9ebc54
