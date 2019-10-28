@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 28 Oct 2019 17:40:58 -0000
-Message-Id: <160435520962.22617.9883749094393941380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
+Date: Mon, 28 Oct 2019 17:42:26 -0000
+Message-Id: <160435520969.22617.10588843534598377454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: vishal
+repo: pub/scm/utils/kernel/ndctl/ndctl
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 949b452f9cfef17e78055239f978d95ba729eee1
-    new: 0edefddbae396e50eb7887d279d0c4bb4d7a6384
-  - ref: refs/heads/wip/jgg-for-rc
-    old: 549af00833028b5803528553a4743e0cd1fdbee9
-    new: d4934f45693651ea15357dd6c7c36be28b6da884
+  - ref: refs/heads/master
+    old: cec5975777e6a797432ce6117edc19674f4def83
+    new: 637bb424dc317a044c722a671355ef9df0e0d30f
+  - ref: refs/tags/v67
+    old: 0000000000000000000000000000000000000000
+    new: 1789761b93b267675bc53ba2d920b49669dd17df
