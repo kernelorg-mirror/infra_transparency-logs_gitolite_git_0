@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 28 Oct 2019 19:10:52 -0000
-Message-Id: <160435521071.22617.12249867864836355283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 28 Oct 2019 19:18:30 -0000
+Message-Id: <160435521080.22617.902547235246914796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 0edefddbae396e50eb7887d279d0c4bb4d7a6384
-    new: a52dc3a100958f4bf5e921067ba626c2caf8e55f
-  - ref: refs/heads/wip/jgg-for-rc
-    old: d4934f45693651ea15357dd6c7c36be28b6da884
-    new: b681a0529968d2261aa15d7a1e78801b2c06bb07
+  - ref: refs/heads/for-next
+    old: 4f51914dbf5f2d64030a00d5889f465a4531a72f
+    new: 2f4ecf68a048de44d72157d637bf9cbbbdb357b0
