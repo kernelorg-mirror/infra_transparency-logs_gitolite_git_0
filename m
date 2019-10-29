@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Tue, 29 Oct 2019 12:35:52 -0000
-Message-Id: <160435522300.22617.11745242557059217990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 29 Oct 2019 12:40:14 -0000
+Message-Id: <160435522308.22617.4765736670445033358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/fuse-fixes-5.4-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 1f298fd7a60ef01f4bc43b92e3a77febc38ef1c9
+  - ref: refs/heads/hwmon-next
+    old: ce94d84d98fbc1be48f83cd54c99a64620e05f35
+    new: 1454af6ef84aca596f0a627fd052fc2446656de0
