@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 29 Oct 2019 16:13:09 -0000
-Message-Id: <160435522629.22617.5994691058077514428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Tue, 29 Oct 2019 16:22:56 -0000
+Message-Id: <160435522640.22617.3112511166318071808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/heads/arm64/ftrace-with-regs
-    old: 8cdd6088590e1f274fcf24bb851eaad4a6bd6659
-    new: 8f2f38b0fce598aceca458c22b3796ca0692bc57
+  - ref: refs/heads/master
+    old: 81728ee164ee911a01d3dc24da781a0561eca3aa
+    new: 76647ff7537d8dd1be17981dbde49216c407a4c0
