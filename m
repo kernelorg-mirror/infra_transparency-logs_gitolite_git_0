@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Tue, 29 Oct 2019 16:58:16 -0000
-Message-Id: <160435522716.22617.17778883709823480557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 29 Oct 2019 17:04:13 -0000
+Message-Id: <160435522727.22617.15912973892694292000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for_5.5/driver-soc
-    old: 5478f912d225a1745a4b3d5f564daa0004d35a42
-    new: faee19ece8263738c147cb0140e0fbc7b5397ca8
+  - ref: refs/heads/master
+    old: 8005803a2ca0af49f36f6e9329b5ecda3df27347
+    new: 23fdb198ae81f47a574296dab5167c5e136a02ba
