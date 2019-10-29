@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Tue, 29 Oct 2019 21:17:55 -0000
-Message-Id: <160435523229.22617.16404443235034066346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Tue, 29 Oct 2019 21:17:35 -0000
+Message-Id: <160435523237.22617.17448204597527424371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/unstable/devel/latest
-    old: e5f59a301e6585145c5b738a4e9327e943e16404
-    new: 97632deddf783249e0e3d34630792c7696b7d5d5
+  - ref: refs/heads/kspp/linker/cleanup
+    old: 39894b97b499a842c5f2f248221bd2858b27cdf6
+    new: a838447cf7c65ca3263fbbaf9c54aa789024c7b1
