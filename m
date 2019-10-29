@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Tue, 29 Oct 2019 17:57:16 -0000
-Message-Id: <160435522838.22617.13441639580385293526@gitolite.kernel.org>
+Date: Tue, 29 Oct 2019 17:57:28 -0000
+Message-Id: <160435522849.22617.2229657771567418548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: westeri
 repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/master
-    old: 7d194c2100ad2a6dded545887d02754948ca5241
-    new: d6d5df1db6e9d7f8f76d2911707f7d5877251b02
+  - ref: refs/tags/v5.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 9e8d1fa52a51b42513fcba3b8aab4fa36d234e99
