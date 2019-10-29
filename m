@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 29 Oct 2019 21:34:55 -0000
-Message-Id: <160435523275.22617.5604441113357040171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Tue, 29 Oct 2019 21:44:07 -0000
+Message-Id: <160435523283.22617.11396972049569477378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/kspp/dma/stack
-    old: c127c2e0c61683dfbc959b1f2777fbe1ffc06008
-    new: 2d0c97e5143ac994b5b688cfb5e5e3c61b90bb02
+  - ref: refs/heads/pending-fixes
+    old: 1ee65270bd965f2ae100854006f359ca43de76a1
+    new: 2e788f1fd13187860120cd3bb215628e5a086f02
