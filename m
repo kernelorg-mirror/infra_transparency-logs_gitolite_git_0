@@ -1,28 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Tue, 29 Oct 2019 09:24:28 -0000
-Message-Id: <160435522103.22617.14044885982536589095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 29 Oct 2019 09:25:11 -0000
+Message-Id: <160435522110.22617.11690783469868822260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/queue-4.14
-    old: a3a7f107b087a445167664e5c39658fcbb61b1b4
-    new: 22f2ec02bd9dc9e806046e1219036957aabcb0d4
-  - ref: refs/heads/queue-4.19
-    old: 974f4270471669f0905bbaf6cc8faafff43b078d
-    new: ccb570dcb75e17a040cb37ab41a396cc4d08564d
-  - ref: refs/heads/queue-4.4
-    old: fdad36b638520167b42e2c8170b95ebe63b89d04
-    new: be8a8f1a8ffd7f0adeea490dfb0ae659ec0b87e3
-  - ref: refs/heads/queue-4.9
-    old: 504fe915a4062f94d57d9bf71ea55e22f55e333e
-    new: 82ed9f4e00901a7a51f164c3223af416c8178305
-  - ref: refs/heads/queue-5.3
-    old: 4248e8e1bdad915d3e24ad97b85401355f7cf870
-    new: edca011f79376d7a705c8acc214cf492612202ec
+  - ref: refs/heads/rdma-next
+    old: 4c4f4913b727f225d5ebb1ea92a3aad9ebb1b611
+    new: 015558e7d87290b900609d33c9ef0c0b9fe1e345
+  - ref: refs/heads/rdma-rc
+    old: e7b10d15266df3430efce9304da5885175ba2f64
+    new: cc19da43e8ada226a10ed1674a36a8932632612c
+  - ref: refs/heads/testing/rdma-next
+    old: cc8866a3c2f9617aa089068067b05bdb9b1b7fbd
+    new: 7c27f72b1da91a73619be41fc10b64ed7a486654
+  - ref: refs/heads/testing/rdma-rc
+    old: da3e9a8bab296e09db3ecb80796aaad5172b846f
+    new: f84c6d1f4c2a3402773b3b545412b3eaddde264f
