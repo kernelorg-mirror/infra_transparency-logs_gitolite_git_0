@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
-Date: Tue, 29 Oct 2019 13:35:19 -0000
-Message-Id: <160435522400.22617.18236585295723278574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 29 Oct 2019 13:38:28 -0000
+Message-Id: <160435522410.22617.7880250488097176445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sforshee
-repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
   - ref: refs/heads/master
-    old: 43b55bbb5693692894fb2a4d9e2f581822deb520
-    new: 91b2b6795cb39e77145617aab2f591abf16582f1
+    old: d3a3aa0c59e83d8c13a758128b10dd459ce0d866
+    new: a566e35f1e8b4b3be1e96a804d1cca38b578167c
