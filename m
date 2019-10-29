@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 29 Oct 2019 03:28:01 -0000
-Message-Id: <160435521713.22617.14556240562655340215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
+Date: Tue, 29 Oct 2019 04:00:19 -0000
+Message-Id: <160435521721.22617.16503086877220109570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
 changes:
-  - ref: refs/heads/master
-    old: 94ff9ebb49a546b7f009ed840bafa235c96d4c4b
-    new: d3a3aa0c59e83d8c13a758128b10dd459ce0d866
+  - ref: refs/heads/v5.5/dt64
+    old: 0d3ccc1cdeb75269e2a7e849c3c4ce2f73cc1e18
+    new: dbb595333c951c401d4cca4a5e80a609f3bdc067
