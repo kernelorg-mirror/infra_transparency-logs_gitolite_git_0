@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Tue, 29 Oct 2019 17:48:31 -0000
-Message-Id: <160435522807.22617.14714906504271227006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Tue, 29 Oct 2019 17:53:17 -0000
+Message-Id: <160435522817.22617.6903776035300797647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: linville
+repo: pub/scm/network/ethtool/ethtool
 changes:
   - ref: refs/heads/master
-    old: d5a721c96a4411d3f35545b694fc9794fbbfc98e
-    new: 92d72f1b8bbbd87220daa49cd1253ce72bb7553c
+    old: e5684313dbf1df133f8239c366e9176a39bf6bf5
+    new: 914912e1fa642291553991b1778e8015559c970c
