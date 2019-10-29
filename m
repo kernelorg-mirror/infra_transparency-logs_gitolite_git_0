@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
-Date: Tue, 29 Oct 2019 17:35:32 -0000
-Message-Id: <160435522776.22617.821234992568883748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Tue, 29 Oct 2019 17:42:01 -0000
+Message-Id: <160435522786.22617.11740792018011790956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/v5.5/dt
-    old: 0000000000000000000000000000000000000000
-    new: 6462591558e8bd1dada988b4812ad07116561aa8
+  - ref: refs/heads/master
+    old: 55793d2a431c184c8b9774f5df41d7f533505d8e
+    new: 85ac30fa2e24f628e9f4f9344460f4015d33fd7d
