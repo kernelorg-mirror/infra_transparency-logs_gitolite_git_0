@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Tue, 29 Oct 2019 14:20:07 -0000
-Message-Id: <160435522505.22617.18169016568670474061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 29 Oct 2019 14:33:25 -0000
+Message-Id: <160435522513.22617.6884461131355703632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/arm64_defconfig_for_v5.5
-    old: 0000000000000000000000000000000000000000
-    new: 701486ec5456bb167be23c2362804385d01c2d1a
+  - ref: refs/heads/tmp.perf/core
+    old: bea4a3335d59a54457b82ff60a8817b2143ee5d9
+    new: e9b2ff8c06424f861d8693ba698ef2aa4414e825
