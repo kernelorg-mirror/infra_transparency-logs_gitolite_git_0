@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 29 Oct 2019 02:50:42 -0000
-Message-Id: <160435521691.22617.9789866354524111602@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Tue, 29 Oct 2019 02:51:00 -0000
+Message-Id: <160435521698.22617.14648536558407217786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: a9c1a428b50db879ed43b841377cd6e7b7487372
-    new: 7d24edf4678b82a69deff2b5b104a0d76e724f5d
+  - ref: refs/heads/testing
+    old: 0615f88f16ecdb39ad7705429b1aa81e43bf8eab
+    new: 0d36423ab207b6d26a448e199e04f33d0f16014e
