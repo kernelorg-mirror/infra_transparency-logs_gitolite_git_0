@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 29 Oct 2019 07:05:56 -0000
-Message-Id: <160435521805.22617.11840940121521041444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 29 Oct 2019 08:02:08 -0000
+Message-Id: <160435521812.22617.17051133695366345370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 60c1769a45f4b6beddcc48843739d7d41b88dc1c
-    new: c57cf3833c66cd86c9bdee7112fc992377143f74
-  - ref: refs/tags/next-20191029
-    old: 0000000000000000000000000000000000000000
-    new: 7972904878a865427fe551ad5744d57c1ef86ef1
+  - ref: refs/heads/staging-next
+    old: cce430450e190e06bac680fe1dbec1f9bf891343
+    new: 21c42244f21231445a25ab70ea11affde0ab5814
