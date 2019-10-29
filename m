@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 29 Oct 2019 17:34:37 -0000
-Message-Id: <160435522766.22617.14799445692881973895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
+Date: Tue, 29 Oct 2019 17:35:32 -0000
+Message-Id: <160435522776.22617.821234992568883748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
 changes:
-  - ref: refs/heads/for-linus
-    old: 287d3a29a7f6a72fd70d148182ace633fd3e297a
-    new: 3693c0a88e33d02e74b1aad54784ae843ad1f874
-  - ref: refs/heads/for-next
-    old: 6986c7d0947eeb78a777f1d4c640cff68d46674b
-    new: 213e732cbfb2325aa558651ad2c54d348cc68496
+  - ref: refs/heads/v5.5/dt
+    old: 0000000000000000000000000000000000000000
+    new: 6462591558e8bd1dada988b4812ad07116561aa8
