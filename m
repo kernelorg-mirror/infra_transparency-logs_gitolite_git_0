@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Wed, 30 Oct 2019 17:16:38 -0000
-Message-Id: <160435524891.22617.12194937516542047708@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/pciutils/pciutils
+Date: Wed, 30 Oct 2019 17:32:46 -0000
+Message-Id: <160435524900.22617.6364681567707486313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: mj
+repo: pub/scm/utils/pciutils/pciutils
 changes:
-  - ref: refs/heads/thermal/linux-next
-    old: d36c6ff7c829e5ce706e68d19dff63d1fda072c8
-    new: 5803b42be4e952c8f4d4385ccdeb1e18b8480f81
+  - ref: refs/heads/master
+    old: caca31a0eea41c7b051705704c1158fddc02fbd2
+    new: 082cad9f1d4ff10b82ce08bb9fcde3c095d616ff
