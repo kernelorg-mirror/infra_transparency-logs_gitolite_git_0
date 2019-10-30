@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Wed, 30 Oct 2019 19:52:45 -0000
-Message-Id: <160435525130.22617.8113031073538204265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Wed, 30 Oct 2019 20:19:45 -0000
+Message-Id: <160435525138.22617.3196517567034632579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/master
-    old: 050668c10047802a2b62cbf8db834c2c84042b87
-    new: 7541c87c9b7a7e07c84481f37f2c19063b44469b
+  - ref: refs/heads/dynrela
+    old: 0000000000000000000000000000000000000000
+    new: 779f73f1a3e71aa98ce65ab4853feaa68f18d02a
