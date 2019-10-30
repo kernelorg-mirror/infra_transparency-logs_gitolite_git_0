@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 30 Oct 2019 11:35:58 -0000
-Message-Id: <160435524352.22617.17969041957419766234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 30 Oct 2019 11:44:39 -0000
+Message-Id: <160435524364.22617.12463194472994373765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/testing/next
-    old: 726b4fba94bec7e4c16bc681316e82455652c3a8
-    new: 7ce2e4bbf331ab227f07fcb02fcc32110a4408ec
+  - ref: refs/heads/misc-5.5
+    old: 8e01d9a396e6db153d94a6004e6473d9ff251a6a
+    new: ca185b260951d3b55108c0b95e188682d8a507b7
