@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 30 Oct 2019 10:30:10 -0000
-Message-Id: <160435524182.22617.14820207356367394790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/openfirmware
+Date: Wed, 30 Oct 2019 10:34:15 -0000
+Message-Id: <160435524193.22617.13245536073765958465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/openfirmware
 changes:
-  - ref: refs/heads/f31
-    old: 048537fa2e2e3fa04aa80a18ad42bad0535afd15
-    new: 10038f9d49607abed36963d2c02ffb884c9fb93b
-  - ref: refs/tags/kernel-5.3.8-300.fc31
-    old: 0000000000000000000000000000000000000000
-    new: 10038f9d49607abed36963d2c02ffb884c9fb93b
+  - ref: refs/heads/lr/olpc-xo1
+    old: 45b8fe021105f2c679dbc700920604d5266e7778
+    new: c333455ef2161321886cc0aaae39ff4a2f0a8f18
