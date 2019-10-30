@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 30 Oct 2019 10:49:33 -0000
-Message-Id: <160435524257.22617.14162521781818741566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse-dev
+Date: Wed, 30 Oct 2019 11:08:49 -0000
+Message-Id: <160435524268.22617.15351914465034363555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/wireless/iwd
+user: lucvoo
+repo: pub/scm/devel/sparse/sparse-dev
 changes:
-  - ref: refs/tags/1.0
-    old: 0000000000000000000000000000000000000000
-    new: 994ce173964952adc00df40704043473d8ac9f23
+  - ref: refs/heads/master
+    old: 8ab81af8985237432393894e814bb0ae1d7a1799
+    new: 8d04453e5d34168daee5221afd5a1d0b4498d499
