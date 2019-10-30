@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 30 Oct 2019 03:28:56 -0000
-Message-Id: <160435523740.22617.1023781710365119593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
+Date: Wed, 30 Oct 2019 03:52:22 -0000
+Message-Id: <160435523747.22617.7362024235948689968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
 changes:
-  - ref: refs/heads/100GbE
-    old: 2de1256636589bcc29f18feefcfa65588404746e
-    new: 1e4b77c6a9e7a89733d3ce1c4a2a136b443cd1b3
+  - ref: refs/tags/realtek-arm64-soc-for-5.5
+    old: bc11a9f866d5435548cbcf84e9afbdf586b48a07
+    new: f502f7542b5fe83ef61598b5030aa07e4006a4c9
