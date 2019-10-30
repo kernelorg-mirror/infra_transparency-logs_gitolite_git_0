@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
-Date: Wed, 30 Oct 2019 18:47:54 -0000
-Message-Id: <160435525003.22617.1560192798253739033@gitolite.kernel.org>
+Date: Wed, 30 Oct 2019 18:50:51 -0000
+Message-Id: <160435525011.22617.13583720846294303968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: xiang
 repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/dev
-    old: 6b42c3370e83f9d7b350b53fd07b34c2441be46d
-    new: f0a6634246f9d8f73be2b22bdd475530914d22c7
+  - ref: refs/tags/v5.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: ec0c8d6258a65ee84f63cd0507aa444f54507d54
