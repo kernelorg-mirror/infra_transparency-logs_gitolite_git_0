@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 31 Oct 2019 13:24:21 -0000
-Message-Id: <160435526343.22617.6092413482276262872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Thu, 31 Oct 2019 13:26:17 -0000
+Message-Id: <160435526352.22617.5428260382290620122@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: linville
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/heads/for-linus
-    old: 6daec2f11be4ed7a1d0e8012df0e7709f5f82f59
-    new: d1263c5893ad3d90038839c888b0f2a55f51c13f
-  - ref: refs/heads/for-next
-    old: 543f0615832d446945363c12dfda8efbcd85b1fe
-    new: 0262def20b622174cc11f44bab82338b85978e1f
+  - ref: refs/tags/v5.3
+    old: 0000000000000000000000000000000000000000
+    new: 815052a11bedbaa92d5862f2022a50bcd1961376
