@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Thu, 31 Oct 2019 12:43:19 -0000
-Message-Id: <160435526169.22617.13173517015770174070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Thu, 31 Oct 2019 12:49:33 -0000
+Message-Id: <160435526176.22617.3187387074109147246@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/dynrela
-    old: 40cf648bcbb9c5e89e78938abe3daa827b5d4d67
-    new: adb09db70e1407b457371ecf4e1aa9545178c46a
+  - ref: refs/heads/locking/core
+    old: a0855d24fc22d49cdc25664fb224caee16998683
+    new: c66d84b6e534f334e0ce6e6ec03e69117a28a4a4
