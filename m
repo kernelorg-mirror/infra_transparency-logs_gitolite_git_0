@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 31 Oct 2019 12:58:55 -0000
-Message-Id: <160435526294.22617.14434833235022542969@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Thu, 31 Oct 2019 13:21:39 -0000
+Message-Id: <160435526304.22617.16686834119909889191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/arm64/ftrace-with-regs
-    old: de89727958df04e61f64b1d255f772a12bad9e96
-    new: 485ddf010d1494a7e9ff774983d3720324d9898b
+  - ref: refs/heads/master
+    old: 399aef161fe11cefe7d31478cb015eef71ce0bf9
+    new: 704802463dd1fd74000132d4325300c718a4b474
