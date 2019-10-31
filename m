@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Thu, 31 Oct 2019 12:54:37 -0000
-Message-Id: <160435526274.22617.9073272758938967220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Thu, 31 Oct 2019 12:58:28 -0000
+Message-Id: <160435526284.22617.1522532171080970068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/stable-next
-    old: c15dde9190b44750cae8e30c3c5019f77471fe3f
-    new: da374e3f03b90cc58f58508dda50a5f9e512e7f8
+  - ref: refs/heads/next
+    old: 64f86b9978449ff05bfa6c64b4c5439e21e9c80b
+    new: 4569e64ab6a590dec418f2cd98fbe907a08fd452
