@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
-Date: Thu, 31 Oct 2019 13:21:39 -0000
-Message-Id: <160435526304.22617.16686834119909889191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 31 Oct 2019 13:23:33 -0000
+Message-Id: <160435526313.22617.1008276566275295394@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/keyutils
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 399aef161fe11cefe7d31478cb015eef71ce0bf9
-    new: 704802463dd1fd74000132d4325300c718a4b474
+  - ref: refs/heads/for-5.5
+    old: 059c67f11c897a10e447d9802ace1a2069ae1b83
+    new: 683b85152e3606f4d3145b99e2df4d6eaeb758d0
