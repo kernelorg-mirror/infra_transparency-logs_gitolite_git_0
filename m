@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 31 Oct 2019 16:41:58 -0000
-Message-Id: <160435526454.22617.10158699979863403143@gitolite.kernel.org>
+Date: Thu, 31 Oct 2019 16:42:11 -0000
+Message-Id: <160435526462.22617.7356715373600593381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: gor
 repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/tags/v5.4-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 9e8d1fa52a51b42513fcba3b8aab4fa36d234e99
+  - ref: refs/heads/master
+    old: 7d194c2100ad2a6dded545887d02754948ca5241
+    new: d6d5df1db6e9d7f8f76d2911707f7d5877251b02
