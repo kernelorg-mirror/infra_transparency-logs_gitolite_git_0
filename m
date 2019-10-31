@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Thu, 31 Oct 2019 20:00:14 -0000
-Message-Id: <160435526680.22617.16349593418891728943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Thu, 31 Oct 2019 20:00:16 -0000
+Message-Id: <160435526688.22617.3898119830996954013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/togreg
-    old: a521d52d1eb20265e830d155ff684453ea229c86
-    new: 5a3436dc3610f63d5cdf5e34af22097a6ed29a9f
+  - ref: refs/heads/perf/core
+    old: d44f821b0e13275735e8f3fe4db8703b45f05d52
+    new: ebecc9e7a89b923cd760f9111b1cf0a1b7f6d4c2
