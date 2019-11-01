@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Fri, 01 Nov 2019 15:51:30 -0000
-Message-Id: <160435529188.22617.12191964407763190182@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 01 Nov 2019 15:51:38 -0000
+Message-Id: <160435529198.22617.8623121931006942926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,7 +9,7 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-devel
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
   - ref: refs/tags/renesas-r8a77961-dt-binding-defs-tag
     old: 0000000000000000000000000000000000000000
