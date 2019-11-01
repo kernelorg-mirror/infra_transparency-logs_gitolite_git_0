@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 31 Oct 2019 23:36:20 -0000
-Message-Id: <160435527048.22617.17583923219729100173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 01 Nov 2019 00:11:29 -0000
+Message-Id: <160435528275.22617.16528486011057940189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/queue
-    old: 149487bdacde32f5a9a344a49533ae0772fb9db7
-    new: e7011c5d17a74e9aa58f014799e044f342582284
+  - ref: refs/heads/i2c/for-current-fixed
+    old: 348e46fbb4cdb2aead79aee1fd8bb25ec5fd25db
+    new: 0000000000000000000000000000000000000000
