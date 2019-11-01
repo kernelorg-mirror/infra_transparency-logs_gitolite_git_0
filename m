@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
-Date: Fri, 01 Nov 2019 11:57:48 -0000
-Message-Id: <160435528656.22617.12181498053059804744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 01 Nov 2019 12:00:27 -0000
+Message-Id: <160435528663.22617.11488578436169733569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/livepatching/livepatching
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 010e85f9e47c6a92740b7d73e0fca8f792573582
-    new: bdcac88cd586c3805583f4a8251a087c78113209
+  - ref: refs/heads/for-next/fixes
+    old: 36c602dcdd872e9f9b91aae5266b6d7d72b69b96
+    new: 1cf45b8fdbb87040e1d1bd793891089f4678aa41
