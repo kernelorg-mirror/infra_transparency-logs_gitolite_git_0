@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Fri, 01 Nov 2019 00:41:24 -0000
-Message-Id: <160435528313.22617.5516186989158049413@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Fri, 01 Nov 2019 04:13:48 -0000
+Message-Id: <160435528320.22617.249801472430150180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/cgroup/id-rework
-    old: e7e022e13baeaecfc5dff76ecfde30aed3fa97fb
-    new: 38471a5deae0e572a8463414c7989664fedc3939
+  - ref: refs/heads/arm64-for-5.5
+    old: 43b0a4b482478aa4fe7240230be74a79dee95679
+    new: a636f93fcdb4a516e7cba6a365645ee8429602b2
