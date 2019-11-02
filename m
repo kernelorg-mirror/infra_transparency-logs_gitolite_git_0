@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Sat, 02 Nov 2019 16:04:12 -0000
-Message-Id: <160435530436.22617.18398742588251340049@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Sat, 02 Nov 2019 16:47:15 -0000
+Message-Id: <160435530445.22617.1072553670166915321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/tags/sunxi-config64-for-5.5-1
-    old: 0000000000000000000000000000000000000000
-    new: 09daecb9fc2944e4dd364f20a0467cc59251c6dd
+  - ref: refs/heads/next
+    old: 53596dfa59807d6e4a30e9f157f73cfc14d7da89
+    new: 7208474d1c7af9f86dfb1f20bfa2abbe22ad2017
