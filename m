@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 02 Nov 2019 15:41:28 -0000
-Message-Id: <160435530323.22617.16359016977323747114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Sat, 02 Nov 2019 15:45:20 -0000
+Message-Id: <160435530336.22617.5311201448212872909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/watchdog-next
-    old: cde2f65fba7190b4d767636950515b730b6f193d
-    new: 7f4f07fa71b9a7fa0080fd140797ec4f35655842
+  - ref: refs/heads/sunxi/dt-for-5.5
+    old: 5878524ee09d1d798cc4a870f517ff2ec450632c
+    new: d79ccef07b36cf9e0bf57b24a7c580d1e5f4fc39
