@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Sun, 03 Nov 2019 18:52:29 -0000
-Message-Id: <160435531046.22617.8505892457733114750@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Sun, 03 Nov 2019 18:53:34 -0000
+Message-Id: <160435531055.22617.2646629292070942793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/device_h_splitup
-    old: 8ac09706c581716b3ca938773ad29e50854fa674
-    new: 13db481acce5a9a9250672e0e984ef5bd1902f8a
+  - ref: refs/heads/gpio/for-current
+    old: 4a6a6f5c4aeedb72db871d60bfcca89835f317aa
+    new: 0462f9e785c809ea48820d15d490ff32be958fa8
