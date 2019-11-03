@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Sun, 03 Nov 2019 19:57:14 -0000
-Message-Id: <160435531227.22617.7704748673770052212@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Sun, 03 Nov 2019 20:03:17 -0000
+Message-Id: <160435531236.22617.6445101781510725367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/kvm-mono
-    old: 8c52b524be9282f174242ad0f58a03af6a8b30c3
-    new: d6f87f03d486a452fe917c17695e96d8da7d1407
+  - ref: refs/heads/master
+    old: 430419c28100960c554cf753a5309231c03ec780
+    new: 7150286225476345bd6e7312331e3baf4d621c32
