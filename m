@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 04 Nov 2019 20:12:51 -0000
-Message-Id: <160435533551.22617.6547875731237436633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 04 Nov 2019 20:17:23 -0000
+Message-Id: <160435533563.22617.8192397449150647199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: d8223bbb1bc7822f7e152f8108f3d6a0d2d6ced5
-    new: 765d4c261b31ada89fee4d64f3ee2d96538414e4
+  - ref: refs/heads/renesas/i2c/new_probed_device
+    old: b4196a15b5d372ee2e32faf7b4da7afce369022b
+    new: 8541affca4fb56653cd0102c74c65a5c57b14cef
