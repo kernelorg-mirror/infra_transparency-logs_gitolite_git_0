@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 04 Nov 2019 11:28:41 -0000
-Message-Id: <160435532513.22617.5838885638241216833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 04 Nov 2019 11:31:55 -0000
+Message-Id: <160435532522.22617.14384461984861318573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/linux-5.3.y
-    old: dfe283e9fdac0fe672e93b085801daea94d65fc1
-    new: ff21af282725ae2ebc3ac4298513816f760c929e
+  - ref: refs/heads/bleeding-edge
+    old: 7dba3cb7cc3a651a2644195377a440d49098aad6
+    new: fedb14eb009642c6184b67097023aa8e91b55f14
