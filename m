@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Mon, 04 Nov 2019 17:38:18 -0000
-Message-Id: <160435533264.22617.13054945048756744728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Mon, 04 Nov 2019 17:38:27 -0000
+Message-Id: <160435533277.22617.11422865429050521414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/tags/samsung-soc-5.5
-    old: 0000000000000000000000000000000000000000
-    new: 7d9e640cc15421ecb2efbd9d9ef8f6d9a655d206
-  - ref: refs/tags/samsung-drivers-5.5
-    old: 0000000000000000000000000000000000000000
-    new: e7f273fb369c3a092d0b63ae63189153024d4b7c
+  - ref: refs/heads/master
+    old: c8c2cd8102a7b399873b3d001193a5abef42ffb8
+    new: 1204c70d9dcba31164f78ad5d8c88c42335d51f8
