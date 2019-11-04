@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Mon, 04 Nov 2019 04:11:19 -0000
-Message-Id: <160435531473.22617.12469092291959374324@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Mon, 04 Nov 2019 04:23:31 -0000
+Message-Id: <160435531483.22617.7340637169333903190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/kvm-mono
-    old: cffa92e4cd1bb8f6b00503506bbff25d5f8839b7
-    new: bb50d66635155082e0b322d17b9c9226694ab540
+  - ref: refs/heads/compression
+    old: 36b9cb0e4092d6e88d62da8a3ede7f45ac600af6
+    new: 94e9126284c852e4b2a3da3cf6d11409329c2a20
