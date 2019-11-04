@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 04 Nov 2019 20:17:23 -0000
-Message-Id: <160435533563.22617.8192397449150647199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Mon, 04 Nov 2019 20:18:50 -0000
+Message-Id: <160435533575.22617.4879878889046702006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/renesas/i2c/new_probed_device
-    old: b4196a15b5d372ee2e32faf7b4da7afce369022b
-    new: 8541affca4fb56653cd0102c74c65a5c57b14cef
+  - ref: refs/heads/for-joerg/arm-smmu/updates
+    old: bdde4718aba368c33705ccff8f3e29586d41b69b
+    new: 205577ab6f7ade6185f764ed78fb6875dca40205
