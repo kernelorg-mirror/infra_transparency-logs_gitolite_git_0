@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 04 Nov 2019 12:49:19 -0000
-Message-Id: <160435532624.22617.3958416001853502748@gitolite.kernel.org>
+Date: Mon, 04 Nov 2019 12:50:26 -0000
+Message-Id: <160435532630.22617.5136146798332649036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: saeed
 repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
   - ref: refs/heads/net-rc
-    old: 3cb81a436e049e6bea9ea74a3ee20e23d32817dd
-    new: ec460804f273a6d4f02562b78675a3f01b395207
+    old: ec460804f273a6d4f02562b78675a3f01b395207
+    new: d16ffcc6a3264370f9a1a84f9dd232c2b5de57b1
