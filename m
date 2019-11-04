@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Mon, 04 Nov 2019 22:44:06 -0000
-Message-Id: <160435534136.22617.4768889267512885672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Mon, 04 Nov 2019 22:49:11 -0000
+Message-Id: <160435534145.22617.10148036587342151724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/review-unified-cgid
-    old: 0000000000000000000000000000000000000000
-    new: 8afa347e593ab1499027b1f829e5ccbd4e2e7b35
+  - ref: refs/heads/kvm-mono3
+    old: 998ebcdb269291da1666bfb1f3c11a47201b983f
+    new: 8c998e3f8a08271c74ea7d353d6b956c0fb818e8
