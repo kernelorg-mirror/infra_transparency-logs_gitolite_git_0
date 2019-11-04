@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 04 Nov 2019 16:49:20 -0000
-Message-Id: <160435533093.22617.3144000345789351413@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Mon, 04 Nov 2019 16:49:53 -0000
+Message-Id: <160435533104.22617.17117911167567232208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/tty-testing
-    old: 6a7ce07d6cb7345619c89c6aeab9c14ce9d7f354
-    new: 879516870d7a8e7ec017efa9be49d86dd4e04d3b
+  - ref: refs/heads/for-next
+    old: 249bd9087a5264d2b8a974081870e2e27671b4dc
+    new: c34d570d158699c6c812f5df653aaf2e3a83acca
+  - ref: refs/heads/xfs-5.5-merge
+    old: 249bd9087a5264d2b8a974081870e2e27671b4dc
+    new: c34d570d158699c6c812f5df653aaf2e3a83acca
+  - ref: refs/tags/xfs-5.5-merge-8
+    old: 0000000000000000000000000000000000000000
+    new: a7ac443670b145269c4c6b939480ca989a572ec7
