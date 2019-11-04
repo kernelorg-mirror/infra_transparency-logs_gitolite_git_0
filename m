@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Mon, 04 Nov 2019 11:59:51 -0000
-Message-Id: <160435532585.22617.4998673571910708178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 04 Nov 2019 12:04:55 -0000
+Message-Id: <160435532594.22617.15384309156863435357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/review-andy
-    old: 6ed26a5326f6da6e1950b8476173df51a92a96be
-    new: 7d194c2100ad2a6dded545887d02754948ca5241
+  - ref: refs/heads/for-kernelci
+    old: afa2479f051a275f499aa1ad4f3f127e2b75f82e
+    new: 8b37b25688b52fd2b17f0706ab099bc9bd929d0d
