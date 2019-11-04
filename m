@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 04 Nov 2019 00:52:55 -0000
-Message-Id: <160435531341.22617.16382493722792786259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Mon, 04 Nov 2019 01:16:52 -0000
+Message-Id: <160435531349.22617.15230274644874145198@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: olof
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/imx/dt64
-    old: 9382aa36adcb411a4a2b062d1f122b0c1a195460
-    new: 0b680963083ee6e1af6c902771e9d999a90fb97a
+  - ref: refs/heads/for-next
+    old: 2aba5ab6793a138f4d32f01aa2296955d774315b
+    new: b4913ce19e8c594187fdc4fd9ac2760952be3215
