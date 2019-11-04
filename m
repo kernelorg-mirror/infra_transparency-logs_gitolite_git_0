@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
-Date: Mon, 04 Nov 2019 22:57:56 -0000
-Message-Id: <160435534168.22617.12032542430619313513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 04 Nov 2019 23:04:52 -0000
+Message-Id: <160435534177.22617.1465361157271633474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/andersson/remoteproc
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 6018d5342dbed4ccecc7591ed7773c86e48a4c7c
-    new: 1587a11907d8e48805df8d363dfdee89deea0434
+  - ref: refs/heads/dev-queue
+    old: c0659fd6f05878b497a02f7ec5a7d51a26639dbb
+    new: 8a1f8f0638cf124271714d4c12d9fc5217fab7df
