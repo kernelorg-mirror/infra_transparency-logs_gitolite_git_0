@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Mon, 04 Nov 2019 07:33:17 -0000
-Message-Id: <160435531825.22617.8396337662412838926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 04 Nov 2019 07:34:46 -0000
+Message-Id: <160435531836.22617.4620863662406265967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/experimental
-    old: 3c3427c6b6c22feab21a301b3d8b7fd33ca0a2a3
-    new: 088898f93a6ee3411c7527b54ab24fe031528ad4
+  - ref: refs/heads/for-next
+    old: f973cce0e4022fa8c969ca5b0c71559125382eb2
+    new: e9c837c6ab07127b02357efcfe1a23d030db1aca
