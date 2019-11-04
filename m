@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Mon, 04 Nov 2019 20:18:50 -0000
-Message-Id: <160435533575.22617.4879878889046702006@gitolite.kernel.org>
+Date: Mon, 04 Nov 2019 20:19:42 -0000
+Message-Id: <160435533587.22617.5564508140778594940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: will
 repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/for-joerg/arm-smmu/updates
-    old: bdde4718aba368c33705ccff8f3e29586d41b69b
-    new: 205577ab6f7ade6185f764ed78fb6875dca40205
+  - ref: refs/heads/for-next/perf
+    old: 9ef8567ccf2eb00473b1280d0911caf3f413dc67
+    new: f1d303a1b5dd75d18734a2ca56ca90691639a79d
