@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Mon, 04 Nov 2019 21:30:50 -0000
-Message-Id: <160435534027.22617.17050915337809945610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Mon, 04 Nov 2019 21:33:57 -0000
+Message-Id: <160435534036.22617.4859436363897508048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/kvm-mono3
-    old: 0000000000000000000000000000000000000000
-    new: 998ebcdb269291da1666bfb1f3c11a47201b983f
+  - ref: refs/heads/queue-next
+    old: be5c23dfd984391b19c1c69141ab59dac98b2b9f
+    new: 8bfbdc382607358532a6000107b80ffa36a99e31
