@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/pgpkeys
-Date: Tue, 05 Nov 2019 20:06:54 -0000
-Message-Id: <160435536009.22617.10740497364780780042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 05 Nov 2019 20:18:01 -0000
+Message-Id: <160435536016.22617.2635292806785363170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/kernel/pgpkeys
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: fa8a76bbb830476521148ce377c82e60ebaafd2c
-    new: 1d67da6ad96c490667e9b0e6d55638a796089eee
+  - ref: refs/heads/dm-5.5
+    old: 6ba01df72b4b63a26b4977790f58d8f775d2992c
+    new: d9507f012a0133bf68c607bd36138ab4467fb3a8
