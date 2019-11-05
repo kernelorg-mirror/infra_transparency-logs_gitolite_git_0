@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 05 Nov 2019 15:58:40 -0000
-Message-Id: <160435535570.22617.1559291441759168428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Tue, 05 Nov 2019 15:59:12 -0000
+Message-Id: <160435535580.22617.4502452524359964059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/dev
-    old: 1594176e92d7f276353c3be6179bd8a5d3752370
-    new: 75fcf909cacf90776cf4e00f0b04e8f93dff0f73
+  - ref: refs/tags/linux-can-fixes-for-5.4-20191104
+    old: 05d496f5267de288800b694703590904aec85ac2
+    new: 0000000000000000000000000000000000000000
