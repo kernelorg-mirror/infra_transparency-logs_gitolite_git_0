@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 05 Nov 2019 13:06:28 -0000
-Message-Id: <160435535317.22617.8096084089553092036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
+Date: Tue, 05 Nov 2019 13:09:23 -0000
+Message-Id: <160435535325.22617.5263184063602839254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: jeyu
+repo: pub/scm/linux/kernel/git/jeyu/linux
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 0000000000000000000000000000000000000000
-    new: 11f552e21755cb6f804572243a1502b6bbd008dd
+  - ref: refs/heads/modules-linus
+    old: 34bb6caebcf7f9765627e81ed1bc91b605dbb7bf
+    new: 57baec7b1b0459ef885e816d8c28a9d9a62bb8de
