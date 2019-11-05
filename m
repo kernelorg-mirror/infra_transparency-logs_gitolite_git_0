@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/e2fsprogs
-Date: Tue, 05 Nov 2019 01:51:17 -0000
-Message-Id: <160435534448.22617.14123173620945554909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Tue, 05 Nov 2019 02:14:26 -0000
+Message-Id: <160435534456.22617.4155170149004574710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/e2fsprogs
+user: rzhang
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/tags/scrub-fixes_2019-11-04
-    old: fa55ad8eccf01038b58769bd26c0159fdd9e3578
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/thermal/next
+    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+    new: f02199e5f8dacbd5766d59ebca9de13dd141ae6d
