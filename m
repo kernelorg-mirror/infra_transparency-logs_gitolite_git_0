@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 05 Nov 2019 16:04:00 -0000
-Message-Id: <160435535622.22617.5346260081855384647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 05 Nov 2019 16:05:24 -0000
+Message-Id: <160435535632.22617.18389524971539892860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: ff1b3fa093bcb5e75de8fb90dd88801e1d71106d
-    new: d5402af706653ca9dd219d2f846449744c363d64
-  - ref: refs/tags/renesas-drivers-2019-11-05-v5.4-rc6
+  - ref: refs/tags/perf-urgent-for-mingo-5.4-20191105
     old: 0000000000000000000000000000000000000000
-    new: 3fdd0adcdf276dc934277bb5e8648af2b89d3a4c
-  - ref: refs/tags/renesas-devel-2019-11-04-v5.4-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 73da3d5d82b7365e0a959ca5c525a7c2c606eab4
-  - ref: refs/tags/v5.4-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 52bed4561efc5aa3ddeda5e62d083f398c217335
+    new: a2e8da9f16065fde5f81f44dfbd8eeabfe3dbbc5
