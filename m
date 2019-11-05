@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 05 Nov 2019 11:23:03 -0000
-Message-Id: <160435535128.22617.14722536843696419906@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 05 Nov 2019 11:29:06 -0000
+Message-Id: <160435535136.22617.2732951055761829854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gor
-repo: pub/scm/linux/kernel/git/s390/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/v5.4-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 52bed4561efc5aa3ddeda5e62d083f398c217335
+  - ref: refs/heads/irq/gic-5.5-wip
+    old: 0495c55e938eb2f8377d7ca194e943578d93ef3e
+    new: b3a3527c0866ae8a9b1e02303b4f1e949742da4a
