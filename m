@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 05 Nov 2019 05:47:57 -0000
-Message-Id: <160435534624.22617.5662259601487857499@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
+Date: Tue, 05 Nov 2019 05:54:25 -0000
+Message-Id: <160435534632.22617.9773505919831499016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: boqun
+repo: pub/scm/linux/kernel/git/boqun/linux
 changes:
-  - ref: refs/heads/master
-    old: 81815298ac2fe4bf5ba3cb9bec3bed73b1e89cb4
-    new: dcf848d387fa096ba9f1bd6f27ed870c3b5b9041
+  - ref: refs/heads/arm64-hyperv-vpci
+    old: 73a45c99547231f8c65366595848a1e0a1169114
+    new: cdad3cfcbe619e026031d83d9e11bc6772bf4dfc
