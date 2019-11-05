@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 05 Nov 2019 11:30:26 -0000
-Message-Id: <160435535144.22617.17822276456633137773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Tue, 05 Nov 2019 11:30:37 -0000
+Message-Id: <160435535151.22617.9790517694022512261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: gor
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/tags/imx-soc-5.5
-    old: 0000000000000000000000000000000000000000
-    new: 1cf7934fb962cda615919cfdd274eb9b7090043d
+  - ref: refs/heads/master
+    old: d6d5df1db6e9d7f8f76d2911707f7d5877251b02
+    new: a99d8080aaf358d5d23581244e5da23b35e340b9
