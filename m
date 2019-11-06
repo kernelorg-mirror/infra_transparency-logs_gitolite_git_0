@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Wed, 06 Nov 2019 15:25:50 -0000
-Message-Id: <160435539697.22617.1437596754273476437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rui/linux
+Date: Wed, 06 Nov 2019 15:29:46 -0000
+Message-Id: <160435539708.22617.13881459313852693014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: rui
+repo: pub/scm/linux/kernel/git/rui/linux
 changes:
-  - ref: refs/heads/master
-    old: a1b3319b7c8102ae87e9c7d74d6a60607036c0d6
-    new: 49cb13ca529270ee3d72622a0cda921de2dfd1e6
+  - ref: refs/heads/for-bulk-move
+    old: 0000000000000000000000000000000000000000
+    new: 07e6d3f03b5ff7b93af37932ee0f4b775812274f
