@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Wed, 06 Nov 2019 00:52:48 -0000
-Message-Id: <160435536310.22617.5626405170865982868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Wed, 06 Nov 2019 01:28:01 -0000
+Message-Id: <160435536318.22617.12653873498451336166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/dev
-    old: 0d0a60c92fedbd4bf484c4c9b5cd49c16d05fb3f
-    new: 8d0d47ea1640b23678306c007ccc813b5b930af4
-  - ref: refs/heads/master
-    old: 0d0a60c92fedbd4bf484c4c9b5cd49c16d05fb3f
-    new: 8d0d47ea1640b23678306c007ccc813b5b930af4
-  - ref: refs/heads/origin
-    old: d45331b00ddb179e291766617259261c112db872
-    new: 4f5cafb5cb8471e54afdc9054d973535614f7675
+  - ref: refs/heads/devfreq-testing
+    old: 8289efd93ba41b56c40f8e24aab0ddd368638b8e
+    new: d2fce3ebf30f189dbb9856a44fd0932be1b3a54b
