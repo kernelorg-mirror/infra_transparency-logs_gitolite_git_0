@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 06 Nov 2019 14:57:42 -0000
-Message-Id: <160435539658.22617.279870410136508002@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 06 Nov 2019 15:07:35 -0000
+Message-Id: <160435539667.22617.11677507660207457586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/tty-next
-    old: 879516870d7a8e7ec017efa9be49d86dd4e04d3b
-    new: 487ee861de176090b055eba5b252b56a3b9973d6
+  - ref: refs/heads/renesas/i2c/new_probed_device
+    old: 8541affca4fb56653cd0102c74c65a5c57b14cef
+    new: d832acb8da62d798ac0af4269147fcf002f904a5
