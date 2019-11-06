@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 06 Nov 2019 20:38:26 -0000
-Message-Id: <160435540520.22617.15824028286115115464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Wed, 06 Nov 2019 20:51:03 -0000
+Message-Id: <160435540531.22617.5900926321063940228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/for-5.4/upstream-fixes
-    old: 43b7029f475e7497da1de1f4a1742241812bf266
-    new: ff479731c3859609530416a18ddb3db5db019b66
+  - ref: refs/heads/for-5.5
+    old: 5153faac18d293fc7abb19ff7034683fbcd82dc7
+    new: 1bb5ec2eec48dcab1d8ae3707e4a388da6a9c9dc
   - ref: refs/heads/for-next
-    old: e0316fc294a6df22d846d6373446354ead7f5515
-    new: 87d4af34a2ec9421e7d56c19b967f3019d459062
+    old: 8c26b3a71bdf31b1b2b626c85f8428fbc1ee00a6
+    new: 79ba3f6671c0855fb603f4d65a59fd8f656926b6
