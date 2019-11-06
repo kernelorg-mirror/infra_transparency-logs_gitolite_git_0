@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Wed, 06 Nov 2019 00:11:39 -0000
-Message-Id: <160435536286.22617.11473250302517649290@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
+Date: Wed, 06 Nov 2019 00:24:31 -0000
+Message-Id: <160435536293.22617.16844211518387534039@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux
 changes:
-  - ref: refs/heads/master
-    old: b8fed591df6bf7a86a5f55a3d67a3a1a4d0fce73
-    new: fd4b355829ec2c78b4503147062c3ca16c081f55
+  - ref: refs/heads/cpupower
+    old: d80a4ac20800035c46a3868ad9e11ebda0049c7d
+    new: 4611a4fb0cce3973dce8c9d74e5d6261ffa4210f
