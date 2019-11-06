@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
-Date: Wed, 06 Nov 2019 18:39:37 -0000
-Message-Id: <160435540275.22617.11379187472612926208@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 06 Nov 2019 18:42:46 -0000
+Message-Id: <160435540282.22617.1705503262236912115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/v1.0
-    old: 0000000000000000000000000000000000000000
-    new: 4322458735fe63eb432f76c0b9c04efee220d6e4
+  - ref: refs/heads/perf/urgent
+    old: 722ddfde366fd46205456a9c5ff9b3359dc9a75e
+    new: 485c05351312131f1c7486c623087e66bcacfbc0
