@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/quota/quota-tools
-Date: Wed, 06 Nov 2019 09:57:47 -0000
-Message-Id: <160435539083.22617.2180153109363523676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Wed, 06 Nov 2019 10:01:28 -0000
+Message-Id: <160435539089.22617.1753026299338820389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/utils/quota/quota-tools
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/master
-    old: 688f9ac8896f7a60f11163832fc9a49d83d2a428
-    new: 9a001cc6eb211758015d85cecc0464c94c82bbb5
+  - ref: refs/heads/stm32-dt-for-v5.4-fixes
+    old: 0000000000000000000000000000000000000000
+    new: f4d6e0f79bcde7810890563bac8e0f3479fe6d03
