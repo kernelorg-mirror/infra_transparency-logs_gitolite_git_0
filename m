@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Wed, 06 Nov 2019 11:22:06 -0000
-Message-Id: <160435539206.22617.16133499166293098276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Wed, 06 Nov 2019 11:42:09 -0000
+Message-Id: <160435539213.22617.15030717330262859370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/notes/signatures/tar
-    old: a769f000f40495032b5a808ac7ea47a7ef3d99bc
-    new: 3ab615e02978f6a05dc03e3cd99f42bc39e48dac
+  - ref: refs/heads/for-next/core
+    old: a2ffd8ebdcb830ae959e41441c55a55ce05a9f6a
+    new: 8017874136b29d74073c5ac4285bdb3942393c21
+  - ref: refs/heads/for-next/misc
+    old: e44ec4a35dbdf3f3fe772f176fab3b8be7e02b0f
+    new: 918e1946c8ac2c0473eefc1dc910780178490e95
