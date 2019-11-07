@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 07 Nov 2019 14:50:33 -0000
-Message-Id: <160435543717.22617.7807123508964918507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
+Date: Thu, 07 Nov 2019 14:51:09 -0000
+Message-Id: <160435543725.22617.16017960966870455118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: pmladek
+repo: pub/scm/linux/kernel/git/livepatching/livepatching
 changes:
-  - ref: refs/heads/wip-bitlocker
-    old: 3bc2e9469607f37dc68a409e2b618d7f71c53e38
-    new: 4fda11c953099997b8f1a2d2b9ca47dc14ddfd31
+  - ref: refs/heads/for-5.5/core
+    old: 0000000000000000000000000000000000000000
+    new: e9f37e0900585bad631fbadbc2bee9af61ba0d0d
