@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Thu, 07 Nov 2019 22:10:46 -0000
-Message-Id: <160435544350.22617.17877074351399558589@gitolite.kernel.org>
+Date: Thu, 07 Nov 2019 22:11:08 -0000
+Message-Id: <160435544361.22617.11131113016150655927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: abelloni
 repo: pub/scm/linux/kernel/git/at91/linux
 changes:
-  - ref: refs/tags/at91-5.5-dt
+  - ref: refs/tags/at91-5.5-defconfig
     old: 0000000000000000000000000000000000000000
-    new: 4314d086553ca8e2d247e8f06c71abf7364031db
+    new: 6c53e39e2dfc4b973a4689e83e1807020dbfdce3
