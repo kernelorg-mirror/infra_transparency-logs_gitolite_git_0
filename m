@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
-Date: Thu, 07 Nov 2019 13:26:36 -0000
-Message-Id: <160435543589.22617.4079893779650079684@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Thu, 07 Nov 2019 13:35:33 -0000
+Message-Id: <160435543601.22617.7413083117725566630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/keyutils
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/pipe-watch
-    old: 0000000000000000000000000000000000000000
-    new: f94cf364def857672d98f5b30d60ec35adc1497d
+  - ref: refs/heads/usb-next
+    old: e696d00e65e81d46e911f24b12e441037bf11b38
+    new: 957c31ea082e3fe5196f46d5b04018b10de47400
