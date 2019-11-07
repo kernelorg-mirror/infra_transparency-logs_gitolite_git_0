@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Thu, 07 Nov 2019 06:56:10 -0000
-Message-Id: <160435542591.22617.15951884307509753190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 07 Nov 2019 07:07:54 -0000
+Message-Id: <160435542601.22617.12274758590678283454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/thermal/linux-next
-    old: 7d0f31b2fee50fb94ec38db054a4ed288ce72dff
-    new: a4e893e802e6a807df2e2f3f660f7399bc7e104e
+  - ref: refs/heads/master
+    old: b6cfbed0ac3d3524b76d0da360b12c5ec4c94eda
+    new: 456e69b5b21726901e04e9d2bba4ac1ac5ac8479
