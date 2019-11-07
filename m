@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
-Date: Thu, 07 Nov 2019 09:09:52 -0000
-Message-Id: <160435542933.22617.9381033081806911872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Thu, 07 Nov 2019 09:10:26 -0000
+Message-Id: <160435542941.22617.8217381139212178363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: matthias.bgg
-repo: pub/scm/linux/kernel/git/matthias.bgg/linux
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/master
-    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-    new: 24cb7d7282e06bdeced7f657dff650d3e02f5716
+  - ref: refs/heads/for-next
+    old: 624eeebdcf1ecbf8c0f49f61d348a0ec2f88240d
+    new: c8e5a8848ca799a4c5fcfea7e37b3468c319f7ec
