@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 07 Nov 2019 09:03:34 -0000
-Message-Id: <160435542916.22617.9936223709690202603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
+Date: Thu, 07 Nov 2019 09:09:06 -0000
+Message-Id: <160435542925.22617.43942292575136162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: matthias.bgg
+repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
   - ref: refs/heads/master
-    old: 8e1b131e0aa1063928a830300279f8fce706f407
-    new: 4e36662e52f9b275c3441528c5ed85dbc9b6d97e
+    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+    new: 24cb7d7282e06bdeced7f657dff650d3e02f5716
