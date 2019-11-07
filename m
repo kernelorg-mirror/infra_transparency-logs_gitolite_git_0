@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Thu, 07 Nov 2019 11:05:08 -0000
-Message-Id: <160435543273.22617.13172496059327056087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Thu, 07 Nov 2019 11:11:52 -0000
+Message-Id: <160435543283.22617.8820547619536638152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgross
-repo: pub/scm/linux/kernel/git/xen/tip
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/for-linus-5.5a
-    old: 124651b15f9a747a76119663dce3b3498b8c92aa
-    new: fa6614d8ef13c63aac52ad7c07c5e69ce4aba3dd
+  - ref: refs/tags/aspeed-5.5-devicetree
+    old: 0000000000000000000000000000000000000000
+    new: bd58ad354bb6cf8ee0a5a54f6fc4c232b826bf61
