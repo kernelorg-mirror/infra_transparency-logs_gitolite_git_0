@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Thu, 07 Nov 2019 00:41:56 -0000
-Message-Id: <160435541939.22617.240538591668137000@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rui/linux
+Date: Thu, 07 Nov 2019 00:42:01 -0000
+Message-Id: <160435541946.22617.15929900302314887834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: rui
+repo: pub/scm/linux/kernel/git/rui/linux
 changes:
-  - ref: refs/heads/100GbE
-    old: 88de6bf1bce433c39aa456ccfbd86094f9946d5c
-    new: 039c60c5970ff7dcf8ff3033397a77f3a283cb3e
+  - ref: refs/tags/amd-staging-dkms-5.0.65
+    old: c180497bff0c7c7a9e7c989b8c0c7733cc23cff4
+    new: 0000000000000000000000000000000000000000
