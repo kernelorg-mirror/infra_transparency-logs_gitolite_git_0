@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 07 Nov 2019 08:50:01 -0000
-Message-Id: <160435542905.22617.7020752175557577731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 07 Nov 2019 09:03:34 -0000
+Message-Id: <160435542916.22617.9936223709690202603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/for-5.5/io_uring
-    old: e5eb6366ac2d1df8ad5b010718ac1997ceae45be
-    new: 267bc90442aa47002e2991f7d9dd141e168b466b
-  - ref: refs/heads/for-5.5/io_uring-test
-    old: f491ca28c78b7ff2dcd288847a212bb49f256500
-    new: 1ff111337937cfb854080beb2e4c1a25a56d8009
-  - ref: refs/heads/for-linus
-    old: 0473976c3568cbe7ef4b4af5c134960cb7bb2779
-    new: b0814361a25cba73a224548843ed92d8ea78715a
-  - ref: refs/heads/for-next
-    old: 96f905e8e1bacb01436db475d1f1d122c590a321
-    new: 58949115e4aba89ba66cb2922f4ca1ce9d3637b7
+  - ref: refs/heads/master
+    old: 8e1b131e0aa1063928a830300279f8fce706f407
+    new: 4e36662e52f9b275c3441528c5ed85dbc9b6d97e
