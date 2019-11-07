@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 07 Nov 2019 10:50:01 -0000
-Message-Id: <160435543213.22617.11804579110541374276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 07 Nov 2019 10:55:43 -0000
+Message-Id: <160435543220.22617.8995284208884069103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-5.5/io_uring
-    old: e5eb6366ac2d1df8ad5b010718ac1997ceae45be
-    new: 267bc90442aa47002e2991f7d9dd141e168b466b
-  - ref: refs/heads/for-5.5/io_uring-test
-    old: f491ca28c78b7ff2dcd288847a212bb49f256500
-    new: 1ff111337937cfb854080beb2e4c1a25a56d8009
-  - ref: refs/heads/for-linus
-    old: 0473976c3568cbe7ef4b4af5c134960cb7bb2779
-    new: b0814361a25cba73a224548843ed92d8ea78715a
-  - ref: refs/heads/for-next
-    old: 96f905e8e1bacb01436db475d1f1d122c590a321
-    new: 58949115e4aba89ba66cb2922f4ca1ce9d3637b7
+  - ref: refs/heads/wip-bitlocker
+    old: e3d9a7275ce20b6aeaea06b51d7e1e319d90e1f7
+    new: 3bc2e9469607f37dc68a409e2b618d7f71c53e38
+  - ref: refs/merge-requests/67/head
+    old: 0000000000000000000000000000000000000000
+    new: 2a7827ba9d6102862747c1bfa0a5fb71e8db8b19
+  - ref: refs/merge-requests/67/merge
+    old: 0000000000000000000000000000000000000000
+    new: 97a6a6436686e8aeeba38f5ee9388a01afc8adad
