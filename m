@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Fri, 08 Nov 2019 16:38:21 -0000
-Message-Id: <160435546600.22617.3413224793138522439@gitolite.kernel.org>
+Date: Fri, 08 Nov 2019 16:38:22 -0000
+Message-Id: <160435546607.22617.13391755987073494492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/tags/drm-intel-next-2014-03-21
-    old: 0215aa33bde1bb4157c5b23f94c0599e9fccfb44
+  - ref: refs/tags/drm-intel-next-2014-03-07
+    old: e90718e9aa3156515af02909f13e08ec2fd8ffee
     new: 0000000000000000000000000000000000000000
