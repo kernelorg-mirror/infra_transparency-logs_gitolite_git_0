@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 08 Nov 2019 20:53:18 -0000
-Message-Id: <160435547127.22617.8183362436737450553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Fri, 08 Nov 2019 20:55:34 -0000
+Message-Id: <160435547138.22617.5659208674693167580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/topic/memalloc-cleanup
-    old: f81085620edae8dfc483966f7afabec58fd798ac
-    new: d300d6ce15796d161fcf84c2dd6c71e92ca363cc
+  - ref: refs/heads/char-misc-next
+    old: 5e5022995683539609b3904213b7d72ab71188b7
+    new: bce92136c28f3ae9ddbbac0ee7c0df2eb0ae0bef
