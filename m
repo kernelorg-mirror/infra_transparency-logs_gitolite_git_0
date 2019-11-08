@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Fri, 08 Nov 2019 15:26:27 -0000
-Message-Id: <160435545949.22617.4842541566931925740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 08 Nov 2019 15:27:49 -0000
+Message-Id: <160435545956.22617.4054773819131255497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 14dec0bcfb3a0f506e92343939ea68b14329b1ac
-    new: 0bc41c387e280417c4d556938ec38ade4856ce0d
+  - ref: refs/heads/hmm
+    old: a0204c0f9bd12fd1b76ead7162ac38fbf6d80975
+    new: 03bf48dec757292091af9cf2a00946750c4a4200
