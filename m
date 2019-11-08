@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Fri, 08 Nov 2019 16:37:22 -0000
-Message-Id: <160435546163.22617.3151442548400057774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 08 Nov 2019 16:37:21 -0000
+Message-Id: <160435546170.22617.7927929374363339509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/drm-intel-next-2017-03-20
-    old: 47ff61e00a4a2c1f9236d8d50b74d0599847da58
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 049ed30771be8d5c4e7fc8c043b28838b36f7bb2
+    new: eb6f4cac744e5b25242e0fc569209342d97164a5
+  - ref: refs/heads/v5.5-armsoc/dts64
+    old: 4403e1237be3af0977aa23ef399e3496316317a0
+    new: cb130f717231069bf8b7bfa2259f614355115027
