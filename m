@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Fri, 08 Nov 2019 18:32:08 -0000
-Message-Id: <160435546874.22617.15568638439600278853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/openfirmware
+Date: Fri, 08 Nov 2019 18:39:48 -0000
+Message-Id: <160435546881.22617.17755723990509964095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/openfirmware
 changes:
-  - ref: refs/heads/wip/jgg-hmm
-    old: 0000000000000000000000000000000000000000
-    new: 9a5f73555b1a33462af1d87d19c670e74286e7d1
+  - ref: refs/heads/lr/olpc-xo175
+    old: 6bc7d0b1274523baf08dfb45e8bb9cf8abc8a186
+    new: 09c33ac5e7c005d38796562f1d8a1e9acf8ecb3a
