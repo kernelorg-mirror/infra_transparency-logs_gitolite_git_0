@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 08 Nov 2019 23:48:08 -0000
-Message-Id: <160435547539.22617.8322741375984393778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 08 Nov 2019 23:50:05 -0000
+Message-Id: <160435547545.22617.13048213952170511147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/dev-queue
-    old: e4f1c04e782d29a2ea2665ee67985b7beb76bd27
-    new: a43688b89b3f3decbf01301d0098ff0fb3f0688e
+  - ref: refs/tags/for-linus-2019-11-08
+    old: 0000000000000000000000000000000000000000
+    new: 49d1f07387f5cb1486b4b42d73f11a6d5eee1ec3
