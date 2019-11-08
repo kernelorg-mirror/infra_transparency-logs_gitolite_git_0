@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Fri, 08 Nov 2019 21:43:30 -0000
-Message-Id: <160435547241.22617.17900397411110171358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 08 Nov 2019 21:45:39 -0000
+Message-Id: <160435547252.22617.3424289651001443673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/linux-4.4.y-cip
-    old: 0ccf8b03656e4dd976a53e49a85c2060fc5bbdf0
-    new: 40f8b87413b972f4939beb9387e7f7883cff8f39
+  - ref: refs/heads/master
+    old: 6737e763495185999b073303bf58a49ca0b1e64d
+    new: abf6c39796f9cccd0d258d05f2fa39a8c77eabc2
