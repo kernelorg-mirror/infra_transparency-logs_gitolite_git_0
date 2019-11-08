@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Fri, 08 Nov 2019 07:16:44 -0000
-Message-Id: <160435544934.22617.11777714501186217542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Fri, 08 Nov 2019 07:17:27 -0000
+Message-Id: <160435544945.22617.17408380365771106107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfs-linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/xfs-5.5-dev
+  - ref: refs/tags/amlogic-dt64
     old: 0000000000000000000000000000000000000000
-    new: 328101ff7789f16721a044caa8e13943dfc7a112
+    new: 2ce48eea26d2a4219e3f3e829da1c16400b8fb93
