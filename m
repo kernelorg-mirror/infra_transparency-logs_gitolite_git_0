@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 08 Nov 2019 07:15:54 -0000
-Message-Id: <160435544922.22617.4490233184322029249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
+Date: Fri, 08 Nov 2019 07:16:44 -0000
+Message-Id: <160435544934.22617.11777714501186217542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/master
-    old: 591b923e15aa7947829e701931ce98f96c0cde65
-    new: 34181915367cd7fa784a07e3e972f478692b20ed
+  - ref: refs/heads/xfs-5.5-dev
+    old: 0000000000000000000000000000000000000000
+    new: 328101ff7789f16721a044caa8e13943dfc7a112
