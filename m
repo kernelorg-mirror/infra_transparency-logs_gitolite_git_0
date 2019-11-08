@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 08 Nov 2019 16:30:11 -0000
-Message-Id: <160435546095.22617.12998882603402420672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Fri, 08 Nov 2019 16:35:48 -0000
+Message-Id: <160435546103.22617.11221944535872721969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: 0f688e389816b42f5ec9818b8733f06e64beae26
-    new: 1beb0d3742d7149eb8b7ffecc59671b47fefb728
+  - ref: refs/heads/for_next_v5.5_socfpga_dts_v2
+    old: 6b1061a57e6de20b508b76d1eb22c2c830ea2324
+    new: 06a9a2395d35acd7d4af994076db489310bfa513
