@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Fri, 08 Nov 2019 13:51:55 -0000
-Message-Id: <160435545806.22617.16855504211269205050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 08 Nov 2019 13:53:02 -0000
+Message-Id: <160435545817.22617.8818536357142723622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/experimental
-    old: 6a08319d67a288a954c5631cc88412b9ea50d07e
-    new: 93fd6a05a67d9eaf46bd8383d80f0bfdc535893b
+  - ref: refs/heads/for-next
+    old: 216d1bbe2380a8118c17b54a171516a87caf5190
+    new: 6a34367e52caea1413eb0a0dcbb524f0c9b67e82
+  - ref: refs/heads/master
+    old: 5c408aadb6b72f3e5c1472f86ae4ae3e1bc04012
+    new: 9fcfda0d2075ffc90c86afba93b565809ac69f3c
