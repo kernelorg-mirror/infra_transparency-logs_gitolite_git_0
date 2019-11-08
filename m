@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Fri, 08 Nov 2019 08:12:27 -0000
-Message-Id: <160435545032.22617.9454420185273904568@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 08 Nov 2019 08:25:30 -0000
+Message-Id: <160435545041.22617.1589893489759858353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 4180468e16cd4e332027ab680bf5e31ca257e9dc
-    new: ca7eacb16fc3066b423cdffbf374b3d4e37eb98f
+  - ref: refs/heads/master
+    old: 6920f9dc27bb029338ae83fbbc75be3a0dd88bc9
+    new: ba0ecc54df41446b14764665b7128efd6d4a4575
+  - ref: refs/heads/wip-bitlocker
+    old: eb9395c749be9e2dcf7e1d8ab45da2cb5237028e
+    new: 725f4f51bb9bb02ffab9510af093b0922f0b16e1
+  - ref: refs/merge-requests/63/merge
+    old: 44929fb7d5c66186ffdf506c40dc2f1741b56982
+    new: 2fb506cfd1329d227c8da0d6d4a3bc775613106b
