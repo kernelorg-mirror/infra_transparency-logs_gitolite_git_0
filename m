@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Fri, 08 Nov 2019 15:51:05 -0000
-Message-Id: <160435546005.22617.8763453524338417453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Fri, 08 Nov 2019 15:58:09 -0000
+Message-Id: <160435546013.22617.3872236140335566798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/maint
-    old: 6dac306792b98ae9111e8da2b2f4341592812c5a
-    new: a2a8cec68c69583b8de5409ade3cd641c7d4cef7
+  - ref: refs/heads/iomap-5.5-merge
+    old: add66fcbd3fbe5aa0dd4dddfa23e119c12989a27
+    new: 2b91b28e29f6491efbe77694c17465a3054f37cf
+  - ref: refs/heads/iomap-for-next
+    old: add66fcbd3fbe5aa0dd4dddfa23e119c12989a27
+    new: 2b91b28e29f6491efbe77694c17465a3054f37cf
+  - ref: refs/tags/iomap-5.5-merge-8
+    old: 0000000000000000000000000000000000000000
+    new: 077eb3272dab1de9c31b6aaf47a0fada32f62e1d
