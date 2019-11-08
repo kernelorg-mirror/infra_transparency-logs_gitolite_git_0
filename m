@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Fri, 08 Nov 2019 15:58:09 -0000
-Message-Id: <160435546013.22617.3872236140335566798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 08 Nov 2019 16:07:45 -0000
+Message-Id: <160435546020.22617.6195415424841941081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/iomap-5.5-merge
-    old: add66fcbd3fbe5aa0dd4dddfa23e119c12989a27
-    new: 2b91b28e29f6491efbe77694c17465a3054f37cf
-  - ref: refs/heads/iomap-for-next
-    old: add66fcbd3fbe5aa0dd4dddfa23e119c12989a27
-    new: 2b91b28e29f6491efbe77694c17465a3054f37cf
-  - ref: refs/tags/iomap-5.5-merge-8
+  - ref: refs/heads/for-next/core
+    old: 27a06daddba20a22b0584b7bb07b476de05335e9
+    new: 852d3783f69ecabfdd7aaeeea1b08d99bb4c881a
+  - ref: refs/heads/for-next/kselftest-arm64-signal
     old: 0000000000000000000000000000000000000000
-    new: 077eb3272dab1de9c31b6aaf47a0fada32f62e1d
+    new: 3f484ce3750f7a29c3be806e891de99aa5c4ca43
