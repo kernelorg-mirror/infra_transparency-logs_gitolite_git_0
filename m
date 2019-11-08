@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 08 Nov 2019 16:53:33 -0000
-Message-Id: <160435546647.22617.566391832391566244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 08 Nov 2019 16:57:38 -0000
+Message-Id: <160435546654.22617.12490004403115228000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/irq/gic-5.5-wip
-    old: 917b876e1896d7d4a830cdccf1c5f026839ca4bb
-    new: 7204bbf5fd03db4942be6d26b62fb0fa0d333918
+  - ref: refs/heads/topic/memalloc-cleanup
+    old: 9ebaf3d7f4d5ca9c21d409fe7bf3624ea9e8ad6d
+    new: f81085620edae8dfc483966f7afabec58fd798ac
