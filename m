@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 10 Nov 2019 16:50:12 -0000
-Message-Id: <160435548987.22617.4002064617538054168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 10 Nov 2019 16:50:42 -0000
+Message-Id: <160435548996.22617.10704745947331948910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/linux-next
-    old: 737d3c982616413a224853ae215ee3c2f6e00e35
-    new: 341d02290c9ac76eb2e74f8951f0edd83adad1f0
-  - ref: refs/heads/testing
-    old: 737d3c982616413a224853ae215ee3c2f6e00e35
-    new: 341d02290c9ac76eb2e74f8951f0edd83adad1f0
+  - ref: refs/heads/master
+    old: 220b7e35fe344ff54e7503df968098cde64dfab6
+    new: e07c7b16a4f9527f57c3120938bcd9a2362fe672
