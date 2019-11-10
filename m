@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Sun, 10 Nov 2019 04:53:35 -0000
-Message-Id: <160435548475.22617.880055435159410905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Sun, 10 Nov 2019 04:58:49 -0000
+Message-Id: <160435548482.22617.5493212507257610167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/next
-    old: 4305084d35c40037269787778601b4f91e370529
-    new: 46e1286ae644df4a1340407ad945b8cc7351231b
+  - ref: refs/heads/master
+    old: 14684b93019a2d2ece0df5acaf921924541b928d
+    new: 7941af9b38fa97f4b800fc7c0a097cc71415df5e
