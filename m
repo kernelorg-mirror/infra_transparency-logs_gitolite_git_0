@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Mon, 11 Nov 2019 20:32:41 -0000
-Message-Id: <160435552179.22617.39387007542776881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Mon, 11 Nov 2019 20:33:01 -0000
+Message-Id: <160435552186.22617.6446212973705962083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
-  - ref: refs/heads/y2038-v4l2
-    old: bae7937c4dea703b7ea1184968f1fc2537f2c5c4
-    new: 07e723761a0602ec8d6d40deefd8fe7e815ff574
+  - ref: refs/heads/inline-encryption
+    old: 3ac11161f226bab3c40bd2be807a611a6027b765
+    new: de4ffb9324410fe2640738337d181ef3e51acec1
