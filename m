@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Mon, 11 Nov 2019 09:51:58 -0000
-Message-Id: <160435550171.22617.17868795416598958318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 11 Nov 2019 09:52:31 -0000
+Message-Id: <160435550183.22617.9111064761678520295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/fixes
-    old: 747125db6dcd8bcc21f13d013f6e6a2acade21ee
+  - ref: refs/heads/master
+    old: a99d8080aaf358d5d23581244e5da23b35e340b9
     new: 31f4f5b495a62c9a8b15b1c3581acd5efeb9af8c
