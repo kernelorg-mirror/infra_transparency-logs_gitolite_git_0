@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Mon, 11 Nov 2019 08:29:34 -0000
-Message-Id: <160435549932.22617.14581984646757707693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 11 Nov 2019 08:42:12 -0000
+Message-Id: <160435549946.22617.8490778988547459633@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/tuxbuild-to-test
-    old: fdd007b6f3352a8c0e0e1b9d454cd05c9b6358f4
-    new: 2e9a4201cad68cad8d48b893ef4cd38996fe116e
+  - ref: refs/heads/ib-mfd-doc-sparc-libdevres-5.5
+    old: 0000000000000000000000000000000000000000
+    new: 7b8c4d73d7fe68f371d11b38a353134e1ffe199f
