@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Mon, 11 Nov 2019 17:03:21 -0000
-Message-Id: <160435551553.22617.16009946861335380153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Mon, 11 Nov 2019 17:04:42 -0000
+Message-Id: <160435551563.22617.15982707096662191717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/test
-    old: 5f38a29191fe4caf49e8229394ff4a3421e51899
-    new: 4d06bfb97ecb0df4f5b057a73db002e28c22c35c
+  - ref: refs/heads/misc
+    old: c8510d240306075ebb2ac2a44054d664cb39908b
+    new: 0eccce866f84db2cd23e1f28737920aa7b9e70d7
