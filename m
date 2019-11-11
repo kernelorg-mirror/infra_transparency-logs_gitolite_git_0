@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Mon, 11 Nov 2019 13:48:13 -0000
-Message-Id: <160435551102.22617.1831526180830710327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Mon, 11 Nov 2019 13:35:58 -0000
+Message-Id: <160435551109.22617.8883182752231433410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/master
-    old: 7d0b5a17c79c5b3cfb7be93459ce32708033c275
-    new: 9ca431dd45b835a3cda1f537802a31176198c0e1
+  - ref: refs/tags/v4.19.72-cip10-rt4-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 3ce0a9461ac5771de32d81ef0cee446d49b591dd
