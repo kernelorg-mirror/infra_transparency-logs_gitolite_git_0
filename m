@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Mon, 11 Nov 2019 17:30:01 -0000
-Message-Id: <160435551709.22617.9888754081005107162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Mon, 11 Nov 2019 17:30:08 -0000
+Message-Id: <160435551718.22617.8628554788496047730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
-  - ref: refs/heads/x86/static_call
-    old: 0000000000000000000000000000000000000000
-    new: fba64ff5f1fc6e57d13dc7b488ae45a6db04c12b
+  - ref: refs/heads/inline-encryption
+    old: a9d643940fc02b9e0f061e5847863803d114adf2
+    new: 3ac11161f226bab3c40bd2be807a611a6027b765
