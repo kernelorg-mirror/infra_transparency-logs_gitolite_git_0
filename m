@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Mon, 11 Nov 2019 15:55:17 -0000
-Message-Id: <160435551354.22617.12931775929265707090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 11 Nov 2019 16:21:33 -0000
+Message-Id: <160435551362.22617.7408839342126267094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/tuxbuild-to-test
-    old: 9ff91d88083edd0d15f71d8cf6495550770e5a88
-    new: be5ed6d4d9b155002b4880ac35b82f5a51fddf6e
+  - ref: refs/heads/linux-4.4.y
+    old: 56cfa226aa2348915cd4ced0b72542dc35ca2467
+    new: ddead9ca7c1dfc3eada549fa73f111d90d46563d
