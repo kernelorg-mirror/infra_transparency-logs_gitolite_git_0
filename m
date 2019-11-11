@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 11 Nov 2019 08:42:17 -0000
-Message-Id: <160435549955.22617.3999992435854014566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 11 Nov 2019 08:47:26 -0000
+Message-Id: <160435549963.22617.18095181129708762281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/ib-mfd-doc-sparc-libdevres-v5.5
-    old: 0000000000000000000000000000000000000000
-    new: 5ec74f7b6ceb25a13b863710920ee5e8c4e6a7f9
+  - ref: refs/heads/master
+    old: 3700e0b2af8a3f0d3dddbd95d19037c4edfb0fe8
+    new: 95b6bb912b1d7dfb729cdc85e1faf0e2f645c629
