@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Tue, 12 Nov 2019 14:27:19 -0000
-Message-Id: <160435553458.22617.4160117999852397826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 12 Nov 2019 14:30:01 -0000
+Message-Id: <160435553467.22617.6906949807417852153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mraynal
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/nand/for-5.5
-    old: 0000000000000000000000000000000000000000
-    new: f57dc5cb9700aea2feb2f6f37937db7a56bb4521
+  - ref: refs/heads/master
+    old: aeeb7aab89508cee3c45320cd7bdf680ab604a8a
+    new: dcb5bae64819f7e80b6bb35a7e59b71304a482a9
