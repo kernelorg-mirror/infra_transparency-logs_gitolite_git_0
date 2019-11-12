@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Tue, 12 Nov 2019 09:34:36 -0000
-Message-Id: <160435553089.22617.6854774914684097657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Tue, 12 Nov 2019 09:35:32 -0000
+Message-Id: <160435553097.22617.289218631574048030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: tudor.ambarus
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: e7fffd11e8f77c1ffe5ae2c9667e9b2b72b66335
-    new: 14ba6211aad62c949d15b16b7a24f9e2ca807827
+  - ref: refs/tags/spi-nor/for-5.5
+    old: 0000000000000000000000000000000000000000
+    new: 0fe42fd9346c49c1f1258d95d252e20475a0106a
