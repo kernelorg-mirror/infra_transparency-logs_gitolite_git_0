@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Tue, 12 Nov 2019 15:19:45 -0000
-Message-Id: <160435553727.22617.14665654478610110904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Tue, 12 Nov 2019 15:22:56 -0000
+Message-Id: <160435553736.22617.11487867789580345922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/pr/bpf-tail-call-rebased
-    old: 138c18d5eef168d3c3922f5ea65f4e69806dd7ef
-    new: 12d95cef5a1d02eac7bca8b0c873d919d74c35cd
+  - ref: refs/heads/for-next
+    old: 87d4af34a2ec9421e7d56c19b967f3019d459062
+    new: c3e664e6024e80e6f7ab28f71638fa83a45dabb8
+  - ref: refs/heads/for-5.5/core
+    old: 0000000000000000000000000000000000000000
+    new: 1cb0d2aee26335d0bccf29100c7bed00ebece851
