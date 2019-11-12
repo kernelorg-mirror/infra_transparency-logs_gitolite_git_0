@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Tue, 12 Nov 2019 10:19:30 -0000
-Message-Id: <160435553129.22617.6115583402405010278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 12 Nov 2019 10:21:01 -0000
+Message-Id: <160435553140.22617.8734216656392896487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/gpio/for-current
-    old: a4dfb49fedc9f54c81d50c048fbd8a888571a095
-    new: f88c117b6d6d7e96557b6ee143b26b550fc51076
+  - ref: refs/heads/efi/core
+    old: d3dc0168e93233ba4d4ed9a2c506c9d2b8d8cd33
+    new: 2278f452a12d5b5b01f96441a7a4336710365022
