@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Tue, 12 Nov 2019 09:14:09 -0000
-Message-Id: <160435553041.22617.17406147962152069079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Tue, 12 Nov 2019 09:19:29 -0000
+Message-Id: <160435553049.22617.7536487983609232016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: be5ed6d4d9b155002b4880ac35b82f5a51fddf6e
-    new: 3e0ed7cf09c30ca189e48b8275b12e9dd6d0f9d9
+  - ref: refs/heads/usb-next
+    old: 957c31ea082e3fe5196f46d5b04018b10de47400
+    new: 067814c97494ea99e9cf8b77523e17369d38ec25
