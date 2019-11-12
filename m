@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/remail
-Date: Tue, 12 Nov 2019 19:50:52 -0000
-Message-Id: <160435554460.22617.7143283419492224643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Tue, 12 Nov 2019 19:51:37 -0000
+Message-Id: <160435554471.22617.13321464637680670068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/remail
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: aa10d8c48a91ebb04544eaa7534f6c9e9a6dc472
-    new: f8da9d327880e6edd159446424a91c556beb6ffb
+  - ref: refs/heads/net-mlx5
+    old: 14e8ce9bec45b30796de195734852c651f051970
+    new: 71c8451d75f0af3511dece142ce40a3335ea90e9
