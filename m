@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Tue, 12 Nov 2019 15:22:56 -0000
-Message-Id: <160435553736.22617.11487867789580345922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Tue, 12 Nov 2019 15:32:47 -0000
+Message-Id: <160435553747.22617.10173347324695515876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 87d4af34a2ec9421e7d56c19b967f3019d459062
-    new: c3e664e6024e80e6f7ab28f71638fa83a45dabb8
-  - ref: refs/heads/for-5.5/core
-    old: 0000000000000000000000000000000000000000
-    new: 1cb0d2aee26335d0bccf29100c7bed00ebece851
+  - ref: refs/heads/gpio/for-next
+    old: 14ba6211aad62c949d15b16b7a24f9e2ca807827
+    new: adce1183932265e94bbaf92138b9c98d1c5359b9
