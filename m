@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Tue, 12 Nov 2019 20:41:38 -0000
-Message-Id: <160435554558.22617.13337599986093316177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
+Date: Tue, 12 Nov 2019 20:53:47 -0000
+Message-Id: <160435554565.22617.8959678991006604016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/bpf
 changes:
-  - ref: refs/heads/master
-    old: b6180160f78f0182b296bdceed6419b26a6fccc7
-    new: 761e3bd9f5e3aafa95ad3ae50a637dc67c8774f0
+  - ref: refs/heads/pr/bpf-tail-call-rebased
+    old: 12d95cef5a1d02eac7bca8b0c873d919d74c35cd
+    new: c91b639be4cc58b5c8f8d79add5ee8101d627bc6
