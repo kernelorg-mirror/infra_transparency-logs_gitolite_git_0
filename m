@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jth/linux
-Date: Tue, 12 Nov 2019 13:17:49 -0000
-Message-Id: <160435553385.22617.5624389842663883355@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 12 Nov 2019 13:18:44 -0000
+Message-Id: <160435553392.22617.2582980224143801701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jth
-repo: pub/scm/linux/kernel/git/jth/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/close_fs_devices.v1
-    old: 0000000000000000000000000000000000000000
-    new: 147f67051ecef48953f3c9f6ecb7c1cebfd566d6
+  - ref: refs/tags/for-linus
+    old: c4b56c6916a0c159110df254d2778526b64e9749
+    new: 8b167d9c5ba2e9b47ea49464e1f42c5217254a4c
