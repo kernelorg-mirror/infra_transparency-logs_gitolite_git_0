@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 12 Nov 2019 13:18:44 -0000
-Message-Id: <160435553392.22617.2582980224143801701@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
+Date: Tue, 12 Nov 2019 13:32:47 -0000
+Message-Id: <160435553399.22617.8795733430055148902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: greentime
+repo: pub/scm/linux/kernel/git/greentime/linux
 changes:
-  - ref: refs/tags/for-linus
-    old: c4b56c6916a0c159110df254d2778526b64e9749
-    new: 8b167d9c5ba2e9b47ea49464e1f42c5217254a4c
+  - ref: refs/heads/master
+    old: e93c9c99a629c61837d5a7fc2120cd2b6c70dbdd
+    new: 4d856f72c10ecb060868ed10ff1b1453943fc6c8
