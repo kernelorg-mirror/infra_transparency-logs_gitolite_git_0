@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Tue, 12 Nov 2019 16:04:03 -0000
-Message-Id: <160435553777.22617.3773597735352621462@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 12 Nov 2019 16:12:27 -0000
+Message-Id: <160435553788.22617.1069565735420628340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/review-andy
-    old: f90279efff3d1a692ab16192bdc217ed2814bcaa
-    new: 9dec18da58d454598e77404d79f0e614064a2522
+  - ref: refs/heads/usb-testing
+    old: 92aa5986f4f7b5a8bf282ca0f50967f4326559f5
+    new: eaed19addbc9e60062a26b33c79059f5bb74968b
