@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 13 Nov 2019 18:58:34 -0000
-Message-Id: <160435556383.22617.10323458309740588751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Wed, 13 Nov 2019 19:06:46 -0000
+Message-Id: <160435556393.22617.8616785895294671737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/tags/for-5.4-rc7-tag
-    old: 0000000000000000000000000000000000000000
-    new: 3fbb3129969e1073faaa07479325f7a4d6fa9c0d
+  - ref: refs/heads/edac-for-next
+    old: 778f3a9673ac48bcf4c4ee640b2b29578cded8c1
+    new: dfb48b0a04a8050f3d328bce3445c5f11473c2e5
