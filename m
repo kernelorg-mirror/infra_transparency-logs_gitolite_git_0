@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Wed, 13 Nov 2019 19:06:46 -0000
-Message-Id: <160435556393.22617.8616785895294671737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Wed, 13 Nov 2019 19:14:48 -0000
+Message-Id: <160435556403.22617.7966586895856029949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/edac-for-next
-    old: 778f3a9673ac48bcf4c4ee640b2b29578cded8c1
-    new: dfb48b0a04a8050f3d328bce3445c5f11473c2e5
+  - ref: refs/heads/xfs-5.5-merge
+    old: 23220fe260c4b307da1c1fa82a944c50bf0742e4
+    new: 5072b55f3a176cc776061c65b9127c706626c53b
+  - ref: refs/tags/iomap-5.5-merge-12
+    old: 0000000000000000000000000000000000000000
+    new: e693cf1c63e357fc0f46c41815e46b5df7ad0710
