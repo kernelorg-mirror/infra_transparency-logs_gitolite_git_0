@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Wed, 13 Nov 2019 14:31:36 -0000
-Message-Id: <160435555960.22617.8730040016889384350@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 13 Nov 2019 14:37:09 -0000
+Message-Id: <160435555971.22617.4956347130270575750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/compression
-    old: 18d0218d848e54ff5a4c9e70c1a00c22f159f76a
-    new: 29b42899aa6d7c6030740e9e35965daeccc2b7af
+  - ref: refs/heads/ftrace/direct
+    old: ed648cf4659462907035f4665f3a2ef41ef066d3
+    new: 77ac117b3a82251b109ffc5daf7d1c5392734be3
