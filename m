@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Wed, 13 Nov 2019 11:32:45 -0000
-Message-Id: <160435555663.22617.6351311113553018467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 13 Nov 2019 11:43:22 -0000
+Message-Id: <160435555674.22617.16539965968350027369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/topic/secureboot
-    old: 0000000000000000000000000000000000000000
-    new: 8220e22d11a05049aab9693839ab82e5e177ccde
+  - ref: refs/heads/master
+    old: f12d3386fcb1ecb96c3e0bbc236db5b206e58b16
+    new: 06db6cd7366703cdff9fca7b81f98584e5b928ef
