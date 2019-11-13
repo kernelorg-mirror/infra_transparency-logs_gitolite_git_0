@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 13 Nov 2019 10:48:48 -0000
-Message-Id: <160435555491.22617.1720055672954493233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 13 Nov 2019 10:53:57 -0000
+Message-Id: <160435555501.22617.3704529367657473275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 882f9ebab37b5c7d9635f0129d9be2037c08ad42
-    new: 62954abd87985a6a453d70af79fe0c28ce482d3d
-  - ref: refs/heads/linux-next
-    old: bb98c894ef919750d8826ede32cf482b37c298eb
-    new: 238eb524d5af003f83377569fc956161816ce1a4
-  - ref: refs/heads/testing
-    old: bb98c894ef919750d8826ede32cf482b37c298eb
-    new: 238eb524d5af003f83377569fc956161816ce1a4
+  - ref: refs/heads/usb-testing
+    old: 1ec13abac58b6f24e32f0d3081ef4e7456e62ed8
+    new: 2a9125317b247f2cf35c196f968906dcf062ae2d
