@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 13 Nov 2019 22:12:59 -0000
-Message-Id: <160435556701.22617.16420710661832566160@gitolite.kernel.org>
+Date: Wed, 13 Nov 2019 22:13:20 -0000
+Message-Id: <160435556707.22617.6924641601047045902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/devel
-    old: 61b7805a9b25bc1a31386c904fb5b03512c801c7
-    new: b27f300f8cbd11b9298820910df9a7258af2f726
-  - ref: refs/heads/fixes
-    old: 1173c3c28abfc3d7b7665db502280ba9322320e6
-    new: cbdaa5e7bd90db9980ff6187baea9d49fc4de960
+  - ref: refs/heads/master
+    old: 7d194c2100ad2a6dded545887d02754948ca5241
+    new: bf929479893052b1c7bfe23a4e7a903643076350
+  - ref: refs/tags/v5.4-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 368e906473dfe965c421677be67b4b1297eed6c9
