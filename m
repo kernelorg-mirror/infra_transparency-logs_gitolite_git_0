@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Wed, 13 Nov 2019 05:39:58 -0000
-Message-Id: <160435555250.22617.6512345668405161340@gitolite.kernel.org>
+Date: Wed, 13 Nov 2019 05:40:09 -0000
+Message-Id: <160435555257.22617.2977047001621284260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,21 @@ service: git-receive-pack
 user: holtmann
 repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/master
-    old: 7d250a062f75e6ee8368b64ac6ff1e09fbb6783d
-    new: 90bc72b13c08eedf73b7c0bd94ef23c467800c4a
+  - ref: refs/tags/v5.4-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 24cb7d7282e06bdeced7f657dff650d3e02f5716
+  - ref: refs/tags/v5.4-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a09a4100c0de95f0c617c7ed2f4b8b45271cd4d5
+  - ref: refs/tags/v5.4-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 3ad6a0c75d5b889c3c010429d4a7c985ff7a0da9
+  - ref: refs/tags/v5.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: ec0c8d6258a65ee84f63cd0507aa444f54507d54
+  - ref: refs/tags/v5.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 9e8d1fa52a51b42513fcba3b8aab4fa36d234e99
+  - ref: refs/tags/v5.4-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 52bed4561efc5aa3ddeda5e62d083f398c217335
