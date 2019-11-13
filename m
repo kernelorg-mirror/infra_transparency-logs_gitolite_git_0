@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 13 Nov 2019 15:46:59 -0000
-Message-Id: <160435556108.22617.4689953810738321011@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Wed, 13 Nov 2019 15:48:50 -0000
+Message-Id: <160435556119.22617.10581123320178021350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/tags/gpio-v5.5-updates-for-linus-part-2
-    old: 0000000000000000000000000000000000000000
-    new: f1eb82ec92996769d0bce311578443be28b4d308
+  - ref: refs/heads/master
+    old: 00d7e26501263263877465d2a74a330897de1e70
+    new: d0285a18b5c245bb794b7b056531c8610b05af34
