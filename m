@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Wed, 13 Nov 2019 12:19:04 -0000
-Message-Id: <160435555799.22617.8024367582742087145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Wed, 13 Nov 2019 12:31:00 -0000
+Message-Id: <160435555806.22617.12365346902647357050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/for-next/fixes
-    old: 6767df245f4736d0cf0c6fb7cf9cf94b27414245
-    new: 65e1f38d9a2f07d4b81f369864c105880e47bd5a
+  - ref: refs/heads/master
+    old: f1100ddf581f49aa79a54b56fe6ef0815a7ae57e
+    new: 7319341e6e40f8bae1f2623eb5e4ddc0e2b50076
