@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 13 Nov 2019 21:32:00 -0000
-Message-Id: <160435556588.22617.5497292637416110076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Wed, 13 Nov 2019 21:32:32 -0000
+Message-Id: <160435556596.22617.8359391672848908825@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 62954abd87985a6a453d70af79fe0c28ce482d3d
-    new: b60a6a5d69086e0e6fb5db7b17fd1e3238f3f16c
+  - ref: refs/tags/y2038-cleanups-5.5
+    old: 0000000000000000000000000000000000000000
+    new: 0941a16d61500f01db8e8db5809a77b074ab8c6d
