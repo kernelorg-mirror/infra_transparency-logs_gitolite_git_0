@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Wed, 13 Nov 2019 14:04:51 -0000
-Message-Id: <160435555930.22617.10752324886455601534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Wed, 13 Nov 2019 14:15:59 -0000
+Message-Id: <160435555941.22617.11867141710133188794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/intel-pinctrl-v5.5-1
-    old: 0000000000000000000000000000000000000000
-    new: 9473ecd5d6d6b1a295b264425cb7fe1ab33a203a
+  - ref: refs/heads/tty-testing
+    old: 4570d47d7174cdf2acc125354ed370ab9b4e02c4
+    new: 19b6ecfca6b89cd3fb80af6c9b32afa54b442481
