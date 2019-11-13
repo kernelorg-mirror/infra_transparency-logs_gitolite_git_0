@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Wed, 13 Nov 2019 20:15:00 -0000
-Message-Id: <160435556488.22617.12458896702131353277@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
+Date: Wed, 13 Nov 2019 20:18:11 -0000
+Message-Id: <160435556496.22617.4354328659220275561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: ebiggers
+repo: pub/scm/fs/fscrypt/fscrypt
 changes:
-  - ref: refs/heads/master
-    old: 07f23d90478ce33671eb6d070a81021ea0334c14
-    new: d73cfd4283d9090b45337a93dddc43848039f14b
+  - ref: refs/heads/fsverity
+    old: 95ae251fe82838b85c6d37e5a1775006e2a42ae0
+    new: 73f0ec02d670a61afcef49bc0a74d42e324276ea
