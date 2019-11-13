@@ -1,19 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Wed, 13 Nov 2019 09:37:43 -0000
-Message-Id: <160435555395.22617.569741246386238003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 13 Nov 2019 09:39:15 -0000
+Message-Id: <160435555402.22617.15760367537671283400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/arm/rockchip
-    old: 42bb97b80f2e3bf592e3e99d109b67309aa1b30e
-    new: 5b47748ecf2e3b7e346d6ce136e1c57239f995b0
-  - ref: refs/heads/next
-    old: 95d95e72a3631cf2f9cf714e6f019023bfa465cf
-    new: 9b3a713feef8db41d4bcccb3b97e86ee906690c8
+  - ref: refs/heads/akpm
+    old: d9d63c0ab2482e9232c31fb12b80c662cefc33e5
+    new: d3a2ab1900a0f94695a92367c465e2bcf75952de
+  - ref: refs/heads/akpm-base
+    old: 6299627cd37c1e333b64dbfdfe83369c29d75320
+    new: 2930da4327b680a260a8e7b3fa04096890ea6a45
+  - ref: refs/heads/master
+    old: fc6d6db1df2cb11bbecc542d67885742e75b4b07
+    new: 4e8f108c3af2d6922a64df9f3d3d488c74f6009d
+  - ref: refs/heads/stable
+    old: 72d5ac679e246c15d94a00d53a6289e142cfcf86
+    new: eb094f06963bb0fd8134c6a9b805d4ad0002a7d4
+  - ref: refs/tags/next-20190813
+    old: f700c545f942b2b0e6769d57599af0000fcc9906
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20191113
+    old: 0000000000000000000000000000000000000000
+    new: 6c0b6ec5cf1b3a86819a8af1217041dc5001e1fb
