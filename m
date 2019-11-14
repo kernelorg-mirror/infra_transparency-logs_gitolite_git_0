@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 14 Nov 2019 11:09:26 -0000
-Message-Id: <160435557677.22617.4462763571741229277@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 14 Nov 2019 11:14:50 -0000
+Message-Id: <160435557686.22617.9883105246224954312@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: f5cdc9d4003a2f66ea57b3edd3e04acc2b1a4439
-    new: cc9dbfa9707868fb0ca864c05e0c42d3f4d15cf2
-  - ref: refs/heads/master
-    old: a781b3e32cd92e936756879e3a3742c1b87f7319
-    new: 93ae742ca3d7d8f7ad4567cd368061123bc1ebd1
+  - ref: refs/heads/for-next/scmi
+    old: 9a6edfe32f3741163e7bf30f264cc114e7cb38b7
+    new: 7bd39bc6bfdf96f5df0f92199bbc1a3ee2f2adb8
