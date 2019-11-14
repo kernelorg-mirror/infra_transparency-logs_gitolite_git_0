@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Thu, 14 Nov 2019 00:45:23 -0000
-Message-Id: <160435556902.22617.5730016994276260654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
+Date: Thu, 14 Nov 2019 00:46:28 -0000
+Message-Id: <160435556912.22617.14626769206046378593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: ebiggers
+repo: pub/scm/fs/fscrypt/fscrypt
 changes:
-  - ref: refs/heads/experimental
-    old: 3e154683610ad99722e78e9be5e24c21ffba6dc0
-    new: ea1a68767b4847b58bdb44b4edafa57c53f91190
+  - ref: refs/heads/inline-encryption
+    old: 34a024cab5e51bf2474cf2633627ff27589b413d
+    new: 4941724edfdcbf757825f87dbb179eaa2c6d1c51
