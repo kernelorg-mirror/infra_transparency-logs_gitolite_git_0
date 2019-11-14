@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Thu, 14 Nov 2019 13:11:34 -0000
-Message-Id: <160435557781.22617.8418265457134101706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 14 Nov 2019 13:13:56 -0000
+Message-Id: <160435557791.22617.16066866009312446916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/experimental
-    old: 575710bf962abd23e9261ee22a66ba7265141deb
-    new: 203fb2925f99f613583bf7b06a7c9397280e4da8
+  - ref: refs/heads/rawhide
+    old: a377683850a5f3d13dc25d7e6821e68a0c765db5
+    new: 299e6a0f161544ab64060e936ad6f370b67fa39c
+  - ref: refs/tags/kernel-5.4.0-0.rc7.git1.1.fc32
+    old: 0000000000000000000000000000000000000000
+    new: 299e6a0f161544ab64060e936ad6f370b67fa39c
