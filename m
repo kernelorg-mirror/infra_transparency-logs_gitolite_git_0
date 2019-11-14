@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
-Date: Thu, 14 Nov 2019 06:36:34 -0000
-Message-Id: <160435557338.22617.9727356293438974236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 14 Nov 2019 06:39:21 -0000
+Message-Id: <160435557346.22617.415406457816039581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/stm
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/stm-intel_th-for-greg-20191114
-    old: 0000000000000000000000000000000000000000
-    new: 2e3a6a01ab6f504ace0df03718212b22af295f61
+  - ref: refs/heads/auto-latest
+    old: 7d0b5a17c79c5b3cfb7be93459ce32708033c275
+    new: 5f96924b60f0db731d9dff74b7a814fd772c904c
