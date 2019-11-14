@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Thu, 14 Nov 2019 07:18:35 -0000
-Message-Id: <160435557389.22617.13173911597561036953@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 14 Nov 2019 07:41:30 -0000
+Message-Id: <160435557401.22617.9125147716750651757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/next
-    old: cdc3e306236bf3a43962683b283a36095c21c202
-    new: b37949560b93d01f20687dfb8e1d3b9aa5633d63
+  - ref: refs/heads/devfreq-testing
+    old: fe0050061b25d1b365a0d733a07e3261dd2c6bac
+    new: 48dd9157b1f02c91f908c33e808a79a20caf2df3
