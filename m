@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Thu, 14 Nov 2019 13:25:59 -0000
-Message-Id: <160435557828.22617.1591828405824593783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Thu, 14 Nov 2019 13:30:29 -0000
+Message-Id: <160435557838.22617.14559048891006289763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/tags/for_linus
-    old: af69b94e8db60c1994b0939708f9791fefdad863
-    new: 045e811cc43f693fff8bdb2840dcaab92c9aecda
+  - ref: refs/tags/y2038-cleanups-5.5
+    old: c28aa957e1011c4b88122fd27f5a5322cb521645
+    new: d431c77945afd42cbc8896c86e90126d96cc8f1d
