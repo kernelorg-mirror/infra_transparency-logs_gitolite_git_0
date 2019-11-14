@@ -1,25 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Thu, 14 Nov 2019 15:06:24 -0000
-Message-Id: <160435558024.22617.7693088841047377208@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 14 Nov 2019 15:07:01 -0000
+Message-Id: <160435558031.22617.10030451015286605439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rzhang
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/testing
-    old: a4e893e802e6a807df2e2f3f660f7399bc7e104e
-    new: 997a2bce56377454c084529dfdfb7864b777c8f6
-  - ref: refs/heads/thermal/fixes
-    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-    new: f037d65824badb26bcd7c4ae8d5a745d6ec9ff27
-  - ref: refs/heads/thermal/linux-next
-    old: a4e893e802e6a807df2e2f3f660f7399bc7e104e
-    new: def0aa8690502572c5d6d828bb35459c2725271d
-  - ref: refs/heads/thermal/next
-    old: a4e893e802e6a807df2e2f3f660f7399bc7e104e
-    new: 163b00cde7cf2206e248789d2780121ad5e6a70b
+  - ref: refs/heads/fixes
+    old: d6d5df1db6e9d7f8f76d2911707f7d5877251b02
+    new: a9bfe876172dac74768ff78c70e35ad9c88efe24
+  - ref: refs/tags/kbuild-fixes-v5.4-3
+    old: 0000000000000000000000000000000000000000
+    new: f044c831dd4e4160a2c2fd0f1468c78e98fd80eb
+  - ref: refs/tags/v5.4-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 52bed4561efc5aa3ddeda5e62d083f398c217335
+  - ref: refs/tags/v5.4-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 368e906473dfe965c421677be67b4b1297eed6c9
