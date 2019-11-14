@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 14 Nov 2019 13:59:38 -0000
-Message-Id: <160435557910.22617.5818219506344460726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Thu, 14 Nov 2019 14:04:22 -0000
+Message-Id: <160435557920.22617.3763131790291895985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/next
-    old: 8bdc3311f5e9313a440f0b0e45c04f5401cd8d1a
-    new: 3742c77c357d8132f86a6475433626bc5a25e871
+  - ref: refs/heads/y2038-endgame
+    old: 2cb1ace73770c7ab413f8ff9e82f4faa26aea63a
+    new: 640d99621db89609782df419f3d2a9035e46319d
+  - ref: refs/heads/y2038-endgame-20191108
+    old: 0000000000000000000000000000000000000000
+    new: 3e417968d32837569f5aa31e119df86507e54624
