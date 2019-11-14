@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 14 Nov 2019 00:17:41 -0000
-Message-Id: <160435556881.22617.13860108576039907537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Thu, 14 Nov 2019 00:40:58 -0000
+Message-Id: <160435556892.22617.3210924938284709358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: bee3bbe616a2c8de641a64d874f9206835bd4401
-    new: 030cc787c30eb90e5a386ae459b4b7b6d62b3caf
+  - ref: refs/heads/experimental
+    old: f07dd74da11261ecf98d2520908ce5ec0e409f57
+    new: 3e154683610ad99722e78e9be5e24c21ffba6dc0
