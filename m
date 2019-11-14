@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Thu, 14 Nov 2019 08:58:39 -0000
-Message-Id: <160435557506.22617.2285672640099998831@gitolite.kernel.org>
+Date: Thu, 14 Nov 2019 08:58:53 -0000
+Message-Id: <160435557517.22617.7702314487469539538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: luca
 repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/tags/iwlwifi-next-for-kalle-2019-11-13-2
-    old: 0000000000000000000000000000000000000000
-    new: 1adcdf235063db8cd9f7abefa10d52a22f8a388c
+  - ref: refs/heads/master
+    old: e43545028c12d749fb6bd8293095a520c078f40e
+    new: ef1f4164e79ed5344d5fbe5fabb0086df5991075
