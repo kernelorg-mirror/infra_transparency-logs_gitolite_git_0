@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Fri, 15 Nov 2019 09:21:01 -0000
-Message-Id: <160435559422.22617.3584682427593958462@gitolite.kernel.org>
+Date: Fri, 15 Nov 2019 09:21:06 -0000
+Message-Id: <160435559429.22617.3493816823693825333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: snawrocki
 repo: pub/scm/linux/kernel/git/snawrocki/clk
 changes:
   - ref: refs/heads/for-next
-    old: 45f10dabb56bc5dee52df47dccd3bfab1e58eea1
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 24cb7d7282e06bdeced7f657dff650d3e02f5716
