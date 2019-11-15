@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 15 Nov 2019 05:39:31 -0000
-Message-Id: <160435559104.22617.12233942684870928991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 15 Nov 2019 05:50:02 -0000
+Message-Id: <160435559110.22617.198501835875470824@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/devfreq-testing
-    old: 48dd9157b1f02c91f908c33e808a79a20caf2df3
-    new: fd79c86d152956cbd8d41653058d9e2f7cbf4c2a
+  - ref: refs/heads/for-5.5/io_uring-post
+    old: eac406c61cd0ec8fe7970ca46ddf23e40a86b579
+    new: 6a4b980b23bf239f317a4330959c8c1561ecb93a
