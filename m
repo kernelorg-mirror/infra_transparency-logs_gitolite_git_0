@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
-Date: Fri, 15 Nov 2019 10:23:27 -0000
-Message-Id: <160435559699.22617.6749149561577214537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 15 Nov 2019 10:23:51 -0000
+Message-Id: <160435559710.22617.3616209808426603139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeyu
-repo: pub/scm/linux/kernel/git/jeyu/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/modules-next
-    old: e2854a1054ab171a2c5cad6e9b7f0c580bab409d
-    new: 5d603311615f612320bb77bd2a82553ef1ced5b7
+  - ref: refs/heads/master
+    old: ae1e82e0b5ea3f379a00e9d4e2c7eac8a9d61be4
+    new: 4631edaee2bce9030c4e6169db08e090fe56c7e7
