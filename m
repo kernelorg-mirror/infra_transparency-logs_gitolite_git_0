@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 15 Nov 2019 05:35:44 -0000
-Message-Id: <160435559089.22617.18234105984004927523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 15 Nov 2019 05:36:00 -0000
+Message-Id: <160435559097.22617.1532023752146037382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/droid4-pending-v5.4
-    old: e9b0b362206bdd2d83047ce72bed23311d7c1299
-    new: 0b0c3fd4db2f1f17f0f53d76f8897c91cb93afe0
+  - ref: refs/heads/master
+    old: 1345f6930ed534ff474452e6129b047b5b38261c
+    new: 0550286c625f676ca38b21188002115e5349b674
