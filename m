@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 15 Nov 2019 09:54:18 -0000
-Message-Id: <160435559622.22617.13025006037745659527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Fri, 15 Nov 2019 09:58:38 -0000
+Message-Id: <160435559631.22617.11848924602256309284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 84880379b09cc6f08820c556e2bbe5f5582fce39
-    new: 998570b92107eb94faa5c6536f1cba46272c1185
-  - ref: refs/heads/linux-next
-    old: 967c2e327214fff3b8967271dae6f5a868cbc94c
-    new: 998570b92107eb94faa5c6536f1cba46272c1185
-  - ref: refs/heads/testing
-    old: 967c2e327214fff3b8967271dae6f5a868cbc94c
-    new: 998570b92107eb94faa5c6536f1cba46272c1185
+  - ref: refs/tags/usb-serial-5.5-rc1
+    old: 0000000000000000000000000000000000000000
+    new: c82ed387cbb074668f9cdd82f8b918894fe24f2c
