@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Fri, 15 Nov 2019 00:20:28 -0000
-Message-Id: <160435558856.22617.8146270700566181622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 15 Nov 2019 00:34:14 -0000
+Message-Id: <160435558864.22617.10857411158220175050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/pr/bpf-tail-call-rebased3
-    old: ade6678f87be2060906019717893c5714da40085
-    new: daef9c6f661055a441cb365dedf1a048ea09c2d4
+  - ref: refs/heads/master
+    old: 8bd70854fc8fdabfd71babbdf70412553b045e2c
+    new: 482852dc56dea14cd406360a4cd7163d129eeb2b
