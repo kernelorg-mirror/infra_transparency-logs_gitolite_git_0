@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 15 Nov 2019 15:00:10 -0000
-Message-Id: <160435560085.22617.4639917535333540672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Fri, 15 Nov 2019 15:19:26 -0000
+Message-Id: <160435560092.22617.4479088114266845343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/next
-    old: 20baa8e515a55dc7467d9584cc458b5700c0a3aa
-    new: 7ee30bc132c683d06a6d9e360e39e483e3990708
-  - ref: refs/heads/queue
-    old: 53fafdbb8b21fa99dfd8376ca056bffde8cafc11
-    new: 7ee30bc132c683d06a6d9e360e39e483e3990708
+  - ref: refs/heads/for-5.4/upstream-fixes
+    old: f1a0094cbbe97a5f8aca7bdc64bfe43ac9dc6879
+    new: 0c8432236dea20a95f68fa17989ea3f8af0186a5
+  - ref: refs/heads/for-next
+    old: 1ec60f92e4e1b8dc7eac0b3f6f8a42438eb3985b
+    new: 93095665829f99906465ce2566cfc303f9183104
