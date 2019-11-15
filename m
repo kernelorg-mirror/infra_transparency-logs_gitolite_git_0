@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Fri, 15 Nov 2019 22:20:47 -0000
-Message-Id: <160435560933.22617.5581377811444910508@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 15 Nov 2019 22:50:02 -0000
+Message-Id: <160435560940.22617.17607111339095435151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
   - ref: refs/heads/for-next
-    old: c2257e1f41d74b23090f6324b76f1dbff853a1f2
-    new: 537e8751a90afbab7a1b88fb4d5e76dfc9c5b7a5
-  - ref: refs/heads/libxfs-5.4-sync
-    old: c2257e1f41d74b23090f6324b76f1dbff853a1f2
-    new: 537e8751a90afbab7a1b88fb4d5e76dfc9c5b7a5
-  - ref: refs/tags/v5.4.0-rc0
-    old: 0000000000000000000000000000000000000000
-    new: 6f2a9aee1ad95352c93e4b2cd586602cc966e958
+    old: 5f6591922b1cf4a1de1a92ea1f2d0ce740ed1130
+    new: 35cc249c9195b0714db2ebeba360a3869c247774
+  - ref: refs/heads/master
+    old: bf929479893052b1c7bfe23a4e7a903643076350
+    new: b226c9e1f4cb23bf6fa6c74af361e5136cb5804c
