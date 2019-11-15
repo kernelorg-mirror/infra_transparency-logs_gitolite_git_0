@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 15 Nov 2019 09:41:38 -0000
-Message-Id: <160435559553.22617.6371050614185694677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Fri, 15 Nov 2019 09:45:23 -0000
+Message-Id: <160435559565.22617.15728363611343364223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/x86/cleanups
-    old: 44eb5a7e5dc6f23d04c05c15f91bc279e0dc700d
-    new: b52b0c4fc977901c243756e191f3fc686725b7d9
+  - ref: refs/heads/device_h_splitup
+    old: f9582e3b228292a3c646866487a437e075fc0ee5
+    new: ddda054a57622ee609654e5c45724458dec00fd1
