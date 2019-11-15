@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 15 Nov 2019 14:21:08 -0000
-Message-Id: <160435560064.22617.9834929511667813968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 15 Nov 2019 14:32:38 -0000
+Message-Id: <160435560071.22617.10010466185316055723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,38 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/ftrace/aarch64-conflict
+  - ref: refs/heads/v4.9-rt-rebase
+    old: 7afd692077ba32a640ddac40a0e595e972027c10
+    new: 5e25a3b95ea08c206480f51a693003ec86530fe3
+  - ref: refs/tags/v3.16.77
     old: 0000000000000000000000000000000000000000
-    new: 697a126cc40ea19e33a7d4c539754131a7e1d012
+    new: daf79b9f329ec3a5b91c990b012b34949a0198d7
+  - ref: refs/tags/v4.14.154
+    old: 0000000000000000000000000000000000000000
+    new: 2070cee8408be7a83a46da9cde590616cb4803e4
+  - ref: refs/tags/v4.19.84
+    old: 0000000000000000000000000000000000000000
+    new: ac760c18b3b33e2095080463269367cd4c55e747
+  - ref: refs/tags/v4.4.201
+    old: 0000000000000000000000000000000000000000
+    new: 5107e2d334f03123d243164927b8f027b61a9add
+  - ref: refs/tags/v4.9.195-rt132
+    old: 0000000000000000000000000000000000000000
+    new: 286aa5e68868e9138f9d429c7c0d40fbb5ed7280
+  - ref: refs/tags/v4.9.197-rt133
+    old: 0000000000000000000000000000000000000000
+    new: 03f937aed29238a9822711cc346ed9351d11cdc7
+  - ref: refs/tags/v4.9.201
+    old: 0000000000000000000000000000000000000000
+    new: dd2fd4483965348b3f419aafc4ff8068ea64ff2f
+  - ref: refs/tags/v4.9.201-rt134
+    old: 0000000000000000000000000000000000000000
+    new: ef6d6c4c5a31f27571d5a330e1c8181cc359f0be
+  - ref: refs/tags/v4.9.201-rt134-rebase
+    old: 0000000000000000000000000000000000000000
+    new: f4181335ef812a7fc675c2f9595e033842a74a49
+  - ref: refs/tags/v5.3.11
+    old: 0000000000000000000000000000000000000000
+    new: 116a395b706176c4bb254f890612eeccec5258cf
