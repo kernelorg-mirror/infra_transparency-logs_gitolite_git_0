@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfsprogs-dev
-Date: Fri, 15 Nov 2019 20:39:20 -0000
-Message-Id: <160435560691.22617.6806771360105259628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 15 Nov 2019 20:46:13 -0000
+Message-Id: <160435560699.22617.7297320269230559401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfsprogs-dev
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/tags/fscrypt-key-mgmt-improvements_2019-09-27
-    old: 400bf526630b7ab46b2cfb17a4675b1e3a72c944
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: e7be235fa783209a661c8a324c1e394a5e4d9170
+    new: 20021578ba226bda1f0ddf50e4d4a12ea1c6c6c1
