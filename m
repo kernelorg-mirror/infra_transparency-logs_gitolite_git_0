@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 16 Nov 2019 10:26:57 -0000
-Message-Id: <160435561195.22617.9102880838603612185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 16 Nov 2019 10:31:51 -0000
+Message-Id: <160435561202.22617.9850551665935666654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: a26137393b83ca22b18f9c02238b42e05b2952b3
-    new: 585d1183ffeea5cbe2cd24863bbc90196d827257
+  - ref: refs/heads/togreg
+    old: 4c35b7a51e2f291471f7221d112c6a45c63e83bc
+    new: 2611045e3555cd0d75837ae69ffd70ef51e28bf7
