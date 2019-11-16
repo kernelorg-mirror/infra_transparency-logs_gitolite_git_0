@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sat, 16 Nov 2019 15:24:32 -0000
-Message-Id: <160435561295.22617.17781386288684450308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Sat, 16 Nov 2019 15:26:02 -0000
+Message-Id: <160435561302.22617.2165541373564070172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/kcsan
-    old: 0000000000000000000000000000000000000000
-    new: 40d04110f87940b6a03bf0aa19cd29e84f465f20
+  - ref: refs/heads/experimental
+    old: c75b317bce7317a9ca8c859bc291e6410cffa785
+    new: dd37a983616706414e2e4232e2aa96b56a09fed6
