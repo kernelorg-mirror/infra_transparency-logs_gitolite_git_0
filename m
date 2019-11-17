@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/scottwood/linux
-Date: Sun, 17 Nov 2019 09:42:45 -0000
-Message-Id: <160435561977.22617.15595747854740371824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 17 Nov 2019 09:46:22 -0000
+Message-Id: <160435561987.22617.8561142088624317413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: scottwood
-repo: pub/scm/linux/kernel/git/scottwood/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/next
-    old: 8a35879a60be0e931eec9a6edea340937b1f2f7d
-    new: a76bea0287ce13d28494b19649d80d8ee5e7b757
+  - ref: refs/heads/sched/urgent
+    old: 48a723d23b0d957e5b5861b974864e53c6841de8
+    new: 6e1ff0773f49c7d38e8b4a9df598def6afb9f415
