@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Sun, 17 Nov 2019 16:27:37 -0000
-Message-Id: <160435562123.22617.14944780057205848098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 17 Nov 2019 16:32:23 -0000
+Message-Id: <160435562131.22617.17351216221556802676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/pidfd_exclusive_wait
-    old: f53be3b15ba2ddc02226fcd6f572016ee5d2bfb2
-    new: 3fadd491e441080337c536fbc28881e3b649e319
+  - ref: refs/heads/master
+    old: 1d4c79ed324ad780cfc3ad38364ba1fd585dd2a8
+    new: cbb104f91dfec8ae5bc67ff6dc67b824330a0919
