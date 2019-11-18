@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 18 Nov 2019 08:22:03 -0000
-Message-Id: <160435562622.22617.3833492904370959705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
+Date: Mon, 18 Nov 2019 08:21:55 -0000
+Message-Id: <160435562629.22617.5030403843042956362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next-history
 changes:
-  - ref: refs/heads/pidfd_exclusive_wait
-    old: 3fadd491e441080337c536fbc28881e3b649e319
-    new: e0c87b2bd090ce5a2018e394b18915794b47fc9b
+  - ref: refs/heads/master
+    old: 5a6fcbeabe3e20459ed8504690b2515dacc5246f
+    new: 519ead8f6a3215406afc6e56c596388a690f2edc
+  - ref: refs/tags/next-20191118
+    old: 0000000000000000000000000000000000000000
+    new: 779da947c27ce5e4f3c7346e56b1f2f7f61de317
