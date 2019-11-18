@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 18 Nov 2019 16:58:43 -0000
-Message-Id: <160435563359.22617.4912192999915030148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Mon, 18 Nov 2019 17:04:45 -0000
+Message-Id: <160435563369.22617.1785683962377790819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/queue/4.14
-    old: aac7f81d9096def4a640749360e187b7195872e1
-    new: 94634f3934a745c6244b83b695e9221e233cc6e4
-  - ref: refs/heads/queue/4.19
-    old: c4a88f88973f9a535acefb960b9dc98eab1866f8
-    new: 4a83ae9322cea83702b4dc7bbf51606c22c2e6ad
-  - ref: refs/heads/queue/5.3
-    old: 843105beeb1a3839790fc908ba49dafb9f3e50cf
-    new: ec33e41e8bbba0cc1ab2f1585a1749195944e0b6
+  - ref: refs/heads/for-next
+    old: f368b29ba917ac202c3901019b78f15f4d773085
+    new: 6519f708cc355c4834edbe1885c8542c0e7ef907
+  - ref: refs/heads/xfs-5.5-merge
+    old: f368b29ba917ac202c3901019b78f15f4d773085
+    new: 6519f708cc355c4834edbe1885c8542c0e7ef907
+  - ref: refs/tags/iomap-5.5-merge-13
+    old: 0000000000000000000000000000000000000000
+    new: 5ad0fb6ca9d538738ea8d252aa27dc761034b3fc
