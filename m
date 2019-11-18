@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Mon, 18 Nov 2019 14:51:24 -0000
-Message-Id: <160435563064.22617.8293762972774717994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/Osmand
+Date: Mon, 18 Nov 2019 14:52:55 -0000
+Message-Id: <160435563071.22617.14841654903147779104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/Osmand
 changes:
-  - ref: refs/heads/master
-    old: 9ed02fc793b332773658f3ba09f45a058e75b0a8
-    new: bb3dc9eb2e223d099add4e21c6d3e3db5519032f
+  - ref: refs/heads/nextcloud-maps
+    old: 750986368134cfba5b71f508b1da54e7ce5581f7
+    new: e3dacec85f041800a8af9c314a881c9ced26725b
