@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux-stable-rt
-Date: Mon, 18 Nov 2019 15:44:12 -0000
-Message-Id: <160435563140.22617.559974552262003478@gitolite.kernel.org>
+Date: Mon, 18 Nov 2019 15:45:02 -0000
+Message-Id: <160435563148.22617.14984773054080197749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,9 @@ service: git-receive-pack
 user: wagi
 repo: pub/scm/linux/kernel/git/wagi/linux-stable-rt
 changes:
-  - ref: refs/heads/v5.3-rt
-    old: 6a17e8527d21a2a55b4ff4f22f3dddfc33967917
-    new: 906bb53fb332f0a81b4c7ca8240f3553665fc5bc
-  - ref: refs/tags/v5.3.10
+  - ref: refs/heads/v5.3-rt-rebase
+    old: c8837d88c9f684984ce848f545705e1779e7b0bd
+    new: 6dd84fd6e32fa455d18cb60eff1e381eb0fbcac3
+  - ref: refs/tags/v5.3.11-rt9-rebase
     old: 0000000000000000000000000000000000000000
-    new: 81584694bb70a203c53021cafe24a912f90c17e6
-  - ref: refs/tags/v5.3.11
-    old: 0000000000000000000000000000000000000000
-    new: 116a395b706176c4bb254f890612eeccec5258cf
-  - ref: refs/tags/v5.3.11-rt9
-    old: 0000000000000000000000000000000000000000
-    new: b04ff266a3d38ea8d09808d4df98bfc3d71541cd
+    new: 4c9c76f3a45270371f9ef99a5695b3029178d6f6
