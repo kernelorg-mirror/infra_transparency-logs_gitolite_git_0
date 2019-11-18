@@ -1,25 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 18 Nov 2019 15:50:01 -0000
-Message-Id: <160435563163.22617.12074784919055080024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Mon, 18 Nov 2019 15:51:24 -0000
+Message-Id: <160435563172.22617.5569672913038014504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/for-5.5/block
-    old: de678bc63cc659d056a5ff3a3b11866d3eb4c1a9
-    new: 496074f94b19574c77240d3b3f84cfb1097de51d
-  - ref: refs/heads/for-5.5/drivers
-    old: 97ab474c2dba93fe0bfddc23d58f35d5b562d6ad
-    new: 00b89892c869f34528deca957b10d1468c4e8b38
-  - ref: refs/heads/for-5.5/zoned
-    old: d41003513e61dd9d4974cb441d30b63650b85654
-    new: a468168130ec1a3245812f2c713be97081149ca2
-  - ref: refs/heads/for-next
-    old: e6db926195b022a6ec40085a12cc880ba9cea9a2
-    new: 26b9dfdcebec5589e86d720f74f25f0209538a01
+  - ref: refs/heads/queue-4.14
+    old: 91fb98db25fe3a5cc3902df381b91b43ca54870e
+    new: b74ce741fb9bb02ab4cbf225c4c7ed6a894d8997
+  - ref: refs/heads/queue-4.19
+    old: 8473245e0ac7e1d2b863e417cdc3aeae6b242112
+    new: 59898ec8a6ae5632f8ecb2a15e25f1f3d715995b
+  - ref: refs/heads/queue-4.4
+    old: 82c3f8a1f819e30e37e648f45a493b2d3f0a5abe
+    new: eb0866e60bbe2949c1859fe67f7bbc67c4c6eca6
+  - ref: refs/heads/queue-4.9
+    old: b9652677e4c5c32192a1b6c42eaa902dd9197cc4
+    new: 6510945b9c75943af2a05b76a059a3297c9557eb
+  - ref: refs/heads/queue-5.3
+    old: 3bcba9a4421a682c0ce3423938dc8ed3ce4981ac
+    new: b1183ca813d19023a7be091ca1fe7f80461811a5
