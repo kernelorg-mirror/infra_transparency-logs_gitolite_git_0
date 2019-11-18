@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Mon, 18 Nov 2019 19:33:43 -0000
-Message-Id: <160435563655.22617.2404057345532542831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 18 Nov 2019 19:40:30 -0000
+Message-Id: <160435563662.22617.4816343094510910098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/unstable/devel/latest-devel
-    old: 90449d993fc9973381f1c37fbda37c39a43ab503
-    new: c5aa9a877b146846da21e5d63597a2a09a3c96d7
+  - ref: refs/heads/master
+    old: eb0d0d9b54f28555187517c3b71b292fae4383e3
+    new: 7c663f28904ae14261b8d6e8a9370543d7a3db5b
