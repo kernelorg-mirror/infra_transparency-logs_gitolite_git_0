@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Mon, 18 Nov 2019 22:09:53 -0000
-Message-Id: <160435563896.22617.14152297417874303284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 18 Nov 2019 22:11:01 -0000
+Message-Id: <160435563903.22617.11161170609604498519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/pr/bpf-tail-call-final2
-    old: a612363f61e41cbb36bea0e10dad6aaf68d63b85
-    new: 3e6b3f23c231f080fc530f7990bed00a8df8923c
+  - ref: refs/heads/wip-bitlocker
+    old: 9a14bb9692eade96a08a7a879941c7f15eec86fe
+    new: 41e96608083afbedd871171055a1b728528033c6
+  - ref: refs/merge-requests/68/head
+    old: 0000000000000000000000000000000000000000
+    new: 41e96608083afbedd871171055a1b728528033c6
+  - ref: refs/merge-requests/68/merge
+    old: 0000000000000000000000000000000000000000
+    new: 6019602a79d3453fa5ff0ebfabb82604ae51da7a
