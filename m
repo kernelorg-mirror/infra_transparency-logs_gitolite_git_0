@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 18 Nov 2019 13:36:05 -0000
-Message-Id: <160435563021.22617.15985751327206691045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Mon, 18 Nov 2019 13:57:50 -0000
+Message-Id: <160435563028.22617.10237249853930387982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/for-kernelci
-    old: e55d8994c4d7ed3b2d35ad39543ced0b08823e41
-    new: caea8d2861c8a264564b2c08833482d05d54b8ff
+  - ref: refs/heads/rtc-next
+    old: 5ba03f8f681a8c894514c55cf7a9027ef897590e
+    new: 45bcda20df242c936d6b93775ebc09c26b8bcb21
