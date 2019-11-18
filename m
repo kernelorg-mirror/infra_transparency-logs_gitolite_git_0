@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Mon, 18 Nov 2019 10:52:18 -0000
-Message-Id: <160435562841.22617.15411784668994058059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 18 Nov 2019 11:27:35 -0000
+Message-Id: <160435562847.22617.17528151690495927381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 2893c996d8ae021611d02906b9e6fcd0c765fba4
-    new: b97e12e594eb3d0fba35c99a83fef56ff692048b
+  - ref: refs/heads/usb-testing
+    old: 7170d1a4cc4d5fe1c55dfd95bddb9df074fe9637
+    new: 347bc8cb26388791c5881a3775cb14a3f765a674
