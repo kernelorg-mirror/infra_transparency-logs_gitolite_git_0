@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 19 Nov 2019 11:29:14 -0000
-Message-Id: <160435564850.22617.5040892171186486958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 19 Nov 2019 11:31:05 -0000
+Message-Id: <160435564861.22617.5684406183000985222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 97f6e846e9cf35b71533baae4086c3860d99ebde
-    new: 897636c94003639000939fc1720dd3ae1eea5142
+  - ref: refs/tags/perf-core-for-mingo-5.5-20191119
+    old: 0000000000000000000000000000000000000000
+    new: 780f5b89c596623664d2e23e94d6b8a4eb7e4f57
