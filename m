@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
-Date: Tue, 19 Nov 2019 00:44:18 -0000
-Message-Id: <160435563958.22617.8930586224182180746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Tue, 19 Nov 2019 00:56:54 -0000
+Message-Id: <160435563965.22617.11959193005449624697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/bpf
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/pr/bpf-tail-call-final2
-    old: af58f7c5f64d3a4cb539f519d79e8ba8c79f28e5
-    new: fee9a309e61c4abee212b6287f41637aae78acbe
+  - ref: refs/heads/arm64-defconfig-for-5.6-to-be-rebased
+    old: 0000000000000000000000000000000000000000
+    new: 34d4738d0a49d616a15f223d84d0b24042772121
