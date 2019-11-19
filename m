@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Tue, 19 Nov 2019 19:03:39 -0000
-Message-Id: <160435565386.22617.2035485472033368220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 19 Nov 2019 19:22:08 -0000
+Message-Id: <160435565393.22617.8980614946040444267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-next
-    old: f091d5a426447cc427680bdd3adc7773aa2867df
-    new: 2979b75736c504e06f8828c835dcc8985ffdd480
+  - ref: refs/heads/x86/fixes
+    old: cd6e0dda66ddeed4ca0e24042d4074fd835b99ec
+    new: 49a807c1964f32022256557801805ca2b72da302
