@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Tue, 19 Nov 2019 00:27:33 -0000
-Message-Id: <160435563941.22617.10417528624007884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Tue, 19 Nov 2019 00:40:50 -0000
+Message-Id: <160435563951.22617.9786126136436916876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
   - ref: refs/heads/master
-    old: af57d440d887c03d305cc6b18d53daf06766cd5b
-    new: 743000931bc975810e13da2965ac2ef07166b4f3
+    old: 6436260f7390949d24b60c37473d9a1790edad48
+    new: 8aa52bf238daa007712fd828e8ae05cc26178566
