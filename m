@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 19 Nov 2019 20:28:57 -0000
-Message-Id: <160435565493.22617.12965221597275632357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Tue, 19 Nov 2019 20:58:37 -0000
+Message-Id: <160435565505.22617.12976573045833656471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
-  - ref: refs/heads/tty-next
-    old: f4c47547b40a212f4eb017297f9d232ac09f7aaf
-    new: 55ed51fff224a51dfb768cfac3e4498888474c87
+  - ref: refs/heads/fscrypt-provisioning
+    old: f5be6bb353ef611e72c89f26e2f043ec9df72798
+    new: c40df19103a9f46cc011b590e817e46440bdd117
