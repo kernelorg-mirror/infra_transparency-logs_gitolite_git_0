@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Wed, 20 Nov 2019 16:31:44 -0000
-Message-Id: <160435566982.22617.11756028503470235000@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 20 Nov 2019 16:50:01 -0000
+Message-Id: <160435566994.22617.486439158928805886@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/pci/vmd
-    old: 0000000000000000000000000000000000000000
-    new: ec11e5c213cc20cac5e8310728b06793448b9f6d
+  - ref: refs/heads/for-5.5/io_uring-post
+    old: 96398493dfe254ee2f289dd9de02c7e3a67effc7
+    new: 9b70ef618d527d00a4ddea43ee1cecde56961c30
+  - ref: refs/heads/for-next
+    old: 61405dff6b21e0910f40368b45e6b8408b343066
+    new: 26a52a170dc54ef755443de3c96234357f27dc41
