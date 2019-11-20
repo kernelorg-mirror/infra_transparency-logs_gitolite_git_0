@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 20 Nov 2019 16:56:56 -0000
-Message-Id: <160435567015.22617.11892984090041689992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Wed, 20 Nov 2019 17:01:22 -0000
+Message-Id: <160435567026.22617.2153276759544823596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/staging-testing
-    old: 99c0c30b83c4aaa219cb5ab8ac36c3219cc4b97a
-    new: 1d7d096820725b3d04d00b5683de82f145b2b97f
+  - ref: refs/heads/pci/mmio-dma-ranges
+    old: cf43ace1381b7c28c293355ce469b13462e0d71a
+    new: 3b55809cf91f54fa5add4cc4cfed934565568ed7
