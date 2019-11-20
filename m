@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
-Date: Wed, 20 Nov 2019 15:39:51 -0000
-Message-Id: <160435566865.22617.15614654085387563832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 20 Nov 2019 15:39:58 -0000
+Message-Id: <160435566875.22617.4740737014993639372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/linux-3.16.y-rc
-    old: 2208add799662e622bb4391e345b8bd53adf4067
-    new: 0f12c6618c1b35d2ff810acd43c5326b417256d6
+  - ref: refs/heads/driver-core-testing
+    old: abf5c67dc43cacf85d709d9c027a09e97849c8e4
+    new: 60774d2af07a465dc916321e7428a4c5b7867ed4
