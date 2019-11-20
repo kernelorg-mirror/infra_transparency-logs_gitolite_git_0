@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 20 Nov 2019 09:32:58 -0000
-Message-Id: <160435566446.22617.13599354326538972657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 20 Nov 2019 09:48:40 -0000
+Message-Id: <160435566457.22617.1301097463205963782@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 5d1131b4d61e52e5702e0fa4bcbec81ac7d6ef52
-    new: 1fef9976397fc9b951ee54467eccd65e0c508785
-  - ref: refs/tags/next-20191120
-    old: 0000000000000000000000000000000000000000
-    new: 9ab6b3404141f6c4d0ab578133d0cd09acfc4317
+  - ref: refs/heads/bleeding-edge
+    old: ad9028e1999653f52b69d37374bfc02b289db8b6
+    new: f70868c69b27c75a635a3f45e35509469bb5a607
+  - ref: refs/heads/linux-next
+    old: 8752bdb5f55b0422dcaf6ecd928672e147a106ea
+    new: ec323217fdb0e688b6d58d01aff3dfe2cec53f22
+  - ref: refs/heads/testing
+    old: 8752bdb5f55b0422dcaf6ecd928672e147a106ea
+    new: 333731f319d3743cc1f70cf7a91211c93c1c6b1c
