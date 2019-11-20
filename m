@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 20 Nov 2019 21:01:22 -0000
-Message-Id: <160435567509.22617.15331165281479203599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/rdma
+Date: Wed, 20 Nov 2019 21:02:22 -0000
+Message-Id: <160435567516.22617.13442229756228831679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/rdma
 changes:
-  - ref: refs/heads/x86/fixes
-    old: 847a582cac643876511aa38022c05c8cd6e3519c
-    new: e15fddce87a71ce5e1338f923bcee878b88f5d95
+  - ref: refs/heads/master
+    old: 320000e72ec0613e164ce9608d865396fb2da278
+    new: 875fef493f21e54d20d71a581687990aaa50268c
