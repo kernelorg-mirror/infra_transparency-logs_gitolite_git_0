@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Wed, 20 Nov 2019 15:32:09 -0000
-Message-Id: <160435566836.22617.11577337466200598104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 20 Nov 2019 15:38:04 -0000
+Message-Id: <160435566846.22617.17922195031362351091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/review-andy
-    old: a1d0233e0d1be1568130d8f53aadc9db0b803149
-    new: 8310e5a325a4215830a2eea1adbc2c412ce433a6
+  - ref: refs/heads/for-next
+    old: d256d796279de0bdc227ff4daef565aa7e80c898
+    new: 443633225ef9e07515578aa0d01bd214fa93db53
