@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 20 Nov 2019 16:13:49 -0000
-Message-Id: <160435566955.22617.16158308270795524500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 20 Nov 2019 16:20:53 -0000
+Message-Id: <160435566962.22617.3618254718370114359@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bgix
-repo: pub/scm/bluetooth/bluez
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: 53a81750db14187e80e378a11c21a9b6240ac9c9
-    new: 81f7c2e15f0a73ca4551a5979f10686acd6a4670
+  - ref: refs/tags/kvmarm-5.5
+    old: 0000000000000000000000000000000000000000
+    new: 9914d189a92d8bc8c509497e2e3e6ce66c29bf4d
