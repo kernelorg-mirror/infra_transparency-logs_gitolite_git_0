@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/rdma
-Date: Wed, 20 Nov 2019 23:59:18 -0000
-Message-Id: <160435567898.22617.4709325045788464697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Wed, 20 Nov 2019 23:59:36 -0000
+Message-Id: <160435567908.22617.9944531362437630852@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/rdma
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/for-next
-    old: 5167d4f32cbd97030c7e06acb47a6c6f800868f2
-    new: 30f4b606b6bf43c45997089e4fe603fe5ee69320
+  - ref: refs/heads/linux-4.4.y-cip
+    old: a49a20f71ea3b25e6c8233a278a9f8949930946f
+    new: 91f9a398daa5f70d38d5275227df0411922c9889
