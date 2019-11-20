@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 20 Nov 2019 19:45:34 -0000
-Message-Id: <160435567312.22617.13563709268536626814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 20 Nov 2019 19:49:11 -0000
+Message-Id: <160435567319.22617.6271935872946470787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/dev-queue
-    old: 88068f84e30998ae222b0a834a41baf888bba75a
-    new: 071e7d275bd4abeb7d75844020b05bd77032ac62
+  - ref: refs/heads/usb-testing
+    old: bc3bdb12bbb3492067c8719011576370e959a2e6
+    new: 093edc2baad2c258b1f55d1ab9c63c2b5ae67e42
