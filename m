@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Wed, 20 Nov 2019 15:28:12 -0000
-Message-Id: <160435566826.22617.10773689240635619401@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Wed, 20 Nov 2019 15:32:09 -0000
+Message-Id: <160435566836.22617.11577337466200598104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 6689da4a538af49216105e4aa515fe14bc53b9d0
-    new: ed1a18ef8b3bb571f2c905210b106c42c5ae5055
+  - ref: refs/heads/review-andy
+    old: a1d0233e0d1be1568130d8f53aadc9db0b803149
+    new: 8310e5a325a4215830a2eea1adbc2c412ce433a6
