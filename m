@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/website
-Date: Thu, 21 Nov 2019 06:56:42 -0000
-Message-Id: <160435568182.22617.1238944262974707708@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 21 Nov 2019 07:00:24 -0000
+Message-Id: <160435568189.22617.16773954376664140685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/docs/kernel/website
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/v2019-11-21-01
-    old: 0000000000000000000000000000000000000000
-    new: eb66acc8379ee69da435c00969aa7e36c9d67894
+  - ref: refs/heads/next
+    old: d41fb660ee41b8501dbbebfa3cb0d29ecff929f1
+    new: a6e4e5af0a9b9658e3add26e39643dac049beff2
+  - ref: refs/heads/pu
+    old: 94813e597aa5d6e817d92b3217f4a74012597d2b
+    new: 8baf22419dc97d8b148f005bc3cf1dbf6f5cc72d
