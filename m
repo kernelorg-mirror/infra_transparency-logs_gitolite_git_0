@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 21 Nov 2019 11:28:40 -0000
-Message-Id: <160435568698.22617.15095001869970647301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Thu, 21 Nov 2019 11:30:26 -0000
+Message-Id: <160435568710.22617.2067173204317704851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/next
-    old: a5c8b2ae2e5123c8a6b291e2c56ba5c39b645a95
-    new: 478c60cea1c1e57f91d8c3f6dfe3d35784ea7eea
+  - ref: refs/tags/arm64-fixes
+    old: 192e5519d6e47a9c63ccbedf23e73ad3f03bb858
+    new: e2b1fd512c1175a7d2c487bfcc66d2209f2dacc9
