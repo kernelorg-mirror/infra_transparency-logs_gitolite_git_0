@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Thu, 21 Nov 2019 23:02:30 -0000
-Message-Id: <160435570149.22617.6924217543066626227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 21 Nov 2019 23:05:17 -0000
+Message-Id: <160435570159.22617.10562458065037734628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 2c44713ed96da04f5e25b0df4035074b844def04
-    new: 7d75c0cb22b71837b376b68fa240c01d4a955fa4
+    old: 37816f6ebf84e7058fcd3410e1b14f8c3584cea8
+    new: 32dfb6208d981f053a7b5c78308a118dce6252c5
