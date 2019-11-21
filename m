@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Thu, 21 Nov 2019 12:42:28 -0000
-Message-Id: <160435568888.22617.2555365036654981264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 21 Nov 2019 13:27:38 -0000
+Message-Id: <160435568898.22617.1813875813881080324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 233d4e17c544e1de252aed8f409630599104dbc7
-    new: 9305d48da0890d578254bd0e671e55a30b77ced0
+  - ref: refs/heads/staging-testing
+    old: 1d7d096820725b3d04d00b5683de82f145b2b97f
+    new: de64a49195f83c231cb076cb58b5d898da6d2fdb
