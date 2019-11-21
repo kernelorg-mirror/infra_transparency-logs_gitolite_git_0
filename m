@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Thu, 21 Nov 2019 10:51:30 -0000
-Message-Id: <160435568625.22617.16883897560309674842@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 21 Nov 2019 10:52:47 -0000
+Message-Id: <160435568632.22617.6091512139661363496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/tag-ib-chrome-mfd-iio-input-5.5
-    old: 0000000000000000000000000000000000000000
-    new: 449da2ba5e78728028a71abeb2ed8420e442ef11
+  - ref: refs/heads/devel
+    old: b27f300f8cbd11b9298820910df9a7258af2f726
+    new: 3f86a7e090d1dfb974a9dc9d44049f9bff01e6a5
+  - ref: refs/heads/for-next
+    old: d0d9531e38a6ccd0b4e32acec85d564b677dec41
+    new: ac72719b626fa213950e2f2248d5256b4218af49
