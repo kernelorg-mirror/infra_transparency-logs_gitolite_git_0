@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 22 Nov 2019 21:06:16 -0000
-Message-Id: <160435572220.22617.17542035909207097222@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 22 Nov 2019 21:18:31 -0000
+Message-Id: <160435572229.22617.16742474424867394077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 9109ca3e7048589090f3463f09763001d1786a42
-    new: a784e84833c2f8efa9dc6927ad2702858b46de82
+  - ref: refs/tags/mlx5-updates-2019-11-22
+    old: 0000000000000000000000000000000000000000
+    new: be12f1cd3d8d4ac8f16126882cd4953b059500f9
