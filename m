@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
-Date: Fri, 22 Nov 2019 01:09:42 -0000
-Message-Id: <160435570340.22617.5291223387844483280@gitolite.kernel.org>
+Date: Fri, 22 Nov 2019 01:12:47 -0000
+Message-Id: <160435570347.22617.9724395167228042539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sashal
 repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/heads/hyperv-fixes
-    old: 590c28b9199c99593b879cbb82d7d4be605894ec
-    new: af42d3466bdc8f39806b26f593604fdc54140bcb
+  - ref: refs/heads/hyperv-next
+    old: 38dd9aeb9f03dc94591bc6a90bcfd4b59697122b
+    new: 7a1323b5dfe44a9013a2cc56ef2973034a00bf88
