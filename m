@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
-Date: Fri, 22 Nov 2019 15:58:25 -0000
-Message-Id: <160435571478.22617.13942687971550848389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
+Date: Fri, 22 Nov 2019 16:02:07 -0000
+Message-Id: <160435571490.22617.4134423185674535447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/bpf
 changes:
-  - ref: refs/heads/linux-3.16.y
-    old: df427dc59bbbde4c1f2e623df396c776ea53ce17
-    new: 8fc6167135d25cf6ba0258bb5284c68df7097443
-  - ref: refs/heads/master
-    old: df427dc59bbbde4c1f2e623df396c776ea53ce17
-    new: 8fc6167135d25cf6ba0258bb5284c68df7097443
-  - ref: refs/tags/v3.16.78
-    old: 0000000000000000000000000000000000000000
-    new: 3ee6f240a3c82e3fc0271f58c8db17c827f4647e
+  - ref: refs/heads/pr/bpf-tail-call-final3
+    old: fcc897ecf6529e79cc8a03b56c6be923118d457a
+    new: e4943d147af678cdf40ee75b73c0b3142b3206a0
