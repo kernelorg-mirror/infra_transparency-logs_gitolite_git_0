@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 22 Nov 2019 12:04:25 -0000
-Message-Id: <160435571122.22617.5830620224950009665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 22 Nov 2019 12:33:46 -0000
+Message-Id: <160435571129.22617.17926302532225044976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 7954b546246e5dbbeb0d0bfc0932f9301b33b378
-    new: 6b1be52e6bbd8a9364e8f7d08b12238df7c50db9
-  - ref: refs/merge-requests/69/head
+  - ref: refs/heads/bleeding-edge
+    old: 4f9e12f3bdb71ec0dfeb10cb7aa5974c6ead5487
+    new: 0d94b9beb8e9838afca5284f18f087b92fcc2272
+  - ref: refs/heads/linux-next
+    old: ec323217fdb0e688b6d58d01aff3dfe2cec53f22
+    new: 16512c3e4523bbe84a2b60d16d986b638bff257c
+  - ref: refs/heads/pm
+    old: c31432fa7f825de0e19838f1ac7746381c509ec4
+    new: 05ff1ba412fd6bd48d56dd4c0baff626533728cc
+  - ref: refs/heads/testing
+    old: 333731f319d3743cc1f70cf7a91211c93c1c6b1c
+    new: 16512c3e4523bbe84a2b60d16d986b638bff257c
+  - ref: refs/tags/pm-5.4-final
     old: 0000000000000000000000000000000000000000
-    new: dcac6b6c393c7a027eb63f8d9621fec8b840d3b1
-  - ref: refs/merge-requests/69/merge
-    old: 0000000000000000000000000000000000000000
-    new: c29424c33e96999fc7b10f503b1cc5a3e1753adf
+    new: a98008ec4e64c008f6f227f57e036b440f220fd9
