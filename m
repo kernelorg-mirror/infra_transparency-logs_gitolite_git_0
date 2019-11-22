@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 22 Nov 2019 13:41:23 -0000
-Message-Id: <160435571300.22617.16851376978642135917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Fri, 22 Nov 2019 13:42:13 -0000
+Message-Id: <160435571309.22617.3910704020374828288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/tags/v5.4-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 368e906473dfe965c421677be67b4b1297eed6c9
-  - ref: refs/tags/v5.4-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9b2a6e34b876d9c71fd0feec0e7ee07031bc1902
+  - ref: refs/heads/linux-4.4.y
+    old: d16f0c37e28a83f7fee84a26e5bb1bd50cdb408e
+    new: bc55fd5630ba888ff66476f42098af0bdda59e66
