@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brodo/linux
-Date: Fri, 22 Nov 2019 06:48:06 -0000
-Message-Id: <160435570582.22617.13138462518075330645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 22 Nov 2019 06:51:27 -0000
+Message-Id: <160435570589.22617.5708916438306293516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brodo
-repo: pub/scm/linux/kernel/git/brodo/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/pcmcia-next
-    old: 6fd910549244790d4baae4bddf6abe22334811e7
-    new: bd9d6e0371d147b710f549b55d7b44008264aa06
+  - ref: refs/heads/master
+    old: 42acc6549a8937ade9be3e4ada207ba1c028bcfe
+    new: 1da5178e7d4a89424c7301d591002c2f00e053c8
