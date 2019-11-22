@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Thu, 21 Nov 2019 23:52:53 -0000
-Message-Id: <160435570273.22617.7749469580638625761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Fri, 22 Nov 2019 00:13:41 -0000
+Message-Id: <160435570284.22617.15183782697282450801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/kvm-ppc-next
-    old: 55d7004299eb917767761f01a208d50afad4f535
-    new: 30486e72093ea2e594f44876b7a445c219449bce
+  - ref: refs/tags/vfs-5.5-merge-1
+    old: 0000000000000000000000000000000000000000
+    new: e433be8f9b87309187d01a543a68e5a5f28a254b
