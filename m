@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 22 Nov 2019 18:35:31 -0000
-Message-Id: <160435572096.22617.623461441248771189@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Fri, 22 Nov 2019 18:42:48 -0000
+Message-Id: <160435572104.22617.6220637254207456992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: e937642464d3b45fc096c7b1308a10fe11f9c9fb
-    new: 377bf9a11711fe2945aa5e638c2b0111814aace5
+  - ref: refs/tags/linux-kselftest-5.5-rc1-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 5577bc6d91a92214634285c5ae6003d97b426fc8
