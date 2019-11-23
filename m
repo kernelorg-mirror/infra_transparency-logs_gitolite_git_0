@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 23 Nov 2019 14:42:54 -0000
-Message-Id: <160435572804.22617.18127579062398290281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Sat, 23 Nov 2019 14:55:41 -0000
+Message-Id: <160435572811.22617.9048163365118192423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: 35e11b8a05cec4d8573a0555892c9a30a45791b7
-    new: 5b70a2d13c41aeb7ce96c5e2301606c8ea1afd36
+  - ref: refs/heads/master
+    old: bb3dc9eb2e223d099add4e21c6d3e3db5519032f
+    new: 296444104b8bff2667a8c9093cb4a0e98641fa10
