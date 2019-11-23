@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Sat, 23 Nov 2019 10:34:58 -0000
-Message-Id: <160435572763.22617.8885501865285292342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/qemu
+Date: Sat, 23 Nov 2019 11:52:56 -0000
+Message-Id: <160435572770.22617.5891623390018277841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: maz
+repo: pub/scm/linux/kernel/git/maz/qemu
 changes:
-  - ref: refs/heads/queue
-    old: c50d8ae3a1274f32c9033bbb0e1c5b3115da2112
-    new: 85c9aae9ac8b228f2134b56d4fc743afc446947a
+  - ref: refs/heads/fixes/el2_traps
+    old: 0000000000000000000000000000000000000000
+    new: 92a4b6fe65fc9d19e3ac8f0b163dbd8d053d4153
