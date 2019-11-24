@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
-Date: Sun, 24 Nov 2019 03:34:37 -0000
-Message-Id: <160435573183.22617.252401887609006998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Sun, 24 Nov 2019 03:40:18 -0000
+Message-Id: <160435573194.22617.7686904598367115033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/dev
-    old: 0602fc8bb4f26bea4788854b297535fde1e047ba
-    new: 3dcb5fa23e16ef50b09e7a56b47d8e4c04ca09c0
+  - ref: refs/heads/for-next
+    old: 6519f708cc355c4834edbe1885c8542c0e7ef907
+    new: 22858d0ab9b3afb67166b963e479ea80ece26ced
