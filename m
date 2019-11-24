@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Sun, 24 Nov 2019 02:31:18 -0000
-Message-Id: <160435573131.22617.18003733772210668354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Sun, 24 Nov 2019 02:32:03 -0000
+Message-Id: <160435573142.22617.16775396431392494431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: kuba
-repo: pub/scm/linux/kernel/git/netdev/net
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
   - ref: refs/heads/master
-    old: 34c36f4564b8a3339db3ce832a5aaf1871185685
-    new: 312434617cb16be5166316cf9d08ba760b1042a1
+    old: 9520aea75b88f4df4f9cae6b770626a143364ddc
+    new: fc5141cb6a60afd81cf53cf4f9bd986f1b846010
