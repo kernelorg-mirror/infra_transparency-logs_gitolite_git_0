@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 25 Nov 2019 18:54:03 -0000
-Message-Id: <160435575788.22617.16383264856326079991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Mon, 25 Nov 2019 18:56:44 -0000
+Message-Id: <160435575797.22617.2253519717820187219@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/tags/for-linus
-    old: 53e1e167646fa691e97ad6b77a3458a0e1645ab3
-    new: b24e711633464684e3d917fc4e18a4896913401a
+  - ref: refs/tags/mips_5.5
+    old: 0000000000000000000000000000000000000000
+    new: 9a713f5324430e2361825acdfe61d3b4b6e8d28a
