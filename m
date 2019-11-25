@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Mon, 25 Nov 2019 08:02:37 -0000
-Message-Id: <160435574085.22617.8244617210960487262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 25 Nov 2019 08:16:09 -0000
+Message-Id: <160435574096.22617.3731005061650987805@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: d0f554fe219b4ff968c6a05e04e4ad53c45e53df
-    new: fb58ca2c66c43c861eb29a398693c89bf56f7a85
+  - ref: refs/heads/WIP.locking/core
+    old: 97d9694c46c14d2f1306261811b63abae44a5a07
+    new: af42d3466bdc8f39806b26f593604fdc54140bcb
