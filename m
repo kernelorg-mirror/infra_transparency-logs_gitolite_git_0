@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Mon, 25 Nov 2019 00:48:53 -0000
-Message-Id: <160435573727.22617.9477814121423729654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 25 Nov 2019 00:52:03 -0000
+Message-Id: <160435573738.22617.2458324806885190343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/tags/kvm-ppc-next-5.5-2
+  - ref: refs/tags/drm-fixes-2019-11-01
     old: 0000000000000000000000000000000000000000
-    new: b0fe7e7be447ca38390710047b9c59bc8c79517d
+    new: 40a4977377871914440c3df46157acc9f5499559
+  - ref: refs/tags/drm-fixes-2019-11-08
+    old: 0000000000000000000000000000000000000000
+    new: 78af11a5d0af798ac3b0ddd1ad168e42f42a1fdc
+  - ref: refs/tags/drm-fixes-2019-11-15
+    old: 0000000000000000000000000000000000000000
+    new: cac8a2beffe5298a9ceb8f41dd33f9dbf9c4de6f
+  - ref: refs/tags/drm-fixes-2019-11-22
+    old: 0000000000000000000000000000000000000000
+    new: 3aa41c72b32a78b0679f357985197fc75fb2f8f2
