@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Mon, 25 Nov 2019 10:33:34 -0000
-Message-Id: <160435574422.22617.3373525445116375857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Mon, 25 Nov 2019 10:41:11 -0000
+Message-Id: <160435574429.22617.1059900770571540877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/jd/wireguard-azinc
-    old: ff403213050d70a10b75e058745b0daed1d23551
-    new: 73e93493f9f06530f0721bef4c316ea2ddf22b06
-  - ref: refs/tags/wireguard
-    old: 8d28aa99bcb9d85893b9699eb5023c97d4349491
-    new: 734bd9ed21b0b0057bd2a131c9129a50cd910f6c
+  - ref: refs/heads/devel
+    old: c55ff554679c02d49b90b9aaa5eeb7b9d3e2baab
+    new: 6b587a0c826a75028b38038354eda9d6ddc680c6
+  - ref: refs/heads/master
+    old: 81429eb8d9ca40b0c65bb739d29fa856c5d5e958
+    new: 219d54332a09e8d8741c1e1982f5eae56099de85
+  - ref: refs/heads/next_master
+    old: b9d3d01405061bb42358fe53f824e894a1922ced
+    new: c165016bac2719e05794c216f9b6da730d68d1e3
