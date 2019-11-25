@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Mon, 25 Nov 2019 11:34:56 -0000
-Message-Id: <160435574577.22617.1494397475003385266@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 25 Nov 2019 11:36:31 -0000
+Message-Id: <160435574584.22617.15903462335931259549@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/review-andy
-    old: 187ec5347235efc33cbb940e5a4dc09540304897
-    new: 0fb70045c522d75c151f172f0e12ec6df64d8d94
+  - ref: refs/heads/locking-kcsan-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 5cbaefe9743bf14c9d3106db0cc19f8cb0a3ca22
