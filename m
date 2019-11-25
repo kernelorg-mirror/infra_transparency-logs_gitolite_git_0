@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 25 Nov 2019 11:00:45 -0000
-Message-Id: <160435574511.22617.361360834054458005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 25 Nov 2019 11:04:08 -0000
+Message-Id: <160435574522.22617.14965009608888582200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/efi-core-for-linus
-    old: d3dc0168e93233ba4d4ed9a2c506c9d2b8d8cd33
-    new: 2278f452a12d5b5b01f96441a7a4336710365022
+  - ref: refs/heads/master
+    old: 72d5ac679e246c15d94a00d53a6289e142cfcf86
+    new: 219d54332a09e8d8741c1e1982f5eae56099de85
+  - ref: refs/tags/v5.4
+    old: 0000000000000000000000000000000000000000
+    new: 6e815efe19a99a33b16cc720c3d3a727565a4fa1
+  - ref: refs/tags/v5.4-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 9b2a6e34b876d9c71fd0feec0e7ee07031bc1902
