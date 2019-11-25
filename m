@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Mon, 25 Nov 2019 00:41:52 -0000
-Message-Id: <160435573717.22617.2154733835794202815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Mon, 25 Nov 2019 00:48:53 -0000
+Message-Id: <160435573727.22617.9477814121423729654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/devfreq-testing
-    old: 3e78fcf6b420c5e96f8eec4cb2dc6054e3d04f3b
-    new: 06ac225bb4d2508d069d61df88ba9890bc6aeef9
+  - ref: refs/tags/kvm-ppc-next-5.5-2
+    old: 0000000000000000000000000000000000000000
+    new: b0fe7e7be447ca38390710047b9c59bc8c79517d
