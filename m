@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Mon, 25 Nov 2019 17:45:50 -0000
-Message-Id: <160435575521.22617.4190803926093185754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 25 Nov 2019 17:46:02 -0000
+Message-Id: <160435575532.22617.14236663741549174771@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: af42d3466bdc8f39806b26f593604fdc54140bcb
-    new: 219d54332a09e8d8741c1e1982f5eae56099de85
+  - ref: refs/heads/for-next/juno
+    old: 577dd5de09906e37a407a4326d17e58f6051fa2d
+    new: 39a1a8941b27c37f79508426e27a2ec29829d66c
