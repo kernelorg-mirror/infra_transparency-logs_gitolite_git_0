@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Mon, 25 Nov 2019 05:32:18 -0000
-Message-Id: <160435573874.22617.1547443309558965766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 25 Nov 2019 06:02:55 -0000
+Message-Id: <160435573881.22617.7608722408040392444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgross
-repo: pub/scm/linux/kernel/git/xen/tip
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/for-linus-5.5a-rc1-tag
-    old: 0000000000000000000000000000000000000000
-    new: 758775fd269d5ea65a8b3f5d01a37b838f0195fc
+  - ref: refs/heads/watchdog-next
+    old: ef232268998551a5871f335305fd23c7a7be07bd
+    new: 5e010e8f709f4eee775a495cbc695ea74517cbad
