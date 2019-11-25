@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Mon, 25 Nov 2019 10:26:22 -0000
-Message-Id: <160435574355.22617.9957215167704627760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 25 Nov 2019 10:26:42 -0000
+Message-Id: <160435574364.22617.17930954156753669859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/notes/signatures/tar
-    old: ca8f4900fb03081d3b317765e9858cd36ff121c8
-    new: 3e1b521a6b550103846130702a1197033c2be20f
+  - ref: refs/heads/core-objtool-for-linus
+    old: f73b3cc39c84220e6dccd463b5c8279b03514646
+    new: 700c1018b86d0d4b3f1f2d459708c0cdf42b521d
