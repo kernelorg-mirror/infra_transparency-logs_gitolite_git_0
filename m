@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 25 Nov 2019 07:45:34 -0000
-Message-Id: <160435574013.22617.14804857940968544312@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
+Date: Mon, 25 Nov 2019 07:45:41 -0000
+Message-Id: <160435574019.22617.11712545784668794881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/bpf
 changes:
-  - ref: refs/heads/ras-core-for-linus
-    old: b6ff24f7b5101101ff897dfdde3f37924e676bc2
-    new: f6656208f04e5b3804054008eba4bf7170f4c841
+  - ref: refs/heads/pr/bpf-tail-call-rebased5
+    old: fa34c96bc8d4aa2c08aaaf437273d9ef101a58ce
+    new: 0000000000000000000000000000000000000000
