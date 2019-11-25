@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 25 Nov 2019 13:13:45 -0000
-Message-Id: <160435574800.22617.4012267794448080813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 25 Nov 2019 13:17:54 -0000
+Message-Id: <160435574808.22617.4808317277046993069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/regulator-v5.5
-    old: 0000000000000000000000000000000000000000
-    new: bbc85b4bc79b9ce0ddcbc9b2f51bbad3a613baf4
+  - ref: refs/heads/x86-boot-for-linus
+    old: d5a1baddf1585885868cbab55989401fb97118c6
+    new: b3c72fc9a78e74161f9d05ef7191706060628f8c
