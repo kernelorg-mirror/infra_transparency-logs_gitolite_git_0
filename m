@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 26 Nov 2019 22:25:30 -0000
-Message-Id: <160435577769.22617.7355188984146890948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Tue, 26 Nov 2019 22:28:35 -0000
+Message-Id: <160435577777.22617.15603095712476280751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/tags/afs-next-20191126
-    old: 0000000000000000000000000000000000000000
-    new: c39a9d9029dec4e14886c38d4a839604ac87eb21
+  - ref: refs/heads/rtc-next
+    old: 32c4d9e8a4eb286674dc1a3b93d51d791c7f645e
+    new: e9d4402b0fc87cac5981735d55f5b3715b7df765
