@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Tue, 26 Nov 2019 19:56:34 -0000
-Message-Id: <160435577527.22617.5069822027080708687@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 26 Nov 2019 20:02:14 -0000
+Message-Id: <160435577537.22617.3907256901027176603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/y2038-v4l2-v5
-    old: 5e52525a71ac2372f97dd99935f5dcd4094e68c0
-    new: 7d75b664934367100dd92e930edfa31b9026e701
+  - ref: refs/heads/master
+    old: ab851d49f6bfc781edd8bd44c72ec1e49211670b
+    new: 2be7d348fe924f0c5583c6a805bd42cecda93104
