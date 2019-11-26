@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/misc-tests
-Date: Tue, 26 Nov 2019 20:34:24 -0000
-Message-Id: <160435577579.22617.13087325189011001815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 26 Nov 2019 20:35:08 -0000
+Message-Id: <160435577589.22617.2904078837543907876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/misc-tests
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: cb7f9f0592f8a75949919618f3b74121b3fc1a4a
-    new: 47c81ffebffd1d03f3ed2e990e6d3e553dfcf3d4
+  - ref: refs/heads/x86/urgent
+    old: a39047791795cf5c932bd59670748d1e6ecb4605
+    new: 2be7d348fe924f0c5583c6a805bd42cecda93104
