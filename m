@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Tue, 26 Nov 2019 13:38:59 -0000
-Message-Id: <160435576864.22617.5271792263919377553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
+Date: Tue, 26 Nov 2019 13:50:35 -0000
+Message-Id: <160435576875.22617.1184907937182827874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: jeyu
+repo: pub/scm/linux/kernel/git/jeyu/linux
 changes:
-  - ref: refs/heads/master
-    old: 4d856f72c10ecb060868ed10ff1b1453943fc6c8
-    new: be2eca94d144e3ffed565c483a58ecc76a869c98
-  - ref: refs/tags/media/v5.5-1
-    old: 0000000000000000000000000000000000000000
-    new: 016d80a05168ee09a49e815582d98fa8de9ac25b
+  - ref: refs/heads/modules-ld-ams
+    old: 688e53eb9774a7033a759c73fbbab799816a05b3
+    new: 2684083cc3d646b9b99277a9426f84f3fcf331df
