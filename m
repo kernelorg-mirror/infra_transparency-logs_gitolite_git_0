@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 27 Nov 2019 17:37:11 -0000
-Message-Id: <160435579391.22617.18226908914697343752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Wed, 27 Nov 2019 18:28:19 -0000
+Message-Id: <160435579402.22617.1090983036528858745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/testing
-    old: 927e434833d86f1615f2460cd349c737f21028a5
-    new: d46617d036dfeee951fcefbd19738ebadc395698
+  - ref: refs/heads/mips-fixes
+    old: 3b1313eb32c499d46dc4c3e896d19d9564c879c4
+    new: 87f67cc4c7b81273fd1d9f775192eeb3124562f9
