@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 27 Nov 2019 22:08:31 -0000
-Message-Id: <160435580087.22617.8198502599073856041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/pacrunner
+Date: Wed, 27 Nov 2019 22:24:26 -0000
+Message-Id: <160435580097.22617.4969077354633643252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: holtmann
-repo: pub/scm/network/wireless/iwd
+repo: pub/scm/network/connman/pacrunner
 changes:
-  - ref: refs/tags/1.2
-    old: 0000000000000000000000000000000000000000
-    new: 683efd058f251a633951d85211a898dd793f232d
+  - ref: refs/heads/master
+    old: 9516050bf92677fc1edbadc810399f845a01226a
+    new: 6f2ba9396ead9909c9f427651ee005834fbd05a8
