@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Wed, 27 Nov 2019 08:20:26 -0000
-Message-Id: <160435578366.22617.6553923632657290973@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Wed, 27 Nov 2019 08:36:28 -0000
+Message-Id: <160435578374.22617.18406225902261239748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/v1.4.x
-    old: f08b9ee70cd2758e30fbe56d6674e9406e7ce5c1
-    new: 07507f3a177129fa36935223914c3a4398faa26e
+  - ref: refs/heads/for-next
+    old: 0fba83d2bb15f5ad6e099e6f108baacf3c5acab7
+    new: 8d66fcb7488486bf144eab852e87e03a45e0fd3a
