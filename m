@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 27 Nov 2019 10:02:52 -0000
-Message-Id: <160435578486.22617.10183517477968050471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 27 Nov 2019 10:24:32 -0000
+Message-Id: <160435578493.22617.5831384988723592075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/next
-    old: 34dc348eaf04483f062911e310f14c9f4e8ddf1e
-    new: 4c06f74957d0027020eef153d97dee920a60fbb8
-  - ref: refs/heads/pu
-    old: 28de5786e631095b76bbdbda51d874e6bee6cb70
-    new: 615d7ca42696aa23147948d7b01ca7c56fed05d5
+  - ref: refs/heads/WIP.x86/mm
+    old: a74019557d1d68603e2380278a096a15d3b59ca7
+    new: 359ff69a8a7650afcca96e27b2b73aba2d780147
+  - ref: refs/heads/perf/urgent
+    old: c2da5bdc66a377f0b82ee959f19f5a6774706b83
+    new: 405b45376de90b3027aaf8c4de035c6bb721fa7e
+  - ref: refs/heads/x86/urgent
+    old: 56f2ab41b652251f336a0f471b1033afeaedd161
+    new: 3e1b43586eae232157ca70e905cece0297f17bfd
