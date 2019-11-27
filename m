@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 27 Nov 2019 19:48:13 -0000
-Message-Id: <160435579825.22617.5287691959983181721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 27 Nov 2019 19:57:46 -0000
+Message-Id: <160435579833.22617.16761293274482583021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/debugfs_remove_return_value
-    old: 1cd84350b0b8f090682633c743d97625c45c63a0
-    new: 28a3dd1100361029bc0eac1d0c729bd06891ff93
+  - ref: refs/heads/master
+    old: 5d05aa4a3e664060f201903c90419b19188640ea
+    new: da99326537af73556413a7a1d52b353a8c9f51f1
