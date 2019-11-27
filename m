@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
-Date: Wed, 27 Nov 2019 23:35:36 -0000
-Message-Id: <160435580233.22617.9289051823505883314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Wed, 27 Nov 2019 23:37:20 -0000
+Message-Id: <160435580246.22617.14362615042015263673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/zanussi/linux-trace
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/ftrace/synth-event-gen-v1
-    old: f0c4b379f4cb87fbff65831f0736c5ef2d9972da
-    new: 2ff70c27250d27ac47255413274f9d9ebe735f6c
+  - ref: refs/heads/master
+    old: b167191e2a851cb2e4c6ef8b91c83ff73ef41872
+    new: bac139a846697b290c74fefd6af54a9e192de315
