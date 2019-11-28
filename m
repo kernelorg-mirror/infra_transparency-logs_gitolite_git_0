@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 28 Nov 2019 16:23:36 -0000
-Message-Id: <160435581375.22617.3292878296613002819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 28 Nov 2019 16:28:02 -0000
+Message-Id: <160435581385.22617.11345251583529413662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: dbbfd9a67f080443236a34b5f2c5bd58927e3ea9
-    new: 8dcea9c5fa0575effef1f3b1e5dfce264fc8dab8
+  - ref: refs/heads/gmsl/dev
+    old: b7509562d3ffa116e74522abfbdf2d75f6aaba28
+    new: 01c61f2df5d4db5bedbef75a11e7446163251cc9
