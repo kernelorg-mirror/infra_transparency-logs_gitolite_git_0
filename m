@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 28 Nov 2019 14:57:52 -0000
-Message-Id: <160435581282.22617.8452475373204030535@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 28 Nov 2019 15:00:05 -0000
+Message-Id: <160435581293.22617.17107133350837737183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/next
-    old: 822a43f978442bcfa7e7efae32be79f5962279a8
-    new: 7e124c40517218e079e580909de2652bddb60ff5
+  - ref: refs/heads/master
+    old: 61c41044ba0ee2bffcf7c55e35371ffa0aae2b8c
+    new: e7e3a771db096c06c95dcb320c7b607182a28714
