@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 28 Nov 2019 02:52:06 -0000
-Message-Id: <160435580423.22617.10042471479682477508@gitolite.kernel.org>
+Date: Thu, 28 Nov 2019 02:56:19 -0000
+Message-Id: <160435580435.22617.14988406765475266526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/for-next
-    old: 2911edb653b9c64e0aad461f308cae8ce030eb7b
-    new: 8feb4732ff9f2732354b44c4418569974e2f949c
-  - ref: refs/heads/xfs-5.5-merge
-    old: 2911edb653b9c64e0aad461f308cae8ce030eb7b
-    new: 8feb4732ff9f2732354b44c4418569974e2f949c
-  - ref: refs/tags/xfs-5.5-merge-16
+  - ref: refs/heads/iomap-5.5-merge
+    old: 419e9c38aa075ed0cd3c13d47e15954b686bcdb6
+    new: fb05013b88a98f7844f0a99485fc1366f0043334
+  - ref: refs/heads/iomap-for-next
+    old: 419e9c38aa075ed0cd3c13d47e15954b686bcdb6
+    new: fb05013b88a98f7844f0a99485fc1366f0043334
+  - ref: refs/tags/iomap-5.5-merge-12
     old: 0000000000000000000000000000000000000000
-    new: 05ea43d1fbf1a67c57aa8b2b6dccb790982cc87b
+    new: c9dc23b87f3b93e78a993adf9a1979f78854b817
