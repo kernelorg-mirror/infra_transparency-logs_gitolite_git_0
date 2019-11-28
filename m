@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Thu, 28 Nov 2019 11:16:10 -0000
-Message-Id: <160435580996.22617.8677193785049886257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 28 Nov 2019 12:20:37 -0000
+Message-Id: <160435581006.22617.8644148070103015657@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/linux-4.4.y-cip
-    old: dd2f947835540223b221338a93542e733d9fdaad
-    new: 9ea0fbe980922ab03294273517139f2acc743a78
+  - ref: refs/heads/rdma-next
+    old: 0e36745c575060d77d9cbe1fc70fe52509d98ea6
+    new: 19341d446ad61b7bcb4846b33c40b377754a324c
+  - ref: refs/heads/rdma-rc
+    old: 9e3d5271c5ef9a9dfeab0af104059a8308592e89
+    new: 219d54332a09e8d8741c1e1982f5eae56099de85
+  - ref: refs/heads/testing/rdma-next
+    old: f2195796cf389cca44bfa84ada7634ece2d58823
+    new: 17b2ffd04c454014aec65b88a916bef38cd37799
+  - ref: refs/heads/testing/rdma-rc
+    old: acf7f7e3b85bac44cf109647cc81e48e0671cc59
+    new: 219d54332a09e8d8741c1e1982f5eae56099de85
