@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Thu, 28 Nov 2019 14:32:32 -0000
-Message-Id: <160435581184.22617.4849614748918102897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Thu, 28 Nov 2019 14:46:14 -0000
+Message-Id: <160435581195.22617.1612030009658859357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/tags/mfd-next-5.5
-    old: 0000000000000000000000000000000000000000
-    new: 0c9c2f89b44a8f85d681f70968353f9a96e181b0
+  - ref: refs/heads/pci/dwc
+    old: 85bc88c718ff4a4b462942fb4269ab3c1185e5ca
+    new: 1137e61dcb99f7f8b54e77ed83f68b5b485a3e34
