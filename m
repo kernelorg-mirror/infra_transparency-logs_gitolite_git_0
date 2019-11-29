@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/ubifs
-Date: Fri, 29 Nov 2019 10:32:25 -0000
-Message-Id: <160435582447.22617.17045225400050799135@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Fri, 29 Nov 2019 10:32:50 -0000
+Message-Id: <160435582458.22617.2743426311972768299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/ubifs
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/next
-    old: f9c34bb529975fe9f85b870a80c53a83a3c5a182
-    new: 6e78c01fde9023e0701f3af880c1fd9de6e4e8e3
+  - ref: refs/heads/linux-4.14.y
+    old: 9879e86b37d8b3865361787e38103f2cce314ab1
+    new: 36dea990ac35ede053b2c69d91cc480b19fbb7dd
