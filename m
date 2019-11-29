@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Fri, 29 Nov 2019 11:35:10 -0000
-Message-Id: <160435582616.22617.17116495826226289677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Fri, 29 Nov 2019 11:40:22 -0000
+Message-Id: <160435582627.22617.16767878261291569172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/tags/fsnotify_for_v5.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3e2242e311c6ad780f0a066146663db3a989f874
+  - ref: refs/tags/powerpc-5.5-1
+    old: 7daecfa9d9e88aed1932d192727896b5ccd04020
+    new: 5f237f1d1e3a5c7be8b357b6826c0f871bb3241e
