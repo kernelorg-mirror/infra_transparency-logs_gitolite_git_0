@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/qemu
-Date: Sun, 01 Dec 2019 12:01:18 -0000
-Message-Id: <160435585081.22617.18060605558937607475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Sun, 01 Dec 2019 13:29:22 -0000
+Message-Id: <160435585087.22617.17800363074645660004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/qemu
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/fixes/el2_traps
-    old: 629c815f992d348457cf8745828daa63fcb5224c
-    new: 02b7b7564ea6ccee13316150045fc871704cdd50
+  - ref: refs/heads/mcp25xxfd-rpi
+    old: 0000000000000000000000000000000000000000
+    new: c1c2c1e6596700b7cddfdf4f78ea70a71a98b0a3
