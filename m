@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Sun, 01 Dec 2019 01:05:08 -0000
-Message-Id: <160435584958.22617.14895158378194414889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 01 Dec 2019 01:38:20 -0000
+Message-Id: <160435584968.22617.9753814756734063126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/erofs-pending
-    old: 3dcb5fa23e16ef50b09e7a56b47d8e4c04ca09c0
-    new: 219d54332a09e8d8741c1e1982f5eae56099de85
+  - ref: refs/heads/master
+    old: 0dd0c8f7db036b9aa61b70fa9fac423493cd5d17
+    new: b94ae8ad9fe79da61231999f347f79645b909bda
