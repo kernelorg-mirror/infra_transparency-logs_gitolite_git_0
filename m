@@ -1,22 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Sun, 01 Dec 2019 15:09:24 -0000
-Message-Id: <160435585143.22617.6993124542474671431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Sun, 01 Dec 2019 16:23:46 -0000
+Message-Id: <160435585154.22617.10792517971727971158@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/queue/4.19
-    old: a285a1399e78d0a3475b0437e41394e0d5199a23
-    new: d6235d00cbb31162f9ae29b1de13198e2a072cf8
-  - ref: refs/heads/queue/4.4
-    old: 815efabf3d4da361791085b07f375ae799ca8ca4
-    new: f18b8c4553bbe95fb19f9d74afeea8eb6e7629df
-  - ref: refs/heads/queue/4.9
-    old: 03f35e1396797fc2ff118313166b9ddb543112f6
-    new: 03ccd2728df7360846826be8c72111c0f9c48260
+  - ref: refs/heads/queue-4.14
+    old: d8bb4ab519a3e8943d4224932a2b721e8161b2b4
+    new: 3a3b9df81a3eb800a1e35cb19edadf8f908ae106
+  - ref: refs/heads/queue-4.19
+    old: 2a95073ead157b0906379fa0820dda1e196518f9
+    new: 40bf93282e1af37607d66d8726f72807e4a5813d
+  - ref: refs/heads/queue-4.4
+    old: 697470f88964704ae92023f8c05a805012119e32
+    new: f2d15dee3c98df2bf315aab121c49a4bbdea237b
+  - ref: refs/heads/queue-4.9
+    old: b407e138a038fce637f1b483656d2a35ad744dee
+    new: 1c8f4ab999574b48ee3d48d532872048c39acd93
+  - ref: refs/heads/queue-5.3
+    old: 39a7d44b1f2811fef7028f6230fa832c610815dc
+    new: 3e0fcec1d45fde38a5580febeefd6a96e3207f47
+  - ref: refs/heads/queue-5.4
+    old: fe842fadd9048d968047fd5bfda6292dd0ef9c39
+    new: 2a3d58dd9b21dc32b041dcf14d78c45abefc7ef6
