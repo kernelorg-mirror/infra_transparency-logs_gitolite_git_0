@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 02 Dec 2019 17:53:26 -0000
-Message-Id: <160435586599.22617.3459568921390193097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 02 Dec 2019 18:19:55 -0000
+Message-Id: <160435586609.22617.12156659202387239737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/for-linux-next
-    old: 596cf45cbf6e4fa7bcb0df33e373a7d062b644b5
-    new: ec28b2def7478ec82282bf223919fd579e06890b
+  - ref: refs/heads/master
+    old: f99a92c6946ad70187a4e6a4d990812c5da89079
+    new: 88f34aa88759661b87e62cebb013229f3767a11d
