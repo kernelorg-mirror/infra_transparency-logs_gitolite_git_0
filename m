@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Mon, 02 Dec 2019 00:56:06 -0000
-Message-Id: <160435585436.22617.7742709114361157635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 02 Dec 2019 01:15:42 -0000
+Message-Id: <160435585447.22617.1599287537993209026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/devfreq-testing
-    old: c91d2f8bcd6c70d4b540413df8405ed64fa6fa99
-    new: 1307dbd48c49f4850c3c184d9775afd29ac54a2a
+  - ref: refs/heads/fixes
+    old: 3e5aeec0e267d4422a4e740ce723549a3098a4d1
+    new: 2fa6b1e01a9b1a54769c394f06cd72c3d12a2d48
