@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 02 Dec 2019 12:19:44 -0000
-Message-Id: <160435585966.22617.13205253941263269407@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 02 Dec 2019 12:25:49 -0000
+Message-Id: <160435585976.22617.18412558150058714763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/f29
-    old: bdbaace5784167c247cd5e5a8500fe90f6fe1ea1
-    new: e787a4bd0d638fa32035fc3876c7a5081512b992
-  - ref: refs/tags/kernel-5.3.13-100.fc29
-    old: 0000000000000000000000000000000000000000
-    new: e787a4bd0d638fa32035fc3876c7a5081512b992
+  - ref: refs/heads/irq/irqchip-next
+    old: 53883fddea2cfbb2f3ef0fe5c9e023718548969b
+    new: b5daefbc2bfe38e156f84817d63a486b9190cdb0
