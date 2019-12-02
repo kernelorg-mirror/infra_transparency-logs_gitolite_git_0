@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Mon, 02 Dec 2019 21:14:36 -0000
-Message-Id: <160435586942.22617.4116945390967810046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Mon, 02 Dec 2019 21:19:02 -0000
+Message-Id: <160435586949.22617.4092964813483875054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
   - ref: refs/heads/master
-    old: b3c424eb6a1a3c485de64619418a471dee6ce849
-    new: 040b5cfbcefa263ccf2c118c4938308606bb7ed8
+    old: 761e3bd9f5e3aafa95ad3ae50a637dc67c8774f0
+    new: 027c099fd1a31fb3815e592de75d0791a22353b4
