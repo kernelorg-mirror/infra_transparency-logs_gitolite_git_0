@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Tue, 03 Dec 2019 12:30:45 -0000
-Message-Id: <160435588044.22617.1331253856754602300@gitolite.kernel.org>
+Date: Tue, 03 Dec 2019 12:51:19 -0000
+Message-Id: <160435588051.22617.16541473212645294893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,33 +11,6 @@ service: git-receive-pack
 user: pavel
 repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/tags/4.4.201-cip39-rt26-rebase
+  - ref: refs/tags/4.4.201-cip39-rt26
     old: 0000000000000000000000000000000000000000
-    new: a1822f01c4bd56bba3a9e9869df6136278c81f76
-  - ref: refs/tags/v4.19.81
-    old: 0000000000000000000000000000000000000000
-    new: a060989190bfba541fbc520dc48a00233344d24d
-  - ref: refs/tags/v4.19.83
-    old: 0000000000000000000000000000000000000000
-    new: 73a8713c02013d2db5600f12a769b0b2544ccc3c
-  - ref: refs/tags/v4.19.84
-    old: 0000000000000000000000000000000000000000
-    new: ac760c18b3b33e2095080463269367cd4c55e747
-  - ref: refs/tags/v4.4.197
-    old: 0000000000000000000000000000000000000000
-    new: d6b047d2a84dfbe2db7ac8b5153d85f327a9236a
-  - ref: refs/tags/v4.4.198
-    old: 0000000000000000000000000000000000000000
-    new: 78c181f0d8fb4af2af865685da77d08ceb7e5b3e
-  - ref: refs/tags/v4.4.200
-    old: 0000000000000000000000000000000000000000
-    new: 1a9ca978227942104bede71adac731486e5b5566
-  - ref: refs/tags/v4.4.200-rt188
-    old: 0000000000000000000000000000000000000000
-    new: 57f7cd317d09480392fd02dac1ba0687c648c2df
-  - ref: refs/tags/v4.4.201
-    old: 0000000000000000000000000000000000000000
-    new: 5107e2d334f03123d243164927b8f027b61a9add
-  - ref: refs/tags/v4.4.201-rt189
-    old: 0000000000000000000000000000000000000000
-    new: 6185595b6987a32ced5a9a9b5c83d36a54070c27
+    new: fc6e78cdbb1e7d841bd8fdd752176e4be6d89e01
