@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 03 Dec 2019 13:19:16 -0000
-Message-Id: <160435588059.22617.3858672916080598787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Tue, 03 Dec 2019 13:32:34 -0000
+Message-Id: <160435588067.22617.8627529224740811706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/taskstats_syzbot
-    old: 6cfde11e42d7955c935623166d3aed78bd43fdd5
-    new: 0f3af5f391aa2e33a455164c45677fbd28b2e152
+  - ref: refs/heads/linux-4.19.y-cip-rt
+    old: 09df861aa89a71a0a1733328cef97dcc5e965371
+    new: 52dd9bdfd39789e499e3e5b0caddcb5d12bb422f
