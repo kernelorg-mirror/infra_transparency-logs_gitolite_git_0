@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 03 Dec 2019 12:09:03 -0000
-Message-Id: <160435587926.22617.5045170991484049119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 03 Dec 2019 12:17:33 -0000
+Message-Id: <160435587934.22617.2912140438921483268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gor
-repo: pub/scm/linux/kernel/git/s390/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/s390-5.5-2
+  - ref: refs/tags/v4.13
     old: 0000000000000000000000000000000000000000
-    new: 787f27bf3eb44346089201a047307eab75f31f97
+    new: 269e8c00ebbf99adfc6a60af813dc43a378e7c06
