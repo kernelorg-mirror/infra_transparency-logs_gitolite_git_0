@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 03 Dec 2019 10:22:22 -0000
-Message-Id: <160435587798.22617.15216874453840136696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jdelvare/staging
+Date: Tue, 03 Dec 2019 10:22:28 -0000
+Message-Id: <160435587808.22617.4897420166222637232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: jdelvare
+repo: pub/scm/linux/kernel/git/jdelvare/staging
 changes:
+  - ref: refs/heads/dmi-for-linus
+    old: 81dde26de9c08bb04c4962a15608778aaffb3cf9
+    new: 7c2378800cf7ac87e2663afa7f39d102871f0c28
   - ref: refs/heads/master
-    old: 673ec5441c80a721def34b4baa601dc30d8e1e0c
-    new: ab589bcde70abc7c6ec711e32c119126dc175468
+    old: 4f5cafb5cb8471e54afdc9054d973535614f7675
+    new: 76bb8b05960c3d1668e6bee7624ed886cbd135ba
