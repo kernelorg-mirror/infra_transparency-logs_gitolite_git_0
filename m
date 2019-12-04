@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 04 Dec 2019 15:46:52 -0000
-Message-Id: <160435590427.22617.4851398807364847425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 04 Dec 2019 16:01:57 -0000
+Message-Id: <160435590438.22617.890548297547892119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: baac573ecfb6890fe1ab2d046e1fb4039c60bb1c
-    new: f6591e69fa5da8531b6346921a6a9a93c04b4977
+  - ref: refs/heads/arm64-v4.14-backport++-v2
+    old: 0000000000000000000000000000000000000000
+    new: 18a6bc4944eb4fde1eded9cb5fc2c56bdf363562
