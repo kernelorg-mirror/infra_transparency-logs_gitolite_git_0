@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Wed, 04 Dec 2019 06:28:14 -0000
-Message-Id: <160435589562.22617.12176467630042308446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 04 Dec 2019 06:53:30 -0000
+Message-Id: <160435589571.22617.6795184680753295119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/master
-    old: 9f86aff444f4df9d5b12a8013ffb136562009631
-    new: c40aeb60b47a56e3d4d3aebb6fffff2117f8c9eb
+  - ref: refs/heads/master-pending
+    old: ac7863f252b8337d67ec52cb2995743a703609eb
+    new: 06c49466a6a94cb91bcfc3a5344752210ba81a1c
+  - ref: refs/heads/pending
+    old: 192166269ac17a2fe2e33d8f66df39ce6e5b3e74
+    new: ea9394053726e016125a184314b62864d296ea32
