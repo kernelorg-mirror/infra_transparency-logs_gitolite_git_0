@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
-Date: Wed, 04 Dec 2019 00:07:51 -0000
-Message-Id: <160435589511.22617.1260129602029441405@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Wed, 04 Dec 2019 00:18:27 -0000
+Message-Id: <160435589518.22617.16195812302282697920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/zanussi/linux-trace
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/ftrace/synth-event-gen-v1
-    old: 1a8d0f82d9f56c89a7f5b7b76fce1e1910bd7a52
-    new: d98d8dc6df0b37f7222264dc5143b86c706f64e5
+  - ref: refs/heads/master
+    old: f49aa1de98363b6c5fba4637678d6b0ba3d18065
+    new: 63de37476ebd1e9bab6a9e17186dc5aa1da9ea99
