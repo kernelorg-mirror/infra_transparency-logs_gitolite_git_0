@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Wed, 04 Dec 2019 09:33:27 -0000
-Message-Id: <160435589713.22617.1094410599595068737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 04 Dec 2019 09:39:35 -0000
+Message-Id: <160435589720.22617.10268619638408560767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/v5.2.21-rt14
-    old: 0000000000000000000000000000000000000000
-    new: cc78cf792e61bfac7c1324209ff9a4ea8bc5c5d1
-  - ref: refs/tags/v5.2.21-rt14-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 4d541f51cc296575fbf9c52d61986f2f70e97cc4
+  - ref: refs/heads/perf/core
+    old: 15b3904f8e884e0d34d5f09906cf6526d0b889a2
+    new: f4f41208afdbb4810cdd2653978700e78e58c17b
