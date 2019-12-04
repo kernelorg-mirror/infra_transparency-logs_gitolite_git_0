@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Wed, 04 Dec 2019 23:30:05 -0000
-Message-Id: <160435590881.22617.868926408888356706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Wed, 04 Dec 2019 23:48:17 -0000
+Message-Id: <160435590891.22617.15049284888124386654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/next-queue
-    old: f034d21f7153d0dc01296b84e7b0dc95b0d9aa89
-    new: ad8ca3945bb085d0334a2ef1c4badba58798333d
+  - ref: refs/heads/linux-4.4.y-cip
+    old: 9ea0fbe980922ab03294273517139f2acc743a78
+    new: 7b4a8ef79c03cef43e188400eb6c659415fdceb1
