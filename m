@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 04 Dec 2019 16:01:57 -0000
-Message-Id: <160435590438.22617.890548297547892119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 04 Dec 2019 16:18:58 -0000
+Message-Id: <160435590447.22617.15486843418017672373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/arm64-v4.14-backport++-v2
+  - ref: refs/heads/ath11k-qca6390-bringup
     old: 0000000000000000000000000000000000000000
-    new: 18a6bc4944eb4fde1eded9cb5fc2c56bdf363562
+    new: bab0fa0fb3a111df3eec9236f283ed3e22144ccd
