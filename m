@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Wed, 04 Dec 2019 15:14:21 -0000
-Message-Id: <160435590333.22617.6573238812348926157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 04 Dec 2019 15:14:29 -0000
+Message-Id: <160435590344.22617.17573884636936437768@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/stm32-next
-    old: 90828ddbe7b1479303514ab89f5bf797173d3787
-    new: 9c3481b4ffe50123f1c9cadbe516a038704502db
+  - ref: refs/heads/arm32-decompressor-cp15
+    old: d74700d3bce173ff20ced61b3065092f3e7289f7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arm32-v4.4-backport
+    old: 1bab5c272e39fe0e37390b99ea82f8a5961ca2ca
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arm32-v4.4-backport-v2
+    old: 321dfeaafc33b044448e2012676ddcece4245cc7
+    new: 0000000000000000000000000000000000000000
