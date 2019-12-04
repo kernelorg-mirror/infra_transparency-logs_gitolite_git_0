@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Wed, 04 Dec 2019 15:28:11 -0000
-Message-Id: <160435590353.22617.18110069660193962546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 04 Dec 2019 15:34:59 -0000
+Message-Id: <160435590363.22617.6983114699612061109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for-next
-    old: e6b998ab62be29eb244fdb0fa41dcb5a8ad065f2
-    new: f9bbb68233aa5bd5ef238bd3532fddf92fa1b53c
+  - ref: refs/heads/master
+    old: 31f4f5b495a62c9a8b15b1c3581acd5efeb9af8c
+    new: 63de37476ebd1e9bab6a9e17186dc5aa1da9ea99
