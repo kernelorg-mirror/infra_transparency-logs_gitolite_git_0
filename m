@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 05 Dec 2019 12:22:55 -0000
-Message-Id: <160435591741.22617.2942275488123892545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Thu, 05 Dec 2019 12:30:18 -0000
+Message-Id: <160435591751.22617.3734897505703424887@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/fixes
-    old: fed23c5829ecab4ddc712d7b0046e59610ca3ba4
-    new: 2f13437b8917627119d163d62f73e7a78a92303a
+  - ref: refs/heads/testing
+    old: 997a2bce56377454c084529dfdfb7864b777c8f6
+    new: 9c53a007ef3c4ded17197463d9ef45a37d6e6b41
