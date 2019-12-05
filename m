@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Thu, 05 Dec 2019 12:30:18 -0000
-Message-Id: <160435591751.22617.3734897505703424887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ipvsadm/ipvsadm
+Date: Thu, 05 Dec 2019 12:40:37 -0000
+Message-Id: <160435591758.22617.4300099988714586728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: hawk
+repo: pub/scm/utils/kernel/ipvsadm/ipvsadm
 changes:
-  - ref: refs/heads/testing
-    old: 997a2bce56377454c084529dfdfb7864b777c8f6
-    new: 9c53a007ef3c4ded17197463d9ef45a37d6e6b41
+  - ref: refs/heads/master
+    old: 4a72198e7a3f9f275ff5752a4d9c32c34be3b4f7
+    new: e904a8cd1d77129b5a97a3cb9caa72e31b772672
