@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 05 Dec 2019 02:00:16 -0000
-Message-Id: <160435591008.22617.15518949707581326284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
+Date: Thu, 05 Dec 2019 02:01:23 -0000
+Message-Id: <160435591018.22617.2295981202668317818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf
 changes:
   - ref: refs/heads/master
-    old: 1a26c920717a24272e15b79b1455f3e99969a3ce
-    new: a284e11c371e446371675668d8c8120a27227339
-  - ref: refs/heads/next
-    old: 1a26c920717a24272e15b79b1455f3e99969a3ce
-    new: a284e11c371e446371675668d8c8120a27227339
+    old: 6bf6affe18dafea6ef12036001162ac7f2dbf738
+    new: ef8c84effce3c7a0b8196fcda8f430c815ab511c
