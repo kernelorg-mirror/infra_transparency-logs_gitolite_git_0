@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 05 Dec 2019 03:19:15 -0000
-Message-Id: <160435591045.22617.7499268053962613586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 05 Dec 2019 03:31:18 -0000
+Message-Id: <160435591054.22617.10281520433866777849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: c7c32c43e831640996f86998452681ff54d17dfb
-    new: 282ffdf30a3edfb1ab6873cc7f4dc71e9c7afa31
-  - ref: refs/tags/next-20191205
-    old: 0000000000000000000000000000000000000000
-    new: dfefbc2ce6051dcb54091dedc8a986490088d271
+    old: aedc0650f9135f3b92b39cbed1a8fe98d8088825
+    new: 2f13437b8917627119d163d62f73e7a78a92303a
