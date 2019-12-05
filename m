@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Thu, 05 Dec 2019 17:03:51 -0000
-Message-Id: <160435592433.22617.1481561284456906349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 05 Dec 2019 17:14:44 -0000
+Message-Id: <160435592440.22617.7248330433508142315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/misc-next
-    old: 84981a5ea620f357473d2f473010a02991565dd8
-    new: 45a975220d01813e9b3fdeefff2722de2c0254a5
+  - ref: refs/heads/ceph-async-dirops
+    old: f8dc8cee8eefc38756a5e38174f4c63b1d14516a
+    new: 9a019b5717e6c9f2f29d3df1e37ad81c6d83f77a
