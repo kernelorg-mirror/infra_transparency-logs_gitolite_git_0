@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 05 Dec 2019 10:51:44 -0000
-Message-Id: <160435591571.22617.5067274490607686529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ipvsadm/ipvsadm
+Date: Thu, 05 Dec 2019 11:27:05 -0000
+Message-Id: <160435591582.22617.5970373630567152680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: hawk
+repo: pub/scm/utils/kernel/ipvsadm/ipvsadm
 changes:
   - ref: refs/heads/master
-    old: 1a59e5f1b3d19f81f2acb44197f64cad1fabf620
-    new: 5eb87fb6497e4d25f8d47ef934dbedafdfb8fb81
-  - ref: refs/notes/signatures/tar
-    old: b5768d2d5dcf384c9024127640b858ba5048145f
-    new: 3a7cdf0a90dda6d381e85c09a681be129be9b860
+    old: 0c7a7fcaa12414014af9eeccf6274d9fe8315079
+    new: 4a72198e7a3f9f275ff5752a4d9c32c34be3b4f7
