@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 05 Dec 2019 09:22:42 -0000
-Message-Id: <160435591487.22617.8938410764847588863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Thu, 05 Dec 2019 09:27:16 -0000
+Message-Id: <160435591497.22617.15291769533103323970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/wip-bitlocker
-    old: d39cf921d0d5b32ed11d55c98c16e7868b7acc7c
-    new: 202eabb4b826229df44f093f0cd68e6b52843c4a
+  - ref: refs/heads/urgent
+    old: 8a1022da89857a21556eb04f53d281eda94ef02d
+    new: bf5d42ad163455bc6981d2d57cbd94148fd67c69
