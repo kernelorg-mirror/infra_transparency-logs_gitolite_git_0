@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Thu, 05 Dec 2019 19:02:24 -0000
-Message-Id: <160435592563.22617.6436318117100570402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 05 Dec 2019 19:18:00 -0000
+Message-Id: <160435592573.22617.16524646210905900274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/gfs2-for-5.5
-    old: ff70eb88f6041ed5a6403d09043f11f3438e63de
-    new: 026da106374c5bd4dc02cc55f28e691878004700
+  - ref: refs/tags/perf-urgent-for-mingo-5.5-20191205
+    old: 0000000000000000000000000000000000000000
+    new: 5bd998dbaa8ae3446e090030f08c329e733ded67
