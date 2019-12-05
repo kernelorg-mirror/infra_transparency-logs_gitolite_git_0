@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 05 Dec 2019 07:58:19 -0000
-Message-Id: <160435591306.22617.16332231200637245320@gitolite.kernel.org>
+Date: Thu, 05 Dec 2019 07:58:45 -0000
+Message-Id: <160435591313.22617.16120670333118341110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/master
+  - ref: refs/heads/tty-linus
     old: 388c645a33a739bb96aa5ffe283ec68786ea7890
     new: 2f13437b8917627119d163d62f73e7a78a92303a
