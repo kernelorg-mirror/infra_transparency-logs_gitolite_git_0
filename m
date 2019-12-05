@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 05 Dec 2019 21:02:16 -0000
-Message-Id: <160435592873.22617.4766031029170247359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 05 Dec 2019 21:09:23 -0000
+Message-Id: <160435592884.22617.12022073775901892752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/mlx5-fixes-2019-12-05
-    old: 552d2fbb9dccd0bdd68ace2d3c06db75ed253aea
-    new: 003a006f17a00873c81c2dac7b5d15930a2faded
+  - ref: refs/heads/dev
+    old: b33e3ecd5350a9dd15c0e7836848dcb487b63d20
+    new: 3a12dd1d7a76db03b1613f32beb28d4a4601a477
