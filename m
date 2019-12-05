@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/queue-3.18
-Date: Thu, 05 Dec 2019 14:53:51 -0000
-Message-Id: <160435592111.22617.14045264768869002177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Thu, 05 Dec 2019 15:06:02 -0000
+Message-Id: <160435592121.22617.10201108302236764374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/queue-3.18
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/master
-    old: b87eed736a64f03620edde637a7303f47c95c503
-    new: 5f47fbf7579c587e371e35a5a547d80278053c82
+  - ref: refs/tags/efi-urgent
+    old: fef6919ecc31bae260dc0f34168b40b7ce731a87
+    new: 9ae9f79207893049224b81c4fdfe90a3f71681ec
