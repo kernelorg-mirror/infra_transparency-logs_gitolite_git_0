@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Thu, 05 Dec 2019 12:20:41 -0000
-Message-Id: <160435591727.22617.17045144703293039661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Thu, 05 Dec 2019 12:22:06 -0000
+Message-Id: <160435591734.22617.17620441849956459750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/urgent
-    old: 23d9a4831020f0ce7525117f521ae407ba61e9b9
-    new: 93afe6258b5ae6bd32981f5249f7b0c1a32cde01
+  - ref: refs/heads/next
+    old: def7bd940f8cceb41ec3d1383acd8ab937056dcb
+    new: 2f13437b8917627119d163d62f73e7a78a92303a
