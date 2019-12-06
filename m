@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 06 Dec 2019 19:16:59 -0000
-Message-Id: <160435594248.22617.11486920704421096678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Fri, 06 Dec 2019 19:18:23 -0000
+Message-Id: <160435594255.22617.6946763770508818206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 976e3645923bdd2fe7893aae33fd7a21098bfb28
-    new: afbd65f5e71a37fc9f46cb3e867e141a65d6ec25
+  - ref: refs/heads/mips-fixes
+    old: a7effde99b6e8119b28c235eda5419c2e03b3089
+    new: 3721376d7d0205202e3411ccbf4d2234be7d1b3b
