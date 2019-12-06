@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 06 Dec 2019 12:10:28 -0000
-Message-Id: <160435593440.22617.837921654387470080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 06 Dec 2019 12:26:51 -0000
+Message-Id: <160435593446.22617.3375223363265566419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/powerpc-5.5-3
-    old: 0000000000000000000000000000000000000000
-    new: 2c122cc51741902ea9b2e9880cf244ce5fc92fa1
+  - ref: refs/heads/master
+    old: 2f13437b8917627119d163d62f73e7a78a92303a
+    new: b0d4beaa5a4b7d31070c41c2e50740304a3f1138
