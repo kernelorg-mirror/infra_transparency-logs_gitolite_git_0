@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 06 Dec 2019 16:11:05 -0000
-Message-Id: <160435594042.22617.4832676330211686514@gitolite.kernel.org>
+Date: Fri, 06 Dec 2019 16:15:21 -0000
+Message-Id: <160435594049.22617.9415252069323993202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: olof
 repo: pub/scm/linux/kernel/git/soc/soc
 changes:
   - ref: refs/heads/foo
-    old: 85fbf15bc9ac458f014fe70b38fa5773ee6aca9d
-    new: 361b0d286afea0d867537536977a695b5557d133
+    old: ba75082efc18ced6def42e8f85c494aa2578760e
+    new: 43fd4bd72c85c1e8dac0f23dce16f0277791dcdd
