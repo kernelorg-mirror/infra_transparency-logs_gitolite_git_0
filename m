@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Fri, 06 Dec 2019 10:00:04 -0000
-Message-Id: <160435593350.22617.17805793758448842761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
+Date: Fri, 06 Dec 2019 10:19:15 -0000
+Message-Id: <160435593361.22617.11547042274444056878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/linux-bcache
 changes:
-  - ref: refs/heads/for-next
-    old: b004f8e77cc01d793574d5c78a4807546d64f568
-    new: 20aaa2d8e1f3368923833239b9f1f31261703c87
+  - ref: refs/heads/zoned-dev
+    old: 014456f0624736ce4badb4b6c06a7cc71031b3b6
+    new: 0000000000000000000000000000000000000000
