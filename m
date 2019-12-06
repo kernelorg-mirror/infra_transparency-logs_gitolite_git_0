@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 06 Dec 2019 16:16:24 -0000
-Message-Id: <160435594068.22617.18166035699188066215@gitolite.kernel.org>
+Date: Fri, 06 Dec 2019 16:17:00 -0000
+Message-Id: <160435594078.22617.16364879659535741960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: olof
 repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/foo
-    old: 76bb8b05960c3d1668e6bee7624ed886cbd135ba
-    new: 2f13437b8917627119d163d62f73e7a78a92303a
+  - ref: refs/heads/arm/fixes
+    old: 336bab731be76a90291697e51d2aed0ad67d7cb5
+    new: 18977008f44c66bdd6d20bb432adf71372589303
