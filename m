@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 06 Dec 2019 16:45:09 -0000
-Message-Id: <160435594135.22617.10741461144198001045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Fri, 06 Dec 2019 16:45:38 -0000
+Message-Id: <160435594146.22617.13548723624861698860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/for-next
-    old: 9e8d5f064aa13ead0b6c92e337371d7a0530bb36
-    new: 059ab184c5e253b0f2badd0aa3cd71fb203a1022
+  - ref: refs/heads/fixes-togreg
+    old: 71b38525220ca57a1c6cccaf8a5cb38a2f2d3567
+    new: 230bc2827cdda75be66874bf36313304d83a2476
