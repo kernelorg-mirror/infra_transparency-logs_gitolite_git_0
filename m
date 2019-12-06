@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Fri, 06 Dec 2019 19:23:50 -0000
-Message-Id: <160435594273.22617.10415641585779911438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
+Date: Fri, 06 Dec 2019 19:28:26 -0000
+Message-Id: <160435594284.22617.4397617891432456847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: hubcap
+repo: pub/scm/linux/kernel/git/hubcap/linux
 changes:
-  - ref: refs/heads/master
-    old: d2556a48b7d65eb670fb0ce20e3f929bf9839a20
-    new: 738184d49167590395439ed677c93db8b58639ac
+  - ref: refs/tags/for-linus-5.5-ofs1
+    old: 0000000000000000000000000000000000000000
+    new: 025205af0f8886757ccbc5b0caead3c1c2a18af6
