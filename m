@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sat, 07 Dec 2019 13:33:38 -0000
-Message-Id: <160435594930.22617.2397733539620886512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Sat, 07 Dec 2019 13:55:41 -0000
+Message-Id: <160435594942.22617.16922055461514201689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: rzhang
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: fb683b5e3f53a73e761952735736180939a313df
-    new: 5944fcdd7eb0add713dd4b614377cb3ad97309b3
+  - ref: refs/tags/thermal-5.5-rc1-part2
+    old: 91ee226e0f03a4f72bf77e943d513c5f907f39ad
+    new: 0000000000000000000000000000000000000000
