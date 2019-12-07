@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Sat, 07 Dec 2019 16:27:23 -0000
-Message-Id: <160435595041.22617.14137468590217469165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Sat, 07 Dec 2019 17:11:19 -0000
+Message-Id: <160435595052.22617.14922557016833463187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/next
-    old: baccb03de041b1df5b063b37a322afd4d676d528
-    new: 8a369ecb1f2947cebb6252542e69a860a9dfda91
+  - ref: refs/heads/master
+    old: b2b267ef1c83f1f3d3105a4bb84f8bebbc130dec
+    new: c11d8215a3a0f395b2807dd76f88bc77e7594009
