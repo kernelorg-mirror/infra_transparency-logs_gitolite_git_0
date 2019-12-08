@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Sun, 08 Dec 2019 19:11:57 -0000
-Message-Id: <160435595700.22617.15666189270986516088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 08 Dec 2019 21:38:57 -0000
+Message-Id: <160435595707.22617.5713728368707331050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-next
-    old: fa70dc94493cf6ae9482dcc873a98d5dbe8a50e8
-    new: 9c5c7ed704ca48b0a53f6b2e9d1b8280bd5e7b24
+  - ref: refs/heads/master
+    old: 9455d25f4e3b3d009fa1b810862e5b06229530e4
+    new: 95e6ba5133163f8241c9ea2439369cec0452fec6
