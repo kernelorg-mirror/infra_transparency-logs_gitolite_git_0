@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 08 Dec 2019 23:32:33 -0000
-Message-Id: <160435595817.22617.16027570528308324045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
+Date: Sun, 08 Dec 2019 23:39:46 -0000
+Message-Id: <160435595827.22617.113869004303616893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 9be1aaa43d7891d5c7c69f13b0b13260176d6542
-    new: 7272db3b873bfac51866dc2aca866899d910cb85
+  - ref: refs/heads/master
+    old: ae72555b410410568b493f8735324f8e9bd7c051
+    new: e42617b825f8073569da76dc4510bfa019b1c35a
