@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Sun, 08 Dec 2019 15:58:24 -0000
-Message-Id: <160435595592.22617.9086861009457449951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 08 Dec 2019 17:12:36 -0000
+Message-Id: <160435595602.22617.15903889632228565729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/urgent
-    old: f74622f872e9cb59cabd89cd908ade976e2269b9
-    new: e66aa5396bce113586d0f67e335fac8dd79b5e70
+  - ref: refs/heads/master
+    old: 5652a4880c546fe038a32d946f2c7d8b803fde75
+    new: 568920df38f4d050dbf44cdd0b33ae4b6a969dd6
