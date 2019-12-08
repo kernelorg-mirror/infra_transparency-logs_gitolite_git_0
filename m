@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Sat, 07 Dec 2019 23:32:03 -0000
-Message-Id: <160435595214.22617.12450516705642543060@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 08 Dec 2019 01:09:36 -0000
+Message-Id: <160435595221.22617.12917930877211978848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/pending-fixes
-    old: dc6685f19f140710a11963c857197ba9e6be7e25
-    new: f8186a61dbcfd6a618097dfba5311323b27addc9
+  - ref: refs/heads/master
+    old: 94e89b40235476a83a53a47b9ffb0cb91a4c335e
+    new: 95207d554b968a552cc93a834af6c1ec295ebaba
