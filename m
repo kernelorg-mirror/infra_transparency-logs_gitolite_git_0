@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 09 Dec 2019 10:36:18 -0000
-Message-Id: <160435597099.22617.4197085419725146902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 09 Dec 2019 10:36:27 -0000
+Message-Id: <160435597106.22617.10229236951644987112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: westeri
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/clone_into_cgroup
-    old: ce623a1f4da4e8a64af57705d55bcb7b93a9c1eb
-    new: 98894022f87d52cd4febb8590f0b1071ee2ca9f3
+  - ref: refs/heads/master
+    old: 219d54332a09e8d8741c1e1982f5eae56099de85
+    new: e42617b825f8073569da76dc4510bfa019b1c35a
