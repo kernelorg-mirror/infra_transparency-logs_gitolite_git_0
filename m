@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Mon, 09 Dec 2019 19:38:12 -0000
-Message-Id: <160435599284.22617.8473102824331440097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dennis/percpu
+Date: Mon, 09 Dec 2019 19:43:13 -0000
+Message-Id: <160435599292.22617.11607638808786393620@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: dennis
+repo: pub/scm/linux/kernel/git/dennis/percpu
 changes:
-  - ref: refs/heads/testing
-    old: 3832632e1e3b626e8b45a7202f4dd0e5901004ab
-    new: 4e92257264d3c4299cc783a07885508fa6f215d1
+  - ref: refs/heads/master
+    old: 31f4f5b495a62c9a8b15b1c3581acd5efeb9af8c
+    new: e42617b825f8073569da76dc4510bfa019b1c35a
