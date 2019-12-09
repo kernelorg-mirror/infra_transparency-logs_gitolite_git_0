@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Mon, 09 Dec 2019 17:41:25 -0000
-Message-Id: <160435598490.22617.16669427736057247786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Mon, 09 Dec 2019 17:41:30 -0000
+Message-Id: <160435598502.22617.5399029723717894703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/for-v5.5/memory-samsung-dmc
-    old: bbf918863e183d66adf00ca1b24fb641149a0d3d
-    new: e42617b825f8073569da76dc4510bfa019b1c35a
+  - ref: refs/heads/master
+    old: e42617b825f8073569da76dc4510bfa019b1c35a
+    new: 43aad8104bdaa7176a8f87143ac0e559bc891293
