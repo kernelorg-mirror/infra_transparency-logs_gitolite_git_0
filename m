@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Mon, 09 Dec 2019 18:16:39 -0000
-Message-Id: <160435598798.22617.123404341864245583@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 09 Dec 2019 18:16:49 -0000
+Message-Id: <160435598809.22617.10030114320547560314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/tags/v5.5-rc1
+  - ref: refs/heads/edac-misc
     old: 0000000000000000000000000000000000000000
-    new: 3e4fa608e7227f8bde448547589146f40dd46081
+    new: a483e22791d6be648a0bb2fd16abbe4240e9776a
