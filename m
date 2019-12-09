@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Mon, 09 Dec 2019 10:44:47 -0000
-Message-Id: <160435597181.22617.4687310557272010189@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Mon, 09 Dec 2019 10:53:53 -0000
+Message-Id: <160435597191.22617.4705515003914667727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,128 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/jd/arm-thumb-sym
-    old: b4a9600adf459055509e95f6905368e905ddc0af
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/big-key-gcm
-    old: 4d324b655f3589f8ab517186c0aca4eb7506e08b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/big-key-gcm-split
-    old: e64d4cd901d454533c4325fe26d923aed8004d95
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/broken-netlink-dump
-    old: 865ea53745c409b8a9491a519e116a613e0c716c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/chacha-stack-validation
-    old: 6aca1295c1698169206eb2eea713746cdfcd9f17
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/clang-aarch64
-    old: 0f0ec7ed6b8df67b59881980b5eb0a11c400282b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/cleaner-add-random-ready
-    old: 8ee4ad719cb20f5347bc800c3b11dec94e7aed51
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/fast-ti-aarch64
-    old: a37996a2a9dad17461749d239ed6cf932c6c5f8a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/fix-tishift-modules
-    old: 367b74bd8435f21e7611c5de973646e45e204e34
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/hsiphash128
-    old: 046becd0b7aa8b478e82be1c6f734982964ece7b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/hsiphash128-2
-    old: 96b86d9dd9b62814e7e6d6444092eefc0a40f26b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/hsiphash128-3
-    old: c3ceeec93c1a976db141965d642e390820cba05b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/icmp-conntrack
-    old: 69c0c344945ba8e9c51491d63b339231fb541818
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/kasan-stack-frame
-    old: 2b8b922b800fdd03323d0adadcf86cae903be422
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/memcmp-wpa
-    old: 364abc22b5e13497f1c5dc9fecb39e19576701a4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/netdev-pub
-    old: bb3b82bad1b9d45d9fccd0932e75999c04acacbf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/netlink-dump-size
-    old: df4185068054459301670646543099a650ada038
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/netlink-dump-size-v2
-    old: 3c04f557f1faab9e61d11da7d4628e7926cdd751
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/random-zinc
-    old: 60e9cd091ac773492d4587fc996a4b31f08b0a92
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/re-zinc-it-up
-    old: 302315fe87b68f5af9bc2216bfa962c53d52a01a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/rmk-toolcheck
-    old: 621b00129a4074611d60c2620c9456d09ee6ba27
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/rng-blocker
-    old: ea2d23a76a3a0ba0a56bedbfa7aec18fe42c5422
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/skb_memzero_explicit
-    old: 89a2aab8669f4fa9469ee982c04e50fb4b527aaf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/timekeeping
-    old: c0b5a004bfe763cc82f27db21ddc8007095ce483
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/um-fixups
-    old: 7791454f8b8a17da1930b2b196994e4a7a41d985
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/variable-time-memcmp
-    old: 811c254202498b4c7f5fd1ad7b04157b97eaa427
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/wireguard
-    old: 12ffb5959788767eb4d27f13697e6f19b8988419
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/wireguard-azinc
-    old: 9d4ae64655d98e27bc8d8354374c1547f3030ddc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/with-cryptoapi-port
-    old: 3116e786948cae99bd0704b568bb682f71ba9262
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/zinc-light
-    old: 202e57de031608d6eb80e695dd9dec032e7d4542
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jn/rhashtable
-    old: fa0cceb888e0c712b2c509e1994a9507554df7b1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jn/rhashtable-api
-    old: dd706e55bd613143a68e2958a0616fd9d9c9f516
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jn/rhashtable-next
-    old: 6f450b7f8f722dec835fe96ff5b99be98cd5622e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/master
-    old: d359da7b29b5ab6e3207d423a719ae61d4297a2c
-    new: e7096c131e5161fa3b8e52a650d7719d2857adfd
-  - ref: refs/heads/tg/skb_memzero
-    old: 76b863124231fb48882ea8c7d46f21583f3b3dff
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/big_key_rewrite
-    old: c9a53c7d141547e777deba977aea69c5ebf49f5c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/for-random-4.12
-    old: 02a197742858b448d674c66465fc4641d5d07b10
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/simd
-    old: f54839ddad64ad23a3076dd8c9084fd34c039057
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/wireguard
-    old: 190a25a81cd44fb0e6131e0945f377690ec0a3ec
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zinc
-    old: f5afd0e402e6703dc9aa5ff5d8cb1da9acee305d
-    new: 0000000000000000000000000000000000000000
   - ref: refs/tags/v2.6.11
     old: 0000000000000000000000000000000000000000
     new: 5dc01c595e6c6ec9ccda4f6f69c131c0dd945f8c
