@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 09 Dec 2019 18:38:07 -0000
-Message-Id: <160435598928.22617.16537039290431388567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 09 Dec 2019 18:41:44 -0000
+Message-Id: <160435598935.22617.16887444825401976564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/net-mlx5
-    old: 919d8cf5649374ad7b1262a0b1967d951cdbde98
-    new: 7218294aa92e9d95fbf7fc462c5682d43ca58fea
+  - ref: refs/heads/for-curr
+    old: 5effc09c4907901f0e71e68e5f2e14211d9a203f
+    new: cd4c2493fa588e43ad9e066594698c9bd55d28a4
