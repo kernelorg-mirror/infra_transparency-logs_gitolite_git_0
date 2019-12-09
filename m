@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 09 Dec 2019 09:12:13 -0000
-Message-Id: <160435596769.22617.13029146337947490198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 09 Dec 2019 09:32:59 -0000
+Message-Id: <160435596777.22617.13601254135678856480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/clone_into_cgroup
-    old: d27910192e13199e8a878762091c549ba2850bce
-    new: ce623a1f4da4e8a64af57705d55bcb7b93a9c1eb
+  - ref: refs/heads/master
+    old: ee276f472f1fbb7b8c71c19d42be1d1522fffbe3
+    new: 2b5f5024728c2911dfd8cda71fece603cab81d05
