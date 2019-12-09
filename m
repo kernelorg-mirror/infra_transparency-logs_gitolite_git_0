@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 09 Dec 2019 10:11:06 -0000
-Message-Id: <160435596911.22617.9948517804228422811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Mon, 09 Dec 2019 10:14:16 -0000
+Message-Id: <160435596922.22617.16212597783116701553@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/heads/sev-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 78b1117c9b1b0d892ce7f90199c71622af56fbb8
+  - ref: refs/heads/for-linus
+    old: 1d28122131b263f169a7f2d288178a56c69ee076
+    new: 969bea5e4d8b96d903637b100640acb92158c4e3
