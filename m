@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leo/linux
-Date: Mon, 09 Dec 2019 20:17:15 -0000
-Message-Id: <160435599360.22617.3829427867108254527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
+Date: Mon, 09 Dec 2019 20:19:17 -0000
+Message-Id: <160435599373.22617.5128041687018722506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leo
-repo: pub/scm/linux/kernel/git/leo/linux
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/audit
 changes:
-  - ref: refs/heads/next
-    old: 3b8db0348c503823fb09b5f304b196c3362754ea
-    new: 5a35435ef4e6e4bd2aabd6706b146b298a9cffe5
+  - ref: refs/tags/v5.5-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 3e4fa608e7227f8bde448547589146f40dd46081
