@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Mon, 09 Dec 2019 09:41:09 -0000
-Message-Id: <160435596806.22617.6550555501530919486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 09 Dec 2019 09:42:20 -0000
+Message-Id: <160435596812.22617.9831825522777504391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/review-andy
-    old: 41c4616bb81ff9b2efd981453f2c5d8f57d0c0b8
+  - ref: refs/heads/fixes
+    old: 219d54332a09e8d8741c1e1982f5eae56099de85
     new: e42617b825f8073569da76dc4510bfa019b1c35a
