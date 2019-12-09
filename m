@@ -1,16 +1,43 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Mon, 09 Dec 2019 10:14:16 -0000
-Message-Id: <160435596922.22617.16212597783116701553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Mon, 09 Dec 2019 10:14:35 -0000
+Message-Id: <160435596933.22617.15976874725220938192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 1d28122131b263f169a7f2d288178a56c69ee076
-    new: 969bea5e4d8b96d903637b100640acb92158c4e3
+  - ref: refs/heads/for-next/neoverse-n1-stale-instr
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/entry-s-to-c
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/elf-hwcap-docs
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/smccc-conduit-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/zone-dma
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/relax-icc_pmr_el1-sync
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/double-page-fault
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/misc
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/kselftest-arm64-signal
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/kaslr-diagnostics
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
