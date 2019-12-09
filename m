@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Mon, 09 Dec 2019 20:24:37 -0000
-Message-Id: <160435599386.22617.15389370315685693944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 09 Dec 2019 20:29:25 -0000
+Message-Id: <160435599398.22617.14914347192496318967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/next
-    old: c34c78dfc1fc68a1f5403f996de8ca62f298d7b2
-    new: cb5172d96d16df72db8b55146b0ec00bfd97f079
+  - ref: refs/heads/master
+    old: d867ee3129c720eae788856988f545cbd83fee33
+    new: 62b448b2afa5720c72b3451dd105f93cdb07d291
