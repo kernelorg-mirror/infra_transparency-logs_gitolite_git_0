@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 09 Dec 2019 00:47:24 -0000
-Message-Id: <160435595901.22617.7174910028704667403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 09 Dec 2019 01:09:29 -0000
+Message-Id: <160435595912.22617.16225127587346257761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/work.timestamp
-    old: 75905251dfba2e94871844434892d579c9a4a0e2
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 63de37476ebd1e9bab6a9e17186dc5aa1da9ea99
+    new: e42617b825f8073569da76dc4510bfa019b1c35a
