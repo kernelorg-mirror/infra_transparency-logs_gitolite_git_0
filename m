@@ -1,43 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Mon, 09 Dec 2019 10:14:35 -0000
-Message-Id: <160435596933.22617.15976874725220938192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Mon, 09 Dec 2019 10:14:54 -0000
+Message-Id: <160435596944.22617.18378770040413542230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/for-next/neoverse-n1-stale-instr
+  - ref: refs/heads/renesas-dt-bindings-for-v5.6
     old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/entry-s-to-c
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/elf-hwcap-docs
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/smccc-conduit-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/zone-dma
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/relax-icc_pmr_el1-sync
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/double-page-fault
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/misc
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/kselftest-arm64-signal
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/kaslr-diagnostics
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
+    new: c4ed20f74c79cb070f9e2a1cb2acb4f53dfb95a9
