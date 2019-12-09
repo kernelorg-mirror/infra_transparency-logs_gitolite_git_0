@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Mon, 09 Dec 2019 18:22:39 -0000
-Message-Id: <160435598843.22617.12233668117955794812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Mon, 09 Dec 2019 18:25:02 -0000
+Message-Id: <160435598850.22617.12360786041852059027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 8ef1ec0ca32c6f8a87f5b4c24b1db26da67c5609
-    new: 99e51aa8f70137310496f98937cfeecac0529a5a
+  - ref: refs/heads/fsverity-pending
+    old: 38693393db32affdaf06543b75716493b393b932
+    new: e055b1eb2275649d996f493cc76b97a0d44261e9
