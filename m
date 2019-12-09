@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
-Date: Mon, 09 Dec 2019 17:10:23 -0000
-Message-Id: <160435598294.22617.18355401783872656219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Mon, 09 Dec 2019 17:11:04 -0000
+Message-Id: <160435598301.22617.2914534076326282621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/pinctrl/samsung
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
-    new: e42617b825f8073569da76dc4510bfa019b1c35a
+    old: b715022ce61ad2ed2d8788a71f6dcfe65ec6ac5d
+    new: cbbc247aa2f7fb990cd3e9a767c52470c3ad811a
