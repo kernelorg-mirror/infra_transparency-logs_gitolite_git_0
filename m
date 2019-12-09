@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Mon, 09 Dec 2019 14:01:01 -0000
-Message-Id: <160435597853.22617.4782261218396118976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Mon, 09 Dec 2019 14:02:49 -0000
+Message-Id: <160435597864.22617.4785404343772669551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/stm32-next
-    old: 49a58ba196036f6993f8bee7c9a9509463ccf81b
-    new: bf848759fb7877203d0be92b1243dccd447af662
+  - ref: refs/heads/pci/dwc
+    old: 0000000000000000000000000000000000000000
+    new: e8fc64e29ea371261396ae516d24ed42a960394c
