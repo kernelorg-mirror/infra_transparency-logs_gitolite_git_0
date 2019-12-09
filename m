@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 09 Dec 2019 11:29:51 -0000
-Message-Id: <160435597323.22617.13203257435106022845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 09 Dec 2019 11:30:42 -0000
+Message-Id: <160435597330.22617.13552875350546851857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/extcon-testing
-    old: 0000000000000000000000000000000000000000
-    new: 4b28b25c3062002eebdef1a4e6bab2f8293308f1
+  - ref: refs/heads/debugfs_cleanup
+    old: e313862380e80838e0c79f32f0a24bd3f0d3d083
+    new: 67326619c3f8a9114b69413b75596a60e87b582f
