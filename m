@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/sbc
-Date: Tue, 10 Dec 2019 16:50:55 -0000
-Message-Id: <160435602310.22617.10303636989829702362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 10 Dec 2019 16:56:51 -0000
+Message-Id: <160435602316.22617.13339401394575547442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/sbc
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: 878912e12ae9864c7b9aca2a61d782f8e1044ffe
-    new: c6df585d420a34c7c29b09c92f4be50f8aa9ecd1
+  - ref: refs/heads/for-next
+    old: 694cfe7f31db36912725e63a38a5179c8628a496
+    new: 7fc979f8204fb763e203d3e716c17d352eb96b35
