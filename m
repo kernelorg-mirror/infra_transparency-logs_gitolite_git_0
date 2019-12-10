@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 10 Dec 2019 04:31:37 -0000
-Message-Id: <160435600552.22617.17187557154132217392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Tue, 10 Dec 2019 04:36:51 -0000
+Message-Id: <160435600562.22617.16199863387307233760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/devfreq-next
-    old: fa4821e6a0e5612d165b9f587327f898078a6465
-    new: 4290915b7f2d1a78eb99c0c5e8ae56d6f2e21ae1
+  - ref: refs/heads/master
+    old: 1a61e6f395f2d2784365920872c14d9f69ff8cf1
+    new: 5fd57256959b0e383f1dc92a946f7acd961de2b8
