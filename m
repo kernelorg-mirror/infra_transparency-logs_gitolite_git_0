@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Tue, 10 Dec 2019 12:51:54 -0000
-Message-Id: <160435601666.22617.1214199217109294517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Tue, 10 Dec 2019 13:02:10 -0000
+Message-Id: <160435601677.22617.17531820995469702186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/rtc-fixes
-    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
-    new: e42617b825f8073569da76dc4510bfa019b1c35a
+  - ref: refs/heads/linux-next
+    old: 1a454ec44a2d3a0c9667e2085c501d61413e406b
+    new: 646b3bf7cc4a6a036f899cf4137fddbcc7e8c6ee
