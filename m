@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 10 Dec 2019 15:50:01 -0000
-Message-Id: <160435602156.22617.17067799022789679698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Tue, 10 Dec 2019 15:51:28 -0000
+Message-Id: <160435602163.22617.13464213629915891269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/io_uring-5.5
-    old: 0da176a0e7c69b057575418b1ed69fecfae92260
-    new: 3ba0a2fe0f341c77aefb62e07660b54e8751cde2
+  - ref: refs/heads/thinkpad-p1-gen-2-x1-extreme-gen-2
+    old: 5fddbcebec1d32dc0db7d2ed4c245c84abda7922
+    new: 22b148b12afffa55f749f2aa9892664a709bc958
