@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Tue, 10 Dec 2019 04:36:51 -0000
-Message-Id: <160435600562.22617.16199863387307233760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Tue, 10 Dec 2019 04:40:30 -0000
+Message-Id: <160435600572.22617.9414312909311115579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/master
-    old: 1a61e6f395f2d2784365920872c14d9f69ff8cf1
-    new: 5fd57256959b0e383f1dc92a946f7acd961de2b8
+  - ref: refs/heads/extcon-next
+    old: e42617b825f8073569da76dc4510bfa019b1c35a
+    new: 4b28b25c3062002eebdef1a4e6bab2f8293308f1
