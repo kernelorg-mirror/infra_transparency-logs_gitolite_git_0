@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Tue, 10 Dec 2019 09:01:35 -0000
-Message-Id: <160435600791.22617.676480107285876419@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 10 Dec 2019 09:04:04 -0000
+Message-Id: <160435600802.22617.2559767295789284568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/m68k-queue
-    old: cb2b021a35a498b3bc0a2abe996040dfec38adb0
-    new: 373ba306746da2fbd70b0926ed876967e74c0e30
+  - ref: refs/heads/staging-linus
+    old: 7347f09a198a045d5f6ea5e9c8fcc1db98e5a854
+    new: 7d42b7961b9198efc75ee5192eab7d03e691d692
