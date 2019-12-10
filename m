@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Tue, 10 Dec 2019 16:04:57 -0000
-Message-Id: <160435602229.22617.8127768601141321085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 10 Dec 2019 16:05:07 -0000
+Message-Id: <160435602239.22617.13321485285906762478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master
-    old: 77da189d3399ca4e6c8f016726b6fc3b5dfe91cd
-    new: f17090424cb5e2f9ad6a65c42dd6ded18d611dc5
+  - ref: refs/heads/overlayfs-next
+    old: 5c2e9f346b815841f9bed6029ebcb06415caf640
+    new: 6c7bed08450710bb3c80c5f9620a0978f91b5c36
