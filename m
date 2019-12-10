@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 10 Dec 2019 15:57:50 -0000
-Message-Id: <160435602198.22617.18228246892733838975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 10 Dec 2019 16:00:18 -0000
+Message-Id: <160435602208.22617.5806165162677592644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/gmsl/dev
-    old: 01c61f2df5d4db5bedbef75a11e7446163251cc9
-    new: 15318cffc77e08d7413b8fe420681c0644495486
+  - ref: refs/heads/fixes
+    old: 6aed5a0e0f56213cc5e4bff674fb42e997f30df7
+    new: e00b59d30506dc9ef91caf2f3c584209cc9f61e4
