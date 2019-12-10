@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 10 Dec 2019 11:22:17 -0000
-Message-Id: <160435601476.22617.6544518493113242966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Tue, 10 Dec 2019 11:40:05 -0000
+Message-Id: <160435601483.22617.17718479478990146604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/usb-linus
-    old: e42617b825f8073569da76dc4510bfa019b1c35a
-    new: 19e6317d24c25ee737c65d1ffb7483bdda4bb54a
+  - ref: refs/heads/testing
+    old: e5a18baf3e800a5146c23dd5aa40392f617d9740
+    new: a5c2cde461f7b0f36022b2724191c56aed6503cb
