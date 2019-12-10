@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 10 Dec 2019 12:56:24 -0000
-Message-Id: <160435601644.22617.3297545170633403109@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 10 Dec 2019 12:58:16 -0000
+Message-Id: <160435601655.22617.2270455937056918063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/driver-core-linus
-    old: e42617b825f8073569da76dc4510bfa019b1c35a
-    new: 51ba8b3a0e1ab5240e6ed5b73995d0cf16b05b52
+  - ref: refs/heads/testing/fixes
+    old: 4d6baf8f60f452a0abf6147ca9e4bd4446ed386b
+    new: e5b5da96da50ef30abb39cb9f694e99366404d24
