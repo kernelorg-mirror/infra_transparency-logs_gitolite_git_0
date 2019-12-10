@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 10 Dec 2019 04:25:36 -0000
-Message-Id: <160435600532.22617.13676926074161714824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Tue, 10 Dec 2019 04:28:17 -0000
+Message-Id: <160435600541.22617.1378782125115550141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/devfreq-next
-    old: 683c498cb33f58c8896c707f4b70cdeb61063c4e
-    new: fa4821e6a0e5612d165b9f587327f898078a6465
+  - ref: refs/heads/master
+    old: 26c97a2d82c41938c3053d9ec27cdbcd8e34fb8b
+    new: 80bfc3b40a17aebd2e14708c259d3e73d3b7a014
