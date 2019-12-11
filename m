@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/iproute2/iproute2-next
-Date: Wed, 11 Dec 2019 17:23:01 -0000
-Message-Id: <160435605096.22617.13138163668420387664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Wed, 11 Dec 2019 17:38:24 -0000
+Message-Id: <160435605103.22617.13752700860846559651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/network/iproute2/iproute2-next
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: 24bee3bf97527e649397814765b96951231a0670
-    new: 0486388a877aa579fb1446ec593a2b63c9ba3df6
+  - ref: refs/heads/fixes
+    old: 99e51aa8f70137310496f98937cfeecac0529a5a
+    new: 4eac734486fd431e0756cc5e929f140911a36a53
