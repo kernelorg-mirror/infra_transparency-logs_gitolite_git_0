@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 11 Dec 2019 18:58:23 -0000
-Message-Id: <160435605309.22617.14992429668204486161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Wed, 11 Dec 2019 19:03:21 -0000
+Message-Id: <160435605319.22617.2468348381650809624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gor
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/ras/core
-    old: a0cac35c1d83184151be4851ea90b5f920957967
-    new: 30357ea370345133949dbba199e8a5137a2b419c
+  - ref: refs/heads/fixes
+    old: 219d54332a09e8d8741c1e1982f5eae56099de85
+    new: 3e39ce266a273e5751e5792aee248cb8d9630c8b
