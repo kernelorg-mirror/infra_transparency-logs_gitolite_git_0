@@ -1,16 +1,97 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 11 Dec 2019 22:32:48 -0000
-Message-Id: <160435605646.22617.2799499607944077147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 11 Dec 2019 22:35:57 -0000
+Message-Id: <160435605654.22617.15490375030275697485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/pci/misc
-    old: 0000000000000000000000000000000000000000
-    new: 94bbe840ef13341ffda7f658e967f168fd2636d4
+  - ref: refs/heads/clk-allwinner
+    old: bb302711d141678618027f7b724879a9692b07ae
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-amlogic
+    old: fac3810fb0b261716122b8337357358013920938
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-aspeed
+    old: 801b787a693ba643b23608cf2bf8dcfab3608795
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-bitmain
+    old: 1e4fb2c0cb3443bf7d2606b6d571bd75879d098e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-devm-ioremap-resource
+    old: 793ee798cc47abb41e9215d97cc38cb9e050e969
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-fixes
+    old: 5a60b5aa96e8619baf02865e3002704fc2897731
+    new: e42617b825f8073569da76dc4510bfa019b1c35a
+  - ref: refs/heads/clk-gpio-flags
+    old: fc59462c5ce60da119568fac325c92fc6b7c6175
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-hisi
+    old: f1edb498bd9f25936ae3540a8dbd86e6019fdb95
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-hisilicon
+    old: 999915711188c32a2ddcda582441e4761139a437
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-hw-parent-index
+    old: 55ae8a11ee2124332cd676d59fa2e5425eb3555c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-imx
+    old: bfd582aa8569c2b2f44fd8025d56a3b480fdc01d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-ingenic
+    old: cd94eade0b2ab7673a97223d09406abf668b7f73
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-init-leak
+    old: 564f86d384755e3fbb5c00703d3695df89c1e049
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-marvell
+    old: 06aeb3fb9f310f7e9dcdfc524bde8901d367019f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-next
+    old: ec16ffe36d80b18a1f98d126a865d5557ab27c30
+    new: e42617b825f8073569da76dc4510bfa019b1c35a
+  - ref: refs/heads/clk-pxa
+    old: 46acbcb4849b2ca2e6e975e7c8130c1d61c8fd0c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-qcom
+    old: f5790382edef4e97514dc7af75344b06b8cac3ee
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-renesas
+    old: b7c1b40abc6678404a64fc8ea3a144d62abaca50
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-rockchip
+    old: 9320c7ddf968251073e8fcc7bbc376fd4c044f4c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-rohm
+    old: 8ad1193eae4c6eb68d389eb0c29fd1cfdf63b656
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-sa
+    old: e620a1e061c4738e26c3edf2abaae7842532cd80
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-samsung
+    old: 606324409b266b09bd7dd12d802672d7fa9aaf21
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-sprd
+    old: 9629dbdabd1983ef53f125336e1d62d77b1620f9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-tegra
+    old: a31414e8c98dadbe0d31804804090e78ab1e0e9f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-ti
+    old: 7f6ac72946b88b89ee44c1c527aa8591ac5ffcbe
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-unused
+    old: 3bdf364ada330e15842e1aa94f0738005d29667e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-ux500
+    old: 8f39f22f73b3066623d488d3a54dd669575b56dc
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 54ecb8f7028c5eb3d740bb82b0f1d90f2df63c5c
+    new: e42617b825f8073569da76dc4510bfa019b1c35a
