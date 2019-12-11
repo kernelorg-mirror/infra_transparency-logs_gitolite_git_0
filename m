@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Wed, 11 Dec 2019 15:08:12 -0000
-Message-Id: <160435604781.22617.15939388565329329138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Wed, 11 Dec 2019 15:10:19 -0000
+Message-Id: <160435604790.22617.3985726741373570272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: bb26a15f7a59f16d34493b945090964dda93b5ce
-    new: b7a33e5e77a94577455a8753c2904d8c05ff076d
+  - ref: refs/heads/master
+    old: 3e30364cc1a641dcef7f385842f683be8ba74c6f
+    new: 02a3d0a2ab5ec6184114629a06b7c3456a706f9e
