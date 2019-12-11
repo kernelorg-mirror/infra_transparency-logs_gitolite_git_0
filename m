@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 11 Dec 2019 16:16:54 -0000
-Message-Id: <160435604972.22617.8264504875114656482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 11 Dec 2019 16:19:57 -0000
+Message-Id: <160435604979.22617.2428365804547346094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/irq/its-balance-mappings
-    old: 0000000000000000000000000000000000000000
-    new: 18e74e089027f3dfc0874c2e1c13762104c0bbcf
+  - ref: refs/heads/clone_into_cgroup
+    old: 8788acc6da920758b3402951e84a9b200885e648
+    new: 4cb88bc17c3203a4b44113defdfbc92d3c78165c
