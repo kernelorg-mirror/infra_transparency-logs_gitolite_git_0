@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 11 Dec 2019 09:12:58 -0000
-Message-Id: <160435604038.22617.226099207861172134@gitolite.kernel.org>
+Date: Wed, 11 Dec 2019 09:13:54 -0000
+Message-Id: <160435604046.22617.6804360253135801599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: brgl
 repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
   - ref: refs/heads/gpio/for-current
-    old: bc7bc688366a4f2544699e40cce45393b7f24408
-    new: 11e299de3aced4ea23a9fb1fef6c983c8d516302
+    old: 11e299de3aced4ea23a9fb1fef6c983c8d516302
+    new: 9cc7a18bcbd47e82960a059127497ab09c4abd05
