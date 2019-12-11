@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
-Date: Wed, 11 Dec 2019 10:44:23 -0000
-Message-Id: <160435604291.22617.2996191213651423268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Wed, 11 Dec 2019 11:23:07 -0000
+Message-Id: <160435604299.22617.10728096529571569674@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpirko
-repo: pub/scm/linux/kernel/git/jpirko/libteam
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/master
-    old: deadb5b715227429a1879b187f5906b39151eca9
-    new: 9ca6bf9bad49d1e3f7fa01c719c075f79c184336
+  - ref: refs/heads/android-3.18-preview
+    old: 0f46b01dd8f4ee50e9b6279109515752bf4310a0
+    new: 2395de0c4bb3d0a02a71175b22dad6bc0def31f0
