@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Thu, 12 Dec 2019 17:19:08 -0000
-Message-Id: <160435606910.22617.11478272971633696559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 12 Dec 2019 17:19:49 -0000
+Message-Id: <160435606919.22617.7701106729954830791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/tags/kvmarm-fixes-5.5-1
-    old: 0000000000000000000000000000000000000000
-    new: 53930785b8f839d7c976b83de6e340687e0119ea
+  - ref: refs/heads/ceph-async-dirops
+    old: 79b6ab8dc66b26aeb159be104451dbf0cd08b7f5
+    new: dd9df3b336bfce52a8e765464f6703d711f1d754
