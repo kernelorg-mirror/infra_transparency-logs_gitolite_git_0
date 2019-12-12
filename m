@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 12 Dec 2019 00:25:18 -0000
-Message-Id: <160435605801.22617.954743476574630093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Thu, 12 Dec 2019 01:00:58 -0000
+Message-Id: <160435605812.22617.6450483125896011486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
   - ref: refs/heads/master
-    old: bae141f54be83b06652c1d47e50e4e75ed4e9c7e
-    new: 81c22041d9f19df07b9cba95e3cd02e0f41bc1e1
+    old: 71b68f1883b8b0a732ec1ced39754f5f42ff0212
+    new: adc00cdd16012554252fcb621500cf067bd4b305
