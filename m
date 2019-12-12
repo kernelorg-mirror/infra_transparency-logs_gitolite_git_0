@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Thu, 12 Dec 2019 01:01:19 -0000
-Message-Id: <160435605833.22617.6965776249018448907@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 12 Dec 2019 01:09:42 -0000
+Message-Id: <160435605844.22617.18204726562559362222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/v5.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3e4fa608e7227f8bde448547589146f40dd46081
+  - ref: refs/heads/kcsan
+    old: c25b3c4c1ccc770435577d748488ff9d13d60701
+    new: 752659ad43b4fef9abd8ba64e959634a8eaadef8
