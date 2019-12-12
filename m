@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 12 Dec 2019 22:08:34 -0000
-Message-Id: <160435607439.22617.14699725980362109056@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 12 Dec 2019 22:57:17 -0000
+Message-Id: <160435607447.22617.5855271513876701466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/wip/dl-for-rc
-    old: 2030abddec6884aaf5892f5724c48fc340e6826f
-    new: dc2316eba73ff03da6dde082a372c6b5209304c5
+  - ref: refs/heads/devfreq-next
+    old: 252ef98ed524612667e2e2a0ce065fe21e80ec93
+    new: 6c877bff8315abe1413f32a473a99f14e3fa74b7
