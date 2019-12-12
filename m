@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Thu, 12 Dec 2019 11:14:02 -0000
-Message-Id: <160435606449.22617.17922222551370816007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 12 Dec 2019 11:16:21 -0000
+Message-Id: <160435606459.22617.7532607097308525353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/staging-next
-    old: 4d17363db021311d0b5ad533bc9c438ed3177d7c
-    new: f59aba2f75795e5b6a4f1aa31f3e20d7b71ca804
+  - ref: refs/heads/ath11k-qca6390-mhi
+    old: be293cf7e39c6abe6903c6f8c43e816471800d53
+    new: 98a7a387efe54a5e75787bb24383062abefabb65
+  - ref: refs/tags/ath11k-qca6390-mhi-201912121113
+    old: 0000000000000000000000000000000000000000
+    new: 98a7a387efe54a5e75787bb24383062abefabb65
