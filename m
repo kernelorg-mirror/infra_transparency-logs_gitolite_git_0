@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/brodo/linux
-Date: Thu, 12 Dec 2019 13:49:35 -0000
-Message-Id: <160435606669.22617.17770540043245394503@gitolite.kernel.org>
+Date: Thu, 12 Dec 2019 13:50:21 -0000
+Message-Id: <160435606676.22617.6465928876236196568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: brodo
 repo: pub/scm/linux/kernel/git/brodo/linux
 changes:
   - ref: refs/heads/remove-ksys-mount
-    old: 0000000000000000000000000000000000000000
-    new: 9c051965d99395cf851811eb1686c8eab2e44ee0
+    old: 9c051965d99395cf851811eb1686c8eab2e44ee0
+    new: cccaa5e33525fc07f4a2ce0518e50b9ddf435e47
