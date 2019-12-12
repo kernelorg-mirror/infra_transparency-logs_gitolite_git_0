@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 12 Dec 2019 18:02:18 -0000
-Message-Id: <160435607034.22617.10321325272472341243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brodo/linux
+Date: Thu, 12 Dec 2019 18:03:57 -0000
+Message-Id: <160435607045.22617.17555166519934459958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: brodo
+repo: pub/scm/linux/kernel/git/brodo/linux
 changes:
-  - ref: refs/tags/omap-for-v5.5/fixes-rc1-signed
-    old: 0000000000000000000000000000000000000000
-    new: 4b9c6559f827e2a4572640f81d25c7b8020eacb4
+  - ref: refs/heads/WIP
+    old: e9b87787f2fd69cd6887b685ce0f0cdaf7d88039
+    new: 0000000000000000000000000000000000000000
