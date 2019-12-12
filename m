@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
-Date: Thu, 12 Dec 2019 13:54:10 -0000
-Message-Id: <160435606691.22617.17331680952993586778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brodo/linux
+Date: Thu, 12 Dec 2019 14:01:49 -0000
+Message-Id: <160435606702.22617.18010197061042168387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+user: brodo
+repo: pub/scm/linux/kernel/git/brodo/linux
 changes:
-  - ref: refs/heads/master
-    old: 2ddefeb5872878fe2fffb83664c02bd104fb1a52
-    new: dbce9176e273118eb8470b8f9761ce6681be8dbb
+  - ref: refs/heads/remove-ksys-dup
+    old: 0000000000000000000000000000000000000000
+    new: d7aacb7ad766adea665b440b56e9c9152b1065f7
