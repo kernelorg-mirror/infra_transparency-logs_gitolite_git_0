@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 12 Dec 2019 20:10:35 -0000
-Message-Id: <160435607213.22617.1381852838531592504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Thu, 12 Dec 2019 20:17:20 -0000
+Message-Id: <160435607221.22617.12437550270713833821@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/for-linus
-    old: e42617b825f8073569da76dc4510bfa019b1c35a
-    new: f59b86ad141213c15e6df49fa1f09ad7885dd28b
+  - ref: refs/heads/master
+    old: fde41631133d02989f4830c8b224b888b84e3864
+    new: 726c9daef628e91f53a4af4a1c4262aa0d6a94e7
