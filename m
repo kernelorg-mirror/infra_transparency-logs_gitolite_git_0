@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Fri, 13 Dec 2019 01:01:33 -0000
-Message-Id: <160435607527.22617.4107106084125985133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 13 Dec 2019 01:20:48 -0000
+Message-Id: <160435607534.22617.537882980631073032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/testing
-    old: 149e709cdd0f17a5b36aaba36296e5b8dd93f902
-    new: 7ee9d2d2785a0a6ab31af376ee4bc28b348bbd37
+  - ref: refs/heads/master
+    old: 6b8350a4b0d58cfee39368e5cf6c67369d59b629
+    new: 355979decf07d77e9f1fa59233b1e60ae51e307a
