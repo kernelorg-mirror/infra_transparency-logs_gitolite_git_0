@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Fri, 13 Dec 2019 20:41:27 -0000
-Message-Id: <160435608132.22617.5969249305567689037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Fri, 13 Dec 2019 20:41:58 -0000
+Message-Id: <160435608142.22617.16352153637777164433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/jd/crypto-5.5
-    old: a1360c75af6b0552108462a13a4137461eb7a9a1
-    new: c517561fb41bac55ecbbee3f3f04e3f9d045ac31
+  - ref: refs/heads/for-5.5/upstream-fixes
+    old: c07a0254c89e4bb69ca781cd488baa5b628e2754
+    new: 4f3882177240a1f55e45a3d241d3121341bead78
+  - ref: refs/heads/for-next
+    old: de4ebfb11c89192c6ae0a2c8d39a36629d10b629
+    new: ac873bff0299d59c34340c1eb3ecbfd2d49ff092
