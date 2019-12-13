@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Fri, 13 Dec 2019 23:39:43 -0000
-Message-Id: <160435608640.22617.8799194109133958798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 13 Dec 2019 23:40:52 -0000
+Message-Id: <160435608647.22617.8459839207532640080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/netdev/net
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/master
-    old: 692b93af71fb6795887affd6a281e4f91407489f
-    new: 6adc4601c2a1ac87b4ab8ed0cb55db6efd0264e8
+  - ref: refs/tags/v4.9.201-rt134-rebase
+    old: f4181335ef812a7fc675c2f9595e033842a74a49
+    new: 0000000000000000000000000000000000000000
