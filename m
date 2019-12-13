@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Fri, 13 Dec 2019 10:04:59 -0000
-Message-Id: <160435608059.22617.5512536317808635133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Fri, 13 Dec 2019 10:12:11 -0000
+Message-Id: <160435608070.22617.7173075776913264054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/urgent
-    old: 7038123527baf61e7b731b12713befeae148fd09
-    new: 4b4e2afc96bb56a400dd06b9f2dcf64de193a441
+  - ref: refs/tags/gpio-v5.5-rc2-fixes-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: ea71b453674b8095fc179b1ec6123f43ea58d317
