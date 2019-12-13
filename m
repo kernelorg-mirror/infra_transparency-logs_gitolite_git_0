@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 13 Dec 2019 21:49:31 -0000
-Message-Id: <160435608488.22617.10114985366466294652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Fri, 13 Dec 2019 22:12:37 -0000
+Message-Id: <160435608495.22617.7384061905956911606@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/master
-    old: 8eb63299d47bb141d450da791e66d05058d248c3
-    new: c3ab84b19e845333fc35f44126f5523dfdcae9e5
+  - ref: refs/heads/v5.6/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 302d95c6136886d959bca7c21a6c299942a199f1
