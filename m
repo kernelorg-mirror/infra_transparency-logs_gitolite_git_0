@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 13 Dec 2019 08:24:51 -0000
-Message-Id: <160435607859.22617.6821569203865878895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 13 Dec 2019 08:34:33 -0000
+Message-Id: <160435607867.22617.17807659275141251893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: c21939998802b48e7afd0c0568193f6e4e4954f8
-    new: 1f4782ae2457cdd5b0e4fa0c897b5c5883cc0392
+    old: ce2b0e7cc624f3c7cafac03034157407648c2d13
+    new: d3e00d7f0f96ba8c945db1f220f7866fe7406591
