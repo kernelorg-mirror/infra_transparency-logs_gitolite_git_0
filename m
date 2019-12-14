@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Sat, 14 Dec 2019 15:57:44 -0000
-Message-Id: <160435609150.22617.5166390133901566870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Sat, 14 Dec 2019 17:00:00 -0000
+Message-Id: <160435609157.22617.8227971926887704512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/tags/scsi-fixes
-    old: e7edae2cf378277f3efe198d05c298a89903bbe3
-    new: b79fc7922622554dc578c8d8ba93b9a9ee26f5f0
+  - ref: refs/heads/efistub-x86-cleanup
+    old: 85b63a7903d6736343f2b98fe88a9fa08df94d36
+    new: e43f7e677417515c8e82015161845681db0e67e7
