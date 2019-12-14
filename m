@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Sat, 14 Dec 2019 03:16:27 -0000
-Message-Id: <160435608795.22617.15281802818131123616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sat, 14 Dec 2019 04:50:02 -0000
+Message-Id: <160435608807.22617.3269781852518679386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for_next_pl330_release_resource_v4
-    old: b04574856a15e9b0ab438205ee05b0e66913c403
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-5.6/io_uring
+    old: dad8e3006b4ffb2f838f2e3972e2c18d7b13aeea
+    new: eebf40db52b858f4a377a571b6d6f603bf49563b
