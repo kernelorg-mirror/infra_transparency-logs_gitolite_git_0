@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sat, 14 Dec 2019 17:30:01 -0000
-Message-Id: <160435609182.22617.2306449492810591451@gitolite.kernel.org>
+Date: Sat, 14 Dec 2019 17:38:34 -0000
+Message-Id: <160435609190.22617.14031393264000282760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: ardb
 repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
   - ref: refs/heads/efistub-x86-cleanup
-    old: 64c185fc826764ba678d2c15ac4313b2a842ffc2
-    new: 692207f4978a0098da899a4c309000f726865672
+    old: 692207f4978a0098da899a4c309000f726865672
+    new: 77d38825029e8d34219a0af3517cfe41b9e34463
