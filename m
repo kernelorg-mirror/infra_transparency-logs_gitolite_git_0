@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Sat, 14 Dec 2019 12:17:28 -0000
-Message-Id: <160435608965.22617.7171886570892066216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Sat, 14 Dec 2019 13:12:05 -0000
+Message-Id: <160435608976.22617.15814038048393784394@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/jd/crypto-5.5
-    old: 232cb72eb7955a73be21d30f8cd18e5e7ac1adeb
-    new: 31cb0ab7937b49e7223ffba87fdf7c246c822476
+  - ref: refs/heads/efistub-x86-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 85b63a7903d6736343f2b98fe88a9fa08df94d36
