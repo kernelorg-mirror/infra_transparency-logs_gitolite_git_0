@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sun, 15 Dec 2019 20:04:30 -0000
-Message-Id: <160435610395.22617.2454758351301587658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Sun, 15 Dec 2019 20:07:33 -0000
+Message-Id: <160435610405.22617.15830022352813685634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: pjw
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/master
-    old: e42617b825f8073569da76dc4510bfa019b1c35a
-    new: 510c9788991c58827373bca719d8cffa4d65f846
+  - ref: refs/tags/riscv/for-v5.5-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 73f341a2f97d700a30d969b8c1f3c09b24ae1a13
