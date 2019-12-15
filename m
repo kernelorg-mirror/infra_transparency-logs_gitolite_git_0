@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Sun, 15 Dec 2019 06:02:18 -0000
-Message-Id: <160435609506.22617.11973799186071133151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Sun, 15 Dec 2019 06:17:57 -0000
+Message-Id: <160435609516.22617.9688456274340736452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgross
-repo: pub/scm/linux/kernel/git/xen/tip
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/tags/for-linus-5.5b-rc2-tag
-    old: 0000000000000000000000000000000000000000
-    new: 799ef3446d628a89538ea33ce7cf9ab104e54a37
+  - ref: refs/heads/dev
+    old: dfdeeb41fb08fbe11d3cfefba9c0fcd00c95a36d
+    new: 9c962de70a52e0b24fba00ee7b8707964d3d1e37
