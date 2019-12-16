@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 16 Dec 2019 10:23:24 -0000
-Message-Id: <160435611513.22617.6251523340465990418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 16 Dec 2019 10:26:22 -0000
+Message-Id: <160435611520.22617.16751689681000156650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/ib-pinctrl-unreg-mappings
-    old: 0000000000000000000000000000000000000000
-    new: d02004c800f4e986351507ea20afc248f3f9f1d4
+  - ref: refs/heads/next
+    old: 4569e64ab6a590dec418f2cd98fbe907a08fd452
+    new: e42617b825f8073569da76dc4510bfa019b1c35a
