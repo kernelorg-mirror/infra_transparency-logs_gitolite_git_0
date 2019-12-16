@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 16 Dec 2019 16:58:22 -0000
-Message-Id: <160435612671.22617.9851694268171355682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 16 Dec 2019 17:04:04 -0000
+Message-Id: <160435612677.22617.12753964686613699907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/dev
-    old: 6ce2513f745a7b3d5f0a2ae20d1b7fedcf918a3b
-    new: 7c74171eabb45a1ad512bdf79395fc7e773c4355
-  - ref: refs/heads/rcu/next
-    old: 22d71daf790e8480756a5c6facb50ca301328325
-    new: b524b53678c671ed0d72ae4d55ef89b0a4ec2e7a
+  - ref: refs/heads/master
+    old: 7de7de7ca0ae0fc70515ee3154af33af75edae2c
+    new: 4c80ba392bf603d468ea827d902f8e7b2505fbf4
