@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 16 Dec 2019 20:41:51 -0000
-Message-Id: <160435613276.22617.11660765410695337199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 16 Dec 2019 20:45:57 -0000
+Message-Id: <160435613283.22617.10706464844720889497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/ras/urgent
-    old: 5a43b87b3c62ad149ba6e9d0d3e5c0e5da02a5ca
-    new: 0c3c9fb66d6f5da0fd673fb2aeeab2964e8714c8
+  - ref: refs/heads/renesas/sdhi/new_manual_calib
+    old: 432dbc94affa6762d7f7aecf3ae82c367a6a090c
+    new: 2fd79bf5cb46156fef3d6980ff41803fb70aa4d5
