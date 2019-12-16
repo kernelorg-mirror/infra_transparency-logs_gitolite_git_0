@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 16 Dec 2019 16:11:45 -0000
-Message-Id: <160435612519.22617.10992549616013088868@gitolite.kernel.org>
+Date: Mon, 16 Dec 2019 16:13:13 -0000
+Message-Id: <160435612529.22617.17114404491606740147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: dinguyen
 repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for_next_qspi_reset_control
-    old: 08c60a488f675c3dbddd1f5bcd0d7dce2d05f117
+  - ref: refs/heads/socfpga_arria10_emac_ocp_resets
+    old: 38bd528d0c4cf77dd26532edb8197f464bd07a78
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_maintainers_v5.2
-    old: e71ff5f7ce813180434e2fc21b262e61626ba2c1
+  - ref: refs/heads/socfpga_for_next_v5.2_arm32_defconfig_v1
+    old: fce638e85350852294096d82d57a696b7cbb22b5
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga_for_next_v5.0_dts_v2
-    old: 58d4332add153907339e995e40f734ed7c48c551
+  - ref: refs/heads/socfpga_for_next_v5.2_dts_v1
+    old: 2b88976d4183aa9416d8c4efe5d4da98f48a5e3e
     new: 0000000000000000000000000000000000000000
