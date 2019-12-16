@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Mon, 16 Dec 2019 20:09:10 -0000
-Message-Id: <160435613235.22617.14452316041837438793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 16 Dec 2019 20:10:24 -0000
+Message-Id: <160435613242.22617.12195641527470909036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/deadlock-fixes
-    old: cb7b4a9b336bdb784d98db70b37644dbb0f92254
-    new: 0e1145c42eda911307c508272269fc290abfca20
+  - ref: refs/heads/dev
+    old: 7c74171eabb45a1ad512bdf79395fc7e773c4355
+    new: 1d2792b6ad712c6a24fd51a508ec95b0dfc2e1bc
