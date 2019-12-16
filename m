@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 16 Dec 2019 16:24:55 -0000
-Message-Id: <160435612582.22617.574302465524402150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 16 Dec 2019 16:28:36 -0000
+Message-Id: <160435612591.22617.14517633697241153385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for_next_primecell_reset_v5
-    old: e8ba37d0fa0aa90507183e1b36b9aa6e6f81ad10
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for_next_primecell_reset_v6
-    old: 3d7d1c6a986befa68f18ae5fdb348724bd0009d7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for_next_v5.5_agilex_reset_kconfig
-    old: be2a7f0045bd425125922e4e9ad1ce2c6d7e32b9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 3ed6e9f90c301536c332b52946347d6b70fb8d3c
+    new: 6a83d146706c7dbdf7772fc65f5a4d84eddc594f
