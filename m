@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Mon, 16 Dec 2019 22:17:07 -0000
-Message-Id: <160435613396.22617.3043841335030340642@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 16 Dec 2019 22:34:21 -0000
+Message-Id: <160435613406.22617.2976351403172491709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: ad05a3d8e5a6a06443836b5e40434262d992889a
-    new: b02fd2accad4d48078671adf38fe5b5976d77304
-  - ref: refs/heads/next
-    old: 03f4e7281782186d78ced899a691b48206e47fcf
-    new: 63ccf5415c3f64822b547b264c51e5537392acd7
-  - ref: refs/heads/pu
-    old: 741d95ec11694a2c48d455727754907bd6163a7b
-    new: 65751015ba8de43daf93d2695374cf97efce9321
+  - ref: refs/heads/gmsl/dev
+    old: 3072cdb25e2225709cba3a5defde56aec08ae29c
+    new: 0f2aaf5fcc41e7e72da470ec47cc74f7df7b9252
