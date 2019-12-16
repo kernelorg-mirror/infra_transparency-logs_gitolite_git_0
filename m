@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Mon, 16 Dec 2019 19:53:00 -0000
-Message-Id: <160435613222.22617.12020989575861252215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 16 Dec 2019 20:01:57 -0000
+Message-Id: <160435613229.22617.5181163758294177962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/to-build
-    old: 94da9f901702d2c1459b2f3fbbc6d3491d92bd2f
-    new: e071bc3317b6f8764e4ec9bb4c83c2eb65320919
+  - ref: refs/heads/for_next_v5.6_socfpga_clk
+    old: 0d346f092b12063bd4fd73ead6631e27c6b0f549
+    new: 147e286ee49e1a48e8f4ab0ac2cbcd2b7eda2ea0
