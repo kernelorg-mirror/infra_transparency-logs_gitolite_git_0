@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Mon, 16 Dec 2019 15:22:51 -0000
-Message-Id: <160435612264.22617.10012784312228857589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 16 Dec 2019 15:24:49 -0000
+Message-Id: <160435612273.22617.14973912352977590166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-next
-    old: a69b4eebe513b8fd8f73a4c4f053941e67045660
-    new: c82ebf1bf738e2d6f62266ddfd42f539b344a558
+  - ref: refs/heads/renesas/i2c/new_device_with_driver
+    old: 38d7fd3ddfa8b6af5a06f7b99a2240c7c96eaa2f
+    new: 7ad14d264e573c45d9fd4784c8089d89d0833314
