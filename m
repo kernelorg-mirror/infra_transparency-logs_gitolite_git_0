@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 16 Dec 2019 17:33:15 -0000
-Message-Id: <160435612776.22617.7842475266072071965@gitolite.kernel.org>
+Date: Mon, 16 Dec 2019 17:34:12 -0000
+Message-Id: <160435612783.22617.14967568726154211632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/tags/crypto-self-tests_2019-12-01
-    old: 2cd56a00fff8584e342164c65e6b55da61f79c4a
+  - ref: refs/tags/fscrypt-key-mgmt-improvements__2018-10-22
+    old: b32feab48a7edad033c00c91942af5e9ef423bcc
     new: 0000000000000000000000000000000000000000
