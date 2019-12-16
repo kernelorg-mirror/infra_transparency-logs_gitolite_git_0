@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Mon, 16 Dec 2019 14:52:40 -0000
-Message-Id: <160435612191.22617.18156197348789008713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 16 Dec 2019 14:55:38 -0000
+Message-Id: <160435612198.22617.10026230727872409632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/v1.16
-    old: 0000000000000000000000000000000000000000
-    new: 2514a637c6241535f8669a79f4223b620edbfc5d
+  - ref: refs/heads/master
+    old: 8b2da39462877f8584b37f97c9ff1af33930cacd
+    new: c28c5ab04d7084cd3367a12ebaee4db5a5b1fb99
