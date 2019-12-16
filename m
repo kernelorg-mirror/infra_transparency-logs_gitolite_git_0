@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 16 Dec 2019 20:01:57 -0000
-Message-Id: <160435613229.22617.5181163758294177962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Mon, 16 Dec 2019 20:09:10 -0000
+Message-Id: <160435613235.22617.14452316041837438793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/for_next_v5.6_socfpga_clk
-    old: 0d346f092b12063bd4fd73ead6631e27c6b0f549
-    new: 147e286ee49e1a48e8f4ab0ac2cbcd2b7eda2ea0
+  - ref: refs/heads/deadlock-fixes
+    old: cb7b4a9b336bdb784d98db70b37644dbb0f92254
+    new: 0e1145c42eda911307c508272269fc290abfca20
