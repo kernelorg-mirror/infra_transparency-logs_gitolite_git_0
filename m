@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 16 Dec 2019 17:50:02 -0000
-Message-Id: <160435612989.22617.2031069650095473823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 16 Dec 2019 18:01:20 -0000
+Message-Id: <160435612997.22617.5795364222683247972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-5.6/io_uring
-    old: 86c55302971a19c4ead0b5fd1f0ea449a38dbceb
-    new: a92987659b0f2bbb261add9eacedee2193bac96b
-  - ref: refs/heads/io_uring-5.5
-    old: f1df5a93497ff3183055e30f8b5fb6887b163084
-    new: c19a20188dbdd8c19356b42016519eb8c296d016
+  - ref: refs/heads/irq/gic-v3-acpi
+    old: 0000000000000000000000000000000000000000
+    new: 0c6b4d8f9cff864233c8caf3f3418dd883084cf7
