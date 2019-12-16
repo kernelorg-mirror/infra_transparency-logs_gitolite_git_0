@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 16 Dec 2019 11:49:12 -0000
-Message-Id: <160435611710.22617.5360656138558494629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Mon, 16 Dec 2019 12:00:44 -0000
+Message-Id: <160435611718.22617.2417665567880614158@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/renesas/i2c/new_probed_device
-    old: d832acb8da62d798ac0af4269147fcf002f904a5
-    new: 17458d2cc5b8e75c87cf97795e567eab3df783c5
+  - ref: refs/heads/for_next
+    old: c78185c554508855fe517d8612e06a178cd5e386
+    new: 4d5c1adaf893b8aa52525d2b81995e949bcb3239
+  - ref: refs/heads/for_testing
+    old: 3920c1393fc606c58447d89c0408d9ef59e9e819
+    new: d278b45a5a9f13291c04ef9c218e8fbd2bdde914
