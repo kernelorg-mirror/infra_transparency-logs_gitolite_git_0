@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 16 Dec 2019 17:49:19 -0000
-Message-Id: <160435612971.22617.3020226944225540115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 16 Dec 2019 17:49:54 -0000
+Message-Id: <160435612983.22617.16361947795188174137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 3f59458a600cd4b0918649f4de9b5c5ea63eb2b8
-    new: b5ad3dcc64ef682d96b28afb6a66ce8136cbb92f
+  - ref: refs/heads/master
+    old: 6794862a16ef41f753abd75c03a152836e4c8028
+    new: 4c80ba392bf603d468ea827d902f8e7b2505fbf4
+  - ref: refs/tags/v5.5-rc2
+    old: 0000000000000000000000000000000000000000
+    new: ff88a16e78d46895b4ccb535462233fe99b17d21
