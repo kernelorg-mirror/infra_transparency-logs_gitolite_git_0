@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 16 Dec 2019 12:13:31 -0000
-Message-Id: <160435611825.22617.16400086836517700259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Mon, 16 Dec 2019 12:18:38 -0000
+Message-Id: <160435611833.22617.3422701447125541622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/clone_into_cgroup
-    old: 6d914361707620d7e3d0f2cdfea2c0cec785fc4c
-    new: 4bd7d912ce41027a9e44feb1a74aaec074730151
+  - ref: refs/heads/ib-pinctrl-unreg-mappings
+    old: d02004c800f4e986351507ea20afc248f3f9f1d4
+    new: 0000000000000000000000000000000000000000
