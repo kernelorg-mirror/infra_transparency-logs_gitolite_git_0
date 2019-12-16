@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 16 Dec 2019 18:01:20 -0000
-Message-Id: <160435612997.22617.5795364222683247972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
+Date: Mon, 16 Dec 2019 18:01:40 -0000
+Message-Id: <160435613008.22617.215203808304881760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: ash
+repo: pub/scm/linux/kernel/git/ash/stm
 changes:
-  - ref: refs/heads/irq/gic-v3-acpi
+  - ref: refs/tags/intel_th-fixes-for-greg-20191216
     old: 0000000000000000000000000000000000000000
-    new: 0c6b4d8f9cff864233c8caf3f3418dd883084cf7
+    new: 76470e5108f7474ce053968987513b121f168f5b
