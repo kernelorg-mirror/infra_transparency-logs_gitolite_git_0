@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 16 Dec 2019 01:39:41 -0000
-Message-Id: <160435610779.22617.10196814073957643435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Mon, 16 Dec 2019 01:59:08 -0000
+Message-Id: <160435610787.22617.10545720965341280386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
+  - ref: refs/heads/META
+    old: b15d44fd17d83571436da3ad5ce69d50e12d2539
+    new: e7a1c06445287e9ef5e6ca73fcc8f2038d92f852
   - ref: refs/heads/master
-    old: e42617b825f8073569da76dc4510bfa019b1c35a
-    new: d1eef1c619749b2a57e514a3fa67d9a516ffa919
-  - ref: refs/tags/v5.5-rc2
-    old: 0000000000000000000000000000000000000000
-    new: ff88a16e78d46895b4ccb535462233fe99b17d21
+    old: b8236c94caf0686b1cfacb1348b5a46fa1f52f48
+    new: 51a5605a112f5034d4f3d6401e20f5708b23ca33
