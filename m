@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 16 Dec 2019 04:47:45 -0000
-Message-Id: <160435610853.22617.8980854954705821570@gitolite.kernel.org>
+Date: Mon, 16 Dec 2019 04:47:57 -0000
+Message-Id: <160435610860.22617.17950394791000606281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/fscrypt-pending
-    old: 11f2ed9ca39660a1bf2186d243ab7b55db2d6a35
-    new: 20eb15b437c0a906eb2dc65640c49f4b36a86dab
+  - ref: refs/heads/fsverity-pending
+    old: 57dfaa7731f5ab425476eb0c0897efd032d9e5c8
+    new: 47a68714fece1d5ffdddbaf114a530974780380e
