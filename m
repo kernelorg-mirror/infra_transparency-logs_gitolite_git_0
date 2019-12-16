@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Mon, 16 Dec 2019 21:56:49 -0000
-Message-Id: <160435613362.22617.9525429169602614522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 16 Dec 2019 21:59:01 -0000
+Message-Id: <160435613371.22617.4188181895631931420@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 15ba349fdc06976a1b9f1e1b7f8dfcd2bb9a9065
-    new: 427737edfdc21926186a62a9499dcb4f02ba1461
+  - ref: refs/heads/for_v5.4_arm64_defconfig
+    old: 1da708985a3922055e4e55c6488014247b11824d
+    new: 0000000000000000000000000000000000000000
