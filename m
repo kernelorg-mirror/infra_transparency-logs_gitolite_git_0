@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 16 Dec 2019 13:59:57 -0000
-Message-Id: <160435612063.22617.692533344520939723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Mon, 16 Dec 2019 14:03:33 -0000
+Message-Id: <160435612071.22617.1991759741717861225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/master
-    old: 4df2a8fed8a72fecd5bf4536baab8a210fc99988
-    new: dc67398800d578db319ac6a8f3b23c07257c8ca4
+  - ref: refs/heads/y2038-v4l2-v6
+    old: 4978b35b266866527b33d67f9cdd361d0888dc4b
+    new: cb55ac534930259907f4869c272251d0ad7436ed
