@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Tue, 17 Dec 2019 08:55:49 -0000
-Message-Id: <160435614156.22617.15933113862051856501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 17 Dec 2019 09:00:31 -0000
+Message-Id: <160435614167.22617.9331757036999003631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 373ba306746da2fbd70b0926ed876967e74c0e30
-    new: 565bfb88bff30f18d1e06d721dc33a3af7ed3b56
+  - ref: refs/heads/master
+    old: 25da8c53a2975658804b412015537362e020f2db
+    new: 8f9a6d0293b639381380770086f6752ac05be1bc
