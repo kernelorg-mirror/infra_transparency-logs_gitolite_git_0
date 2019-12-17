@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Tue, 17 Dec 2019 18:05:06 -0000
-Message-Id: <160435615560.22617.2687750988544374316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 17 Dec 2019 18:06:37 -0000
+Message-Id: <160435615570.22617.18070111697116698044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/arm/dt
-    old: e691c23ebe8f0f4a05b6da77060f89e506f63e38
-    new: c3d68019fce26fb6fa3a37fe152635064b16997a
-  - ref: refs/heads/for-next
-    old: 427737edfdc21926186a62a9499dcb4f02ba1461
-    new: f4e199577ba56f334939aac412dda9af5e1b538d
-  - ref: refs/heads/ux500/dt
-    old: 0000000000000000000000000000000000000000
-    new: 42a1e9450c27de15067d1d25f6a608e2bfeb72b2
+  - ref: refs/heads/next
+    old: e42617b825f8073569da76dc4510bfa019b1c35a
+    new: d1eef1c619749b2a57e514a3fa67d9a516ffa919
