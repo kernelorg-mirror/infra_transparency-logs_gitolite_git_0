@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-5.2.y
-Date: Tue, 17 Dec 2019 04:43:24 -0000
-Message-Id: <160435613871.22617.9635251411459096189@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Tue, 17 Dec 2019 04:53:59 -0000
+Message-Id: <160435613882.22617.1543130433241166480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux-5.2.y
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/linux-5.2.y
-    old: d0be30663e55eae69ca332f20ea0fbeff9ac65a1
-    new: 766f754fb8ce57675944d862f1bba4d22c1b82e2
-  - ref: refs/tags/v5.2.27
-    old: 0000000000000000000000000000000000000000
-    new: 898b8056a2834d2aa360babd92feec071b78e1d7
+  - ref: refs/heads/master
+    old: 9eee92a41ae630b2c9e92ae2875ca56801c96b73
+    new: af646bf95381964187d1128999c3265073609fe3
