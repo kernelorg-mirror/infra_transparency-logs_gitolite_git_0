@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 17 Dec 2019 15:35:33 -0000
-Message-Id: <160435615306.22617.14108067071946152346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 17 Dec 2019 15:41:26 -0000
+Message-Id: <160435615315.22617.8649146735298066140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master-pending
-    old: 436e91ecf216e11f29e3cfad8d29f29d8c90cd48
-    new: 65a5373d1948f2a47afad5ed7f2678c6b7304669
-  - ref: refs/heads/pending
-    old: 67c120286a90c23586a84ee34a5d7bc6ec78b729
-    new: 7590efe3e05577da0cc38258ad3092d47003a1db
+  - ref: refs/heads/dev-queue
+    old: 6924182e83319226c0a9ff6c2633c4c7d666d4bc
+    new: f1fc14dbbb89af70f520e1e4e3ee0659f5bbc354
