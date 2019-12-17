@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Tue, 17 Dec 2019 11:57:59 -0000
-Message-Id: <160435614546.22617.11926370454762115557@gitolite.kernel.org>
+Date: Tue, 17 Dec 2019 11:58:05 -0000
+Message-Id: <160435614553.22617.4828319822390333856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: peterz
 repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/x86/static_call
+  - ref: refs/heads/locking/jump_label
     old: 0000000000000000000000000000000000000000
-    new: 2631596620b9911b9fee9317d40e27c7ec15c432
+    new: 1c1403fff4c844b95c51aa3532bfb81884bb583a
