@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Tue, 17 Dec 2019 22:00:15 -0000
-Message-Id: <160435616134.22617.3688390403247824397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/pgpkeys
+Date: Tue, 17 Dec 2019 22:02:26 -0000
+Message-Id: <160435616142.22617.439767459910081027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: mricon
+repo: pub/scm/docs/kernel/pgpkeys
 changes:
-  - ref: refs/heads/todo
-    old: 30a9c26739772d5e224f635e7f705dc30ecbedb7
-    new: d45a02b1a642286e192546cb4d11d6878dab3516
+  - ref: refs/heads/master
+    old: e1154a71b5e3e2667feffd9e312d1e6dcfc9e989
+    new: 27d10815f2500f821b9e0fbf3c83ed6abfe83c54
