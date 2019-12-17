@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Tue, 17 Dec 2019 21:10:21 -0000
-Message-Id: <160435616026.22617.5507953696801505194@gitolite.kernel.org>
+Date: Tue, 17 Dec 2019 21:10:38 -0000
+Message-Id: <160435616034.22617.5939283934594071830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,48 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/for-kbuild-bot/current-stable
-    old: 74023fc646c8fded3656424a696157ecadeb43b6
-    new: 925cbfe727edeb05cff819ee6836524ce9fe8aff
-  - ref: refs/heads/for-kbuild-bot/prepare-release
-    old: 74023fc646c8fded3656424a696157ecadeb43b6
-    new: 925cbfe727edeb05cff819ee6836524ce9fe8aff
-  - ref: refs/heads/linux-5.4.y-rt-rebase
+  - ref: refs/tags/v5.4
     old: 0000000000000000000000000000000000000000
-    new: 925cbfe727edeb05cff819ee6836524ce9fe8aff
+    new: 6e815efe19a99a33b16cc720c3d3a727565a4fa1
+  - ref: refs/tags/v5.4-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 24cb7d7282e06bdeced7f657dff650d3e02f5716
+  - ref: refs/tags/v5.4-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a09a4100c0de95f0c617c7ed2f4b8b45271cd4d5
+  - ref: refs/tags/v5.4-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 3ad6a0c75d5b889c3c010429d4a7c985ff7a0da9
+  - ref: refs/tags/v5.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: ec0c8d6258a65ee84f63cd0507aa444f54507d54
+  - ref: refs/tags/v5.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 9e8d1fa52a51b42513fcba3b8aab4fa36d234e99
+  - ref: refs/tags/v5.4-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 52bed4561efc5aa3ddeda5e62d083f398c217335
+  - ref: refs/tags/v5.4-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 368e906473dfe965c421677be67b4b1297eed6c9
+  - ref: refs/tags/v5.4-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 9b2a6e34b876d9c71fd0feec0e7ee07031bc1902
+  - ref: refs/tags/v5.4.1
+    old: 0000000000000000000000000000000000000000
+    new: 05ad26af9268033b25530c5f13041a6ba76d3ff3
+  - ref: refs/tags/v5.4.2
+    old: 0000000000000000000000000000000000000000
+    new: 906cb79b5ab7f288cf06609dcc7e3609132a74ed
+  - ref: refs/tags/v5.4.3
+    old: 0000000000000000000000000000000000000000
+    new: 5e54134c39a736477218c90a4f4ac3e342235b94
+  - ref: refs/tags/v5.4.3-rt1
+    old: 0000000000000000000000000000000000000000
+    new: 54e596ed7a33c7873adf55e62c073252dabf9058
+  - ref: refs/tags/v5.4.3-rt1-patches
+    old: 0000000000000000000000000000000000000000
+    new: c3ab0711d287b81132c68d4d395fb4547dcfc1cb
+  - ref: refs/tags/v5.4.3-rt1-rebase
+    old: 0000000000000000000000000000000000000000
+    new: ee5c2990e2c88d35490a3c8cfab0162dc628728f
