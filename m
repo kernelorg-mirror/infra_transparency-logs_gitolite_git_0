@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 17 Dec 2019 13:45:00 -0000
-Message-Id: <160435614995.22617.16955158396831287102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/slimbus
+Date: Tue, 17 Dec 2019 13:46:31 -0000
+Message-Id: <160435615004.22617.4759317936654539185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: srini
+repo: pub/scm/linux/kernel/git/srini/slimbus
 changes:
-  - ref: refs/heads/tty-testing
-    old: 9fe0d41ffd39cb4891b53015433580ff6ecb0444
-    new: 4484aa800ac588a1fe2175cd53076c21067f44b4
+  - ref: refs/heads/master
+    old: e42617b825f8073569da76dc4510bfa019b1c35a
+    new: 8f35288566d79095439e59b27767d3352c53bc5c
