@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 17 Dec 2019 23:21:08 -0000
-Message-Id: <160435616268.22617.313695827033685898@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Tue, 17 Dec 2019 23:22:56 -0000
+Message-Id: <160435616275.22617.6898172452471245013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/fixes
-    old: 1913dc869f1c63fcc67455838ff135f08404ce10
-    new: 03729cfa0d543bc996bf959e762ec999afc8f3d2
+  - ref: refs/heads/master
+    old: c12e0c0dd30a95f3d12c9b978a855e17dae15a48
+    new: 52b68d8c50d5fba8a756782cf0369f6df1abb796
