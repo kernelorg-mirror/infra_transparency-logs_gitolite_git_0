@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 17 Dec 2019 09:13:17 -0000
-Message-Id: <160435614190.22617.11607189566321714473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Tue, 17 Dec 2019 09:38:35 -0000
+Message-Id: <160435614200.22617.1894636755153469346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/devfreq-testing
-    old: a369c930182ad941ad10a1730d889306a63f7321
-    new: fa5ac553cfbc0d59e86ed820704cba78ef4ae64b
+  - ref: refs/heads/master
+    old: 9ac4af7e4d2a7f53ce3bdd18285593c1fb0b5b6d
+    new: 6f6dded1385cfb564de85f86126f1c054c8f47b1
+  - ref: refs/heads/net-next
+    old: 0e627190563e8be6fc9c2cc2a8a3c14bd961754c
+    new: 6f6dded1385cfb564de85f86126f1c054c8f47b1
