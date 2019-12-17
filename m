@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Tue, 17 Dec 2019 18:19:27 -0000
-Message-Id: <160435615604.22617.643856155904371437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 17 Dec 2019 18:23:19 -0000
+Message-Id: <160435615611.22617.5616639454909754357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/dev-queue
-    old: abb6f2f26bbb1e3fa7695c6ee6a32d21d46c59b4
-    new: 5fc6f4246a4473707abd2ea240aa0a90760f5436
+  - ref: refs/heads/fixes
+    old: 2c81f0f6d3f52ac222a5dc07a6e5c06e1543e88b
+    new: 300d0092d976ecb03d8b3554b9310de4b87f423f
