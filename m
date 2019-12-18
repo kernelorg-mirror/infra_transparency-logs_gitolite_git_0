@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Wed, 18 Dec 2019 03:34:23 -0000
-Message-Id: <160435616514.22617.10238865079695633378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 18 Dec 2019 03:50:01 -0000
+Message-Id: <160435616525.22617.13224240779706970304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/fixes
-    old: 7ffe956435151aee4e6b54b3850a84b37579f57a
-    new: 13bb95ae200063c886c2242b03c196963c0b7045
+  - ref: refs/heads/for-5.6/io_uring
+    old: f7332e3b04d93c2a97a18434f60bd5333c8f6710
+    new: 7ae45454399294a5086b982aba719e8d110ff129
+  - ref: refs/heads/io_uring-5.5
+    old: 42049711e6e8b40f6e326b56952c00bfe23b4ce0
+    new: abefc865be8af2f1ff5841c70aff53e154b19f4f
