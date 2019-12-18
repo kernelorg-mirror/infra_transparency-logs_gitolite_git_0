@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 18 Dec 2019 16:11:17 -0000
-Message-Id: <160435617346.22617.16106716139052771842@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
+Date: Wed, 18 Dec 2019 16:13:45 -0000
+Message-Id: <160435617355.22617.4576287950407623334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: ebiggers
+repo: pub/scm/fs/fscrypt/fscrypt
 changes:
-  - ref: refs/tags/socfpga_dts_fix_for_v5.5
-    old: 0000000000000000000000000000000000000000
-    new: ad044995eaf1a555f676ad24dbef9dc68ab20414
+  - ref: refs/heads/inline-encryption
+    old: 4941724edfdcbf757825f87dbb179eaa2c6d1c51
+    new: 2073ff2d9af3b5014f216db861ed3924db5e0489
