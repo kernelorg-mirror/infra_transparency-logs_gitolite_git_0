@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Wed, 18 Dec 2019 15:40:11 -0000
-Message-Id: <160435617252.22617.5249166800573455043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 18 Dec 2019 15:48:44 -0000
+Message-Id: <160435617264.22617.12961149300618018803@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/sched-lbnuma-v1r13
-    old: 0000000000000000000000000000000000000000
-    new: cb81c5493a521fb6fcf709d5f326a13f18688654
+  - ref: refs/heads/master
+    old: 4a1bea28b15b4ab9b9c962597162cb4070587763
+    new: b9a4d9410b0ea2b7c571820baa90743cbe92b78d
