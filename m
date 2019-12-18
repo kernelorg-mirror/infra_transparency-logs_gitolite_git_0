@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
-Date: Wed, 18 Dec 2019 16:20:42 -0000
-Message-Id: <160435617385.22617.17429014025084038742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Wed, 18 Dec 2019 16:24:51 -0000
+Message-Id: <160435617395.22617.16557104629307153633@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/fs/fscrypt/fscrypt
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/tags/inline-encryption-v6
-    old: 2073ff2d9af3b5014f216db861ed3924db5e0489
-    new: 9f0d3bdf09beff54083e3d7d2f68bf3f7735c4be
+  - ref: refs/heads/master
+    old: b8d44f9a70cceb8544452cc1390b895f7bd2b786
+    new: 40ae8412b6dc569fec02252f62c8e6cb3c6e8a3b
