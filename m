@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Wed, 18 Dec 2019 13:47:58 -0000
-Message-Id: <160435616959.22617.13542392130824084492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Wed, 18 Dec 2019 13:58:24 -0000
+Message-Id: <160435616966.22617.5891214426822180580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/master
-    old: 0e627190563e8be6fc9c2cc2a8a3c14bd961754c
-    new: 13d74c0a9708a4f1ab0164a800ce9ea3de32f47b
+  - ref: refs/heads/next
+    old: 4edf6f7008b22e89e969d556ab7b162015615755
+    new: 2253ed4b36dc876d1598c4dab5587e537ec68c34
