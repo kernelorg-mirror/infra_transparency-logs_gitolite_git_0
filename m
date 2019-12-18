@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Wed, 18 Dec 2019 15:39:39 -0000
-Message-Id: <160435617244.22617.1084748944285857052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Wed, 18 Dec 2019 15:40:11 -0000
+Message-Id: <160435617252.22617.5249166800573455043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/clone_into_cgroup
-    old: a198694f5e1034a0b50bf11062fcf7f960f11633
-    new: 579390a27f64c910879bc93e33c4dca6ae9882a1
+  - ref: refs/heads/sched-lbnuma-v1r13
+    old: 0000000000000000000000000000000000000000
+    new: cb81c5493a521fb6fcf709d5f326a13f18688654
