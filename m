@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 18 Dec 2019 16:25:55 -0000
-Message-Id: <160435617403.22617.736591460926469727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Wed, 18 Dec 2019 16:26:16 -0000
+Message-Id: <160435617410.22617.6802641587563651979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: 40ae8412b6dc569fec02252f62c8e6cb3c6e8a3b
-    new: 47ee46dd1fad13ac443c84cd60231d4b730ea835
+  - ref: refs/heads/testing
+    old: e5d423cab4523c2621302fb2b28a90ab3f5b8200
+    new: 1b1316bb8f316c4ea575f13dd6da35d6f315bfe8
