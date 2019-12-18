@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Wed, 18 Dec 2019 20:40:34 -0000
-Message-Id: <160435617929.22617.10656290785642731991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Wed, 18 Dec 2019 21:20:31 -0000
+Message-Id: <160435617939.22617.15612570386716269423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/pending-fixes
-    old: 9eed7d73a938cef7d99ec6551b4f35eb1376d2c6
-    new: d5e7f2ed7f958ec05937074233c5fd23abde5d8b
+  - ref: refs/heads/v4.19-rt
+    old: 0e315bfd29ecc19ecfe22cf9c5e0da7da9d7f573
+    new: 5e45a0ea52bc99c515828b0ef501cb320a17f383
