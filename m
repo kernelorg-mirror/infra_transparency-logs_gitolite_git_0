@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 19 Dec 2019 12:46:41 -0000
-Message-Id: <160435618900.22617.3688277399680920838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 19 Dec 2019 12:50:02 -0000
+Message-Id: <160435618910.22617.7494698453692039049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/for_autotest
-    old: 73183f55143309a2ebe036a6b47883be2fcb9c43
-    new: 6882a62e73e2ff965ba9565c60fa023ad9b36940
-  - ref: refs/tags/for_autotest_next
-    old: 73183f55143309a2ebe036a6b47883be2fcb9c43
-    new: 6882a62e73e2ff965ba9565c60fa023ad9b36940
-  - ref: refs/tags/for_upstream
-    old: 73183f55143309a2ebe036a6b47883be2fcb9c43
-    new: 6882a62e73e2ff965ba9565c60fa023ad9b36940
+  - ref: refs/heads/block-5.5
+    old: 1c2197b3fca70b26cc19f085d45df4060e0f0b44
+    new: c7d64d6142662b175fd9e7a57c473ad48248d06f
