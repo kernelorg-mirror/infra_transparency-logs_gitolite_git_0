@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 19 Dec 2019 16:11:00 -0000
-Message-Id: <160435619273.22617.12627576742550914631@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Thu, 19 Dec 2019 16:12:01 -0000
+Message-Id: <160435619283.22617.5695093804594457941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/whatamess
-    old: f1c2e192792e2a3c6c80466354147163697dcee7
-    new: a9a572c4660307eab8de60201b40c9cce83800eb
+  - ref: refs/heads/sched-lbnuma-v2r3
+    old: ad3d7427223122a60cd4a3c907d59f8e787a64a0
+    new: 0000000000000000000000000000000000000000
