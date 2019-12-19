@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
-Date: Thu, 19 Dec 2019 16:00:06 -0000
-Message-Id: <160435619255.22617.16876731694881557230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Thu, 19 Dec 2019 16:06:34 -0000
+Message-Id: <160435619263.22617.5956225536713602092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/linux-3.16.y
-    old: 9f8f7f94aa55f9cdbec409ceb1ae075c5c813241
-    new: fb680c7e5c3697ac5d97a3e1a91e9e878f206d8d
-  - ref: refs/heads/master
-    old: 9f8f7f94aa55f9cdbec409ceb1ae075c5c813241
-    new: fb680c7e5c3697ac5d97a3e1a91e9e878f206d8d
-  - ref: refs/tags/v3.16.80
-    old: 0000000000000000000000000000000000000000
-    new: 06e0283d30d039c3be8912353627b25103737a9a
+  - ref: refs/heads/for-next
+    old: 798a9cada4694ca8d970259f216cec47e675bfd5
+    new: 13eaec4b2adf2657b8167b67e27c97cc7314d923
