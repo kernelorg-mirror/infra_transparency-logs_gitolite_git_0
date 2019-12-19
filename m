@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Thu, 19 Dec 2019 17:34:50 -0000
-Message-Id: <160435619587.22617.12150100951908848215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Thu, 19 Dec 2019 17:44:28 -0000
+Message-Id: <160435619597.22617.7449225059400635326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/efistub-x86-cleanup-v3
-    old: 431ca2b2b6f1bc92e7f371f2b0b5fb298d3acec6
-    new: 9f10e448016147067099f639c07ef62926043a24
+  - ref: refs/heads/rwonce/cleanup
+    old: 3677c82d1b48c0d66cf5a610824058dc92ba42df
+    new: 21243ac8eb60cbe23833835368b3541f5b4573eb
