@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 19 Dec 2019 16:41:06 -0000
-Message-Id: <160435619393.22617.1770712787344136036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Thu, 19 Dec 2019 17:05:54 -0000
+Message-Id: <160435619404.22617.4095609189145163298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 0e9e150e9aacf1dd20ffaad1b448132f38c7614f
-    new: 5f381a956c024d78be56814f10b1dee4c973ea8c
+  - ref: refs/heads/for-next
+    old: e2ec6aef37e699998a9d8df8926a70305b74afd5
+    new: 921377c0b4e8e240e0b56cb13bc22f2ecc4e59df
