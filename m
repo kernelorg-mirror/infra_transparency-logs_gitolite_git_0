@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 19 Dec 2019 17:14:42 -0000
-Message-Id: <160435619499.22617.14955253553878904204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 19 Dec 2019 17:15:30 -0000
+Message-Id: <160435619510.22617.16485525585961538378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/devfreq-next
-    old: d96e4944007e0b7e63a6919f67cc81fd1a6ae26e
-    new: 8ab517d50a70b30cdf52b38f458cdd3be1735805
+  - ref: refs/heads/staging-testing
+    old: 6db45b06611ce8ebae6952e249257bd45d980ed4
+    new: f6fda6b71789c89c24c180cf4a0f5d9a3084d430
