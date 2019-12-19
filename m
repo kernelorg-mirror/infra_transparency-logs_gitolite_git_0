@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 19 Dec 2019 15:48:30 -0000
-Message-Id: <160435619170.22617.2908655655756503827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Thu, 19 Dec 2019 15:51:24 -0000
+Message-Id: <160435619177.22617.17157720612230429731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: b5c7d0d0f7d4a30ae96c1350df677cb849060b7c
-    new: 7745ff9842617323adbe24e71c495d5ebd9aa352
+  - ref: refs/heads/efistub-x86-cleanup-v3
+    old: 22c3736a0f11653e39b1f56ba7949aa375fe428e
+    new: 431ca2b2b6f1bc92e7f371f2b0b5fb298d3acec6
