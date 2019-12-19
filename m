@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 19 Dec 2019 15:56:01 -0000
-Message-Id: <160435619212.22617.9066820464387742943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Thu, 19 Dec 2019 15:56:18 -0000
+Message-Id: <160435619219.22617.7395284983002563114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/linux-5.4.y
-    old: 9a088971000c4e7a4abddf9751649ead4d8a0fe0
-    new: c7cfa74dd3154320e3580a66a0aa5a7e529140de
+  - ref: refs/heads/master
+    old: 4f5cafb5cb8471e54afdc9054d973535614f7675
+    new: e42617b825f8073569da76dc4510bfa019b1c35a
