@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 19 Dec 2019 12:40:26 -0000
-Message-Id: <160435618890.22617.15263934605041038698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 19 Dec 2019 12:46:41 -0000
+Message-Id: <160435618900.22617.3688277399680920838@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/f30
-    old: f5c6f517ac11395ba48cabb8a4a7d36f5b38f5fc
-    new: 2a2ca668769c453c84eb7b8e6f8e890b90340a54
-  - ref: refs/tags/kernel-5.3.18-200.fc30
-    old: 0000000000000000000000000000000000000000
-    new: 2a2ca668769c453c84eb7b8e6f8e890b90340a54
+  - ref: refs/tags/for_autotest
+    old: 73183f55143309a2ebe036a6b47883be2fcb9c43
+    new: 6882a62e73e2ff965ba9565c60fa023ad9b36940
+  - ref: refs/tags/for_autotest_next
+    old: 73183f55143309a2ebe036a6b47883be2fcb9c43
+    new: 6882a62e73e2ff965ba9565c60fa023ad9b36940
+  - ref: refs/tags/for_upstream
+    old: 73183f55143309a2ebe036a6b47883be2fcb9c43
+    new: 6882a62e73e2ff965ba9565c60fa023ad9b36940
