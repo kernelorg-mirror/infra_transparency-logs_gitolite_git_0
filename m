@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Thu, 19 Dec 2019 16:22:35 -0000
-Message-Id: <160435619330.22617.18100929153089706187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 19 Dec 2019 16:22:14 -0000
+Message-Id: <160435619340.22617.14379175665869513061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/notes/signatures/tar
-    old: 6dabc8ab2538c899a1c15b543f22dc9ff0f8c188
-    new: 91ee05fcc7c524905d1266d6837aba8243a8155a
+  - ref: refs/heads/master
+    old: 1e3844e5581e3325b423e55152714463a0571424
+    new: 9b62e36214530451737801a9167e129d9994c176
+  - ref: refs/tags/ath-201912191619
+    old: 0000000000000000000000000000000000000000
+    new: 9b62e36214530451737801a9167e129d9994c176
