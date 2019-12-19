@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Thu, 19 Dec 2019 01:11:44 -0000
-Message-Id: <160435618274.22617.1824418758998488101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 19 Dec 2019 01:16:27 -0000
+Message-Id: <160435618281.22617.13980104081761112353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/for-next
-    old: 463881ac40176a9383dbc5108e260c4b46a6f428
-    new: e2ec6aef37e699998a9d8df8926a70305b74afd5
+  - ref: refs/heads/master
+    old: dacce6412e09b5dce19514e2c4e2a8aab0eb217f
+    new: 6de6c1f840c051017f2308503858ff19344c56b3
