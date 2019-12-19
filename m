@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 19 Dec 2019 13:42:07 -0000
-Message-Id: <160435618969.22617.1908492816162461829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Thu, 19 Dec 2019 13:47:30 -0000
+Message-Id: <160435618976.22617.12177506872735794102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/next
-    old: 85c75a58633c7c6d89f6fa33a60056eb8bd9084a
-    new: cb224132f23e2dda31a71c49f055dd5ce88927fa
+  - ref: refs/heads/android-3.18-preview
+    old: fa11f1b990d0394bb1d093ca13e5aafb13cfc4ba
+    new: 3e11de03bae55a835b9cb0ec34a3d49bc89d6154
