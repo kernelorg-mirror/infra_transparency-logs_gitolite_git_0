@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Thu, 19 Dec 2019 04:57:51 -0000
-Message-Id: <160435618453.22617.4794663009016252856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 19 Dec 2019 05:51:26 -0000
+Message-Id: <160435618459.22617.17523895024940910393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 53f34d41450c033a84f8e97eea5700a95a09aea5
-    new: e7044b35a06a333e676795759b0a76322d36dabd
+    old: e2f4031a21c73fb687d473af5acc08954e78245c
+    new: d9efacfbba7cdcf4746cc6e58cd67a3ef5d6bdce
