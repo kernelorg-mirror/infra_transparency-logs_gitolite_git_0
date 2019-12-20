@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 20 Dec 2019 14:42:35 -0000
-Message-Id: <160435621306.22617.2207018673997928187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Fri, 20 Dec 2019 14:50:44 -0000
+Message-Id: <160435621315.22617.5415401968872574790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/kvm/exception-state
-    old: 13bc7d159d2bddf2b2576aa7e14e0fc60d757ef9
-    new: 5297334631b7c7f9729c5a26d517aec9b9acc69f
+  - ref: refs/heads/core/rseq
+    old: 83b0b15bcb0f700e7c1d070aae2e7841170a4c33
+    new: 4ba96cbf05c8200bf1c85a33e92bb6ebc537a5a1
