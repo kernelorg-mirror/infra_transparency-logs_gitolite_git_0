@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 20 Dec 2019 07:44:41 -0000
-Message-Id: <160435620587.22617.1030668371759370712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Fri, 20 Dec 2019 08:24:11 -0000
+Message-Id: <160435620595.22617.13704603992611688428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/devfreq-testing
-    old: a724e79279cbeb4c01e0bc77aee4a39cdf8581d0
-    new: 9f1963c81644fab2d4bf69f4f45184103314be93
+  - ref: refs/heads/thermal/linux-next
+    old: 3d9613284a62e130fe5eeb22cefe3a8560011120
+    new: 9494f0f9b5dd167719daac5d6365638d757f840c
