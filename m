@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 20 Dec 2019 16:22:33 -0000
-Message-Id: <160435621657.22617.16517807962792678916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Fri, 20 Dec 2019 16:31:29 -0000
+Message-Id: <160435621664.22617.4119679169631295117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
   - ref: refs/heads/for-next
-    old: a032ff0e8065668e672eb2e223e265b7808f35a3
-    new: bfea224d9250e56ed5475bf72190783a7e1d8e43
-  - ref: refs/heads/master
-    old: 6ebcffc21ceadd8776e8d22ae84b02c59c8a7f50
-    new: 9008812f9c0c0d2216337075945e1027021c7cb9
+    old: 13eaec4b2adf2657b8167b67e27c97cc7314d923
+    new: 5084bf6b2006fcd46f1e44e3c51b687507b362e2
+  - ref: refs/heads/xfs-5.5-fixes
+    old: 13eaec4b2adf2657b8167b67e27c97cc7314d923
+    new: 5084bf6b2006fcd46f1e44e3c51b687507b362e2
+  - ref: refs/tags/xfs-5.5-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: e8782ee543d54e8d3051911023b4a0d10bac6888
