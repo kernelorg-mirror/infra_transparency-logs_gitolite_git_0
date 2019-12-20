@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Fri, 20 Dec 2019 16:31:29 -0000
-Message-Id: <160435621664.22617.4119679169631295117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Fri, 20 Dec 2019 16:38:50 -0000
+Message-Id: <160435621672.22617.12938814746528667388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 13eaec4b2adf2657b8167b67e27c97cc7314d923
-    new: 5084bf6b2006fcd46f1e44e3c51b687507b362e2
-  - ref: refs/heads/xfs-5.5-fixes
-    old: 13eaec4b2adf2657b8167b67e27c97cc7314d923
-    new: 5084bf6b2006fcd46f1e44e3c51b687507b362e2
-  - ref: refs/tags/xfs-5.5-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: e8782ee543d54e8d3051911023b4a0d10bac6888
+  - ref: refs/heads/crypto-pending
+    old: d10e9ca8092875e2214fbdf9e62ca3dfa3733441
+    new: 4efe6baace04c18988b33c44ebfc38fe0f6f9489
