@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Fri, 20 Dec 2019 12:23:56 -0000
-Message-Id: <160435621022.22617.6025499436504985084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 20 Dec 2019 12:38:04 -0000
+Message-Id: <160435621030.22617.11528579515219378796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/iwlwifi-next-sent-for-review-2019-12-20
-    old: ae0a723c4cfd89dad31ce238f47ccfbe81b35b84
-    new: c77b70c3928feb78bf1e082c3e604124a59b9c67
+  - ref: refs/heads/f31
+    old: 0bf52ef14f5ff2790dcb541df4c6ee57c8b502f2
+    new: 285ef73d641e330300158d3976373fb776cc69d1
+  - ref: refs/tags/kernel-5.4.5-300.fc31
+    old: 0000000000000000000000000000000000000000
+    new: 285ef73d641e330300158d3976373fb776cc69d1
