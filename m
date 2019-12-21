@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Sat, 21 Dec 2019 01:16:39 -0000
-Message-Id: <160435622356.22617.17846270443144487753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Sat, 21 Dec 2019 01:46:35 -0000
+Message-Id: <160435622366.22617.14266428694127034909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/droid4-pending-v5.4
-    old: 4f22af671220e2189923e81071bae0eaecccd0ce
-    new: c2b4a42ab34ef2755b62beeea3f19a1be8cc90fb
+  - ref: refs/heads/fsverity-pending
+    old: 5b8ffdde16a1ef4890b6237ea4a8b8ff39d2203b
+    new: 515566579eafa38bec2f7e1597cc6183a2e55d5f
