@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Sat, 21 Dec 2019 14:05:10 -0000
-Message-Id: <160435622844.22617.14511266788392659558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Sat, 21 Dec 2019 14:31:25 -0000
+Message-Id: <160435622852.22617.1598693144023017233@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
   - ref: refs/heads/master
-    old: 8d853d0bbf4487af9445f7253c1951970ce75200
-    new: ab1665679b00fd2b3f955596da837d9694732b24
+    old: f268b549b084193f797da17bccea4e7fa99ab2e2
+    new: 2347adedafafd972280bee56225958142f1b8aea
