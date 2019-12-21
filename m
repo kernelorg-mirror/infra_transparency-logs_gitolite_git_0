@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Sat, 21 Dec 2019 09:06:27 -0000
-Message-Id: <160435622534.22617.17404744565915694363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 21 Dec 2019 09:37:49 -0000
+Message-Id: <160435622541.22617.7856643124661029888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 3a9415be4767aa348e1cfdf9a35fcdeaf164ecf2
-    new: ffe3c6940cb009178b901eee2300678a51fc2242
+  - ref: refs/heads/master
+    old: a75067ee5596a83aaed5f04b7729862b65be589f
+    new: 1bb94626764ad3d71a0a82e444c5b37404d83475
