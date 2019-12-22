@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Sun, 22 Dec 2019 18:16:53 -0000
-Message-Id: <160435623540.22617.13507115465419900418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Sun, 22 Dec 2019 18:30:31 -0000
+Message-Id: <160435623548.22617.11130429824064719110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/clone_into_cgroup
-    old: 11babe919fd459b0be7f88fd0ae4aae77bbb22da
-    new: 27bfe06a808b61cb6fa22aff9ce7e81b45ec2ea8
+  - ref: refs/heads/droid4-pending-v5.4
+    old: c2b4a42ab34ef2755b62beeea3f19a1be8cc90fb
+    new: 06df6b5261434a5a2f0b1255373aeb2fb1e99f2f
