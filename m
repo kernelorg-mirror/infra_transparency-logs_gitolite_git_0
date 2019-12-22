@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sun, 22 Dec 2019 10:30:49 -0000
-Message-Id: <160435623351.22617.428739913029465078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Sun, 22 Dec 2019 10:32:30 -0000
+Message-Id: <160435623361.22617.15649625186804319840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 60b04df6bfbf7e65954c44f7945b381e0fee5b6a
-    new: b8e382a185ebb1bca66bd541e5a0f858b6b9cbb9
+  - ref: refs/heads/perf/lib
+    old: f66df3655d8c72565a65626b731d2351bbd45a02
+    new: 49f0a13aa621aef61dfc9ec8043609f10f341972
