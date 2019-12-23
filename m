@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
-Date: Mon, 23 Dec 2019 05:17:54 -0000
-Message-Id: <160435623980.22617.1116537315180734627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 23 Dec 2019 05:46:07 -0000
+Message-Id: <160435623990.22617.18028138184778153424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dlemoal
-repo: pub/scm/linux/kernel/git/dlemoal/zonefs
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/for-5.6
-    old: c02d0115fcf78cd7a072187b8f2bc8f4e8bca171
-    new: 3b718339a0b89d43621ab9a8b284e7460f462c7e
+  - ref: refs/heads/clone_into_cgroup
+    old: 7415911d2fbd5f0d05d5b3cde4f6673fad4166b6
+    new: 43d4bfe11b781138e446e51a9518bf3e1eec1bbb
