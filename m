@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Mon, 23 Dec 2019 11:57:36 -0000
-Message-Id: <160435624237.22617.10393159737987292096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 23 Dec 2019 11:57:43 -0000
+Message-Id: <160435624245.22617.7797313906578566926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/thinkpad-p1-gen-2-x1-extreme-gen-2
-    old: 3067fa52406bbe8fb0c3666ff944debf04e3cce4
-    new: 7b3f43d628b50b3c8d1b6e119ab1d103e0d22876
+  - ref: refs/heads/master
+    old: d1eef1c619749b2a57e514a3fa67d9a516ffa919
+    new: 46cf053efec6a3a5f343fead837777efe8252a46
