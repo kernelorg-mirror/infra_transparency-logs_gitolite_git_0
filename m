@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Mon, 23 Dec 2019 23:02:06 -0000
-Message-Id: <160435624894.22617.2099910952451764025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Mon, 23 Dec 2019 23:40:07 -0000
+Message-Id: <160435624906.22617.430253485121532118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/next
-    old: 030b995ad9ece9fa2d218af4429c1c78c2342096
-    new: 15b590a81fcdd44ddcb4810f2a6334df8b6ca512
+  - ref: refs/heads/pending
+    old: d84a7a654a66eead599cfd4f436d1f921e01074f
+    new: fb3c06cfda0db68f6082f05c43d63c1fb1761af0
+  - ref: refs/tags/iwlwifi-sent-for-review-2019-12-24
+    old: 0000000000000000000000000000000000000000
+    new: fb3c06cfda0db68f6082f05c43d63c1fb1761af0
