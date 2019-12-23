@@ -1,28 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Mon, 23 Dec 2019 21:40:07 -0000
-Message-Id: <160435624858.22617.4938341217796117048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Mon, 23 Dec 2019 22:10:04 -0000
+Message-Id: <160435624870.22617.3547396915903039923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/arm/smmu
-    old: 34d1b0895dbd10713c73615d8f532e78509e12d9
-    new: 1ea27ee2f76e67f98b9942988f1336a70d351317
-  - ref: refs/heads/core
-    old: 808be0aae53a3675337fad9cde616e086bdc8287
-    new: c11738cf9d2931c2dbdc44b984ba03519cdeb7fb
-  - ref: refs/heads/master
-    old: b4133291abd0bb500415c8f6a374e1d534bf84f0
-    new: 3a758ee045afdb5cb6a4542e2926a3196722040f
-  - ref: refs/heads/next
-    old: c18647900ec864d401ba09b3bbd5b34f331f8d26
-    new: cdd1a5d53fd599907015f72b3ac67ec28ea286f1
-  - ref: refs/heads/x86/amd
-    old: 3c124435e8dd516df4b2fc983f4415386fd6edae
-    new: 2ca6b6dc8512abd697c251c3e492fb12f3cb1856
+  - ref: refs/heads/queue-4.14
+    old: f30fa2c32f0d9c06976e2400a22dec742197927b
+    new: c3aec84974b49ff6dc954610d47e0c0dc89f0277
+  - ref: refs/heads/queue-4.19
+    old: 72ab7b7dc171eca297b25c30866d4bd041f378ff
+    new: 9608b4c7988092c7d240c2728d6f909d5ef93f8f
+  - ref: refs/heads/queue-4.4
+    old: 807e975d177bca1060ac3f9633adc34155a64cc4
+    new: 4c834a5cb59744dbc261d27024645f519e04535f
+  - ref: refs/heads/queue-4.9
+    old: c1606b16ad2ef060272ddc88b3727c23e09ea618
+    new: 6796cb2db8075fdda99996f1b37724d6fb9c9704
+  - ref: refs/heads/queue-5.4
+    old: 67551330b295b8c966347d6aebe16f05b4f8407d
+    new: 429ba8e9b3b3d8a220f6424fe3a0eb1b2b79c2dd
