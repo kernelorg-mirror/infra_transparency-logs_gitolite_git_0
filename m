@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 24 Dec 2019 16:19:24 -0000
-Message-Id: <160435625181.22617.5762709766022665542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 24 Dec 2019 16:23:06 -0000
+Message-Id: <160435625191.22617.12834984418497787205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/for-next/scmi
-    old: 34ce3c5e691206d388fcc61f3da2ce8fe8a1907a
-    new: 75ee475c401865d7cff595c8079a902397de15e5
+  - ref: refs/heads/efi/further-cleanup-x86
+    old: 5965788a0fdae2da6d9bb15c7c0b9463dbbe9973
+    new: a148b2d2bb565e264964d9bb49a28a93f93798a7
