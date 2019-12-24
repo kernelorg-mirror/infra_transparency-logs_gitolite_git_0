@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Tue, 24 Dec 2019 14:37:49 -0000
-Message-Id: <160435625161.22617.9578293266855509080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 24 Dec 2019 14:38:40 -0000
+Message-Id: <160435625168.22617.9182979853011801017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
   - ref: refs/heads/next
-    old: 93df399531a5fd3efcd87f2a942288d99fe1fd82
-    new: c51a0735389b92cb0025137af0034773773ad7da
-  - ref: refs/tags/efi-next
-    old: e8d4c652658ddf5e75aeaacc6c1311a6afc939a5
-    new: d5be77cf8ff3cb35d049077915368c46815489f1
+    old: 96e1968f820680e130aca5d6e517d2de78f64eb2
+    new: c7455589449251b6aebd895495b5d4d669eeb503
