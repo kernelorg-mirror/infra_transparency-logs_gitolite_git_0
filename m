@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Tue, 24 Dec 2019 14:13:50 -0000
-Message-Id: <160435625142.22617.6781673909434565117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 24 Dec 2019 14:30:08 -0000
+Message-Id: <160435625154.22617.3932769088264494063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/next
-    old: a7e55dc11404fd20ebf5fdbc38325afff7b70972
-    new: 93df399531a5fd3efcd87f2a942288d99fe1fd82
-  - ref: refs/tags/efi-next
-    old: 5f60fb99862a3f748045331d89ef87317b801718
-    new: e8d4c652658ddf5e75aeaacc6c1311a6afc939a5
+  - ref: refs/heads/for-linus
+    old: 8cc0991c09bfd11fd878b0321a7a06724520d879
+    new: c366b3dbbab14b28d044b94eb9ce77c23482ea35
+  - ref: refs/heads/for-next
+    old: bd3eb4e87eb399a9fe15ef1b59db78faf9c20359
+    new: d61fe22c2ae42d9fd76c34ef4224064cca4b04b0
+  - ref: refs/heads/master
+    old: 164d8bb1897b353ee54693abe9e1d1a33a77e390
+    new: 92cf5a1bfb8cb28ec466f98a7b57422c91cb26f7
