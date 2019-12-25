@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Wed, 25 Dec 2019 16:02:17 -0000
-Message-Id: <160435625690.22617.3088474694647896710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
+Date: Wed, 25 Dec 2019 17:33:02 -0000
+Message-Id: <160435625698.22617.10653047982460031981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: abelloni
+repo: pub/scm/linux/kernel/git/at91/linux
 changes:
-  - ref: refs/heads/master
-    old: 9dda00721dfe687edf46916b028725090df6a7af
-    new: 116393bb76146bfc9ae745631b917eff240db181
+  - ref: refs/heads/at91-soc
+    old: 4ba0c67b780c405aeb648c0c2e48b718b41475a0
+    new: df131776657b4d4dc521727802efbc6f90e0b26b
