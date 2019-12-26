@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 26 Dec 2019 10:15:07 -0000
-Message-Id: <160435626221.22617.8142896793114124525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Thu, 26 Dec 2019 10:56:23 -0000
+Message-Id: <160435626230.22617.4470294885751332640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/sunxi/dt-for-5.6
-    old: b39f712dbe8596e08e0da904c8a89f194764a2c2
-    new: 1b27080ab24506263d9b789e2f5e998cf618b92c
-  - ref: refs/heads/sunxi/for-next
-    old: 691df8c09471b9b6959f6ee72afc7d7903e3e0b3
-    new: 0b3126f60ffd59c430051eeafae7799ae059b7ee
+  - ref: refs/heads/fixes
+    old: cd217ee6867d285ceecd610fa1006975d5c683fa
+    new: ea137a89b5ddeb0061df8eef9b8ceca3d04f48b1
