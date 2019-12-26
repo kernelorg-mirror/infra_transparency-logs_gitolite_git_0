@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 26 Dec 2019 18:50:02 -0000
-Message-Id: <160435626511.22617.1322232897826253968@gitolite.kernel.org>
+Date: Thu, 26 Dec 2019 18:50:12 -0000
+Message-Id: <160435626519.22617.17678660434516025320@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,12 @@ service: git-receive-pack
 user: axboe
 repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-5.6/io_uring
-    old: d1d3591570cef365c91be69b2ec23ceb8bb501ca
-    new: 9d62111118f330d11d69c0c46fd31974086d99e7
-  - ref: refs/heads/for-next
-    old: bfaf78339127ded73e8523f3298856d166d0e57a
-    new: 5829729d29c6b1c1f4964a80e4f48a78fca669be
+  - ref: refs/tags/block-5.5-20191226
+    old: 0000000000000000000000000000000000000000
+    new: f844681e814086ab9777fb2b85670d56f74d73e0
+  - ref: refs/tags/io_uring-5.5-20191226
+    old: 0000000000000000000000000000000000000000
+    new: 584c70b5735fa8dd92af22bb0bacd1ff65771591
+  - ref: refs/tags/libata-5.5-20191226
+    old: 0000000000000000000000000000000000000000
+    new: 8e6dea21fc5bd354b4604b92f5931b08ae023a81
