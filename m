@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Fri, 27 Dec 2019 13:24:36 -0000
-Message-Id: <160435627017.22617.990882210496872179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+Date: Fri, 27 Dec 2019 13:36:36 -0000
+Message-Id: <160435627024.22617.11539197948863612818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
 changes:
-  - ref: refs/heads/thermal/linux-next
-    old: 9494f0f9b5dd167719daac5d6365638d757f840c
-    new: 09a1f1817b04570b2b8ba8575eaaff121d3e202c
+  - ref: refs/heads/master
+    old: 7ad083ac9c223aeb9c02ce065d8ac4e9fe68793e
+    new: 6b29c16b7cfdbe8d2932a668c460c8b745f5024b
