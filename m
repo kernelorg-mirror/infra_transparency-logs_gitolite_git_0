@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 27 Dec 2019 10:19:05 -0000
-Message-Id: <160435626937.22617.10521771649793300475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Fri, 27 Dec 2019 10:24:59 -0000
+Message-Id: <160435626944.22617.7328128647834739466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/acpi-tables
-    old: 03d1571d9513369c17e6848476763ebbd10ec2cb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pm-s2idle-rework
-    old: b90ff3554aa3e123bb7e6d08789f6fd92d86ddde
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pm-s2idle-testing
-    old: a4ba90478bb5ac3b5e2714fdb228f3eaa03c0f87
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/xps13-9380-20190826
-    old: 7f9a434ba6910233ff65feed208479c4b5781f40
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: c6d633a927499f35a06455a960ad6b5a59c87c2c
+    new: 59e056cda4beb5412e3653e6360c2eb0fa770baa
