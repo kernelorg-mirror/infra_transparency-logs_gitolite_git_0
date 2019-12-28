@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Sat, 28 Dec 2019 15:53:14 -0000
-Message-Id: <160435627739.22617.6329733390702549523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sat, 28 Dec 2019 16:50:02 -0000
+Message-Id: <160435627751.22617.81658148352079087@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/gpio-descriptors-usb
-    old: ca14e4ed7418f707c4cf5f18141767571cf71e3c
-    new: ec84cd4d1bb85874b0ed3f5e4e567fb2ccb956bd
+  - ref: refs/heads/block-5.5
+    old: b2c0fcd28772f99236d261509bcd242135677965
+    new: 85a8ce62c2eabe28b9d76ca4eecf37922402df93
