@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sat, 28 Dec 2019 15:15:58 -0000
-Message-Id: <160435627725.22617.13200097571601266888@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Sat, 28 Dec 2019 15:53:14 -0000
+Message-Id: <160435627739.22617.6329733390702549523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/efi-more-cleanup-for-v5.6
-    old: 0000000000000000000000000000000000000000
-    new: e28d474b3424b9f40869c66d4eac44b5f292222a
+  - ref: refs/heads/gpio-descriptors-usb
+    old: ca14e4ed7418f707c4cf5f18141767571cf71e3c
+    new: ec84cd4d1bb85874b0ed3f5e4e567fb2ccb956bd
