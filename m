@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
-Date: Sun, 29 Dec 2019 05:32:48 -0000
-Message-Id: <160435628023.22617.2353242430387690905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Sun, 29 Dec 2019 05:34:07 -0000
+Message-Id: <160435628034.22617.12508389976528921683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: andersson
-repo: pub/scm/linux/kernel/git/andersson/remoteproc
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 28094012294c97a0cc6b1cb27d696e50414a8660
-    new: 447e58a8d18a3e7b2fda8014d1a126c3d94037cb
+  - ref: refs/heads/dts-for-5.6
+    old: b1ca5b49f1e51458930c2e6aa566bd5b9b3b9c55
+    new: ced44b9da52d455ecd3ee0798d148833c150cbbc
