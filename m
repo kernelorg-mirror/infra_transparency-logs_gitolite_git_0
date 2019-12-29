@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/queue-3.18
-Date: Sun, 29 Dec 2019 14:51:18 -0000
-Message-Id: <160435628231.22617.11862068510760684589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Sun, 29 Dec 2019 15:09:09 -0000
+Message-Id: <160435628239.22617.9023892483156828036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/queue-3.18
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: d769c81d544d3530bb958dcc6a3059c214a49c25
-    new: 21eb4072e67e107e56eaac35c686a0f91c077049
+  - ref: refs/heads/next
+    old: dd06415caf9c928f511d481d56146ece703dd0ae
+    new: c7455589449251b6aebd895495b5d4d669eeb503
