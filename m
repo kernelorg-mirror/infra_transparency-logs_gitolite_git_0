@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Sun, 29 Dec 2019 16:03:30 -0000
-Message-Id: <160435628352.22617.11929312207715376489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Sun, 29 Dec 2019 16:08:54 -0000
+Message-Id: <160435628358.22617.3844853913379403206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/testing
-    old: bac4ee77f011556c9583f10e866cc829bc4df79b
-    new: 415a95f3821122605cec7d2207318b8c7fd9151b
+  - ref: refs/heads/master
+    old: a269c95dc8a9b94e2956295179f9dc8f4515465a
+    new: 71496f3811311ddcc0ab325594c88cacfd3e5b1a
