@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Mon, 30 Dec 2019 17:37:57 -0000
-Message-Id: <160435629296.22617.2408704198292212610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 30 Dec 2019 17:40:04 -0000
+Message-Id: <160435629305.22617.8222363999106240977@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/for-next
-    old: ed21b314fb85e90c311d24ea9f44f3f216b2807a
-    new: 72475dbe8f40c660f591de2e3e8d309d78087d85
-  - ref: refs/heads/next/drivers
-    old: 81a0efb7af7a586b2f0dd73ac1913b1691cdff12
-    new: 5383953f1c4f2f1a84d01341971b2bfb193730cf
+  - ref: refs/heads/linux-5.4.y
+    old: 217b1657089ede342e0c843a62f870e499422983
+    new: 6d21990a6f6c8939c7d57ef7abc4049e29672f4d
