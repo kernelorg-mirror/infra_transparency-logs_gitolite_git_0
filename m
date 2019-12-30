@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
-Date: Mon, 30 Dec 2019 21:18:37 -0000
-Message-Id: <160435629663.22617.8924330906857408813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Mon, 30 Dec 2019 21:19:27 -0000
+Message-Id: <160435629670.22617.7037175584394474649@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/master
-    old: 02168e476e94a7e55d698a49f37763002f06cc3d
-    new: 05abfa106f661e76b7458071e3aebf2607d0bbd8
+  - ref: refs/heads/deadlock-fixes
+    old: f32251ae5b01466baf87b25647ae34174b824be7
+    new: cb2d71dde15472e9b22856f5d8a86bd3302377f8
