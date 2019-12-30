@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 30 Dec 2019 15:29:36 -0000
-Message-Id: <160435629224.22617.4150369182824320141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 30 Dec 2019 16:35:02 -0000
+Message-Id: <160435629232.22617.10644230763520762005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: bot-korg-remail
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/efi-more-cleanup-for-v5.6-v2
+  - ref: refs/tags/driver-core-5.4-rc1
     old: 0000000000000000000000000000000000000000
-    new: 999bdb241594e4915bf166db9985a0a6f5d29f57
+    new: ffda842b7567b79fca3cc499d33876fc69ad6d2a
