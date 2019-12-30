@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 30 Dec 2019 19:42:38 -0000
-Message-Id: <160435629550.22617.240926864787377259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 30 Dec 2019 19:49:31 -0000
+Message-Id: <160435629557.22617.10991605194705801753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: acfe9d882f586288f663aa73209f40e034003c13
-    new: 2905e03482beff3c7973cc3c2c21edc5dafcf757
+  - ref: refs/heads/renesas/topic/i2c_alias_device
+    old: 0000000000000000000000000000000000000000
+    new: 6b7d26486568249ff9de6d909f27954161861c58
