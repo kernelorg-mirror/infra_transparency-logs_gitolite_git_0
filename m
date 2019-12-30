@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 30 Dec 2019 20:54:07 -0000
-Message-Id: <160435629635.22617.5134377022771773129@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 30 Dec 2019 20:54:33 -0000
+Message-Id: <160435629642.22617.16196995922451246305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-next/pstore
-    old: e1cd6a161171840b89d7bcc3edb1a458b169bd4a
-    new: 4b32ab4219e6e3480ceffabe66575fddea49e447
+  - ref: refs/heads/wip-bitlocker
+    old: 451589a36b5356b16b7548be986dfd4ad5a6968f
+    new: ab6ab8e65cdb25f133849e7be06d3709a894ff92
