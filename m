@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Mon, 30 Dec 2019 17:54:41 -0000
-Message-Id: <160435629322.22617.11819221953818001019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 30 Dec 2019 18:02:57 -0000
+Message-Id: <160435629331.22617.11906833459500314733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 9aa138ba9d53c95a1f3195d678a04d0b6104ec2a
-    new: b0639904f157b07bb8ec02e4cfbe1e0b133ba822
+  - ref: refs/heads/omap-for-v5.6/ti-sysc-dt
+    old: a6c8056d2f34e8d8fec398630facb32673f23984
+    new: d71b48236c83a8a732ccaf23dbf3b719d5c62e88
