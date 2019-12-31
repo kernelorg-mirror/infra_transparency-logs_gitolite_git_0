@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
-Date: Tue, 31 Dec 2019 13:18:13 -0000
-Message-Id: <160435630179.22617.13573727983106928840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 31 Dec 2019 13:25:41 -0000
+Message-Id: <160435630186.22617.14701954863893951943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/davem/net-next
-    old: 1a1fda57b400160c79287479dc05d8b8b3f7113d
-    new: 9e860947d8d7a1504476ac49abfce90a4ce600f3
   - ref: refs/heads/master
-    old: 4d0c1fe7344890cf04131a2d33c9727fe26bf275
-    new: da26044a091393f87f325b0d36c15e5e066ff1cd
+    old: 116e8f419ca93d582caec60a551102211a88dd4f
+    new: 482eccd0ac81cc843cad2de2c69c1d9322ddc8c8
+  - ref: refs/tags/renesas-drivers-2019-12-31-v5.5-rc4
+    old: 0000000000000000000000000000000000000000
+    new: fb0c53942c2fa05eff0d20b15614a50a4746c6d8
+  - ref: refs/tags/renesas-devel-2019-12-31-v5.5-rc4
+    old: 0000000000000000000000000000000000000000
+    new: c0f3606ef0ecb126e24728e961440b0e10ee6ed7
+  - ref: refs/tags/v5.5-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 31724e5503a9ffd71c440c31a1e3d6a50bd50186
