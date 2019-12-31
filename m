@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 31 Dec 2019 16:59:15 -0000
-Message-Id: <160435630367.22617.1090750184756580897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 31 Dec 2019 17:05:50 -0000
+Message-Id: <160435630374.22617.17679639300797662425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: d9d39f18121e09b1fa293a6b344c8198d52c766f
-    new: 35c49ababfbded8195e8ad7cc98b7f90649d1661
-  - ref: refs/heads/wip-luks2
-    old: 5e52a806c4ee7db88610fd53b899b46acdb1f957
-    new: 7f92f6ce29d1cbd4aded9863d811b6aec1e3a55c
-  - ref: refs/merge-requests/69/merge
-    old: ccac157fcfbac3eec962acdbea984287edb5347a
-    new: 57cff4e26aba668e28f7e6dd2a9a50a0f2172357
-  - ref: refs/merge-requests/72/merge
-    old: db75ee5db66c03ed6b076fcf13a64f2ccb8e0cb4
-    new: 6a1ab99ed83b8f142cce9781c653cef679e2150b
+  - ref: refs/heads/droid4-pending-v5.4
+    old: 06df6b5261434a5a2f0b1255373aeb2fb1e99f2f
+    new: 415df34a2a268de2d76b91b3035637a889f6eb08
