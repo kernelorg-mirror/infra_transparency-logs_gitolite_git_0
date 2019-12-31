@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 31 Dec 2019 19:41:28 -0000
-Message-Id: <160435630572.22617.15389977572493519933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
+Date: Tue, 31 Dec 2019 20:52:21 -0000
+Message-Id: <160435630580.22617.8479118034725605278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
 changes:
-  - ref: refs/heads/master
-    old: fd6988496e79a6a4bdb514a4655d2920209eb85d
-    new: 738d2902773e30939a982c8df7a7f94293659810
+  - ref: refs/heads/chromeos-5.4__release/core49-92
+    old: 88f5a658b811d2c56afa76f6ce2c22c46aa856d7
+    new: e41931c42b0e7666e13c22e0f13bbf7530717f99
+  - ref: refs/tags/chromeos-5.4__release/core49-2019-12-31
+    old: 0000000000000000000000000000000000000000
+    new: e41931c42b0e7666e13c22e0f13bbf7530717f99
