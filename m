@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 31 Dec 2019 12:29:28 -0000
-Message-Id: <160435630165.22617.13363268830711893979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 31 Dec 2019 12:50:07 -0000
+Message-Id: <160435630172.22617.17309249330824522091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: 533ed76a26550633fa3d560d2a6efc4d3dc92797
-    new: 0a7ea9b025d986ee3245baab17a874d3d1563dad
-  - ref: refs/heads/queue-rc
-    old: 16dc330b2ea32d67a0b519e28d325427877f3d19
-    new: d02fbd785f1928d233e582a6825fea429c9bdd5c
+  - ref: refs/heads/efi-cleanup-v2
+    old: 32827f9ddca1fe151692f27072f63a8baf32fbb5
+    new: d8ffbb6e14c5718e6a53edf0af2f10d69663b4e9
