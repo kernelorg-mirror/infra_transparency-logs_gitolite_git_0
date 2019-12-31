@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 31 Dec 2019 10:14:50 -0000
-Message-Id: <160435630047.22617.12278988814042037141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 31 Dec 2019 10:17:32 -0000
+Message-Id: <160435630054.22617.4640674219203560095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/fixes
-    old: ea137a89b5ddeb0061df8eef9b8ceca3d04f48b1
-    new: 4f510aa10468954b1da4e94689c38ac6ea8d3627
+  - ref: refs/heads/wip-bitlocker
+    old: a987dd95b8b55ba68e4b9cfe6e3253214c5b56e4
+    new: 71a1698bf212fb1002cc45b4e9c047bd91a86bfd
