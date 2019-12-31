@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
-Date: Tue, 31 Dec 2019 20:52:21 -0000
-Message-Id: <160435630580.22617.8479118034725605278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 31 Dec 2019 21:03:11 -0000
+Message-Id: <160435630588.22617.9821280145087876814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/chromeos-5.4__release/core49-92
-    old: 88f5a658b811d2c56afa76f6ce2c22c46aa856d7
-    new: e41931c42b0e7666e13c22e0f13bbf7530717f99
-  - ref: refs/tags/chromeos-5.4__release/core49-2019-12-31
-    old: 0000000000000000000000000000000000000000
-    new: e41931c42b0e7666e13c22e0f13bbf7530717f99
+  - ref: refs/heads/master
+    old: 35c49ababfbded8195e8ad7cc98b7f90649d1661
+    new: 188cb114af94173078004632f2128663682f4fdb
+  - ref: refs/heads/wip-luks2
+    old: 7f92f6ce29d1cbd4aded9863d811b6aec1e3a55c
+    new: 2b0a5ad266704cd749f067e1ab75b634feeda9f6
+  - ref: refs/merge-requests/69/merge
+    old: 57cff4e26aba668e28f7e6dd2a9a50a0f2172357
+    new: 234ef45c8f15bc3ee58f11597c329f1661f8f308
