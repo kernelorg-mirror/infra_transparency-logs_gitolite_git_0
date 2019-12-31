@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
-Date: Tue, 31 Dec 2019 18:40:29 -0000
-Message-Id: <160435630532.22617.4223396875848878250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 31 Dec 2019 19:10:00 -0000
+Message-Id: <160435630540.22617.18234857987296394142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/v5.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3e4fa608e7227f8bde448547589146f40dd46081
+  - ref: refs/heads/master
+    old: 9e41fbf3dd38327d440a8f3ba0c234519dbb5280
+    new: 9e860947d8d7a1504476ac49abfce90a4ce600f3
