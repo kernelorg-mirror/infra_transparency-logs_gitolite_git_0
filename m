@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Tue, 31 Dec 2019 10:55:46 -0000
-Message-Id: <160435630068.22617.12638966641358912344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Tue, 31 Dec 2019 10:58:22 -0000
+Message-Id: <160435630075.22617.6998610152699611251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/next
-    old: cf7bac19d9977be43579db8122b5d14344793ba5
-    new: ab360172947c9b63eeb78428b7f48919f810b4e5
+  - ref: refs/tags/phy-for-5.5-rc
+    old: 0000000000000000000000000000000000000000
+    new: eac9d54a0309ba7c1ae948c4a6da7fe9217adb73
