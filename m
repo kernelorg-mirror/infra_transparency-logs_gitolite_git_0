@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 31 Dec 2019 12:50:07 -0000
-Message-Id: <160435630172.22617.17309249330824522091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Tue, 31 Dec 2019 13:18:13 -0000
+Message-Id: <160435630179.22617.13573727983106928840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/efi-cleanup-v2
-    old: 32827f9ddca1fe151692f27072f63a8baf32fbb5
-    new: d8ffbb6e14c5718e6a53edf0af2f10d69663b4e9
+  - ref: refs/heads/davem/net-next
+    old: 1a1fda57b400160c79287479dc05d8b8b3f7113d
+    new: 9e860947d8d7a1504476ac49abfce90a4ce600f3
+  - ref: refs/heads/master
+    old: 4d0c1fe7344890cf04131a2d33c9727fe26bf275
+    new: da26044a091393f87f325b0d36c15e5e066ff1cd
