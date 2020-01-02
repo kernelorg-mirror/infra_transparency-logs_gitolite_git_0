@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 02 Jan 2020 12:09:36 -0000
-Message-Id: <160435633098.22617.10237994443135135065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Thu, 02 Jan 2020 12:13:46 -0000
+Message-Id: <160435633105.22617.10549220711921482730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 694d82734bbe100497137b8759a9a3cbcdd32bd3
-    new: f247038e6537dbe133d590097664bd81e9153b66
+  - ref: refs/heads/next
+    old: dc4a61197e82cebed355b44958aba26fb2e26f54
+    new: 5237c779f91c2f7f62a39e1f2c90eaba4ea89bd5
+  - ref: refs/tags/efi-next
+    old: 06b06faabc18139357bb10b3b031384ca8a0df6d
+    new: 94b8e9621a55aa66d3f260830860cbe9ba31de63
