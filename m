@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 02 Jan 2020 17:07:53 -0000
-Message-Id: <160435633562.22617.10851895634763039740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Thu, 02 Jan 2020 17:26:48 -0000
+Message-Id: <160435633569.22617.13848432807258218656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/ceph-async-dirops
-    old: 1194f863d145439ed4a7c809fba90f9a130ce8a9
-    new: 178af3615fc14434a2565427808d422c2574a248
+  - ref: refs/heads/efi-cleanup-v2
+    old: 49578e05c876ced1442ada9cfa4fc1115f60ed28
+    new: 7bf636fa1e5bb2297ebc87d15da7ece8a98c074a
