@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Thu, 02 Jan 2020 13:17:04 -0000
-Message-Id: <160435633201.22617.300416202992443432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Thu, 02 Jan 2020 13:29:31 -0000
+Message-Id: <160435633208.22617.4771246338225551913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/master
-    old: fd6988496e79a6a4bdb514a4655d2920209eb85d
-    new: 738d2902773e30939a982c8df7a7f94293659810
+  - ref: refs/tags/linux-can-fixes-for-5.5-20200102
+    old: 901b5ca83b5cfc455f4d766114c4e943b63ee77a
+    new: d67b6183d2a150447f9dffe808b9e52e46785aa4
