@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 02 Jan 2020 19:00:37 -0000
-Message-Id: <160435633794.22617.8301263678208244956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Thu, 02 Jan 2020 19:06:52 -0000
+Message-Id: <160435633803.22617.6928273531931613554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/dev
-    old: 754f33a97074e8bd3bc62df02af79fe86054c6c5
-    new: ab96f17eb498887b72b8d955ae4b0751666d9c42
+  - ref: refs/heads/next
+    old: d6e40eca3ddb5408148b8875e18dd54384aaa796
+    new: 0fbdc0d5c422a852676fcbebd4d8a5b123126c93
+  - ref: refs/tags/efi-next
+    old: 94b8e9621a55aa66d3f260830860cbe9ba31de63
+    new: 0fbdc0d5c422a852676fcbebd4d8a5b123126c93
