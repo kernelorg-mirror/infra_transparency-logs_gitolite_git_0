@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 02 Jan 2020 11:56:29 -0000
-Message-Id: <160435633087.22617.9518336185177445557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 02 Jan 2020 12:09:36 -0000
+Message-Id: <160435633098.22617.10237994443135135065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/ceph-5.6
-    old: 0000000000000000000000000000000000000000
-    new: 5c8f48ac8a111e54332db0c62f08f8b2ff464828
+  - ref: refs/heads/wip-luks2
+    old: 694d82734bbe100497137b8759a9a3cbcdd32bd3
+    new: f247038e6537dbe133d590097664bd81e9153b66
