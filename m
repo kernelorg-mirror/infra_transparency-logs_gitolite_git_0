@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/iproute2/iproute2-next
-Date: Thu, 02 Jan 2020 18:42:03 -0000
-Message-Id: <160435633693.22617.4832443891893090331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 02 Jan 2020 18:43:15 -0000
+Message-Id: <160435633702.22617.11367512044838258610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/network/iproute2/iproute2-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 404f2de114f24c03677e441d9e5ce589e45a6527
-    new: c4f58629945898722ad9078e0f407c96f1ec7d2b
+    old: 484b0b0c2da6adeeb1daa6b67e54c48ab84fb3fb
+    new: d05e1ce44df19adec795d2fc8414f6547c815c05
