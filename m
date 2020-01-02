@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Thu, 02 Jan 2020 15:59:01 -0000
-Message-Id: <160435633400.22617.14875886254540178443@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Thu, 02 Jan 2020 16:04:09 -0000
+Message-Id: <160435633409.22617.12058483466381168920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
+  - ref: refs/heads/maint
+    old: bb7a3dc25120d54b29f47972c8ff46d663a9c1ca
+    new: c52d930f3ffbc19fa248d53daa171436ac391bb5
+  - ref: refs/heads/master
+    old: 523219f20a09b8e5b396e5b64bd4ef2962861cb5
+    new: 32d33132a8174b22bffea3a59cecd2f3e835afe9
   - ref: refs/heads/next
-    old: 5237c779f91c2f7f62a39e1f2c90eaba4ea89bd5
-    new: d6e40eca3ddb5408148b8875e18dd54384aaa796
+    old: 523219f20a09b8e5b396e5b64bd4ef2962861cb5
+    new: 32d33132a8174b22bffea3a59cecd2f3e835afe9
