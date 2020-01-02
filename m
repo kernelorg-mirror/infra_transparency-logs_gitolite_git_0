@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Thu, 02 Jan 2020 07:35:05 -0000
-Message-Id: <160435632738.22617.894299691864276894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 02 Jan 2020 08:56:18 -0000
+Message-Id: <160435632746.22617.1512102134330921638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/efistub-x86-cleanup
-    old: 74df570c3692ef37e3634b31387147626230b1be
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/efistub-x86-cleanup-v2
-    old: 323749c04d373959c5679cc0cc19afc89be2d7a0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/efistub-x86-cleanup-v3
-    old: c96e0b1898df9e48689242bf177eea0392593a64
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 188cb114af94173078004632f2128663682f4fdb
+    new: d7667e9e6ef467e7ba096d6ad88f65cc82c1ede7
+  - ref: refs/merge-requests/77/head
+    old: 0000000000000000000000000000000000000000
+    new: 40a6ee907999d47868016fb0b712ea1ce0c74a1a
+  - ref: refs/merge-requests/77/merge
+    old: 0000000000000000000000000000000000000000
+    new: 4e4c2fc0debc7c40ac970626a9f31332a4b32745
