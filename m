@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Thu, 02 Jan 2020 15:34:22 -0000
-Message-Id: <160435633373.22617.14966997586656851773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Thu, 02 Jan 2020 15:35:36 -0000
+Message-Id: <160435633382.22617.14765721639453261972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/for-next
-    old: 20aaa2d8e1f3368923833239b9f1f31261703c87
-    new: e616b43fb3a3c3ae2ba02dc6a7bbeb9003c03c7d
+  - ref: refs/tags/block-ioctl-cleanup-5.6
+    old: 3759f92249be0d0d552fa7d6f720926ef2761b80
+    new: fd10a162cc91258c3bcb50f18fa22a57239d4444
