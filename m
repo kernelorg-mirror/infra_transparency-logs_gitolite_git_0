@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/website
-Date: Thu, 02 Jan 2020 17:06:49 -0000
-Message-Id: <160435633554.22617.10906576364229913929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 02 Jan 2020 17:07:53 -0000
+Message-Id: <160435633562.22617.10851895634763039740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/docs/kernel/website
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/tags/v2020-01-02-03
-    old: 0000000000000000000000000000000000000000
-    new: 448fea834b7adb1903733a8efd0ade0a836e8e6f
+  - ref: refs/heads/ceph-async-dirops
+    old: 1194f863d145439ed4a7c809fba90f9a130ce8a9
+    new: 178af3615fc14434a2565427808d422c2574a248
