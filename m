@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 02 Jan 2020 18:52:07 -0000
-Message-Id: <160435633729.22617.1804063112236879087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+Date: Thu, 02 Jan 2020 18:52:39 -0000
+Message-Id: <160435633740.22617.11860464488309292703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: e1e9afc6303fa397db4328f9c5cb7364f8df345d
-    new: 68e2c317fb2d72a73e3326783de446632df0498c
+  - ref: refs/heads/master
+    old: 16e20de72293f048a5a42f78db9781db836d7409
+    new: d8230ea0dcb02d716125b2b3c076f2de40ebed99
