@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 03 Jan 2020 21:27:00 -0000
-Message-Id: <160435635296.22617.8629892358413119846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Fri, 03 Jan 2020 22:07:58 -0000
+Message-Id: <160435635304.22617.82434420984558889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/hwmon-next
-    old: eaab4b226c06ef8dbba3db314c2b3e2b0e5b1fbd
-    new: 74b6efc933d62b1b84cfd8b3a085e9f364467593
+  - ref: refs/heads/master
+    old: 872d2ee59e29644d73b7530a27404a3d5c8ee42d
+    new: f1f62a748d7c67361e91e32d26abafbfb03eeee4
