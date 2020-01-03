@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Fri, 03 Jan 2020 12:26:08 -0000
-Message-Id: <160435634710.22617.4055536007146389868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 03 Jan 2020 12:39:13 -0000
+Message-Id: <160435634717.22617.2491749052780453882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/y2038
-    old: 8c709f9a06938f6dd743e0b968245d900fa4759e
-    new: b8c709bf963a7e87dcd02ed5fb1f80199e521c08
+  - ref: refs/heads/efi-libstub-attr-const
+    old: c46a27d85a4700d09b2f5f4404999d096543bf18
+    new: 12e84e6b24de4800cf67d2cf09cea62c708b3b48
