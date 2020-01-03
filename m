@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 03 Jan 2020 00:53:58 -0000
-Message-Id: <160435634219.22617.9157815535731641999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 03 Jan 2020 01:05:39 -0000
+Message-Id: <160435634226.22617.7644254717976934571@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/devfreq-testing
-    old: e9717cf9b1347478b45ea568ce20007971221c42
-    new: 8123f5be0476d5fd048f138a3ca2beb765d95e9c
+  - ref: refs/heads/for-5.5
+    old: dcf08d0f8f09081b16f69071dd55d51d5e964e84
+    new: ff3b57417012fcc963ec281f5705bed837e4b1ac
+  - ref: refs/heads/for-5.6
+    old: 49f261e273078a5dc0272296a833dc72571efd92
+    new: 72bbeda0222bcd382ee33b3aff71346074410c21
