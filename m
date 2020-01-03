@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Fri, 03 Jan 2020 00:42:09 -0000
-Message-Id: <160435634212.22617.16646603171859345895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Fri, 03 Jan 2020 00:53:58 -0000
+Message-Id: <160435634219.22617.9157815535731641999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulburton
-repo: pub/scm/linux/kernel/git/mips/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/mips-fixes
-    old: f596cf0d8062cb5d0a4513a8b3afca318c13be10
-    new: bbcc5672b0063b0e9d65dc8787a4f09c3b5bb5cc
+  - ref: refs/heads/devfreq-testing
+    old: e9717cf9b1347478b45ea568ce20007971221c42
+    new: 8123f5be0476d5fd048f138a3ca2beb765d95e9c
