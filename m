@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Fri, 03 Jan 2020 08:44:04 -0000
-Message-Id: <160435634461.22617.7619797908810850433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Fri, 03 Jan 2020 08:46:15 -0000
+Message-Id: <160435634468.22617.6244636443358542020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/next
-    old: bd150824bcc48b5d608ff8a918568c115a87dcd2
-    new: b7c6e866a3d5e2c67f103e28b2686500e552935c
-  - ref: refs/tags/efi-next
-    old: 0fbdc0d5c422a852676fcbebd4d8a5b123126c93
-    new: 7963fd8803a4b806f4a2c11937cf8a865cd8cbed
+  - ref: refs/tags/block-ioctl-cleanup-5.6
+    old: fd10a162cc91258c3bcb50f18fa22a57239d4444
+    new: f473edd5b307a1bbc0839d09d45ef8428f4695a1
