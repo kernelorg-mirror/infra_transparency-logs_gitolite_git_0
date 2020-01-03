@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
-Date: Fri, 03 Jan 2020 16:21:36 -0000
-Message-Id: <160435634883.22617.1910394597044986506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 03 Jan 2020 16:28:47 -0000
+Message-Id: <160435634890.22617.2177332962457648575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/jd/nft-version-detection
-    old: 0000000000000000000000000000000000000000
-    new: 85501fb0b605b10956b4f8f056d093087e4088ea
+  - ref: refs/heads/staging-next
+    old: 398d999f96bf8e02573b0c7e32896c7812393bc0
+    new: 0469fc6a1a8715b5c09117a26700da0d67061fb5
