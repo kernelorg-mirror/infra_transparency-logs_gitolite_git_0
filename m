@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 03 Jan 2020 15:40:22 -0000
-Message-Id: <160435634805.22617.5642223657661542504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 03 Jan 2020 15:49:27 -0000
+Message-Id: <160435634814.22617.6938859097967442478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/kvm-arm64/nv-5.5-rc4-WIP
-    old: 63f22a6af70b04a28024a7bf119bf3ccda9c2e0c
-    new: dc19127703dfcea57f426231f6664487b62f248a
+  - ref: refs/heads/misc-base
+    old: e42617b825f8073569da76dc4510bfa019b1c35a
+    new: d1eef1c619749b2a57e514a3fa67d9a516ffa919
