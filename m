@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
-Date: Fri, 03 Jan 2020 03:32:04 -0000
-Message-Id: <160435634356.22617.4851786690278305574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Fri, 03 Jan 2020 03:33:42 -0000
+Message-Id: <160435634367.22617.2712169457691571923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/dev-test
-    old: 18419f9ee6a5920dc52da6b66e4ae5df864d7785
-    new: ed844a35bfa9439bfd584ba7ab28404d9d4c94b7
+  - ref: refs/heads/5.6/scsi-queue
+    old: a4b35796cd5681f42853e9183b5bde55011100b8
+    new: c53cf10ef6d9faeee9baa1fab824139c6f10a134
