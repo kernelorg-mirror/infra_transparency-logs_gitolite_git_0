@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Fri, 03 Jan 2020 10:29:00 -0000
-Message-Id: <160435634601.22617.14455982759726829595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 03 Jan 2020 10:39:53 -0000
+Message-Id: <160435634607.22617.13500935090924019748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/next
-    old: b7c6e866a3d5e2c67f103e28b2686500e552935c
-    new: 712bdf0fcb19a5db3936a4c6440c5c9272b5fa34
-  - ref: refs/tags/efi-next
-    old: 7963fd8803a4b806f4a2c11937cf8a865cd8cbed
-    new: 5fda4770d27d268ca15f969a4dbadefbb3bdb731
+  - ref: refs/heads/kvm-arm64/nv-5.5-rc4-WIP
+    old: 0000000000000000000000000000000000000000
+    new: 63f22a6af70b04a28024a7bf119bf3ccda9c2e0c
