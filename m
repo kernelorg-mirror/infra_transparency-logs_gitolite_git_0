@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Fri, 03 Jan 2020 15:37:04 -0000
-Message-Id: <160435634794.22617.13583378229451902932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 03 Jan 2020 15:40:22 -0000
+Message-Id: <160435634805.22617.5642223657661542504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/deadlock-fixes
-    old: cb2d71dde15472e9b22856f5d8a86bd3302377f8
-    new: 531c43fb37c81c0924253941dfc255b3a7bf51e3
+  - ref: refs/heads/kvm-arm64/nv-5.5-rc4-WIP
+    old: 63f22a6af70b04a28024a7bf119bf3ccda9c2e0c
+    new: dc19127703dfcea57f426231f6664487b62f248a
