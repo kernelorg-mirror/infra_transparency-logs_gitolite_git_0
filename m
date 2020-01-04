@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 04 Jan 2020 17:13:36 -0000
-Message-Id: <160435635872.22617.14344955207621147312@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Sat, 04 Jan 2020 17:29:49 -0000
+Message-Id: <160435635879.22617.3809507912375696653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 75935b5f809d96d0948e33ca8b125a760197e26e
-    new: 02ac5adb1922dbd656953e8a02e6f4447273a662
+  - ref: refs/tags/dmaengine-fix-5.5-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 02d3444a6a4350b18644a08e3013a5e99e436067
