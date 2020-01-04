@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sat, 04 Jan 2020 09:28:01 -0000
-Message-Id: <160435635552.22617.8432265013739981875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sat, 04 Jan 2020 09:48:08 -0000
+Message-Id: <160435635562.22617.17560780181255455311@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/linux-5.4.y
-    old: a6db3b75558f33edabfb49f5983ada808e691e88
-    new: 99d62a7bdc7cdc8971876e505cd14f8256c57647
+  - ref: refs/heads/master
+    old: 9329237c0b4c1247cbb67d47adc474f0a6fcbe65
+    new: d841502c79e3fda2ba0e8d64f9eb00e9dd884af0
