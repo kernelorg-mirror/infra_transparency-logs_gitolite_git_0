@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-leds
-Date: Sun, 05 Jan 2020 23:43:19 -0000
-Message-Id: <160435636855.22617.16577763541213304705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Sun, 05 Jan 2020 23:59:58 -0000
+Message-Id: <160435636865.22617.6225219338894421490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-leds
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 7a349e8c535d7327bf80710323c725df47149b8d
-    new: a1b13557cf7fb7248c5409078b7f58a2b1e04288
+  - ref: refs/heads/rtc-fixes
+    old: 653997eeecef95c3ead4fba1b2d27e6a5854d6cd
+    new: f01f4ffdfb703694035870f94b10f6ef2523f8de
