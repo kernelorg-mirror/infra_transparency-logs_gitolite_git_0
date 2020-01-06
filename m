@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 06 Jan 2020 16:05:13 -0000
-Message-Id: <160435637849.22617.156952948958424027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Mon, 06 Jan 2020 16:48:34 -0000
+Message-Id: <160435637856.22617.2425200114409205116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/tags/perf-core-for-mingo-5.6-20200106
-    old: 0000000000000000000000000000000000000000
-    new: ab1ca7bd801657a94c8f3986f425589da4b8f95b
+  - ref: refs/heads/deadlock-fixes
+    old: 531c43fb37c81c0924253941dfc255b3a7bf51e3
+    new: f0fa8b798a2727dbc6646b865e0cc0258726a311
