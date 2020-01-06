@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 06 Jan 2020 10:49:19 -0000
-Message-Id: <160435637436.22617.16555973988219426791@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 06 Jan 2020 10:52:06 -0000
+Message-Id: <160435637447.22617.2223969997053570170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/tags/batch-v2
-    old: 0000000000000000000000000000000000000000
-    new: ced19b8ca1cafd826d6edd3d14ef9d6d0532e67b
+  - ref: refs/heads/devfreq-testing
+    old: 1beae83e333367ee13a714713e3cfd1943657a45
+    new: 489927ed4e604bde6e8fbbf44d50a2b7960560e3
