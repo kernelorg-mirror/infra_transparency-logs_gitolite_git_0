@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
-Date: Mon, 06 Jan 2020 03:44:47 -0000
-Message-Id: <160435637002.22617.15636287319630138482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Mon, 06 Jan 2020 03:46:10 -0000
+Message-Id: <160435637010.22617.18095891893392982493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: 8d1073118c9c32d4978736a2d17c9c63544baadc
-    new: 5aece8afc1fd93e129d9345172afb1d2773ebfd1
+  - ref: refs/heads/crypto-pending
+    old: 170402d11ea750fec1721c6f0d4d19ba60faac80
+    new: 190389a6a57d9fb4b2ce9bd230b7bd21dd4fcbab
