@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Mon, 06 Jan 2020 17:04:40 -0000
-Message-Id: <160435637902.22617.16225562421619267885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 06 Jan 2020 17:05:23 -0000
+Message-Id: <160435637912.22617.1770770956312122883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/for-next
-    old: 5084bf6b2006fcd46f1e44e3c51b687507b362e2
-    new: 461af564ded4c88db9d706d85b129e16f4793cbe
-  - ref: refs/heads/xfs-5.6-merge
-    old: 0000000000000000000000000000000000000000
-    new: 461af564ded4c88db9d706d85b129e16f4793cbe
-  - ref: refs/tags/xfs-5.6-merge-1
-    old: 0000000000000000000000000000000000000000
-    new: edad4329d71dd86f4ca1fcada11e161b78b311db
+  - ref: refs/tags/for_autotest
+    old: 3feb62cfa9128f639a4b1ad7a5d82d25b1c0d110
+    new: 2c5e5ee3ae598c77b2e64b7bc08b2b54f8e46efd
+  - ref: refs/tags/for_autotest_next
+    old: 3feb62cfa9128f639a4b1ad7a5d82d25b1c0d110
+    new: 2c5e5ee3ae598c77b2e64b7bc08b2b54f8e46efd
+  - ref: refs/tags/for_upstream
+    old: 3feb62cfa9128f639a4b1ad7a5d82d25b1c0d110
+    new: 2c5e5ee3ae598c77b2e64b7bc08b2b54f8e46efd
