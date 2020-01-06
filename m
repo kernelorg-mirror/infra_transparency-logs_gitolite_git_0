@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/srini/slimbus
-Date: Mon, 06 Jan 2020 14:00:40 -0000
-Message-Id: <160435637706.22617.6287735512429899428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Mon, 06 Jan 2020 14:24:04 -0000
+Message-Id: <160435637713.22617.10700624813693708275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: srini
-repo: pub/scm/linux/kernel/git/srini/slimbus
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/for-next
-    old: 8f35288566d79095439e59b27767d3352c53bc5c
-    new: 526eaf5d08a21d2ea4b84f7df348702ba5cae00a
+  - ref: refs/heads/master
+    old: 54bf2c1ca24f10de884d1e0dea19beda2011f5c8
+    new: feda9c0dee3c272a162ccb0b5e365b097b16ee3d
