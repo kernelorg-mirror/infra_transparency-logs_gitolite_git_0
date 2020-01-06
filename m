@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Mon, 06 Jan 2020 17:28:27 -0000
-Message-Id: <160435638007.22617.6027377192451329150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 06 Jan 2020 17:29:20 -0000
+Message-Id: <160435638018.22617.13892138127990956249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/whatamess
-    old: ca39023f7107e16a0b23c403c1ad0cf0caae077e
-    new: d5b87b74260855af03ee41c5ab6467a47c1e2d35
+  - ref: refs/heads/next
+    old: d1eef1c619749b2a57e514a3fa67d9a516ffa919
+    new: c79f46a282390e0f5b306007bf7b11a46d529538
