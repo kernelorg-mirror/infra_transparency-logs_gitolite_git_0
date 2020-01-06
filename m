@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 06 Jan 2020 13:11:02 -0000
-Message-Id: <160435637668.22617.3139164369432261867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 06 Jan 2020 13:18:01 -0000
+Message-Id: <160435637679.22617.15646821548126044590@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/spi-fix-v5.5-rc5
+  - ref: refs/heads/master
+    old: 738d2902773e30939a982c8df7a7f94293659810
+    new: c79f46a282390e0f5b306007bf7b11a46d529538
+  - ref: refs/tags/v5.5-rc5
     old: 0000000000000000000000000000000000000000
-    new: e69b915cb6d03e5e4401a539c34a2a8b271a2c30
+    new: a6e9f2d278c7f7a7a7870f9ac7bc9662df8aa551
