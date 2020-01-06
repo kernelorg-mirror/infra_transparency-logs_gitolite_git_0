@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Mon, 06 Jan 2020 07:56:53 -0000
-Message-Id: <160435637178.22617.13334644219188587780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 06 Jan 2020 07:58:27 -0000
+Message-Id: <160435637184.22617.16283441418391968538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/devfreq-testing
-    old: 8aedff0202ff8468e2813b717106831f4cf39d3f
-    new: 0db7221773dbd50f57ededfa37b016cec7587fa4
+  - ref: refs/heads/exynos-drm-next
+    old: c8774a27eb12c6a12f1b27a789667456bb644b0e
+    new: ceb4db2da4b310b175d882317a9849577326b9fe
