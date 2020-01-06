@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Mon, 06 Jan 2020 22:24:35 -0000
-Message-Id: <160435638739.22617.1526200089402106984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 06 Jan 2020 22:25:23 -0000
+Message-Id: <160435638748.22617.7270667427373132636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: e10360f815ca6367357b2c2cfef17fc663e50f7b
-    new: 6d4f151acf9a4f6fab09b615f246c717ddedcf0c
+  - ref: refs/heads/sunxi/dt-for-5.6
+    old: ce85be6fb6509e4b3615338823d843111f1a7c43
+    new: b71818cbda252fc0ceb09939518376141f3b63ce
+  - ref: refs/heads/sunxi/for-next
+    old: f6c5c4fa1638366a77f328d044de833812bf2c63
+    new: 98d25b0b266d464e70a967b5fd4e95d00783345f
