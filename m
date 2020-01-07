@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 07 Jan 2020 18:00:34 -0000
-Message-Id: <160435640184.22617.16532799426093444381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Tue, 07 Jan 2020 18:00:43 -0000
+Message-Id: <160435640190.22617.1626294342810978447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/omap-for-v5.6/dt-signed
-    old: 0000000000000000000000000000000000000000
-    new: 774cc80870109e00b26d6f593da2a13a6d21cad1
+  - ref: refs/heads/next
+    old: 89b223bfb8a89731bea4c84982b5d2ad7ba460e3
+    new: d41415eb5edae2a750940aa24924993b81947040
