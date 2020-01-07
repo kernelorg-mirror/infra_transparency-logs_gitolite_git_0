@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Tue, 07 Jan 2020 15:18:35 -0000
-Message-Id: <160435639900.22617.3442703466413202958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 07 Jan 2020 15:18:46 -0000
+Message-Id: <160435639911.22617.13210682579744102228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/next
-    old: 4169bb99cd707f551fdd203dcd8ea1bdd7e947a0
-    new: aa5dcc7a1840bef07eccbb680a4d36cfe1469cef
+  - ref: refs/heads/linux-4.14.y
+    old: 01b3c9bf342438dd8af010d6e93f39d166653b89
+    new: a62afa8ee549b0e4824794a5ce23fba7926fb199
