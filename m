@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Tue, 07 Jan 2020 21:50:41 -0000
-Message-Id: <160435640856.22617.1083401891643326061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Tue, 07 Jan 2020 21:51:34 -0000
+Message-Id: <160435640866.22617.2101996330568356014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
   - ref: refs/heads/master
-    old: 6d4f151acf9a4f6fab09b615f246c717ddedcf0c
-    new: da29f2d84bd10234df570b7f07cbd0166e738230
+    old: 4addbcb387c9519b320a9411cad68f0c01e9ed4b
+    new: 1ece2fbe9b427d379455f18a874bcd3ab86a2419
