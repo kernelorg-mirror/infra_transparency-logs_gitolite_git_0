@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Tue, 07 Jan 2020 14:08:47 -0000
-Message-Id: <160435639741.22617.12258042484328958522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Tue, 07 Jan 2020 14:22:50 -0000
+Message-Id: <160435639749.22617.15879657790292429036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
   - ref: refs/heads/master
-    old: f1c9e7b67505fcb5b7236902475286e893591916
-    new: 67d4ff59bf3334895626cf165e508e9eb1846e24
+    old: e665409008fe3da115d084740bf4e5c92e062b8c
+    new: f9d1c5ee19c96547fad2c807270e82abc9426ff8
