@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Tue, 07 Jan 2020 12:58:25 -0000
-Message-Id: <160435639548.22617.514695398935000437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Tue, 07 Jan 2020 12:58:38 -0000
+Message-Id: <160435639554.22617.3100015392963775531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
   - ref: refs/heads/devel
-    old: 6cc1d4568120bc8013b52873d9a40bdc6ae7802a
-    new: 2cb81261a967ee93825efc9af591d346eca51112
+    old: d77552d93ceb2b5a9bc0f7bfd3b158bf9bbbcf47
+    new: 9a4c22740291103623c700d7a330c29ac8843dd5
   - ref: refs/heads/fixes
     old: fd6988496e79a6a4bdb514a4655d2920209eb85d
-    new: aa23ca3d98f756d5b1e503fb140665fb24a41a38
-  - ref: refs/heads/gpio-descriptors-usb
-    old: 6c792a4fb6f7b287aa4dacce59ba99d745f844a7
-    new: 9e37b2d94195bc82cd6f8802ac4dcefd56f69102
+    new: 35c60be220572de7d6605c4318f640d133982040
