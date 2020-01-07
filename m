@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Tue, 07 Jan 2020 12:58:38 -0000
-Message-Id: <160435639554.22617.3100015392963775531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-leds
+Date: Tue, 07 Jan 2020 13:11:04 -0000
+Message-Id: <160435639561.22617.7586054026346311499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: pavel
+repo: pub/scm/linux/kernel/git/pavel/linux-leds
 changes:
-  - ref: refs/heads/devel
-    old: d77552d93ceb2b5a9bc0f7bfd3b158bf9bbbcf47
-    new: 9a4c22740291103623c700d7a330c29ac8843dd5
-  - ref: refs/heads/fixes
-    old: fd6988496e79a6a4bdb514a4655d2920209eb85d
-    new: 35c60be220572de7d6605c4318f640d133982040
+  - ref: refs/heads/for-next
+    old: 3e0801b62a30f5c83df0b7c75afce50061401e30
+    new: 260718b3a35d23fe89d27cc7b5e8bd30f4bba1aa
