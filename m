@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Tue, 07 Jan 2020 05:07:17 -0000
-Message-Id: <160435639055.22617.3585236399730286607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Tue, 07 Jan 2020 05:49:19 -0000
+Message-Id: <160435639062.22617.3229187813510865216@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/misc-pending
-    old: 0284cd90159a54c20f15ac019dfad20e20c96288
-    new: 4a31f439831887e509284133e63af1643edfcffc
+  - ref: refs/heads/arm64-for-5.6
+    old: 277a13b5f81ad1818c57b321e76ffa0530a46330
+    new: 2552c123e8a7c5c7ba17db1dead36f16b15c1cc3
