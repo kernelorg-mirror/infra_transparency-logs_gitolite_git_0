@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 08 Jan 2020 08:12:33 -0000
-Message-Id: <160435641251.22617.5450924185375560459@gitolite.kernel.org>
+Date: Wed, 08 Jan 2020 08:15:25 -0000
+Message-Id: <160435641262.22617.14902443997222407263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,39 +11,48 @@ service: git-receive-pack
 user: shawnguo
 repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/tags/imx-defconfig-4.10
-    old: 97b2390a750c5779b95bd11e16a2f75f598e0832
+  - ref: refs/tags/clk-hi3798cv200-4.17
+    old: 64f1211a02aee894249b78cb9ed410a98a22cfaa
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.11
-    old: 78ea0598296acf32c00c4e4a36860e7f2a81e81c
+  - ref: refs/tags/clk-imx-4.17-misc
+    old: 9d2d5c0e37c0c5afd66ad6404c856efcc0602728
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.12
-    old: 685a9533508e058fda61f5b80b94a3a1a3acf7db
+  - ref: refs/tags/clk-imx-4.17-newid
+    old: c50ba9d4ca194a7c9549aa8b7d34372bdbeb6ddd
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.13
-    old: 090c5b9223f05ef4201911a2f090763545d05623
+  - ref: refs/tags/clk-imx-5.2
+    old: eedb71425c8b3a417ae15b1badf0b46fe2292579
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.14
-    old: f1f836b15adc62daf96f7d2590c801106463c65a
+  - ref: refs/tags/clk-imx-5.4
+    old: b7ba129d9205abd260ce0a6187d73b1195e778e7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.15
-    old: a79823d01b08864021861e0689b759a1775ab7b4
+  - ref: refs/tags/clk-imx-fixes-4.16
+    old: fbb9971e7bf9a81e6f47fe4d37965f9c94675549
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.16
-    old: f4437a73543a75d5e90ddba69a2354810ff71ac4
+  - ref: refs/tags/clk-imx5-5.2
+    old: adfd811c28920c61ae3f9b61695a9ef9b9d4125a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.17
-    old: 61f52de5e2412289ace33430d6162ddaaa70b018
+  - ref: refs/tags/clk-imx7ulp-5.2
+    old: 3f65d5242a63ecd5bac7750344c2ad0dd33ef48e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.18
-    old: fee0294f16b0b71e030a9e6ad4c7e6fa6c57fc4f
+  - ref: refs/tags/imx-bindings-5.1
+    old: 12ff13000f8d8ed2ad67d01468037dfb3282b610
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.19
-    old: 45d4b1f62484fa2c08d9fbc777ce15d10cef9c50
+  - ref: refs/tags/imx-bindings-5.2
+    old: e4a79ac63089c1eb5584fae35dd4c56cda5b345a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.20
-    old: 9d52b04f868e0bfe8faa2ab3a593a8d0d842eb71
+  - ref: refs/tags/imx-bindings-5.3
+    old: 62d1b6c3933af89784ab5d9c530ce22f5eda03fc
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-defconfig-4.21
-    old: a0af0f04d190316b68019f225486b5a6f8c77913
+  - ref: refs/tags/imx-bindings-5.4
+    old: 0409eb1fab46c0b842e229649ccf9b49f10aa6e5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/imx-cleanup-4.11
+    old: 011fe8616032e746f3d2ff0044ebfb3e7ae4d7ca
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/imx-clk-4.10
+    old: b1c4e8ac3410ac498582f780caef684da3827dc0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/imx-clk-5.3
+    old: 8e5bac12b49149c47b08428af019f33355bad770
     new: 0000000000000000000000000000000000000000
