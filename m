@@ -1,115 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 08 Jan 2020 08:19:07 -0000
-Message-Id: <160435641269.22617.17147428275319979041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 08 Jan 2020 08:24:31 -0000
+Message-Id: <160435641276.22617.9477069967450130002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/tags/imx-drivers-4.12
-    old: 263c27e922a6bd0879d7c395131e0ca1dd1ea6e4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-4.13
-    old: b75d831aa0478c73c71c1f2a7861b0813544718e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-4.16
-    old: f0ecbbdff3e61f432aa54f592d6616f81ef2e369
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-4.17
-    old: 8bf1aac7a65f1ce003ee8ee201d7d4d76e713ccd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-4.18
-    old: f02cdb05a4c67de15f70b90addadb7cc599113ae
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-4.19
-    old: 0fd8cf74f4f0f00f73db09a997a6c8a5c7e8c80f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-4.20
-    old: ed14920e107afb6b47a62915b6e2a9324a9c2cde
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-4.20-2
-    old: 7482d60a2c0dcbf2a2504533bb3d0a259acd8511
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-4.21
-    old: fc765d14dfd6478d58fcd369d15fdc10fde8f2c8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-5.1
-    old: 4c56f4a08e1f53e343acd6ecce175de935492828
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-5.2
-    old: b62eddd62871e9535bd3a012362c8a672f25c32a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-5.3
-    old: 874c1a7691b2f945d4cca8fedf56dbc3942db3a6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-drivers-5.4
-    old: bc8dea6edf8f1c6f3624c2206805e7442edca2ff
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.10
-    old: e8604bc659b937d0863c9fb9a9c0de35877330ce
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.11
-    old: 105f30c78241ba3c6ac7e773570d07b0dd42c036
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.12
-    old: 51f1b068383a8aaa7ac49ab5778d9085b4d22d36
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.13
-    old: 932cba3b6c05316892d867d49a2e2a6054d7c2de
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.14
-    old: 893c6896c827a5383e2cf6073d2efda797c92b4c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.15
-    old: 331f95c2d081553fcb1067ab4a4f75e1d5034cf4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.16
-    old: 2027ffecf620ddd3ae458e18de1069240feb5c33
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.17
-    old: e3a52ef502fc0216b2c6cb9135edd8d660a036cd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.17-2
-    old: b167fed4a7b826b0d4f3a3ed94fd4439efa51e16
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.18
-    old: a116dffb91f23409961e8b32702c2d1cde251a90
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.19
-    old: ac1b1a21a3779853ae57885bc5b208c06fdee699
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.20
-    old: 282270d05ff3d2bb41f59f4a472f9d93f6377a13
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-4.21
-    old: 4dd5b87b36d54473566fe6af6e3668391c5fe557
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-5.1
-    old: 47cab728b5a14bde642fc65a9b640ce53a0f890a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-5.2
-    old: 135bb7e590b05d93482ada246eed0b612d137330
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-5.3
-    old: 1e03df52f9b090abbb0ddd4bb83411c545b3a085
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-5.4
-    old: 704b0b5b4e01e87f8923fa3b3fe828ba14b2de3f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-clkdep-4.19
-    old: 7a60de72dae2a668e6e5bd8e9f215f754ea10cec
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-clkdep-5.3
-    old: 55f5fc639ee85a6cd480d5f3b0fc399202a9a84a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-clkdep-5.4
-    old: 55ef15521584919fe142ccb570b6b2b295a7e69a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-dt-newclk-4.17
-    old: 2b50e17dd7c735ff92a915118725bfb815cb6918
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: dc30fd4383e57a0440cdb0e16ba5c4336a43b290
+    new: e72eea70c452cf1b820aae4b942e82ab5e0e7326
