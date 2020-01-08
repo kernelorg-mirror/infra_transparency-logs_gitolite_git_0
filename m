@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Wed, 08 Jan 2020 12:05:51 -0000
-Message-Id: <160435641473.22617.5951546186308189614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Wed, 08 Jan 2020 12:07:01 -0000
+Message-Id: <160435641484.22617.6285619956468809430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/dev
-    old: bb2e418f9b4583acad77dceb0f4b6a902ba83d40
-    new: ecd14e95fc9148241a64afae9741921ea5f23211
+  - ref: refs/tags/v4.19.88-cip16-rebase
+    old: 013d3f41879f8f870980da2367d36f62b8a59b97
+    new: 0000000000000000000000000000000000000000
