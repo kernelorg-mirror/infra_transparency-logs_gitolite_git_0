@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 08 Jan 2020 03:50:02 -0000
-Message-Id: <160435641058.22617.8620693344549810482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Wed, 08 Jan 2020 05:35:09 -0000
+Message-Id: <160435641069.22617.10926167983049175901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/block-5.5
-    old: d1877c4d12e8a06af2903ed2245e921d25f16c5b
-    new: ecd255974caa45901d0b8fab03626e0a18fbc81a
+  - ref: refs/heads/next
+    old: 1544133d48c3c511f7ec0f8f6d681a1d052dfc7f
+    new: 7e061869e9fc723614f31d3be15b0ab62edb8d32
