@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
-Date: Thu, 09 Jan 2020 14:31:01 -0000
-Message-Id: <160435643338.22617.13807932270930017716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 09 Jan 2020 14:31:27 -0000
+Message-Id: <160435643349.22617.684639690705780137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpirko
-repo: pub/scm/linux/kernel/git/jpirko/libteam
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: 4990a8cea7e9111cffe3842058942099a009ed62
-    new: 471fb50d206e5a3f2eef9e4247329b51edc5c493
-  - ref: refs/tags/v1.30
-    old: 0000000000000000000000000000000000000000
-    new: 471fb50d206e5a3f2eef9e4247329b51edc5c493
+  - ref: refs/heads/gmsl/platform
+    old: 08ea4685bef23746adbe6023c8e191b86b9afae1
+    new: ae5920c3a56b931ca9f47e9aa1f9667bff21d41b
