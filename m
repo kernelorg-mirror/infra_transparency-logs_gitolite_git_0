@@ -1,97 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Thu, 09 Jan 2020 06:26:33 -0000
-Message-Id: <160435642704.22617.12422559366097790489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 09 Jan 2020 06:55:01 -0000
+Message-Id: <160435642711.22617.797327173541113308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/tags/imx-soc-4.10
-    old: 2bfd0758ef74f6b41538b52fbdfa35c0d2da4bc6
+  - ref: refs/heads/akpm
+    old: 6e7b8d48acea4e39266dfaa458f065a402ec1375
+    new: 2346f22ec84c959f955eea47ca362cacf2cc208a
+  - ref: refs/heads/akpm-base
+    old: fc9825f3b0090e0d104cc62e4e5bd4ac19669c35
+    new: afc40d2023b53d714dae5542d456085817a911e9
+  - ref: refs/heads/master
+    old: 4becfd1b26ef4014a20fb38dd17554077adbed5d
+    new: 85cff1ab64327cee3090050b3dd6b5f1df3e5e1f
+  - ref: refs/heads/stable
+    old: ae6088216ce4b99b3a4aaaccd2eb2dd40d473d42
+    new: b07f636fca1c8fbba124b0082487c0b3890a0e0c
+  - ref: refs/tags/next-20191009
+    old: e04c242f057de67d7131e9e0949779fcfc252d18
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-4.12
-    old: e7d4c22a1cb7b0b7d942c8633489731d511bc7d3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-4.13
-    old: f77cbb4bb72c2a5a207ac1214729d889122ced5d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-4.15
-    old: 5906e966c3a68d7c5b89bde0b58105359b835c26
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-4.16
-    old: 37e4ef25cf503ff08f7115ad11b5a7a6f4bce287
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-4.17
-    old: 0a05cdc1a52416640a229746992e15f77d257527
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-4.18
-    old: 7281041f32820bcb23fb6ffc868b387d55bfe7d5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-4.19
-    old: 7ee84ca4015500862ac7945558ee48a01811db1d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-4.20
-    old: 6d3279ed7531e418fcf3f5ec909b403ea90d8762
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-4.21
-    old: 6dfc3929cdb4d53101a788baa9721dd98a7ec424
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-5.1
-    old: 4b9c69abf950101735ec7b87fd0342381006614b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-5.2
-    old: 5670bffa84b3e0e8f5d932aa876f09256d68439a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-5.3
-    old: ba2210f1e9f2b0246183f02d616514c253d33625
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx-soc-5.4
-    old: 36adbb7c6dfbab36adfb2f60e7a2287b9fe8bf60
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx7d-pico-4.21
-    old: 2fd16135a597950cb463dc9197f7729c5326cdd0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx7ulp-dt-4.21
-    old: d304fe99534ef117137be482a8795773dd57bd8f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/imx8mq-4.21
-    old: e3776a06ce206b9b09394e654a39a3fd7014364e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zte-drivers-4.12
-    old: 5cffcc7308887de443caeb2dbfc79c002780ecfe
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zte-dt-4.14
-    old: 3458c78f56090180ce50937ecd98903363882e62
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zte-dt64-4.10
-    old: fb83729f090f2b16b8cd07ae112a8cbe5d5a2d9f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zte-dt64-4.11
-    old: 2260557684ce2908c689edc23c6f7ab1da37df98
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zte-dt64-4.12
-    old: ca41040587896ad820dbfc343e6f2fd2b0ae222b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zte-dt64-4.13
-    old: aca219cac0193c48ae986f46b517c18d0bedd288
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zte-dt64-4.14
-    old: 2536faa6acec258068d39bbc507eccff7a4ef6d6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zte-pd-4.11
-    old: 240cabcedc9df7e03a2075815a32ecfe91a3ed63
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zte-soc-4.14
-    old: 0185073c6a488235ba8efdd70c60095df8c664eb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zxdrm-4.10
-    old: 9e97fb912b25577169b8a40a3686f3db1f9513ad
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/zxdrm-4.11
-    old: 8d85e1529a7535ef2aa7dbc7b69d1fb468aeb1cb
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20200109
+    old: 0000000000000000000000000000000000000000
+    new: 1194e5b588a133f560eb10ea6d442b57e768efe3
