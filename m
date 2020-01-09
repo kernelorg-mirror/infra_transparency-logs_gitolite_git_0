@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 09 Jan 2020 15:40:50 -0000
-Message-Id: <160435643478.22617.13174851474269141223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Thu, 09 Jan 2020 15:42:49 -0000
+Message-Id: <160435643485.22617.17843127718695910980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/master
-    old: 1c37bd411164c4d05353415429706dbfe53f6d7d
-    new: 49283f1f36a75b468a0de24bc1eaf8475ca32486
+  - ref: refs/heads/for-joerg/arm-smmu/updates
+    old: dd5ddd3c7a8c7ac382a82d15757f0ca3ab2b2dbc
+    new: e5e8508cc9fcdcb2e9b3254fb2a4591cfe3fdc74
