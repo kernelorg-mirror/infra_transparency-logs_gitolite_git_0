@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 09 Jan 2020 19:14:35 -0000
-Message-Id: <160435644090.22617.3190374363526553163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Thu, 09 Jan 2020 19:14:18 -0000
+Message-Id: <160435644101.22617.1872395017805595885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mraynal
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/heads/master
-    old: b07f636fca1c8fbba124b0082487c0b3890a0e0c
-    new: e69ec487b2c7c82ef99b4b15122f58a2a99289a3
+  - ref: refs/heads/mtd/fixes
+    old: df8fed831cbcdce7b283b2d9c1aadadcf8940d05
+    new: 82de6a6fb67e16a30ec2f586b1f6976c2d7b4b62
