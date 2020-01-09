@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Thu, 09 Jan 2020 08:55:50 -0000
-Message-Id: <160435642778.22617.4441727135064804464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Thu, 09 Jan 2020 09:00:29 -0000
+Message-Id: <160435642789.22617.6536629096936692518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/master
-    old: a99d8080aaf358d5d23581244e5da23b35e340b9
-    new: ae6088216ce4b99b3a4aaaccd2eb2dd40d473d42
+  - ref: refs/heads/stm32-next
+    old: a5919aa6fb16736e2f6d530dfadc3677c9169eac
+    new: 604722a1f1bbda3886341fd57090cef0d353497e
