@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 09 Jan 2020 13:41:57 -0000
-Message-Id: <160435643287.22617.16180578032750399133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Thu, 09 Jan 2020 13:49:24 -0000
+Message-Id: <160435643297.22617.11826653399609742616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/arm64/entry-deasm
-    old: f5d36deef232cdb3ce99f6e6a463d673d26a989f
-    new: 74527afbeb3e553eefb112e82f5cd63868cd5cd2
+  - ref: refs/heads/for-kernelci
+    old: 51baf060e2685d0eff93d1679314a85462bd7576
+    new: 8438854dcda328d632b00394668ee9d5dd99ec70
