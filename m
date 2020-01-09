@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Thu, 09 Jan 2020 03:57:35 -0000
-Message-Id: <160435642627.22617.11964623231915863227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 09 Jan 2020 04:10:49 -0000
+Message-Id: <160435642637.22617.4320697095416209222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/wip-inline-encryption
-    old: 0000000000000000000000000000000000000000
-    new: ce790e1810c7b736c0115b640ae1c48316adc4f6
+  - ref: refs/heads/next-integrity-testing
+    old: cc3e145566e2f2b697e67f01ed973b3782ba8b83
+    new: 1df595b4e120ac7568532dcdda771c1ccad16129
