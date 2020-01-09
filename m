@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 09 Jan 2020 20:56:19 -0000
-Message-Id: <160435644369.22617.14909091279799666640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 09 Jan 2020 20:58:12 -0000
+Message-Id: <160435644380.22617.1347802711616582484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/linux-5.4.y
-    old: 7a02c193298ec15f2ba1344b6bcd5d578a41b2e0
-    new: c2277d07f243ed0ae6bc9654424290d29301b6f6
+  - ref: refs/heads/ceph-async-dirops
+    old: 015f08665926ec4be2930290c86cd9c4da16bb3d
+    new: 99d17ad51ea075c0e06846431efd39ebd7ba0b90
