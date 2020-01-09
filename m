@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Thu, 09 Jan 2020 16:34:27 -0000
-Message-Id: <160435643622.22617.5213239142560925297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 09 Jan 2020 16:43:13 -0000
+Message-Id: <160435643629.22617.2363996542448450874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/for-joerg/arm-smmu/updates
-    old: e5e8508cc9fcdcb2e9b3254fb2a4591cfe3fdc74
-    new: b4b512047da1cefbea9feac9d80b5eed92dbc01b
+  - ref: refs/heads/master
+    old: 2faef64aa6b3c94c940c3a62ed22f3af4980223a
+    new: e43002242a47e8d7b2f9446f54de982f09e7dbd1
