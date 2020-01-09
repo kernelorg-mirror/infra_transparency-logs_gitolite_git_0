@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 09 Jan 2020 20:58:58 -0000
-Message-Id: <160435644392.22617.14593609945620274709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 09 Jan 2020 21:08:59 -0000
+Message-Id: <160435644403.22617.3806513585264487836@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/tags/v5.6-rockchip-dts32-1
-    old: 0000000000000000000000000000000000000000
-    new: b46c1bf057363d438af55360db6e30867363e398
+  - ref: refs/heads/pending-fixes
+    old: a617565a3afbb9d63d26ae168ecdac262d6970e4
+    new: ecb24723e078820b92525fd2bc07cc2daff2ac94
