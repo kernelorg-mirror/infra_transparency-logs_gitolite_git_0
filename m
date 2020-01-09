@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Thu, 09 Jan 2020 18:18:17 -0000
-Message-Id: <160435643830.22617.16077486521054874149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Thu, 09 Jan 2020 18:18:59 -0000
+Message-Id: <160435643837.22617.3847063762703757293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/for-next.recovery13e
-    old: 0000000000000000000000000000000000000000
-    new: 9975c0ea91db62afd1abd65904ce556da0e65d95
+  - ref: refs/heads/for-next
+    old: 714767cd90718f876789f61c7e7af700aa045db0
+    new: 592f9d4dd2d24cbef6cbbfe62bc3677bbd77f55c
