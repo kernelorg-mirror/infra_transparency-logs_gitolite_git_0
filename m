@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jejb/sbsigntools
-Date: Thu, 09 Jan 2020 17:32:57 -0000
-Message-Id: <160435643709.22617.5200427097258859202@gitolite.kernel.org>
+Date: Thu, 09 Jan 2020 17:37:34 -0000
+Message-Id: <160435643720.22617.11283228372347487415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jejb
 repo: pub/scm/linux/kernel/git/jejb/sbsigntools
 changes:
   - ref: refs/heads/master
-    old: 0dc3d4b5210dae158651d058f7ac68a9f178ae84
-    new: ea4e6db5d984ac3bb5988abb6dc63213afb4cff0
+    old: ea4e6db5d984ac3bb5988abb6dc63213afb4cff0
+    new: fe88da5f66241d959b7aeca7502d401ad88df410
