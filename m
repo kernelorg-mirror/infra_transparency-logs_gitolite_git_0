@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Thu, 09 Jan 2020 05:11:33 -0000
-Message-Id: <160435642667.22617.3664716598602908351@gitolite.kernel.org>
+Date: Thu, 09 Jan 2020 05:44:28 -0000
+Message-Id: <160435642675.22617.15723798454646111003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/wip-inline-encryption
-    old: ce790e1810c7b736c0115b640ae1c48316adc4f6
-    new: ab3802d4ad22bad3a4af01b8450e373181dbfcf7
+  - ref: refs/heads/crypto-pending
+    old: 190389a6a57d9fb4b2ce9bd230b7bd21dd4fcbab
+    new: d43bedf9c7c736ccb6d28944d84d581a0b2967ac
