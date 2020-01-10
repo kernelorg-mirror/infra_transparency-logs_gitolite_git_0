@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 10 Jan 2020 20:25:04 -0000
-Message-Id: <160435646593.22617.7765675013441920165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 10 Jan 2020 20:25:45 -0000
+Message-Id: <160435646604.22617.18288013048750232812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/tty-5.5-rc6
-    old: 0000000000000000000000000000000000000000
-    new: c3065808abc1bbf09ac112b286a2574c21c687d7
+  - ref: refs/heads/next
+    old: b78b7d59bdbe6028ab362c2551dc684872f2052a
+    new: 65cddd50980be8c9c27ad7518a0dc812eccb25d5
