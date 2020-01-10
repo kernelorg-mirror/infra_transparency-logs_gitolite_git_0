@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Fri, 10 Jan 2020 01:13:19 -0000
-Message-Id: <160435644673.22617.7863333059875136798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Fri, 10 Jan 2020 01:43:07 -0000
+Message-Id: <160435644682.22617.1051896093479757510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/tags/imx-fixes-5.5-2
-    old: 0000000000000000000000000000000000000000
-    new: 2c64fe6a6999e7285e5c4420d58ac4a378ac8b3f
+  - ref: refs/heads/next-integrity-testing
+    old: 1df595b4e120ac7568532dcdda771c1ccad16129
+    new: 8f5d2d06f2177926789cc2caa8a55eee14beaa64
