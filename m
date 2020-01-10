@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Fri, 10 Jan 2020 21:29:51 -0000
-Message-Id: <160435646674.22617.5386399700465935294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Fri, 10 Jan 2020 21:30:56 -0000
+Message-Id: <160435646683.22617.1460995935359960332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 20eee6e5af35d9586774e80b6e0b1850e7cc9899
-    new: 9e635c2851df6caee651e589fbf937b637973c91
+  - ref: refs/heads/for-next
+    old: 9e9a1ad1ece4a834af48f4bd2b281381e4b292cc
+    new: 2528d5bc5a8c8e231eba67ca2ef3373f445b5c6b
