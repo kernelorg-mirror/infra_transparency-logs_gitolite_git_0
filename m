@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 10 Jan 2020 21:15:14 -0000
-Message-Id: <160435646667.22617.10580069066707688490@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Fri, 10 Jan 2020 21:29:51 -0000
+Message-Id: <160435646674.22617.5386399700465935294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/tags/usb-5.5-rc6
-    old: 0000000000000000000000000000000000000000
-    new: fb70ce8e5b2682781bd5cc3cd370bb9eae1ffef4
+  - ref: refs/heads/for-linus
+    old: 20eee6e5af35d9586774e80b6e0b1850e7cc9899
+    new: 9e635c2851df6caee651e589fbf937b637973c91
