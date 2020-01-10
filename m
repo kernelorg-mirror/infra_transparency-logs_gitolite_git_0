@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Fri, 10 Jan 2020 16:19:00 -0000
-Message-Id: <160435645999.22617.10364984428041052614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Fri, 10 Jan 2020 16:20:40 -0000
+Message-Id: <160435646006.22617.12547703196421528267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/for-joerg/arm-smmu/updates
-    old: cd037ff2f98227148002084d588f03b348469fe4
-    new: 79f7a5cb87baa229b321246b3f33af875d8a1ef7
+  - ref: refs/heads/master
+    old: fbb37f95b878fc99a6e7bb88593c2121c54059db
+    new: a24555f2e68c4691a7230611e9d517828cc79c04
