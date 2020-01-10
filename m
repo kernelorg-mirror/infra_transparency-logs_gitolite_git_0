@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Fri, 10 Jan 2020 13:16:10 -0000
-Message-Id: <160435645552.22617.10828809821307268929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Fri, 10 Jan 2020 13:16:39 -0000
+Message-Id: <160435645563.22617.5665101383110065439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/arm64-rng
-    old: b0fe33ca81181ef616ae38f6acf4556f48a68439
-    new: 899552f6aee46e48e9251fa45a8416b9b38298c9
+  - ref: refs/heads/linux-4.19.y-cip-rt-rebase
+    old: fa7a01873fe977a90627ec2d41c3951f67bad0ee
+    new: dcce6745df7611b81895ad66edbdd99e4bc9f6b4
