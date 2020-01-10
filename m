@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Fri, 10 Jan 2020 11:12:35 -0000
-Message-Id: <160435645291.22617.9460094976411900887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Fri, 10 Jan 2020 11:15:45 -0000
+Message-Id: <160435645302.22617.11414331893373592559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/at24/for-next
-    old: 1c89074bf85068d1b86f2e0f0c2110fdd9b83c9f
-    new: a99d2c6ccd15570a74a39992efa82fd169026b4c
+  - ref: refs/heads/next
+    old: c5f27bd4299246e2fe3d363946e9ef5b81d901d2
+    new: e208b00c1d0c2bdcaef57344fda0d25208d81d46
