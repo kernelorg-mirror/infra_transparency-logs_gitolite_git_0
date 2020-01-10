@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Fri, 10 Jan 2020 13:23:02 -0000
-Message-Id: <160435645606.22617.1922278249338567807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 10 Jan 2020 13:37:34 -0000
+Message-Id: <160435645616.22617.16762081908109620281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-greg/4.14-6
-    old: 11f5299cb1dc614244b6f7a4fe42139bc4193335
-    new: cf83f9b6b6ea15f421d5bd82ce9c26f6eabcd6de
-  - ref: refs/heads/for-greg/4.19-6
-    old: aac3ef86158b72b081271bb0b8be6969dc0ca0d6
-    new: 50ab12de6c74465a43b5942060164124b4fef6b3
+  - ref: refs/heads/for-5.5
+    old: a14bf98c045bf119b7e779f186528e38c6428830
+    new: 8e55ea19125b65cffe42747359af99d545e85f2f
+  - ref: refs/heads/for-5.6
+    old: 320b8b0d13b81f3697acff5b6ddb47f88a09c118
+    new: b0edff42360ab4f772cc581a60a14089ef2e1718
