@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Fri, 10 Jan 2020 01:43:07 -0000
-Message-Id: <160435644682.22617.1051896093479757510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 10 Jan 2020 01:56:40 -0000
+Message-Id: <160435644692.22617.15980918551234157905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/next-integrity-testing
-    old: 1df595b4e120ac7568532dcdda771c1ccad16129
-    new: 8f5d2d06f2177926789cc2caa8a55eee14beaa64
+  - ref: refs/tags/for-linus
+    old: ecb408836a02a4436cb0186fdbd6f0f4c62169c3
+    new: be6524763613ba842240dff98dc287c664a616d1
