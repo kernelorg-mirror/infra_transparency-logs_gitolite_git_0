@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Fri, 10 Jan 2020 17:30:27 -0000
-Message-Id: <160435646167.22617.8836533590118767638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 10 Jan 2020 17:33:25 -0000
+Message-Id: <160435646175.22617.16478150623040053129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/pci/tegra
-    old: 913999f53d6301b26a096364ecddf9b9e2f9cf7c
-    new: 21a92676e1fe292acb077b13106b08c22ed36b14
+  - ref: refs/heads/next
+    old: d41415eb5edae2a750940aa24924993b81947040
+    new: b78b7d59bdbe6028ab362c2551dc684872f2052a
