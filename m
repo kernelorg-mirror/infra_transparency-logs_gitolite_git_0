@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 10 Jan 2020 14:59:46 -0000
-Message-Id: <160435645703.22617.5200794397472626299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Fri, 10 Jan 2020 15:12:26 -0000
+Message-Id: <160435645711.22617.54396781351434488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/tags/kernel-5.4.10-200.fc31
-    old: 0000000000000000000000000000000000000000
-    new: 8e5180053c2e6454cbe13afe07d523b72cca1c89
+  - ref: refs/heads/core/kprobes
+    old: e4add247789e4ba5e08ad8256183ce2e211877d4
+    new: 12864088354ca4fdf48c9eff7075505756eb739a
