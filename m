@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 10 Jan 2020 16:21:50 -0000
-Message-Id: <160435646013.22617.7059941669461609569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Fri, 10 Jan 2020 16:28:59 -0000
+Message-Id: <160435646020.22617.2506952157486753790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
   - ref: refs/heads/master
-    old: f41aa387a7896c193b384c5fb531cd2cb9e00128
-    new: 7a2d070f91db83a1e08bf212e8f6a34d852efb7f
+    old: a24555f2e68c4691a7230611e9d517828cc79c04
+    new: ab00e19ad4e6eaf222c1a505694c0ff5c2670703
