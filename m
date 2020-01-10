@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-Date: Fri, 10 Jan 2020 18:08:50 -0000
-Message-Id: <160435646281.22617.13859481048969304951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 10 Jan 2020 18:13:16 -0000
+Message-Id: <160435646288.22617.14837466556561755401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 366b9280b5652fbbfe89577f1a5c9dbf396c2e4a
-    new: 48ee8aab42fa4fbfe59a8877527e1d78e562352d
+  - ref: refs/heads/efi/core
+    old: 0679715e714345d273c0e1eb78078535ffc4b2a1
+    new: 4444f8541dad16fefd9b8807ad1451e806ef1d94
