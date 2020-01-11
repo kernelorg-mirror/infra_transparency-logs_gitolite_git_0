@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sat, 11 Jan 2020 21:13:00 -0000
-Message-Id: <160435647746.22617.16805826366000724620@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Sat, 11 Jan 2020 22:33:45 -0000
+Message-Id: <160435647757.22617.17343017133117520556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/coverity_scan
-    old: e29eb4803eeb472284de244e13e931913683eecc
-    new: 6a77843c1c739cf83b410446157ad04f56c1aa97
+  - ref: refs/heads/master
+    old: a5c3a7c0ce1a1cfab15404018933775d7222a517
+    new: c9f53049d4a842db6bcd76f597759a0ef5f65c86
