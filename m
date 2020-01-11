@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sat, 11 Jan 2020 05:16:43 -0000
-Message-Id: <160435647113.22617.17812131854439791018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Sat, 11 Jan 2020 06:14:35 -0000
+Message-Id: <160435647123.22617.16746841123394672216@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: olof
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/dev
-    old: 91721b50b5b61c8796430f34c967a84f3b779b28
-    new: 0d5a15f8684bb28603dcce485b73d9831da44e2a
-  - ref: refs/heads/dev.2020.01.10a
-    old: 0000000000000000000000000000000000000000
-    new: aea0220d78240b7be2a67998c7a923c232515d9f
+  - ref: refs/heads/arm/fixes
+    old: 9f1c2cb3296a252bd84d56f80346369bd0d95387
+    new: b47611c8c389c3db4b6adeb3d5aa577efa0166df
+  - ref: refs/heads/for-next
+    old: 01b94ede7fc87ebde722d818303c09e63468b6b9
+    new: 7f8ae830d51fb1c4e729d3058e0d4a06677fe1ed
