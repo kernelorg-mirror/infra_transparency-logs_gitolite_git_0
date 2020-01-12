@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Sun, 12 Jan 2020 20:35:01 -0000
-Message-Id: <160435648523.22617.27439997715407659@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Sun, 12 Jan 2020 20:42:13 -0000
+Message-Id: <160435648530.22617.743707039471548397@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-next
-    old: f8e8354b6b5f597a427a57f2ecb859b62a3d2612
-    new: 6c091d9c30aa9fdc13f4824d6e7dd6ebec0a360f
+  - ref: refs/heads/pending-fixes
+    old: ecb24723e078820b92525fd2bc07cc2daff2ac94
+    new: d3abf62b4f01fe9b1340eaec81b165c1165a4266
