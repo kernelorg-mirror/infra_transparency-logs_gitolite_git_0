@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 13 Jan 2020 09:00:42 -0000
-Message-Id: <160435649022.22617.3409103135441997153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
+Date: Mon, 13 Jan 2020 09:18:04 -0000
+Message-Id: <160435649030.22617.8004321713266971359@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: abelloni
+repo: pub/scm/linux/kernel/git/at91/linux
 changes:
-  - ref: refs/heads/kvm-arm64/nv-5.5-rc6-WIP
+  - ref: refs/tags/at91-5.6-defconfig
     old: 0000000000000000000000000000000000000000
-    new: af2a30ecbb7884ea64c215cbb4b252a8f4f35f4b
+    new: 91496ef42a5fa60b7d2ca523e0abd498b5430d38
