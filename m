@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Mon, 13 Jan 2020 20:18:27 -0000
-Message-Id: <160435650519.22617.8892767374651083284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 13 Jan 2020 20:19:36 -0000
+Message-Id: <160435650526.22617.11714153120273959361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/qcom-dts-for-5.6
-    old: 0000000000000000000000000000000000000000
-    new: a999a379885464608f571d433ac09215077f0d57
+  - ref: refs/heads/master
+    old: c6bf603e1ece0ab6932e8db58df1b834cd267d44
+    new: a1cf1b414dc5483d05abead198ec41ce877d6ba9
