@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 13 Jan 2020 20:43:31 -0000
-Message-Id: <160435650567.22617.10028119128973296400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 13 Jan 2020 20:44:25 -0000
+Message-Id: <160435650574.22617.2845405872023066717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-greg/4.14-7
-    old: fc422d984465f54814d112bbcd6bdd7ce1382f25
-    new: b4cbd9710c339b378a09a74dbfc005efb4044214
+  - ref: refs/heads/for-next
+    old: 08285c05b4ced7a17f67838998684c4d6f120229
+    new: 0031fd86398fcb968d9c15384712f34cf4a7d107
