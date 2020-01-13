@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 13 Jan 2020 07:42:51 -0000
-Message-Id: <160435648991.22617.11232485243293560198@gitolite.kernel.org>
+Date: Mon, 13 Jan 2020 08:11:00 -0000
+Message-Id: <160435648998.22617.17024936367091306055@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: ardb
 repo: pub/scm/linux/kernel/git/efi/efi
 changes:
   - ref: refs/heads/next
-    old: 02f4b402590499642e5f9fe07765dddec916eaa6
-    new: fe3fccdb0a89ad1ca9e23fbc2c59a202e323bdfd
+    old: fe3fccdb0a89ad1ca9e23fbc2c59a202e323bdfd
+    new: 6e4ecdb3931ca2cd14737330966ca70b76bcf29b
   - ref: refs/tags/efi-next
-    old: 372bdd2fe67fcc8b24e93e4c4dfff82f01736b57
-    new: 1f827fd0d8b8e2b96f394957103dbdef8a7a3e2d
+    old: 1f827fd0d8b8e2b96f394957103dbdef8a7a3e2d
+    new: 1ef379418f1f07edc2f1f43a45b170f5b65240ac
