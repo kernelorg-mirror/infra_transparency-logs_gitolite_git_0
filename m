@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 13 Jan 2020 22:39:36 -0000
-Message-Id: <160435650835.22617.17087197239307976444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Mon, 13 Jan 2020 22:52:00 -0000
+Message-Id: <160435650841.22617.5947297971864288064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/tags/v5.5-rc6-dts
-    old: 0000000000000000000000000000000000000000
-    new: c42de76d884c630e13fa96133cccccfc7f524f07
+  - ref: refs/heads/master
+    old: 5888f66258c6e25b061387af62dae59d2f411ea7
+    new: 4a61620a9b0d2f5f78fc7c6350b588ef60fec57a
