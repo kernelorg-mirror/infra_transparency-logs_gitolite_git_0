@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Mon, 13 Jan 2020 21:28:19 -0000
-Message-Id: <160435650621.22617.15281661110615484577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Mon, 13 Jan 2020 21:35:50 -0000
+Message-Id: <160435650628.22617.6021286675930979927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/tip-x86-cpu
-    old: 0000000000000000000000000000000000000000
-    new: 70089b24d8eab48a043f73ea0034eb9987e7eb86
+  - ref: refs/heads/testing
+    old: 51e50f2a4fe1ea1e797117ab5e4ec3e167fe48be
+    new: eefb85077bfe5b095db992a8bb596a72e40e00cf
