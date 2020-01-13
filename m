@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 13 Jan 2020 09:32:11 -0000
-Message-Id: <160435649068.22617.2100373006799565330@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Mon, 13 Jan 2020 09:40:31 -0000
+Message-Id: <160435649075.22617.10997104383476638210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/tags/sunxi-dt-for-5.6-2
-    old: 0000000000000000000000000000000000000000
-    new: 0e6fb8931ff716135847b2518206d517757e519e
+  - ref: refs/heads/next
+    old: 6e4ecdb3931ca2cd14737330966ca70b76bcf29b
+    new: 99d5bb7353009f2db67811cd8de8b0dfea0ac4d8
+  - ref: refs/tags/efi-next
+    old: 1ef379418f1f07edc2f1f43a45b170f5b65240ac
+    new: 6bd97188395148d2737ea82b0d2d9f7f60049080
