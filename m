@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Mon, 13 Jan 2020 21:36:46 -0000
-Message-Id: <160435650635.22617.15195767379851679166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Mon, 13 Jan 2020 21:37:04 -0000
+Message-Id: <160435650642.22617.1053345316516570901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
   - ref: refs/heads/devel
-    old: 2cb81261a967ee93825efc9af591d346eca51112
-    new: b0d126e1d64e76f165dc9ce6a4b02497c48053fb
+    old: 97f7d41ff8173d4913a1139502d0548e4c567109
+    new: 4784adc69a80188d842624ab1519e056a67cc0bd
   - ref: refs/heads/for-next
-    old: 0dc4997ef7396b1dc78ee36b5e4b6939c2ae0026
-    new: 4e4ade15640646ddff45d1235d6c08086b98c645
+    old: 551f4550b1f8e79fb84735b8f48f4e62fb3ca8fc
+    new: 1b43a1512dfb68aaf36ac2b710e18ceefb61425f
