@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 13 Jan 2020 16:11:32 -0000
-Message-Id: <160435649824.22617.9928584414734631443@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Mon, 13 Jan 2020 16:17:12 -0000
+Message-Id: <160435649831.22617.7730334142027554299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/for-linus
-    old: 99db3f1f509b3767b620fa0cf438a3c3a32fe87a
-    new: 615800edf0ae1157738cae8b50117a693995bb61
-  - ref: refs/heads/for-next
-    old: fe13bb7ac8d8fd1e3f8b9a01c48edcedde589745
-    new: 59489f5e132da67ebf74bb1cff7fe6753eb85d10
+  - ref: refs/heads/dev
+    old: 334eb73797de883c175b80da840a24c617e1e97e
+    new: 7b2900f9ad46d0ab87310ff1dcba032f0914c180
