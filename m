@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 13 Jan 2020 09:40:31 -0000
-Message-Id: <160435649075.22617.10997104383476638210@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Mon, 13 Jan 2020 09:41:21 -0000
+Message-Id: <160435649082.22617.6109605290855753700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/next
-    old: 6e4ecdb3931ca2cd14737330966ca70b76bcf29b
-    new: 99d5bb7353009f2db67811cd8de8b0dfea0ac4d8
-  - ref: refs/tags/efi-next
-    old: 1ef379418f1f07edc2f1f43a45b170f5b65240ac
-    new: 6bd97188395148d2737ea82b0d2d9f7f60049080
+  - ref: refs/heads/master
+    old: e69ec487b2c7c82ef99b4b15122f58a2a99289a3
+    new: ac61145a725ab0411c5f8ed9aeca6202076ecfd8
