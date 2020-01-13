@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 13 Jan 2020 20:57:05 -0000
-Message-Id: <160435650601.22617.16861536732559676647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Mon, 13 Jan 2020 21:10:19 -0000
+Message-Id: <160435650607.22617.11565002627538429291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/renesas/i2c/new_client_device
-    old: aac84da0d689116d5cd1654fcb26d476f112cb7b
-    new: 898e024e764823fa1984808e09b07c0f248cb700
+  - ref: refs/heads/ftrace/core
+    old: 47781947947a8f5e5e1205714fda64563d2b8f05
+    new: 302df26f1009e3b0a0c24e32e4be83ba39e30815
