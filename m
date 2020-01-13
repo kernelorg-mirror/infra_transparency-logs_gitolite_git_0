@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 13 Jan 2020 20:50:48 -0000
-Message-Id: <160435650594.22617.364377962796283126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 13 Jan 2020 20:57:05 -0000
+Message-Id: <160435650601.22617.16861536732559676647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 6c091d9c30aa9fdc13f4824d6e7dd6ebec0a360f
-    new: 873dfd7881d1d8840bf69c8c164f5323db7417fa
+  - ref: refs/heads/renesas/i2c/new_client_device
+    old: aac84da0d689116d5cd1654fcb26d476f112cb7b
+    new: 898e024e764823fa1984808e09b07c0f248cb700
