@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Mon, 13 Jan 2020 12:27:02 -0000
-Message-Id: <160435649477.22617.15436434811810930574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 13 Jan 2020 12:41:07 -0000
+Message-Id: <160435649485.22617.15541193196021656661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-5.6/logitech
-    old: be281368f29797cf4b318ad890673ce96bb9251e
-    new: 8f2828d737241be558b9d31c6c0465595a014341
   - ref: refs/heads/for-next
-    old: 092670f83a6b29baa671c5212143e1e636656438
-    new: d036ff0e56a79b5bee805dc9668febe8dca3adfa
+    old: 73ac9f5e5b43a5dbadb61f27dae7a971f7ec0d22
+    new: 1a462be52f4505a2719631fb5aa7bfdbd37bfd8d
+  - ref: refs/heads/master
+    old: ba7210767651d38c13ab82b9a7dca775d3888fa5
+    new: d4e7c2320a91813dd2a03b410d849bea7475e0c4
