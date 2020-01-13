@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 13 Jan 2020 11:13:26 -0000
-Message-Id: <160435649285.22617.1751488277367177586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 13 Jan 2020 11:13:43 -0000
+Message-Id: <160435649295.22617.3355068736687135300@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/usb-linus
-    old: 6327edceb62bc4c91195e2dc6d5574a53005cb5a
+  - ref: refs/heads/master
+    old: c79f46a282390e0f5b306007bf7b11a46d529538
     new: b3a987b0264d3ddbb24293ebff10eddfc472f653
