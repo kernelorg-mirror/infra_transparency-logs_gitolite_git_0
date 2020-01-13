@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 13 Jan 2020 22:12:44 -0000
-Message-Id: <160435650821.22617.9590994569396613992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 13 Jan 2020 22:39:27 -0000
+Message-Id: <160435650829.22617.14377747047731760035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/testing
-    old: f81ec5bf0cab29693980abbc983d0971e0efb0ea
-    new: 5f9396f4fe3da12cad991d6fc6bca8a9d72974a7
+  - ref: refs/heads/master
+    old: 29e111328bfcfe6a0701a82d123b33aeafc73d2e
+    new: 723d1ffe1129978981d612e40a7d429657a36881
