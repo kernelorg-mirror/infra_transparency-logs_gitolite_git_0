@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 13 Jan 2020 13:17:53 -0000
-Message-Id: <160435649536.22617.16774067395813932166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 13 Jan 2020 14:02:42 -0000
+Message-Id: <160435649545.22617.9190322109186217287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/f31
-    old: 8e5180053c2e6454cbe13afe07d523b72cca1c89
-    new: 349dc6e1088434cd7afd09e9ec2e8e7b3190017d
-  - ref: refs/tags/kernel-5.4.11-200.fc31
-    old: 0000000000000000000000000000000000000000
-    new: 349dc6e1088434cd7afd09e9ec2e8e7b3190017d
+  - ref: refs/heads/for-next
+    old: ac92683c22a72cafbaaaf1ec75c2dabfd0173e36
+    new: 1b696048967bdfe8a4fdc31b44d5f6ee2d147b38
+  - ref: refs/heads/master
+    old: c79f46a282390e0f5b306007bf7b11a46d529538
+    new: b3a987b0264d3ddbb24293ebff10eddfc472f653
+  - ref: refs/heads/v5.6-armsoc/dts32
+    old: a950c4c63cde7e5c9d849f6ced95f60ed163548d
+    new: cf206bca178cd5b5a436494b2e0cea75295944f4
+  - ref: refs/heads/v5.6-armsoc/dts64
+    old: 1fc61ed04d309b0b8b3562acf701ab988eee12de
+    new: 110f027193319583ef1c418f081ac248120e1efc
