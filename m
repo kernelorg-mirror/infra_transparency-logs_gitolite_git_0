@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 13 Jan 2020 18:20:28 -0000
-Message-Id: <160435650063.22617.13929369798424554993@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Mon, 13 Jan 2020 18:20:33 -0000
+Message-Id: <160435650073.22617.13613180056773439793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/ceph-async-dirops
-    old: 22c119273602df4ca1c5646fd0d947efd40c68d4
-    new: 4d48459c1ef152e9aa1e3f6b7745cdd384abd109
+  - ref: refs/heads/ftrace/core
+    old: d578fe8cb976312d343af81bb40069394643cbc2
+    new: 47781947947a8f5e5e1205714fda64563d2b8f05
