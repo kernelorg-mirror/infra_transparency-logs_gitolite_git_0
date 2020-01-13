@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Mon, 13 Jan 2020 20:01:53 -0000
-Message-Id: <160435650358.22617.6237562972255971171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Mon, 13 Jan 2020 20:01:59 -0000
+Message-Id: <160435650365.22617.3224945787241358952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/tags/qcom-arm64-for-5.6
-    old: 87155469b884cb42a0d503066e81f35eff4cfd8b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ceph-async-dirops
+    old: 4d48459c1ef152e9aa1e3f6b7745cdd384abd109
+    new: 432b1727612bd06ed7cc33b80c076ff1bc998e53
