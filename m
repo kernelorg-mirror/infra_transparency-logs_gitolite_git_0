@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Mon, 13 Jan 2020 19:50:59 -0000
-Message-Id: <160435650280.22617.3781344809434136919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Mon, 13 Jan 2020 19:51:10 -0000
+Message-Id: <160435650291.22617.12080903364446789472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/for-next
-    old: 60f6a018606cf790c09a8353ab2d830430fe60bf
-    new: a571abc84338c0b4f9b92dbe18acc5f575f30473
+  - ref: refs/heads/master
+    old: 8fc0c81bbbed21ee30e8a48b2ab1066a029b7b32
+    new: bd68c98879ecc8ce9f7f6d3e01bc4ffeb9182b04
