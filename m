@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 13 Jan 2020 07:31:31 -0000
-Message-Id: <160435648974.22617.14847834586816675103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
+Date: Mon, 13 Jan 2020 07:40:06 -0000
+Message-Id: <160435648984.22617.2467175456606878599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/maint-scripts
 changes:
-  - ref: refs/heads/for-next
-    old: 673cbf22a7290836d872596930ae2c767a570ccf
-    new: e4f822f4328c40cdd5976a611fbb425460dbb5ed
+  - ref: refs/heads/master
+    old: 106b3511fce07b240dc121bd423de7dc604004a1
+    new: ac01dd985ea5da709396bbbe7081bf47d569a2a4
