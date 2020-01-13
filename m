@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Mon, 13 Jan 2020 08:57:43 -0000
-Message-Id: <160435649014.22617.16608600863735148040@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 13 Jan 2020 09:00:42 -0000
+Message-Id: <160435649022.22617.3409103135441997153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for_next
-    old: 614644676394951e73194ea96b3f026c1adf5443
-    new: a4a8b99ec819ca60b49dc582a4287ef03411f117
+  - ref: refs/heads/kvm-arm64/nv-5.5-rc6-WIP
+    old: 0000000000000000000000000000000000000000
+    new: af2a30ecbb7884ea64c215cbb4b252a8f4f35f4b
