@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 13 Jan 2020 05:22:40 -0000
-Message-Id: <160435648762.22617.189633591932783506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Mon, 13 Jan 2020 06:02:12 -0000
+Message-Id: <160435648774.22617.18165089408702730618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/tags/extcon-next-for-5.6
-    old: 0000000000000000000000000000000000000000
-    new: 1e6abed1129900ad8da22c40661f39b4e4afdba9
+  - ref: refs/heads/wip-inline-encryption
+    old: 7687328d5403dd137e51f4e2589f323ea0e9ea5a
+    new: 2dd51d07119d9a0dcee0a4c9d0c7c2ecc5168e90
