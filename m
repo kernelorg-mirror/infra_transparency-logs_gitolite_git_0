@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 14 Jan 2020 19:34:18 -0000
-Message-Id: <160435654964.22617.12047843730394261381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 14 Jan 2020 19:36:04 -0000
+Message-Id: <160435654975.22617.8530552363144170308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: bba4c343157349070ba90860a38f9974ec7ac20a
-    new: 12e3b3cc03543b4d209c1d652a049c44efbd3eb8
-  - ref: refs/heads/linux-next
-    old: c0b28547106c96da1f295454150d93d61d3a0267
-    new: 12e3b3cc03543b4d209c1d652a049c44efbd3eb8
-  - ref: refs/heads/testing
-    old: c0b28547106c96da1f295454150d93d61d3a0267
-    new: 12e3b3cc03543b4d209c1d652a049c44efbd3eb8
+  - ref: refs/heads/master
+    old: 3b4130418f62b0e7a4685cc2c03bb41c6cb8922d
+    new: 0a29275b6300f39f78a87f2038bbfe5bdbaeca47
