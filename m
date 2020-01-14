@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 14 Jan 2020 15:51:07 -0000
-Message-Id: <160435654270.22617.6034880551785412585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 14 Jan 2020 16:01:47 -0000
+Message-Id: <160435654280.22617.12968658693057443179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/tags/regulator-eq
-    old: 0000000000000000000000000000000000000000
-    new: 8da1da9713434357b86b9f800c595cf4e32e665a
+  - ref: refs/heads/wip/jgg-hmm
+    old: 93f4e735b6d98ee4b7a1252d81e815a983e359f2
+    new: 5292e24a6acf5694e0a32c31e3321964176bc17e
