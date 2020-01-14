@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 14 Jan 2020 17:08:19 -0000
-Message-Id: <160435654442.22617.9670490794340741298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Tue, 14 Jan 2020 17:09:51 -0000
+Message-Id: <160435654453.22617.909711385815268837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/for-next
-    old: 3ae03c13879da26b110cfd00bfafd6940b6e5fb0
-    new: 04d5827596411098ce9bcba112ed9047c8b47d7e
+  - ref: refs/heads/master
+    old: 252b0fcc91ccc3e4f6ed2121a11901c3026ab0e8
+    new: dcba200367f7475b7a4794d35eb14efca8a69052
