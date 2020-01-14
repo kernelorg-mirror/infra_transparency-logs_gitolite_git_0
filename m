@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Tue, 14 Jan 2020 13:21:47 -0000
-Message-Id: <160435653951.22617.14356345154562670963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 14 Jan 2020 13:30:18 -0000
+Message-Id: <160435653959.22617.9983536383121373541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/next
-    old: b637124800a157c4df3699d1137d8533394f7678
-    new: a19efb5265c3043f5598192a3493bc3c47a393c6
+  - ref: refs/heads/f31
+    old: 349dc6e1088434cd7afd09e9ec2e8e7b3190017d
+    new: ff5b058c818e13cb12e3e4b84569828dc6d634b0
+  - ref: refs/tags/kernel-5.4.11-201.fc31
+    old: 0000000000000000000000000000000000000000
+    new: 85c347cc5114bc2772e057749aae1e336173fd1e
