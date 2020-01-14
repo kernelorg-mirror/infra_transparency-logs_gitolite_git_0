@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 14 Jan 2020 18:10:57 -0000
-Message-Id: <160435654555.22617.15651297173964327149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Tue, 14 Jan 2020 18:11:04 -0000
+Message-Id: <160435654566.22617.13862253559900455839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/master
-    old: 7cdb3c9fe7ae0a53569d0e9888df2c4a53c8a570
-    new: ca20fc7388c16a0f9ed34cacb8efee4b0c49f6bf
+  - ref: refs/tags/davinci-for-v5.6/soc
+    old: 0000000000000000000000000000000000000000
+    new: 22d78b37869763b0aaf1f079b009ee5a6d6ef556
