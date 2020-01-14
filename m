@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 14 Jan 2020 17:24:42 -0000
-Message-Id: <160435654491.22617.4091310519690595755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Tue, 14 Jan 2020 17:29:37 -0000
+Message-Id: <160435654502.22617.12393544193462037896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/master
-    old: 73d00cf83e97e31a1f34b1eb4eba228d2ff69288
-    new: 6dd42aa17fdd59f383998c6c3e0ecc89414f4a04
+  - ref: refs/remotes/wd-lon/for-next/asm-annotations
+    old: 0000000000000000000000000000000000000000
+    new: 73d6890fe8ff40e357039b626537ac82d8782aeb
+  - ref: refs/remotes/wd-lon/for-next/cpufeatures
+    old: 0000000000000000000000000000000000000000
+    new: e919dd3481ce088d48d5a98f598452d4ebe2ee07
+  - ref: refs/remotes/wd-lon/for-next/nofpsimd
+    old: 0000000000000000000000000000000000000000
+    new: 52f73c383b2418f2d31b798e765ae7d596c35021
