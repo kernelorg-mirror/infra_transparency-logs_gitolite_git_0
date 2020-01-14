@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 14 Jan 2020 13:41:51 -0000
-Message-Id: <160435654032.22617.3587232128166874688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 14 Jan 2020 13:56:17 -0000
+Message-Id: <160435654041.22617.16461787612154661919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/tty-testing
-    old: 1d3c2ea44b1163269062c891d073f4764686028a
-    new: 446e76873b5e4e70bdee5db2f2a894d5b4a7d081
+  - ref: refs/heads/master
+    old: dde8010be0a0ed9823cc1ddf75ef8448910821a9
+    new: 5e6d8401ade984296ae9629cb06458c2784e1882
