@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 15 Jan 2020 15:40:01 -0000
-Message-Id: <160435656438.22617.10348893146232201668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Wed, 15 Jan 2020 15:43:40 -0000
+Message-Id: <160435656445.22617.14610021767275836797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/ceph-async-dirops
-    old: 812897e223ecf5356e301a29b7bf279ca42f0040
-    new: 3f19050b1476d8bd996b57816c6a4efbea0430a0
+  - ref: refs/heads/master
+    old: dcba200367f7475b7a4794d35eb14efca8a69052
+    new: 88d99562e55c5ef8b93fb3755ab3fb8687f6864b
