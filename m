@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/i3c/linux
-Date: Wed, 15 Jan 2020 07:49:02 -0000
-Message-Id: <160435655516.22617.2593662773249961713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 15 Jan 2020 08:12:12 -0000
+Message-Id: <160435655523.22617.17468701318944342275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bbrezillon
-repo: pub/scm/linux/kernel/git/i3c/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/i3c/next
-    old: 608b68b67a309e96ee6a97fdb090553b14a814d0
-    new: 3952cf8ff2f7751ee2f9d6cc6140df4667853250
+  - ref: refs/heads/staging-next
+    old: d40310f65771b3a1eb9af34af433136887a64251
+    new: 8297ca5e8c70ddb58cf03cd0411929ab87a44860
