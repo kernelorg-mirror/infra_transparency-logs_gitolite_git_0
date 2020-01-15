@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 15 Jan 2020 17:50:02 -0000
-Message-Id: <160435657005.22617.11435435119070193780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Wed, 15 Jan 2020 18:03:38 -0000
+Message-Id: <160435657012.22617.3801751398525666382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/for-5.6/io_uring-vfs
-    old: a1842304ce4850c7c150e80b3f4272ff9f7123d8
-    new: af10bce7bad7ba5474292bf737a249af5fca2b1d
+  - ref: refs/tags/v5.4
+    old: 0000000000000000000000000000000000000000
+    new: 6e815efe19a99a33b16cc720c3d3a727565a4fa1
+  - ref: refs/tags/v5.5-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 3e4fa608e7227f8bde448547589146f40dd46081
+  - ref: refs/tags/v5.5-rc6
+    old: 0000000000000000000000000000000000000000
+    new: e321afedf55565f8e6e4e2069c4046e5905a4b29
