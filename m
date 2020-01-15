@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Wed, 15 Jan 2020 16:58:38 -0000
-Message-Id: <160435656952.22617.9215538303563520993@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 15 Jan 2020 17:00:47 -0000
+Message-Id: <160435656959.22617.310780509005650559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/for-kernelci
-    old: e31626d443db6933723cf756816cd0af6c9b8d89
-    new: 40f39e8372fe0ae2e061d26075a49b2f47515c8d
-  - ref: refs/heads/for-next/core
-    old: d8cb1168400259334c20deb76c9f403d8feb0868
-    new: 734e048ba9678c34b2de74ed76eb261c0a417fe1
-  - ref: refs/heads/for-next/e0pd
-    old: e9a19a5a3b47408b96b9e472da676ef6fef8c76e
-    new: a569f5f37203451d5378cb7de45f643bcb93d5e9
+  - ref: refs/heads/pci/switchtec
+    old: 013f835333795a642846d81202e4f4a94885d32a
+    new: 7a30ebb9f2a253eae908cc3e1ba7daaa3bfe2bba
