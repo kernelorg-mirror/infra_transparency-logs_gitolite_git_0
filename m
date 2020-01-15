@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 15 Jan 2020 16:20:01 -0000
-Message-Id: <160435656862.22617.18292607267990601453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 15 Jan 2020 16:20:12 -0000
+Message-Id: <160435656873.22617.10937087974153506983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/next
-    old: 02939cd167095f16328a1bd5cab5a90b550606df
-    new: 4d3df16840a2bba5a345326426380e1381d976d2
+  - ref: refs/heads/for-next
+    old: 94a78ed9a622bfaf89aef36fbd2063ee4fc6c9c2
+    new: 6d5a8286859ddcb685d6b104c154eb45f3b48066
