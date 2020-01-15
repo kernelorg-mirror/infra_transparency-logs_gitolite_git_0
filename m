@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 15 Jan 2020 08:30:23 -0000
-Message-Id: <160435655594.22617.8067050287901482179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 15 Jan 2020 08:50:47 -0000
+Message-Id: <160435655603.22617.16206452445457977322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-next
-    old: e556280d3691651c38022feaab6d6075adaa03bf
-    new: 19e16bea0e1ef12256e5e2f84506d9666dfc81f4
+  - ref: refs/heads/usb-next
+    old: 845f081002eebd7a1216fc0a5ef2c862dc6d093e
+    new: 704a940d551c9946bce3fdd661e00a6370c40522
