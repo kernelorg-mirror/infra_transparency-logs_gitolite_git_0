@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
-Date: Thu, 16 Jan 2020 18:05:24 -0000
-Message-Id: <160435658833.22617.15218826523765642646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 16 Jan 2020 18:20:41 -0000
+Message-Id: <160435658840.22617.373395121182549436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/cpupower
-    old: e42617b825f8073569da76dc4510bfa019b1c35a
-    new: b3a987b0264d3ddbb24293ebff10eddfc472f653
+  - ref: refs/heads/master
+    old: 9f120e7659b022c790416a3409dfdb54b4a775d5
+    new: 6bc8038035267d12df2bf78a8e1a5f07069fabb8
