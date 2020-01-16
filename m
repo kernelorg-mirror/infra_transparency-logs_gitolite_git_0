@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 16 Jan 2020 14:38:55 -0000
-Message-Id: <160435658611.22617.3644456493805401044@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Thu, 16 Jan 2020 15:11:42 -0000
+Message-Id: <160435658619.22617.564059299399402160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/fixes
-    old: f667216c5c7c967c3e568cdddefb51fe606bfe26
-    new: e734bc5ea247676ef3282f64ded480da4bcd99f0
+  - ref: refs/heads/master
+    old: 812c980b3f7666c480fdbbd5ac236dc8f0fd3392
+    new: 277c2b3d1b4a12c9d4c5297a99e1f0c352685d78
