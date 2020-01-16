@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 16 Jan 2020 18:33:30 -0000
-Message-Id: <160435658886.22617.8237785025267561295@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 16 Jan 2020 18:35:08 -0000
+Message-Id: <160435658893.22617.12869758274849017258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/test-branch
-    old: 1b851f985f514a7a173e5c55b9fdbf5d18f9ea74
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/dm-5.6
+    old: be240ff5e402df49c4ddbcb0595ef96009239f6a
+    new: dcd195071f22d4770911ca46694ca398b6d5101d
