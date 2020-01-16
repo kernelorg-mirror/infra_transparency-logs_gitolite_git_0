@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 16 Jan 2020 18:36:32 -0000
-Message-Id: <160435658908.22617.1207245453243199984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 16 Jan 2020 18:37:32 -0000
+Message-Id: <160435658915.22617.7837693234476900361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/arm64/entry-deasm
-    old: 02e98c68867d27d9645ced06e9bd44f882f7ed9c
-    new: 9ba12c199dc759af080b7b589a9e07730d58fe64
+  - ref: refs/tags/omap-for-v5.6/soc-smc-signed
+    old: 0000000000000000000000000000000000000000
+    new: 56abbe810d358f44b964b1e4e0d4032e0c67589b
