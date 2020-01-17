@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Fri, 17 Jan 2020 01:53:14 -0000
-Message-Id: <160435660379.22617.14877211274834916574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Fri, 17 Jan 2020 02:02:43 -0000
+Message-Id: <160435660388.22617.1860270962070247329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/ib-extcon-mfd-4.4
-    old: 6c20b934247875f41fe9bcc74072bb072b4f28d8
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/clk-fixes-for-linus
+    old: 8e433095cf2082accbd9400768f0e1cf8b4c700d
+    new: 12651478197159d165fe7d213eb49c9e119333a0
