@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Fri, 17 Jan 2020 14:36:22 -0000
-Message-Id: <160435661517.22617.1397722433869183613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Fri, 17 Jan 2020 14:40:04 -0000
+Message-Id: <160435661524.22617.4640122145471026016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/master
-    old: 33328bfab892d676920abb440d41fbf4b16c2717
-    new: 21bdee92c6f8a1609012c616a582001e09b3416d
+  - ref: refs/heads/usb-linus
+    old: fdb838efa31e1ed9a13ae6ad0b64e30fdbd00570
+    new: afececa588e1d5020f28bc443a39eb8731e96b69
