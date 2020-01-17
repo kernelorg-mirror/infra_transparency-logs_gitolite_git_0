@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Fri, 17 Jan 2020 22:52:32 -0000
-Message-Id: <160435662383.22617.6674179089285334790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 17 Jan 2020 23:09:42 -0000
+Message-Id: <160435662390.22617.10792635220249229389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/objtool-fixes
-    old: bac2ade09f7b293f1cbbb33688a2c56baae22d39
-    new: df73199cdfc1879ddba9a4c2a340b77e65ea0679
+  - ref: refs/heads/usb-testing
+    old: fdd64df7b9d1e20dbe28c9c205682b66ad821e6c
+    new: 42bbdd99221bac206dde2b5e87098177fcd2a48e
