@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 17 Jan 2020 10:05:17 -0000
-Message-Id: <160435661042.22617.15990959757315760764@gitolite.kernel.org>
+Date: Fri, 17 Jan 2020 10:05:40 -0000
+Message-Id: <160435661049.22617.10803761477581440762@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: peterz
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/core/kprobes
-    old: e4add247789e4ba5e08ad8256183ce2e211877d4
-    new: 31537cf8f3f95d45360b995ad8be2c870edc5b02
+  - ref: refs/heads/perf/urgent
+    old: b9fb2de0115bbacab36da31fd10483ea66d9cfab
+    new: c24a1238b071d767e80659514bfb5b3e8ee0ebb9
