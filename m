@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 17 Jan 2020 19:24:50 -0000
-Message-Id: <160435662194.22617.7909983570817143920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Fri, 17 Jan 2020 19:31:47 -0000
+Message-Id: <160435662202.22617.11387848468352585247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: olof
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/arm64/daif-fixes
-    old: 161d68187262ffa5281a8f01a4a5c428f696f6f0
-    new: a2424405c71ee717729d8a0dd90ae1ccd3f7f080
+  - ref: refs/heads/arm/drivers
+    old: 061937296a3b260ea83eb55985e5c418b5b9285a
+    new: 2ced5a3449f19de77c9790affda213a7d3b59dd6
+  - ref: refs/heads/for-next
+    old: 2a28cc22b09d087c8ee6e8dd939cd469ca02820f
+    new: 1bc77563a283ede59bb78b404fd5ddc72d3541c8
+  - ref: refs/heads/ti/k3-dt
+    old: 0000000000000000000000000000000000000000
+    new: 3f03a58b25753843ce9e4511e9e246c51bd11011
+  - ref: refs/heads/ti/keystone-ringacc
+    old: 0000000000000000000000000000000000000000
+    new: 3277e8aa2504d97e022ecb9777d784ac1a439d36
