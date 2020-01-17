@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 17 Jan 2020 04:27:40 -0000
-Message-Id: <160435660571.22617.9756870424529200450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Fri, 17 Jan 2020 04:32:35 -0000
+Message-Id: <160435660581.22617.14323630438183449772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/testing
-    old: ceaeb4679d20b0e5b9df3f12285215d09264d3b5
-    new: 6433232231194a80671cbe38939a8f919d84bc0f
+  - ref: refs/heads/for-linus
+    old: ce535a2efb48d8d4c4e4b97e2764d7cee73d9b55
+    new: ba9a103f40fc4a3ec7558ec9b0b97d4f92034249
