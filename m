@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 17 Jan 2020 15:57:43 -0000
-Message-Id: <160435661643.22617.12096715152083563686@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Fri, 17 Jan 2020 15:58:31 -0000
+Message-Id: <160435661652.22617.11355339314748781974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/hwmon
-    old: 20358214d96b05d87276bdf5a318dc200082206e
-    new: 3bf8bdcf3bada771eb12b57f2a30caee69e8ab8d
-  - ref: refs/heads/hwmon-next
-    old: 1bbc9a9c2e941a889e72407620084ce8cbf3d597
-    new: 503ac4994688e2bb213807513659fd80d691f462
+  - ref: refs/heads/dt
+    old: 38dbf2de46acb4e0965ba7719d2a8ee1bc80181f
+    new: 37f3e0096f716b06338a4771633b32b8e2a36f7f
