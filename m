@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 18 Jan 2020 17:36:06 -0000
-Message-Id: <160435662957.22617.1564532496172489479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Sat, 18 Jan 2020 17:53:12 -0000
+Message-Id: <160435662968.22617.5617673370211202679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/locking-urgent-for-linus
-    old: c571b72e2b845ca0519670cb7c4b5fe5f56498a5
-    new: 39e7234f00bc93613c086ae42d852d5f4147120a
+  - ref: refs/heads/master
+    old: a83abb7d714e4a0b96fb6b6eb9a936992a687609
+    new: 5cb11724356efd8d5affcc3d2fe935a7885f67cf
