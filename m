@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 18 Jan 2020 18:07:40 -0000
-Message-Id: <160435662999.22617.954718243431483462@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Sat, 18 Jan 2020 18:12:08 -0000
+Message-Id: <160435663009.22617.15542280468705183675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/ras-urgent-for-linus
-    old: a3a57ddad061acc90bef39635caf2b2330ce8f21
-    new: 978370956d2046b19313659ce65ed12d5b996626
+  - ref: refs/heads/testing
+    old: 4dde5a7258e3892ea06923022c6088d0aa0a62ce
+    new: a60f98225468b3ad9fb78e0037dedc9620e36bfa
