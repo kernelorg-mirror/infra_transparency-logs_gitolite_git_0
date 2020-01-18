@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Sat, 18 Jan 2020 06:55:32 -0000
-Message-Id: <160435662585.22617.14283786488919327798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sat, 18 Jan 2020 07:14:23 -0000
+Message-Id: <160435662592.22617.7390926724491572459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/soundwire-5.6-rc1
-    old: 0000000000000000000000000000000000000000
-    new: f84e248912cea34cdbf1f147233584128dfb2fc9
+  - ref: refs/heads/master
+    old: 559733e707090999282bfa0d71ac9a1bebc68a34
+    new: c0b61227ac9e536bebafc031dcdc81ab1ab34980
