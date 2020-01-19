@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Sun, 19 Jan 2020 14:58:26 -0000
-Message-Id: <160435663438.22617.8174049083080202781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Sun, 19 Jan 2020 15:00:36 -0000
+Message-Id: <160435663448.22617.11538312216768089255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/next-integrity
-    old: c4b79e25c151f4d22400ddb2f33383b806932726
-    new: 5a08b32f3eba7da4ccbd77e0fb807d6b30f24dcf
+  - ref: refs/heads/master
+    old: 7f013edebaa4ea910bc88f324d24f6765435d644
+    new: d82f28726f6c1bae7f696b57d9d93303d6b7a021
