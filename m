@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/f2fs-tools
-Date: Sun, 19 Jan 2020 15:10:04 -0000
-Message-Id: <160435663482.22617.9417110030618476101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 19 Jan 2020 15:12:41 -0000
+Message-Id: <160435663493.22617.1352798020473638071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/f2fs-tools
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/dev-test
-    old: dd83c4b99bc940513b69188ebedd4fd3b8ea9418
-    new: 261bc879085f6649d762ae47b425779d67ce7cac
+  - ref: refs/heads/master
+    old: a713a68fe5fcad309ad9bbda9ac5e455f7e11607
+    new: c25f86d3898cd26ce444feaa1da118908d1d4795
