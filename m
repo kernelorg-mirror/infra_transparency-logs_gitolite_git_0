@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dash/dash
-Date: Mon, 20 Jan 2020 09:55:30 -0000
-Message-Id: <160435664897.22617.12280916043314065052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 20 Jan 2020 10:08:48 -0000
+Message-Id: <160435664908.22617.45771728829482536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/utils/dash/dash
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/master
-    old: 48875c1201930d1e71d358eb1cf3eacc166795be
-    new: f30bd155ccbc3f084bbf03d56f9cc43f4b02af2a
+  - ref: refs/tags/intel-pinctrl-v5.6-1
+    old: 0000000000000000000000000000000000000000
+    new: b8393032fcc6dd9c934ce855615d2dd93f9fedd5
