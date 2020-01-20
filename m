@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Mon, 20 Jan 2020 03:11:24 -0000
-Message-Id: <160435664154.22617.10174994054538800007@gitolite.kernel.org>
+Date: Mon, 20 Jan 2020 03:11:40 -0000
+Message-Id: <160435664161.22617.14493802904408941156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: paulus
 repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/kvm-ppc-next
-    old: 30486e72093ea2e594f44876b7a445c219449bce
-    new: 3a43970d55e9fd5475d3c4e5fe398ab831ec6c3a
+  - ref: refs/heads/kvm-ppc-fixes
+    old: d89c69f42bf0fe42d1f52ea9b3dca15b1ade7601
+    new: a313c8e056f86d13ae95a4aef30715918efff20f
