@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 20 Jan 2020 10:47:29 -0000
-Message-Id: <160435664986.22617.12638658851558082383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Mon, 20 Jan 2020 10:47:31 -0000
+Message-Id: <160435664995.22617.17284611106022186079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/for-linux-next
-    old: c79f46a282390e0f5b306007bf7b11a46d529538
-    new: def9d2780727cec3313ed3522d0123158d87224d
+  - ref: refs/heads/dev-test
+    old: be129c1a2fbb3c96c9ccd4ff422470f03e11e2d2
+    new: 2e49cd3dc3aeb1207b828d8b0170f2327f4e3ac3
