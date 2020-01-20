@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 20 Jan 2020 07:55:04 -0000
-Message-Id: <160435664485.22617.3986761742538618799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Mon, 20 Jan 2020 07:58:39 -0000
+Message-Id: <160435664492.22617.8625451514337842723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/gfs2-iopen
-    old: 095ca96e9731ea3b2a16fe8c9042eeaa3a52bd56
-    new: d34bddebab7da0fdba70e0c151d207e0551d9929
+  - ref: refs/heads/usb-linus
+    old: 9715a43eea77e42678a1002623f2d9a78f5b81a1
+    new: def9d2780727cec3313ed3522d0123158d87224d
