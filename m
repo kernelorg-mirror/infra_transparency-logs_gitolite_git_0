@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Mon, 20 Jan 2020 21:22:06 -0000
-Message-Id: <160435665972.22617.14069240155329613753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Mon, 20 Jan 2020 21:23:55 -0000
+Message-Id: <160435665983.22617.13698460623482737701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
+  - ref: refs/heads/davem/net-next
+    old: 4e2fa6b902751da6e15ad1bc748a65498ed28c94
+    new: 17e10a15a796247549302f40ffb1160c916a9e46
   - ref: refs/heads/master
-    old: 1712b2fff8c682d145c7889d2290696647d82dab
-    new: 80892772c4edac88c538165d26a0105f19b61c1c
-  - ref: refs/tags/v5.5-rc6
-    old: 0000000000000000000000000000000000000000
-    new: e321afedf55565f8e6e4e2069c4046e5905a4b29
+    old: 04d0b6ea0f4e74350f3b6fb592ff3944bc1debf9
+    new: 540188c5205382115c7b07b3439fdc05c00c1e93
