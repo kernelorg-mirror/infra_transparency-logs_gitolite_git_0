@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Mon, 20 Jan 2020 04:35:55 -0000
-Message-Id: <160435664212.22617.11756980745288470269@gitolite.kernel.org>
+Date: Mon, 20 Jan 2020 04:36:30 -0000
+Message-Id: <160435664219.22617.4252108060104954226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -13,4 +13,4 @@ repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
   - ref: refs/heads/libnvdimm-for-next
     old: 1c86c9e152760e2967f79dba078dfe2b4b084e8e
-    new: 3da0952890f1bb3898c72abdafbf2d58ae15193d
+    new: 46cf053efec6a3a5f343fead837777efe8252a46
