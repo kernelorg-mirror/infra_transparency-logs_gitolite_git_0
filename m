@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 20 Jan 2020 12:21:54 -0000
-Message-Id: <160435665339.22617.15605484050942770833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Mon, 20 Jan 2020 12:21:55 -0000
+Message-Id: <160435665347.22617.9959666176029380113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: bb5ed4ece4923611cc2be284d0c9d54a818c9f82
-    new: b76a6ca7bcfd13b54de5b2a1d09f710f01d78134
+  - ref: refs/heads/master
+    old: 5ba5424bb71a98c8361c57f22db789c5687b2dc2
+    new: 358f9c188de5f24c26a82a148bbfd8e0b64162e7
