@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 20 Jan 2020 19:09:20 -0000
-Message-Id: <160435665850.22617.16832515494616119751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 20 Jan 2020 19:10:16 -0000
+Message-Id: <160435665857.22617.11894434859697912711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/arm64/daif-rework
-    old: 0000000000000000000000000000000000000000
-    new: b525f3ce653924589efc5b0cc0fa3bc2e5a04db3
+  - ref: refs/heads/irq/irqchip-next
+    old: c7f5b05c27a8501dc5a88bab49b6010e375e91f8
+    new: d04bd6589ac005b71ba623049abfbf1f2c215d68
