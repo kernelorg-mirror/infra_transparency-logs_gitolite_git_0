@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Mon, 20 Jan 2020 16:51:24 -0000
-Message-Id: <160435665636.22617.2958692077662422876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 20 Jan 2020 16:55:14 -0000
+Message-Id: <160435665647.22617.3563345602060505909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/x86/fixes
-    old: 7c5fd8d0a983f5d041b147cafa4f07da322f601e
-    new: 169313ec0a4fdb72ccf3598495f44225607bb69c
+  - ref: refs/heads/efi-config-tables
+    old: 0b17778f52b846ebf4b90a53cb49d13cfc0a906b
+    new: 870b839274dad03b2d37c2616c087abe667037ae
