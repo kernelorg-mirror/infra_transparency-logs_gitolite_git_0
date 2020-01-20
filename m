@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 20 Jan 2020 19:10:16 -0000
-Message-Id: <160435665857.22617.11894434859697912711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 20 Jan 2020 19:10:19 -0000
+Message-Id: <160435665864.22617.3872196918001016417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: c7f5b05c27a8501dc5a88bab49b6010e375e91f8
-    new: d04bd6589ac005b71ba623049abfbf1f2c215d68
+  - ref: refs/heads/for-5.5
+    old: e9153311491da9d9863ead9888a1613531cb4a1b
+    new: 3d7610e8da993539346dce6f7c909fd3d56bf4d5
