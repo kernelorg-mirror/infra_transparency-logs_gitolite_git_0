@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
-Date: Mon, 20 Jan 2020 09:19:07 -0000
-Message-Id: <160435664610.22617.6550589992755185230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 20 Jan 2020 09:21:43 -0000
+Message-Id: <160435664621.22617.3076843881381654813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/dev-test
-    old: 4d2024370d877f9ac8b98694bcff666da6a5d333
-    new: be129c1a2fbb3c96c9ccd4ff422470f03e11e2d2
+  - ref: refs/heads/irq/irqchip-next
+    old: c6d732c8cc6702f890fb91fa58d57355b427f161
+    new: 4e5cb53978bf6d43cc6168a28a9efc04ef4588f0
