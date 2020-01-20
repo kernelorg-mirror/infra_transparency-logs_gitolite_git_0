@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 20 Jan 2020 11:41:20 -0000
-Message-Id: <160435665301.22617.10863161447659349111@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 20 Jan 2020 12:05:36 -0000
+Message-Id: <160435665310.22617.3149194365103949163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/linux-5.4.y
-    old: 13da583a31204ad31aeafeb9d41e3f11203c1aa1
-    new: 0c9293cd7435931b5a09621105770386ac189335
+  - ref: refs/heads/rawhide
+    old: f14a4441135b19a8bb9db7fd441368ea5cb04fc6
+    new: 3c25c7340736855adee127f3d69d44553ad2e0e9
+  - ref: refs/tags/kernel-5.5.0-0.rc6.git3.1.fc32
+    old: 0000000000000000000000000000000000000000
+    new: 3c25c7340736855adee127f3d69d44553ad2e0e9
