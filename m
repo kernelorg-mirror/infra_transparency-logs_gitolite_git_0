@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 21 Jan 2020 07:44:11 -0000
-Message-Id: <160435666528.22617.100192976919168474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Tue, 21 Jan 2020 08:46:34 -0000
+Message-Id: <160435666541.22617.15830728250796036871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/topic/ti
-    old: d702419134133db1eab2067dc6ea5723467fd917
-    new: 2bd8010a618c9181dd8d49097a1c72fd396c632e
+  - ref: refs/heads/dev-test
+    old: 2e49cd3dc3aeb1207b828d8b0170f2327f4e3ac3
+    new: 1e4a295567949ee8e6896a7db70afd1b6246966e
