@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 21 Jan 2020 20:00:06 -0000
-Message-Id: <160435667535.22617.2145210538482250890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Tue, 21 Jan 2020 20:06:41 -0000
+Message-Id: <160435667546.22617.6310780118820449698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/master
-    old: 5cb11724356efd8d5affcc3d2fe935a7885f67cf
-    new: 9c781b75657bb72a9d65ba7cc73aa5111ae13eb2
+  - ref: refs/tags/v5.5-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 2bf590c16af975a0132e4a90967807d538cdc7de
