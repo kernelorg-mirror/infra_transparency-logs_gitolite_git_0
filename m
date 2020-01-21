@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Tue, 21 Jan 2020 11:46:35 -0000
-Message-Id: <160435666777.22617.6297154090309994964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Tue, 21 Jan 2020 11:59:03 -0000
+Message-Id: <160435666786.22617.1075648741224877030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/y2038-endgame
-    old: 6535886c33c5230f23e7520b3163559ef2da13c4
-    new: b762ec72da061110fc480ba0ae72ad5649f1c012
+  - ref: refs/heads/for-next/misc
+    old: d41938d2cbee926a7de0c1dcff94ca34bf2cab78
+    new: 108eae2d4d10cd29f7af75d45e38bc3bcde24a7c
