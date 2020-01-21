@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Tue, 21 Jan 2020 16:45:06 -0000
-Message-Id: <160435667139.22617.6356185647130910492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Tue, 21 Jan 2020 16:46:19 -0000
+Message-Id: <160435667146.22617.9357502633431703697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/whatamess
-    old: 96a9caf2eaa6d2f9efa43683d8bd9568401a0786
-    new: f4d1ee634fcc53fb6daf3952f10243c67e76b87a
+  - ref: refs/heads/deadlock-fixes
+    old: 329f5aa0422221ead33dfc91ed49f72315341446
+    new: 07ecbe4f9b9a4e6d019d27b9d827717d4ce66fdc
