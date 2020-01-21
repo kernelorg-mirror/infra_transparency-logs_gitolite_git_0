@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Tue, 21 Jan 2020 23:43:57 -0000
-Message-Id: <160435667884.22617.17020103082798313741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 21 Jan 2020 23:49:27 -0000
+Message-Id: <160435667891.22617.10833666161388099237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/apparmor-next
-    old: 341c1fda5e17156619fb71acfc7082b2669b4b72
-    new: 01df52d726b5d55d2970f5c957f1961930acd5d6
+  - ref: refs/heads/dev-queue
+    old: 72e503fc0acf1fcadac24e2b93ec9e2a1c509ef5
+    new: 71b7b7663a4705f693bcbd0a48461392dac5d0f1
