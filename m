@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Wed, 22 Jan 2020 11:26:52 -0000
-Message-Id: <160435668825.22617.11631091274225960511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 22 Jan 2020 11:35:12 -0000
+Message-Id: <160435668836.22617.4371220457124199211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: ed0aa3a5f0f333db172681cd9a4d66af2cb6b8d3
-    new: 1eb2408c6feacccd10b02a49214745f15d1c6fb7
+  - ref: refs/heads/for-kernelci
+    old: ac9fe4fcea8482714de14f7c9937b3256051b74e
+    new: c6e74ea811f83398a50a7ec616667eac930b705b
