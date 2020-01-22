@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 22 Jan 2020 16:42:48 -0000
-Message-Id: <160435669219.22617.1296442151304979289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Wed, 22 Jan 2020 16:44:40 -0000
+Message-Id: <160435669227.22617.1501826571316572892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/master
-    old: d96d875ef5dd372f533059a44f98e92de9cf0d42
-    new: dbab40bdb42c03ab12096d4aaf2dbef3fb55282c
+  - ref: refs/heads/next
+    old: 743c5dd59f7e4b9e7a28be6a8f0e8d03271a98ab
+    new: e838c657baf64c1397d5ef287cb4e71dcde4d0f0
