@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Wed, 22 Jan 2020 09:56:25 -0000
-Message-Id: <160435668706.22617.4610541106825557121@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 22 Jan 2020 10:14:16 -0000
+Message-Id: <160435668716.22617.13911102320496227575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/for-next/rng
-    old: 8504bf9c67e81f8e97d3c0ee99cfa7c0b14f0198
-    new: 2e8e1ea88cbcb19a77b7acb67f6ffe39cc15740c
+  - ref: refs/heads/fsinfo-core
+    old: 7c528d0051535c20283cc7e682c263ef4df96bed
+    new: 75b233238d75f873e0cd5256f191386dff96c1b2
