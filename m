@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Wed, 22 Jan 2020 12:33:44 -0000
-Message-Id: <160435668897.22617.4793853069935622235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 22 Jan 2020 12:39:36 -0000
+Message-Id: <160435668905.22617.13828992531383972523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gor
-repo: pub/scm/linux/kernel/git/s390/linux
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/features
-    old: d1eef1c619749b2a57e514a3fa67d9a516ffa919
-    new: 17248ea0367465f4aaef728f6af661ed38e38cf1
+  - ref: refs/heads/rtm_newlink_device_ownership
+    old: 92bc70e2ad0332e3abffeacf9678c69443123686
+    new: 6d9be787c7db68f279dbc348c96dfdf5aa0a30bc
