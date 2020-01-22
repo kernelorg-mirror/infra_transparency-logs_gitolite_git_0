@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Wed, 22 Jan 2020 00:23:22 -0000
-Message-Id: <160435667960.22617.17110345112240001396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 22 Jan 2020 00:30:54 -0000
+Message-Id: <160435667967.22617.11828169663332311722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/arm64-for-5.7-to-be-rebased
-    old: 0000000000000000000000000000000000000000
-    new: d8cf63c841eb175a8286ec58211ee778775fc217
+  - ref: refs/heads/master
+    old: c0b61227ac9e536bebafc031dcdc81ab1ab34980
+    new: 4f64816c83e6a6fd44e6dfdfac2fa58d78f7d1ac
