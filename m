@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Wed, 22 Jan 2020 18:02:59 -0000
-Message-Id: <160435669391.22617.17583079008662253194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 22 Jan 2020 18:07:57 -0000
+Message-Id: <160435669399.22617.3059922488238027036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
+  - ref: refs/heads/master
+    old: 734b188136faed64b528a5a5559a32a2b8294c39
+    new: 273db8f03509619cd570a4b1225b399f8fb4b0b7
   - ref: refs/heads/next
-    old: e838c657baf64c1397d5ef287cb4e71dcde4d0f0
-    new: 3195fd0a3ec4b7bc3eeae9bb94fc7ac6331d3c89
+    old: 734b188136faed64b528a5a5559a32a2b8294c39
+    new: 273db8f03509619cd570a4b1225b399f8fb4b0b7
