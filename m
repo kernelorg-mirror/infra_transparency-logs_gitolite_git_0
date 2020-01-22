@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 22 Jan 2020 17:19:38 -0000
-Message-Id: <160435669324.22617.12158032104339917909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Wed, 22 Jan 2020 17:24:54 -0000
+Message-Id: <160435669331.22617.2424028753879724964@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/master
-    old: 1222653cc0489fa9304a36f7d9593ecaeb51efe1
-    new: 2a67a6ccb01f21b854715d86ff6432a18b97adb3
+  - ref: refs/tags/samsung-soc-5.6-2
+    old: 0000000000000000000000000000000000000000
+    new: 997c31f3280baf452b61ad60eb4a6b85755a4bdc
