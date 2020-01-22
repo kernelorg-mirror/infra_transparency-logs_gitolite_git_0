@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 22 Jan 2020 16:30:51 -0000
-Message-Id: <160435669191.22617.10323873336708357513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Wed, 22 Jan 2020 16:35:06 -0000
+Message-Id: <160435669198.22617.18320287379451398180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: b3a987b0264d3ddbb24293ebff10eddfc472f653
-    new: def9d2780727cec3313ed3522d0123158d87224d
-  - ref: refs/heads/queue-next
-    old: ff6c1b7bd118308d99cbfcd7624a569f79ef1dea
-    new: e5625f8a43df17f07e4eb4da67755f079a30caaf
-  - ref: refs/heads/queue-rc
-    old: 385ce0bd0420cd87e60e0dd24c3a1ae4be211c41
-    new: 9f58c457c68893de0233ad127262bceca91bc79b
+  - ref: refs/heads/for-next
+    old: 0cfb2952319d237f1d079097810546f24e3883bf
+    new: 251257e66a82fca6cfbced0884aeebf2a93da447
+  - ref: refs/heads/libxfs-5.5-sync
+    old: 0000000000000000000000000000000000000000
+    new: 251257e66a82fca6cfbced0884aeebf2a93da447
+  - ref: refs/tags/v5.5.0-rc0
+    old: 0000000000000000000000000000000000000000
+    new: 747a4630e84eb3d6fbf96e0db8283b6d4e393be6
