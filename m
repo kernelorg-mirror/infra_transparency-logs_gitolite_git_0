@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
-Date: Wed, 22 Jan 2020 05:18:10 -0000
-Message-Id: <160435668229.22617.5282135293035948640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Wed, 22 Jan 2020 05:24:36 -0000
+Message-Id: <160435668236.22617.3902234094874638491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mani
-repo: pub/scm/linux/kernel/git/mani/mhi
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/mhi-v1
-    old: 3742fe8f56f59d1164118cdfe114c7aa77fd6814
-    new: ecbf27477f1e65ef6085b19afaf0181e975f69be
+  - ref: refs/tags/for_autotest
+    old: 2c5e5ee3ae598c77b2e64b7bc08b2b54f8e46efd
+    new: 5c5ed87b2d95ea5e88907036c987018bceabc6e1
+  - ref: refs/tags/for_autotest_next
+    old: 2c5e5ee3ae598c77b2e64b7bc08b2b54f8e46efd
+    new: 5c5ed87b2d95ea5e88907036c987018bceabc6e1
+  - ref: refs/tags/for_upstream
+    old: 2c5e5ee3ae598c77b2e64b7bc08b2b54f8e46efd
+    new: 5c5ed87b2d95ea5e88907036c987018bceabc6e1
