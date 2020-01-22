@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-mpx
-Date: Wed, 22 Jan 2020 18:13:15 -0000
-Message-Id: <160435669415.22617.975710264424325971@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 22 Jan 2020 18:18:22 -0000
+Message-Id: <160435669422.22617.12264337968118302956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-mpx
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/mpx-remove-202001
+  - ref: refs/tags/hwmon-for-v5.5-rc8
     old: 0000000000000000000000000000000000000000
-    new: 7d936022e108377e80164b530342535ca425e1ed
+    new: 5d6e451063273a54d9ae9af6df4b0f8ad733065a
