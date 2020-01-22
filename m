@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Wed, 22 Jan 2020 22:18:10 -0000
-Message-Id: <160435669760.22617.6603292492127830730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse-dev
+Date: Wed, 22 Jan 2020 22:41:22 -0000
+Message-Id: <160435669770.22617.7982818606311972462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: lucvoo
+repo: pub/scm/devel/sparse/sparse-dev
 changes:
   - ref: refs/heads/master
-    old: 7cdce4c8d8adb6b5f346fa24109b375d6e21fa80
-    new: 3ee6e1291f854e60a8b68aa922e60174805efa39
+    old: 22978b6b1e5e2890bb4cb705a0f6674c2b2b6157
+    new: 1097c2eb1e0cc75c61081f5b84f16219e3cc411d
