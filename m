@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/pciutils/pciutils
-Date: Wed, 22 Jan 2020 08:28:57 -0000
-Message-Id: <160435668557.22617.1768817932737323600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 22 Jan 2020 08:31:11 -0000
+Message-Id: <160435668566.22617.10260990094899674050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mj
-repo: pub/scm/utils/pciutils/pciutils
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: 1036aa24ad8fcafadaacfeaab068d6ef2dad81f2
-    new: cb94f26e6933815fe4484cd2697ae7e1ffdcd9ac
+  - ref: refs/heads/pidfd_capabilities
+    old: be6f7a2601c1fc1c1a9480095982119ef4d47dba
+    new: 5e48270078cbdb9cfb9eb9495abbcfe21ce3905c
