@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Wed, 22 Jan 2020 16:35:06 -0000
-Message-Id: <160435669198.22617.18320287379451398180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Wed, 22 Jan 2020 16:36:53 -0000
+Message-Id: <160435669205.22617.11660236348576466710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 0cfb2952319d237f1d079097810546f24e3883bf
-    new: 251257e66a82fca6cfbced0884aeebf2a93da447
-  - ref: refs/heads/libxfs-5.5-sync
-    old: 0000000000000000000000000000000000000000
-    new: 251257e66a82fca6cfbced0884aeebf2a93da447
-  - ref: refs/tags/v5.5.0-rc0
-    old: 0000000000000000000000000000000000000000
-    new: 747a4630e84eb3d6fbf96e0db8283b6d4e393be6
+  - ref: refs/heads/ceph-async-dirops
+    old: 23796b2423c97c1517375edb68aebdfa792098cf
+    new: a3bc84000255c4577be0c414aa9f9802eb9c8da3
