@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Thu, 23 Jan 2020 08:07:56 -0000
-Message-Id: <160435670416.22617.9592475762558238388@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 23 Jan 2020 08:17:02 -0000
+Message-Id: <160435670423.22617.12772871484487616211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/rtm_newlink_device_ownership
-    old: fed9d5f38bf5c8cd325be367bcbe5f8ca01e0313
-    new: eee2ebb05b03b71c49bb7af352597039b44bae6c
+  - ref: refs/heads/for-next
+    old: 2928fa0a97ebb9549cb877fdc99aed9b95438c3a
+    new: 5396c4bd9fd8429050f6191663b6c491e6402da2
+  - ref: refs/heads/master
+    old: bd2e1c46388712be71ff416d5aebb47512e92d89
+    new: 74a7bde524db0f6efef9d92df8956358a5783f2d
