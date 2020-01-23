@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 23 Jan 2020 00:51:51 -0000
-Message-Id: <160435669895.22617.18408950534631693359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 23 Jan 2020 01:14:27 -0000
+Message-Id: <160435669902.22617.540429862761386561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/arm/soc
-    old: 31a7d26fbc51a39292bf9911f9e9efdf6d8e22b2
-    new: a9eeb0e61128ed6cdd0b910eab2df7b2729d7d15
-  - ref: refs/heads/for-next
-    old: d57d85ff588348fc82f9027ee4bd8b0ec0c4bbcd
-    new: 0973f800f31b0bda4b79f6fb10e9127937fa3a65
-  - ref: refs/heads/samsung/soc2
-    old: 0000000000000000000000000000000000000000
-    new: af15a11b9046722f831588eff8fc423d28a1df44
+  - ref: refs/heads/dev
+    old: fb24fea75ca5ceef59f753494b2efd453606e08a
+    new: 6d2a2b0ad687d88ed9890aef46b524ee41e9ec75
