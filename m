@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 23 Jan 2020 12:37:23 -0000
-Message-Id: <160435671106.22617.12447903461505349715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Thu, 23 Jan 2020 12:47:16 -0000
+Message-Id: <160435671118.22617.9405191906690646465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 08aa8b61ab9a09cf3dadf559f40fe8bec775343d
-    new: 7265e8fc51081f08728cc7528fd4640a81ec6768
-  - ref: refs/heads/for-next
-    old: 342cbd76979e075e6d80b0e042f72b458e3e5cbd
-    new: 754a36a58c29718bf5e28b8789b17bffbb60e8a6
+  - ref: refs/heads/fixes
+    old: 6da3eced8c5f3b03340b0c395bacd552c4d52411
+    new: 5d2e5dd5849b4ef5e8ec35e812cdb732c13cd27e
+  - ref: refs/heads/fixes-test
+    old: 6da3eced8c5f3b03340b0c395bacd552c4d52411
+    new: 5d2e5dd5849b4ef5e8ec35e812cdb732c13cd27e
+  - ref: refs/heads/master
+    old: c79f46a282390e0f5b306007bf7b11a46d529538
+    new: 131701c697e85d5d0726e6152219359639fae98f
+  - ref: refs/heads/merge
+    old: 20862247a368dbb75d6e97d82345999adaacf3cc
+    new: 1e1a08d4664a7acf1cbc024c3e3049e14c963cfb
+  - ref: refs/heads/next-test
+    old: 3a9d970f17e05a7b26f782beb8f7f2118d1741ea
+    new: 932bba9c9c94d08fe4c8075bf55cafa0a5c16e2b
