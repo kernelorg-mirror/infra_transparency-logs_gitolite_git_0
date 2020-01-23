@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 23 Jan 2020 16:51:43 -0000
-Message-Id: <160435671763.22617.442929676758647079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 23 Jan 2020 17:08:17 -0000
+Message-Id: <160435671774.22617.14236303820146456398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/for-next
-    old: bb09096b4bbf7b5aa7c94bf8ea2c02c2d757343c
-    new: ccef56c0f7f3b6a7721a23811491344c87862ecd
+  - ref: refs/heads/master
+    old: 07285158b29cf49f19b6f61b5396ccae1de7403b
+    new: 056e1c0928c69a374edb5a76c7975d4540fe4750
