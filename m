@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 23 Jan 2020 18:33:18 -0000
-Message-Id: <160435671994.22617.2125091754854805860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Thu, 23 Jan 2020 18:35:40 -0000
+Message-Id: <160435672003.22617.18011117083855954697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: d183c8e2647a7d45202c14a33631f6c09020f8ac
-    new: be6fe2fc68d0d7571c06b5fc11d2282a6544ec0f
+  - ref: refs/heads/master
+    old: 4ee9c375b64de236356cc97843d84978edeba491
+    new: 8178434ccba8e2d06684ce0c730b0eda571c5280
