@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 23 Jan 2020 09:25:58 -0000
-Message-Id: <160435670486.22617.17066966527860780522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
+Date: Thu, 23 Jan 2020 09:26:02 -0000
+Message-Id: <160435670496.22617.10769096962786014544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: mani
+repo: pub/scm/linux/kernel/git/mani/mhi
 changes:
-  - ref: refs/heads/queue
-    old: 0a7d3d7b53b66529aefe94edb4c9f243a350bcbd
-    new: 893c2ff8c65e0b8b26065811fe651c118a65d993
+  - ref: refs/heads/mhi-v1
+    old: ecbf27477f1e65ef6085b19afaf0181e975f69be
+    new: 301014a3b8cfc1153ce74a0039deee7d65e496c5
