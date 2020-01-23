@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Thu, 23 Jan 2020 08:31:39 -0000
-Message-Id: <160435670447.22617.9312323688147900410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 23 Jan 2020 08:52:38 -0000
+Message-Id: <160435670455.22617.18340099651632064638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
   - ref: refs/heads/next
-    old: ed1efaab80bbb0bcb2bd6d0d90cf23890493b9f6
-    new: 686017522420c9f70e7402f5c98c97a772a870e2
+    old: 6948199a9af969342a6faf257678616aea491fcf
+    new: 72263e0bae9ce9cf294b67fd0048f9fb2351e35b
