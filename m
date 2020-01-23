@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Thu, 23 Jan 2020 07:53:24 -0000
-Message-Id: <160435670409.22617.961670598608285081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Thu, 23 Jan 2020 08:07:56 -0000
+Message-Id: <160435670416.22617.9592475762558238388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/for-backlight-next
-    old: ab654859c4bb9fe456f40bdd85362c30d0fddc48
-    new: 7af43a76695db71a57203793fb9dd3c81a5783b1
+  - ref: refs/heads/rtm_newlink_device_ownership
+    old: fed9d5f38bf5c8cd325be367bcbe5f8ca01e0313
+    new: eee2ebb05b03b71c49bb7af352597039b44bae6c
