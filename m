@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Thu, 23 Jan 2020 08:53:39 -0000
-Message-Id: <160435670465.22617.10868533609284564376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Thu, 23 Jan 2020 09:12:23 -0000
+Message-Id: <160435670476.22617.15461308476894120649@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 3b0bfd33ffb21dff369afaa8b1e4a6f25407ff38
-    new: 241a69ae8ea8e2defec751fe55dac1287aa044b8
+  - ref: refs/heads/android-3.18-preview
+    old: 6e1576fc5276a446820384568e389f43aa355f14
+    new: 4a973f4d6fc017581b133473a9ce8a822f65fbe4
