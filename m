@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Thu, 23 Jan 2020 14:08:59 -0000
-Message-Id: <160435671367.22617.6477915729099977888@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/cros-ec-tests
+Date: Thu, 23 Jan 2020 14:09:57 -0000
+Message-Id: <160435671378.22617.9125423574136005539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/cros-ec-tests
 changes:
-  - ref: refs/heads/next-integrity-testing
-    old: 5c7bac9fb2c5929a3b8600c45a972aabf9f410b5
-    new: 5b3014b95272a432b7705142f7081967fc1547f9
+  - ref: refs/heads/master
+    old: 6813e889c71c5c8c14ccacd6d11add8ac0bd99db
+    new: 53015aba43167533675a077bb5c04677c131e823
