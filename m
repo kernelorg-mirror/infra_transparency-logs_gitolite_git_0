@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Fri, 24 Jan 2020 22:07:30 -0000
-Message-Id: <160435674767.22617.5963239448714538207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
+Date: Fri, 24 Jan 2020 22:24:14 -0000
+Message-Id: <160435674778.22617.13635863074110833870@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: zanussi
+repo: pub/scm/linux/kernel/git/zanussi/linux-trace
 changes:
-  - ref: refs/tags/v4.19.98-cip19-rebase
+  - ref: refs/heads/ftrace/synth-event-gen-v3
     old: 0000000000000000000000000000000000000000
-    new: f04d9ad4db2c826682c7a7d070746b5a62ada47f
+    new: 36337ecc10c7066684c7b6953ecae09da0121ea2
