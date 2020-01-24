@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/cros-ec-tests
-Date: Fri, 24 Jan 2020 08:41:43 -0000
-Message-Id: <160435672981.22617.4643728227759208988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 24 Jan 2020 08:42:54 -0000
+Message-Id: <160435672988.22617.5978051612566885875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/cros-ec-tests
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 53015aba43167533675a077bb5c04677c131e823
-    new: f605555a1031d249922b6f7bda502b06a883a0b7
+  - ref: refs/heads/usb-testing
+    old: fdabc466f335bc3cbda8eca2270a8af783cae7eb
+    new: 880082666c8d08909bca0a3ea0d7162781f22786
