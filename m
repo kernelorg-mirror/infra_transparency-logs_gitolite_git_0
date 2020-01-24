@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 24 Jan 2020 21:41:38 -0000
-Message-Id: <160435674576.22617.2647537570506124143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 24 Jan 2020 21:41:42 -0000
+Message-Id: <160435674583.22617.3912889197955540578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/x86/static_call
+  - ref: refs/tags/mlx5-updates-2020-01-24
     old: 0000000000000000000000000000000000000000
-    new: 277008d1bb8b1247f895219cd913b3c2a5887ea7
+    new: 4b75870892d9987c7fc92cfe7f85e886a2c09f00
