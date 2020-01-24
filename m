@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 24 Jan 2020 17:34:11 -0000
-Message-Id: <160435673833.22617.1108989703670204493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Fri, 24 Jan 2020 17:34:33 -0000
+Message-Id: <160435673841.22617.17990740682158620112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/tags/irqchip-5.6
-    old: 0000000000000000000000000000000000000000
-    new: f7b6cbffcb5ff9e582b01c2c8dd00e9a248bba82
+  - ref: refs/heads/linux-4.19.y
+    old: d521598bed2464511b7d1f1dd553132c7b658394
+    new: 2d317fef66d0539bc9683d76e2e07f045757c600
