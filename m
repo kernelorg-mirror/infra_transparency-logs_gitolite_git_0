@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
-Date: Fri, 24 Jan 2020 09:33:03 -0000
-Message-Id: <160435673149.22617.11560358779946054400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 24 Jan 2020 09:59:03 -0000
+Message-Id: <160435673158.22617.14850346129024526018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeyu
-repo: pub/scm/linux/kernel/git/jeyu/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/modules-next
-    old: 708e0ada1916be765b7faa58854062f2bc620bbf
-    new: 6080d608eeff7cb5090a2ddbaf723bfb0ff133fc
+  - ref: refs/heads/irq/gic-v4.1-devel
+    old: f63ab26c62a28fa0b278e39c50bd08201a2a6162
+    new: ce7932fc9bde3f27646762e4059c3bde0dde2fe9
