@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 24 Jan 2020 12:42:32 -0000
-Message-Id: <160435673485.22617.10761790425320226169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Fri, 24 Jan 2020 12:43:22 -0000
+Message-Id: <160435673495.22617.685555365690301729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 9bbc8be29d66cc34b650510f2c67b5c55235fe5d
-    new: 23f4eacdd24a64e7792bdee7327d32876e14cd51
+    old: 2ee69a40c8b70ce823b8db922a8f1ea4cf31af4d
+    new: 350ec5d9dd407b2cd1ca23a02a3f1a9c426ec055
