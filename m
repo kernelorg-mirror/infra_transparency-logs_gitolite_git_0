@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Fri, 24 Jan 2020 21:55:19 -0000
-Message-Id: <160435674657.22617.4799573833121817585@gitolite.kernel.org>
+Date: Fri, 24 Jan 2020 21:55:43 -0000
+Message-Id: <160435674664.22617.8940908413047395255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: martineau
 repo: pub/scm/linux/kernel/git/martineau/linux
 changes:
-  - ref: refs/heads/kbuild-mptcp-enabled
-    old: 328c859f66921482aa591ad9f634d1278b52fd82
-    new: 3ffbf6ce9a0ad81d21bf64f4ce2ce2827d337983
+  - ref: refs/heads/kbuild-mptcp
+    old: 12266059669092468abb69db595e88cdeedc312e
+    new: 0040babc11e9a9fcd3263175ad77e90670900175
