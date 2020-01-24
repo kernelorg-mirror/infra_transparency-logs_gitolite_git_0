@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Fri, 24 Jan 2020 21:41:42 -0000
-Message-Id: <160435674583.22617.3912889197955540578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Fri, 24 Jan 2020 21:41:44 -0000
+Message-Id: <160435674589.22617.9310578936503752666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/tags/mlx5-updates-2020-01-24
+  - ref: refs/heads/locking/jump_label
     old: 0000000000000000000000000000000000000000
-    new: 4b75870892d9987c7fc92cfe7f85e886a2c09f00
+    new: 8d51cf6942a7e7e026cdc1b196f4b1b138fe5bc7
