@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 24 Jan 2020 00:23:58 -0000
-Message-Id: <160435672749.22617.18074121940008987251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Fri, 24 Jan 2020 01:19:47 -0000
+Message-Id: <160435672760.22617.4660152082156615554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/dev-queue
-    old: efcdc8d69a938d764cad8f5549d45ba6c7d18e36
-    new: 0cdfdbdc1f3c8ec99486207bf31a89ef245b2e19
+  - ref: refs/heads/master
+    old: b4f1da04aa9325ddd344c18ca31682eea00b184a
+    new: 45f18c53566b38e02f55d9fc1ff313ee0dfb7536
