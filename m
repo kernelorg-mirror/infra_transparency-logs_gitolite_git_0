@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
-Date: Fri, 24 Jan 2020 22:24:14 -0000
-Message-Id: <160435674778.22617.13635863074110833870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 24 Jan 2020 22:42:48 -0000
+Message-Id: <160435674788.22617.3363652378167742536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/zanussi/linux-trace
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/ftrace/synth-event-gen-v3
-    old: 0000000000000000000000000000000000000000
-    new: 36337ecc10c7066684c7b6953ecae09da0121ea2
+  - ref: refs/heads/dev
+    old: f9fc06fa266ab052eb882bd95c6eae45b7aa4086
+    new: afbefdda9e2daa6343b066da4659c4a654f998fe
