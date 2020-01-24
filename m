@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Fri, 24 Jan 2020 12:06:35 -0000
-Message-Id: <160435673433.22617.2956567917891210484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Fri, 24 Jan 2020 12:09:10 -0000
+Message-Id: <160435673443.22617.4704509313725695534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/rtm_newlink_device_ownership
-    old: ff72073a77680dcf568c9e5f96e1ff99cfa49682
-    new: beb598f1fede275d3f93be9f3b953309249d8097
+  - ref: refs/tags/powerpc-5.5-6
+    old: 0000000000000000000000000000000000000000
+    new: a5c1adcd702c4c7f43247c83457cee2b395cbd60
