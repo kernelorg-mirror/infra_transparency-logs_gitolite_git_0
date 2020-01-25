@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Sat, 25 Jan 2020 11:26:09 -0000
-Message-Id: <160435675295.22617.14326924449869770252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
+Date: Sat, 25 Jan 2020 11:35:20 -0000
+Message-Id: <160435675303.22617.17637843754543556578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: dlemoal
+repo: pub/scm/linux/kernel/git/dlemoal/zonefs
 changes:
-  - ref: refs/heads/next
-    old: 88ad23b149bb65663adc30d6d05971866b1cfad0
-    new: 6d486c0016dc9bf4274220813d5c6e7934589430
+  - ref: refs/heads/for-5.6
+    old: 03a1785d07aa025e773b5b6710790348ad510aa7
+    new: 64ebb903929d68f6cda5fd021ef6e1fefd98c74c
