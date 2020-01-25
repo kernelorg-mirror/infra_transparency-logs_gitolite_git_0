@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 25 Jan 2020 03:46:34 -0000
-Message-Id: <160435675119.22617.17722756085806602098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Sat, 25 Jan 2020 05:02:59 -0000
+Message-Id: <160435675127.22617.6369310511199507175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: 6381b442836ea3c52eae630b10be8c27c7a17af2
-    new: d5d359b0ac3ffc319ca93c46a4cfd87093759ad6
+  - ref: refs/tags/mlx5-updates-2020-01-24
+    old: 4b75870892d9987c7fc92cfe7f85e886a2c09f00
+    new: 2e35136db8870be0fcf28f0ae69dc2cfd40b3e23
