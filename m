@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Sat, 25 Jan 2020 21:35:20 -0000
-Message-Id: <160435675668.22617.15901328616493138256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Sat, 25 Jan 2020 21:52:30 -0000
+Message-Id: <160435675679.22617.17954536438278355704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: sashal
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: acc7a6783909b7e1ca3ef255db25435c8d0e7f43
-    new: 20d9404b5051ccb53ead8ba961cb1dac2abc0121
+  - ref: refs/heads/hyperv-next
+    old: 7a1323b5dfe44a9013a2cc56ef2973034a00bf88
+    new: ddc9d357b991838c2d975e8d7e4e9db26f37a7ff
