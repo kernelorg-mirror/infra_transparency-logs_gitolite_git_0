@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Sun, 26 Jan 2020 00:05:50 -0000
-Message-Id: <160435675721.22617.10044425368865704103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 26 Jan 2020 02:40:21 -0000
+Message-Id: <160435675731.22617.10707012039959951333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-next
-    old: 1c6fa93ac56fff8385feee62c0a68dbeee212445
-    new: 122ce22cb37b087e7e28ebb16044a622b0a22233
+  - ref: refs/tags/hwmon-for-v5.6
+    old: 0000000000000000000000000000000000000000
+    new: d38ca20c13f284cf85a75b81cc054595633775ac
