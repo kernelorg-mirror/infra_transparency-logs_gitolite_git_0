@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
-Date: Mon, 27 Jan 2020 15:47:07 -0000
-Message-Id: <160435678025.22617.10750888526501299124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 27 Jan 2020 15:48:12 -0000
+Message-Id: <160435678035.22617.9816972236183667837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/cpupower
-    old: 41ddb7e1f79693d904502ae9bea609837973eff8
-    new: 8c30fa7666ff08dad632411d1a9b9883940e53ef
+  - ref: refs/heads/gmsl/ap0231
+    old: f9d08a86f336f87ba7f5639863ca866b693b3dc3
+    new: baafe02f2501a8d3ed122aaf7c25ffe0657e7fd6
