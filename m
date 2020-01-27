@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 27 Jan 2020 01:01:50 -0000
-Message-Id: <160435676497.22617.11380492520357902300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Mon, 27 Jan 2020 02:01:33 -0000
+Message-Id: <160435676507.22617.9712585925551684799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/work.fs_parse
-    old: 0000000000000000000000000000000000000000
-    new: 56a7010abc193ec2da5219f1042780f36941cc54
-  - ref: refs/heads/merge.nfs-fs_parse
-    old: 0000000000000000000000000000000000000000
-    new: a926b803dc4232e84ed844777a397c474733aa42
+  - ref: refs/heads/linux-4.19.y-cip-rebase
+    old: 912dd3f48f5465613728fcf857f6ad0fccc9c7de
+    new: 39e7a0cbd4dd147c27f0f590140df851103a25c1
