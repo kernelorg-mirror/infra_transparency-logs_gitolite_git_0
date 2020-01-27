@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Mon, 27 Jan 2020 09:53:14 -0000
-Message-Id: <160435676857.22617.496307336712665595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Mon, 27 Jan 2020 09:53:44 -0000
+Message-Id: <160435676865.22617.5960005520040858012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-devel
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/tags/v5.5
-    old: 0000000000000000000000000000000000000000
-    new: 4e3112a240ba9986cc3f67a6880da6529a955006
-  - ref: refs/tags/renesas-devel-2020-01-27-v5.5
-    old: 0000000000000000000000000000000000000000
-    new: 0713cc48b5f614fd295f4a069c331b0568c81344
+  - ref: refs/heads/master
+    old: e9f02a8027675e3957d463d7f8422d79fa90f2ba
+    new: 07fdbee134b3530ef30c709aa4251ca04ea9e3f8
