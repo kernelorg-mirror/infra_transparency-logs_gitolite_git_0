@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 27 Jan 2020 16:33:56 -0000
-Message-Id: <160435678148.22617.15700532986839015577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 27 Jan 2020 16:41:06 -0000
+Message-Id: <160435678155.22617.14934934175076931076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/fs-dedupe-last-block-tag
+  - ref: refs/tags/asoc-v5.6
     old: 0000000000000000000000000000000000000000
-    new: 3774711a2a4581a2dae293ad76fe0ce67d43f569
+    new: e24fb4fb6d41562fc1dfbba465d119c65e42401d
