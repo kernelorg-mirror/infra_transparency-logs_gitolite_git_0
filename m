@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Mon, 27 Jan 2020 10:27:05 -0000
-Message-Id: <160435677020.22617.17656271122018423265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 27 Jan 2020 10:28:41 -0000
+Message-Id: <160435677027.22617.7457581965179243475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/master
-    old: 08dc225d8868d5094ada62f471ebdfcce9dbc298
-    new: 2821e26f3a0a3872184581caac8115bb02641941
+  - ref: refs/heads/edac-misc
+    old: 6cd18453b68942913fd3b1913b707646e544c2ac
+    new: 7e5d6cf35329c8b232a1e97114545c1745d79083
