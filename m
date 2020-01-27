@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Mon, 27 Jan 2020 15:32:50 -0000
-Message-Id: <160435678016.22617.17317614687463428584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
+Date: Mon, 27 Jan 2020 15:47:07 -0000
+Message-Id: <160435678025.22617.10750888526501299124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux
 changes:
-  - ref: refs/heads/master
-    old: 26126a6607f6171202de9b9c4f09c80997e697be
-    new: 239e5516b46531c88be251327642431d949adac1
+  - ref: refs/heads/cpupower
+    old: 41ddb7e1f79693d904502ae9bea609837973eff8
+    new: 8c30fa7666ff08dad632411d1a9b9883940e53ef
