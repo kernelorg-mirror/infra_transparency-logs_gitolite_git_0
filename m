@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Mon, 27 Jan 2020 14:47:15 -0000
-Message-Id: <160435677842.22617.14475598002679056564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Mon, 27 Jan 2020 14:47:17 -0000
+Message-Id: <160435677848.22617.8953395405000540720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/for-5.6/hiddev
+  - ref: refs/heads/debug/experimental
     old: 0000000000000000000000000000000000000000
-    new: a7e444b07bb3461bea81ea9bd366cf1025d527f5
+    new: 0d78cfbd9f0a9f4e8b93ee36a1173f99b85f3f90
