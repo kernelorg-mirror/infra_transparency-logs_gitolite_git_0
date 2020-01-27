@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 27 Jan 2020 21:05:15 -0000
-Message-Id: <160435678924.22617.1958235432403996399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 27 Jan 2020 21:17:00 -0000
+Message-Id: <160435678935.22617.13167028989937405061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: bbf883271745d06794ba30136c7200eb160e7e1b
-    new: 2ca0f82e54379b7ee7e6b6e6ee37ab4f73173e24
+  - ref: refs/heads/timers-urgent-for-linus
+    old: de95a991bb72e009f47e0c4bbc90fc5f594588d5
+    new: 9f24c540f7f8eb3a981528da9a9a636a5bdf5987
