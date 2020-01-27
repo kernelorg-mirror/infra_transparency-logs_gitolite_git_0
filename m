@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
-Date: Mon, 27 Jan 2020 10:03:50 -0000
-Message-Id: <160435676893.22617.3402568561084709717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 27 Jan 2020 10:08:34 -0000
+Message-Id: <160435676903.22617.4976310262338244439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dlemoal
-repo: pub/scm/linux/kernel/git/dlemoal/zonefs
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 03a1785d07aa025e773b5b6710790348ad510aa7
-    new: a174ab8c5726fe18a87d04327dc3a8741bce2ba5
+  - ref: refs/tags/v5.5
+    old: 0000000000000000000000000000000000000000
+    new: 4e3112a240ba9986cc3f67a6880da6529a955006
