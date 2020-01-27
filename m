@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 27 Jan 2020 13:57:30 -0000
-Message-Id: <160435677633.22617.6480479818608820025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Mon, 27 Jan 2020 14:06:10 -0000
+Message-Id: <160435677643.22617.9822593418047796200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/queue/4.4
-    old: 6e7a8390ed04a8e57272411629d40eef5d0261cc
-    new: a957c0417ee04a5bd52556b211e9ccfe5110dd7a
-  - ref: refs/heads/queue/4.9
-    old: e53d5fda8bffdb3e5462e5e7324e4be9d528fed3
-    new: 0821385f0c19879f8daff53a554844cfbd3fde5e
-  - ref: refs/heads/queue/5.4
-    old: c97e36081f98f26d2cf076e8925615639330274d
-    new: c89123aca3bfcdf269fed81be528c0f5606d677c
+  - ref: refs/heads/master
+    old: 82650dab9a5a2928c8d982cce5e3c687f14f8716
+    new: 8e5aa6173ad3ef794e52afa2bb56451db18642b9
+  - ref: refs/tags/v5.5-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 2bf590c16af975a0132e4a90967807d538cdc7de
