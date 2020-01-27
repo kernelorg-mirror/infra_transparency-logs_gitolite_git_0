@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 27 Jan 2020 12:55:37 -0000
-Message-Id: <160435677196.22617.7726399001257650986@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Mon, 27 Jan 2020 12:59:34 -0000
+Message-Id: <160435677202.22617.14379708409421271161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/rtm_newlink_device_ownership
-    old: 7266fc6d5a5b825f8861cbc63662f49575c61e12
-    new: 461205b5b5d1cd9d34eecc9d364a09f167f27fde
+  - ref: refs/heads/for-5.6/clk
+    old: bf83b96f87ae2abb1e535306ea53608e8de5dfbb
+    new: 41a1f096e94c9559b45ccce43fba94913ebc7313
