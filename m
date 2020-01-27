@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 27 Jan 2020 21:18:03 -0000
-Message-Id: <160435678942.22617.15578899915759628038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 27 Jan 2020 21:19:38 -0000
+Message-Id: <160435678949.22617.17348669192138958653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/ceph-async-dirops
-    old: ea12bd0a1c2a992aa283e1d7704ea850007a0775
-    new: 96b8e9ce0da7abfedd3d74123fcc2591700ff0ae
+  - ref: refs/heads/master
+    old: 34dabd81160f7bfb18b67c1161b3c4d7ca6cab83
+    new: 6a1000bd27035bba17ede9dc915166276a811edb
