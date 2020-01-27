@@ -1,61 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Mon, 27 Jan 2020 13:47:06 -0000
-Message-Id: <160435677485.22617.15648732542545449847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 27 Jan 2020 13:49:20 -0000
+Message-Id: <160435677494.22617.13082926353190821721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/v5.4
-    old: 0000000000000000000000000000000000000000
-    new: 6e815efe19a99a33b16cc720c3d3a727565a4fa1
-  - ref: refs/tags/v5.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a09a4100c0de95f0c617c7ed2f4b8b45271cd4d5
-  - ref: refs/tags/v5.4-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 3ad6a0c75d5b889c3c010429d4a7c985ff7a0da9
-  - ref: refs/tags/v5.4-rc4
-    old: 0000000000000000000000000000000000000000
-    new: ec0c8d6258a65ee84f63cd0507aa444f54507d54
-  - ref: refs/tags/v5.4-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 9e8d1fa52a51b42513fcba3b8aab4fa36d234e99
-  - ref: refs/tags/v5.4-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 52bed4561efc5aa3ddeda5e62d083f398c217335
-  - ref: refs/tags/v5.4-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 368e906473dfe965c421677be67b4b1297eed6c9
-  - ref: refs/tags/v5.4-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9b2a6e34b876d9c71fd0feec0e7ee07031bc1902
-  - ref: refs/tags/v5.5
-    old: 0000000000000000000000000000000000000000
-    new: 4e3112a240ba9986cc3f67a6880da6529a955006
-  - ref: refs/tags/v5.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3e4fa608e7227f8bde448547589146f40dd46081
-  - ref: refs/tags/v5.5-rc2
-    old: 0000000000000000000000000000000000000000
-    new: ff88a16e78d46895b4ccb535462233fe99b17d21
-  - ref: refs/tags/v5.5-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 3da0952890f1bb3898c72abdafbf2d58ae15193d
-  - ref: refs/tags/v5.5-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 31724e5503a9ffd71c440c31a1e3d6a50bd50186
-  - ref: refs/tags/v5.5-rc5
-    old: 0000000000000000000000000000000000000000
-    new: a6e9f2d278c7f7a7a7870f9ac7bc9662df8aa551
-  - ref: refs/tags/v5.5-rc6
-    old: 0000000000000000000000000000000000000000
-    new: e321afedf55565f8e6e4e2069c4046e5905a4b29
-  - ref: refs/tags/v5.5-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 2bf590c16af975a0132e4a90967807d538cdc7de
+  - ref: refs/heads/master
+    old: 7d8ff01677c8c8fefc44e482c4dc272e2c721a60
+    new: 1d956cb1bde650ad699f84d9a9dc1473cbccbede
