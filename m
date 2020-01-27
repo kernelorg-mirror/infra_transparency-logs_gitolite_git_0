@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Mon, 27 Jan 2020 12:25:28 -0000
-Message-Id: <160435677137.22617.515600495542700478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 27 Jan 2020 12:32:39 -0000
+Message-Id: <160435677144.22617.13974737287823032397@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/tags/v5.5-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 3da0952890f1bb3898c72abdafbf2d58ae15193d
-  - ref: refs/tags/v5.5-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 31724e5503a9ffd71c440c31a1e3d6a50bd50186
-  - ref: refs/tags/v5.5-rc5
-    old: 0000000000000000000000000000000000000000
-    new: a6e9f2d278c7f7a7a7870f9ac7bc9662df8aa551
-  - ref: refs/tags/v5.5-rc6
-    old: 0000000000000000000000000000000000000000
-    new: e321afedf55565f8e6e4e2069c4046e5905a4b29
-  - ref: refs/tags/v5.5-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 2bf590c16af975a0132e4a90967807d538cdc7de
+  - ref: refs/heads/next
+    old: 8a79db5e83a5d52c74e6f3c40d6f312cf899213e
+    new: a5cad31cc6d143e52bed5781bbf38b60d5308dde
