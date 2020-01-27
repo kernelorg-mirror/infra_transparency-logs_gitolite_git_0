@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/i3c/linux
-Date: Mon, 27 Jan 2020 08:32:26 -0000
-Message-Id: <160435676687.22617.5851911868755155517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Mon, 27 Jan 2020 08:36:00 -0000
+Message-Id: <160435676698.22617.3760320988144716947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bbrezillon
-repo: pub/scm/linux/kernel/git/i3c/linux
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/tags/i3c/for-5.6
-    old: 0000000000000000000000000000000000000000
-    new: da90eeed18480da1f229390c156dc79c688534fb
+  - ref: refs/heads/chrome-platform-5.6
+    old: ffd7263e63fe80a39c1222a6d68e05095ed04d03
+    new: 241a69ae8ea8e2defec751fe55dac1287aa044b8
