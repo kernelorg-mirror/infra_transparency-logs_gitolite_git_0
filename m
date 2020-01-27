@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Mon, 27 Jan 2020 09:24:59 -0000
-Message-Id: <160435676764.22617.7253221148628754535@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 27 Jan 2020 09:25:49 -0000
+Message-Id: <160435676775.22617.9508039282988071471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/testing
-    old: a60f98225468b3ad9fb78e0037dedc9620e36bfa
-    new: 57e6d107455c7d6a474d6cca98f27d38ba393893
+  - ref: refs/heads/usb-next
+    old: 880082666c8d08909bca0a3ea0d7162781f22786
+    new: eaa519983fd9e53c2a62a1e56777e1fb461865a9
