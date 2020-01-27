@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Mon, 27 Jan 2020 09:57:16 -0000
-Message-Id: <160435676873.22617.13242356320526028847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
+Date: Mon, 27 Jan 2020 10:02:37 -0000
+Message-Id: <160435676882.22617.8384151388687995556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: dlemoal
+repo: pub/scm/linux/kernel/git/dlemoal/zonefs
 changes:
-  - ref: refs/heads/master
-    old: 07fdbee134b3530ef30c709aa4251ca04ea9e3f8
-    new: 90435a7891a2259b0f74c5a1bc5600d0d64cba8f
+  - ref: refs/heads/for-5.6
+    old: 65ed38e1bd73b20e28fe3c83453702768d1e99cf
+    new: a174ab8c5726fe18a87d04327dc3a8741bce2ba5
