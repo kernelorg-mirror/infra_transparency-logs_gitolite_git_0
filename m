@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 27 Jan 2020 20:56:49 -0000
-Message-Id: <160435678903.22617.8062528328351605093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Mon, 27 Jan 2020 20:57:38 -0000
+Message-Id: <160435678912.22617.7242993241574689495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/master
-    old: ab57d1eea411f4323f5c52667e17c86a0a8d9a5a
-    new: bbf883271745d06794ba30136c7200eb160e7e1b
+  - ref: refs/heads/thermal/next
+    old: 6794862a16ef41f753abd75c03a152836e4c8028
+    new: 2f23e319b133c7392493e77f515a237c8e1e6dd6
