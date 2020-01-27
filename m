@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 27 Jan 2020 18:30:40 -0000
-Message-Id: <160435678422.22617.1562466810392189186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 27 Jan 2020 18:31:13 -0000
+Message-Id: <160435678429.22617.2754012445755362278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/queue/4.14
-    old: 6196d1710f6f0cd417687542986beb131aec84c8
-    new: 18907908f486976c907a94968035c8caa8c27746
-  - ref: refs/heads/queue/4.19
-    old: d9960c4ae2cc99e1350ee33c387ca7bfbc3471e1
-    new: a7fa294e293f03e1bbc4572e4fd0e3ef29259b8c
-  - ref: refs/heads/queue/4.4
-    old: e4ddfe7ae98e2421319aa0ac1d8f468baf296859
-    new: 292559f5bf9a46af22904b7682e39124af769718
-  - ref: refs/heads/queue/4.9
-    old: 40768cc36a1980bbc66baf1971d9a4eef2c74f0f
-    new: ae2f16d372fb01699c2c29af21507c857fb66135
-  - ref: refs/heads/queue/5.4
-    old: b893385a05a854b340dfcc82613004c968ee503d
-    new: fcbba8aed724ab091b9dc1bf68e55360711a6ac3
+  - ref: refs/heads/for-5.6
+    old: 53ba2f1aa3860f7ea0bf81543aab4a66af3f01d0
+    new: 44e9b3446423164dd04f58a5f9efd988c4d5e84b
