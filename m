@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Tue, 28 Jan 2020 04:45:47 -0000
-Message-Id: <160435679293.22617.2016607607537143578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Tue, 28 Jan 2020 04:48:18 -0000
+Message-Id: <160435679301.22617.7660693547611876393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/master
-    old: cb1eeb75cf3dd84ced81333967200583993dfd73
-    new: 0bc81767c5bd9d005fae1099fb39eb3688370cb1
+  - ref: refs/heads/next
+    old: 0b96a3349af1838067a863d3cc61866c4862a91e
+    new: 3f41f8ca21c5bdb9fd6c2f6ecdd24e279b8ec4e1
