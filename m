@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 28 Jan 2020 15:20:24 -0000
-Message-Id: <160435680344.22617.4053960609155371110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Tue, 28 Jan 2020 15:24:24 -0000
+Message-Id: <160435680351.22617.1318168033356394056@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: bentiss
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/pidfd_capabilities
-    old: ab17d551b3547bca09eb2a657c5780d91f31fa9b
-    new: c0fdee9d7532e77c0f0e6d817c8e6adb0b4255a3
+  - ref: refs/heads/for-5.6/upstream-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 4ab2bb3c311a45d80d31f2f189606871669ed792
