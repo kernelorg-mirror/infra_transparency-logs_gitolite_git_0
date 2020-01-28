@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Tue, 28 Jan 2020 14:40:33 -0000
-Message-Id: <160435680317.22617.15662825467615122322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 28 Jan 2020 14:43:09 -0000
+Message-Id: <160435680326.22617.2725855452606065399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 3f7e7a95093c37ea4ba25ab6c8e4451a47c525ea
-    new: 53756998da7076c9441225e1aa6c132aeda79600
+  - ref: refs/heads/smp/urgent
+    old: dc8d37ed304eeeea47e65fb9edc1c6c8b0093386
+    new: 25a3a15417cf4311f812f5a2b18c5fc2809f66d7
