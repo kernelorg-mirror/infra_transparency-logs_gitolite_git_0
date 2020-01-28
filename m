@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 28 Jan 2020 14:36:43 -0000
-Message-Id: <160435680115.22617.9131547480014269569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Tue, 28 Jan 2020 14:38:49 -0000
+Message-Id: <160435680125.22617.15739957722359374854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/pidfd_capabilities
-    old: c2ea1c1ac57c25c5567c7ee656ebb46474539911
-    new: 1dff6fcb23c02bae6e4ae395d3a7afb924934f6a
+  - ref: refs/heads/locking/core
+    old: f5bfdc8e3947a7ae489cf8ae9cfd6b3fb357b952
+    new: 721d27733a8903018aafc4b7f7394c852c0a6387
