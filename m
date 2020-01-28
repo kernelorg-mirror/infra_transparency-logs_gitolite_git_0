@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 28 Jan 2020 15:47:52 -0000
-Message-Id: <160435680412.22617.5887427264592255756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 28 Jan 2020 15:50:02 -0000
+Message-Id: <160435680418.22617.12083512130349606162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gor
-repo: pub/scm/linux/kernel/git/s390/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/s390-5.6-1
-    old: 0000000000000000000000000000000000000000
-    new: 0b4643d32fad04277d0a66fc6bb3e0b9729016d8
+  - ref: refs/heads/master
+    old: d5226fa6dbae0569ee43ecfc08bdcd6770fc4755
+    new: b0be0eff1a5ab77d588b76bd8b1c92d5d17b3f73
