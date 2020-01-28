@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
-Date: Tue, 28 Jan 2020 12:40:44 -0000
-Message-Id: <160435679898.22617.14128233741860917833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Tue, 28 Jan 2020 13:04:37 -0000
+Message-Id: <160435679905.22617.16410974374035507091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/linux-bcache
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/for-5.6-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 6203342f6f2355910f9b22c68f78b165a3023bfc
+  - ref: refs/heads/next
+    old: 71723a96b8b1367fefc18f60025dae792477d602
+    new: 08607e8319c76a8a37fc2a0ecac328833f4e9f39
