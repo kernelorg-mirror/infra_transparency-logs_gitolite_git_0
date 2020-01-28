@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/iw
-Date: Tue, 28 Jan 2020 09:32:41 -0000
-Message-Id: <160435679678.22617.9206765613003899388@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 28 Jan 2020 09:33:05 -0000
+Message-Id: <160435679688.22617.7365965070261536610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/iw
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: bb391d28bd09a7f39dcfc0e4fad797458e14096e
-    new: 4d72d1d24ad06f41e0e28cf296b77266d077cecc
+  - ref: refs/heads/linux-5.4.y
+    old: d4fb951a1ab598b7f6c03e5f5c2c280c8b20fe5d
+    new: c4e8ebaa8b39d55430a5959b2e67f134cf7ad65f
