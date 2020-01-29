@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Wed, 29 Jan 2020 19:55:08 -0000
-Message-Id: <160435682700.22617.13071216546057223466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 29 Jan 2020 20:14:07 -0000
+Message-Id: <160435682706.22617.9548030855320662978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/testing
-    old: fc157998b8257fb9cfe753e7f4af1411da995c9b
-    new: e7212a673cd1ad8a2ed865bba2c1aa4fda7d7f47
+  - ref: refs/heads/hmm
+    old: fd6988496e79a6a4bdb514a4655d2920209eb85d
+    new: 5292e24a6acf5694e0a32c31e3321964176bc17e
