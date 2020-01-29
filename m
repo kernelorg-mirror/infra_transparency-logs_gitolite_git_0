@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
-Date: Wed, 29 Jan 2020 05:06:24 -0000
-Message-Id: <160435681310.22617.17600421260136534667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 29 Jan 2020 05:50:02 -0000
+Message-Id: <160435681318.22617.13082307114278146670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mani
-repo: pub/scm/linux/kernel/git/mani/mhi
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/mhi-v1
-    old: 997dc05ae2ffa787e3948c34c50f3ea7b6cecb67
-    new: 7717ad1636f70b1e853a76a71e19e05fa7428790
+  - ref: refs/heads/master
+    old: c677124e631d97130e4ff7db6e10acdfb7a82321
+    new: b3a6082223369203d7e7db7e81253ac761377644
