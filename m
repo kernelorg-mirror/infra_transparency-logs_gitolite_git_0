@@ -1,16 +1,61 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 29 Jan 2020 16:34:10 -0000
-Message-Id: <160435682368.22617.8043516264525633912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 29 Jan 2020 17:09:48 -0000
+Message-Id: <160435682375.22617.11950193247017849689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for_next
-    old: 26a00610ef6324ae464e7548d113aa05cc91fa48
-    new: daf1cd925487599ac1a9191ff264bf928c61834c
+  - ref: refs/tags/block-5.5-20191221
+    old: 0000000000000000000000000000000000000000
+    new: 7d31a3519df110adb98cb15957e544e3793a678e
+  - ref: refs/tags/block-5.5-20191226
+    old: 0000000000000000000000000000000000000000
+    new: f844681e814086ab9777fb2b85670d56f74d73e0
+  - ref: refs/tags/block-5.5-2020-01-10
+    old: 0000000000000000000000000000000000000000
+    new: 63e51700c66445cdcb460cf12878cefca8c82d6f
+  - ref: refs/tags/block-5.5-2020-01-16
+    old: 0000000000000000000000000000000000000000
+    new: 7681bfbe52be2df6b19013a24807c1e804d9098f
+  - ref: refs/tags/block-5.5-20200103
+    old: 0000000000000000000000000000000000000000
+    new: 57c9c375d4ad7f3967208c0f557905c849a3b4cc
+  - ref: refs/tags/for-5.6/dm-changes
+    old: 0000000000000000000000000000000000000000
+    new: 771bb36fd85a6dc63eae61961f21503491cee73b
+  - ref: refs/tags/for-linus-20191212
+    old: 0000000000000000000000000000000000000000
+    new: 1d9cd91bcd89157d97ba1591d7322249a187ed34
+  - ref: refs/tags/io_uring-5.5-20191212
+    old: 0000000000000000000000000000000000000000
+    new: 6ce83f0b208216fe885e98cdcc6a2ac97d815dc7
+  - ref: refs/tags/io_uring-5.5-20191220
+    old: 0000000000000000000000000000000000000000
+    new: b2ec8adb5069c58fceb5906308f993f286c7d817
+  - ref: refs/tags/io_uring-5.5-20191226
+    old: 0000000000000000000000000000000000000000
+    new: 584c70b5735fa8dd92af22bb0bacd1ff65771591
+  - ref: refs/tags/io_uring-5.5-2020-01-10
+    old: 0000000000000000000000000000000000000000
+    new: 211e4c27f2ba6a8605bb7040e9d35bfffb803572
+  - ref: refs/tags/io_uring-5.5-2020-01-16
+    old: 0000000000000000000000000000000000000000
+    new: 60b39f3386a30bc054b1cf976839888cb9598654
+  - ref: refs/tags/io_uring-5.5-2020-01-22
+    old: 0000000000000000000000000000000000000000
+    new: 1a7a26c484775ee80dbe9860624270acd5de23a9
+  - ref: refs/tags/libata-5.5-20191226
+    old: 0000000000000000000000000000000000000000
+    new: 8e6dea21fc5bd354b4604b92f5931b08ae023a81
+  - ref: refs/tags/v5.5-rc6
+    old: 0000000000000000000000000000000000000000
+    new: e321afedf55565f8e6e4e2069c4046e5905a4b29
+  - ref: refs/tags/v5.5-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 2bf590c16af975a0132e4a90967807d538cdc7de
