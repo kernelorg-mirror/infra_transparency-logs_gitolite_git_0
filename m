@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 29 Jan 2020 11:43:09 -0000
-Message-Id: <160435681835.22617.5951337200055150810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Wed, 29 Jan 2020 11:45:35 -0000
+Message-Id: <160435681845.22617.642070719800505977@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/core-urgent-for-linus
-    old: 463f550fb47bede3a5d7d5177f363a6c3b45d50b
-    new: 74777eaf7aef0f80276cb1c3fad5b8292c368859
+  - ref: refs/heads/testing
+    old: 4e4362d2bf2a49ff44dbbc9585207977ca3d71d0
+    new: 793da4bfba7b8a785d38662f57fbcb2252b6f904
