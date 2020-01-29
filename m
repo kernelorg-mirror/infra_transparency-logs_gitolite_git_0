@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 29 Jan 2020 18:34:20 -0000
-Message-Id: <160435682462.22617.8630093335740972480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Wed, 29 Jan 2020 18:36:02 -0000
+Message-Id: <160435682470.22617.5878482954715067866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/tags/scsi-misc
-    old: 996a0604b9baed26fe3c30423010ce86591c5536
-    new: add0f370407f02d41146d5d3680a457d0bb83070
+  - ref: refs/tags/linux-kselftest-5.6-rc1-kunit
+    old: 0000000000000000000000000000000000000000
+    new: b9cac55a2a4a204b71d55a2412ad7d8a7a652ac4
