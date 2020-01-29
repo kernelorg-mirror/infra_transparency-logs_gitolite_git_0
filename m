@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Wed, 29 Jan 2020 15:33:27 -0000
-Message-Id: <160435682220.22617.4650812943589836459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
+Date: Wed, 29 Jan 2020 15:39:27 -0000
+Message-Id: <160435682227.22617.12471687950854785308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
 changes:
-  - ref: refs/tags/linux-kselftest-5.6-rc1
+  - ref: refs/tags/realtek-soc-for-5.6
     old: 0000000000000000000000000000000000000000
-    new: 3b21c0343b8eb760830ce64cc6ecdc87d3c60fe6
+    new: 49a7b06b31cc219d8179545c71cb90e52600634d
