@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 29 Jan 2020 20:22:56 -0000
-Message-Id: <160435682719.22617.7158100312825943572@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 29 Jan 2020 20:33:52 -0000
+Message-Id: <160435682726.22617.2127417741022553748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 7faa26c1bbe312d9191524e4b7ab010f91fcd654
-    new: 66f2d19f8116e16898f8d82e28573a384ddc430d
-  - ref: refs/heads/for-next
-    old: 7faa26c1bbe312d9191524e4b7ab010f91fcd654
-    new: 66f2d19f8116e16898f8d82e28573a384ddc430d
-  - ref: refs/heads/master
-    old: 8fcbbb80357f417c77cb0cc7b6249008454b2bd5
-    new: a32a5fa09d9cce6523df3f3c1c9ca5420438c8e7
+  - ref: refs/heads/renesas/sdhi/new_manual_calib
+    old: 92b8559144ccd8e14ad3d46ff5d95bbf5ad393a6
+    new: 107f1a4e849d7c5e4579b43701a346113000945c
