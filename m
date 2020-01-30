@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Thu, 30 Jan 2020 05:29:04 -0000
-Message-Id: <160435683145.22617.4809408603925448265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Thu, 30 Jan 2020 05:58:56 -0000
+Message-Id: <160435683153.22617.12133178632047863874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/testing
-    old: 9dcbf56f8e2736266e20a96a18a637e91e2d403e
-    new: 5cd0ffe94de26f5c221daa577d10bd91c42db014
+  - ref: refs/heads/char-misc-linus
+    old: 15d6632496537fa66488221ee5dd2f9fb318ef2e
+    new: 98c49f1746ac44ccc164e914b9a44183fad09f51
