@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Thu, 30 Jan 2020 19:45:25 -0000
-Message-Id: <160435684764.22617.11527064755769895701@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 30 Jan 2020 19:50:02 -0000
+Message-Id: <160435684772.22617.13802999965826225837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mraynal
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/mtd/for-5.6
-    old: 0000000000000000000000000000000000000000
-    new: 3000037645b8ea1de08fd889620ae70fcbc7231d
+  - ref: refs/heads/io_uring-5.6
+    old: 0d16cfac1608a72ceb78128a04cd2adf5e44b21a
+    new: d7f62e825fd19202a0749d10fb439714c51f67d2
