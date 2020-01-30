@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 30 Jan 2020 22:06:11 -0000
-Message-Id: <160435684893.22617.6437360296380451726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 30 Jan 2020 23:19:01 -0000
+Message-Id: <160435684904.22617.917458293397136330@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/rxrpc-experimental
-    old: 2f0cb810ccff299a915b3caa0cfbf286623d5d1e
-    new: 5d1b0cf32f5c95da51c2e71f91358f3f90d42700
-  - ref: refs/heads/rxrpc-fixes
-    old: 063c60d39180cec7c9317f5acfc3071f8fecd705
-    new: e4866645bc264194ef92722ff09321a485d913a5
-  - ref: refs/tags/rxrpc-fixes-20200130
-    old: 0000000000000000000000000000000000000000
-    new: 47274b7d5f90eee52d51fbda2aa8729b2cb83148
+  - ref: refs/heads/maint
+    old: a0ba80001a42eeacae94e3503c3e7d4bf7f2f2e1
+    new: 0ad714499976290d9a0229230cbe4efae930b8dc
+  - ref: refs/heads/master
+    old: c7a62075917b3340f908093f63f1161c44ed1475
+    new: 5b0ca878e008e82f91300091e793427205ce3544
+  - ref: refs/heads/next
+    old: 14c781fcd47c8d8b771cd189f43840f355b19512
+    new: 125e21ebc739270a5a8f79e34da06ce072caa338
+  - ref: refs/heads/pu
+    old: bae69763eeba5f958e03ef0b454a60e2e7746281
+    new: 8e1c21c02bc39981b05cbcc0d945d82b18eb2a79
