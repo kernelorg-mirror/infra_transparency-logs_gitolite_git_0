@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 30 Jan 2020 18:36:13 -0000
-Message-Id: <160435684630.22617.8238161401495692294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Thu, 30 Jan 2020 18:36:15 -0000
+Message-Id: <160435684636.22617.9920255200466528177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: da8c852b7e15d1dee9da137dfec855a530dcc63e
-    new: 986b37ed163d3c83afeaf1b1886e07178e590d26
+  - ref: refs/heads/topic/equal
+    old: 0468e667a5bead9c1b7ded92861b5a98d8d78745
+    new: 0000000000000000000000000000000000000000
