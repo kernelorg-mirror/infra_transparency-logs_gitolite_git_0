@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Thu, 30 Jan 2020 08:41:13 -0000
-Message-Id: <160435683328.22617.17840177284682380811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 30 Jan 2020 08:41:49 -0000
+Message-Id: <160435683335.22617.12378807873142518107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/v5.5
-    old: 0000000000000000000000000000000000000000
-    new: 4e3112a240ba9986cc3f67a6880da6529a955006
+  - ref: refs/heads/i2c/for-next
+    old: 682e38950e414669c878cbe357a3c6ad51b653a7
+    new: abb49954dd66362ccb6aef0075e8f97e457de632
