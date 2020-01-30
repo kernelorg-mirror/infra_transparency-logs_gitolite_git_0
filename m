@@ -1,31 +1,37 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 30 Jan 2020 18:37:19 -0000
-Message-Id: <160435684678.22617.16163171927779268940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 30 Jan 2020 18:38:05 -0000
+Message-Id: <160435684689.22617.4001678577936273904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/queue/4.14
-    old: f9e413944d34074b4694441d05132ed4571419a2
-    new: bdd9253c08f6075dc6849bf1cb9332354b6cd19c
-  - ref: refs/heads/queue/4.19
-    old: 14e05cc56a3ccfb080a184c149623a8eabd5b68f
-    new: 8031607beb7e9861766f637b4eb5d0d153ee2d8f
-  - ref: refs/heads/queue/4.4
-    old: 08953e3dfe13cdfa35f9e0f05835a97c6d7d2fd1
-    new: 376977d496e3dce16874d08d7dbab679c998e206
-  - ref: refs/heads/queue/4.9
-    old: 7cb6a13c6c22331cedb8a4ebc23a53578c2ae3f2
-    new: f048e3166311e59f22c2b718a39a73b52cc237fd
-  - ref: refs/heads/queue/5.4
-    old: 05b4c91646c3c1dab4d37583d833cf999b88d7f2
-    new: 3b8ed710f430ffe28f79ebcb840c491832889b80
-  - ref: refs/heads/queue/5.5
-    old: 05b4c91646c3c1dab4d37583d833cf999b88d7f2
-    new: 3b8ed710f430ffe28f79ebcb840c491832889b80
+  - ref: refs/tags/f2fs-for-5.6
+    old: 0000000000000000000000000000000000000000
+    new: 45f8e0d1883b986ebb60b5b035764b5368f57ab0
+  - ref: refs/tags/v5.5
+    old: 0000000000000000000000000000000000000000
+    new: 4e3112a240ba9986cc3f67a6880da6529a955006
+  - ref: refs/tags/v5.5-rc2
+    old: 0000000000000000000000000000000000000000
+    new: ff88a16e78d46895b4ccb535462233fe99b17d21
+  - ref: refs/tags/v5.5-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 3da0952890f1bb3898c72abdafbf2d58ae15193d
+  - ref: refs/tags/v5.5-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 31724e5503a9ffd71c440c31a1e3d6a50bd50186
+  - ref: refs/tags/v5.5-rc5
+    old: 0000000000000000000000000000000000000000
+    new: a6e9f2d278c7f7a7a7870f9ac7bc9662df8aa551
+  - ref: refs/tags/v5.5-rc6
+    old: 0000000000000000000000000000000000000000
+    new: e321afedf55565f8e6e4e2069c4046e5905a4b29
+  - ref: refs/tags/v5.5-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 2bf590c16af975a0132e4a90967807d538cdc7de
