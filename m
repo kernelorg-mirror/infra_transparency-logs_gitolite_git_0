@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 30 Jan 2020 16:15:47 -0000
-Message-Id: <160435684369.22617.3701860842147986646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
+Date: Thu, 30 Jan 2020 16:16:32 -0000
+Message-Id: <160435684377.22617.14642818426216516020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mani
+repo: pub/scm/linux/kernel/git/mani/mhi
 changes:
-  - ref: refs/heads/master
-    old: 178915ad4ab329db55c28b53b4a249fed401cba1
-    new: a751928ed21ab2bf182ebde3523ab671be100ae9
+  - ref: refs/heads/mhi-rebase
+    old: ae69a80178c4a0e1f2c6b71327fe5a9b13c7a86b
+    new: 912a63ec69abf71a715f2bd85e99572e91485089
