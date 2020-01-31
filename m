@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Fri, 31 Jan 2020 11:48:11 -0000
-Message-Id: <160435685281.22617.7577490662256402964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Fri, 31 Jan 2020 11:50:10 -0000
+Message-Id: <160435685288.22617.5343308473818708748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/ovl-remote-upper
-    old: 0000000000000000000000000000000000000000
-    new: e66789cb85eb6924d995de2a8930e9b3cd09c3d1
+  - ref: refs/heads/next
+    old: 2376178b9dc34b3ae562e3e5f9efac1955aee359
+    new: 7de3f1423ff9431f3bd5023bb78d1e062314e7f0
