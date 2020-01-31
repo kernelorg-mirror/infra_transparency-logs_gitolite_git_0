@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
-Date: Fri, 31 Jan 2020 13:54:50 -0000
-Message-Id: <160435685592.22617.2154797487380166358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Fri, 31 Jan 2020 14:17:03 -0000
+Message-Id: <160435685599.22617.4737173553846874905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mani
-repo: pub/scm/linux/kernel/git/mani/mhi
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/mhi-v1
-    old: 7717ad1636f70b1e853a76a71e19e05fa7428790
-    new: 7a6a00b45e87957ce6553d429126864aa2e8ad1c
+  - ref: refs/tags/kvm-s390-next-5.6-1
+    old: 0000000000000000000000000000000000000000
+    new: c87505da2edf250ca7ca8b19a3284b1c0aba353b
