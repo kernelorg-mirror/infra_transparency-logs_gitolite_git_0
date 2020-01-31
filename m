@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Fri, 31 Jan 2020 01:25:50 -0000
-Message-Id: <160435685064.22617.9020623108362142458@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Fri, 31 Jan 2020 02:29:43 -0000
+Message-Id: <160435685073.22617.15168108514191286677@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/for-next
-    old: 251257e66a82fca6cfbced0884aeebf2a93da447
-    new: ad9435853441297969e974af00bde3ddff4a451d
+  - ref: refs/heads/master
+    old: 6794862a16ef41f753abd75c03a152836e4c8028
+    new: ccaaaf6fe5a5e1fffca5cca0f3fc4ec84d7ae752
