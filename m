@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 31 Jan 2020 23:36:31 -0000
-Message-Id: <160435686126.22617.561943427506123810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+Date: Fri, 31 Jan 2020 23:50:02 -0000
+Message-Id: <160435686135.22617.12682249974411931819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
 changes:
-  - ref: refs/heads/ftrace/core
-    old: d380dcde9a07ca5de4805dee11f58a98ec0ad6ff
-    new: 9d83583be354c672822fd7b69c383f9fdebf87d4
+  - ref: refs/heads/master
+    old: 27c885ff0844c3391a8fc4ef1165edb354455ec5
+    new: 7c4c85024790e1f62172234e1624f848a60b2b46
