@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Fri, 31 Jan 2020 00:10:08 -0000
-Message-Id: <160435684972.22617.7072557515525089751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 31 Jan 2020 00:14:15 -0000
+Message-Id: <160435684979.22617.3190122532830590873@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/unstable/devel/latest
-    old: 7437ee24d0638a27a5d5ca84389dafe320a7dc5b
-    new: d8de8e8e5dbcc214ea2846940e92eb6e132ffc72
+  - ref: refs/heads/dev-queue
+    old: b09125bfab4c38d52b53d6f677caed67ffd2875e
+    new: 5200f9a771692cba7b2387c170a4ea100655db0f
