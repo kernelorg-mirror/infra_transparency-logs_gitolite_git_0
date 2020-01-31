@@ -1,16 +1,49 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 31 Jan 2020 20:39:58 -0000
-Message-Id: <160435685909.22617.18379305776349602944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 31 Jan 2020 20:39:20 -0000
+Message-Id: <160435685916.22617.5199183506525578946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/master
-    old: ddaefe8947b48b638f726cf89730ecc1000ebcc3
-    new: 7eec11d3a784a283f916590e5aa30b855c2ccfd7
+  - ref: refs/heads/v4.19-rt-rebase
+    old: ce39011e888459d064bd6a5b1accf45d14ada048
+    new: 030f6efc87c81ad723343fabe22e13942aab0d42
+  - ref: refs/tags/v4.14.168
+    old: 0000000000000000000000000000000000000000
+    new: 589944b33a521cec1021b2a1fdbae1fef30e9271
+  - ref: refs/tags/v4.14.169
+    old: 0000000000000000000000000000000000000000
+    new: 776e0f0a50db072337f688fbe3483300f74b5022
+  - ref: refs/tags/v4.19.100
+    old: 0000000000000000000000000000000000000000
+    new: 6a6d1a53248494fdc999546cbf56e80139f2141f
+  - ref: refs/tags/v4.19.100-rt41
+    old: 0000000000000000000000000000000000000000
+    new: db0f21e847d7d27e8261a2061f8b57c95ff65267
+  - ref: refs/tags/v4.19.100-rt41-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 7c889799e829369d17bbcceaa3f818035e5d2bd6
+  - ref: refs/tags/v4.19.99
+    old: 0000000000000000000000000000000000000000
+    new: 52740e88903511032d54692e7ad33e948fb06a4a
+  - ref: refs/tags/v4.4.212
+    old: 0000000000000000000000000000000000000000
+    new: 3c9b4d040ed8ba7efd92bb03e80089ef0a0c7253
+  - ref: refs/tags/v4.9.212
+    old: 0000000000000000000000000000000000000000
+    new: d9845dcbb4e10e244e85c88e416ff1e7e9e34509
+  - ref: refs/tags/v5.4.15
+    old: 0000000000000000000000000000000000000000
+    new: 1fc888264c16696efac2751cfb470c8bd773d9e8
+  - ref: refs/tags/v5.4.16
+    old: 0000000000000000000000000000000000000000
+    new: 96dc51225d0f09f082b76952c3be142b582a8397
+  - ref: refs/tags/v5.5
+    old: 0000000000000000000000000000000000000000
+    new: 4e3112a240ba9986cc3f67a6880da6529a955006
