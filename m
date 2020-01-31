@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Fri, 31 Jan 2020 22:08:32 -0000
-Message-Id: <160435686037.22617.14359292572334779329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+Date: Fri, 31 Jan 2020 22:19:03 -0000
+Message-Id: <160435686044.22617.13381771525724710871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
 changes:
-  - ref: refs/heads/linux-4.19.y-cip-rt
-    old: 461d04e765825664e6c8cbd989168e8f16665aa5
-    new: 4073556e015b2d8f34d1dea750e6e3530d203606
+  - ref: refs/heads/master
+    old: 6771c4454eab2661166c1c672db7b76ff3f18020
+    new: 27c885ff0844c3391a8fc4ef1165edb354455ec5
