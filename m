@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsdump-dev
-Date: Fri, 31 Jan 2020 17:33:54 -0000
-Message-Id: <160435685764.22617.5725113623631668840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 31 Jan 2020 17:40:08 -0000
+Message-Id: <160435685773.22617.17306146696578487123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsdump-dev
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/master
-    old: 1b1ecdaa215bbd44b21947ad4f12a2f4d3e0c975
-    new: 8fe534e70c3dc34362ab9877a6cb7b3efe9e124c
-  - ref: refs/tags/v3.1.9
+  - ref: refs/tags/arc-5.6-rc1
     old: 0000000000000000000000000000000000000000
-    new: 31eef509c3de0010835f37a29fe8912416bc585d
+    new: 3814936d15a29153ff96a6bc32e240916284e155
