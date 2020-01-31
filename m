@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Fri, 31 Jan 2020 10:41:29 -0000
-Message-Id: <160435685249.22617.480654494839230293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Fri, 31 Jan 2020 11:27:39 -0000
+Message-Id: <160435685257.22617.2936164854176642980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/tags/thermal-v5.6-rc1-2
-    old: 0000000000000000000000000000000000000000
-    new: 3c5b8b7312ceb5452223acfe863c50d9ed09ef6d
+  - ref: refs/heads/next
+    old: c7b7de63124645089ccf9900b9e5ea08059ccae0
+    new: 85eb924e696221ae8048fcaab0c3e92db11f1517
