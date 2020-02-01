@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Sat, 01 Feb 2020 02:51:37 -0000
-Message-Id: <160435687557.22617.9012808976168143233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sat, 01 Feb 2020 03:57:34 -0000
+Message-Id: <160435687568.22617.2034515893476646079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: 0e78e07f8e525821705133dc7db5ee8c206223db
-    new: 080e36b34b5bac5b32d46b094725bf46d8d8623e
+  - ref: refs/tags/kbuild-v5.6
+    old: 0000000000000000000000000000000000000000
+    new: cf666f4a28942e649b0b133341f76f87ab4f3327
+  - ref: refs/tags/kconfig-v5.6
+    old: 0000000000000000000000000000000000000000
+    new: 81b1131503126e62155ab357b4fd3652eb2c53e0
