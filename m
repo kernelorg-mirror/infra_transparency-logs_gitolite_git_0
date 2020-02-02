@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-leds
-Date: Sun, 02 Feb 2020 19:06:56 -0000
-Message-Id: <160435688432.22617.6433681741666816920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 02 Feb 2020 19:12:35 -0000
+Message-Id: <160435688442.22617.11920734398222577944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-leds
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/leds-5.6-rc1
-    old: 0000000000000000000000000000000000000000
-    new: d3b90e842354a5c80243eea050427fd4e3402e3b
+  - ref: refs/heads/master
+    old: 05ef8b97ddf9aed40df977477daeab01760d7f9a
+    new: 54deefc4308592725b5b471f21254ff4ceca2479
