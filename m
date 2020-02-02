@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Sun, 02 Feb 2020 18:39:55 -0000
-Message-Id: <160435688424.22617.5122274186373094765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-leds
+Date: Sun, 02 Feb 2020 19:06:56 -0000
+Message-Id: <160435688432.22617.6433681741666816920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: pavel
+repo: pub/scm/linux/kernel/git/pavel/linux-leds
 changes:
-  - ref: refs/heads/protvirtv2
-    old: b2ff728bae9b04b533fbc8de66f1719c4dc889de
-    new: 5da70666bff13bdc9af37b4caeb48a06e9c9f821
+  - ref: refs/tags/leds-5.6-rc1
+    old: 0000000000000000000000000000000000000000
+    new: d3b90e842354a5c80243eea050427fd4e3402e3b
