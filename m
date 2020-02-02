@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 02 Feb 2020 15:54:08 -0000
-Message-Id: <160435688334.22617.6294526514575813303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Sun, 02 Feb 2020 16:11:46 -0000
+Message-Id: <160435688345.22617.7236584136990615967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/heads/testing
-    old: ca438f657603af35dbe0e701df0bffa45c063a41
-    new: ca0bda6068439ade25f680a6ade2c6e00cc4aa8c
+  - ref: refs/heads/master
+    old: 9625235821018cd06158edb1dda16400bda3788a
+    new: 66abe56390c2d6a35d0885cf64d2ceb5e6ae847b
