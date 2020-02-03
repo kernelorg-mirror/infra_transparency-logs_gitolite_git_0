@@ -1,31 +1,43 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 03 Feb 2020 14:32:13 -0000
-Message-Id: <160435689318.22617.7351095923493292172@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Mon, 03 Feb 2020 14:33:01 -0000
+Message-Id: <160435689329.22617.16570999743817868799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/queue-4.14
-    old: 4a8451e641a15b114220eded090b5b2726f8f3d9
-    new: 6f4aad1b08c66d78c1c2fed1782f0472de3bb6fb
-  - ref: refs/heads/queue-4.19
-    old: 98d16c77c7b71c29805572b4a5a1a2930c814bb2
-    new: 67ca71b9d155e9dc11e4241682bf323f22ab81c9
-  - ref: refs/heads/queue-4.4
-    old: de87973ac4454fe9223c35ececdf560ea368a049
-    new: b468573cd122ef095fa15fdc2753fdeef42f1f28
-  - ref: refs/heads/queue-4.9
-    old: 68f5364d258264ad75938456bd8786db58360d75
-    new: 0fbe11db28e85aaa38c66d2274f97f3374f2d6c5
-  - ref: refs/heads/queue-5.4
-    old: d84eb43b7150df147cba96b52fb9952232ef4477
-    new: 87058e8dca6c3ecb0ae52d1275ee0e775fac06b9
-  - ref: refs/heads/queue-5.5
-    old: 555f5c0b801b4e2115dadbdcad57ff41b0481121
-    new: 1dc7b63a002dae66257c39c3dbde63fe50a0d5fd
+  - ref: refs/heads/pci/aer
+    old: d95f20c4f07020ebc605f3b46af4b6db9eb5fc99
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/host-keystone
+    old: 93c53da177c9f7a71db85c8ffb32bb01ade3283b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/host-tegra
+    old: 681a37221d9a278dc6319d22830cd25753672411
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/host-vmd
+    old: dab0198413d227f13be7da8abf0d5bc8620427f0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/misc
+    old: 6d12872bf1632497aa9208672c5fdd16e086a90c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/p2pdma
+    old: bc123a515cb76c432293a6c4b4765b5ec0c813cf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/pm
+    old: 47b802d5d80c2fef3ccd9772d518bd602c83cea1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/resource
+    old: 6f4da20b0cc5ec376fb7f3664972268fde2ecfe6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/switchtec
+    old: 7a30ebb9f2a253eae908cc3e1ba7daaa3bfe2bba
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/virtualization
+    old: 7b90dfc4873b87c468cc6046538f46a531c1d785
+    new: 0000000000000000000000000000000000000000
