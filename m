@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Mon, 03 Feb 2020 18:55:47 -0000
-Message-Id: <160435690029.22617.16755420257499149377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Mon, 03 Feb 2020 19:16:13 -0000
+Message-Id: <160435690036.22617.13212648613807136939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/master
-    old: 06223b0e22182a2056b5ba9d4993e9f7d5bef486
-    new: bb4aa13576587848f955248dfa0d742f4f655b85
+  - ref: refs/tags/clk-for-linus
+    old: 39576bdfde8fb05c044c06da69c9bce48ef3801e
+    new: 67978baa69cf2eb7c6f57b02b2f336c024d57416
