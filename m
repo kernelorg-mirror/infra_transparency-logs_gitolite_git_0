@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 03 Feb 2020 16:44:54 -0000
-Message-Id: <160435689785.22617.15133172639093559117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 03 Feb 2020 16:54:53 -0000
+Message-Id: <160435689792.22617.3551868025033016778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/tags/char-misc-5.6-rc1-2
-    old: b305a1a95f45bdbf988c6fc5a576ba40ba6a0ff3
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kbuild
+    old: 754beeec1d9024eef0db8dc4be2636331dd413c6
+    new: 8d60526999aace135de37220ec94ba40bc792234
