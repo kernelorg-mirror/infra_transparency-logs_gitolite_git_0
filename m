@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Mon, 03 Feb 2020 16:18:51 -0000
-Message-Id: <160435689711.22617.9421687769997839764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 03 Feb 2020 16:19:09 -0000
+Message-Id: <160435689721.22617.4518489751632290014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/chrome-platform-5.6
-    old: 241a69ae8ea8e2defec751fe55dac1287aa044b8
-    new: 034dbec179e5d2820480f477c43acbc50245e56d
+  - ref: refs/heads/linux-5.5.y
+    old: 6382b5fda422d9074e6bc5e8a13f34ae29bc45da
+    new: 8dc0cb8ae177483ae392787c0217264a2ee466fe
