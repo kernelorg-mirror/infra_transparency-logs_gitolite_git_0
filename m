@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Tue, 04 Feb 2020 03:10:24 -0000
-Message-Id: <160435690813.22617.13542948824053116051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Tue, 04 Feb 2020 04:08:27 -0000
+Message-Id: <160435690820.22617.10082971606332273715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 46d6b7becb1d5a8e697db786590c19e4067a975a
-    new: 322bf2d3446aabdaf5e8887775bd9ced80dbc0f0
+  - ref: refs/heads/for-next
+    old: d2dfd78ce9d2256cf456bd39704cc1db9dcd25b0
+    new: 23cae65210e631a1912f1789958567995e5a154a
+  - ref: refs/heads/work.misc
+    old: 7db84ea6ad60f846c625b9e3f7ff33daf9695011
+    new: 12efec5602744c5a185049eb4fcfd9aebe01bd6f
