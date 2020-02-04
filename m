@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 04 Feb 2020 22:04:33 -0000
-Message-Id: <160435691899.22617.777934378092117913@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 04 Feb 2020 22:07:52 -0000
+Message-Id: <160435691910.22617.16546938233771846519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: f168fb2e16b3124786864159ac12dd660fa8dea9
-    new: 8530396fb3179c789430264a01e506a11907f94b
+  - ref: refs/heads/efistub-unification2
+    old: 4d7d4b8f132af86302f540c5740c8ab04f4a89e4
+    new: 9ed7b945437af5f44d970d38fb8333c86b55b350
