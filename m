@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Tue, 04 Feb 2020 09:44:30 -0000
-Message-Id: <160435691076.22617.293131111345661625@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Tue, 04 Feb 2020 09:49:14 -0000
+Message-Id: <160435691083.22617.11035150971267149406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: 1e4d149e901769fcde71be039227d184c6e4fda9
-    new: a45ad71e8995eed2b95c6ef0f4c442da0c4f6677
+  - ref: refs/heads/for-5.6/soc
+    old: 02676345e9b31ad8907af3755960e3cfef575f8d
+    new: bb2e076586a5a617ea4b3be9ea70678089fb2e35
+  - ref: refs/heads/for-next
+    old: 9a55272ef4d5db612d37d911fe3249096de07ffc
+    new: 108f7e5e947886c535fef39d16e649173d7d28b9
