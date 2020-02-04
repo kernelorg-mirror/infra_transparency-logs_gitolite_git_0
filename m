@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Tue, 04 Feb 2020 08:57:40 -0000
-Message-Id: <160435691002.22617.2198858841513090761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 04 Feb 2020 09:03:26 -0000
+Message-Id: <160435691012.22617.5374357663753704184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/tags/ovl-update-5.6
-    old: 0000000000000000000000000000000000000000
-    new: 29162b73d4971203307cb0529ffdd3294597053b
+  - ref: refs/heads/efistub-unification2
+    old: f97d6dc3f5a9d44890ffc08d4dc28e0111f7bb29
+    new: 4d7d4b8f132af86302f540c5740c8ab04f4a89e4
