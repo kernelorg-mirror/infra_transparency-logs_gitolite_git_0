@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 04 Feb 2020 08:19:35 -0000
-Message-Id: <160435690939.22617.8067916649832948570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 04 Feb 2020 08:23:25 -0000
+Message-Id: <160435690949.22617.9872205309770275054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/pv_worktree
+  - ref: refs/heads/efistub-unification2
     old: 0000000000000000000000000000000000000000
-    new: bde57a67744f1cb47fa4415362b78b04728bd156
+    new: f97d6dc3f5a9d44890ffc08d4dc28e0111f7bb29
