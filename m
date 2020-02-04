@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 04 Feb 2020 15:39:35 -0000
-Message-Id: <160435691474.22617.17806843961809118363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 04 Feb 2020 16:17:58 -0000
+Message-Id: <160435691483.22617.6547237658541683811@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/droid4-pending-v5.4
-    old: 4654d5fd3e10b80b1b9669b9843167101b69f51d
-    new: c302d111063ea3fd0a26e84d5980b9101e441229
+  - ref: refs/heads/for-linus
+    old: 112e3f5ac505ea0f1e3c59cc757db3c45252c41d
+    new: c7e661a1c2ae98a4754db6a85fc686b4a89322ad
+  - ref: refs/heads/for-next
+    old: 112e3f5ac505ea0f1e3c59cc757db3c45252c41d
+    new: c7e661a1c2ae98a4754db6a85fc686b4a89322ad
+  - ref: refs/heads/master
+    old: da51b155bbbd5ae9b84b9079e0e70da17b517d07
+    new: 05ed1179a51fafc514a172d3a4ea7667b7c99a7b
