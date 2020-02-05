@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 05 Feb 2020 17:59:21 -0000
-Message-Id: <160435693441.22617.17383987978239709568@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 05 Feb 2020 18:10:44 -0000
+Message-Id: <160435693452.22617.8594712373135582441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/rawhide
-    old: 3ce808a447cf0e68a5f1506cd59c36d9b0328fe4
-    new: b219547f700405626abb273338729d6f4c6709f1
-  - ref: refs/tags/kernel-5.6.0-0.rc0.git3.1.fc32
-    old: 0000000000000000000000000000000000000000
-    new: b219547f700405626abb273338729d6f4c6709f1
+  - ref: refs/heads/for-linus
+    old: b9303bb1990950bd2f49ec1c85c015b5b6aac24b
+    new: 2e34673be0bd6bb0c6c496a861cbc3f7431e7ce3
