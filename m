@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 05 Feb 2020 08:51:37 -0000
-Message-Id: <160435692386.22617.7120692763190782966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Wed, 05 Feb 2020 09:03:02 -0000
+Message-Id: <160435692397.22617.7287150866101290476@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/efistub-unification2
-    old: 31f3891cb90fed9842c34fb11b05e003a9a589fb
-    new: 948507177feba2d18aaf585d9d19dfbdb418dadc
+  - ref: refs/heads/linus
+    old: 0bc81767c5bd9d005fae1099fb39eb3688370cb1
+    new: 2343d1529aff8b552589f622c23932035ed7a05d
