@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 05 Feb 2020 23:26:11 -0000
-Message-Id: <160435693841.22617.5948897778149401798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Wed, 05 Feb 2020 23:26:26 -0000
+Message-Id: <160435693852.22617.12178925648614338514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/cpu-latency-qos
-    old: 01945fe30591fadff3609d8ecc28fa4316434e0e
-    new: 7db4e4f859e76762dff8770c0e6178800968f390
+  - ref: refs/heads/stable-5.6
+    old: 98aa00345de54b8340dc2ddcd87f446d33387b5e
+    new: a20456aef80fa6dda500b46c4bd04e39135097c6
