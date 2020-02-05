@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 05 Feb 2020 18:15:02 -0000
-Message-Id: <160435693465.22617.4407665710041037976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+Date: Wed, 05 Feb 2020 18:21:04 -0000
+Message-Id: <160435693473.22617.18327096642678295667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
 changes:
   - ref: refs/heads/master
-    old: 6992ca0dd017ebaa2bf8e9dcc49f1c3b7033b082
-    new: 4c7d00ccf40db99bfb7bd1857bcbf007275704d8
+    old: ed77d206a6a7ea56c2bf5ab213d6ee1c1884d1de
+    new: 794c43fe099c482ba6bf8033547801355f6868e3
