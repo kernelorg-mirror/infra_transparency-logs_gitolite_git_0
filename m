@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Wed, 05 Feb 2020 00:07:03 -0000
-Message-Id: <160435691999.22617.18054025633000996074@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 05 Feb 2020 00:30:30 -0000
+Message-Id: <160435692009.22617.2017581895978410223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/for-next/fam-test
-    old: 78ecbe008862a08596ba649c2fcb635fbf2bdfcf
-    new: d4a764f893582c8a7ca745166a754c47163ca598
+  - ref: refs/heads/master
+    old: c98fe9f8ad12f1457fc80377afdc5b84f98b65e0
+    new: e4c98f64d1e3dc66446c96610b2a5080b325a7ba
