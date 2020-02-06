@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 06 Feb 2020 18:24:42 -0000
-Message-Id: <160435695230.22617.16182684668521000655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Thu, 06 Feb 2020 18:25:07 -0000
+Message-Id: <160435695237.22617.3570000438564474402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/rawhide
-    old: b219547f700405626abb273338729d6f4c6709f1
-    new: 0413659bc5652444bbf69de59a024332e983ff62
-  - ref: refs/tags/kernel-5.6.0-0.rc0.git4.1.fc32
-    old: 0000000000000000000000000000000000000000
-    new: 0413659bc5652444bbf69de59a024332e983ff62
+  - ref: refs/tags/clk-for-linus
+    old: 67978baa69cf2eb7c6f57b02b2f336c024d57416
+    new: 4cd42aab3c098ac4f431e4b04a96f34c8f9c829a
