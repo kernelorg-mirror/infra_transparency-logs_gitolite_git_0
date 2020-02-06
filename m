@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Thu, 06 Feb 2020 14:39:08 -0000
-Message-Id: <160435694550.22617.17827002569582722547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 06 Feb 2020 14:39:28 -0000
+Message-Id: <160435694561.22617.15395873174039449504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/rdma-next
-    old: 7e0433886d6ffa6801aebf53343ee3cf85fa5c8d
-    new: 5963572012e9f9c38cc24f9e8f242462e924a9fe
+  - ref: refs/heads/master
+    old: 6992ca0dd017ebaa2bf8e9dcc49f1c3b7033b082
+    new: 9e6c535c64adf6155e4a11fe8d63b384fe3452f8
