@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Thu, 06 Feb 2020 10:02:12 -0000
-Message-Id: <160435694202.22617.11365221347039350553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 06 Feb 2020 10:29:51 -0000
+Message-Id: <160435694209.22617.4551781569962169617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 7239ff012ef36612e2cf741d656f8824cfc84d31
-    new: 67cbfddb10ccae62a2d9421aaa4bc39005019c26
+  - ref: refs/heads/master
+    old: 0202d293c2faecba791ba4afc5aec086249c393d
+    new: c35947b8ff8acca33134ee39c31708233765c31a
