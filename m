@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Thu, 06 Feb 2020 13:38:13 -0000
-Message-Id: <160435694457.22617.16093630640420982055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 06 Feb 2020 13:54:56 -0000
+Message-Id: <160435694465.22617.16749314273637053244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/pv_worktree
-    old: a677b526438c9e518f78cc08bab339c2051a69a5
-    new: ccf0bd85d4cd5b4d231f7aabea0cebed989817ca
+  - ref: refs/heads/master
+    old: c35947b8ff8acca33134ee39c31708233765c31a
+    new: 263a425a482fc495d6d3f9a29b9103a664c38b69
