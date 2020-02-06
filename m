@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Thu, 06 Feb 2020 20:30:57 -0000
-Message-Id: <160435695448.22617.4760392840921259520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 06 Feb 2020 20:50:01 -0000
+Message-Id: <160435695455.22617.5080182181712364142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/pending-fixes
-    old: 2c46fb8a6882cf96d34fe1c2ac2cd097de58a68e
-    new: 2eb0c73548f1016ec92ccd2909bce300b233ee89
+  - ref: refs/heads/io_uring-5.6
+    old: 2faf852d1be8a4960d328492298da6448cca0279
+    new: e1d85334d62386e9503e4a0d5d022e2d8e0011a0
