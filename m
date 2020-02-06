@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 06 Feb 2020 12:44:56 -0000
-Message-Id: <160435694435.22617.12261178349879700810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Thu, 06 Feb 2020 12:47:21 -0000
+Message-Id: <160435694443.22617.16477239353262105836@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/master
-    old: b847df7ea950cb06571aa5ec1f2d67af64816845
-    new: 6a46dd35d5382213869cde8809ea20e4940c36e1
+  - ref: refs/heads/pv_worktree
+    old: 3d3f1edbb49623f542e2f3285f368ce3e9edc073
+    new: a677b526438c9e518f78cc08bab339c2051a69a5
