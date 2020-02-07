@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
-Date: Fri, 07 Feb 2020 05:40:40 -0000
-Message-Id: <160435695846.22617.1039237228658138951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 07 Feb 2020 05:44:14 -0000
+Message-Id: <160435695853.22617.436875829996449351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dlemoal
-repo: pub/scm/linux/kernel/git/dlemoal/zonefs
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-5.6
-    old: 67518f81c2c1a6f1ad9cae7921bcae40e0baa8ea
-    new: fcb9c24bef3d1d0942c50fb25fbb8ab45c7c3753
+  - ref: refs/heads/dev-queue
+    old: 29caac2d4f104991f2eb2ac1ba51a65c5613a8bf
+    new: 27ae9d415f679248bcc10b5a8ea1e25a7560c2d4
