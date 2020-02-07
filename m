@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Fri, 07 Feb 2020 13:32:04 -0000
-Message-Id: <160435696879.22617.7197050466266186648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Fri, 07 Feb 2020 13:35:31 -0000
+Message-Id: <160435696886.22617.10522293386644437548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
   - ref: refs/heads/master
-    old: 5351afe2e912e67fef3815cd251b07ce3c5336d2
-    new: 6f89735800fe3af761104defdb81b50b6d6402f0
+    old: 259039fa30457986929a324d769f543c1509987f
+    new: 73a21fa817f0cc8022dc6226250a86bca727a56d
