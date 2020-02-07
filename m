@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 07 Feb 2020 05:16:25 -0000
-Message-Id: <160435695838.22617.2449101208046198934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
+Date: Fri, 07 Feb 2020 05:40:40 -0000
+Message-Id: <160435695846.22617.1039237228658138951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: dlemoal
+repo: pub/scm/linux/kernel/git/dlemoal/zonefs
 changes:
-  - ref: refs/heads/merge.nfs-fs_parse.1
-    old: f391d149408dc71bdd75c693529c9bab8a1ebeed
-    new: c82e7d8dd98e4161b2d897edd44457810b8247fd
+  - ref: refs/heads/for-5.6
+    old: 67518f81c2c1a6f1ad9cae7921bcae40e0baa8ea
+    new: fcb9c24bef3d1d0942c50fb25fbb8ab45c7c3753
