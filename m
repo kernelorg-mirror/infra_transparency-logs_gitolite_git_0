@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 08 Feb 2020 18:33:23 -0000
-Message-Id: <160435698130.22617.13245358509479108006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Sat, 08 Feb 2020 19:18:01 -0000
+Message-Id: <160435698139.22617.17480625894978516869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/watchdog-next
-    old: db1bf9447f93dac8129d42e9b321784110732744
-    new: fca540fdbd018e8630127b01193377c32f27447a
+  - ref: refs/heads/master
+    old: ba91f719044f4350595b8b0f19b483da38540e02
+    new: 5fd3712d0ea6d37a850cd9d323425f1378f180e8
