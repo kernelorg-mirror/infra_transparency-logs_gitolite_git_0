@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 08 Feb 2020 20:50:01 -0000
-Message-Id: <160435698163.22617.9486900620979338250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Sat, 08 Feb 2020 21:19:46 -0000
+Message-Id: <160435698171.22617.11305703306393987732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: olof
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/for-next
-    old: bac0b82901026e767e3b2c63f500d47e592234e0
-    new: 48b2efad2b71934a765c6b0b53da1e7cc6cbe5e5
-  - ref: refs/heads/io_uring-5.6
-    old: 02d14eed1b9c64feb93fcba7df5d8d24d177cdec
-    new: 0717635b809f8f600db41a3b4cfd061c5194f2dc
-  - ref: refs/heads/master
-    old: 4c46bef2e96a92df0f40fc91848e56889ef7c15e
-    new: f757165705e92db62f85a1ad287e9251d1f2cd82
+  - ref: refs/tags/armsoc-defconfig
+    old: 274f4fb6a814ad7a81657b682d1908f041e267b6
+    new: 238368b2986ef4c8fe9fdaf0694c21b54790d3fd
+  - ref: refs/tags/armsoc-drivers
+    old: 585d5544e468d22838b6ba5e1ccb8256b5c8e509
+    new: d600a01b2f315e905048ce3eda2a36eff5a2af93
+  - ref: refs/tags/armsoc-dt
+    old: 3325dfd4e4d631630b4dea31a60c94d4319ea936
+    new: 26bf32c54805301e2a27116bd6d05ea0b2aa6692
+  - ref: refs/tags/armsoc-late
+    old: bc70f85c218ad5acb31987ba2bf6b782f3624744
+    new: c81d6194be8a9d588f3efff01a4de0ccb9060408
+  - ref: refs/tags/armsoc-soc
+    old: f0d32d0243fb2fa8ae8e49500013b75e80601f54
+    new: 56f77d437c1e939267adfcadcc6562d44fe2b25e
