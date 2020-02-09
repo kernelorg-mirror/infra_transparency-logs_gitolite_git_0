@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
-Date: Sun, 09 Feb 2020 06:35:16 -0000
-Message-Id: <160435698584.22617.16764585261490614368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Sun, 09 Feb 2020 06:35:35 -0000
+Message-Id: <160435698591.22617.10483155819820912274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/spdx
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/spdx-linus
-    old: b3a6082223369203d7e7db7e81253ac761377644
-    new: fdfa3a6778b194974df77b384cc71eb2e503639a
+  - ref: refs/heads/debugfs_remove_return_value
+    old: fc4c5ecae8f3e064f7d0d01a4942bf41631eb7f7
+    new: ba4e878199ad73efffcea77e1adc066867306e0b
