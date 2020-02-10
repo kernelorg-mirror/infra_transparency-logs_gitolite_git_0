@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Mon, 10 Feb 2020 10:57:29 -0000
-Message-Id: <160435700612.22617.8783742832431154334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Mon, 10 Feb 2020 11:09:39 -0000
+Message-Id: <160435700622.22617.16171382155352472328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/master
-    old: b3a6082223369203d7e7db7e81253ac761377644
-    new: fdfa3a6778b194974df77b384cc71eb2e503639a
+  - ref: refs/heads/pci/vmd
+    old: 449a01d2659c207b012e6d3bb6edfff8c94a4e55
+    new: 0000000000000000000000000000000000000000
