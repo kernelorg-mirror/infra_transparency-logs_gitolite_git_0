@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 10 Feb 2020 16:31:43 -0000
-Message-Id: <160435701614.22617.14604954383224526970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
+Date: Mon, 10 Feb 2020 16:27:01 -0000
+Message-Id: <160435701622.22617.8529090701292596419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: abelloni
+repo: pub/scm/linux/kernel/git/at91/linux
 changes:
-  - ref: refs/heads/renesas/i2c/new_client_device
-    old: f26f1a9c5d564ce7ae22c42b03a4b72db6e86403
-    new: 430d5952722e2fbe2b4649f6430c66e769f151f9
+  - ref: refs/heads/at91-dt
+    old: 1e5f532c273714abf4275df930b2c77aa1b63b51
+    new: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
