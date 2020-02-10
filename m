@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Mon, 10 Feb 2020 08:54:39 -0000
-Message-Id: <160435700320.22617.8911223149534979773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 10 Feb 2020 08:56:57 -0000
+Message-Id: <160435700326.22617.9561154902651960871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/pv_worktree
-    old: 23418526629abd553d50552937bdc9662e6f3778
-    new: 8d2910fcb2e3e21ef228b2421ff5f2746f7deca4
+  - ref: refs/heads/master
+    old: 4c7d00ccf40db99bfb7bd1857bcbf007275704d8
+    new: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
