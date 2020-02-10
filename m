@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Mon, 10 Feb 2020 16:15:17 -0000
-Message-Id: <160435701555.22617.7794419690778469020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Mon, 10 Feb 2020 16:23:46 -0000
+Message-Id: <160435701565.22617.4764696075394600368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/at91/linux
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/at91-drivers
-    old: e42617b825f8073569da76dc4510bfa019b1c35a
-    new: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+  - ref: refs/heads/stm32-next
+    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+    new: 34e0c7847dcfb60e2d2ec568f7be7e25bb59df34
