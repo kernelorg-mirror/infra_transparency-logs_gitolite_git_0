@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 10 Feb 2020 04:54:15 -0000
-Message-Id: <160435700134.22617.14374443967599625733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Mon, 10 Feb 2020 05:10:53 -0000
+Message-Id: <160435700141.22617.6934168090528380751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/topic/ti
-    old: 2bd8010a618c9181dd8d49097a1c72fd396c632e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/v5.6-rc1
+    old: 0000000000000000000000000000000000000000
+    new: ec001be2a91bfa61dba0347677856410f82df0b4
