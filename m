@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 10 Feb 2020 19:54:27 -0000
-Message-Id: <160435702360.22617.1783824021479294848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Mon, 10 Feb 2020 19:56:45 -0000
+Message-Id: <160435702368.22617.17522847534756625201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 5c50a311f7542a6fed798b0a41ab29ef271822de
-    new: 2cd35c129f337891d15361f92e3319fef3c644de
+  - ref: refs/heads/stable
+    old: b3969b0ca2f2b3085c6b50800a0e96896c9037b4
+    new: 16f9cbbac7a7429c4db69abd3adbf64ac486d854
