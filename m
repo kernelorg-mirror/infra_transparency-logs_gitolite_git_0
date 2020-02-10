@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Mon, 10 Feb 2020 01:16:29 -0000
-Message-Id: <160435699904.22617.3994616929898404210@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Mon, 10 Feb 2020 01:22:54 -0000
+Message-Id: <160435699911.22617.6392162843330984751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/master
-    old: 67a76593ba2e33eabeb38c9fa43864da906c3ec7
-    new: 2806589445b8ef1108f7c62a53f547021d7a1f93
+  - ref: refs/heads/ib-chrome-platform-power-supply-cros-usbpd-notify
+    old: 0000000000000000000000000000000000000000
+    new: 6a4b17bb8ccdcb450b5461a70f69460aee960dab
