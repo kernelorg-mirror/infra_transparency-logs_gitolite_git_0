@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
-Date: Mon, 10 Feb 2020 22:13:26 -0000
-Message-Id: <160435702637.22617.13714198285365599805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Mon, 10 Feb 2020 22:24:10 -0000
+Message-Id: <160435702648.22617.16812495553255808595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/stable
-    old: 5d1598ce9b0fa4255dd56b5080cf88cae6851080
-    new: 697a76c45b66d95a5a8dbb20bb3c6ed64260eff3
+  - ref: refs/heads/for-next
+    old: 4c4c4b0fa6a864fbc9a3c3d2a1783d88d3c4fc03
+    new: 896b60aacf3e3f4d67085624d2c0d4f3849df4f7
