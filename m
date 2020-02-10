@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 10 Feb 2020 04:28:17 -0000
-Message-Id: <160435700082.22617.12568117228800757735@gitolite.kernel.org>
+Date: Mon, 10 Feb 2020 04:33:29 -0000
+Message-Id: <160435700092.22617.11434083714716675016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,66 +11,102 @@ service: git-receive-pack
 user: vkoul
 repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/tags/keystone_dts_for_4.13
-    old: 8efae704dc08bf9a97ee9c691159beb437bf76a3
+  - ref: refs/tags/drivers-soc-ti
+    old: 0a1d662a8b0c0ad1f1a6610da43781041e8e9de7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.14
-    old: 4715ef243ff2f1e1ade12c6f722923af4f01ae3f
+  - ref: refs/tags/drivers_soc_for_4.20
+    old: 58bcd9221ae21f01df214693a8367c97be2e9370
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.15
-    old: 0bccaa228bd734fad99535b3b62847df33a8f5a3
+  - ref: refs/tags/drivers_soc_for_5.1
+    old: 953fec034064693d71438f844289247d07aec359
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.16
-    old: 1225ba5e467db2992e3fd5ce957f200b2c6d5adf
+  - ref: refs/tags/drivers_soc_for_5.3
+    old: c94d350dda3c2a17fe790a427977de695df7c15f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.17
-    old: 1405ecc88c0015788cca5ba0b50d27342fe00dcf
+  - ref: refs/tags/drivers_soc_for_5.4
+    old: a51f6a26051b26ab02633508a4da1eeac4680675
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.18
-    old: 7a4ed2f662934cee3175ef3df9054b12ae134421
+  - ref: refs/tags/drivers_soc_for_5.6
+    old: 4dc1ee88d9b012f91bd3d22008c1af22f2dbffe0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.19
-    old: 8257874807e87afa40a7c5957821e0932acaa70f
+  - ref: refs/tags/dt-for-linus
+    old: bd9163ec4899e5ba47543b8247896ce77d9047b1
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.6
-    old: 9fae4dfc3b9c69a96e7ef120254872ddb8d4478b
+  - ref: refs/tags/dt2-for-linus
+    old: 991e892a65b244af5ad94ce594ea1bf5623b881a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.6_v2
-    old: 538e09c589e770b112cd4f3ec84654611fdbf94b
+  - ref: refs/tags/fixes-for-linus
+    old: a787229598838e67364b21030b2954e35ccbe5d3
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.7
-    old: 1ca1a734e5a5d33694062a8e4ca367f9764af6f2
+  - ref: refs/tags/fixes-nc-for-linus
+    old: 035391b2ba5be8eb21243297920f4ea819d3b44f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.8
-    old: 8d928690ce0e7d5307ac6529b58ac5de713cb4cc
+  - ref: refs/tags/fixes-non-critical-for-linus
+    old: 7f15ade533a1da2120e047f0c894636ede7a94a0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_dts_for_4.9
-    old: b10cd77d0bc9e13d999cf8b9ae35d3b9c47d6356
+  - ref: refs/tags/iommu-config-for-linus
+    old: b337cf2249ce0102745bed38be1392a289a91199
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_for_4.8
-    old: 286d1a49f404820ac450f21d381219fa4b4f463b
+  - ref: refs/tags/keystone-config
+    old: ec2df6e9c3b89474118bc4aef5764f6c7aa16785
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_soc_drivers_4.14
-    old: cb9ae6c8dce772a7019637cd145426a68899a83b
+  - ref: refs/tags/keystone-driver-soc
+    old: 307d4c793a1d2eeabfe83e9f32632e00b4b2a8b0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_soc_drivers_4.15
-    old: 37ac8f1b307cb1809165d733c3c7ac494bed6717
+  - ref: refs/tags/keystone-driver-soc_v2
+    old: df81410ae8663a6feb86707b943002de6b6d8ddf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone_soc_for_4.11
-    old: 68a851482452cf17415d42c68619aab7c66b1ab3
+  - ref: refs/tags/keystone-dts
+    old: d9ce56fa3133b805f94bc3328e57748e8efdec1d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/omap-gpmc-for-linus
-    old: 66bf65785cb9ba0c2a3e3c018ea44e8e58576969
+  - ref: refs/tags/keystone-dts-fixes
+    old: dae71c4fae36445d82841141b268cc960980b934
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/soc-for-linus
-    old: 5b831032928aaba39cccd03c124ebce020b3ae87
+  - ref: refs/tags/keystone-dts-for-4.2
+    old: 5f353983900700294204101e4f58442691d643ae
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/soc_drivers_for_4.17
-    old: 4f8148ac944102582414e286b19d8f7b1780532f
+  - ref: refs/tags/keystone-dts-late-fixes-v2
+    old: 848e774204d587c06b74ca3086c92fafec17c2f7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/soc_drivers_for_4.18
-    old: dc25cbc11dcc57285b03be0e7a4a1f1c3432bc35
+  - ref: refs/tags/keystone-dts-part2
+    old: ca3ee9f8cb470606b56f74df7e5a86710f54607a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/soc_drivers_for_4.19
-    old: e6c0cc406f4c540cb136372843e34c7121e498a1
+  - ref: refs/tags/keystone-fixes-for-4.4
+    old: 34ab3c84f1f5f5d5be972b9020cf35e5325f14f4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone-for-4.2
+    old: 46520c3fbc80322af0d6f7c29a720286614bf6cc
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone-soc
+    old: 428b2988f748cd91f2fb1ae18fdaad696b6b5784
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone_config_4.14
+    old: 6d4c390b147e003fc52cc32bcf251e05f2d4eb1d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone_config_4.15
+    old: d34eee41b1314bfd5e560561274848db5e0b8a41
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone_config_for_4.11
+    old: 9973cf0ec9088db97002a1abf768fa8f7c9f5be3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone_config_for_4.16
+    old: 69af03ccc510deec672f7d7f245678e76312fc56
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone_config_for_4.19
+    old: b03fffb987255cba63ecb51a93b38a0c5594d1b8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone_config_for_4.7
+    old: d458d21c784f8987813900d45c35ed01edb203a1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone_config_for_4.8
+    old: 620005e0ef9a44c2c8a13cdeb139dcb61687fa30
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone_config_for_4.9
+    old: a1595d4788658f307a00ec4b8fe8f109007cb45e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone_driver_soc_for_4.16
+    old: 152011741a14ce4fee27073053f9a407ccd14a22
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keystone_dts_for_4.11
+    old: d3f96bfebab0e643e2209cadd82e0239821b9bf6
     new: 0000000000000000000000000000000000000000
