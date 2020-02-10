@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Mon, 10 Feb 2020 16:55:55 -0000
-Message-Id: <160435701712.22617.7034184243061818923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Mon, 10 Feb 2020 17:06:03 -0000
+Message-Id: <160435701720.22617.13918091205362008097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/at91/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/at91-next
-    old: 4ba105339864b426a8e39b6951a9cd34d2d1de14
-    new: 79e9932ce8b589c6a1adc0928ca40c05c4adbade
+  - ref: refs/heads/master
+    old: e42617b825f8073569da76dc4510bfa019b1c35a
+    new: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
