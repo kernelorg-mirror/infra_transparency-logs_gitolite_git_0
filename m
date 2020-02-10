@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 10 Feb 2020 07:33:32 -0000
-Message-Id: <160435700191.22617.6231352441657605887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Mon, 10 Feb 2020 07:54:28 -0000
+Message-Id: <160435700199.22617.8553331152471426744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/tags/v5.6-rc1
-    old: 0000000000000000000000000000000000000000
-    new: ec001be2a91bfa61dba0347677856410f82df0b4
+  - ref: refs/heads/master
+    old: b3a987b0264d3ddbb24293ebff10eddfc472f653
+    new: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
