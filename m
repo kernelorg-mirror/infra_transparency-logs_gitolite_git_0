@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 10 Feb 2020 13:27:13 -0000
-Message-Id: <160435701078.22617.4190987432767308739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Mon, 10 Feb 2020 13:31:58 -0000
+Message-Id: <160435701085.22617.16849028392118299965@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: f88034e818387e8ac70f41300ec9ebdde10f485a
-    new: 3239663361b9b009d7bf99f1529d60a18a1ea9d7
+  - ref: refs/heads/devel-cleanup-irqchip-chained
+    old: e42617b825f8073569da76dc4510bfa019b1c35a
+    new: 0000000000000000000000000000000000000000
