@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Mon, 10 Feb 2020 13:32:34 -0000
-Message-Id: <160435701114.22617.6262055610023885997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
+Date: Mon, 10 Feb 2020 13:32:37 -0000
+Message-Id: <160435701122.22617.13454028565295253859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/linux-bcache
 changes:
-  - ref: refs/heads/gpio-descriptors-iio
-    old: 5d86003fe3c658ef8dfa8b560aa96a77031e34f9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: b0be0eff1a5ab77d588b76bd8b1c92d5d17b3f73
+    new: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
