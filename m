@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 10 Feb 2020 11:54:59 -0000
-Message-Id: <160435700783.22617.5283976459542912616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 10 Feb 2020 12:00:29 -0000
+Message-Id: <160435700793.22617.10888397327224574021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 45ed5fe906e706641bee061ce8d635a76b404cc3
-    new: f3b4b0d58486e7e5768d91edc0569ebbd0f96262
-  - ref: refs/heads/linux-next
-    old: 45ed5fe906e706641bee061ce8d635a76b404cc3
-    new: f3b4b0d58486e7e5768d91edc0569ebbd0f96262
-  - ref: refs/heads/testing
-    old: 45ed5fe906e706641bee061ce8d635a76b404cc3
-    new: f3b4b0d58486e7e5768d91edc0569ebbd0f96262
+  - ref: refs/heads/for-5.6
+    old: d1520889782dff58610c0b6b54d4cf3211ceb690
+    new: 9437bfda00f3b26eb5f475737ddaaf4dc07fee4f
