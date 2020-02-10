@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 10 Feb 2020 22:51:42 -0000
-Message-Id: <160435702721.22617.3433110435769645045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 10 Feb 2020 23:06:50 -0000
+Message-Id: <160435702732.22617.3449006499489828567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/mlx5-next
-    old: 61dc7b0141c51f5fa4aed97e49f9cf102ec51479
-    new: a4ad6db8a2decc10a4e877b09e24a7ad3bc55575
+  - ref: refs/heads/master
+    old: 3ef26edfc537621fc690a539c8a3f51402f3a216
+    new: 01ae083e5d68f4429dac4106d1dd45ede62deaef
