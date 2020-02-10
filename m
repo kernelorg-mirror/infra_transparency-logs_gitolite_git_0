@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Mon, 10 Feb 2020 09:12:47 -0000
-Message-Id: <160435700409.22617.16469223847144649119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Mon, 10 Feb 2020 09:13:08 -0000
+Message-Id: <160435700419.22617.955366595123544441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/review-andy
-    old: cd0a32371db73d0b50536a7ca4f036abddff0d1d
-    new: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+  - ref: refs/heads/net-next
+    old: c5cc1c7614d808497de3f6539c47a408c343b803
+    new: 46796ccb2597d5c8f318eef0f471bcb472df8644
