@@ -1,91 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 10 Feb 2020 04:35:11 -0000
-Message-Id: <160435700100.22617.11864773418272260396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 10 Feb 2020 04:45:45 -0000
+Message-Id: <160435700108.22617.6420241341509762616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/64bit-for-linus
-    old: ed98b0ce14eceadaa4bc111c54f2dfcdf648e8aa
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/arm-soc-fixes-rc1
-    old: 06022e64290b7a811da87e1a777bff1615a4ff1b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/arm-soc-pmdomain
-    old: 67181919a3ffeae3c09835a0167daf134111287a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/arm64-for-linus
-    old: fb2632b287f7aa0e83300498e1556d5ed8da76cd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-arm64
-    old: ee10a0082d280b45c6d0e4fab8fdfdffb994ff51
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-cleanup
-    old: 7f95b72c9e12b7d188e362d20ed0a6507437b530
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-defconfig
-    old: 422a38070061a751c3a88564ea57a93fb0e055fb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-drivers
-    old: de87d5b8b5f67e19bad52895586275cc21f3be47
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-dt
-    old: bfc386af6a494eb48322a7aa5f6d42ac5b6269a5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-fixes
-    old: d1e977270c6434d093dda098214e0156ee72b979
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-for-linus
-    old: 8202692f41f384968de04a270a12743c84208a89
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-for-rc2
-    old: 30d54652f43b7fe83f314a49959ff2627291aeea
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-for-rc3
-    old: c3d57d432ce34521926895a07f38bdba108ec2e8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-for-rc4
-    old: 48f80c6b7b0a5aad40dd7b2e366fed280a90b958
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-for-rc5
-    old: 2deac077d586092b6f8033df24bded5a1847e312
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-for-rc6
-    old: 444628a1183125ecbf3f489031caae41b3134522
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-for-rc7
-    old: e5537b35335eced6e0737a3eae51231d333eac3b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-late
-    old: b3010ae06ef0cce1638ec077c03bf9d8f2f27203
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-multiplatform
-    old: 7e7251f7f3ed8a57f89e6397e3c7499b7a641fc6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/armsoc-soc
-    old: 846635ab1be49d07b74fc97fa70b085f2a08167c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/at91-cleanup-for-linus
-    old: 5e0835036f19a5af66374075d461cc16fffffd1d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/cleanup-for-linus
-    old: 81189a631d2f9fb59d31c6905b5ece47fa191f83
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/clk-v3.5
-    old: b5be666007674f404e896ea2dff11474bfd37fa1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/clk-v3.6
-    old: 801e569a00590cc88366cc79852796dc1649d715
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/defconfig-for-linus
-    old: 9b21b84b0db34037010839b72f28dc0b3dbb2b67
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/drivers-for-linus
-    old: e5ae3439ce55494b9751152371bb26605a95abc9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 478d5618b4087ade81cb56c1c5370db3c77e01c0
+    new: e59ee3da7b54add095e3189966a995d1d7df1839
