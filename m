@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Mon, 10 Feb 2020 17:49:21 -0000
-Message-Id: <160435701771.22617.10786058537625044983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 10 Feb 2020 17:52:27 -0000
+Message-Id: <160435701781.22617.16181328109649120359@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/gmsl/dev
-    old: 49b66691c62fe50981fb10b464e88353baabf01b
-    new: 93aef18a872beaf24093f699268e56a484e31f64
-  - ref: refs/heads/gmsl/platform
-    old: 3a696f9592ac019fe5cdad749ecd27273b9f1473
-    new: 1353121dc71b470eebcdac908ebae5902c83e793
+  - ref: refs/heads/hwmon-next
+    old: fd8bdb23b91876ac1e624337bb88dc1dcc21d67e
+    new: 2cef560d05dd1355fc612c9c9ad061337adc4d59
