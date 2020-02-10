@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Mon, 10 Feb 2020 19:15:55 -0000
-Message-Id: <160435702210.22617.7613438564239290427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 10 Feb 2020 19:15:58 -0000
+Message-Id: <160435702221.22617.1317211006296625959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/ib-chrome-platform-power-supply-cros-usbpd-notify
-    old: 6a4b17bb8ccdcb450b5461a70f69460aee960dab
-    new: f2437e48ac7ae0e99b8e76d88aaf24a9b2e6d3e2
+  - ref: refs/heads/usb-testing
+    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+    new: 1f9f5a8193e697ae5a1dfb619ee554f037526255
