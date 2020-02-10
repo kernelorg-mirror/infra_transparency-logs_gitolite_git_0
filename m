@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Mon, 10 Feb 2020 15:46:55 -0000
-Message-Id: <160435701477.22617.11878295272980212113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Mon, 10 Feb 2020 15:49:31 -0000
+Message-Id: <160435701487.22617.14887706451985501148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/next
-    old: cb5172d96d16df72db8b55146b0ec00bfd97f079
-    new: 70b3eeed49e8190d97139806f6fbaf8964306cdb
+  - ref: refs/heads/master
+    old: 322bf2d3446aabdaf5e8887775bd9ced80dbc0f0
+    new: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
