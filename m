@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 10 Feb 2020 23:21:50 -0000
-Message-Id: <160435702842.22617.2274318523831223272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse-dev
+Date: Mon, 10 Feb 2020 23:23:25 -0000
+Message-Id: <160435702850.22617.15647118484491632132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: lucvoo
+repo: pub/scm/devel/sparse/sparse-dev
 changes:
-  - ref: refs/heads/net-next
-    old: eb08d746fefff31248294f955625eec13d76effb
-    new: b3b48a51ee6ecb9e1f36c84d3f66698e719f5300
+  - ref: refs/heads/master
+    old: ffb24e18c9b83e5878ee9ca4513deb5de235e15c
+    new: 7e4a5b6fded1ff9b09da41900eb01a9f6749064b
