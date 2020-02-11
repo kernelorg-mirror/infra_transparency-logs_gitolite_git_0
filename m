@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 11 Feb 2020 01:09:56 -0000
-Message-Id: <160435702945.22617.12182556977591950840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Tue, 11 Feb 2020 01:34:30 -0000
+Message-Id: <160435702956.22617.10050039724497422230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
   - ref: refs/heads/master
-    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
-    new: 0a679e13ea30f85a1aef0669ee0c5a9fd7860b34
+    old: cc9d759cfd106b855ccf94b739cbb088a552a360
+    new: 29ebd0d94f1eee0e9d394668e8023c55e5d3b864
