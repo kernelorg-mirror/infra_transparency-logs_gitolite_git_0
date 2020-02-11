@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Tue, 11 Feb 2020 17:02:08 -0000
-Message-Id: <160435704036.22617.7392924608649172520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Tue, 11 Feb 2020 17:02:11 -0000
+Message-Id: <160435704044.22617.4005660760346628661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/heads/for-next/testing
-    old: 0ebd0485949a5b3588308ae70757bad86be38526
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 172aed2891338710d37f9145093121453196b5b3
+    new: ea55cc54be17c478e7307f8d4eb640988d7822f9
