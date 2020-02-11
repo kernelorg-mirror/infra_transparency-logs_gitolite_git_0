@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
-Date: Tue, 11 Feb 2020 13:41:50 -0000
-Message-Id: <160435703775.22617.3059726101940707114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Tue, 11 Feb 2020 13:42:00 -0000
+Message-Id: <160435703782.22617.14604093055605453108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/sev-es-client-v5.6-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 12f30df5e3e9037d01b41fa676867672c2e02519
+  - ref: refs/heads/master
+    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+    new: 0a679e13ea30f85a1aef0669ee0c5a9fd7860b34
