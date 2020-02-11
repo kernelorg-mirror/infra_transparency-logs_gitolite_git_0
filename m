@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Tue, 11 Feb 2020 01:34:33 -0000
-Message-Id: <160435702967.22617.15268813916288047118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 11 Feb 2020 01:44:36 -0000
+Message-Id: <160435702978.22617.615458119250063215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/tags/wt-2020-02-10
-    old: 0000000000000000000000000000000000000000
-    new: 230ae52535c4dc589bf857cd76728da788c4e068
+  - ref: refs/heads/next
+    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+    new: 3032e3a7c7e3ef4a9839ec99c60ffeed76830bf2
