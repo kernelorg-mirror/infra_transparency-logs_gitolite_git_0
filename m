@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 11 Feb 2020 20:08:39 -0000
-Message-Id: <160435704487.22617.8968538062257343191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
+Date: Tue, 11 Feb 2020 20:13:08 -0000
+Message-Id: <160435704495.22617.7178218692754530448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable
 changes:
-  - ref: refs/heads/pv_worktree
-    old: 40ac0dcf953cec2ca7bbf681d6c8ec8f29864d91
-    new: 04f52fbf256fa61a1f45223b57507214489283f2
+  - ref: refs/heads/linux-3.16.y
+    old: 96c609c50beac276b773ed3427c3aa8558ba3a35
+    new: 4f0eaca39dd14d3492f6bbdd02b9657a180e6c03
+  - ref: refs/heads/master
+    old: 96c609c50beac276b773ed3427c3aa8558ba3a35
+    new: 4f0eaca39dd14d3492f6bbdd02b9657a180e6c03
+  - ref: refs/tags/v3.16.82
+    old: 0000000000000000000000000000000000000000
+    new: d234c8122214b2aa6193d605fbc6df56a99b1a56
