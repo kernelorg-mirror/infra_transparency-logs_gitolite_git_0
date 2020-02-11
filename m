@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 11 Feb 2020 18:04:08 -0000
-Message-Id: <160435704169.22617.7622979638347936461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 11 Feb 2020 18:07:08 -0000
+Message-Id: <160435704176.22617.15219190287099138926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/topic/ccree-misc-v2
-    old: 0000000000000000000000000000000000000000
-    new: 40c9e76ae1586cf231b74065e9d513af5342a30e
+  - ref: refs/heads/master
+    old: 6992ca0dd017ebaa2bf8e9dcc49f1c3b7033b082
+    new: ec001be2a91bfa61dba0347677856410f82df0b4
