@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 11 Feb 2020 12:46:23 -0000
-Message-Id: <160435703740.22617.14488945038203967301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Tue, 11 Feb 2020 12:55:04 -0000
+Message-Id: <160435703751.22617.18029197995725102930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/heads/staging-next
-    old: 0e3ee7f10af9b3c6994c530048d5115d3c67c801
-    new: 36be4102b7da81cc9638307789ae81def3de4a3b
+  - ref: refs/heads/for-5.7
+    old: 0000000000000000000000000000000000000000
+    new: 5661dd95a2958634485bb1a53f90a6ab621d4b0c
