@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 11 Feb 2020 11:27:16 -0000
-Message-Id: <160435703370.22617.3324610743998472493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Tue, 11 Feb 2020 11:28:33 -0000
+Message-Id: <160435703378.22617.11793893763434320172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/heads/master
-    old: add94b11269d4cd0885e48af1386dd576c85c760
-    new: 978b5fc270e699d5f262ee7c147535c6f731ac9d
+  - ref: refs/heads/for-5.7-console-exit
+    old: 0000000000000000000000000000000000000000
+    new: ed31685c96e18f773ca11dd1a637974d62130673
