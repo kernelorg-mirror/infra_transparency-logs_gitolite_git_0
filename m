@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Tue, 11 Feb 2020 14:51:48 -0000
-Message-Id: <160435703861.22617.949932348385079351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 11 Feb 2020 15:31:32 -0000
+Message-Id: <160435703872.22617.16698859637016881730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 2bf0eb9b3b0d099b20b2c4736436b666d78b94d5
-    new: 30744a68626db6a0029aca9c646831c869c16d83
+  - ref: refs/heads/dev
+    old: de8211eb5de16e4097e815328a388f03910c596d
+    new: 06da3a469fef3d1bfbfc160259bdad57f0345d9b
