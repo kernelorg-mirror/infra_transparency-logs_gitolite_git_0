@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Wed, 12 Feb 2020 09:28:45 -0000
-Message-Id: <160435705099.22617.1720776277540513374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 12 Feb 2020 09:35:43 -0000
+Message-Id: <160435705106.22617.16790741742814450535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/rtc-next
-    old: f45719240700398b63a165f6b7f3fbab04f0b052
-    new: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+  - ref: refs/heads/cpu-latency-qos
+    old: 37aa9d6f91a55c3d13c8029a930d21c78e34588b
+    new: 43cf31aa55d0243e5b30074f438e3efc508db703
