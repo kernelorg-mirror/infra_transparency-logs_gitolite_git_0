@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 12 Feb 2020 13:47:15 -0000
-Message-Id: <160435705345.22617.15557334074297167114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/morse/linux
+Date: Wed, 12 Feb 2020 14:00:24 -0000
+Message-Id: <160435705354.22617.17963154421946796647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: morse
+repo: pub/scm/linux/kernel/git/morse/linux
 changes:
-  - ref: refs/heads/for-5.6/upstream-fixes
-    old: 84a4062632462c4320704fcdf8e99e89e94c0aba
-    new: 5c02c447eaeda29d3da121a2e17b97ccaf579b51
-  - ref: refs/heads/for-next
-    old: 803e73885ebd870cee09043dee3d6152cc88f95b
-    new: 86a9681ffc904472972fa0465231ab31ee59e051
+  - ref: refs/heads/mpam/snapshot/feb
+    old: 0000000000000000000000000000000000000000
+    new: 09999eac9c6a5fb54dcaf884429fb0a3677f8906
