@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Wed, 12 Feb 2020 16:35:32 -0000
-Message-Id: <160435705558.22617.18210596672959343735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 12 Feb 2020 16:41:14 -0000
+Message-Id: <160435705566.22617.8658776234270208051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: edec683e42126d2aa918010f38ba84e6d83edbea
-    new: 560dcf24ba0a716565a9f8552c271b687238b59a
+  - ref: refs/heads/gmsl/dev
+    old: 49bfda1fed2232cdf3209e9210694c3331d67318
+    new: 23d5f7680e9a8b14d36de350d0215c7531976651
+  - ref: refs/heads/gmsl/platform
+    old: a0bbebc3d355bc6e7a910754debc9d4722a9afce
+    new: 4098fd4e3417d255786885680260c5d8554ca6ed
