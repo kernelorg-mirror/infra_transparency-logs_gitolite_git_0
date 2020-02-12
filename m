@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Wed, 12 Feb 2020 22:58:14 -0000
-Message-Id: <160435706258.22617.10073826799518333809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Wed, 12 Feb 2020 22:58:34 -0000
+Message-Id: <160435706264.22617.12174043871605105220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/for-5.7
-    old: a49e4629b5edf1db856de05fbf1aae05502ef1af
-    new: 9bd5910d7f3db2f65be139d2679dd9daa4a3419a
-  - ref: refs/heads/for-next
-    old: a49e4629b5edf1db856de05fbf1aae05502ef1af
-    new: 9bd5910d7f3db2f65be139d2679dd9daa4a3419a
+  - ref: refs/heads/master
+    old: 5f9e832c137075045d15cd6899ab0505cfb2ca4b
+    new: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
