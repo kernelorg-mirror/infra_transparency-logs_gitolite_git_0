@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
-Date: Wed, 12 Feb 2020 10:18:05 -0000
-Message-Id: <160435705148.22617.6932742718240461870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 12 Feb 2020 10:31:25 -0000
+Message-Id: <160435705158.22617.14696905448350485415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: matthias.bgg
-repo: pub/scm/linux/kernel/git/matthias.bgg/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/v5.6-next/dts64
-    old: 6be021b1f00d11a420981d711adb2fa9b47c37b9
-    new: b568627307dfe1e4f6b0bd8c9a95550ac12351cd
+  - ref: refs/heads/gmsl/dev
+    old: 93aef18a872beaf24093f699268e56a484e31f64
+    new: 28aed9f4d6bd97f3071421a5dbe9dd92613d6662
+  - ref: refs/heads/gmsl/platform
+    old: 1353121dc71b470eebcdac908ebae5902c83e793
+    new: a0bbebc3d355bc6e7a910754debc9d4722a9afce
