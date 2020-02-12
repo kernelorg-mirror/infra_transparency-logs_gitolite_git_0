@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Wed, 12 Feb 2020 19:34:11 -0000
-Message-Id: <160435705837.22617.9583753019167810048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Wed, 12 Feb 2020 19:36:07 -0000
+Message-Id: <160435705844.22617.16156343787737052965@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/for-5.6
-    old: eb35e571066ebcb41888cc2dc06434a686a8110f
-    new: 48f667b8e9a5a23a1c2b6d84e28707afac01e062
+  - ref: refs/heads/master
+    old: 00516d13d4cfa56ce39da144db2dbf08b09b9357
+    new: b9287f2ac321ecac56eb51e6231f6579683dcdae
