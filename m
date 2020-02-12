@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 12 Feb 2020 20:04:41 -0000
-Message-Id: <160435705878.22617.7786634843685106882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Wed, 12 Feb 2020 20:05:44 -0000
+Message-Id: <160435705886.22617.7206579457001876212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/tty-linus
-    old: 3f4ef485be9d54040b695f32ec76d0f1ea50bbf3
-    new: 679aac5ead2f18d223554a52b543e1195e181811
+  - ref: refs/heads/master
+    old: 081f3618a795de7428a3a10e57c2952e028cfe0d
+    new: 0b2621d426ea53668db707df62650d1583bd744f
