@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 12 Feb 2020 22:40:31 -0000
-Message-Id: <160435706192.22617.3880476940235907961@gitolite.kernel.org>
+Date: Wed, 12 Feb 2020 22:41:19 -0000
+Message-Id: <160435706201.22617.2356139362159230562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,24 +11,12 @@ service: git-receive-pack
 user: mmind
 repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/v5.4-armsoc/dtsfixes
-    old: a9082575f8d09a3a55f300d04f46ef5243e99688
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v5.5-armsoc/dts32
-    old: bbf8f6fef71a02b297de532364b5217d34f01582
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v5.5-armsoc/dts64
-    old: 75aa567803b15e679432655badf95cd30b66b930
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v5.5-armsoc/dtsfixes
-    old: 3433bdf98d8e9dd923118577dc582216a143e60d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v5.5-clk/next
-    old: 3b0b4ebfd761943179fe03b107f66c72c3b5c8d4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v5.6-armsoc/dts32
-    old: 8039c828a6cba966c9bdfacebff21ff823a94617
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v5.6-armsoc/dts64
-    old: 62b5efc919b12c0effc6fd5720b6d5ddc1d1ee5f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: e79c16ada126fb69ad05e5c5d400f923ead7b75f
+    new: 152f9a049efc1c2bcd9ce3e3f365c0b610cd6944
+  - ref: refs/heads/v5.6-clk/fixes
+    old: 0000000000000000000000000000000000000000
+    new: ac787d915beb6dd0c3c8908bfe2d6fa6fc8b065f
+  - ref: refs/heads/v5.7-armsoc/dts64
+    old: 0000000000000000000000000000000000000000
+    new: dbb0a828e9ab5198bd0bb249f074d86910e123f6
