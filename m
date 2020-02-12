@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 12 Feb 2020 19:27:06 -0000
-Message-Id: <160435705831.22617.9896597050031103691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 12 Feb 2020 19:34:11 -0000
+Message-Id: <160435705837.22617.9583753019167810048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/next
-    old: c4c3fdc9c43b77f1b99c71d6edda8e20d00c3e2d
-    new: ead68df94d248c80fdbae220ae5425eb5af2e753
+  - ref: refs/heads/for-5.6
+    old: eb35e571066ebcb41888cc2dc06434a686a8110f
+    new: 48f667b8e9a5a23a1c2b6d84e28707afac01e062
