@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 13 Feb 2020 01:53:49 -0000
-Message-Id: <160435706511.22617.12206774926178173327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Thu, 13 Feb 2020 02:17:18 -0000
+Message-Id: <160435706518.22617.18302856581115010923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 9fa0504205d3e64f74e57b1186fe179274fd7226
-    new: 05566be6623d06caac96587d3ff1d6d782079bb9
+  - ref: refs/heads/libnvdimm-pending
+    old: d1d5082164506ccd894c2d8c6a961703b86cead7
+    new: 7bd03e293d7f5a46742f26b625ece4d5adb21c66
