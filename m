@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Thu, 13 Feb 2020 12:30:36 -0000
-Message-Id: <160435707048.22617.14853199260687427192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Thu, 13 Feb 2020 12:30:48 -0000
+Message-Id: <160435707059.22617.15999748681657851513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/for-5.6
-    old: c1c2ec890afb1d49d6b50004b721f7cbad0d35d8
-    new: 485a4974c87d4c8abea76c3a6e1af9fea680e2a6
+  - ref: refs/heads/edac-for-next
+    old: 5fc02a3b8f9f4719303a38c4166c0bfa9b169d3e
+    new: 4d59588c09f2a2daedad2a544d4d1b602ab3a8af
