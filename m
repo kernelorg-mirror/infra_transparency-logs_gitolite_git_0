@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Thu, 13 Feb 2020 14:24:02 -0000
-Message-Id: <160435707278.22617.3993911134425444397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
+Date: Thu, 13 Feb 2020 14:25:09 -0000
+Message-Id: <160435707288.22617.15534815303953636976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: joro
+repo: pub/scm/linux/kernel/git/joro/linux
 changes:
-  - ref: refs/heads/master
-    old: 5fd3712d0ea6d37a850cd9d323425f1378f180e8
-    new: 866bd1ef85a3ed09dc73826521cc16493285ec12
+  - ref: refs/heads/sev-es-client-v5.6-rc1
+    old: 12f30df5e3e9037d01b41fa676867672c2e02519
+    new: c4e912b6ad8a3783c5913ea783cb63a8dbb7cba3
