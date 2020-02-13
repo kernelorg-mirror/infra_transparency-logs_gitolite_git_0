@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 13 Feb 2020 14:15:58 -0000
-Message-Id: <160435707257.22617.11717166757464215076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Thu, 13 Feb 2020 14:22:04 -0000
+Message-Id: <160435707267.22617.5587990571510276101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/tags/arm64-fixes
-    old: 6913476ee93a655acd50f39e600747f28b9946c4
-    new: a477730a95deb3325bef8dc42fa3755517c1c342
+  - ref: refs/heads/master
+    old: 1f70c5f4e9abaf0864d4f15e62d1c2d2eb1e1bb4
+    new: 9100d530b67499352e2b7e0bc04bc090299b93c2
