@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 13 Feb 2020 15:54:30 -0000
-Message-Id: <160435707767.22617.3211706113905039067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Thu, 13 Feb 2020 16:05:47 -0000
+Message-Id: <160435707778.22617.11061494738217115041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/dev
-    old: 87a0ed1afbe3b17f057dd2f096deba6a524aa94f
-    new: 860b1b7edde9e9f699440de5b6ae91cdeb987708
+  - ref: refs/heads/pv_worktree
+    old: 7e0fa50cb3cfa9c6233338ef3d610d019b94a967
+    new: beafbe10d99688af7ed134c7c4cefe01af680206
