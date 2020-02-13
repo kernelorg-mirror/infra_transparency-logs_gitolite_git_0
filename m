@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 13 Feb 2020 22:38:48 -0000
-Message-Id: <160435708284.22617.7040852296151083331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Thu, 13 Feb 2020 22:49:41 -0000
+Message-Id: <160435708292.22617.6862496781932072250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/master
-    old: 0bf999f9c5e74c7ecf9dafb527146601e5c848b9
-    new: b19e8c68470385dd2c5440876591fddb02c8c402
+  - ref: refs/heads/omapdrm-dsi-drm-panel-5.6-rc1-wip
+    old: 0000000000000000000000000000000000000000
+    new: 463e206484cdb66533d499c46dc596a581e63d08
