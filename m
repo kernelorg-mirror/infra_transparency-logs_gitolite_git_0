@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 13 Feb 2020 11:42:30 -0000
-Message-Id: <160435707007.22617.589130207521991057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 13 Feb 2020 12:02:34 -0000
+Message-Id: <160435707018.22617.13047236374686728043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 55fe2ef33c658a1c0922ca161b136bb7171ac084
-    new: 367ea17aed2c7bca0c999693d1efb197408b7560
+  - ref: refs/tags/gpio-v5.6-2
+    old: 0000000000000000000000000000000000000000
+    new: c7eb8a1819b11d5665fd3e101012631f5aa10f37
