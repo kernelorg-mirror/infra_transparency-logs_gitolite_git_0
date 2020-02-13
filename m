@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 13 Feb 2020 09:18:17 -0000
-Message-Id: <160435706850.22617.6693760366980252279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 13 Feb 2020 09:42:51 -0000
+Message-Id: <160435706861.22617.18113539447382226696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: 1223965aa365bc7526caa3c44ac28613bcf0db2b
-    new: 2eebc058c941795593e9afb49249ef4aae32405d
+  - ref: refs/heads/gmsl/dev
+    old: c8565e17f863485e9003498e3546735212274119
+    new: 0e1446a10c8f66a6b6511fbbbdf7199d2df6d1aa
