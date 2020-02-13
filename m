@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 13 Feb 2020 10:37:31 -0000
-Message-Id: <160435706957.22617.7589580693650848680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Thu, 13 Feb 2020 11:01:08 -0000
+Message-Id: <160435706968.22617.2175911405162323826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/dev.2020.02.12a
+  - ref: refs/tags/usb-serial-5.6-rc2
     old: 0000000000000000000000000000000000000000
-    new: 35a305226917a71de1c060db96fed0520cf644d9
+    new: 6bfdc713d5c7e87c699cd95a9b0242a797eaa859
