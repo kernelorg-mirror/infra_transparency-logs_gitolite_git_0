@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 14 Feb 2020 13:48:44 -0000
-Message-Id: <160435709080.22617.9652857026215083979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Fri, 14 Feb 2020 13:51:44 -0000
+Message-Id: <160435709091.22617.10471685005031850186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/f32
-    old: 1a5900bcf669535b1a44e516a9b04a5ba2464a8d
-    new: 6e105f903809eeb97f8533f921a554d1b74a342e
-  - ref: refs/tags/kernel-5.6.0-0.rc1.git2.1.fc32
+  - ref: refs/heads/for_next_v5.7_socfpga_dts_v1
     old: 0000000000000000000000000000000000000000
-    new: 6e105f903809eeb97f8533f921a554d1b74a342e
+    new: ae0feb88430024938242cc657df48c0657e60bc3
