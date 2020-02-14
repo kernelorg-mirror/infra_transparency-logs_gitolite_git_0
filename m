@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Fri, 14 Feb 2020 13:51:44 -0000
-Message-Id: <160435709091.22617.10471685005031850186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Fri, 14 Feb 2020 13:53:11 -0000
+Message-Id: <160435709101.22617.7716880764167161813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/heads/for_next_v5.7_socfpga_dts_v1
-    old: 0000000000000000000000000000000000000000
-    new: ae0feb88430024938242cc657df48c0657e60bc3
+  - ref: refs/tags/sti-dt-for-5.7-round1
+    old: cd1755772b2f1fad8d7b438bd9a7eda79c918b61
+    new: 0000000000000000000000000000000000000000
