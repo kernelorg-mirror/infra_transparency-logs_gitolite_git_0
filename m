@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Fri, 14 Feb 2020 17:52:55 -0000
-Message-Id: <160435709563.22617.10709677246558564265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Fri, 14 Feb 2020 18:03:15 -0000
+Message-Id: <160435709572.22617.358514023647995114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: 1e29105b5ad71cd3ea4395833ba95e65200398de
-    new: 4e43a25e35d57a7378f2520b359d9bf03d9cc4b1
+  - ref: refs/heads/fsid_mappings
+    old: 3d4d7db3d57a8e3dc301417e1e6430925840bc28
+    new: ecff93e4790acb16dc85b6946294184d46007db8
