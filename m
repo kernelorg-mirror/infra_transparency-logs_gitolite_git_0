@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Fri, 14 Feb 2020 15:08:35 -0000
-Message-Id: <160435709289.22617.6546872609574212471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Fri, 14 Feb 2020 15:22:24 -0000
+Message-Id: <160435709297.22617.1483216439885118256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/arch/nohz
-    old: 0000000000000000000000000000000000000000
-    new: 92502ebbf06ac37858694ed8f9d16fdb13ed0fe3
+  - ref: refs/heads/master
+    old: c20c8cbd3a17af578def16e9f7535dc586615822
+    new: 596c7c031fed9b51589eb38c157a75213dc692ed
