@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 15 Feb 2020 19:00:06 -0000
-Message-Id: <160435711230.22617.9945025808416248389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Sat, 15 Feb 2020 19:23:18 -0000
+Message-Id: <160435711238.22617.4372080217848846939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/testing
-    old: 4a4484f55135a416f6168e999e3a3840fb65a82f
-    new: ef721f502cc01525ee78a005d6e801f5eedfc122
+  - ref: refs/heads/master
+    old: e7709bbc1c4712f2ddfc6e6f42892928a8a03782
+    new: c75e832067cc14bc1d5ecb2cb21fdfe47ab5d9e5
