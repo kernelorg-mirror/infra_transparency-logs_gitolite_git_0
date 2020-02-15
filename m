@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/morgan/libcap
-Date: Sat, 15 Feb 2020 20:52:34 -0000
-Message-Id: <160435711300.22617.11117329530188616512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sat, 15 Feb 2020 21:00:49 -0000
+Message-Id: <160435711309.22617.18007295479755695629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/linux/kernel/git/morgan/libcap
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: be92eaacb73faace76f048dc1b2555578caa843b
-    new: 13227f9b2f2b2f222e8022e19bd46db6f6f898c6
+    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+    new: 829e6944699530c47739b5ef091f8137526c1494
