@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 15 Feb 2020 17:47:07 -0000
-Message-Id: <160435711157.22617.18431784243427497619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sat, 15 Feb 2020 18:32:21 -0000
+Message-Id: <160435711167.22617.10361539287708634773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/hwmon-for-v5.6-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 88981fbbd218f576be4f68ef7010353db1a5a515
+  - ref: refs/heads/master
+    old: 5babd423e5c3a960179a168c6ce46696d34bea9b
+    new: 1524499483a3678951c0e3059b158836398c4e9b
