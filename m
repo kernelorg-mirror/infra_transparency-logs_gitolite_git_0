@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Sat, 15 Feb 2020 22:06:45 -0000
-Message-Id: <160435711363.22617.13635327098951683755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Sat, 15 Feb 2020 22:42:50 -0000
+Message-Id: <160435711374.22617.11262040870962703839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/sched-lbnuma-rewrite-v3r1
-    old: 0000000000000000000000000000000000000000
-    new: ebc81b501b1800eadd77defb281b0b6b3de31b01
+  - ref: refs/heads/mips-fixes
+    old: bbcc5672b0063b0e9d65dc8787a4f09c3b5bb5cc
+    new: bef8e2dfceed6daeb6ca3e8d33f9c9d43b926580
