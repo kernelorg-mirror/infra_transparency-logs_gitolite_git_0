@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Sat, 15 Feb 2020 18:38:59 -0000
-Message-Id: <160435711206.22617.10160560222687269864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 15 Feb 2020 18:39:34 -0000
+Message-Id: <160435711217.22617.3243043798358083509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: 20d9404b5051ccb53ead8ba961cb1dac2abc0121
-    new: 6dd275f3973490deaebe49f98bd9e60a7ce8cc63
+  - ref: refs/heads/master
+    old: 2019fc96af228b412bdb2e8e0ad4b1fc12046a51
+    new: 829e6944699530c47739b5ef091f8137526c1494
