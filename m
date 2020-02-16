@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Sun, 16 Feb 2020 23:58:18 -0000
-Message-Id: <160435711952.22617.3148129413831046703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Sun, 16 Feb 2020 23:59:49 -0000
+Message-Id: <160435711958.22617.9332562417062150109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/omapdrm-dsi-drm-panel-5.6-rc1-wip
-    old: ac969247819052eb8def56fc8707569c5407aaa6
-    new: 6003fa86e7e912594a5a46ab0ba1fa80890d782b
+  - ref: refs/heads/fsid_mappings
+    old: fb1e68e5281ece08ad075d8bd35f0a4e5241e781
+    new: 53a9fac954b3232420212f4b66a01f0fea1e3574
