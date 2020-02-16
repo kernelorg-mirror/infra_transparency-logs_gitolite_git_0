@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sun, 16 Feb 2020 00:50:02 -0000
-Message-Id: <160435711384.22617.3348595243023709415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 16 Feb 2020 01:17:05 -0000
+Message-Id: <160435711394.22617.9490355260843878486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/io_uring-task-poll
-    old: 9764acbc423fc2d6792cd0d6840265c3bc2002a7
-    new: aa78177468acac0675c45b44330ebb0b58c0a159
+  - ref: refs/heads/master
+    old: b719ae070ee2371c37d846616ef7453ec6811990
+    new: db70e26e33eef1b148ca1c9f50de92203ec7e82e
