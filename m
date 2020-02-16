@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Sun, 16 Feb 2020 13:18:30 -0000
-Message-Id: <160435711577.22617.17348605563062987475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Sun, 16 Feb 2020 13:50:56 -0000
+Message-Id: <160435711591.22617.1533970193308393928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/tags/for-5.6-rc1-tag
-    old: 0000000000000000000000000000000000000000
-    new: 3579e9fee483311ff53fe4dbd648ceb687fa0f88
+  - ref: refs/heads/fsid_mappings
+    old: ecff93e4790acb16dc85b6946294184d46007db8
+    new: 72a83621c5b465e9f536562abae051c8cb411083
