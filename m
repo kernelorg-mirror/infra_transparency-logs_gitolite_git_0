@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sun, 16 Feb 2020 03:51:56 -0000
-Message-Id: <160435711450.22617.848759254790825662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Sun, 16 Feb 2020 08:13:15 -0000
+Message-Id: <160435711460.22617.14625145983399156474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/dev
-    old: b36df1fc540bcd0854cf96db0dd16473517f8da8
-    new: 163cebf16e83ee2e6494976e396ab1a8f8aa9b17
+  - ref: refs/tags/edac_urgent_for_5.6
+    old: 0000000000000000000000000000000000000000
+    new: c27a4e1e1d31b93bc694d6a99f41054620d3bd8f
