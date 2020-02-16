@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Sun, 16 Feb 2020 08:13:15 -0000
-Message-Id: <160435711460.22617.14625145983399156474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
+Date: Sun, 16 Feb 2020 08:19:14 -0000
+Message-Id: <160435711470.22617.17517904447152135244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+user: rppt
+repo: pub/scm/linux/kernel/git/rppt/linux
 changes:
-  - ref: refs/tags/edac_urgent_for_5.6
-    old: 0000000000000000000000000000000000000000
-    new: c27a4e1e1d31b93bc694d6a99f41054620d3bd8f
+  - ref: refs/heads/pt-cleanups/5level-fixup
+    old: 04ae2a603635b8a3226b02ac791654137fcc934a
+    new: 20daeb5149cadb7a9d6cd160f2b8e71f2e983b59
