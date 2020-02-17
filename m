@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Mon, 17 Feb 2020 17:04:42 -0000
-Message-Id: <160435713205.22617.3150334037070315144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 17 Feb 2020 17:13:09 -0000
+Message-Id: <160435713212.22617.249116074774984650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gor
-repo: pub/scm/linux/kernel/git/s390/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/features
-    old: 11a48a5a18c63fd7621bb050228cebf13566e4d8
-    new: c4f762ff6b7766e0053e39d1d87d599384288048
+  - ref: refs/heads/dev
+    old: 163cebf16e83ee2e6494976e396ab1a8f8aa9b17
+    new: 2de7463235f0d7f2966b7963d57145d919f981d1
+  - ref: refs/heads/dev.2020.02.15b
+    old: 0000000000000000000000000000000000000000
+    new: 163cebf16e83ee2e6494976e396ab1a8f8aa9b17
