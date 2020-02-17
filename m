@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Mon, 17 Feb 2020 22:25:52 -0000
-Message-Id: <160435713810.22617.15706896941623141837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Mon, 17 Feb 2020 22:31:12 -0000
+Message-Id: <160435713816.22617.15488149763303300383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/pending-fixes
-    old: 98fb8f80927f8f95c1022542f50c1f15176e8316
-    new: 226120ff0d2b9cfe8e978856507694c1f294609a
+  - ref: refs/heads/master
+    old: 3e07df430c2b4ffe003085a0b3e6b0b041187632
+    new: bd706ff8ea2b6e2d3f21f0863b2fc42f860f8ba2
