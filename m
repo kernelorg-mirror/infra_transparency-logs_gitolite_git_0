@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Mon, 17 Feb 2020 02:57:33 -0000
-Message-Id: <160435712082.22617.12071868720886708527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 17 Feb 2020 03:14:55 -0000
+Message-Id: <160435712089.22617.12868826128123668519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: 44bfa9c5e5f06c72540273813e4c66beb5a8c213
-    new: 4e867c9a50ff1a07ed0b86c3b1c8bc773933d728
+  - ref: refs/heads/fsid_mappings
+    old: 8762d0c02c586965efb464ccfdae7cc5ae449097
+    new: 0a9dc5fc706514d5cb5c5ca1cdacaf4e24e76165
