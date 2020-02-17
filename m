@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 17 Feb 2020 00:55:57 -0000
-Message-Id: <160435712017.22617.5109821654314539390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 17 Feb 2020 01:11:24 -0000
+Message-Id: <160435712024.22617.13658434587807658209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/fsid_mappings
-    old: 546e1c5150e15f9a4f0fb855016736af15816149
-    new: 5ef6fc6ed9492555b1f2b6d4d01429f5ccf73e71
+  - ref: refs/heads/droid4-pending-v5.6
+    old: 0000000000000000000000000000000000000000
+    new: 452d2b5d4c95e59b33378937b28cf9fc27b4d687
