@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 17 Feb 2020 22:03:39 -0000
-Message-Id: <160435713672.22617.16410996581417353537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 17 Feb 2020 22:03:44 -0000
+Message-Id: <160435713679.22617.15943190827359543785@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/fsid_mappings
-    old: e636ba7e406d2acbf9e2b3960fd17822ac66c82b
-    new: 8b195f5c3cb33093d0573a4c393c799244de2b13
+  - ref: refs/heads/for-5.6
+    old: 8f486296459c084b106d907414540301bd9485fd
+    new: 96781fd941b39e1f78098009344ebcd7af861c67
+  - ref: refs/heads/for-5.7
+    old: 3cd23f021e2e5f3350125abcb39f12430df87d06
+    new: 0247142233239dc235f8239aab5c7991250d4e66
