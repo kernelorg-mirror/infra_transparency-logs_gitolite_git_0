@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 17 Feb 2020 09:52:54 -0000
-Message-Id: <160435712424.22617.4078750245069810728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
+Date: Mon, 17 Feb 2020 10:03:13 -0000
+Message-Id: <160435712432.22617.2291995415585970003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: matthias.bgg
+repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
-  - ref: refs/heads/next
-    old: eb934961684e3668a6867b07b2262da74020e158
-    new: cb68963766436aa4a2392a3364947fe6d9220d07
+  - ref: refs/heads/v5.6-next/dts64
+    old: b568627307dfe1e4f6b0bd8c9a95550ac12351cd
+    new: a39f842541038e20063fc880652153c0d93a95bf
