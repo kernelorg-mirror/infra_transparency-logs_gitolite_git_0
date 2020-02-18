@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Tue, 18 Feb 2020 20:18:28 -0000
-Message-Id: <160435715208.22617.49840820567031587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Tue, 18 Feb 2020 20:30:25 -0000
+Message-Id: <160435715215.22617.6395269415316720230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/ceph-async-dirops
-    old: 6e66b2f3f7ffecdc4a071e644fcd208127054468
-    new: 50a2b4c22dc0f35fcc990a9224d58d14fb4fdc71
+  - ref: refs/heads/master
+    old: b182a66792feb706c62e50c31db8546ca4ff168e
+    new: 272bb0e9e8cdc76e04baeefa0cd43019daa0841b
