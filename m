@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Tue, 18 Feb 2020 12:14:34 -0000
-Message-Id: <160435714557.22617.7379675640441248060@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 18 Feb 2020 12:39:54 -0000
+Message-Id: <160435714565.22617.5340361082687146961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/thunderbolt-fix-for-v5.6-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 457bbcbd5666eb16c28561eb0d3af859ef18ea71
+  - ref: refs/heads/for-linus
+    old: 44eeb081b8630bb3ad3cd381d1ae1831463e48bb
+    new: 385536090b18534967b1073d0f18b5b86d793c30
+  - ref: refs/heads/master
+    old: d1c1f2fdc21cab2b0fd9f5ae621ef22a344bcda5
+    new: 23b636ae105d189e05f1551647bccbb0f2673b82
