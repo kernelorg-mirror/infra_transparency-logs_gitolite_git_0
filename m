@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Tue, 18 Feb 2020 22:14:56 -0000
-Message-Id: <160435715591.22617.15190507279115644841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+Date: Tue, 18 Feb 2020 22:34:32 -0000
+Message-Id: <160435715601.22617.1730616204155957209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
 changes:
-  - ref: refs/heads/next
-    old: 8ed84817de7b3188e4bc9734d1f56eeaa0471086
-    new: 9aac8627f377eca06d696d5a00a8e0a0ea01260d
+  - ref: refs/heads/linux-5.4.y
+    old: c26ed7f33f2651db25ab28c5744468925d270424
+    new: 25f320730ceda4b2e12e41206f076fd14eeb147e
+  - ref: refs/tags/5.5-rc1-5.4-fs
+    old: 0000000000000000000000000000000000000000
+    new: 25f320730ceda4b2e12e41206f076fd14eeb147e
