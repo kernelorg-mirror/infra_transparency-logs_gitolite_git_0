@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 18 Feb 2020 08:11:29 -0000
-Message-Id: <160435714177.22617.7060046204283657733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 18 Feb 2020 08:11:58 -0000
+Message-Id: <160435714185.22617.540154235916238876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: a655e2b107d463ce2745188ce050d07daed09a71
-    new: cc5049ae4d457194796f854eb2e38b9727ad8c2d
-  - ref: refs/heads/master
-    old: 608f7127f5385b66f544b56ce60290018685394c
-    new: c9c400ca3a3695432cec430d6091625d09483c7c
+  - ref: refs/heads/pv_worktree
+    old: b9774d5071eeb07fddf211ee3db162a1aea0ecf4
+    new: a70858998b1ef40774d360e7924b19e2df7ba69e
