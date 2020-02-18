@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Tue, 18 Feb 2020 16:28:05 -0000
-Message-Id: <160435714835.22617.6664146133390232498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 18 Feb 2020 16:39:54 -0000
+Message-Id: <160435714843.22617.11608561348172457463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/edac-for-next
-    old: 4aa92c86463273b673e4170c60cb78e2625781eb
-    new: 3f47fb9a4420ff1ad0a4af31cd044307b138dc92
+  - ref: refs/heads/arm32-efi-cache-ops
+    old: 7e78a0ca7970b3c8e2aa752942b058077c299b9d
+    new: eea8ff5607344798b450fbe03bf31e1af9e96da2
