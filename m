@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Tue, 18 Feb 2020 20:07:37 -0000
-Message-Id: <160435715189.22617.12740119815297681154@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Tue, 18 Feb 2020 20:10:50 -0000
+Message-Id: <160435715199.22617.7569414699195734341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/fixes
-    old: d0cb50185ae942b03c4327be322055d622dc79f6
-    new: bf4498ad3f9a0f7202cf90e52b5ce9bb31700b91
+  - ref: refs/heads/socfpga_defconfig_for_v5.7
+    old: 5d7f4afe5bd8178ab0be86abe3eff81b8b9425ed
+    new: 358e73d7f244a21a6f20ad368bf9d856e72fea97
