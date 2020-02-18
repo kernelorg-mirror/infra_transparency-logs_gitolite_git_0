@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
-Date: Tue, 18 Feb 2020 23:23:17 -0000
-Message-Id: <160435715723.22617.12203815628666123013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Tue, 18 Feb 2020 23:39:09 -0000
+Message-Id: <160435715732.22617.14454856023374912707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/fs/fscrypt/fscrypt
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/tags/fscrypt-casefold-v7
-    old: 0000000000000000000000000000000000000000
-    new: 46696cca75379d26ce9d5bcd2117bf1d67e3a293
+  - ref: refs/heads/next
+    old: 84f371938735be9bb5f713bf3151fb89d8b6c174
+    new: 5443430072abe87e1538db014ca59b32b7337ecc
