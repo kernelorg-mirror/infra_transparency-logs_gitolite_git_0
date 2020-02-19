@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Wed, 19 Feb 2020 18:31:00 -0000
-Message-Id: <160435716791.22617.2133225235071529694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Wed, 19 Feb 2020 18:31:53 -0000
+Message-Id: <160435716801.22617.1429301366866451679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: paulburton
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/master
-    old: 9facfdb5467382a21fc0bd4211ced26c06f28832
-    new: 7c8c1697c79d3905965f12cb1408e8c6274ac5c1
+  - ref: refs/heads/mips-fixes
+    old: bef8e2dfceed6daeb6ca3e8d33f9c9d43b926580
+    new: 72cf3b3df423c1bbd8fa1056fed009d3a260f8a9
