@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Wed, 19 Feb 2020 17:31:24 -0000
-Message-Id: <160435716712.22617.8312573566540850800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 19 Feb 2020 17:31:55 -0000
+Message-Id: <160435716722.22617.10912039773087981723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/next
-    old: 9d3a166dd10089444ad7bf3248ee707160725f3d
-    new: 651ae64cd74effce5f52df0fb77852f3d70577c1
+  - ref: refs/heads/misc-next
+    old: a5152c00d4f81d719f2468cbb08cdb0abae06e7b
+    new: 73e8707c70884110b92de751716c9d4839ea8ebd
