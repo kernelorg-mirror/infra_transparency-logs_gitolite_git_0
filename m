@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Wed, 19 Feb 2020 12:09:09 -0000
-Message-Id: <160435716461.22617.14812435220831169116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Wed, 19 Feb 2020 12:31:52 -0000
+Message-Id: <160435716470.22617.12105625704442728511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/pv_worktree
-    old: a1b0d430fc886b00d78eaf6c2c4384ac0c06b7d6
-    new: 9c3474a1ca2362de7016f6e13d37ae0eba7ac392
+  - ref: refs/heads/master
+    old: 6f89735800fe3af761104defdb81b50b6d6402f0
+    new: 1168a90edad89315716b5e052d90cca6fc1efc6e
