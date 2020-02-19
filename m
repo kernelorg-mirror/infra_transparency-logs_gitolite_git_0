@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Wed, 19 Feb 2020 08:37:37 -0000
-Message-Id: <160435716051.22617.7977812082897508948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 19 Feb 2020 08:56:40 -0000
+Message-Id: <160435716058.22617.5080939690637224755@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 6f1cd2edf1b1c0531131b1d786de090ae64cf5f8
-    new: 551e48e41206aac10f164e06eabc40254793aa3e
+  - ref: refs/heads/fixes
+    old: 2227ab4216cd4d56619733bcfaee7e6943cdc9aa
+    new: 8390318c04bb24cc4d41ac03e009b0748882f99f
