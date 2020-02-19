@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Wed, 19 Feb 2020 08:37:00 -0000
-Message-Id: <160435716043.22617.15397279726658465818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Wed, 19 Feb 2020 08:37:37 -0000
+Message-Id: <160435716051.22617.7977812082897508948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/testing
-    old: 92df9f8a745ee9b8cc250514272345cb2e74e7ef
-    new: a4c278d1bee1e2add3f12705401c1c5e6470f291
+  - ref: refs/heads/android-3.18-preview
+    old: 6f1cd2edf1b1c0531131b1d786de090ae64cf5f8
+    new: 551e48e41206aac10f164e06eabc40254793aa3e
