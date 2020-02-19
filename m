@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 19 Feb 2020 13:05:10 -0000
-Message-Id: <160435716554.22617.17885381409883140116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Wed, 19 Feb 2020 13:49:15 -0000
+Message-Id: <160435716562.22617.6939276925121621504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: 124c17c7897c6af558ef164a7430ae3844c71a04
-    new: df272d2a99491808bb1a00fe5a822c8a7b3c1823
-  - ref: refs/heads/queue-rc
-    old: 5cc01133eefde1f5853153571c21d389a47ac670
-    new: 553de8a816e7920bcdeff10b4355a424e30ad5d2
+  - ref: refs/heads/for-kernelci
+    old: 74a44bed8d93782affb707a33469bda7052b4207
+    new: 374fdad4b2d86555c2ddc0072d3937950784ee90
+  - ref: refs/heads/for-next/fixes
+    old: d91771848f0ae2eec250a9345926a1a3558fa943
+    new: 374fdad4b2d86555c2ddc0072d3937950784ee90
