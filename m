@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 19 Feb 2020 11:17:42 -0000
-Message-Id: <160435716360.22617.18313526585176400627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsaenz/linux-rpi
+Date: Wed, 19 Feb 2020 11:18:38 -0000
+Message-Id: <160435716375.22617.9674328376082120715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: nsaenz
+repo: pub/scm/linux/kernel/git/nsaenz/linux-rpi
 changes:
-  - ref: refs/tags/v5.6-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f955178516c014cb4e40b6ce10f227fa0a6c2ae2
+  - ref: refs/heads/for-next
+    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+    new: ec3d259408cee162596d61bb9e1f01ba2e0c3165
