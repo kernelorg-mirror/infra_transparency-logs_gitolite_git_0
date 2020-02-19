@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Wed, 19 Feb 2020 00:54:14 -0000
-Message-Id: <160435715859.22617.8878953238341296013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 19 Feb 2020 00:58:01 -0000
+Message-Id: <160435715867.22617.10057883110759568303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/ci-for-usb-next
-    old: 4d6141288c33b73027260e73df262464cbe1fd0d
-    new: b57a368efde6b2980606169cdcaa1c4101adffe0
+  - ref: refs/heads/rcu/next
+    old: 756b5aea6df6d769a346d4b55cc66707b2d607a9
+    new: 35bc02b04a041f32470ae6d959c549bcce8483db
