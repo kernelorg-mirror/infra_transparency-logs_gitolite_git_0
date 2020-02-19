@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 19 Feb 2020 06:14:13 -0000
-Message-Id: <160435716003.22617.16610677645805255818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Wed, 19 Feb 2020 07:14:06 -0000
+Message-Id: <160435716011.22617.4434864357477430383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/devfreq-next
-    old: a454401a57ed929d81e0be92adaa9d215398a5b5
-    new: 46dbfe265841a05ffb6812f01b97dc0591b74243
+  - ref: refs/heads/mlx5-next
+    old: d8fab4815a371e8013e1a769c31da1bcaf618b01
+    new: 339ffae598ed74a0220a92c9b8d1cecb2e9a0dc8
