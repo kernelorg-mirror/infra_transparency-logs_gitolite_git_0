@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 20 Feb 2020 15:03:31 -0000
-Message-Id: <160435718482.22617.13656404279372640467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Thu, 20 Feb 2020 15:08:22 -0000
+Message-Id: <160435718490.22617.2351301984008944281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/omap-for-v5.6/droid4-lcd-fix
-    old: 0000000000000000000000000000000000000000
-    new: 10dc62d0ae4167770e9ab150fc1ab55baa82e010
+  - ref: refs/heads/arch/nohz
+    old: 92502ebbf06ac37858694ed8f9d16fdb13ed0fe3
+    new: 320a4fc2d1b0c2314342dfdd3348270f126196a4
