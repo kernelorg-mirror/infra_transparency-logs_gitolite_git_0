@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 20 Feb 2020 19:04:41 -0000
-Message-Id: <160435718760.22617.7831857532621858440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Thu, 20 Feb 2020 19:37:22 -0000
+Message-Id: <160435718771.22617.9346344255597721108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: 500897804a369358f4d27356787dcf9b33527fd7
-    new: 5327644614a18f5d0ff845844a4e9976210b3d8d
+  - ref: refs/heads/rtm_newlink_device_ownership_v4
+    old: 0000000000000000000000000000000000000000
+    new: 113e814834a0ddc3dc49d582ddf7a3cb2c73d357
