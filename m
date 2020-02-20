@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 20 Feb 2020 05:02:43 -0000
-Message-Id: <160435717875.22617.14047786381966195809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 20 Feb 2020 05:12:03 -0000
+Message-Id: <160435717889.22617.33150437051885991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/droid4-pending-v5.4
-    old: 1a64f00ebc0a9588bb0e88d249a6738a3ef4f9ab
-    new: 42b5d26fc4f529e5732b325ebf1803cc499f8ac7
+  - ref: refs/heads/misc
+    old: 145e5a8a5cbd0c608dfe653c92edb70a580bdbf6
+    new: b417107a659e9745f9ff905196ddff70cbe4eaa7
