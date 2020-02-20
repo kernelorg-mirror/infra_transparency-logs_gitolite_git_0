@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 20 Feb 2020 21:50:01 -0000
-Message-Id: <160435718932.22617.17032191717593048409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Thu, 20 Feb 2020 21:55:27 -0000
+Message-Id: <160435718939.22617.5789643333336595009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/io_uring-task-poll
-    old: b05e68cf892f4cbf2f81eff30999e93a0c532b77
-    new: 61671ba6512d9dc65f6ca96e0f92b520eec4b64b
+  - ref: refs/heads/next
+    old: 0465cf0a8c3ac4900c2c416136c2d96617339573
+    new: f4fa75106614fe53230d2ff913c3fb6ac37a0544
