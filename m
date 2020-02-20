@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 20 Feb 2020 17:27:15 -0000
-Message-Id: <160435718642.22617.5488431648264703926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 20 Feb 2020 17:38:47 -0000
+Message-Id: <160435718649.22617.10905295224002496993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/sunxi/dt-for-5.7
-    old: 4c2bc78fe9d1c9aecc8a777221e3eb9d067987a8
-    new: 564c4815074291c40a584b1b05da3732beac990c
-  - ref: refs/heads/sunxi/for-next
-    old: 8033917515c7f036a5dcc54720cd2a358c5e16db
-    new: 766f0641aba8eed3f02e5628e119d9acf3c7f414
+  - ref: refs/heads/wip/jgg-for-next
+    old: 52c5e9e7497b728b53a84cbd5873c4b707d10d55
+    new: 5b361328ca649534d721e4eae20c96ccbe702ce7
