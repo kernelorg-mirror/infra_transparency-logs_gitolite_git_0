@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
-Date: Thu, 20 Feb 2020 22:06:59 -0000
-Message-Id: <160435718953.22617.15042550712956853468@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Thu, 20 Feb 2020 22:17:28 -0000
+Message-Id: <160435718960.22617.12132302523929462753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/utils/kernel/ndctl/ndctl
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/heads/pending
-    old: 93ce38e0f1ccaec8f4697118b27c60109bef2db1
-    new: 15517a16151fb38fa4833e4740bd4b8e9866b817
+  - ref: refs/heads/master
+    old: 54fc46db01c66eaa85bd7f16a658cd15006936dc
+    new: 43d52c9d6d8ce4699f4457733f3dd6f29b1515e8
