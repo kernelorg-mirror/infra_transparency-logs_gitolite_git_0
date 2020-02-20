@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 20 Feb 2020 12:45:00 -0000
-Message-Id: <160435718308.22617.12534904330946951226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Thu, 20 Feb 2020 12:48:43 -0000
+Message-Id: <160435718319.22617.12297835443218501005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/tty-next
-    old: 143c02c88d6d3fd725257c3941bf37ee78258741
-    new: c50704bdef9b22551328a25ccacd61c1df700a57
+  - ref: refs/tags/phy-for-5.6-rc
+    old: 0000000000000000000000000000000000000000
+    new: ee64a42dd2b49342df6733464aac049788c8ddad
