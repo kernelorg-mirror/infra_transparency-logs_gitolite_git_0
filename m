@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Thu, 20 Feb 2020 23:44:00 -0000
-Message-Id: <160435719081.22617.14626197497569038557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Thu, 20 Feb 2020 23:59:48 -0000
+Message-Id: <160435719092.22617.10167332188124538560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/perf/cgroup-v5
-    old: 0000000000000000000000000000000000000000
-    new: d2e0a4791fcce7779374a782bf4b2e08118e8db6
+  - ref: refs/heads/master
+    old: 2e92a2d0e450740ebe7e7a816162327ad1fde94b
+    new: 5f9721a2d119b7e1ebc9d53a5e3c47268481e358
