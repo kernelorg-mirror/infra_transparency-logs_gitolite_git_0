@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
-Date: Fri, 21 Feb 2020 17:02:10 -0000
-Message-Id: <160435720438.22617.15071940233644987285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+Date: Fri, 21 Feb 2020 17:04:05 -0000
+Message-Id: <160435720448.22617.12204279999567300124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/fs/fscrypt/fscrypt
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
 changes:
-  - ref: refs/tags/inline-encryption-v7
-    old: 0000000000000000000000000000000000000000
-    new: e2a886cbde4e86d77725c8811b7e775541a5d453
+  - ref: refs/heads/master
+    old: c0e9470b74446dfdc17b08283ddc71e059d9d6fb
+    new: 3d5c57c98d85fbbb20b72d9b42759ae85761a61f
