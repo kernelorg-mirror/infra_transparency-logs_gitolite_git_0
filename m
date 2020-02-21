@@ -1,49 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
-Date: Fri, 21 Feb 2020 19:10:31 -0000
-Message-Id: <160435720579.22617.5081911056816347593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 21 Feb 2020 19:10:49 -0000
+Message-Id: <160435720589.22617.12290565563921207275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/staging
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/vmwgfx
-    old: 0000000000000000000000000000000000000000
-    new: 38982701c9640b73f671d0e4fc1c295340ca68cd
-  - ref: refs/tags/core-core-2020-01-28
-    old: 0000000000000000000000000000000000000000
-    new: 056b15386a5374c87344bf78dc98d3c7808610a3
-  - ref: refs/tags/core-debugobjects-2020-01-28
-    old: 0000000000000000000000000000000000000000
-    new: 8073b6b0a4856003af9db727d885a266e047da34
-  - ref: refs/tags/irq-core-2020-01-28
-    old: 0000000000000000000000000000000000000000
-    new: 503334a68df39057d19321da6d0d3d16f1aa887d
-  - ref: refs/tags/smp-core-2020-01-28
-    old: 0000000000000000000000000000000000000000
-    new: 09d22355609364996f3f715fba603f1f6a87a838
-  - ref: refs/tags/timers-core-2020-01-27
-    old: 0000000000000000000000000000000000000000
-    new: 02ca98c99eab274f3c9d0b0ec7c4528f819c8748
-  - ref: refs/tags/timers-urgent-2020-01-27
-    old: 0000000000000000000000000000000000000000
-    new: 93c8497d637108878d7aa3efc677e82b39e33d33
-  - ref: refs/tags/v5.5
-    old: 0000000000000000000000000000000000000000
-    new: 4e3112a240ba9986cc3f67a6880da6529a955006
-  - ref: refs/tags/v5.5-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 2bf590c16af975a0132e4a90967807d538cdc7de
-  - ref: refs/tags/v5.6-rc1
-    old: 0000000000000000000000000000000000000000
-    new: ec001be2a91bfa61dba0347677856410f82df0b4
-  - ref: refs/tags/v5.6-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f955178516c014cb4e40b6ce10f227fa0a6c2ae2
-  - ref: refs/tags/x86-pti-2020-01-28
-    old: 0000000000000000000000000000000000000000
-    new: 85d67fb52a251a9af8cb3fdc91761e2b16b62d46
+  - ref: refs/heads/net-next-mlx5
+    old: 86e529b6598eb30ec3dce11aa21bc767564146c6
+    new: 70ecd7d0860a69deea61e6c7daba0bb1fd242bcb
