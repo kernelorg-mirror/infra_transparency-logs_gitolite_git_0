@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 21 Feb 2020 14:21:36 -0000
-Message-Id: <160435720159.22617.5735171655690366166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 21 Feb 2020 14:21:32 -0000
+Message-Id: <160435720166.22617.10839444422532035122@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/for-linus
-    old: d998a66d05696956f8a201d310b2ae66e9a4034d
-    new: 5485e257b2a787af436a25f3946bbf50486e01e0
-  - ref: refs/heads/for-next
-    old: 3d5806f520b10af388b4afcc44385d691fef2b5f
-    new: 697175b4b68039b58ca259daa536bb608dc42e36
+  - ref: refs/heads/clk-renesas
+    old: 808eab15f39be1ed9502244d2aa4f35209f9d0d5
+    new: 068e7f85234c0b56f55cc0259ad9c05f2c64b8fb
+  - ref: refs/heads/clk-renesas-for-v5.7
+    old: 808eab15f39be1ed9502244d2aa4f35209f9d0d5
+    new: 068e7f85234c0b56f55cc0259ad9c05f2c64b8fb
