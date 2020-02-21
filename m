@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 21 Feb 2020 11:39:08 -0000
-Message-Id: <160435719826.22617.1000855937811816512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Fri, 21 Feb 2020 11:43:34 -0000
+Message-Id: <160435719836.22617.868137473641462579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 852bad1ef49a6f64ce199ca4202b495b77e809a6
-    new: 05d45c6948f42d18acdad8f269dcdf06f6574401
+  - ref: refs/tags/phy-for-5.6-rc
+    old: af9a897c8078f82f4eccf35178ca601b38171dab
+    new: b0b6ce6a9295750f6025929dad8ac76827a17327
