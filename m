@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 21 Feb 2020 17:54:29 -0000
-Message-Id: <160435720518.22617.10847087684704411488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 21 Feb 2020 17:55:46 -0000
+Message-Id: <160435720526.22617.18427927156939840956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/fsinfo-core
-    old: 7ef6342e0b8cfdf3af79a5199428c2c71c89ae42
-    new: c4c1e9e5b4d58e4249925aebaaab4231298cb585
+  - ref: refs/heads/rcu/next
+    old: 1228aca56f2a25b67876d8a819437b620a6e1cee
+    new: 5d90496023719882896778dc55a6a0cf358abe06
