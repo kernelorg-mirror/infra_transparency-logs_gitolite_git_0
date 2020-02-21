@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 21 Feb 2020 11:31:53 -0000
-Message-Id: <160435719808.22617.1366315857078544343@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 21 Feb 2020 11:32:40 -0000
+Message-Id: <160435719817.22617.17085248231707288166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/powerpc-5.6-3
+  - ref: refs/tags/usb-5.6-rc3
     old: 0000000000000000000000000000000000000000
-    new: 10157f945b80b2a89d7605fb1624ad82e4de530e
+    new: b3039242895ee53aede1854d49e09d6aaae3c4bb
