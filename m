@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
-Date: Fri, 21 Feb 2020 11:06:24 -0000
-Message-Id: <160435719715.22617.13252009089586943972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
+Date: Fri, 21 Feb 2020 11:10:23 -0000
+Message-Id: <160435719722.22617.4818398126102211989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: greentime
-repo: pub/scm/linux/kernel/git/greentime/linux
+user: dlemoal
+repo: pub/scm/linux/kernel/git/dlemoal/zonefs
 changes:
-  - ref: refs/heads/next
-    old: d5226fa6dbae0569ee43ecfc08bdcd6770fc4755
-    new: d785c5a324cd8812720a409dc85050558281a567
+  - ref: refs/tags/zonefs-5.6-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 8d73c4988f7e49a9aa3bea45865d73df12d1f7ac
