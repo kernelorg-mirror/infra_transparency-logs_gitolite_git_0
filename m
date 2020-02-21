@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
-Date: Fri, 21 Feb 2020 16:41:10 -0000
-Message-Id: <160435720383.22617.13917410508009643894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 21 Feb 2020 16:50:02 -0000
+Message-Id: <160435720394.22617.18228490678094574548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: srini
-repo: pub/scm/linux/kernel/git/srini/nvmem
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-next
-    old: 0f6fea00e52f0ce92913b11c516c71a0c7d3086e
-    new: 8daa313031947c8e0a46e0258d633c8d854e6401
+  - ref: refs/heads/block-5.6
+    old: f25372ffc3f6c2684b57fb718219137e6ee2b64c
+    new: ae7bbc091351a4c6ebddfbe36eb5eb7a149cd7a2
+  - ref: refs/heads/io_uring-5.6
+    old: 929a3af90f0f4bd7132d83552c1a98c83f60ef7e
+    new: 7143b5ac5750f404ff3a594b34fdf3fc2f99f828
