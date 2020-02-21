@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 21 Feb 2020 12:22:15 -0000
-Message-Id: <160435720035.22617.367790733924782120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Fri, 21 Feb 2020 12:27:46 -0000
+Message-Id: <160435720045.22617.10958140073721034205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
   - ref: refs/heads/master
-    old: 6256a7afd8b4f032e5aaab81789af1b1d8cafa62
-    new: 2beae3245bfd97b9bbd6f8c3bb9beb6873663bc4
+    old: d108fcbbafe2b6100d81890230dc41186ade3058
+    new: 7bedc3e62383c1f8e09e00d966c2533176d9ec9d
