@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 22 Feb 2020 15:49:11 -0000
-Message-Id: <160435721274.22617.17485321767481689584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sat, 22 Feb 2020 15:50:01 -0000
+Message-Id: <160435721282.22617.16301902672443538108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 01f7691412e2be59838a1575704585479ffd2d24
-    new: 5c8507ffe058a14dbbd61c7ee513c888f0358c40
+  - ref: refs/heads/master
+    old: 11a48a5a18c63fd7621bb050228cebf13566e4d8
+    new: 54dedb5b571d2fb0d65c3957ecfa9b32ce28d7f0
