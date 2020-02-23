@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sun, 23 Feb 2020 17:33:12 -0000
-Message-Id: <160435721923.22617.14250423577698648937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
+Date: Sun, 23 Feb 2020 17:33:37 -0000
+Message-Id: <160435721930.22617.16544164376024855426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: legion
+repo: pub/scm/linux/kernel/git/legion/kbd
 changes:
-  - ref: refs/tags/char-misc-5.6-rc3
-    old: 28a3cdf43fd798f07b27f5f6bd6fedf678373128
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 89925ecce22084ecda701d0fa43b85c1989aced5
+    new: 68a73c1bfb2178425d51786c4ce0c531354bf925
