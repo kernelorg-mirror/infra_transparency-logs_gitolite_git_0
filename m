@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Sun, 23 Feb 2020 13:14:59 -0000
-Message-Id: <160435721687.22617.6710947867049994903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Sun, 23 Feb 2020 15:12:21 -0000
+Message-Id: <160435721695.22617.9549885029880301927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/efi-next-v5.7
-    old: 0000000000000000000000000000000000000000
-    new: e085f7fec8895ec0dcfc8a0f6524a572dc080c6a
+  - ref: refs/heads/tty-next
+    old: 3b3845bb6c78760e97f2d50cce5b527a0fc27ff3
+    new: e587e8f17433ddb26954f0edf5b2f95c42155ae9
