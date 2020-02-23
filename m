@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Sun, 23 Feb 2020 15:12:21 -0000
-Message-Id: <160435721695.22617.9549885029880301927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 23 Feb 2020 15:17:45 -0000
+Message-Id: <160435721703.22617.5608082855701776748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/tty-next
-    old: 3b3845bb6c78760e97f2d50cce5b527a0fc27ff3
-    new: e587e8f17433ddb26954f0edf5b2f95c42155ae9
+  - ref: refs/heads/master
+    old: 62ec71f6b29ec4f075b40241a9f298d862318c88
+    new: 1d6d14db1165db1ffc87fbddcf97eb70fdf84607
