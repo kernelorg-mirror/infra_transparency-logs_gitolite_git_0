@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sun, 23 Feb 2020 15:39:11 -0000
-Message-Id: <160435721775.22617.2922267341791634524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/pciutils/pciutils
+Date: Sun, 23 Feb 2020 15:49:48 -0000
+Message-Id: <160435721786.22617.4917598516364525928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: mj
+repo: pub/scm/utils/pciutils/pciutils
 changes:
-  - ref: refs/heads/linux-5.5.y
-    old: 84fa24740caac8ddcd3e74bcf958f1c21f7a99b1
-    new: 59c56ce01abc7ab2922536d88f9d8c9f0eae61a7
+  - ref: refs/heads/master
+    old: 0a9133703e4db04fe52bf7fa774392b82d51ac04
+    new: 203854ccd133f40b8c121feee681cb9182b90566
