@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Sun, 23 Feb 2020 15:34:09 -0000
-Message-Id: <160435721718.22617.8060290487178323486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Sun, 23 Feb 2020 15:36:00 -0000
+Message-Id: <160435721726.22617.9189419147490387770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 101856e1944959af2ff588b71ac9c86d46334daf
-    new: 2999c79ae7e6bec5acbe7a87aa4ed60c33ebb011
+  - ref: refs/heads/linux-4.4.y
+    old: 4e4aa6d2ec5e7bcc5b31343d7b686fca95ade2e1
+    new: e6e87101cd3a01caa74644548162b4df7bac76bb
