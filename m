@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Mon, 24 Feb 2020 17:04:28 -0000
-Message-Id: <160435724156.22617.1176860456279667163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Mon, 24 Feb 2020 17:21:29 -0000
+Message-Id: <160435724163.22617.8798744506307550507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: f5b17b1387f73f1bd5018828627fd33a6f8e4c0c
-    new: 42c15f14ca08e0c2068bb6a4be042ebda59e95bb
+  - ref: refs/heads/for-next
+    old: 7276531d4036f5db2af15c8b6caa02e7741f5d80
+    new: 5f811c57c99205e048926293bb812c750a6ea562
