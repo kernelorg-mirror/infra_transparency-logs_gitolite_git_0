@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 24 Feb 2020 12:10:52 -0000
-Message-Id: <160435723574.22617.663584320759655095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+Date: Mon, 24 Feb 2020 12:13:35 -0000
+Message-Id: <160435723582.22617.15021935089082213275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
 changes:
-  - ref: refs/tags/imx-clk-fixes-5.6-2
-    old: 0000000000000000000000000000000000000000
-    new: 98ed2befe1e776671ab7e381c6d62669ab73ef14
+  - ref: refs/heads/lr/saveconfig
+    old: bbe7c0b60677a3ade6597417ba7c5ee08605884f
+    new: 207c942fb16744e94dd47d3c22b5ce552586470e
