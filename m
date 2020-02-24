@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 24 Feb 2020 10:44:23 -0000
-Message-Id: <160435723354.22617.9074521705575398670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 24 Feb 2020 10:55:55 -0000
+Message-Id: <160435723362.22617.7943659961238005725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/x86/kdump
-    old: 8757dc970f550dc399f899be0e7a2c00b7e82e8f
-    new: 8efbc518b884e1db2dd6a6fce62d0112ab871dcf
+  - ref: refs/heads/arm32-efi-cache-ops
+    old: 8905aef61d1d4d860d446977c68f4d94b600a14e
+    new: dfd3514021c01f9d6440faeaf73b2821108b291b
