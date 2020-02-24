@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Mon, 24 Feb 2020 01:06:54 -0000
-Message-Id: <160435722352.22617.465128513413491425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Mon, 24 Feb 2020 01:07:42 -0000
+Message-Id: <160435722366.22617.15172643441851432503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
   - ref: refs/heads/master
-    old: d2eee25858f246051b49c42c411629c78513e2a8
-    new: f8788d86ab28f61f7b46eb6be375f8a726783636
-  - ref: refs/tags/v5.6-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 7ac2ca549c3b362873332019d4f62e71b0deab4a
+    old: 1b14d6411f8abaafe74c4da817d69623c351a440
+    new: e20eb695f91b5c3a87039d6b512b28056c71256d
