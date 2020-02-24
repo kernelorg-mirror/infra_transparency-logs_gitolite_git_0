@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 24 Feb 2020 21:12:36 -0000
-Message-Id: <160435724412.22617.5525087603715905949@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Mon, 24 Feb 2020 21:13:05 -0000
+Message-Id: <160435724421.22617.11746914601066076710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/rawhide
-    old: 3b97ef7c1310624e705f9873fd742dd810dd5806
-    new: b1a4ae64667031ffad4d349ff86de8f720731ea5
-  - ref: refs/tags/kernel-5.6.0-0.rc3.git0.1.fc33
-    old: 0000000000000000000000000000000000000000
-    new: b1a4ae64667031ffad4d349ff86de8f720731ea5
+  - ref: refs/heads/fixes
+    old: e7167043ee508739fc9c5030494f94bea48cee23
+    new: 8458ca147c204e7db124e8baa8fede219006e80d
