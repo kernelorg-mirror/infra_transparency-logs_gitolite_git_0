@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 24 Feb 2020 12:10:05 -0000
-Message-Id: <160435723564.22617.10365742822718907596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Mon, 24 Feb 2020 12:10:52 -0000
+Message-Id: <160435723574.22617.663584320759655095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/master
-    old: e14bd7d31711f7a784c51e587a204403f6a1aa42
-    new: d5edb1003bf3f06c907ac5e3f342cef3e41bccf9
+  - ref: refs/tags/imx-clk-fixes-5.6-2
+    old: 0000000000000000000000000000000000000000
+    new: 98ed2befe1e776671ab7e381c6d62669ab73ef14
