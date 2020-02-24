@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 24 Feb 2020 07:35:45 -0000
-Message-Id: <160435722813.22617.3913704919242755068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/gnss
+Date: Mon, 24 Feb 2020 07:35:53 -0000
+Message-Id: <160435722820.22617.15182883099110562229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: johan
+repo: pub/scm/linux/kernel/git/johan/gnss
 changes:
-  - ref: refs/tags/v4.19.106
-    old: 0000000000000000000000000000000000000000
-    new: 613eacba8f740101ef74b647dd10d5f6229a7013
+  - ref: refs/heads/gnss-next
+    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+    new: f8788d86ab28f61f7b46eb6be375f8a726783636
