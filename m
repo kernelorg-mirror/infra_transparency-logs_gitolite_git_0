@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
-Date: Mon, 24 Feb 2020 13:31:45 -0000
-Message-Id: <160435723668.22617.16977684313364724926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Mon, 24 Feb 2020 13:34:07 -0000
+Message-Id: <160435723675.22617.509755697356613957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/davem/net-next
-    old: 2045e158fc7f1c423c821c08ee03b51c972b4cb1
-    new: c3e042f54107376cfbbd215e11878a2a75e1e228
   - ref: refs/heads/master
-    old: 2082fb19804a374acd75c0025781f73a157ed8f2
-    new: 689086737ec8769dd39fc9696fdac1af8928c3c5
+    old: aeb92b5fb4d8330c3c0c5c69a3a10d13981c0971
+    new: 953ba160f7d31ad7369614614e0e012e7ddc8dd1
+  - ref: refs/heads/next
+    old: 7d21c0efac2a7c6948c08fcda5dc0e9e0806d98e
+    new: ddd8444ef822bc0f3a006da8a69a80c4b7e5567f
