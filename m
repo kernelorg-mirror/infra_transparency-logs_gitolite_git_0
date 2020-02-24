@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 24 Feb 2020 13:57:34 -0000
-Message-Id: <160435723777.22617.10606908329340813594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 24 Feb 2020 14:36:36 -0000
+Message-Id: <160435723787.22617.8756780631865880582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: ca7e1fd1026c5af6a533b4b5447e1d2f153e28f2
-    new: f8788d86ab28f61f7b46eb6be375f8a726783636
-  - ref: refs/tags/v5.6-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 7ac2ca549c3b362873332019d4f62e71b0deab4a
+  - ref: refs/heads/rtm_newlink_device_ownership
+    old: db6a231e1c58c85dfe129ed3462ca10aa21241cb
+    new: 602a6233a3e1f29dbaa835a5eaa177ac96336f2d
