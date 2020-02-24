@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Mon, 24 Feb 2020 15:36:21 -0000
-Message-Id: <160435723945.22617.4706308203167994410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 24 Feb 2020 15:45:41 -0000
+Message-Id: <160435723952.22617.12948802674470666413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: cb548e981da5fea6f98fc08cd031876940cac7fb
-    new: b8419b06739021a6e891b01e2567b0e408926ffb
+  - ref: refs/tags/v5.6-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 7ac2ca549c3b362873332019d4f62e71b0deab4a
