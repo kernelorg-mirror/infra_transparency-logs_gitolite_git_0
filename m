@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Mon, 24 Feb 2020 13:49:21 -0000
-Message-Id: <160435723756.22617.3805247004076861851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 24 Feb 2020 13:54:39 -0000
+Message-Id: <160435723767.22617.13027896604404526263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/pci/tegra
-    old: 628c156827d4a76ee9b9093c12c47405c72db744
-    new: 94e99b194e5fc024c12f1194f3a08471cea51177
+  - ref: refs/heads/rtm_newlink_device_ownership
+    old: 113e814834a0ddc3dc49d582ddf7a3cb2c73d357
+    new: db6a231e1c58c85dfe129ed3462ca10aa21241cb
