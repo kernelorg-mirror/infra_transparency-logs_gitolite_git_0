@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 24 Feb 2020 12:40:45 -0000
-Message-Id: <160435723611.22617.6879564192545137579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Mon, 24 Feb 2020 12:44:02 -0000
+Message-Id: <160435723618.22617.14609498004564586944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/arm32-efi-cache-ops
-    old: dfd3514021c01f9d6440faeaf73b2821108b291b
-    new: ae4240198035ba57905a4e751c9303641d36ac4a
+  - ref: refs/heads/master
+    old: 83cb43ef7086742de18fad46959e9f4d84b0643f
+    new: efcfa03ae6100dfe523ebf612e03c3a90fc4c794
