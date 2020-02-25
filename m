@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Tue, 25 Feb 2020 13:39:27 -0000
-Message-Id: <160435725341.22617.11119351718021402733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Tue, 25 Feb 2020 13:41:59 -0000
+Message-Id: <160435725347.22617.18240116070515853349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
   - ref: refs/heads/master
-    old: 61aa41d5c8e9220422c09ba16605507dde9a964a
-    new: 7d94ee44cdfe48eb4c34eb69b72e117f1d7c4116
+    old: 6dd96a680d43bdc3a30eaf87226e3f66c121d1f4
+    new: b8bb50ef1d7f06e4941cd34726b763a168bd2648
