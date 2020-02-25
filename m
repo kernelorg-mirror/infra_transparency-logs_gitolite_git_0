@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Tue, 25 Feb 2020 20:42:22 -0000
-Message-Id: <160435725927.22617.6283905095007868672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 25 Feb 2020 20:47:33 -0000
+Message-Id: <160435725935.22617.5526005231665449238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/testing
-    old: 9a1716ef48466b26c90cdd360419a233e0b17e28
-    new: fa58ecada1f89e546deba1e5821e3b421d7d774e
+  - ref: refs/heads/master
+    old: 10ec3c09f11d0c6e3576c56883ba82f40c1b6df8
+    new: de03e58def6b884ef23f926af768bb615b63c25a
