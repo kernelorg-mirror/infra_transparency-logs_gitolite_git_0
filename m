@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Tue, 25 Feb 2020 10:27:19 -0000
-Message-Id: <160435725080.22617.15351026782741772001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Tue, 25 Feb 2020 10:31:22 -0000
+Message-Id: <160435725092.22617.4956920478418109510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/next
-    old: eff346f24ba97c3a7c16261d3157adf61ac8960c
-    new: dde73538c9a5f537fe1d6ae4a563507343ec6587
+  - ref: refs/heads/for-next
+    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+    new: 1c5dfc5e3f2df5892a849621d729daa87cfef436
