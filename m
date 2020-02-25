@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 25 Feb 2020 21:51:45 -0000
-Message-Id: <160435726161.22617.10339025221214640731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 25 Feb 2020 21:56:30 -0000
+Message-Id: <160435726169.22617.4916361091099938240@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 9fb156bb82a33f01708fbbb8828836a4219efc3d
-    new: 503d539a6e417b018616bf3060e0b5814fafce47
+  - ref: refs/tags/for_autotest
+    old: f3002193376ff3942fd2a6043db34b4a42f0563e
+    new: 5ea651b8d2069b2130ca589c7c7bf03c5e968be5
+  - ref: refs/tags/for_autotest_next
+    old: f3002193376ff3942fd2a6043db34b4a42f0563e
+    new: 5ea651b8d2069b2130ca589c7c7bf03c5e968be5
+  - ref: refs/tags/for_upstream
+    old: f3002193376ff3942fd2a6043db34b4a42f0563e
+    new: 5ea651b8d2069b2130ca589c7c7bf03c5e968be5
