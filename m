@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 25 Feb 2020 13:51:10 -0000
-Message-Id: <160435725375.22617.7580996664395720816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 25 Feb 2020 14:25:22 -0000
+Message-Id: <160435725382.22617.13391666331130248462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/tags/for_autotest
-    old: 764bb7ba6414ea2f372e8c4c4f3c71288ff511ca
-    new: 8a4e253473b850f6c48f71cf7074a8cad28d3e6e
-  - ref: refs/tags/for_autotest_next
-    old: 764bb7ba6414ea2f372e8c4c4f3c71288ff511ca
-    new: 8a4e253473b850f6c48f71cf7074a8cad28d3e6e
-  - ref: refs/tags/for_upstream
-    old: 764bb7ba6414ea2f372e8c4c4f3c71288ff511ca
-    new: 8a4e253473b850f6c48f71cf7074a8cad28d3e6e
+  - ref: refs/heads/pv_worktree
+    old: 2d1313d95583dc52f47fe4f89287cb1f3649b3c7
+    new: 289980a21444f2148aef4d9c0c9e6967c995539f
