@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 26 Feb 2020 05:01:23 -0000
-Message-Id: <160435726630.22617.11049942080607794900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
+Date: Wed, 26 Feb 2020 07:54:04 -0000
+Message-Id: <160435726640.22617.15311162115530545978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: dlemoal
+repo: pub/scm/linux/kernel/git/dlemoal/zonefs
 changes:
-  - ref: refs/heads/testing
-    old: 0000000000000000000000000000000000000000
-    new: db00430fc757abfca9d1eb32780b75397fbce3cc
+  - ref: refs/heads/master
+    old: 11a48a5a18c63fd7621bb050228cebf13566e4d8
+    new: f8788d86ab28f61f7b46eb6be375f8a726783636
