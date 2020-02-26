@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Wed, 26 Feb 2020 08:52:19 -0000
-Message-Id: <160435726848.22617.15729371607288524362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 26 Feb 2020 08:52:24 -0000
+Message-Id: <160435726861.22617.11253870182597031445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/next
-    old: dde73538c9a5f537fe1d6ae4a563507343ec6587
-    new: ed29a0a67267777d78f7505c7044032329e6ee5f
-  - ref: refs/heads/topic/asoc
-    old: 0000000000000000000000000000000000000000
-    new: 2c6cff682d6681fb1cdb03b3cdbbecd3fb0e4c89
+  - ref: refs/heads/master
+    old: 4f36b88574360ff9eb3cd78f92014f60e9007dee
+    new: 257740c72758aab4218d506fb31c975197326900
