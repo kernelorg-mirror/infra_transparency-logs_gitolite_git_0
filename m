@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 26 Feb 2020 13:32:40 -0000
-Message-Id: <160435727360.22617.4481530229406602865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Wed, 26 Feb 2020 13:34:09 -0000
+Message-Id: <160435727367.22617.934250317525277346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/mmc_fix_busy_timeout_v5
+  - ref: refs/heads/53_pv
     old: 0000000000000000000000000000000000000000
-    new: ebb7d64492c593f85c0005fa2d4b035e73109a30
+    new: 79e838e887bc80a84c2dec7e17482d0ed21487e0
