@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Wed, 26 Feb 2020 15:36:16 -0000
-Message-Id: <160435727581.22617.11057002208803230905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Wed, 26 Feb 2020 15:41:00 -0000
+Message-Id: <160435727592.22617.9693201011709194844@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/heads/ethtool
-    old: 2ae05d8fcdf00edb470f824cb04f4cb4b910a865
-    new: 71fd4d8b2cfc610ba6aa5a4dff50b2c699ed3f66
+  - ref: refs/heads/master
+    old: 3f608ef85046bec4e2e8d8fe26e7c9df894ddb37
+    new: 9b4eb91f9ab7642823ccc1635d530cc150e29d97
