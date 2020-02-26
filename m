@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 26 Feb 2020 08:41:21 -0000
-Message-Id: <160435726748.22617.1216379069128491117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Wed, 26 Feb 2020 08:41:27 -0000
+Message-Id: <160435726759.22617.9853745816546137500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/master
-    old: 6d5cab8ad71b81584ad70d7a0c845eaf9b7dab02
-    new: abee810b4dd45837a1a3642ed322ab9e61d08413
+  - ref: refs/heads/dev-test
+    old: f4ae4be738bf5c43ad009f654e4776fb9112786c
+    new: 66072ccae36d2b823b584576df7763c5254f77ce
