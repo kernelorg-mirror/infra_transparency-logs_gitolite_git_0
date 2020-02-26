@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Wed, 26 Feb 2020 21:19:04 -0000
-Message-Id: <160435728215.22617.15154421483381485478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Wed, 26 Feb 2020 21:24:53 -0000
+Message-Id: <160435728226.22617.5179924033005097205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/pending-fixes
-    old: 2bda1ca06ff44e6a93d4f9ecee872af670dfbe33
-    new: faf01b3dbee3526006a7a2b6bb8c0a06c296b453
+  - ref: refs/heads/ch/zstd
+    old: 43ceb038391db9f118f8c15e2854d4e0dd58c991
+    new: 14ec3ba21ac553e01760de1738485b486bb26302
