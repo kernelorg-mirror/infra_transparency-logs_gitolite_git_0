@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 26 Feb 2020 13:55:59 -0000
-Message-Id: <160435727429.22617.14009748782109433263@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Wed, 26 Feb 2020 14:01:44 -0000
+Message-Id: <160435727441.22617.16800506427816469694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/poke
+  - ref: refs/heads/mmc_fix_busy_timeout_v7
     old: 0000000000000000000000000000000000000000
-    new: 7cd4fcf02099f2bdc6373d364007d2f330077df1
+    new: 7b7c40e42550fa4515cd2b826302150b65efc17a
