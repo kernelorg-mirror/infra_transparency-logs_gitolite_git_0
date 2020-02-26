@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 26 Feb 2020 13:38:59 -0000
-Message-Id: <160435727374.22617.15760935823240298440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Wed, 26 Feb 2020 13:50:48 -0000
+Message-Id: <160435727381.22617.4990702407793205474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/mmc_fix_busy_timeout_v6
-    old: 0000000000000000000000000000000000000000
-    new: 022fdaf79c950261de0ceeef46cbc8ae05ddeb3d
+  - ref: refs/heads/master
+    old: 11a48a5a18c63fd7621bb050228cebf13566e4d8
+    new: f8788d86ab28f61f7b46eb6be375f8a726783636
