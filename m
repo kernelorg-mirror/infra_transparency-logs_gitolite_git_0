@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Wed, 26 Feb 2020 07:55:45 -0000
-Message-Id: <160435726648.22617.6912449651928093612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 26 Feb 2020 08:10:43 -0000
+Message-Id: <160435726655.22617.9596842227183296908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/net-next-mlx5
-    old: ced51fdfc8473ac9861e609907a6bc23cc50a8cd
-    new: 4b02c5de9e03704caf6f8e6ba6762890c47865b7
+  - ref: refs/heads/master
+    old: 3b3e808cd883dd2e39c85e6d8debc0020b5ef5e7
+    new: 7a3b5e9971df821796ecd5c5e1288cbcb299b9ef
