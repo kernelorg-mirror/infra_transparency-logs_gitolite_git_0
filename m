@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Thu, 27 Feb 2020 15:45:43 -0000
-Message-Id: <160435729892.22617.12206202064029168726@gitolite.kernel.org>
+Date: Thu, 27 Feb 2020 15:46:18 -0000
+Message-Id: <160435729898.22617.4725404197749965124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: bp
 repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/edac-for-next
-    old: c7f7b1c8fecae67e3503d3718796a64a6a03da3c
-    new: ffa9a9758be2793d11b0c51bc2845f7dd200e261
+  - ref: refs/heads/edac-urgent
+    old: 4d59588c09f2a2daedad2a544d4d1b602ab3a8af
+    new: dfc6014e3b60713f375d0601d7549eed224c4615
