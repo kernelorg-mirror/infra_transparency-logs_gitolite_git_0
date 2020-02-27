@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 27 Feb 2020 17:22:09 -0000
-Message-Id: <160435730057.22617.1024724388914693362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 27 Feb 2020 17:23:08 -0000
+Message-Id: <160435730064.22617.401202005946075446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/dm-5.6
-    old: 47ace7e012b9f7ad71d43ac9063d335ea3d6820b
-    new: 4519aa750dce3953196bcfc3cf14c0a4a3ab36a4
+  - ref: refs/heads/for-next
+    old: 697b4f1603e7358a02027ce4310fee0fe43cb286
+    new: fe44c3f9eec02e57322aff31714bab4fbcaf783f
