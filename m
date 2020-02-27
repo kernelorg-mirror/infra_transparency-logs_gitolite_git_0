@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Thu, 27 Feb 2020 15:42:59 -0000
-Message-Id: <160435729885.22617.14818572514430887239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Thu, 27 Feb 2020 15:45:43 -0000
+Message-Id: <160435729892.22617.12206202064029168726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/master
-    old: 58ee6dc7f91735c19b921a0c1b95fd37ae56cc50
-    new: ba66cb2789d8379de129ad1e84dcabff871e6ceb
+  - ref: refs/heads/edac-for-next
+    old: c7f7b1c8fecae67e3503d3718796a64a6a03da3c
+    new: ffa9a9758be2793d11b0c51bc2845f7dd200e261
