@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 27 Feb 2020 17:09:26 -0000
-Message-Id: <160435730000.22617.1080308252747376890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 27 Feb 2020 17:13:03 -0000
+Message-Id: <160435730010.22617.9261886016356318601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/gmsl/dev
-    old: ca16abe590932dc017c4c47f8367e54a1d9fc736
-    new: e6cc2ecd934fdaef9e2dfbf25f68091bbe5a76e5
-  - ref: refs/heads/gmsl/platform
-    old: 9873ee0e6f20086551c0faceb50528fd2e4225a6
-    new: 409fdd61e1589a712cf8c2d401fab00325b88b1f
+  - ref: refs/tags/kbuild-fixes-v5.6-2
+    old: 0000000000000000000000000000000000000000
+    new: 6c4dbbc972fb97bd4df28d48d4d5b531ed3c937a
+  - ref: refs/tags/v5.6-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f955178516c014cb4e40b6ce10f227fa0a6c2ae2
+  - ref: refs/tags/v5.6-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 7ac2ca549c3b362873332019d4f62e71b0deab4a
