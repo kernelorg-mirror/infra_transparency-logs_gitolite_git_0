@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Thu, 27 Feb 2020 04:45:45 -0000
-Message-Id: <160435728672.22617.5990721331663113249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Thu, 27 Feb 2020 04:46:13 -0000
+Message-Id: <160435728679.22617.9072356817127305734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/master
-    old: c535f9203209be19b60421b363b0bb2c7e90f298
-    new: 5cd129dd5e45b9c3c61ec373c3ec1d60925dc65d
+  - ref: refs/heads/fixes
+    old: 0ed41b33882c577e1d6582913163a2f5727765fe
+    new: be4e3c737eebd75815633f4b8fd766defaf0f1fc
