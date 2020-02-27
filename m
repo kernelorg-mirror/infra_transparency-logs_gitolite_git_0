@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Thu, 27 Feb 2020 22:11:29 -0000
-Message-Id: <160435730710.22617.8887866092299775245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Thu, 27 Feb 2020 22:21:50 -0000
+Message-Id: <160435730718.22617.5076026249835165155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 7df615b0aefb5706476195a934d01cccdd842458
-    new: 7365f52ef69c58f850b9eda94104e426ee3840e5
+  - ref: refs/heads/fixes
+    old: 8458ca147c204e7db124e8baa8fede219006e80d
+    new: 1a6f47b970cb7edeb90d37cfab69f006ddffdaba
