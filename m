@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 28 Feb 2020 00:24:53 -0000
-Message-Id: <160435730833.22617.13324814344322549679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 28 Feb 2020 00:28:41 -0000
+Message-Id: <160435730843.22617.3623295483337530362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/master
-    old: 4bc988464bb193d67c93ddb2fcd1de127d815b6c
-    new: d7f10df86202273155a9d8f8553bc2ad28e0dd46
+  - ref: refs/heads/next
+    old: e4cfa05e9bfe286457082477b32ecd17737bdbce
+    new: e0ac568de1fa0a38bea6d3c69a894d913a5ca59d
