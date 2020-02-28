@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Fri, 28 Feb 2020 08:53:50 -0000
-Message-Id: <160435731200.22617.16482351027727183235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Fri, 28 Feb 2020 09:34:00 -0000
+Message-Id: <160435731207.22617.1962132292408800927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 7365f52ef69c58f850b9eda94104e426ee3840e5
-    new: d02c82f9932833358c10378ee44dcd26457ab839
+  - ref: refs/heads/testing
+    old: 68632df1f2a3a1fd3040caf390bfc7472b77d794
+    new: 12dd2aff9a40490f7e4c2ee9b50c378bfc5472b2
