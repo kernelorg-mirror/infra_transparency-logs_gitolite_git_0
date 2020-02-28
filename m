@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Fri, 28 Feb 2020 23:07:54 -0000
-Message-Id: <160435732448.22617.1104119406972399251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/trace-cmd/trace-cmd
+Date: Fri, 28 Feb 2020 23:37:45 -0000
+Message-Id: <160435732459.22617.11223197751777904718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: rostedt
+repo: pub/scm/utils/trace-cmd/trace-cmd
 changes:
   - ref: refs/heads/master
-    old: f975f6bfcc88ce8cb653efa580ea73a8c22e17df
-    new: 9b003b689322352e7753ba6e20ab615532545fe0
+    old: 3c987a337a7f771ae5ee924acadfb7ea5401a9bc
+    new: bd8de5374061e1a04f8dff290a8194b8928d7399
