@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Fri, 28 Feb 2020 15:23:17 -0000
-Message-Id: <160435731743.22617.14752053208522144922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
+Date: Fri, 28 Feb 2020 15:28:02 -0000
+Message-Id: <160435731750.22617.2620055947370648278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: joro
+repo: pub/scm/linux/kernel/git/joro/linux
 changes:
-  - ref: refs/heads/wip/jgg-for-rc
-    old: c14dfddbd869bf0c2bafb7ef260c41d9cebbcfec
-    new: 801b67f3eaafd3f2ec8b65d93142d4ffedba85df
+  - ref: refs/heads/sev-es-client-v5.6-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 0b50bb327cfa5fb70e2bd9b3ed1d6568b3e9f7f6
