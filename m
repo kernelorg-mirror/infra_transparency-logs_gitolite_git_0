@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Fri, 28 Feb 2020 11:07:31 -0000
-Message-Id: <160435731261.22617.10948299436116570763@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Fri, 28 Feb 2020 11:34:51 -0000
+Message-Id: <160435731269.22617.2079121871786091895@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/devel
-    old: b177169a139644a5bae556af31f5af66317e3c3f
-    new: 776a09498bf3f23bb00346dc50b9352d66420230
+  - ref: refs/heads/arm64/daif-rework
+    old: b9f4e052530b8d72af5e61909affe282a1f861fa
+    new: 5fc659cb560157c41f4c016bfbbd0e5c20fb28ac
