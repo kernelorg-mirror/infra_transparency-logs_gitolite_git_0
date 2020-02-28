@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 28 Feb 2020 11:55:26 -0000
-Message-Id: <160435731402.22617.12952959636999685697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Fri, 28 Feb 2020 12:03:41 -0000
+Message-Id: <160435731413.22617.1778990005980034806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/rawhide
-    old: b1a4ae64667031ffad4d349ff86de8f720731ea5
-    new: e2343036486565816ef9a14665c63017225179c9
-  - ref: refs/tags/kernel-5.6.0-0.rc3.git2.1.fc33
-    old: 0000000000000000000000000000000000000000
-    new: e2343036486565816ef9a14665c63017225179c9
+  - ref: refs/heads/next
+    old: 2d01bb5397082dcc5319bbbf9df7ed720920a13f
+    new: be15278269343ec0e4d0e41bab5f64b49b0edb6b
+  - ref: refs/tags/efi-next
+    old: c4e12b0c366282ef7f9f3209e9b4dcd6fa50cf20
+    new: e694563b59d768c2125f96b05a26fca31ee1fe12
