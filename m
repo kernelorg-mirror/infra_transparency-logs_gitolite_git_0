@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Fri, 28 Feb 2020 20:29:58 -0000
-Message-Id: <160435732317.22617.14402482055283709485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Fri, 28 Feb 2020 20:30:46 -0000
+Message-Id: <160435732326.22617.15637782706487192214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: 01b08fe41003a375c4f6605a0a62893a6feca57b
-    new: ce160b21abb617fb3013cd180ad2f9250e7b0118
+  - ref: refs/heads/stratix10_clk_use_new_parent
+    old: df8f26972706ebc85e0b44a8b946bed6261a7d1d
+    new: 6c1e6d7f6040300aaa46a5a757852452e2c18fee
