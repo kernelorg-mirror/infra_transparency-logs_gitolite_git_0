@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Sat, 29 Feb 2020 13:49:31 -0000
-Message-Id: <160435732776.22617.6351251256875121033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sat, 29 Feb 2020 14:11:41 -0000
+Message-Id: <160435732788.22617.5966634283059504377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/zygo-debugging
-    old: 751fdd7c0c16ca7dd3e8531f96f592c6dc761121
-    new: 009b48ea8ba64f13950a9578b5aabfd3c0f75631
+  - ref: refs/tags/scsi-fixes
+    old: a1d349524285f0625cbe766453637ba9fe052a20
+    new: d9499b70f7808eb13c518cb0be01a41c7f798f6c
