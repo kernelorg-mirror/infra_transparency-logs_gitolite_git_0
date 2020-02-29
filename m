@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 29 Feb 2020 20:45:25 -0000
-Message-Id: <160435733121.22617.17072240029032911261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Sat, 29 Feb 2020 21:28:37 -0000
+Message-Id: <160435733134.22617.15702312803819097570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/timers/core
-    old: a67de48b3075cbb6ec030205d7b78981def6596d
-    new: d51692f23fc0249a9c4e32c81d32aef734a02daf
+  - ref: refs/heads/testing
+    old: 12dd2aff9a40490f7e4c2ee9b50c378bfc5472b2
+    new: bb81914d8bc23bd8d49cc43f1d20b8eb9806d997
