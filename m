@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 29 Feb 2020 11:46:05 -0000
-Message-Id: <160435732754.22617.17026632210117550272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan-next
+Date: Sat, 29 Feb 2020 13:39:30 -0000
+Message-Id: <160435732765.22617.14578204380394812316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: sschmidt
+repo: pub/scm/linux/kernel/git/sschmidt/wpan-next
 changes:
-  - ref: refs/heads/x86/entry
-    old: 65c668f5faebf549db086b7a6841b6f4187b4e4f
-    new: e441a2ae0e9e9bb12fd3fbe2d59d923fadfe8ef7
+  - ref: refs/heads/master
+    old: ff2dfbe03c56d6b537d26025dc56b900fe6eae12
+    new: 53cb2cfaa62d122fa9d92398926a6b7e8f052844
