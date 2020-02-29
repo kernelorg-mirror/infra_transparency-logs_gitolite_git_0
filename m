@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Sat, 29 Feb 2020 14:41:30 -0000
-Message-Id: <160435732799.22617.9699383026578569069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Sat, 29 Feb 2020 16:04:42 -0000
+Message-Id: <160435732809.22617.2239552734148953565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 7f1da0de0bec56bfbe5b6985b1f9e00b4a199ee5
-    new: 2c3956ea5f5a824b4494df23e9e11253fdc06527
-  - ref: refs/heads/next/defconfig
-    old: 834e34007eb20434620d988489389ad853f1293c
-    new: 182eb908b25030fbba1f585deb2b26fc42b40e81
-  - ref: refs/heads/next/dt
-    old: 91bf0eee413733ac7975d1f4df64d5bc86d428a0
-    new: 604e8b79c8864a308a459689c7054a508d52841f
+  - ref: refs/heads/master
+    old: b19e8c68470385dd2c5440876591fddb02c8c402
+    new: 29795de0d242a5ba45904b36a5fb67e38a304cb7
+  - ref: refs/tags/v5.6-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f955178516c014cb4e40b6ce10f227fa0a6c2ae2
+  - ref: refs/tags/v5.6-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 7ac2ca549c3b362873332019d4f62e71b0deab4a
