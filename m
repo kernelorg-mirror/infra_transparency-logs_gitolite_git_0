@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Sat, 29 Feb 2020 19:50:10 -0000
-Message-Id: <160435733090.22617.6642945155903089153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sat, 29 Feb 2020 19:50:02 -0000
+Message-Id: <160435733101.22617.428107627442826701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/arm/fixes
-    old: f9a15f39e50db14d2227083e8fe142b1262386f6
-    new: b6a79b417f54ed2fe50bc7d62732afe58f01b931
-  - ref: refs/heads/for-next
-    old: c247a418356989a73a5b916b7e2f32159d838413
-    new: ae96efdad49d744b7883cad77c7066b4db9be3d1
+  - ref: refs/heads/for-5.7/io_uring
+    old: f82088ffcba0e8c85da2dd61d9a016f0c45f7dae
+    new: f2a20450946ac6602fd3aedf0b4e2c182c8f1ee4
+  - ref: refs/heads/io_uring-buf-select
+    old: 9fe8779ecf5a8746b178d412256637dc2fdfe2c3
+    new: b74cdd533ea10edf48338bbdf1a5ff88cc0791fe
