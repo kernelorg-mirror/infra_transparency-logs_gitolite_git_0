@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Sat, 29 Feb 2020 03:30:47 -0000
-Message-Id: <160435732613.22617.11594316203999800733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 29 Feb 2020 03:59:52 -0000
+Message-Id: <160435732622.22617.8156581955651977319@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/fixes
-    old: eabc8bcb292fb9a5757b0c8ab7751f41b0a104f8
-    new: 29795de0d242a5ba45904b36a5fb67e38a304cb7
+  - ref: refs/heads/master
+    old: 161a5dffee43648268b159d48fcd3d34c6397a0c
+    new: 12f6c96886d6dbcb524112758cd1adb4215c2912
