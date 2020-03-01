@@ -1,31 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sun, 01 Mar 2020 00:06:15 -0000
-Message-Id: <160435734623.22617.9484778170678782901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sun, 01 Mar 2020 00:48:02 -0000
+Message-Id: <160435734633.22617.15201211890580461012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/rcu/next
-    old: 8a0161f67351697ccef6896c8226973e888729bf
-    new: 36dcdec0f4684349855aabe939480818a5c27926
-  - ref: refs/tags/irq-urgent-2020-02-22
-    old: 0000000000000000000000000000000000000000
-    new: bb57d57db7404088e6e9d92fdb336d2e649fed6c
-  - ref: refs/tags/ras-urgent-2020-02-22
-    old: 0000000000000000000000000000000000000000
-    new: f53166c337fb109ab79fe6f3b43169a39e9c6671
-  - ref: refs/tags/sched-for-bpf-2020-02-20
-    old: 0000000000000000000000000000000000000000
-    new: cf3f38ecfab94774ac86afff5fdd62f8c7112e0e
-  - ref: refs/tags/v5.6-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 7ac2ca549c3b362873332019d4f62e71b0deab4a
-  - ref: refs/tags/x86-urgent-2020-02-22
-    old: 0000000000000000000000000000000000000000
-    new: 4fd04ee250b5848740c33155065fab43d576462e
+  - ref: refs/heads/for-next
+    old: 152f9a049efc1c2bcd9ce3e3f365c0b610cd6944
+    new: e815aa4ec69442aa7ddd8eebd18be8d3e7738a3a
+  - ref: refs/heads/master
+    old: b3a987b0264d3ddbb24293ebff10eddfc472f653
+    new: 29795de0d242a5ba45904b36a5fb67e38a304cb7
+  - ref: refs/heads/v5.7-armsoc/dts64
+    old: dbb0a828e9ab5198bd0bb249f074d86910e123f6
+    new: 186444c146dcfa03c7a516900bbfa26f7eb47ed6
+  - ref: refs/heads/v5.7-armsoc/soc
+    old: e2d7c0d33d0a679c508cccc760ad1c03da4c8390
+    new: 4923caa8b3a4e3e821a55b944694fc261b4eee06
