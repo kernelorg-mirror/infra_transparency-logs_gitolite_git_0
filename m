@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 02 Mar 2020 10:08:40 -0000
-Message-Id: <160435735541.22617.13870412854075428106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Mon, 02 Mar 2020 10:10:11 -0000
+Message-Id: <160435735548.22617.688991298977721643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/next
-    old: be15278269343ec0e4d0e41bab5f64b49b0edb6b
-    new: ad2b9d922a3f3e7a6f0e90e9176ea6172ed48401
+  - ref: refs/heads/master
+    old: 953ba160f7d31ad7369614614e0e012e7ddc8dd1
+    new: a60d764b48d9bdd252631fa5f0b528fde8a9f4a6
