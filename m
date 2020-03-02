@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Mon, 02 Mar 2020 11:49:32 -0000
-Message-Id: <160435735680.22617.9907651187242618937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Mon, 02 Mar 2020 12:05:57 -0000
+Message-Id: <160435735690.22617.3074371843623791697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/ch/zstd
-    old: 14ec3ba21ac553e01760de1738485b486bb26302
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/next-integrity
+    old: 5780b9abd530982c2bb1018e2c52c05ab3c30b45
+    new: 555d6d71d57c4a2e4ff750f6a41d2b7d7c861863
