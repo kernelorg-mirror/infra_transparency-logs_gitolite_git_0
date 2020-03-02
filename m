@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 02 Mar 2020 05:54:41 -0000
-Message-Id: <160435735271.22617.5298482817111034975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 02 Mar 2020 06:55:31 -0000
+Message-Id: <160435735278.22617.12118108595991530932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/devel
-    old: f407557efcf31ead371318ce22c1e67d71fd570e
-    new: 471defc4b3047b85664870352f884c4473150921
-  - ref: refs/heads/master
-    old: f8788d86ab28f61f7b46eb6be375f8a726783636
-    new: 98d54f81e36ba3bf92172791eba5ca5bd813989b
-  - ref: refs/heads/next_master
-    old: bdc5461b23ca293a2a83c851423aae0dd32a48c0
-    new: 770fbb32d34e5d6298cc2be590c9d2fd6069aa17
+  - ref: refs/heads/auto-latest
+    old: 56b81fd77d2ee1458b3dfbcabae10a125f589e9f
+    new: 098fc59c6e07e394779dac74994128a53797cfdf
+  - ref: refs/tags/v5.6-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 2d43e16f5cfa0628825a884f732e18b2e789262c
