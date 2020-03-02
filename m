@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Mon, 02 Mar 2020 07:26:24 -0000
-Message-Id: <160435735348.22617.8429355779185519617@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 02 Mar 2020 07:52:02 -0000
+Message-Id: <160435735355.22617.14564418870809642379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/v5.6-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 2d43e16f5cfa0628825a884f732e18b2e789262c
+  - ref: refs/heads/x86-urgent-for-linus
+    old: 6bd3357b6181bd38c1a757168a8842e09ec6f3fb
+    new: bba42affa732d6fd5bd5c9678e6deacde2de1547
