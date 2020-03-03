@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Tue, 03 Mar 2020 17:16:32 -0000
-Message-Id: <160435738496.22617.4093661967943887903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 03 Mar 2020 17:21:09 -0000
+Message-Id: <160435738504.22617.14632464869095057139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/for-next
-    old: cdbcf82b86ea24aa942991b4233cd8ddf13f590c
-    new: 5680c39073611b1490a311d351d648f602aa8d13
+  - ref: refs/heads/for-rc
+    old: 6affca140cbea01f497c4f4e16f1e2be7f74bd04
+    new: 817a68a6584aa08e323c64283fec5ded7be84759
+  - ref: refs/heads/master
+    old: 45d0b75b98bf1de4b3a5b09188c75f3bfa3152b0
+    new: 98d54f81e36ba3bf92172791eba5ca5bd813989b
