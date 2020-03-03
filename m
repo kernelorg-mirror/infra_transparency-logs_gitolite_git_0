@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 03 Mar 2020 16:14:45 -0000
-Message-Id: <160435738369.22617.9259297072867933299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Tue, 03 Mar 2020 16:20:42 -0000
+Message-Id: <160435738376.22617.10543523566948151097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/queue
-    old: 5b4afa7ce57a12087fae2d1811fbcd4453c7245d
-    new: 70afd9b210084bd7151b685979e3148e2caf0d3e
+  - ref: refs/heads/locks-next
+    old: 98ca480a8f22fdbd768e3dad07024c8d4856576c
+    new: 0a68ff5e2e7cf2263674b7f0418b31e10b2a497f
