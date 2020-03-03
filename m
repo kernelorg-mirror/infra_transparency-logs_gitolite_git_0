@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Tue, 03 Mar 2020 13:21:50 -0000
-Message-Id: <160435737954.22617.11471193605310532072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 03 Mar 2020 13:21:53 -0000
+Message-Id: <160435737964.22617.646216653664029734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/tmp/aml-rebuild
+  - ref: refs/tags/perf-urgent-for-mingo-5.6-20200303
     old: 0000000000000000000000000000000000000000
-    new: 047b809815e55511df8e131b22a4180fca6d26a7
+    new: 46d712e139eafa829fdfb2954d7f3dc90293420d
