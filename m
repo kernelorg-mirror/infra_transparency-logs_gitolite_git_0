@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 03 Mar 2020 00:06:00 -0000
-Message-Id: <160435737094.22617.4453353014023608061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Tue, 03 Mar 2020 00:16:39 -0000
+Message-Id: <160435737102.22617.11776469200335360856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: c8e4aea41bc179fb786cd1eb3f3ec578605ce3a7
-    new: 21b0f61088989c19c58e57cfdb5429e0fab4494b
+  - ref: refs/heads/thermal/linux-next
+    old: 21d0fab5d6a9a13ed97ec4b4fc12e85968033a89
+    new: 558971a4c794b6edbdeca404bb0f0ed8d475d174
