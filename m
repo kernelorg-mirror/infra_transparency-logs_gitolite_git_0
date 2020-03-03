@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Tue, 03 Mar 2020 20:05:19 -0000
-Message-Id: <160435738696.22617.414358420779624253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 03 Mar 2020 21:05:12 -0000
+Message-Id: <160435738703.22617.1919455353625115219@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/zygo-debugging
-    old: 009b48ea8ba64f13950a9578b5aabfd3c0f75631
-    new: f43d283185f513468c02450daea07bed6677c167
+  - ref: refs/heads/master
+    old: e92d2d234098fc3b9bc4860773e9cb81e4928e42
+    new: ba3d9ab5d8273076f6880d3424273cb97e08392a
