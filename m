@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Tue, 03 Mar 2020 22:21:48 -0000
-Message-Id: <160435739042.22617.11118926738254028096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Tue, 03 Mar 2020 22:24:02 -0000
+Message-Id: <160435739053.22617.875401375886571975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/todo
-    old: 4d1c4e03ce8257114c50f59c247b3221a5ca7d92
-    new: a615ef467bdbe6169a26c70a34707747c0a441ef
+  - ref: refs/heads/next
+    old: 8b4a042711352adbb085c59c80c11534b2803422
+    new: 4849688fb3ec526b5831180a2eb6ff3890a48264
