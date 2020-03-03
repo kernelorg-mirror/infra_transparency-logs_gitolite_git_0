@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Tue, 03 Mar 2020 09:58:46 -0000
-Message-Id: <160435737470.22617.16336210624243150391@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux-compat
+Date: Tue, 03 Mar 2020 09:59:10 -0000
+Message-Id: <160435737478.22617.9506399083276998400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux-compat
 changes:
-  - ref: refs/heads/for-next
-    old: 42cd0ab476e2daffc23982c37822a78f9a53cdd5
-    new: 7d3ca507fda9b60544bb86b9ef89cadc14755d70
+  - ref: refs/heads/master
+    old: 118398c1c6540d44a070266cf3a39c5077775c8e
+    new: 279f36f2f608c0a838ee3b4b2aeeea10c7c97931
