@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Tue, 03 Mar 2020 11:07:32 -0000
-Message-Id: <160435737656.22617.511555108420577653@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Tue, 03 Mar 2020 11:10:05 -0000
+Message-Id: <160435737663.22617.6119516352600392853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/ata-debug.v3
-    old: 0000000000000000000000000000000000000000
-    new: 8a4f0e6a2a23086577f04e6582ecba328e380ba8
+  - ref: refs/heads/rtc-next
+    old: 82cb36dabe7077c993f2d398255a21c07bf0215d
+    new: 3d90fff64adf895c4ef898ef7bd2d5c2604c635b
