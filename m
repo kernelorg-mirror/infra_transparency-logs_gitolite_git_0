@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 04 Mar 2020 07:38:02 -0000
-Message-Id: <160435739584.22617.2875353412940789514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 04 Mar 2020 07:42:22 -0000
+Message-Id: <160435739591.22617.4748402310079061304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 209e2568c6970d174c45460d1e16c3e7e8571a5f
-    new: 9cb7406d543b8db15e455903566fb72a23235c75
+  - ref: refs/heads/for-kernelci
+    old: fe3b6e22c89a81ff473a1d2ddbb6ffdaf69b65cc
+    new: 9b41294326fd0f27679c4ca39499d6cb2f5b3a9b
