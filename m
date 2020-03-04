@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Wed, 04 Mar 2020 17:41:21 -0000
-Message-Id: <160435740589.22617.10215383243874169881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 04 Mar 2020 17:42:09 -0000
+Message-Id: <160435740596.22617.15884528659689782150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 4f9618afded495afb31a6777006827d009e075da
-    new: 429b11f7d60cdc60b9570e65fc609faa15a3d879
+  - ref: refs/tags/scmi-updates-5.7
+    old: 0000000000000000000000000000000000000000
+    new: f3179bfaf30452ed77c8c5dfce761f8f3e0e6fb5
