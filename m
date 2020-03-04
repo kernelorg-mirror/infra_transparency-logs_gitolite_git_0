@@ -1,25 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 04 Mar 2020 03:50:02 -0000
-Message-Id: <160435739399.22617.9889341229869741392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 04 Mar 2020 04:43:03 -0000
+Message-Id: <160435739407.22617.18151804472667133172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-5.7/io_uring
-    old: a2e002d987d4fac4bd78d6dc3cb3594207830998
-    new: 7a743e225b2a9da772b28a50031e1ccd8a8ce404
-  - ref: refs/heads/for-next
-    old: 19e8ecafda5837b771a525f273ff9dae1eb1be3f
-    new: faa30f83042609c91bdf04040a172fc13f640678
-  - ref: refs/heads/io_uring-buf-select
-    old: 3970b85a59f154ecb5fbd4cfff69ff9b8897dfb6
-    new: 897bca3df74967d9fa96933a8bab7280716180fb
-  - ref: refs/heads/io_uring-fd-pass
-    old: abead7a151cdc85263339f0951748bb63d5655e7
-    new: 843c96d0be7117bd89fcc9d9ed74f78130c2e527
+  - ref: refs/heads/akpm
+    old: 96eb50b7bbd14962313dfd1bf76a429f46846086
+    new: 7014137e201bc255ca354545a0ce1ec44279aae3
+  - ref: refs/heads/akpm-base
+    old: 3fe87465fab090e5984716bbfd89ac57d43098fa
+    new: da550d1b68149ea4eab6bfa4c0a020d3e02121c0
+  - ref: refs/heads/master
+    old: e78aa714e3261e23c7413fd6e719820e271ff128
+    new: bd78794fc00f79e6ae99e7f8f304554f399e3485
+  - ref: refs/tags/next-20191204
+    old: 563d52f066a07194dfe8690cfb63aa1bbe333e03
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20200304
+    old: 0000000000000000000000000000000000000000
+    new: 06dd007194976bbb0373af57568f7f796962def8
