@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 04 Mar 2020 14:13:44 -0000
-Message-Id: <160435740107.22617.12801435118642081112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
+Date: Wed, 04 Mar 2020 14:14:39 -0000
+Message-Id: <160435740117.22617.16992011613570810584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/devel
 changes:
-  - ref: refs/heads/for-linus
-    old: 4388f5ed16bb47f970f639cf5eca59b9338bafeb
-    new: 2339289c9c697b637b65e7f0e8b39744c9538c94
-  - ref: refs/heads/for-next
-    old: 8c67a5f6c038ed867a7abe8c662ea0af0526806f
-    new: 385377acc5a16664cee1a3c5edf8c53749a2fdab
+  - ref: refs/heads/x86/entry
+    old: 986ce73931b0b024c513fdd79cdb8080f9939892
+    new: 745245966c2912b2d4eb45d0e382eba96e9133bc
+  - ref: refs/tags/entry-v2-part3
+    old: 0000000000000000000000000000000000000000
+    new: 647888e6c386d05fce10ce91497a0204c792bfb9
