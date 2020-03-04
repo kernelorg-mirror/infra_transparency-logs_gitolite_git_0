@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Wed, 04 Mar 2020 10:06:23 -0000
-Message-Id: <160435739719.22617.6122845262501437799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 04 Mar 2020 10:08:35 -0000
+Message-Id: <160435739730.22617.6505108896131713598@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: 991100ba7a66d0c3995f8e991ad2ee647e5de7e5
-    new: 0c983cdc49a23709f9dbe2c1f98ae942cf32592e
+  - ref: refs/heads/socfpga_defconfig_fixes_for_v5.6
+    old: 0000000000000000000000000000000000000000
+    new: 41bae0caf5dc216c7b43712b8c2b6a0d63b4d655
