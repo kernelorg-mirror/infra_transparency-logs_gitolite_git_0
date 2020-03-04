@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 04 Mar 2020 01:45:41 -0000
-Message-Id: <160435739268.22617.17151777110840388279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Wed, 04 Mar 2020 01:51:54 -0000
+Message-Id: <160435739274.22617.15451958291312940727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/db845c
-    old: 5e722374b87cb837a15f2277dd0006df043be385
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 78efdb5c9fd48d4a8c177535190f53401125f8bc
+    new: 30a87f150bd605feca716c056ef9a9ebb1fee1f9
