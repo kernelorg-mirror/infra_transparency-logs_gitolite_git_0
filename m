@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 04 Mar 2020 11:17:54 -0000
-Message-Id: <160435739852.22617.158970453180965012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Wed, 04 Mar 2020 11:24:09 -0000
+Message-Id: <160435739861.22617.16666265202581318743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/irq/gic-v4.1-devel
-    old: 884eecb4b8f8daaa20ddb27286e55c164506fac0
-    new: f712c95f2fac09f545192ee6a67315356b98e68d
+  - ref: refs/tags/phy-for-5.6-rc_v2
+    old: 0000000000000000000000000000000000000000
+    new: 87ab5ae2cde26ea82af4b30e358da1ed399a9949
