@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Wed, 04 Mar 2020 11:42:34 -0000
-Message-Id: <160435739869.22617.10595561700847936851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 04 Mar 2020 11:55:24 -0000
+Message-Id: <160435739876.22617.4721752411852837133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/testing
-    old: edf0d283d988c0c7da53fa2cc1388649263470de
-    new: d1d17a359ce6901545c075d7401c10179d9cedfd
+  - ref: refs/heads/master
+    old: 11b916cdabd9f57a4cddf10fd743af2165930dcd
+    new: 8243036cae35c1be6992b0ef722d68585589d7d7
