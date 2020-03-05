@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Thu, 05 Mar 2020 15:56:56 -0000
-Message-Id: <160435742071.22617.10363202505600181028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 05 Mar 2020 16:03:33 -0000
+Message-Id: <160435742078.22617.6233260960113588168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/zygo-debugging
-    old: 6f23284e282cc51a16774f98e108a5747d7ad34a
-    new: 2c6a6f52a37b71a215a3edf4e8e248a2c788c73d
+  - ref: refs/heads/master
+    old: 6e93cf440908a87a1e30aec76bd54d52e0ad136c
+    new: f1eb453eb7cb4bcceac735338f311f7a49e66c0d
