@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Thu, 05 Mar 2020 21:53:04 -0000
-Message-Id: <160435742295.22617.17878439208978893192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Thu, 05 Mar 2020 21:55:32 -0000
+Message-Id: <160435742301.22617.2660004851954352832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/master
-    old: 9fe03307b7b67b2bb8adf0746bf688c369241ec3
-    new: 578c94ce759d0cb0f7c161b99c55f5e9a50daada
+  - ref: refs/heads/clk-next
+    old: 7c45519cbf92c6c901ae3951c03f9e0073017663
+    new: d09ffcebcdb80748c511a7f53b68281623f829ba
+  - ref: refs/heads/clk-phase-errors
+    old: c3944ec8c6df256ab480b56cb776f36df44b2ba5
+    new: 55c13463b6521b365568b000fcaec52b11a349a4
