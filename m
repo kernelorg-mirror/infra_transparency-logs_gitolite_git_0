@@ -1,25 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 05 Mar 2020 22:43:40 -0000
-Message-Id: <160435742351.22617.15231314424641961135@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Thu, 05 Mar 2020 22:48:05 -0000
+Message-Id: <160435742360.22617.6757088968194425755@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: zanussi
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 7083746f6fe6144576366ad4e64a028f0e5b1af2
-    new: 8c06616a3dabc5d5d2f970c46f4eb7989cbb5c27
-  - ref: refs/heads/linux-next
-    old: a76a126302eb84e78d7d3fc9c7e69487fb97e8e4
-    new: cf840f6c32df9a20f389c7c8aaf56fd1062eb90d
-  - ref: refs/heads/testing
-    old: a76a126302eb84e78d7d3fc9c7e69487fb97e8e4
-    new: cf840f6c32df9a20f389c7c8aaf56fd1062eb90d
-  - ref: refs/heads/intel_pstate-hwp-passive
+  - ref: refs/heads/v4.14-rt
+    old: a5ba91f90efefa03b75dba0a7268d1911d2700cc
+    new: 0e16752bdd50bea7991924098b0922eb2a62794b
+  - ref: refs/heads/v4.14-rt-rebase
+    old: 7492b529384d0f90e9164d20951aadefcd538f5c
+    new: 70eff3f03f51c002392ef949c54d6ecb52991c7e
+  - ref: refs/tags/v4.14.170-rt75
     old: 0000000000000000000000000000000000000000
-    new: f5d51fb3ce9fc89f08e7f389e146aa82593e84db
+    new: eb22fbd998c335885422e4855fbd860b3078d277
+  - ref: refs/tags/v4.14.170-rt75-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 81eb516b1702e6a08fcff75d74888fc99bcffd72
