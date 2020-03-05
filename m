@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
-Date: Thu, 05 Mar 2020 12:44:18 -0000
-Message-Id: <160435741545.22617.15718097129438775644@gitolite.kernel.org>
+Date: Thu, 05 Mar 2020 12:49:28 -0000
+Message-Id: <160435741557.22617.2560687964743901995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: tglx
 repo: pub/scm/linux/kernel/git/tglx/devel
 changes:
   - ref: refs/heads/x86/entry
-    old: 179dba32942c9b937e21d2f594e5a40f8e3adae1
-    new: a6fb027eefa411d15947fb3c0fc28ee3cfdb2a1a
+    old: a6fb027eefa411d15947fb3c0fc28ee3cfdb2a1a
+    new: 8d5ea6bd60d8dd372cbd5cd77d8c7ffe12c9f50e
