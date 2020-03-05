@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 05 Mar 2020 16:12:27 -0000
-Message-Id: <160435742091.22617.214554479749600957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Thu, 05 Mar 2020 16:20:31 -0000
+Message-Id: <160435742098.22617.9408034704561730920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/whatamess
-    old: 5680c39073611b1490a311d351d648f602aa8d13
-    new: fd1a2041fa7f667bc97731dd9205ef94c884c204
+  - ref: refs/heads/master
+    old: b8bb50ef1d7f06e4941cd34726b763a168bd2648
+    new: 197cb5ce9d4b776d6ee3f3ed7a8e97ce72fdf3bf
