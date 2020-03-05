@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 05 Mar 2020 13:15:47 -0000
-Message-Id: <160435741633.22617.7519053868297057323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 05 Mar 2020 13:15:51 -0000
+Message-Id: <160435741645.22617.15354952484679403919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/locks-5.6
-    old: 0000000000000000000000000000000000000000
-    new: d0dc426625a3183197a17d2e41d193282b2a8115
+  - ref: refs/heads/for-linus
+    old: 0d81886bda2f5d6747e816a76a044f544898032a
+    new: 667bc2270850ce5f1889ce9bcca2dffdc1ef1e5a
+  - ref: refs/heads/for-next
+    old: d5a8f185fed186746d6aa06a128cacdefcabea04
+    new: b1a52f86cbf6d1a33230c6c213b969b3dcf050bd
