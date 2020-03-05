@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 05 Mar 2020 20:35:09 -0000
-Message-Id: <160435742240.22617.17058119569354467492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 05 Mar 2020 20:50:02 -0000
+Message-Id: <160435742247.22617.7360612436796546217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/renesas/sdhi/new_manual_calib
-    old: 107f1a4e849d7c5e4579b43701a346113000945c
-    new: c6c74b53ec70295bbe860d3a18ceffe21b1f1c32
+  - ref: refs/heads/block-5.6
+    old: 764b53b26c9897b0693c934797e898d6cd883a26
+    new: 153031a301bb07194e9c37466cfce8eacb977621
