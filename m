@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 05 Mar 2020 20:31:20 -0000
-Message-Id: <160435742233.22617.11639708019172574063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 05 Mar 2020 20:35:09 -0000
+Message-Id: <160435742240.22617.17058119569354467492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/tty-linus
-    old: e8c75a30a23c6ba63f4ef6895cbf41fd42f21aa2
-    new: b85c821083359ef9fd524321af6f2a5d91730459
+  - ref: refs/heads/renesas/sdhi/new_manual_calib
+    old: 107f1a4e849d7c5e4579b43701a346113000945c
+    new: c6c74b53ec70295bbe860d3a18ceffe21b1f1c32
