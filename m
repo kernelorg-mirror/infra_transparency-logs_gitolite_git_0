@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
-Date: Thu, 05 Mar 2020 13:06:51 -0000
-Message-Id: <160435741580.22617.17312022021164789720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+Date: Thu, 05 Mar 2020 13:10:34 -0000
+Message-Id: <160435741591.22617.3572713628638101626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/devel
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
 changes:
-  - ref: refs/heads/x86/entry
-    old: 8d5ea6bd60d8dd372cbd5cd77d8c7ffe12c9f50e
-    new: 063d830cf3d1f5f272da182bfb13dfc7e7ed58b4
+  - ref: refs/heads/master
+    old: bd4f84737258b78a3a4cdcbaddb94b263268efdc
+    new: 828ffc88cd6d6813a82520640d09e7827bf2dcd2
