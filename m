@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Fri, 06 Mar 2020 15:56:11 -0000
-Message-Id: <160435743345.22617.6332533782793407404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 06 Mar 2020 15:56:59 -0000
+Message-Id: <160435743356.22617.3202426682184101709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: 5288f7b854ccfb4743fdbf5f505d8997cad07fc7
-    new: 8b78ad78f9b2d1c20b295f023d0467f6ed2d2414
+  - ref: refs/heads/omap-for-v5.7/soc
+    old: f4a5ac7bd96f13b67e0f554c3c7f1b6740e3dbdf
+    new: 0d53cc8b3319fc6d0d9656c428d03a3c1628c19f
