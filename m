@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 06 Mar 2020 15:51:24 -0000
-Message-Id: <160435743325.22617.17160114301450263406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 06 Mar 2020 15:52:08 -0000
+Message-Id: <160435743336.22617.2489779864195363470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-linus
-    old: efa9240ab1cb49790e67842b8e3229192fc47c47
-    new: 4ef52a47440ba85d66ff6a95ff84118aed52fd12
   - ref: refs/heads/for-next
-    old: 8a29a9e49f81a05d1062b41c78ab09cac2c3aa86
-    new: d39cc3982a2fb2e67a5145f46108a26dcb69101f
+    old: a3ae5449fcf33e3bc0d83c1cd062f47505b87032
+    new: 00c5b97b655de1d5d8f1e3b2c8f55f19303211b0
