@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Fri, 06 Mar 2020 15:36:51 -0000
-Message-Id: <160435743283.22617.8335788905980876705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Fri, 06 Mar 2020 15:38:35 -0000
+Message-Id: <160435743293.22617.15100153648825357967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/ch/default-pages
-    old: 0000000000000000000000000000000000000000
-    new: f7739df08fe2867734cdc47d26e5bf9991f3e797
+  - ref: refs/heads/compression
+    old: 84139769412e984bffc4d9f61bd3e3e9385aaad6
+    new: b3eb567587eb7b35d6117d08aabde3d743e0dd4e
