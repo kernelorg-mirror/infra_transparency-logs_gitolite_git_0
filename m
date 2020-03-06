@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 06 Mar 2020 16:37:16 -0000
-Message-Id: <160435743444.22617.11453826132021285376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Fri, 06 Mar 2020 16:56:08 -0000
+Message-Id: <160435743451.22617.6397843425207255002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/tags/regulator-fix-v5.6-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 91bf8dd18a65402daf49af28d8ff9ea0dcba0579
+  - ref: refs/heads/for-kernelci
+    old: 99f5034088a998f6826c470922dec01cec0a2cd7
+    new: d32f94e5bc2d20c15813a3baea9e16d0dc56998b
