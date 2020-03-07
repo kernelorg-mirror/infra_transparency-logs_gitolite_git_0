@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Sat, 07 Mar 2020 18:00:48 -0000
-Message-Id: <160435744177.22617.1941935163928420406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 07 Mar 2020 18:03:17 -0000
+Message-Id: <160435744185.22617.15854745888722237888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/next
-    old: a1766a49fc90df3ac1ab3004dd3d4a80480c1a31
-    new: 560b4d4691b07819f8d3e0cb030f72f863ec1ba3
+  - ref: refs/heads/master
+    old: 9d588f63602778716921bb638cda412cdeacabc8
+    new: 6f784a3179dce0d3e9ab5413766e2fd9631d3521
