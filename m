@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Sat, 07 Mar 2020 17:52:41 -0000
-Message-Id: <160435744169.22617.11698619354311664537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Sat, 07 Mar 2020 18:00:48 -0000
+Message-Id: <160435744177.22617.1941935163928420406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/tags/v5.6-rc1
-    old: 0000000000000000000000000000000000000000
-    new: ec001be2a91bfa61dba0347677856410f82df0b4
-  - ref: refs/tags/v5.5
-    old: 0000000000000000000000000000000000000000
-    new: 4e3112a240ba9986cc3f67a6880da6529a955006
-  - ref: refs/tags/v5.6-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f955178516c014cb4e40b6ce10f227fa0a6c2ae2
-  - ref: refs/tags/v5.6-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 7ac2ca549c3b362873332019d4f62e71b0deab4a
-  - ref: refs/tags/v5.6-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 2d43e16f5cfa0628825a884f732e18b2e789262c
+  - ref: refs/heads/next
+    old: a1766a49fc90df3ac1ab3004dd3d4a80480c1a31
+    new: 560b4d4691b07819f8d3e0cb030f72f863ec1ba3
