@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 08 Mar 2020 15:51:59 -0000
-Message-Id: <160435744749.22617.4547170601054058901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 08 Mar 2020 16:03:08 -0000
+Message-Id: <160435744760.22617.15966790515135802143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
   - ref: refs/heads/master
-    old: 61a09258f2e5b48ad0605131cae9a33ce4d01a9d
-    new: 378fee2e6b12f31ab3749e0aa4ed0a63be23e822
+    old: 1d6d14db1165db1ffc87fbddcf97eb70fdf84607
+    new: 915c740030aaeabf5ee883879224fbb4e5c7e290
