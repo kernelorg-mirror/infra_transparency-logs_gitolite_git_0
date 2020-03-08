@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Sat, 07 Mar 2020 21:40:16 -0000
-Message-Id: <160435744234.22617.15535258061339693239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Sun, 08 Mar 2020 00:03:14 -0000
+Message-Id: <160435744244.22617.7214776039129954294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: chunkuang.hu
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/locks-next
-    old: 6d390e4b5d48ec03bb87e63cf0a2bff5f4e116da
-    new: 30fe0d07fd7b27d41d9b31a224052cc4e910947a
+  - ref: refs/heads/master
+    old: 556a751929464d2ec40d2f3f2d0709c60486f544
+    new: 47fc3fdf2452ead455819d80e651d3a79e95217f
