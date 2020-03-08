@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Sun, 08 Mar 2020 13:28:09 -0000
-Message-Id: <160435744695.22617.3070721208933138718@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sun, 08 Mar 2020 13:45:58 -0000
+Message-Id: <160435744702.22617.7729046419219486360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/for_autotest
-    old: 297438103abd4d37b7a3ff41d60911d60b5e764b
-    new: 8c620c664fae3f110bf5016ca623aaa482068d7f
-  - ref: refs/tags/for_autotest_next
-    old: 297438103abd4d37b7a3ff41d60911d60b5e764b
-    new: 8c620c664fae3f110bf5016ca623aaa482068d7f
-  - ref: refs/tags/for_upstream
-    old: 297438103abd4d37b7a3ff41d60911d60b5e764b
-    new: 8c620c664fae3f110bf5016ca623aaa482068d7f
+  - ref: refs/heads/master
+    old: 4be5ca67d59d707a4b1c8608ca230ad65aa4f232
+    new: 71811cac8532b2387b3414f7cd8fe9e497482864
