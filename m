@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Sun, 08 Mar 2020 00:03:14 -0000
-Message-Id: <160435744244.22617.7214776039129954294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-5.2.y
+Date: Sun, 08 Mar 2020 00:58:45 -0000
+Message-Id: <160435744253.22617.2281550068117914596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chunkuang.hu
-repo: pub/scm/docs/kernel/ksmap
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux-5.2.y
 changes:
-  - ref: refs/heads/master
-    old: 556a751929464d2ec40d2f3f2d0709c60486f544
-    new: 47fc3fdf2452ead455819d80e651d3a79e95217f
+  - ref: refs/heads/linux-5.2.y
+    old: 5272697bec5ec1661510d6dacd4936b58ceb57c6
+    new: bd3813c9785b1a4e3771dfc7e237f31cf2dd620f
+  - ref: refs/tags/v5.2.34
+    old: 0000000000000000000000000000000000000000
+    new: b6d98143efec1aa00779cd5bb22836ac8582f941
