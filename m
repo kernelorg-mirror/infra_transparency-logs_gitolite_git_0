@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Mon, 09 Mar 2020 17:29:19 -0000
-Message-Id: <160435746043.22617.12088826487248607864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Mon, 09 Mar 2020 17:49:59 -0000
+Message-Id: <160435746054.22617.12431758891209405176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: jwboyer
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/next
-    old: e46b2d99d2742df792ec4089722921bf939458c2
-    new: 7f1a754f60a41afef7109892480a49dfae35278a
-  - ref: refs/heads/pu
-    old: 5eec745f6f8f6a7bd5a604dc1f886e7e9e0ae4f1
-    new: 09403e4f88a661463bcd15c8cedc889cf0b108ae
+  - ref: refs/heads/master
+    old: 0148cfefcbf98898ca65bb26d9d7d638b30e211d
+    new: d553c05dd0def93fca6525b0fb1b802580d17760
