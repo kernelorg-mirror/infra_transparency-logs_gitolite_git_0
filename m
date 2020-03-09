@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 09 Mar 2020 15:29:56 -0000
-Message-Id: <160435745876.22617.2027143444089871145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Mon, 09 Mar 2020 15:31:34 -0000
+Message-Id: <160435745883.22617.11317980642388170045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/fixes
-    old: b7bae9670f68649ae3aa72bb42e33e77a0be9501
-    new: 4ad6a9d5248bc5a5bd780003a76e6500f5a40435
-  - ref: refs/heads/for-next
-    old: 40becacd97f0fe515a645329b0e4c46e52321ca6
-    new: 0444f8a59edb84903eb699e78e73839dc9626031
+  - ref: refs/heads/sched-sis-v1r1
+    old: 1a27c7d5ac356159b6c2c193c7d1c35f901d5c43
+    new: 0000000000000000000000000000000000000000
