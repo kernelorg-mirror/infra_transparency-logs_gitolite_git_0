@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 09 Mar 2020 20:00:52 -0000
-Message-Id: <160435746507.22617.13897367974217566022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsaenz/linux-rpi
+Date: Mon, 09 Mar 2020 20:04:56 -0000
+Message-Id: <160435746515.22617.1528734851773344140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: nsaenz
+repo: pub/scm/linux/kernel/git/nsaenz/linux-rpi
 changes:
-  - ref: refs/heads/queue-next
-    old: f28ea13390661bcfbf6ccb9234f86c2153f383a0
-    new: 797c59a5b1e7f3d068d485744b1fdf44b6ae5fc6
+  - ref: refs/tags/bcm2835-defconfig-next-2020-03-09
+    old: 0000000000000000000000000000000000000000
+    new: 93d3ae352bb5cda928570cfa2247d9c529605bef
