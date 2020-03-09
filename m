@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 09 Mar 2020 16:28:50 -0000
-Message-Id: <160435745968.22617.12042070913203826947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 09 Mar 2020 16:36:05 -0000
+Message-Id: <160435745974.22617.5117585322178948166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for_next_v5.7_socfpga_dts_v1
-    old: ae0feb88430024938242cc657df48c0657e60bc3
-    new: 80f132d737091055ea79a59e03d1880aaf4203e3
+  - ref: refs/heads/debugfs_remove_return_value
+    old: e20c58c24a5a6aa73e6d9d98fd5c5409ce271e92
+    new: 74a6626f2f84bff8326f304f0ad28b6093fee964
