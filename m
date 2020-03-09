@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 09 Mar 2020 06:06:43 -0000
-Message-Id: <160435745203.22617.642146961275406660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Mon, 09 Mar 2020 07:13:24 -0000
+Message-Id: <160435745211.22617.6588455521703308582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/testing
-    old: 3747535206d89efd95bd0813f7723ac252615340
-    new: b582cfdf1fed0f503c4ef20e9df82273d8b57dd6
+  - ref: refs/heads/pending
+    old: 425c075dcbb2009a526fffb40ada846acc40d2b1
+    new: fdfa5f31b8b1329d92d7e37b828c504e6f99e34f
+  - ref: refs/tags/iwlwifi-next-sent-for-review-2020-03-09
+    old: 0000000000000000000000000000000000000000
+    new: fdfa5f31b8b1329d92d7e37b828c504e6f99e34f
