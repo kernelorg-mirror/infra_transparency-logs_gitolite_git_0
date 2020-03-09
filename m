@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Sun, 08 Mar 2020 23:56:40 -0000
-Message-Id: <160435744998.22617.10317493568471909598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 09 Mar 2020 00:07:21 -0000
+Message-Id: <160435745009.22617.2647971728047624090@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: 6dd275f3973490deaebe49f98bd9e60a7ce8cc63
-    new: cc5bb5f83e3e81301ec13c2e8da1305ec294223e
+  - ref: refs/heads/dev
+    old: 46c8f684c32a7c2519ea3a71293393e82fdaae8c
+    new: 4ae4f2000242691d32611604095a9fdef1e01806
+  - ref: refs/heads/rcu/next
+    old: 28b441686964dc950cade6375e018d3cae9cbff6
+    new: 46c8f684c32a7c2519ea3a71293393e82fdaae8c
