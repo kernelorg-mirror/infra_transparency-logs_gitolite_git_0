@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsaenz/linux-rpi
-Date: Mon, 09 Mar 2020 20:04:56 -0000
-Message-Id: <160435746515.22617.1528734851773344140@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 09 Mar 2020 20:08:48 -0000
+Message-Id: <160435746522.22617.11187209212645180957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsaenz
-repo: pub/scm/linux/kernel/git/nsaenz/linux-rpi
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/bcm2835-defconfig-next-2020-03-09
-    old: 0000000000000000000000000000000000000000
-    new: 93d3ae352bb5cda928570cfa2247d9c529605bef
+  - ref: refs/heads/master
+    old: 2da29f7420868d9212a1443f8a284da288fe0762
+    new: 21a6286ec510be08c81b15eff371a0b2756cb2ea
