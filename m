@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Mon, 09 Mar 2020 14:57:52 -0000
-Message-Id: <160435745856.22617.3700350844600212974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 09 Mar 2020 15:19:59 -0000
+Message-Id: <160435745863.22617.400539083810439076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/sched-sis-v1r1
-    old: 0000000000000000000000000000000000000000
-    new: 1a27c7d5ac356159b6c2c193c7d1c35f901d5c43
+  - ref: refs/heads/sunxi/dt-for-5.7
+    old: 91f480d409429db29b402c3200e4a6f1e519ba87
+    new: 2345b744f4f911713dcada64ea16a614f5be9328
+  - ref: refs/heads/sunxi/for-next
+    old: 8944fe11706971451f19992cc1b9517de8b52d9f
+    new: f63e01a7ce192cf4facc31367261218d41d8578f
