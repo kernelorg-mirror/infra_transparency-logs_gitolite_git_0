@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 09 Mar 2020 14:28:23 -0000
-Message-Id: <160435745797.22617.3039349154731438262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Mon, 09 Mar 2020 14:46:09 -0000
+Message-Id: <160435745805.22617.12208202591284363684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo-5.6-20200309
+  - ref: refs/heads/master
+    old: 98d54f81e36ba3bf92172791eba5ca5bd813989b
+    new: 2c523b344dfa65a3738e7039832044aa133c75fb
+  - ref: refs/tags/v5.6-rc5
     old: 0000000000000000000000000000000000000000
-    new: 80dbe526b93bfd1eb29897c9c081799a3ef2c582
+    new: f63824d61a49150788a0cc3f8376b48d717bed3e
