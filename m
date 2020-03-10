@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Tue, 10 Mar 2020 14:56:46 -0000
-Message-Id: <160435748610.22617.5833658326805538185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 10 Mar 2020 15:04:35 -0000
+Message-Id: <160435748617.22617.7189801587196232017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/fix_busy_mode_with_r1b
-    old: 0000000000000000000000000000000000000000
-    new: 01a024cdd983b6a4b2db8750960a27bed3df6e0e
+  - ref: refs/heads/master
+    old: 0bcb71f742f306bcc3b63762a9f2144ee18b547d
+    new: c59ea422ccee946625f2fe835053f91f3a2c8cf7
