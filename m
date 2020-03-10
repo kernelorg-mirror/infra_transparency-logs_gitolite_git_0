@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 10 Mar 2020 13:11:06 -0000
-Message-Id: <160435748237.22617.14839468442504141877@gitolite.kernel.org>
+Date: Tue, 10 Mar 2020 13:11:17 -0000
+Message-Id: <160435748248.22617.10552550572094136285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: borntraeger
 repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
   - ref: refs/heads/kernelorgmaster
-    old: d718fdc3e752ba51ddb2b5554d3db98a09355cc2
-    new: b339bd9491dc99721e66ed49850511ea66665ba0
+    old: b339bd9491dc99721e66ed49850511ea66665ba0
+    new: 0000000000000000000000000000000000000000
