@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Tue, 10 Mar 2020 12:40:58 -0000
-Message-Id: <160435748154.22617.15804194661163681474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 10 Mar 2020 12:42:13 -0000
+Message-Id: <160435748163.22617.10698929534423420989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/for-next
-    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
-    new: 2c523b344dfa65a3738e7039832044aa133c75fb
+  - ref: refs/heads/linux-4.14.y
+    old: 734382e2d26e735aa51df0230c1efb5ddd6b8dce
+    new: d5b7f770c4ed8ec0f3efb2a110406d2199fab05e
