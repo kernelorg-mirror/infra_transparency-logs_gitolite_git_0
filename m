@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 10 Mar 2020 15:04:35 -0000
-Message-Id: <160435748617.22617.7189801587196232017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Tue, 10 Mar 2020 15:07:04 -0000
+Message-Id: <160435748625.22617.6216739010215418425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/master
-    old: 0bcb71f742f306bcc3b63762a9f2144ee18b547d
-    new: c59ea422ccee946625f2fe835053f91f3a2c8cf7
+  - ref: refs/heads/locks-5.7
+    old: 149cd5db00333f239e8f36e8bd8e3673e2b44211
+    new: 88a3248184e3baad2c66191341535434e3702690
