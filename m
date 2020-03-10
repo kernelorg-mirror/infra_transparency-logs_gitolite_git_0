@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Tue, 10 Mar 2020 15:25:24 -0000
-Message-Id: <160435748662.22617.1909568017757154956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Tue, 10 Mar 2020 15:37:03 -0000
+Message-Id: <160435748672.22617.7410557964588367860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/agilex_clks_v3
-    old: f935b30f4dc30e7fabaf7eb5017a4754f17181f1
-    new: 4f8f63404c7f35aeae7570f9e8a1c1e732bcef60
+  - ref: refs/heads/for-next
+    old: a0d4a141750df51135499f96c355c4d76add5505
+    new: a38722788857f862cca8d9b8a28c09029c984caa
