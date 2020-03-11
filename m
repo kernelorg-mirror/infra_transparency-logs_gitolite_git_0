@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 11 Mar 2020 09:14:25 -0000
-Message-Id: <160435749681.22617.9866904133798958621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 11 Mar 2020 09:17:21 -0000
+Message-Id: <160435749687.22617.7716820377219343123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/for-next
-    old: 48b4bfe7105f646e270596bf9d22df0e8a4ae217
-    new: 4559a11e48d5246865e58ff984378759ee8d4462
+  - ref: refs/tags/pinctrl-v5.6-2
+    old: 0000000000000000000000000000000000000000
+    new: 9accc06a993ec721424b1ef8bd399cc52b708954
