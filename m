@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Wed, 11 Mar 2020 15:44:29 -0000
-Message-Id: <160435750219.22617.8420506962063628822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Wed, 11 Mar 2020 15:49:21 -0000
+Message-Id: <160435750228.22617.8606554486092097581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mraynal
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/nand/next
-    old: 0d7d6c8183aadb1dcc13f415941404a7913b46b3
-    new: a5d53ad26a8b441325eb9de8e9bb816584ebca7c
+  - ref: refs/heads/compression
+    old: 48af79183550aea68968c2cc4a5ce2924f482fe5
+    new: 2d5aeb3b52dceb88d3ed992e561f1c603e43ee7f
