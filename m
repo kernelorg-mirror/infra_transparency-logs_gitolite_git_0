@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Wed, 11 Mar 2020 03:28:30 -0000
-Message-Id: <160435749317.22617.16102856176971566639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Wed, 11 Mar 2020 04:08:43 -0000
+Message-Id: <160435749325.22617.2807830328560438592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/for-next
-    old: c892193c1ec595e7f3f599ce817697d9a3d17f81
-    new: f4fdc1675c8633ef1d9272eb5ad0fe6f98a1520d
+  - ref: refs/heads/master
+    old: 551bbc17d64237da0555a817fd4552bd706dd987
+    new: 70a6be735d0b089b10546cedcea3a043545bc7c0
