@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 11 Mar 2020 08:09:35 -0000
-Message-Id: <160435749602.22617.17502720541143127242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Wed, 11 Mar 2020 08:26:11 -0000
+Message-Id: <160435749610.22617.14417465596396108488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 9a2dd570591ea1d53284208ab8838c0ab2a08340
-    new: 4a33691c4cea9eb0a7c66e87248be4637e14b180
+  - ref: refs/heads/at24/for-current
+    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
+    new: c7228d6826a47636617a3f7abadd82eeb14078e4
