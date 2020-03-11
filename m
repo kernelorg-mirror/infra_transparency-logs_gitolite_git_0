@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 11 Mar 2020 13:07:45 -0000
-Message-Id: <160435749970.22617.1104478386057164231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Wed, 11 Mar 2020 13:09:18 -0000
+Message-Id: <160435749976.22617.17755656474594585905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: babf3164095b0670435910340c2a1eec37757b57
-    new: 13fac1d851e09109096b5862bf37c3da6908fb48
+  - ref: refs/heads/linux-4.14.y
+    old: d5b7f770c4ed8ec0f3efb2a110406d2199fab05e
+    new: c23e0b0dc6930b41fc7af94bfa48cee04f327d8d
