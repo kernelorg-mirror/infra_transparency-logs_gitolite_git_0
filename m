@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Wed, 11 Mar 2020 17:48:57 -0000
-Message-Id: <160435750400.22617.6825749274003390205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Wed, 11 Mar 2020 17:58:23 -0000
+Message-Id: <160435750406.22617.3651101670977816666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/master-pending
-    old: 25e1c630673abfa3af24ed83060a004d7d4d7475
-    new: 1702653227e125cf63f7cbc1b0133d4e63ce37a3
-  - ref: refs/heads/pending
-    old: 8098994ce0e3684547d874966af5d4c27c11f855
-    new: 1b6e207a96a9033b6483e63c0dc6c200c725061a
+  - ref: refs/heads/for-next/asm-annotations
+    old: 1157eb8f2ef3f5ff3acc372e36a657a96cd9754c
+    new: 9a25136a61179fe79689abf3c3fc67f89ce9ec13
+  - ref: refs/heads/for-next/core
+    old: 977d98c19e909c115ee046f8006459e285af831f
+    new: 1424835a7c53fcf12270c6df2ca26bd26bd26d2f
+  - ref: refs/heads/for-next/misc
+    old: b8f58ac7c38af1e22db125622a3a3e9bb9fb9fa2
+    new: f0c0d4b74d59809568f560001c8f88e8211334a4
