@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 11 Mar 2020 12:34:47 -0000
-Message-Id: <160435749905.22617.8201472671115090491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Wed, 11 Mar 2020 12:39:45 -0000
+Message-Id: <160435749915.22617.4744382250045423763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: 696eabb5a0c5e9461b6e8ab2638632e5a533c52b
-    new: 4bf9241d17acac063b9e25acbc1f08f57f8059cc
+  - ref: refs/heads/locks-5.7
+    old: 88a3248184e3baad2c66191341535434e3702690
+    new: e2de130a568c95f67c8e6c24ad2043fade40b108
