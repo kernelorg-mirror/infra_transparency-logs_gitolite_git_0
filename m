@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
 Date: Wed, 11 Mar 2020 08:06:34 -0000
-Message-Id: <160435749563.22617.9670724711703102348@gitolite.kernel.org>
+Message-Id: <160435749573.22617.17630225897290109736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/master
-    old: 71811cac8532b2387b3414f7cd8fe9e497482864
-    new: bb0084ec893ebed123911e50c93f3b8ae8470531
+  - ref: refs/heads/renesas-arm-dt-for-v5.7
+    old: ae9ff549743e83652d01ca8841a70389e205d3bf
+    new: 99ae78f1fc3a73c88fe726c676ae963ce722bf20
