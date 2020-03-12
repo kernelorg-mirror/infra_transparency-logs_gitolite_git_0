@@ -1,31 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Thu, 12 Mar 2020 22:20:38 -0000
-Message-Id: <160435752492.22617.18051670490958664555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Thu, 12 Mar 2020 22:24:36 -0000
+Message-Id: <160435752499.22617.2574650483261381683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/for-5.7/arm/core
-    old: 06ddf3cba2ee9116b8524d6b516d32531106553e
-    new: 98f4a6946209eed61cc88582016d19f3cadbff89
-  - ref: refs/heads/for-5.7/arm/defconfig
-    old: c1725a576c6c89ffbf205ad18e9b8046defe93d4
-    new: 224c6632050481885368d5b7f3db56254a34c247
-  - ref: refs/heads/for-5.7/arm64/dt
-    old: 4772eace8b2ee5ad4b26b32df06c451567ae3d2c
-    new: 84eaaf7500036f292f5563b39a983c492d5b12ae
-  - ref: refs/heads/for-5.7/clk
-    old: e8042678cd432087d5b6d322322fa6e3c4831e6e
-    new: efdd205ccbfaa80bd932bc2fba498026c09db502
-  - ref: refs/heads/for-5.7/cpuidle
-    old: be92d90881a7a92cbd882ad27727551572cfadd9
-    new: e752b86ca0835e6f6913f591ab2056bc46cc8ad8
-  - ref: refs/heads/for-next
-    old: 54248d23643974c55591a015cac30533317b7213
-    new: 90060ae838202bc3eda36af3e2f825b5bca48fc9
+  - ref: refs/heads/linux-4.14.y
+    old: c23e0b0dc6930b41fc7af94bfa48cee04f327d8d
+    new: 12cd844a39ed16aa183a820a54fe6f9a0bb4cd14
+  - ref: refs/heads/linux-4.19.y
+    old: 624c124960e89afb43869bce83b067d94cf661ca
+    new: 5692097116094a4a7045abcc1dbc172dbdc5657e
+  - ref: refs/heads/linux-4.4.y
+    old: 836f82655232ea02028bb5857f19bfd950b33c33
+    new: 6fd21f1d7907d9cfcd406bc64935aa00fa100b66
+  - ref: refs/heads/linux-4.9.y
+    old: 823586b24f3634fefd5b5e83293920023c6f008c
+    new: 19c646f01e4ace1e5e5b3de2749de25bc86b79a1
+  - ref: refs/heads/linux-5.4.y
+    old: d262b82164a3ad1264012b4041c6c75103fe153a
+    new: 18fe53f6dfbc5ad4ff2164bff841b56d61b22720
+  - ref: refs/heads/linux-5.5.y
+    old: c68f329e75f263dfd4672569af855247d5120f4f
+    new: 81b6e04c4b05e89401f4182d7bc6a85640ff2d4f
+  - ref: refs/heads/master
+    old: 98d54f81e36ba3bf92172791eba5ca5bd813989b
+    new: 2c523b344dfa65a3738e7039832044aa133c75fb
