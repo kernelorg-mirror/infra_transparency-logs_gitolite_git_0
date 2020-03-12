@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Thu, 12 Mar 2020 14:30:47 -0000
-Message-Id: <160435751825.22617.10686271558301223956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Thu, 12 Mar 2020 14:36:39 -0000
+Message-Id: <160435751832.22617.9531248747800337331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/tags/fuse-fixes-5.6-rc6
-    old: 0000000000000000000000000000000000000000
-    new: eca8dd25e5f78213c2174082e7375c59abef5149
+  - ref: refs/heads/for-next
+    old: a38722788857f862cca8d9b8a28c09029c984caa
+    new: a0d4a141750df51135499f96c355c4d76add5505
