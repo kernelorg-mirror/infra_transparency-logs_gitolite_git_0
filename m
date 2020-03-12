@@ -1,34 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 12 Mar 2020 22:24:46 -0000
-Message-Id: <160435752506.22617.6298328415292904103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 12 Mar 2020 22:28:31 -0000
+Message-Id: <160435752517.22617.9612027245556847236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/v4.14.173
-    old: 0000000000000000000000000000000000000000
-    new: 66430b00c4b5dc1c75505481d51d7e78f0439f32
-  - ref: refs/tags/v4.19.109
-    old: 0000000000000000000000000000000000000000
-    new: d97ef0946f528bf1ffdffa63df057b637dfc94d9
-  - ref: refs/tags/v4.4.216
-    old: 0000000000000000000000000000000000000000
-    new: 99b2b6b1e9f120667c7d09df2d473f0e1412b30e
-  - ref: refs/tags/v4.9.216
-    old: 0000000000000000000000000000000000000000
-    new: e041f93f61923cadfa4eecd9e9ac14a85cbdf55c
-  - ref: refs/tags/v5.4.25
-    old: 0000000000000000000000000000000000000000
-    new: 4b0d4575abe2f40396cb59118768b96d2533d1be
-  - ref: refs/tags/v5.5.9
-    old: 0000000000000000000000000000000000000000
-    new: acf9d214a57aed2657997161886309483d501861
-  - ref: refs/tags/v5.6-rc5
-    old: 0000000000000000000000000000000000000000
-    new: f63824d61a49150788a0cc3f8376b48d717bed3e
+  - ref: refs/heads/master
+    old: a56d361f66a78cabaf594b611d817a528ad1d489
+    new: 30e9940356dc67959877f4b2417da33ebdefbb79
+  - ref: refs/heads/next
+    old: 059072f37a266f8d25ca280b14b35a6943ba436d
+    new: 7574825f8cf57f26eef9d04dc6186e52be59b1ab
+  - ref: refs/heads/pu
+    old: 9a5d6d0f8ac3ac1a9e8f8439ddffffb47b502443
+    new: e72e95ad34c1a654beb3b277fe7aa59d5bde7e26
