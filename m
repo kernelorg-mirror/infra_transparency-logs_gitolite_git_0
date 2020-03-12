@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Thu, 12 Mar 2020 12:05:03 -0000
-Message-Id: <160435751524.22617.1661590058165022752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 12 Mar 2020 12:10:20 -0000
+Message-Id: <160435751530.22617.4752535619107422062@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/master
-    old: 7548bf8c17d84607c106bd45d81834afd95a2edb
-    new: 0eae14a067c5b2596c5a1049561cbc86b990c7ce
+  - ref: refs/heads/next-integrity
+    old: 96c82175d13879a0d465429419451eaad6e21258
+    new: 9e2b4be377f0d715d9d910507890f9620cc22a9d
