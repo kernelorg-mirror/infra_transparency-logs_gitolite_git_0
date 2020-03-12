@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Thu, 12 Mar 2020 14:50:42 -0000
-Message-Id: <160435751853.22617.14027254079927386815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/slimbus
+Date: Thu, 12 Mar 2020 15:22:12 -0000
+Message-Id: <160435751862.22617.16095705807817319871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: srini
+repo: pub/scm/linux/kernel/git/srini/slimbus
 changes:
-  - ref: refs/heads/next
-    old: 70b3eeed49e8190d97139806f6fbaf8964306cdb
-    new: 1320a4052ea11eb2879eb7361da15a106a780972
+  - ref: refs/heads/for-next
+    old: 526eaf5d08a21d2ea4b84f7df348702ba5cae00a
+    new: ba1589ff458e032f40780188189eb0fb5a71a103
