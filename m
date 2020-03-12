@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 12 Mar 2020 16:39:32 -0000
-Message-Id: <160435752067.22617.8923710963630835131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Thu, 12 Mar 2020 16:40:52 -0000
+Message-Id: <160435752075.22617.6161239959430695630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/tty-testing
-    old: da9a5aa3402db0ff3b57216d8dbf2478e1046cae
-    new: c57c1644c266a42579dccd919c11d247be48cca5
+  - ref: refs/heads/binderfs_new_mount_api
+    old: 2c523b344dfa65a3738e7039832044aa133c75fb
+    new: 5afe6fb99c8f5be97e0dd46777ba6505db9426ff
