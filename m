@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 12 Mar 2020 09:03:49 -0000
-Message-Id: <160435751338.22617.10348203024400288891@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Thu, 12 Mar 2020 09:09:32 -0000
+Message-Id: <160435751348.22617.3781843627896580552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/master
-    old: 1f7ed87e6c9046ea40a211a29caf1b01558ce327
-    new: 1dab341b33ea95ef4e439de033667e1de1cbe2a6
+  - ref: refs/heads/tty-testing
+    old: 2607d7246fb2a392091150e1a3ff4371a582d85f
+    new: 9a8da6082ddb4689baf34dcdf2a53985e25753f3
