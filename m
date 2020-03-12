@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Thu, 12 Mar 2020 14:18:33 -0000
-Message-Id: <160435751819.22617.5636367341440746972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Thu, 12 Mar 2020 14:30:47 -0000
+Message-Id: <160435751825.22617.10686271558301223956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/tags/kvm-s390-master-5.6-1
-    old: a3c9d938b933cf03ad6b81b1daafc9f96342fb26
-    new: ebe6a6ab47025cdb731ef92fb9b7e5e5f1321675
+  - ref: refs/tags/fuse-fixes-5.6-rc6
+    old: 0000000000000000000000000000000000000000
+    new: eca8dd25e5f78213c2174082e7375c59abef5149
