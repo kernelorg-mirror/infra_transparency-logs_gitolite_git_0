@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Thu, 12 Mar 2020 10:19:03 -0000
-Message-Id: <160435751421.22617.7942842539244074825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 12 Mar 2020 11:23:52 -0000
+Message-Id: <160435751427.22617.4647027249754898778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/binderfs_selftests
-    old: a806720e1ef4574f8c1bebb04b955ed45dd55b0f
-    new: 64c6494a168271e554c239c080e16dcfe526985c
+  - ref: refs/heads/irq/its-balance-mappings
+    old: b86736fd1e0b480560c8c4066e620769afb8817f
+    new: 762a7ccf415415be9533676a57104957b72bb1a4
