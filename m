@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Thu, 12 Mar 2020 20:27:32 -0000
-Message-Id: <160435752394.22617.1841948928707164249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 12 Mar 2020 20:33:17 -0000
+Message-Id: <160435752403.22617.8074835896137955432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/testing
-    old: 47422ea295bf494a46335eaadb5f2f5e02df99a6
-    new: 9591aa8b2f737edd5dbca73d328733c657418eb1
+  - ref: refs/heads/staging-next
+    old: 7d50888090198bf3ea8db17731bf2a642b86dc5a
+    new: c15e7f072288bc6d19bbab065a8b60ca096529bf
