@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 12 Mar 2020 15:29:00 -0000
-Message-Id: <160435751883.22617.3974156231024223353@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
+Date: Thu, 12 Mar 2020 15:37:30 -0000
+Message-Id: <160435751893.22617.8353441958207036095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: ebiggers
+repo: pub/scm/fs/fscrypt/fscrypt
 changes:
-  - ref: refs/heads/master
-    old: 37ccc12bbcef880e6b3fdf7e03cf9e5fe9df99f2
-    new: cb875a3968a8f4ddc9e09ca30d2a63338f8825f7
+  - ref: refs/heads/inline-encryption
+    old: e2a886cbde4e86d77725c8811b7e775541a5d453
+    new: 4500415420e900fe469ad699b4bc0858c19938d9
