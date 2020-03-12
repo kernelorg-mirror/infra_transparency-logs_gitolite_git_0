@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Thu, 12 Mar 2020 20:26:48 -0000
-Message-Id: <160435752388.22617.2949966392057994637@gitolite.kernel.org>
+Date: Thu, 12 Mar 2020 20:27:32 -0000
+Message-Id: <160435752394.22617.1841948928707164249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/misc-pending
-    old: 36cfb6cbcb6178796cbb75553ee979d659668d75
-    new: c6a9213418973cfae954b1fcc8ff5f493d8c1c8c
+  - ref: refs/heads/testing
+    old: 47422ea295bf494a46335eaadb5f2f5e02df99a6
+    new: 9591aa8b2f737edd5dbca73d328733c657418eb1
