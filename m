@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Thu, 12 Mar 2020 18:24:00 -0000
-Message-Id: <160435752259.22617.13569057386006743671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 12 Mar 2020 18:26:06 -0000
+Message-Id: <160435752267.22617.3949667545654802399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/binderfs_new_mount_api
-    old: 8ef9c25039f8da6e9acf6b95e5d8d0001c4eabe2
-    new: d0b16f6912dd52b3b1b9b1a24ce1a1ce1e87edec
+  - ref: refs/heads/master
+    old: e1f550dc44a4d535da4e25ada1b0eaf8f3417929
+    new: b09fe70ef520e011ba4a64f4b93f948a8f14717b
