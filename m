@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Thu, 12 Mar 2020 08:02:58 -0000
-Message-Id: <160435751193.22617.18054762352345610091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 12 Mar 2020 08:24:23 -0000
+Message-Id: <160435751200.22617.547103724367910704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/at24/for-current
-    old: c7228d6826a47636617a3f7abadd82eeb14078e4
-    new: 58d6fee50e67bb1c69977f1a534ccb17bf58b0f1
+  - ref: refs/heads/master
+    old: cd356fa1924abe0cd543e0afc49040108a30f0f1
+    new: c436f71fa0b43d7045cd9b39ba8b0212a1e55cd5
