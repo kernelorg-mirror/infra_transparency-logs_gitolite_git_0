@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 12 Mar 2020 09:11:23 -0000
-Message-Id: <160435751355.22617.14134779546159813134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Thu, 12 Mar 2020 09:21:41 -0000
+Message-Id: <160435751365.22617.7605913567562723760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/tty-testing
-    old: 9a8da6082ddb4689baf34dcdf2a53985e25753f3
-    new: f9d690b6ece7ec9a6ff6b588df95a010ab2d66f9
+  - ref: refs/heads/android-3.18-preview
+    old: d5e29ac4d03e975a178326ff06de9bc85b603d03
+    new: cf242dce8350bdd69b1058ab1349b175fdd6deca
