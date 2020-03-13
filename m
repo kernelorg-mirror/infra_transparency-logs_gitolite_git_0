@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 13 Mar 2020 21:37:12 -0000
-Message-Id: <160435753872.22617.15793116475674284990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 13 Mar 2020 21:40:33 -0000
+Message-Id: <160435753879.22617.14460929842408235828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/for-next
-    old: a3b6a332e1ad477a0a4a7a0ea0f9d13e191632fc
-    new: cbcef89c499eea09b2e7bb879f855fe406d94b2a
+  - ref: refs/heads/net-next
+    old: 9aa2bd103ddc25ca3b32e140cb7cf0e201be0c7c
+    new: 57b2b5f3dce596b63e7b5c6a5075841008657bd3
