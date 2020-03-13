@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Fri, 13 Mar 2020 15:19:51 -0000
-Message-Id: <160435753364.22617.7181347643784064652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Fri, 13 Mar 2020 15:21:25 -0000
+Message-Id: <160435753374.22617.14746207582975446892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/binderfs_selftests
-    old: e1084a91d3bcfa732007b6feac08b65aca93c241
-    new: 6a0cfa313955756730bbc04d7da25e6ba86f70b8
+  - ref: refs/heads/master
+    old: 197cb5ce9d4b776d6ee3f3ed7a8e97ce72fdf3bf
+    new: f7e3a0d1b1bcd59542e3b7327eb56a5165b7933a
