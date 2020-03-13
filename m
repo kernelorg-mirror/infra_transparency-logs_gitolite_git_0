@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Fri, 13 Mar 2020 14:53:22 -0000
-Message-Id: <160435753264.22617.3018682839005726005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Fri, 13 Mar 2020 14:54:16 -0000
+Message-Id: <160435753271.22617.13291179448930586294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: 9090298714f28f69ec071b7c634ef1fb08be96e4
-    new: b33dab2e0000bfbd688d1ab83b2f55fe510beb08
+  - ref: refs/heads/for-next
+    old: caf45d565601222d6bf9ec1c862755b440181506
+    new: c5f89a875886e90464baee6ed470597e5339b920
+  - ref: refs/tags/v5.5.0
+    old: 0000000000000000000000000000000000000000
+    new: b29126edf73c8f8428d791be341572309a90fd3c
