@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 13 Mar 2020 06:49:58 -0000
-Message-Id: <160435752996.22617.7178654188018638989@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 13 Mar 2020 07:22:13 -0000
+Message-Id: <160435753004.22617.14616052872186194688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/work.dotdot
-    old: 920654ea7a5ae7089aaec4e8d9a25538e501ed84
-    new: 7b3b8ef756c4fa055dc20d845c9cc7f024b6128a
+  - ref: refs/heads/usb-next
+    old: 8e567ed9e244f6af2ecfd22a7204612ec361d334
+    new: 6a7c533d4a1854f54901a065d8c672e890400d8a
