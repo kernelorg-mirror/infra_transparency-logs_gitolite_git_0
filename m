@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 13 Mar 2020 21:44:07 -0000
-Message-Id: <160435753894.22617.14477295151533210788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 13 Mar 2020 22:01:25 -0000
+Message-Id: <160435753901.22617.12135479408042965434@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/next-fixes
-    old: eab248b5a21d119476419dc3a228c2798f2b576b
-    new: 0b3e06526e63d9ea6d1ae40d49f9f85a15764bb1
+  - ref: refs/heads/master
+    old: 469b390e1ba330e888175e55d78573db2e9a8cb4
+    new: 1d343579312311aa9875b34d5a921f5e2ec69f0a
