@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Fri, 13 Mar 2020 14:57:39 -0000
-Message-Id: <160435753285.22617.11318972213790359199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/deps
+Date: Fri, 13 Mar 2020 14:56:53 -0000
+Message-Id: <160435753292.22617.11211029382396415905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/deps
 changes:
   - ref: refs/heads/master
-    old: 0cfb2952319d237f1d079097810546f24e3883bf
-    new: c5f89a875886e90464baee6ed470597e5339b920
+    old: 0000000000000000000000000000000000000000
+    new: 3c3fe2911af9f2fac2a45fcb8e594738f100f730
