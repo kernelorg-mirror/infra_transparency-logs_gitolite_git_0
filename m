@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Fri, 13 Mar 2020 09:48:57 -0000
-Message-Id: <160435753026.22617.16752931359780723160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Fri, 13 Mar 2020 10:07:58 -0000
+Message-Id: <160435753033.22617.10683830518049860911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-devel
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/tags/renesas-arm-dt-for-v5.7-tag2
-    old: 0000000000000000000000000000000000000000
-    new: 6c27700dd5f1a26ec23d5475110406f0d9afb0d0
-  - ref: refs/tags/renesas-arm64-dt-for-v5.7-tag2
-    old: 0000000000000000000000000000000000000000
-    new: 373d9297941945024f4ceee33ad3a361ea7554c1
-  - ref: refs/tags/renesas-dt-bindings-for-v5.7-tag1
-    old: 0000000000000000000000000000000000000000
-    new: c84fe3d1e8202f145f4b9512bf0998b080e8306e
+  - ref: refs/heads/testing
+    old: 7f5b3665b2cd624b75974b64112a1d67b379e50e
+    new: 07718d387c71d1e96f6900d87999216a4e44f920
