@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 13 Mar 2020 15:10:02 -0000
-Message-Id: <160435753327.22617.12891065489249739854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Fri, 13 Mar 2020 15:11:24 -0000
+Message-Id: <160435753334.22617.17513252387589273602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/tags/omap-for-v5.7/ti-sysc-fix-signed
+  - ref: refs/tags/at24-fixes-for-v5.6-rc6
     old: 0000000000000000000000000000000000000000
-    new: 8a79731ca81a41e31b859d02485fd1f1cf26ad41
+    new: 4d2b575831ed4673a41c601612e1a962b0cd4a1d
