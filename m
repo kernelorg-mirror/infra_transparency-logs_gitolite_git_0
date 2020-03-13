@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Fri, 13 Mar 2020 11:58:36 -0000
-Message-Id: <160435753069.22617.15556330568313123250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Fri, 13 Mar 2020 12:27:33 -0000
+Message-Id: <160435753077.22617.69860282147945992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/stm32-next
-    old: fccd6a577bb334286a8eac73b9ccdb01cacbb859
-    new: a5e5576552855dc714c96f669d1e072ba6bfa3f6
+  - ref: refs/tags/mmc-v5.6-rc1-2
+    old: 0000000000000000000000000000000000000000
+    new: 43bfa5efb75a893d7ef01656ce5f0f213d2b1aa2
