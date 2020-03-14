@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 14 Mar 2020 11:12:13 -0000
-Message-Id: <160435754519.22617.813399021882584185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sat, 14 Mar 2020 11:53:03 -0000
+Message-Id: <160435754527.22617.5466624195663137909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: f0590d2a22e638d62709a136a3a99d2586763a2f
-    new: 3c533558128f8e87ab28d48f2cdc93d6b557af30
+  - ref: refs/heads/queue
+    old: 7654a116f783ad0c71363bf3a4ce6e83a8fd68e5
+    new: 7b9dc950b3c28633fb0f1e51499ffcc1209a2f21
