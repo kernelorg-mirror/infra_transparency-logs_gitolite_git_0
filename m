@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Sat, 14 Mar 2020 10:22:17 -0000
-Message-Id: <160435754435.22617.10994187100633235133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sat, 14 Mar 2020 10:24:31 -0000
+Message-Id: <160435754446.22617.14689820944511316333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/v4.4.216-cip43
-    old: 0000000000000000000000000000000000000000
-    new: cd030921aa1318b7b208b8d3795c4dcd3aca3187
+  - ref: refs/heads/bleeding-edge
+    old: abcd59902c6467999041971af4ab14f30a2b3780
+    new: f0590d2a22e638d62709a136a3a99d2586763a2f
+  - ref: refs/heads/linux-next
+    old: b5028d145af7cbfc41af009e8da00c489c8e42a0
+    new: 0b0cbef30e1812bc567874888a4e71eb777fc51b
+  - ref: refs/heads/master
+    old: 98d54f81e36ba3bf92172791eba5ca5bd813989b
+    new: 2c523b344dfa65a3738e7039832044aa133c75fb
+  - ref: refs/heads/testing
+    old: abcd59902c6467999041971af4ab14f30a2b3780
+    new: 0b0cbef30e1812bc567874888a4e71eb777fc51b
