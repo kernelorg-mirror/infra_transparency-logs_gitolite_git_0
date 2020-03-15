@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 15 Mar 2020 13:40:34 -0000
-Message-Id: <160435755187.22617.9244618635462931198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Sun, 15 Mar 2020 13:42:36 -0000
+Message-Id: <160435755194.22617.16011757853498077268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 6a096871b2bedd524ce706aa687de4f7145f535c
-    new: b1fbe673b89e88adae0800ab8bef69854be58720
+  - ref: refs/tags/usb-for-v5.7
+    old: 0000000000000000000000000000000000000000
+    new: 18d4f553cd0c98a9ccbee823d3093bb52ed1697a
