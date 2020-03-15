@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 15 Mar 2020 14:42:08 -0000
-Message-Id: <160435755217.22617.9458366507978136567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 15 Mar 2020 14:42:47 -0000
+Message-Id: <160435755225.22617.7608044014228248226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 230bc81b9bc26713d3d61cfc094c0fb72b3caaf4
-    new: 7f1d51f5a9eff8e57b047fa6927d3f6905f2b32b
+  - ref: refs/tags/efi-urgent-2020-03-15
+    old: 0000000000000000000000000000000000000000
+    new: a278821862befdc4487887312d9e4ba0c9064841
