@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Mon, 16 Mar 2020 12:03:03 -0000
-Message-Id: <160435756501.22617.1090025719464944035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 16 Mar 2020 12:14:41 -0000
+Message-Id: <160435756509.22617.6958490610599867781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/pci/endpoint
-    old: 725dc299d56228b12f379314ccbb88e503c0534f
-    new: 8af263ce58deb5324e05588f321b843f23c8a7a5
+  - ref: refs/heads/irq/irqchip-5.7
+    old: 512b14979de20960444266c9886323aa83ae0945
+    new: ea11b7d0a0e1aa1c7fe3cfa517715809e5555f67
