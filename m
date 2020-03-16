@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Mon, 16 Mar 2020 11:46:20 -0000
-Message-Id: <160435756479.22617.12662268973731941331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Mon, 16 Mar 2020 11:52:21 -0000
+Message-Id: <160435756490.22617.10294218329745230649@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/tags/20200316
-    old: 0000000000000000000000000000000000000000
-    new: 46f345a05ac71982fa0b40207a5b4f6fc8bff07e
+  - ref: refs/heads/compression
+    old: 2d5aeb3b52dceb88d3ed992e561f1c603e43ee7f
+    new: 0ac83cefa0f903e25a1aaa1d0a9498c4e5960c57
