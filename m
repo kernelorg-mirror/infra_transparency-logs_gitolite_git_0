@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Subject: post-receive: pub/scm/utils/b4/b4
 Date: Mon, 16 Mar 2020 18:59:56 -0000
-Message-Id: <160435757428.22617.10131811269672902489@gitolite.kernel.org>
+Message-Id: <160435757436.22617.17165499133861788667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: mricon
+repo: pub/scm/utils/b4/b4
 changes:
-  - ref: refs/tags/amlogic-dt64
+  - ref: refs/notes/signatures/tar
     old: 0000000000000000000000000000000000000000
-    new: 4650dae5bcafdb25925810ac47f86e8fbf49ec10
+    new: 781762e7872d63d78691fc784ce53e160ddc1dbd
