@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 16 Mar 2020 09:26:38 -0000
-Message-Id: <160435756152.22617.16407243715674164858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Mon, 16 Mar 2020 09:29:53 -0000
+Message-Id: <160435756162.22617.3940419846489588162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/irq/irqchip-5.7
-    old: f7940c2f924b23ecf245655ebf2f7fc0a1306e0d
-    new: 512b14979de20960444266c9886323aa83ae0945
+  - ref: refs/heads/gpio/for-next
+    old: 8182dfdac2a568233a1966dde3c51e102209a9be
+    new: 804542231c650198e2a09d3b0acaa4b24b353fa6
