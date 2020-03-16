@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 16 Mar 2020 03:48:25 -0000
-Message-Id: <160435755692.22617.10151037062070426832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Mon, 16 Mar 2020 04:05:36 -0000
+Message-Id: <160435755702.22617.12579682727363719649@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 4559a11e48d5246865e58ff984378759ee8d4462
-    new: f5fd659ac55f9ea8cb8811035462a1b138f0d6b6
+  - ref: refs/heads/arm64-defconfig-for-5.7
+    old: d0a9e63192576d4c898c2b1f49897365f9126be9
+    new: 1788e7a932076205d0e43024f457dd0a05ded592
