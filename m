@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Tue, 17 Mar 2020 00:24:53 -0000
-Message-Id: <160435757730.22617.4148134415839628179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 17 Mar 2020 00:33:27 -0000
+Message-Id: <160435757742.22617.1765725937197087990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/v5.6-rc5
-    old: 0000000000000000000000000000000000000000
-    new: f63824d61a49150788a0cc3f8376b48d717bed3e
-  - ref: refs/tags/v5.6-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 5ec385dc02674cffa933f3f4ede6b060f085e273
+  - ref: refs/heads/v5.7-armsoc/dts32
+    old: 0c1cb8b00c9fbe8671ec99e0b271fca8cc2af11d
+    new: 9b505cf5499071ad4eb2b992d6b42a330b00a3ff
+  - ref: refs/tags/v5.7-rockchip-dts32-1
+    old: 18a7438ffa60f5310a127dd04dfc40dedaee1b74
+    new: ce3554994f369f109f9b1edd13ad8971494c5350
