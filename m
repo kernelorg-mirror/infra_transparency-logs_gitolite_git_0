@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 17 Mar 2020 16:48:22 -0000
-Message-Id: <160435758532.22617.3583701785792897261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 17 Mar 2020 16:51:49 -0000
+Message-Id: <160435758542.22617.1519091651215754089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/rgrp-glock-sharing
-    old: c3d9be298f86a36f6789ea571ea6ef1b44c59a6b
-    new: 4069a9f63d7f4db1b90b7ad6f19751f4c8b9ff83
+  - ref: refs/heads/rawhide
+    old: a80ee82a084a3d2794e419036465c7e8eedbfadf
+    new: b8b8d4a2fb002e889c4c29d3c3a77179c616f2dc
+  - ref: refs/tags/kernel-5.6.0-0.rc6.git0.1.fc33
+    old: 0000000000000000000000000000000000000000
+    new: b8b8d4a2fb002e889c4c29d3c3a77179c616f2dc
