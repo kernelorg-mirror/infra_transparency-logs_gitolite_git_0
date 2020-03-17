@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Tue, 17 Mar 2020 19:23:13 -0000
-Message-Id: <160435758929.22617.89786085669915205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 17 Mar 2020 19:25:00 -0000
+Message-Id: <160435758936.22617.1445854980271964031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 0b295a1eb81f37dc7d4f4f2ee9ef375fb36ab5d8
-    new: 5e003982b07ae351cadef4c252b3279b3424bf0d
-  - ref: refs/tags/iwlwifi-next-for-kalle-2020-03-17
-    old: 0000000000000000000000000000000000000000
-    new: 40063a58ed24789655215acb0d15c89c62cb629f
+  - ref: refs/heads/usb-linus
+    old: b433e340e7565110b0ce9ca4b3e26f4b97a1decf
+    new: 7368760d1bcdabf515c41a502568b489de3da683
