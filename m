@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 17 Mar 2020 17:13:21 -0000
-Message-Id: <160435758607.22617.4110292526957587823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Tue, 17 Mar 2020 17:14:49 -0000
+Message-Id: <160435758614.22617.9687919078700865883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/tags/omap-for-v5.7/ti-sysc-drop-pdata-ti81xx-signed
+  - ref: refs/tags/uniphier-dt-v5.7
     old: 0000000000000000000000000000000000000000
-    new: ed128eb328e4c715e4ae771f02aaca2ba176896b
+    new: 0542880ea26d43ba44ed9d58d9ff9e9698aacddd
+  - ref: refs/tags/uniphier-dt64-v5.7
+    old: 0000000000000000000000000000000000000000
+    new: 3789903a5c7ad20ef350687dfd7d4c5f7a097a20
