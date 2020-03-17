@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/song/md
-Date: Tue, 17 Mar 2020 19:43:33 -0000
-Message-Id: <160435759133.22617.7663719340729831507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Tue, 17 Mar 2020 19:58:08 -0000
+Message-Id: <160435759140.22617.18359278324401563515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: song
-repo: pub/scm/linux/kernel/git/song/md
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/md-next
-    old: e0c07ea796efec2126fb37facf902c53934d6069
-    new: e74d93e96d721c4297f2a900ad0191890d2fc2b0
+  - ref: refs/heads/stable
+    old: 4df47883a4854e9a471f73ccc4679e5dd983fabf
+    new: 1e21743a4dd062e5ace8898d65d4e058cf342401
