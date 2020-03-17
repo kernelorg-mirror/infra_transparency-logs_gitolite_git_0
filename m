@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Tue, 17 Mar 2020 17:18:02 -0000
-Message-Id: <160435758635.22617.9404130499121062409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 17 Mar 2020 17:19:10 -0000
+Message-Id: <160435758646.22617.4462701103408701309@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: 866bd1ef85a3ed09dc73826521cc16493285ec12
-    new: c89e9565cf37fee0f917abaacc8e87880c76d27c
+  - ref: refs/tags/omap-for-v5.7/defconfig-signed
+    old: 0000000000000000000000000000000000000000
+    new: 47f5e3264962f445df93d359676a5abd90de37d0
