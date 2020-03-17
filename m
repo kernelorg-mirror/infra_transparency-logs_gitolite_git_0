@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Tue, 17 Mar 2020 06:57:22 -0000
-Message-Id: <160435757978.22617.2943311319546208035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 17 Mar 2020 06:59:10 -0000
+Message-Id: <160435757986.22617.6500402883718345117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/v5.6-rc6
+  - ref: refs/heads/master
+    old: f24c240d0265483357105ee75069172e6a515457
+    new: 55c76889bb361c499436c01c117e1d3163c5e0c9
+  - ref: refs/tags/ath-202003170647
     old: 0000000000000000000000000000000000000000
-    new: 5ec385dc02674cffa933f3f4ede6b060f085e273
+    new: 55c76889bb361c499436c01c117e1d3163c5e0c9
