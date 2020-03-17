@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pali/linux
-Date: Tue, 17 Mar 2020 22:11:31 -0000
-Message-Id: <160435759336.22617.13890562339488097733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 17 Mar 2020 22:16:47 -0000
+Message-Id: <160435759343.22617.15016058496507898737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pali
-repo: pub/scm/linux/kernel/git/pali/linux
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/exfat
-    old: 7a073853a40b15a5544b1183a63affaa39a038fd
-    new: f550457cec879acc686bc66acafabf4ea7de2c98
+  - ref: refs/heads/x86/kdump
+    old: 8efbc518b884e1db2dd6a6fce62d0112ab871dcf
+    new: e4160b2e4b02377c67f8ecd05786811598f39acd
