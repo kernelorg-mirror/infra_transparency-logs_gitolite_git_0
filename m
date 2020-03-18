@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 18 Mar 2020 11:07:24 -0000
-Message-Id: <160435760611.22617.309599476967984104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Wed, 18 Mar 2020 11:21:12 -0000
+Message-Id: <160435760620.22617.12525944709371866259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/master
-    old: ec947d0be5f959fff44d59161401515a98a837f3
-    new: 47780d7892b77e922bbe19b5dea99cde06b2f0e5
-  - ref: refs/tags/next-20200318
-    old: 0000000000000000000000000000000000000000
-    new: ae3efd5c0c84e85ae4aa8bfe3a5fb98b51bf7f71
+  - ref: refs/heads/tty-testing
+    old: 630db5cbc7b444bf47cd717906abb092a2ab5724
+    new: 72534077475fc489f8358c0e214cc1a4d658c8c2
