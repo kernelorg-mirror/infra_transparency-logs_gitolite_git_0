@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Wed, 18 Mar 2020 04:36:45 -0000
-Message-Id: <160435759940.22617.11575461631616386341@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Wed, 18 Mar 2020 04:41:14 -0000
+Message-Id: <160435759950.22617.8886679915760783628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/master
-    old: 362d3d88809bbadc20856cf38d6a574099c8bc67
-    new: 9f57db9b85040cfe8396901f19ea690fcdf11898
+  - ref: refs/tags/qcom-drivers-for-5.7
+    old: 0000000000000000000000000000000000000000
+    new: 263ee688a6b3d41c3381ad378f541d1e6c3aa6ca
