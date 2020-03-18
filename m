@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 18 Mar 2020 15:52:25 -0000
-Message-Id: <160435761217.22617.1203373326506932108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
+Date: Wed, 18 Mar 2020 16:07:57 -0000
+Message-Id: <160435761228.22617.12496966733573780720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: srini
+repo: pub/scm/linux/kernel/git/srini/nvmem
 changes:
-  - ref: refs/heads/master
-    old: 9ff1c4da3a6ef2b3ab16e7376d3b957f28bbde15
-    new: 60bb42087aedefe679c127d4dd8ffb2226da1dc7
+  - ref: refs/heads/for-next
+    old: 990df64027528086ea2160f51dcb481f9b6442c5
+    new: 29ef5f00d1b44f58d9394ae1d927f31840bb2fbf
