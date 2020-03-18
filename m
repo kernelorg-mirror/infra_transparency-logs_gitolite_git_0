@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Wed, 18 Mar 2020 21:06:41 -0000
-Message-Id: <160435761826.22617.3346526367357349226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 18 Mar 2020 21:35:42 -0000
+Message-Id: <160435761836.22617.5516302263362291149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/tags/v1.8
-    old: 0000000000000000000000000000000000000000
-    new: c7b77b8d4a1af891f0615f6ab25a55c68dc4d9b7
+  - ref: refs/heads/pending-fixes
+    old: 39ff0c2fc628b3cbff9e9433dade7685692754ad
+    new: 4a20aa053992133bed0f57663ae6c2d53f05fabe
