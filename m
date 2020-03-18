@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Wed, 18 Mar 2020 20:31:13 -0000
-Message-Id: <160435761665.22617.591613595678916480@gitolite.kernel.org>
+Date: Wed, 18 Mar 2020 20:31:26 -0000
+Message-Id: <160435761676.22617.8701533295382950807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: peterz
 repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/locking/atomics
-    old: bdf37b4dd35d2517cadc10735cd33022da7df133
-    new: 726662a6aef770110469a4cce56843fa8979c1c2
+  - ref: refs/heads/locking/wip-cna
+    old: 0000000000000000000000000000000000000000
+    new: 03e180ef37eac1e886a69e3b0be977d09e4739f0
