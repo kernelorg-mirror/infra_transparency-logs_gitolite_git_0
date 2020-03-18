@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 18 Mar 2020 13:38:13 -0000
-Message-Id: <160435760955.22617.7841393404116043642@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
+Date: Wed, 18 Mar 2020 13:40:14 -0000
+Message-Id: <160435760965.22617.2641869592735103770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: srini
+repo: pub/scm/linux/kernel/git/srini/nvmem
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: f649e904a4021a57f019a03d60fb88ab31a93373
-    new: db0eaf09ecc83b51f32aef97863313c9951eccee
+  - ref: refs/heads/for-next
+    old: c609408c27bed434c2c16662524a663046517a12
+    new: 990df64027528086ea2160f51dcb481f9b6442c5
