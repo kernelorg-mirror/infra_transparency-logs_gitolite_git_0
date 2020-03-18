@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Wed, 18 Mar 2020 16:44:39 -0000
-Message-Id: <160435761334.22617.5172088558956477622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Wed, 18 Mar 2020 16:44:56 -0000
+Message-Id: <160435761345.22617.16085307763536743973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/fixes
-    old: 785d74ec3bbf26ac7f6e92e6e96a259aec0f107a
-    new: 4b8a5cfb5fd375cf4c7502a18f0096ed2881be27
+  - ref: refs/heads/for-next
+    old: c5f89a875886e90464baee6ed470597e5339b920
+    new: 08814ce496f70dace66c201dbdc1f6d2d4ed2f4c
