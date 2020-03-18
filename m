@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 18 Mar 2020 20:49:49 -0000
-Message-Id: <160435761760.22617.10203981226970939124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 18 Mar 2020 20:50:27 -0000
+Message-Id: <160435761772.22617.3453686000316447025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/ceph-5.7
-    old: 1342d2e58d3ccbb94bcbaf83f722444ca4ab8854
-    new: 0d7119ea6bb4b82f7946d1e847a80248a904caf4
+  - ref: refs/heads/droid4-pending-v5.6
+    old: 53559d44fbbf61952744eb2a7f74057b5c75abe1
+    new: e09590a260a4eedd93268fafd2482532775f02c2
