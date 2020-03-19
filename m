@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Thu, 19 Mar 2020 15:51:27 -0000
-Message-Id: <160435763160.22617.16767527608356653013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 19 Mar 2020 16:15:05 -0000
+Message-Id: <160435763170.22617.18319077478791470019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/next
-    old: 0b43fef979b4664d51a09dc7e0c430ebb2d18267
-    new: b468a785bd3e0a0591c84cbde5787f58be38c3e4
+  - ref: refs/heads/for-upstream
+    old: 11eb85ec42dc8c7a7ec519b90ccf2eeae9409de8
+    new: ba7c1b47c11ba78e54f979aae9df1149815c23ad
