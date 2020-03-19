@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Thu, 19 Mar 2020 15:08:15 -0000
-Message-Id: <160435763138.22617.12959769185224938516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 19 Mar 2020 15:32:58 -0000
+Message-Id: <160435763147.22617.2227931884753933452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 4b8a5cfb5fd375cf4c7502a18f0096ed2881be27
-    new: 7883a14339299773b2ce08dcfd97c63c199a9289
-  - ref: refs/tags/kbuild-fixes-v5.6-3
-    old: 0000000000000000000000000000000000000000
-    new: a59338ee99e9fb013e597275c81743c97ba18b07
+  - ref: refs/heads/perf/urgent
+    old: 1efde2754275dbd9d11c6e0132a4f09facf297ab
+    new: 564200ed8e71d91327d337e46bc778cee02da866
