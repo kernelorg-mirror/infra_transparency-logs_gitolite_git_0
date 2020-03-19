@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Thu, 19 Mar 2020 20:45:10 -0000
-Message-Id: <160435763394.22617.6414101386276348147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 19 Mar 2020 21:13:14 -0000
+Message-Id: <160435763405.22617.16461691739726016362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/testing
-    old: 10d0f1443a108b023c1f2c1cb7aa50045d48929a
-    new: 47123e30654c40f6a97a8cb9fc2b9131153e1bfd
+  - ref: refs/heads/next
+    old: cf21d34fbdf6847494031ce45f3aa1b181a1c28f
+    new: ebcc830b29d78ba033f45a9c278b75db835b19dc
