@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 19 Mar 2020 10:07:12 -0000
-Message-Id: <160435762732.22617.1081072090605614821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Thu, 19 Mar 2020 11:17:06 -0000
+Message-Id: <160435762739.22617.13215137984163179260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/master
-    old: f28033842f23eed0ae98da072636bcca53581145
-    new: 78d742f2883b6cd8b122f2e3608cf5cc2fe65bb7
+  - ref: refs/heads/kvm-ppc-next
+    old: fd24a8624eb29d3b6b7df68096ce0321b19b03c6
+    new: 6fef0c6bbe4987fc94c14f52782b224ddaf3530b
