@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Fri, 20 Mar 2020 11:45:03 -0000
-Message-Id: <160435764522.22617.10100349911099619409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Fri, 20 Mar 2020 12:02:03 -0000
+Message-Id: <160435764529.22617.15910100458422480306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/thermal/linux-next
-    old: 0bf3a650ab8df4fcb37d18f2d28412e00b8e2db6
-    new: 942f87d2a2fbe823e9e35f3e8ebb056bb92ed22f
+  - ref: refs/heads/sched/core
+    old: 14533a16c46db70b8a75eda8fa633c25ac446d81
+    new: e6ad7665e9fc3241eae3421178be8ce968ea4c6a
