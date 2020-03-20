@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 20 Mar 2020 04:57:31 -0000
-Message-Id: <160435763737.22617.17067124912845399948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Fri, 20 Mar 2020 05:05:00 -0000
+Message-Id: <160435763747.22617.11588272052764546152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/fscrypt-pending
-    old: 60b13031b8920ccbf9a5687aca70b8109b31a558
-    new: 861261f2a9cc488c845fc214d9035f7a11094591
+  - ref: refs/heads/wireguard-5.5.y
+    old: 1941e8f26055631e1e79beed95298fddd8013e03
+    new: d858079666857f393e7575c2c001821ab6948554
