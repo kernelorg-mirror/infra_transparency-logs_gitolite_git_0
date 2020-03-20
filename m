@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Fri, 20 Mar 2020 17:34:01 -0000
-Message-Id: <160435765261.22617.15012741537710146797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Fri, 20 Mar 2020 17:45:05 -0000
+Message-Id: <160435765271.22617.18383427808508338092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/zygo-submit
-    old: c9d60af5da53fb583a5aa7bf2244dde1e41ff15b
-    new: 729673aabe7bc412f213d9be5890e4c538b27bca
+  - ref: refs/heads/ps3-lock-cleanup-v5.6
+    old: 911be37f51bedd93b4011359d52f8248b98d680f
+    new: 204e00399a0361314025870ceccd0d2deb8ac096
