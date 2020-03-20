@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
-Date: Fri, 20 Mar 2020 17:52:06 -0000
-Message-Id: <160435765294.22617.8130607656016004700@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 20 Mar 2020 17:55:26 -0000
+Message-Id: <160435765302.22617.17652414571076939337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/devel
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/entry-v3-part2
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm64/gic-v4.1
+    old: aa73609ccdd8838bdf3e747b1ae70f9c61ff986c
+    new: 390c7a513dffdc151984ff22dfd2434ced7308a7
