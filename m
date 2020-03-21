@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Sat, 21 Mar 2020 20:22:29 -0000
-Message-Id: <160435767717.22617.13077885359689945017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sat, 21 Mar 2020 20:50:01 -0000
+Message-Id: <160435767726.22617.14532240105376950170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/master
-    old: 98cedd0233ee88e69711f79d1126b6bd772ff5bd
-    new: c452dfa3f8c661d93fb3554041d3215628194c48
-  - ref: refs/heads/next
-    old: 2932bb562d7cf4321a6f7aaf0cd78ba2178da59b
-    new: 7bf5385ff845134718aca00e124d2f65199080ad
-  - ref: refs/heads/pu
-    old: 1078c8facbcbacaca7eab6a2471cd5b237580556
-    new: 0b755cd54c5a6d881d374675e230cd30b0d6a151
+  - ref: refs/heads/for-5.7/block
+    old: 78317c5d58e625e60d1eaded37283d14dfcd1489
+    new: 4d38a87fbb77fb9ff2ff4e914162a8ae6453eff5
+  - ref: refs/heads/for-5.7/drivers
+    old: fcc43a515637d0045e8bf6eb5b3ca5b9752501b6
+    new: 431d6e3eec203ac6f9a20d2afc23a4c6508281c0
+  - ref: refs/heads/for-5.7/io_uring
+    old: 4ed734b0d0913e566a9d871e15d24eb240f269f7
+    new: 9f5834c868e901b00f1bfe4d0052b5906b4a2b7f
+  - ref: refs/heads/for-next
+    old: b1435e9b32e9d511e25bcd4737f11ff7fe741a9f
+    new: 00b8e8ba78819301bc25774930fa407be19a0c38
