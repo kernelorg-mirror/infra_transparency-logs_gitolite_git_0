@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Sat, 21 Mar 2020 20:11:19 -0000
-Message-Id: <160435767699.22617.10438116907537845018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux-fpga
+Date: Sat, 21 Mar 2020 20:14:42 -0000
+Message-Id: <160435767708.22617.769011255488634636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: mdf
+repo: pub/scm/linux/kernel/git/mdf/linux-fpga
 changes:
-  - ref: refs/heads/usb-next
-    old: f62c1930674913b18daaa608c348000ff124a481
-    new: e79220db6349344b6e770f0cae7e26d8636c1440
+  - ref: refs/heads/for-next
+    old: 24315b212b7d53aa8e3636f9f8575d4019eece13
+    new: 3d5a5417ad064a6ca64a33f0c554d917311c79f4
