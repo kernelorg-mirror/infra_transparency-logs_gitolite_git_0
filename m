@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 21 Mar 2020 15:47:57 -0000
-Message-Id: <160435767132.22617.3226680173790560784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-leds
+Date: Sat, 21 Mar 2020 15:51:10 -0000
+Message-Id: <160435767143.22617.2746452445760298458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pavel
+repo: pub/scm/linux/kernel/git/pavel/linux-leds
 changes:
-  - ref: refs/heads/locking/core
-    old: f6f48e18040402136874a6a71611e081b4d0788a
-    new: d53f2b62fcb63f6547c10d8c62bca19e957b0eef
+  - ref: refs/heads/for-next
+    old: dd47a83453e4a5b0d6a91fe702b7fbc1984fb610
+    new: 032426ff773fd5732fb573b491924f29597eb82f
