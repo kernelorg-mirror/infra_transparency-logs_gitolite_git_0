@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
-Date: Sat, 21 Mar 2020 09:45:57 -0000
-Message-Id: <160435766821.22617.7297724078560313563@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 21 Mar 2020 09:49:14 -0000
+Message-Id: <160435766831.22617.1393447193064606251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/drm-misc/drm-misc-next
-    old: 0000000000000000000000000000000000000000
-    new: afdd597940f386eeb03175c98744bdbe622fad7a
+  - ref: refs/heads/irq/irqchip-5.7
+    old: 486562da598c59e9f835b551d7cf19507de2d681
+    new: b2cb11f4f7643255b7703c0fcabc31a8ec478f3a
