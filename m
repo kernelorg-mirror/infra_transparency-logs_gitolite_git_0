@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 21 Mar 2020 19:10:12 -0000
-Message-Id: <160435767595.22617.12701161067625006866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Sat, 21 Mar 2020 19:13:04 -0000
+Message-Id: <160435767605.22617.9250976209404788403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/master
-    old: c63c50fc2ec9afc4de21ef9ead2eac64b178cce1
-    new: b74b991fb8b9d642b8fea20d6245c6e19125a305
+  - ref: refs/heads/testing
+    old: d31a60003960dbd5be659611539cb202391fb64b
+    new: 9a957cee4eb2e3401a4f8e3c0108e3f7a9da820e
