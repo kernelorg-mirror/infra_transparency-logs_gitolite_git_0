@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Sun, 22 Mar 2020 12:12:56 -0000
-Message-Id: <160435768355.22617.8452173733168181001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Sun, 22 Mar 2020 12:29:28 -0000
+Message-Id: <160435768363.22617.11971026928411108075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/tags/for-5.6-rc6-tag
-    old: 0000000000000000000000000000000000000000
-    new: 8948ee3b46a0db5028f9c05147a7be34e94197df
+  - ref: refs/heads/compression
+    old: 6127eeaf5b9119dc0ea65b4b771bde3b882376df
+    new: c9b2b0c12c9d00a482d582eab5e5fcbe0956d069
