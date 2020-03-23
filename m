@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 23 Mar 2020 08:22:07 -0000
-Message-Id: <160435769242.22617.1834980245332477883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Mon, 23 Mar 2020 08:27:49 -0000
+Message-Id: <160435769254.22617.496823998840147863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/queue-rc
-    old: e8c59dd9120b97c2172fd75802163f21b2834231
-    new: 249e168bc46fa8b8040fa3e5e4716f6c62a25ba0
+  - ref: refs/heads/rtc-next
+    old: 4cdebee72e053eeeafd2e9dd6ad912fa34702140
+    new: 34ce29774dadc24ac1a529c562c325db2b77c7b4
