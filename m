@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 23 Mar 2020 21:33:10 -0000
-Message-Id: <160435770910.22617.3551118087905686928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
+Date: Mon, 23 Mar 2020 21:40:33 -0000
+Message-Id: <160435770918.22617.2639274682750173536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: vishal
+repo: pub/scm/utils/kernel/ndctl/ndctl
 changes:
-  - ref: refs/heads/rcu/next
-    old: 72f26c3be409e0ccd52a48e7f5ffbdbb5cd0a960
-    new: 59bc8fd15ce6955bb9882deecff877177f2b519b
+  - ref: refs/heads/pending
+    old: 24baeb04368bdb714a7fc9ce2f3b0dd317dfdc62
+    new: 1f8e0d1a25b31fe3e479de32887f4b52aaf85ca7
