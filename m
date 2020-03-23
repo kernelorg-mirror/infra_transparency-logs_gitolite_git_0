@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Mon, 23 Mar 2020 18:25:00 -0000
-Message-Id: <160435770639.22617.4907938573213773639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 23 Mar 2020 18:37:11 -0000
+Message-Id: <160435770646.22617.3719576326532364462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: f0074dfd57dc6238c730b462cdda6d048eaabbd3
-    new: efd3dc39f4bfd641719e0043f56a3557b6f98d33
+  - ref: refs/heads/for-5.7
+    old: 1c52be8bed83e1a67b47295177b355d0f58c1372
+    new: 6960b0332c75efbade990f047da073e5f3ef1af4
