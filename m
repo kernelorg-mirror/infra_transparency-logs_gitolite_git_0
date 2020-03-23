@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Mon, 23 Mar 2020 10:08:58 -0000
-Message-Id: <160435769392.22617.10427499624776424292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/narmstrong/linux-oxnas
+Date: Mon, 23 Mar 2020 10:14:29 -0000
+Message-Id: <160435769403.22617.6012848236034848237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: narmstrong
+repo: pub/scm/linux/kernel/git/narmstrong/linux-oxnas
 changes:
-  - ref: refs/heads/testing
-    old: 71258743bcc5c5054bf2901788e735a40f0f5e77
-    new: 6c8d480c361fef3c88af9096c023b124f4a3a937
+  - ref: refs/tags/oxnas-arm-soc-dt-fixes-for-5.6
+    old: 0000000000000000000000000000000000000000
+    new: 42d47bb1dc1b15700d588887524c7a45d569222a
