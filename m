@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Mon, 23 Mar 2020 16:47:58 -0000
-Message-Id: <160435770234.22617.17535906906545463714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Mon, 23 Mar 2020 16:49:04 -0000
+Message-Id: <160435770247.22617.17459278373083388604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: b45e74075409496d02adf81b9af4481ef204d845
-    new: 6d4c6305e66a86fa247d5322c6c58d2ce7409cf6
+  - ref: refs/heads/master
+    old: e2e57291097b289f84e05fa58ab5e6c6f30cc6e2
+    new: 0433ae556ec8fb588a0735ddb09d3eb9806df479
