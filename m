@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Mon, 23 Mar 2020 14:21:23 -0000
-Message-Id: <160435769815.22617.17365053307850319778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 23 Mar 2020 14:21:41 -0000
+Message-Id: <160435769825.22617.12167771777451215562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/testing
-    old: 025268cc8f42326c5ba3e7050dd1cdc129428e55
-    new: 40ea568593f20647e7d58deb7fcfa69b11a37d8b
+  - ref: refs/heads/master
+    old: fb33c6510d5595144d585aa194d377cf74d31911
+    new: 16fbf79b0f83bc752cee8589279f1ebfe57b3b6e
