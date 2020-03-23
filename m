@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 23 Mar 2020 11:10:23 -0000
-Message-Id: <160435769505.22617.9836424277414143951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 23 Mar 2020 11:25:55 -0000
+Message-Id: <160435769516.22617.2891747913375628251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/topic/gpio-aggregator-v6
+  - ref: refs/heads/rawhide
+    old: e67932163130a37c5b27e8beeeb22439cea39b75
+    new: af49aa3dfa5bde24cbcf658f04e94119b8f15b40
+  - ref: refs/tags/kernel-5.6.0-0.rc6.git2.1.fc33
     old: 0000000000000000000000000000000000000000
-    new: e73445eb5617d337d68d5fdea4310d1d4d07898f
+    new: af49aa3dfa5bde24cbcf658f04e94119b8f15b40
