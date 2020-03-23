@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Mon, 23 Mar 2020 19:41:58 -0000
-Message-Id: <160435770753.22617.4169393298835109400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 23 Mar 2020 19:49:00 -0000
+Message-Id: <160435770761.22617.17616697362061073724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: edec6e015a02003c2af0ce82c54ea016b5a9e3f0
-    new: 428b8f1d9f92f838b73997adc10046d3c6e05790
-  - ref: refs/tags/for-linus
-    old: 60f19143084c0fb1a9313144d2f0fcb8ba32ec83
-    new: 3832b7efaa301e414481b7a9beea1a45f11c1c28
+  - ref: refs/heads/timers/core
+    old: a5d442f50a41d7c5a6a97b19c49d8a1ee0cf128b
+    new: ca214e2c1793058e3a1387f9e343cc5b1731db15
