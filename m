@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Mon, 23 Mar 2020 12:58:16 -0000
-Message-Id: <160435769745.22617.17932150607610978220@gitolite.kernel.org>
+Date: Mon, 23 Mar 2020 13:01:34 -0000
+Message-Id: <160435769754.22617.14310916020701574953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: bonzini
 repo: pub/scm/virt/kvm/kvm
 changes:
   - ref: refs/heads/master
-    old: 018cabb694e3923998fdc2908af5268f1d89f48f
-    new: cef5d793f7c98e63460a8899b84d37d6c009d332
+    old: cef5d793f7c98e63460a8899b84d37d6c009d332
+    new: edec6e015a02003c2af0ce82c54ea016b5a9e3f0
   - ref: refs/tags/for-linus
-    old: bd5a0ddd19432a2478a2f78d7f9c93d25576d8b1
-    new: ad5d5105d5d58caddfd28d40af3d454e8be5c67b
+    old: ad5d5105d5d58caddfd28d40af3d454e8be5c67b
+    new: 60f19143084c0fb1a9313144d2f0fcb8ba32ec83
