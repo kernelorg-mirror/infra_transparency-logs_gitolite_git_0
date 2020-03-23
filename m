@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 23 Mar 2020 16:21:53 -0000
-Message-Id: <160435770154.22617.11350013700286454025@gitolite.kernel.org>
+Date: Mon, 23 Mar 2020 16:22:56 -0000
+Message-Id: <160435770163.22617.17923994493784094823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 2f57fed8dba0810ba3a6cc7ee0b8018efd4c81ca
-    new: 22db20b756233fddbb0f07b7c306e014a28e2a16
+  - ref: refs/heads/linux-4.14.y
+    old: 5510299b1b08a51cf5805bd223de3e9453900d9b
+    new: 381cf496019288f0032b8b8bdd114b0790172eaa
