@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 23 Mar 2020 14:22:32 -0000
-Message-Id: <160435769857.22617.6458044942086260086@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Mon, 23 Mar 2020 14:22:41 -0000
+Message-Id: <160435769868.22617.9360675995551285439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: westeri
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
   - ref: refs/heads/master
-    old: 5c52c75803b67b103769d4c784a4d3d2808fd892
-    new: ba481a28a8ec46d266177e31801553c5d2a203dd
+    old: 2c523b344dfa65a3738e7039832044aa133c75fb
+    new: 16fbf79b0f83bc752cee8589279f1ebfe57b3b6e
