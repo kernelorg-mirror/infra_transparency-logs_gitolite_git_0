@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 24 Mar 2020 12:37:40 -0000
-Message-Id: <160435772241.22617.290417070931512834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 24 Mar 2020 12:40:00 -0000
+Message-Id: <160435772248.22617.9174543697619290201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: a65cab7d7f05c2061a3e2490257d3086ff3202c6
-    new: a3a87d66d3f64c74acbc25799d38effb63695ea0
+  - ref: refs/tags/kvm-s390-next-5.7-2
+    old: d56fcc297c641d8decaa2e58a92190c988876817
+    new: b932304d4c024c7d251ac517d3a120bdd0c9008e
