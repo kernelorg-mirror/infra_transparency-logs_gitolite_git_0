@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Tue, 24 Mar 2020 14:58:31 -0000
-Message-Id: <160435772532.22617.13361438209188033461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Tue, 24 Mar 2020 15:00:34 -0000
+Message-Id: <160435772539.22617.8250617972517389429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/experimental
-    old: 25bafb923293b191d137ecefb2797768db30680c
-    new: 873c932b1119531355df23bacc3cf6824231804b
+  - ref: refs/heads/for-next
+    old: 3a9dd3ecb207b2cb8a4aabd12d20e43fa360b66d
+    new: b1112139a103b4b1101d0d2d72931f2d33d8c978
