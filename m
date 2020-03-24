@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Tue, 24 Mar 2020 07:12:36 -0000
-Message-Id: <160435771680.22617.11371278237402467587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Tue, 24 Mar 2020 07:32:09 -0000
+Message-Id: <160435771689.22617.17037574223818440798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vigneshr
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: rzhang
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/tags/cfi/for-5.7
-    old: 0000000000000000000000000000000000000000
-    new: 012d3ff2c23b577768998c15df9e4e6e4bf44708
+  - ref: refs/heads/thermal/linux-next
+    old: ba53cb499706e82b6fff188e5ea06e95211651a8
+    new: 76a5c400aae52f541737de982e2b5a2e1f423bab
+  - ref: refs/heads/thermal/next
+    old: ba53cb499706e82b6fff188e5ea06e95211651a8
+    new: 76a5c400aae52f541737de982e2b5a2e1f423bab
