@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Tue, 24 Mar 2020 00:26:59 -0000
-Message-Id: <160435771352.22617.6893643387226337243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 24 Mar 2020 00:30:28 -0000
+Message-Id: <160435771359.22617.4464533337184643036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/jd/kconfig-assembler-support
-    old: c95d6f2ce88722eeb86d54f206bd7599bdc51e1d
-    new: 04be97e2440f1133941b0fbfc94203d3def74208
+  - ref: refs/heads/f30
+    old: 8d947ebeda09dd1e4da4953f8061c53de64a60f6
+    new: 272737f44fcaf1f396a0c8b315884d379c647d2b
+  - ref: refs/tags/kernel-5.5.11-100.fc30
+    old: 0000000000000000000000000000000000000000
+    new: 272737f44fcaf1f396a0c8b315884d379c647d2b
