@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 24 Mar 2020 17:43:23 -0000
-Message-Id: <160435772806.22617.7199583087103802232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 24 Mar 2020 17:44:28 -0000
+Message-Id: <160435772815.22617.5034099815189520776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/tags/kvm-arm-removal
-    old: 0000000000000000000000000000000000000000
-    new: e19fb7b55124d9637dd77c0bc900b64c01fc52e1
+  - ref: refs/heads/next
+    old: f4545f13dfced5b9f5be1bfee7079acfc96e0e6e
+    new: 463050599742a89e0508355e626e032e8d0dab8d
