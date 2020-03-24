@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Tue, 24 Mar 2020 16:20:17 -0000
-Message-Id: <160435772645.22617.18269050294401195005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
+Date: Tue, 24 Mar 2020 16:32:19 -0000
+Message-Id: <160435772656.22617.11037219862688952459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/at91/linux
+user: srini
+repo: pub/scm/linux/kernel/git/srini/nvmem
 changes:
-  - ref: refs/heads/at91-dt
-    old: 8149075caae9cf04ea386e05d3bfe271a315dca3
-    new: 037c84e821d0b492b1fc5e0f68b080b71d11b3aa
+  - ref: refs/heads/topic/is_bin_visible
+    old: 60d07d628419503a4f28a237004f57e5efa5ccce
+    new: 990e1fd34f31a81af9c0e306f47b4a8ae6713976
