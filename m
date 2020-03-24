@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 24 Mar 2020 23:06:34 -0000
-Message-Id: <160435773069.22617.1446598894591245936@gitolite.kernel.org>
+Date: Tue, 24 Mar 2020 23:07:24 -0000
+Message-Id: <160435773079.22617.4640833315795868381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,6 @@ service: git-receive-pack
 user: chanwoo
 repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/tags/v5.6-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f955178516c014cb4e40b6ce10f227fa0a6c2ae2
-  - ref: refs/tags/v5.6-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 7ac2ca549c3b362873332019d4f62e71b0deab4a
-  - ref: refs/tags/v5.6-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 2d43e16f5cfa0628825a884f732e18b2e789262c
-  - ref: refs/tags/v5.6-rc5
-    old: 0000000000000000000000000000000000000000
-    new: f63824d61a49150788a0cc3f8376b48d717bed3e
-  - ref: refs/tags/v5.6-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 5ec385dc02674cffa933f3f4ede6b060f085e273
-  - ref: refs/tags/v5.6-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 94a1322324e41cee460d20c465f712a4fe8f436a
+  - ref: refs/heads/extcon-next
+    old: 2a14b14566a038b591b9f68f0408d55b336ccda8
+    new: 9c94553099efb2ba873cbdddfd416a8a09d0e5f1
