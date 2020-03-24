@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 24 Mar 2020 21:44:40 -0000
-Message-Id: <160435772989.22617.11051510011413769052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Tue, 24 Mar 2020 21:51:59 -0000
+Message-Id: <160435772996.22617.8124659714213768587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: mraynal
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/heads/panfrost/bifrost-mmu
-    old: 797efb398609ae9b40fa3bb89308c812afb612c9
-    new: ae6a215cbd6fe11927e1c5faf5669526eb95762d
+  - ref: refs/heads/nand/next
+    old: 9f9ae0c253c1e058fbc845e26c4a32a7d777f0dc
+    new: 798fcdd010006e87b3154d6454c657af7b033002
