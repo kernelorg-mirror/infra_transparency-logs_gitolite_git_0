@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Tue, 24 Mar 2020 02:53:28 -0000
-Message-Id: <160435771416.22617.2692598303601166892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Tue, 24 Mar 2020 03:18:43 -0000
+Message-Id: <160435771424.22617.5166354450610887089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/kvm-ppc-next
-    old: 6fef0c6bbe4987fc94c14f52782b224ddaf3530b
-    new: 377f02d487b5f74a2411fa01316ba4aff1819629
+  - ref: refs/heads/testing
+    old: 740a4b5c6658cd6df36f785f2b1eb2ad58f44cff
+    new: 9c1cc22a91857dddf372cb4c59a6354d22a45730
