@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 23 Mar 2020 23:48:05 -0000
-Message-Id: <160435771343.22617.7092303305087833100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Tue, 24 Mar 2020 00:26:59 -0000
+Message-Id: <160435771352.22617.6893643387226337243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/net-next
-    old: a0e3f01e6c556b82d14e36874df7714e8a494428
-    new: 0f15f9e21f841cc6bbdd1212d5b7705c28d94b1a
+  - ref: refs/heads/jd/kconfig-assembler-support
+    old: c95d6f2ce88722eeb86d54f206bd7599bdc51e1d
+    new: 04be97e2440f1133941b0fbfc94203d3def74208
