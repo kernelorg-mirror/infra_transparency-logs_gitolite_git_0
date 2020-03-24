@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 24 Mar 2020 15:50:03 -0000
-Message-Id: <160435772587.22617.10383834905802678812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Tue, 24 Mar 2020 15:51:32 -0000
+Message-Id: <160435772594.22617.15987254009038208755@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/heads/dev-test
-    old: f1ec05b16791af21066d99ea787a23231b9258a2
-    new: bc1402bf7ea9bddc932187b15dd224c5594b3d6a
+  - ref: refs/heads/lr/ch7033-v4-drm-next
+    old: 358feda661681be9a3bc670cbfcbe47d2c8b443a
+    new: 608dea3757d5c1292e79b488b986303a7c549d7c
