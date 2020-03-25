@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 25 Mar 2020 10:52:49 -0000
-Message-Id: <160435773842.22617.751374175733239346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
+Date: Wed, 25 Mar 2020 10:53:25 -0000
+Message-Id: <160435773849.22617.8402615221726917151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/spdx
 changes:
-  - ref: refs/heads/master
-    old: e6fbd1b8e8c37638d32e64923b1e10f1d292eb65
-    new: 84aec00bfd77f4f2a1080ac8f86bcbda7c161261
+  - ref: refs/heads/spdx-linus
+    old: 16fbf79b0f83bc752cee8589279f1ebfe57b3b6e
+    new: d198b34f3855eee2571dda03eea75a09c7c31480
