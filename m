@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 25 Mar 2020 15:51:24 -0000
-Message-Id: <160435774360.22617.5443494104259540650@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Wed, 25 Mar 2020 15:52:12 -0000
+Message-Id: <160435774366.22617.2462042251694098604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/broadcom/defconfig
-    old: 0000000000000000000000000000000000000000
-    new: 8068b7b63583764b46416a62856e42fb1f954ab6
+  - ref: refs/heads/fsnotify
+    old: 67e6b4ef84960704fe3fe33c4b706a2b11a7f539
+    new: d2bde6b7c0f3f451f24d1f18eb5e790a9bb81762
