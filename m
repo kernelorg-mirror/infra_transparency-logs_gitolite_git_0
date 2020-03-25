@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 25 Mar 2020 21:01:30 -0000
-Message-Id: <160435775297.22617.14984733428096834700@gitolite.kernel.org>
+Date: Wed, 25 Mar 2020 21:02:31 -0000
+Message-Id: <160435775304.22617.3546358788090322545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/rockchip/dt
+  - ref: refs/heads/rockchip/dt64
     old: 0000000000000000000000000000000000000000
-    new: 9b505cf5499071ad4eb2b992d6b42a330b00a3ff
+    new: 68c33366a95664ab6afafd9b0ed591597890ede7
