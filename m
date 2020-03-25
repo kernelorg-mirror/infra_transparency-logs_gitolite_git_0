@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 25 Mar 2020 02:50:01 -0000
-Message-Id: <160435773342.22617.14538408304379600914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
+Date: Wed, 25 Mar 2020 02:59:48 -0000
+Message-Id: <160435773349.22617.8484163435062975226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: dlemoal
+repo: pub/scm/linux/kernel/git/dlemoal/zonefs
 changes:
-  - ref: refs/heads/for-5.7/drivers
-    old: eb9b6666d6ca6f3d9f218fa23ec6135eee1ac3a7
-    new: 5ae3a2c03d1f5b33f53ce2ba2e57773fc8b35128
-  - ref: refs/heads/for-next
-    old: 2089a6aa8d092106548dcdc7504843322be11ac2
-    new: 872b68325ca426ee694f99fd0b3af509ccc1c98b
+  - ref: refs/tags/zonefs-5.6-rc7
+    old: 0000000000000000000000000000000000000000
+    new: ab5e71c6de1f0a7ef7f1500cb29848a7e4fbc76e
