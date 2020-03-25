@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 25 Mar 2020 21:57:15 -0000
-Message-Id: <160435775583.22617.5248652337615356735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Wed, 25 Mar 2020 22:01:28 -0000
+Message-Id: <160435775593.22617.16099989450369603487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/socfpga/dt-2
-    old: 0000000000000000000000000000000000000000
-    new: bd76a4f94239023106210178bb4c36abce3cee3f
+  - ref: refs/heads/todo
+    old: 43d20d31b61e9a3c74343fef0664db7b260bc470
+    new: a1559cac8e400e7493b2337cbbefe9e634e50f53
