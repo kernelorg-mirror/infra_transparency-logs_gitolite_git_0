@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Wed, 25 Mar 2020 09:30:04 -0000
-Message-Id: <160435773765.22617.9029892367859497523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 25 Mar 2020 09:32:52 -0000
+Message-Id: <160435773776.22617.190260502138831111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-backlight-next
-    old: 7af43a76695db71a57203793fb9dd3c81a5783b1
-    new: ee0c8e494cc3c135350cd5c4752e82af3feae1ab
+  - ref: refs/heads/master
+    old: 2e4ece9679b0cd62cedeba6ff86f52b2ff2a2fd6
+    new: a51c014b23a4cfb05877868a567313ec766b2ace
