@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 25 Mar 2020 15:07:05 -0000
-Message-Id: <160435774281.22617.14705108584543386310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Wed, 25 Mar 2020 15:07:18 -0000
+Message-Id: <160435774288.22617.17790471399791447992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/libs/ell/ell
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/tags/0.30
+  - ref: refs/heads/renesas/defconfig
     old: 0000000000000000000000000000000000000000
-    new: 8d1223ec1336bc7c6cb139f63d8552e29bed8aaa
+    new: bf9e333ec0d54f7428d9192ad403c3cb523584c7
