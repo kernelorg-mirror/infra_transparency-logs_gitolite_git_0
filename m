@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Wed, 25 Mar 2020 17:29:47 -0000
-Message-Id: <160435774591.22617.13042055491305336951@gitolite.kernel.org>
+Date: Wed, 25 Mar 2020 17:29:52 -0000
+Message-Id: <160435774598.22617.11080588871714162127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: peterz
 repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/modules/core
+  - ref: refs/heads/x86/static_call
     old: 0000000000000000000000000000000000000000
-    new: 3da14fe4c645491f1b42c1cc745e6705f7baba55
+    new: a3cc11ea0cab23b0bac8f157028359439f42a4ae
