@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Wed, 25 Mar 2020 16:01:41 -0000
-Message-Id: <160435774395.22617.8917767989562241934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 25 Mar 2020 16:02:40 -0000
+Message-Id: <160435774402.22617.15131382855139357881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/dev-test
-    old: bc1402bf7ea9bddc932187b15dd224c5594b3d6a
-    new: d1ea8ef95185993fadd2c6161bcc37582596e6d4
+  - ref: refs/tags/socfpga_dts_update_for_v5.7_part2
+    old: 0000000000000000000000000000000000000000
+    new: 0a9f39ec2aa2a534d139136673974a4f70829e68
