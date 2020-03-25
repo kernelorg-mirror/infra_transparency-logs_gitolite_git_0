@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 25 Mar 2020 19:52:15 -0000
-Message-Id: <160435774919.22617.7131121058237885288@gitolite.kernel.org>
+Date: Wed, 25 Mar 2020 19:53:18 -0000
+Message-Id: <160435774931.22617.10900863456117923306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/omap/soc
+  - ref: refs/heads/omap/pm33xx
     old: 0000000000000000000000000000000000000000
-    new: 0d53cc8b3319fc6d0d9656c428d03a3c1628c19f
+    new: 73321b5f4dafc0a0e7389174ba7eaf558291a188
