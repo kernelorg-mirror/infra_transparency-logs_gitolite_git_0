@@ -1,16 +1,79 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
-Date: Wed, 25 Mar 2020 02:59:48 -0000
-Message-Id: <160435773349.22617.8484163435062975226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 25 Mar 2020 03:02:17 -0000
+Message-Id: <160435773357.22617.12782238528286009996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dlemoal
-repo: pub/scm/linux/kernel/git/dlemoal/zonefs
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/zonefs-5.6-rc7
+  - ref: refs/heads/for-next
+    old: 636be4241bdd88fec273b38723e44bad4e1c4fae
+    new: 31843edab7cb3924006544b901c9cab33941b684
+  - ref: refs/tags/block-5.5-2020-01-26
     old: 0000000000000000000000000000000000000000
-    new: ab5e71c6de1f0a7ef7f1500cb29848a7e4fbc76e
+    new: 34005a916a56046408b21150e6310ce4164e0a10
+  - ref: refs/tags/block-5.6-2020-02-05
+    old: 0000000000000000000000000000000000000000
+    new: c4cde75025e469690ece615fef1b1a033656a5aa
+  - ref: refs/tags/block-5.6-2020-02-16
+    old: 0000000000000000000000000000000000000000
+    new: d63aea6a49d55764514d4bcedc5ff5670f07c73f
+  - ref: refs/tags/block-5.6-2020-02-22
+    old: 0000000000000000000000000000000000000000
+    new: 238bbdae97e3e806966be6baf8792eb2463d5167
+  - ref: refs/tags/block-5.6-2020-02-28
+    old: 0000000000000000000000000000000000000000
+    new: acf8fc871a7ba98697c09a42fb04c455e9c29258
+  - ref: refs/tags/block-5.6-2020-03-07
+    old: 0000000000000000000000000000000000000000
+    new: 8b97b0b2360ede77707470cc0c232bc8e9092a28
+  - ref: refs/tags/block-5.6-2020-03-13
+    old: 0000000000000000000000000000000000000000
+    new: 32c07fb6cfa3e1a20a280c3cef3f1e4be48aabff
+  - ref: refs/tags/block-5.6-20200320
+    old: 0000000000000000000000000000000000000000
+    new: 9fe11d830e630bcad671cc0e4f2dfba8f0fe1e8c
+  - ref: refs/tags/for-5.6/block-2020-01-27
+    old: 0000000000000000000000000000000000000000
+    new: 84de08241a68ef6a374fa2c5f6b6648450fd6589
+  - ref: refs/tags/for-5.6/drivers-2020-01-27
+    old: 0000000000000000000000000000000000000000
+    new: eb60b0fd5f18e0fdcdb9e66d981ccc0f2a863df0
+  - ref: refs/tags/for-5.6/io_uring-vfs-2020-01-29
+    old: 0000000000000000000000000000000000000000
+    new: f722fb65b66823339fc8bb34f4c07dcf50c35449
+  - ref: refs/tags/for-5.6/libata-2020-01-27
+    old: 0000000000000000000000000000000000000000
+    new: bc1633c21fa69d79f73df19ae8dc6213bb0633b1
+  - ref: refs/tags/io_uring-5.5-2020-01-26
+    old: 0000000000000000000000000000000000000000
+    new: d155b67bcf1fab5770cf5a95574c6d020ee012f5
+  - ref: refs/tags/io_uring-5.6-2020-02-05
+    old: 0000000000000000000000000000000000000000
+    new: 44e1fe1a93d774f9893d9b601dfc3dad5bc7c39e
+  - ref: refs/tags/io_uring-5.6-2020-02-14
+    old: 0000000000000000000000000000000000000000
+    new: 8455c04e76220c54e3fe6622824df229ccca7405
+  - ref: refs/tags/io_uring-5.6-2020-02-22
+    old: 0000000000000000000000000000000000000000
+    new: 628a25d8210abe9ba81a1e755ba7896507c687a1
+  - ref: refs/tags/io_uring-5.6-2020-02-28
+    old: 0000000000000000000000000000000000000000
+    new: 25aa04c52f7b5d2ff9652a69dbcb3233c85cb812
+  - ref: refs/tags/io_uring-5.6-2020-03-07
+    old: 0000000000000000000000000000000000000000
+    new: 787e8f8f3fcfded8dea4210a1aaa3c29e0d1b1ff
+  - ref: refs/tags/io_uring-5.6-2020-03-13
+    old: 0000000000000000000000000000000000000000
+    new: 11610e1726aba14b81af8b172c4fde0d9df41d5d
+  - ref: refs/tags/io_uring-5.6-20200320
+    old: 0000000000000000000000000000000000000000
+    new: e9d9074f933e06d09227f97e01558ee9f93a0ca5
+  - ref: refs/tags/libata-5.6-2020-02-05
+    old: 0000000000000000000000000000000000000000
+    new: 558591f6ec6c8ca2dd79002a366ac425d74c7b42
