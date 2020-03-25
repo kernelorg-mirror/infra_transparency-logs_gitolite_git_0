@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 25 Mar 2020 12:36:04 -0000
-Message-Id: <160435774008.22617.6343460839422296028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Wed, 25 Mar 2020 12:36:57 -0000
+Message-Id: <160435774015.22617.4653122247807934263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/perf/cgroup-v6
+  - ref: refs/heads/imx/driver
     old: 0000000000000000000000000000000000000000
-    new: 2ffddcbbc90f46d84430542500b18f57f5cc8041
+    new: 2a52651292ad9e642d205ce2ece2686d3b3395a7
