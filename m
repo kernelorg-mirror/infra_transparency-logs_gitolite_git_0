@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Wed, 25 Mar 2020 01:39:38 -0000
-Message-Id: <160435773321.22617.7914949643257450026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
+Date: Wed, 25 Mar 2020 02:32:17 -0000
+Message-Id: <160435773331.22617.14937833766754832151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: dlemoal
+repo: pub/scm/linux/kernel/git/dlemoal/zonefs
 changes:
-  - ref: refs/heads/xfs-fixes-cleanups-5.7
-    old: 0000000000000000000000000000000000000000
-    new: affe70159ec7e693d873216e6a97300359f5cf99
+  - ref: refs/heads/for-5.6-fixes
+    old: 0dda2ddb7ded1395189e95d43106469687c07795
+    new: ccf4ad7da0d9c30a962a116cb55bcd7d8c44b0fe
