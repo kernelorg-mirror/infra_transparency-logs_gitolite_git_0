@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Wed, 25 Mar 2020 22:04:39 -0000
-Message-Id: <160435775604.22617.15675707461012363347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Wed, 25 Mar 2020 22:18:12 -0000
+Message-Id: <160435775615.22617.5079115683498162407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/tags/v5.6-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 94a1322324e41cee460d20c465f712a4fe8f436a
+  - ref: refs/heads/fsnotify
+    old: d2bde6b7c0f3f451f24d1f18eb5e790a9bb81762
+    new: 44d705b0370b1d581f46ff23e5d33e8b5ff8ec58
