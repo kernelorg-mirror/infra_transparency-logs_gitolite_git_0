@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Wed, 25 Mar 2020 21:30:55 -0000
-Message-Id: <160435775479.22617.2384910887656903267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 25 Mar 2020 21:33:36 -0000
+Message-Id: <160435775489.22617.7040970247588469204@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/amlogic/dt64-2
-    old: 0000000000000000000000000000000000000000
-    new: a084eaf3096c140deb4062fd09b6d20144d40ad7
+  - ref: refs/heads/for-5.6
+    old: eedf8a126629bf9db8ad3a2a5dc9dc1798fb2302
+    new: f25e203070e5b12e4db366ee99b86f33a968f1ae
