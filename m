@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 25 Mar 2020 14:23:39 -0000
-Message-Id: <160435774219.22617.13727540299158832188@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Wed, 25 Mar 2020 14:30:28 -0000
+Message-Id: <160435774227.22617.9810367427572294465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 78d0928840755f57ccd0fbd12e39d346519807db
-    new: 7d04458610546848c61cba26ec3714c0dbbb64b8
+  - ref: refs/heads/master
+    old: 5f24c3b058f6aed34719878b84aa5f8c1773c235
+    new: d83c5cb5ccc777741f1a953869215380bb699c69
