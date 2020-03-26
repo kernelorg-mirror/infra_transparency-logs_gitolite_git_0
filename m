@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Thu, 26 Mar 2020 00:15:22 -0000
-Message-Id: <160435775879.22617.12615541192720232082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Thu, 26 Mar 2020 00:16:12 -0000
+Message-Id: <160435775886.22617.8942652766008026510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/clk-arm-icst
-    old: 84655b762a276f4ad033288954f698e136704178
-    new: 7928f4f6a20c321ef5ec7f665b3a60dc17b18b69
+  - ref: refs/heads/ps3-v5.6-lock-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 3ce1ec1c839b90b41b6ee5a857ef3fe11a4bfc6e
