@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux-fpga
-Date: Thu, 26 Mar 2020 17:56:17 -0000
-Message-Id: <160435777000.22617.8017499226502284790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Thu, 26 Mar 2020 18:14:56 -0000
+Message-Id: <160435777008.22617.7387929619302896014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdf
-repo: pub/scm/linux/kernel/git/mdf/linux-fpga
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/tags/fpga-for-5.7
-    old: 0000000000000000000000000000000000000000
-    new: a4b2bb29856a7ba8fc5cc1cccdac0f462b7f5585
+  - ref: refs/heads/master
+    old: be0e81bbbf4f68ee79c4ec0ff9c089fcef30601d
+    new: 29471202b6a318ff04e861fc01b4fe88b53c912b
