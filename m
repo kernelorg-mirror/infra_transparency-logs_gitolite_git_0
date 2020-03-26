@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
-Date: Thu, 26 Mar 2020 17:48:09 -0000
-Message-Id: <160435776990.22617.13494017954294433977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux-fpga
+Date: Thu, 26 Mar 2020 17:56:17 -0000
+Message-Id: <160435777000.22617.8017499226502284790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/utils/kernel/ndctl/ndctl
+user: mdf
+repo: pub/scm/linux/kernel/git/mdf/linux-fpga
 changes:
-  - ref: refs/heads/ld/readme
+  - ref: refs/tags/fpga-for-5.7
     old: 0000000000000000000000000000000000000000
-    new: a0e84eabb772686167319ee45d8a128c839ec5b3
+    new: a4b2bb29856a7ba8fc5cc1cccdac0f462b7f5585
