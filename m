@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Thu, 26 Mar 2020 00:16:12 -0000
-Message-Id: <160435775886.22617.8942652766008026510@gitolite.kernel.org>
+Date: Thu, 26 Mar 2020 00:16:30 -0000
+Message-Id: <160435775894.22617.692947692226655341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: geoff
 repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/ps3-v5.6-lock-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 3ce1ec1c839b90b41b6ee5a857ef3fe11a4bfc6e
+  - ref: refs/heads/ps3-lock-cleanup-v5.6
+    old: 3ce1ec1c839b90b41b6ee5a857ef3fe11a4bfc6e
+    new: 0000000000000000000000000000000000000000
