@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 26 Mar 2020 09:57:05 -0000
-Message-Id: <160435776338.22617.5849067156659114034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 26 Mar 2020 10:05:02 -0000
+Message-Id: <160435776345.22617.15467531907131647011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: peterz
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/tegra/phy
-    old: 0000000000000000000000000000000000000000
-    new: 04c929223d1db6ad4ba8e4c23122e1052f670c2e
+  - ref: refs/heads/core/objtool
+    old: 7acfe5315312fc56c2a94c9216448087b38ae909
+    new: 350994bf95414d6da67a72f27d7ac3832ce3725d
