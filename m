@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Thu, 26 Mar 2020 10:39:27 -0000
-Message-Id: <160435776433.22617.3057086717940761095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 26 Mar 2020 10:54:26 -0000
+Message-Id: <160435776444.22617.4284178549393695898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 8eef85316d34416828b8e6a8a61150ead07adc15
-    new: c627438439c4385f1d2d2502e14d2521769d33b4
+  - ref: refs/heads/f30
+    old: 272737f44fcaf1f396a0c8b315884d379c647d2b
+    new: c81b7ee00a0608b83e78373746c7746962a1ab20
+  - ref: refs/tags/kernel-5.5.13-100.fc30
+    old: 0000000000000000000000000000000000000000
+    new: c81b7ee00a0608b83e78373746c7746962a1ab20
