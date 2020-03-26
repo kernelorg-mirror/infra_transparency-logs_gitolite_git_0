@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Thu, 26 Mar 2020 18:57:37 -0000
-Message-Id: <160435777053.22617.18098178564573313195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 26 Mar 2020 19:00:03 -0000
+Message-Id: <160435777063.22617.16525860492256406547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 1b649e0bcae71c118c1333e02249a7510ba7f70a
-    new: bcaeb886ade124331a6f3a5cef34a3f1484c0a03
+  - ref: refs/heads/bleeding-edge
+    old: 99c1ea0e723ac7f61e663f5f54ca51b0b731adda
+    new: 0f2dd575751e352963d95dc883c5edb6849ee803
+  - ref: refs/heads/linux-next
+    old: a4c3e5efdcaf10511f1f8e03f59133fa32bddff1
+    new: 0f2dd575751e352963d95dc883c5edb6849ee803
+  - ref: refs/heads/testing
+    old: a4c3e5efdcaf10511f1f8e03f59133fa32bddff1
+    new: 0f2dd575751e352963d95dc883c5edb6849ee803
