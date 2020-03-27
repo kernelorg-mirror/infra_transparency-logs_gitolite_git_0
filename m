@@ -1,16 +1,67 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 27 Mar 2020 17:33:31 -0000
-Message-Id: <160435778905.22617.5279952739474132177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Fri, 27 Mar 2020 17:43:57 -0000
+Message-Id: <160435778912.22617.6807223224811688996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/master
-    old: f3e69428b5e26b0851d7ef4c15859cffebf2b9de
-    new: 527630fbf4f194c5d71e75b2d3cb3d2f406bc5d0
+  - ref: refs/heads/wq
+    old: 0000000000000000000000000000000000000000
+    new: 27c79d0df16413eca9bcc14ae6ab2387c24b1b71
+  - ref: refs/tags/efi-urgent-2020-02-09
+    old: 0000000000000000000000000000000000000000
+    new: cf0b961e4a2dc8616af38b092ef945a382c6163f
+  - ref: refs/tags/efi-urgent-2020-03-15
+    old: 0000000000000000000000000000000000000000
+    new: a278821862befdc4487887312d9e4ba0c9064841
+  - ref: refs/tags/irq-urgent-2020-02-09
+    old: 0000000000000000000000000000000000000000
+    new: 5c6b02e31e99eb94242050467c6d90481c37aac4
+  - ref: refs/tags/irq-urgent-2020-02-22
+    old: 0000000000000000000000000000000000000000
+    new: bb57d57db7404088e6e9d92fdb336d2e649fed6c
+  - ref: refs/tags/irq-urgent-2020-03-15
+    old: 0000000000000000000000000000000000000000
+    new: b607181149d8651f2c4e2b1c1be087ff1f7c726f
+  - ref: refs/tags/locking-urgent-2020-03-15
+    old: 0000000000000000000000000000000000000000
+    new: ab8b518ec4738243f6a0fa11c82c6e13c8830cb9
+  - ref: refs/tags/perf-urgent-2020-02-09
+    old: 0000000000000000000000000000000000000000
+    new: a7526d8e53a73bef8bd67c8575cf3be8687d92d4
+  - ref: refs/tags/perf-urgent-2020-03-15
+    old: 0000000000000000000000000000000000000000
+    new: c78759765f63fccaf9a163cd75fd4e5c989d0958
+  - ref: refs/tags/ras-urgent-2020-02-22
+    old: 0000000000000000000000000000000000000000
+    new: f53166c337fb109ab79fe6f3b43169a39e9c6671
+  - ref: refs/tags/ras-urgent-2020-03-15
+    old: 0000000000000000000000000000000000000000
+    new: 82a05671547befc0bcd0d1fa7c56fa5519a9112a
+  - ref: refs/tags/smp-urgent-2020-02-09
+    old: 0000000000000000000000000000000000000000
+    new: 634cd4a3b4d4da4f594593440bb59071381960c6
+  - ref: refs/tags/timers-urgent-2020-02-09
+    old: 0000000000000000000000000000000000000000
+    new: 0c0e4fae03aede2db279821c83083152dec6b9a1
+  - ref: refs/tags/timers-urgent-2020-03-15
+    old: 0000000000000000000000000000000000000000
+    new: 305c2f823ad2a2bf4c209dc89e1c9e8354e3b679
+  - ref: refs/tags/v5.6-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 94a1322324e41cee460d20c465f712a4fe8f436a
+  - ref: refs/tags/x86-urgent-2020-02-09
+    old: 0000000000000000000000000000000000000000
+    new: bd3da45889c991a26b422777b04753ee3c5df709
+  - ref: refs/tags/x86-urgent-2020-02-22
+    old: 0000000000000000000000000000000000000000
+    new: 4fd04ee250b5848740c33155065fab43d576462e
+  - ref: refs/tags/x86-urgent-2020-03-15
+    old: 0000000000000000000000000000000000000000
+    new: 9ceb410e9d5b115f756733526811888637f97c95
