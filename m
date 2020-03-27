@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Fri, 27 Mar 2020 21:00:25 -0000
-Message-Id: <160435779302.22617.6846234155790759263@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 27 Mar 2020 21:28:21 -0000
+Message-Id: <160435779313.22617.13598393712600557885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: bff9b106e8fc02ab89da5fc7bf6d5e05b676da13
-    new: 79f7ac984473d031dfb9cef00119c2d542d0d4a6
+  - ref: refs/heads/dev
+    old: c4ee749cffa9244e2de2066109339bfdc647573b
+    new: 3f55a8cb7aa6a10055e5df8cd718f9b834eca924
