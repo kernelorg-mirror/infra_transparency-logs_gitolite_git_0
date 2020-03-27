@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 27 Mar 2020 14:34:53 -0000
-Message-Id: <160435778511.22617.11757791267928470827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 27 Mar 2020 14:37:58 -0000
+Message-Id: <160435778521.22617.5476592915691359326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/devicetree-fixes-for-5.6-4
-    old: 0000000000000000000000000000000000000000
-    new: 23e5b5197e76df959b19702c400f537f26fe13c5
+  - ref: refs/heads/for-next
+    old: 20d636a7b500c619826aa89e1dcab0215a8a5e3b
+    new: 0000000000000000000000000000000000000000
