@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 27 Mar 2020 09:08:27 -0000
-Message-Id: <160435778009.22617.5053172762040865663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Fri, 27 Mar 2020 09:15:50 -0000
+Message-Id: <160435778017.22617.1133986911240571665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/queue
-    old: 32ae22ca31f491596c02c3151b6ff47321f3faac
-    new: 7f1464ae0e9f833d1004d3d3631d9aee7cb7fbb4
+  - ref: refs/heads/dev
+    old: d27be19ebe876cfde596b9b124325b4743655dfc
+    new: e6231adb86d65513ea511dde33a04da4b8d3be1b
