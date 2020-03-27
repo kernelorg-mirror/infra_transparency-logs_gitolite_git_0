@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 27 Mar 2020 16:40:40 -0000
-Message-Id: <160435778821.22617.5121732730351782356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Fri, 27 Mar 2020 16:41:51 -0000
+Message-Id: <160435778828.22617.4733478091833742554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/tags/arm-soc-fixes-5.6
-    old: 0000000000000000000000000000000000000000
-    new: e02f22b2b64fd9cedf650844b0722c77a11afbd7
+  - ref: refs/heads/for-merge-powerpc
+    old: e394444b821032f4ff51eb04252233a88d74c078
+    new: e6fb89a0946dd620f1d8120578744942ca934e11
