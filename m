@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Fri, 27 Mar 2020 09:42:21 -0000
-Message-Id: <160435778052.22617.922972832007957457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 27 Mar 2020 09:57:05 -0000
+Message-Id: <160435778063.22617.5147443423679531297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/tags/ib-mfd-iio-rtc-v5.7
-    old: 0000000000000000000000000000000000000000
-    new: 3f5c42db5388440239287bf5534437cffd2efebd
+  - ref: refs/heads/for-kernelci
+    old: 9b41294326fd0f27679c4ca39499d6cb2f5b3a9b
+    new: f15425ae00503c3051e21229f31be9f8475aff7e
