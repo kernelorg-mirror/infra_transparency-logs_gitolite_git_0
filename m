@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 27 Mar 2020 17:50:02 -0000
-Message-Id: <160435778933.22617.16832133075221357104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Fri, 27 Mar 2020 17:50:00 -0000
+Message-Id: <160435778940.22617.3801849636526421482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/master
-    old: e2cf67f6689a218b4d8e606e90a12491a9cfa366
-    new: 527630fbf4f194c5d71e75b2d3cb3d2f406bc5d0
+  - ref: refs/tags/riscv-for-linus-5.6
+    old: 0000000000000000000000000000000000000000
+    new: 08837fbabb8ee90d14dd9208a9292a686361a1a3
+  - ref: refs/tags/v5.6-rc5
+    old: 0000000000000000000000000000000000000000
+    new: f63824d61a49150788a0cc3f8376b48d717bed3e
+  - ref: refs/tags/v5.6-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 5ec385dc02674cffa933f3f4ede6b060f085e273
