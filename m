@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Fri, 27 Mar 2020 22:34:49 -0000
-Message-Id: <160435779452.22617.15899596974076305964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 27 Mar 2020 22:42:15 -0000
+Message-Id: <160435779463.22617.6787677761721152782@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/for-merge-all
-    old: 0000000000000000000000000000000000000000
-    new: d5662450da01a5282f87f86990019ca361dd26e7
+  - ref: refs/heads/next
+    old: 28d4d0e16f09c1865e2ec8a7d89ca7057a5cf7ae
+    new: 47b47eab74e6b1c7efba6383a755eede7902c9d5
