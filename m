@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 27 Mar 2020 08:55:06 -0000
-Message-Id: <160435777988.22617.15180097665001575372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Fri, 27 Mar 2020 09:02:33 -0000
+Message-Id: <160435777999.22617.11026455993848887660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/queue
-    old: a7740c8860d7b1e47fa34fdc66e6d35ceb5e04ea
-    new: 32ae22ca31f491596c02c3151b6ff47321f3faac
+  - ref: refs/tags/clk-fixes-for-linus
+    old: a3b2e84c4953a12a039182b6793ae808df0f6ff6
+    new: ad55beb76af0bd27e72de9a3d41c55016c45202c
