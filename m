@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsaenz/linux-rpi
-Date: Fri, 27 Mar 2020 20:36:38 -0000
-Message-Id: <160435779174.22617.7879310128952646939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 27 Mar 2020 20:39:58 -0000
+Message-Id: <160435779180.22617.15020893859585430718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsaenz
-repo: pub/scm/linux/kernel/git/nsaenz/linux-rpi
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/bcm2835-dt-fixes
-    old: 0000000000000000000000000000000000000000
-    new: be08d278eb09210fefbad4c9b27d7843f1c096b2
+  - ref: refs/heads/master
+    old: 9420e8ade4353a6710908ffafa23ecaf1caa0123
+    new: 823846c3107197b6eae9fb656a23e986926d6c07
