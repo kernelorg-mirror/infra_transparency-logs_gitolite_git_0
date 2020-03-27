@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 27 Mar 2020 20:54:29 -0000
-Message-Id: <160435779231.22617.15880884596366170092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Fri, 27 Mar 2020 20:55:28 -0000
+Message-Id: <160435779241.22617.10861797024368350905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: c052983469890056766f29daa0ec55a9b9f93b0e
-    new: aa2a581488cc5335ae86da76e8c64cd240ff0448
+  - ref: refs/tags/mkp-scsi-queue
+    old: d4de5b7f7a93decd681881853128fd8e6cafea7c
+    new: 4187f5cde39fe1915ea29ab77e8f5d557bfb14c4
