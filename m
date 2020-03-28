@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sat, 28 Mar 2020 08:03:55 -0000
-Message-Id: <160435779656.22617.14071362548209057145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 28 Mar 2020 08:08:14 -0000
+Message-Id: <160435779667.22617.9290803833359071473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 57daf4cf78dc100ca01e29b182dd765fb2877532
-    new: 91642280e708a6ef68e773abcf90d74d6f8138b3
+  - ref: refs/heads/master
+    old: e864dd8b794ba92b79f21fa0aba2575b854cfc96
+    new: 89d817277cf3127833a2bb82779351b3dabc4271
