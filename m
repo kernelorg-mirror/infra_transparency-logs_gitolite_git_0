@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Sat, 28 Mar 2020 11:50:24 -0000
-Message-Id: <160435779891.22617.9904189511335529175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 28 Mar 2020 12:21:35 -0000
+Message-Id: <160435779901.22617.16658677688944173836@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gor
-repo: pub/scm/linux/kernel/git/s390/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/features
-    old: b2745655be3658cd422ba2b07cf19eb64e0c0eaf
-    new: 1058c163dc31b3335c9cf7c4fa42ccf87be73017
+  - ref: refs/heads/locking/core
+    old: 51e69e6551a8c6fffe0185ba305bb4e2d7223616
+    new: f1e67e355c2aafeddf1eac31335709236996d2fe
