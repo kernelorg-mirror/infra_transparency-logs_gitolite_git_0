@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/klibc/klibc
-Date: Sat, 28 Mar 2020 22:33:46 -0000
-Message-Id: <160435780283.22617.10747742065317994791@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Sat, 28 Mar 2020 23:14:09 -0000
+Message-Id: <160435780294.22617.13354485378912576661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/libs/klibc/klibc
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: 4df1269fca48492c39ce82500be05c3f520af1ff
-    new: 5def595a55493832f23c7d18a50937e93c61c80e
+  - ref: refs/heads/hmm
+    old: dfe33b0f46951c8d98df238707db191017ea74c4
+    new: 9cee0e8c6f1eb4b5e56d3eb7f5d47b05637bab4f
