@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sun, 29 Mar 2020 17:37:03 -0000
-Message-Id: <160435780775.22617.18154952973703685911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Sun, 29 Mar 2020 17:56:09 -0000
+Message-Id: <160435780786.22617.10019380886016893777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/testing
-    old: 6a40e0a99ad713fe138e76d279c7b14378ffe33f
-    new: c7ff512974a2abd7c8d2611839f029b1ea57fff1
+  - ref: refs/heads/linux-4.4.y-cip-rt
+    old: 924af895a0339f5f46e2c632c14eacd6492469b6
+    new: fbc533f445d244de285477ccf416e6c23293f404
