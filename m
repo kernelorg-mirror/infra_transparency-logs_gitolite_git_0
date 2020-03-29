@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 29 Mar 2020 10:05:54 -0000
-Message-Id: <160435780573.22617.17003168764415398739@gitolite.kernel.org>
+Date: Sun, 29 Mar 2020 10:08:31 -0000
+Message-Id: <160435780580.22617.2309715348358704297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/auto-latest
-    old: 28aa62327f5e6d5167deb4f51371657840f153c6
-    new: be58602fabc9d3e36dcfea85618435c91d79272b
+  - ref: refs/heads/efi/core
+    old: d5528d5e91041e68e8eab9792ce627705a0ed273
+    new: 594e576d4b93b8cda3247542366b47e1b2ddc4dc
