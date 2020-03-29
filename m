@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Sun, 29 Mar 2020 10:00:12 -0000
-Message-Id: <160435780559.22617.17411993240942002679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 29 Mar 2020 10:05:26 -0000
+Message-Id: <160435780566.22617.4897921845003515851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/poc/memfd-secret
-    old: 0000000000000000000000000000000000000000
-    new: 5ca6fb6fc3e68d7b27ef04faa19bed4e2813f7f9
+  - ref: refs/heads/master
+    old: 28aa62327f5e6d5167deb4f51371657840f153c6
+    new: be58602fabc9d3e36dcfea85618435c91d79272b
