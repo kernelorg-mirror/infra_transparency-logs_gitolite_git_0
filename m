@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 30 Mar 2020 22:23:32 -0000
-Message-Id: <160435784028.22617.4667575967866266880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 30 Mar 2020 22:24:23 -0000
+Message-Id: <160435784035.22617.5324310737077886035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 6cd9832c865453fff3fde238434695ff33141fa4
-    new: 7daf0d60fcd438e638c7663bb2585e9f0065d87b
+    old: 7e141d88e8ce2277b1b2c0c3b9e9242030e7a1dd
+    new: d7a448d5da889446d87d64e6b6f361cec759b6af
