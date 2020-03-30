@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Mon, 30 Mar 2020 19:59:21 -0000
-Message-Id: <160435783650.22617.15325386007253066543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 30 Mar 2020 20:02:58 -0000
+Message-Id: <160435783657.22617.4008337956008345567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: df1776a39a8df7e140ae3e62efe4c82895a1e91c
-    new: cd0b996f37a75e212614c23df9020e2022491647
+  - ref: refs/heads/hmm
+    old: 9cee0e8c6f1eb4b5e56d3eb7f5d47b05637bab4f
+    new: bd5d3587b218d33d70a835582dfe1d8f8498e702
