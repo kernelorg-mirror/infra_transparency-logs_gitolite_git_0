@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 30 Mar 2020 08:49:24 -0000
-Message-Id: <160435781653.22617.12695632270206354889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 30 Mar 2020 08:51:01 -0000
+Message-Id: <160435781660.22617.12061586277093533766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/ras_updates_for_5.7
+  - ref: refs/tags/v5.6
     old: 0000000000000000000000000000000000000000
-    new: bdecc99d3db7623fd6d508f98003635631ce9fc2
+    new: 0ad2c0e5fc7bd5c5a60f88be1174271410254e32
