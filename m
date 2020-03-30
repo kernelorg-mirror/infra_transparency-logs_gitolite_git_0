@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 30 Mar 2020 13:05:33 -0000
-Message-Id: <160435782339.22617.8370299483701764148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Mon, 30 Mar 2020 13:19:21 -0000
+Message-Id: <160435782350.22617.9572942453962084208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/linux-5.4.y
-    old: 462afcd6e7ea94a7027a96a3bb12d0140b0b4216
-    new: ecf5b55d4564dc857cc19646984e52349f1dcf0b
+  - ref: refs/heads/for-next
+    old: 490031281d5a33fbdab59e98e165c2cd30fc841b
+    new: 75b46c437f6b0f8e37032a407c7373f85f5c26a8
