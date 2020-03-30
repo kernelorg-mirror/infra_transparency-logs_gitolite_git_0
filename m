@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 30 Mar 2020 18:30:09 -0000
-Message-Id: <160435783387.22617.2947046581380300926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 30 Mar 2020 18:33:56 -0000
+Message-Id: <160435783397.22617.14263432031633464301@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/ceph-5.7
-    old: 37397020c24acf4fcf1c4ce3aca59179437391cd
-    new: 049412ef87c14cdf9220c30df7264cbac12290c9
+  - ref: refs/heads/master
+    old: 1284446b5fba6e8a809155611b8a1e673ad7d486
+    new: 869b2c585b6c33926596561987752ea02a342efb
