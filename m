@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 30 Mar 2020 13:34:15 -0000
-Message-Id: <160435782431.22617.15228405801107224765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 30 Mar 2020 13:35:41 -0000
+Message-Id: <160435782438.22617.13822961478626051191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/smp-core-2020-03-30
+  - ref: refs/heads/master
+    old: 527630fbf4f194c5d71e75b2d3cb3d2f406bc5d0
+    new: 7111951b8d4973bda27ff663f2cf18b663d15b48
+  - ref: refs/tags/v5.6
     old: 0000000000000000000000000000000000000000
-    new: 5be3f84a2045aa5afcd7351d9baf44dc7338889d
+    new: 0ad2c0e5fc7bd5c5a60f88be1174271410254e32
