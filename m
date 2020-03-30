@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Mon, 30 Mar 2020 16:16:00 -0000
-Message-Id: <160435783069.22617.7913562651433615964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Mon, 30 Mar 2020 16:17:00 -0000
+Message-Id: <160435783079.22617.2700858817571472862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: e110a35e7ea0a1c2bb3c350487a9fe34984592bf
-    new: df1776a39a8df7e140ae3e62efe4c82895a1e91c
+  - ref: refs/heads/for-next
+    old: f284207b6b05e0cc42ea496901bbddb11e51a1be
+    new: a2005fc791798f40cc9895b6abda8fbc7a168174
