@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Mon, 30 Mar 2020 22:09:02 -0000
-Message-Id: <160435784005.22617.8932524357656025021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Mon, 30 Mar 2020 22:12:54 -0000
+Message-Id: <160435784013.22617.16970096068287718435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
   - ref: refs/heads/master
-    old: e123952efd144401a198ab1f8337eb2529e26f95
-    new: 7e035d16a7c6903b6f4ffa6cd41834367647ece6
+    old: 4edf16b72c57bb0faad5da143f812384df0c43f6
+    new: e5ffcc9191ca72ddf1c999a80ae9165705ac4790
