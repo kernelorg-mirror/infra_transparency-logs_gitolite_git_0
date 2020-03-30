@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Mon, 30 Mar 2020 09:38:42 -0000
-Message-Id: <160435781735.22617.7876498112644854108@gitolite.kernel.org>
+Date: Mon, 30 Mar 2020 09:38:48 -0000
+Message-Id: <160435781742.22617.8362920685186736194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/master
-    old: 26ae58d0d584334dfb3f240f6e4b682fa92f2539
-    new: a237ed75ff9884bf52fb30af38468321adaa28b7
-  - ref: refs/heads/renesas-arm64-dt-for-v5.8
+  - ref: refs/tags/renesas-devel-2020-03-30-v5.6
     old: 0000000000000000000000000000000000000000
-    new: e27d7b515f70dbd8b220df8e836c811778a6d0c0
+    new: daa3283095cb6a9e262836b43b9e279b7bf2f5df
+  - ref: refs/tags/v5.6
+    old: 0000000000000000000000000000000000000000
+    new: 0ad2c0e5fc7bd5c5a60f88be1174271410254e32
