@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Mon, 30 Mar 2020 13:02:58 -0000
-Message-Id: <160435782276.22617.13323212732386127552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 30 Mar 2020 13:05:18 -0000
+Message-Id: <160435782286.22617.1216648180299797714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/next
-    old: 8bf8961332bd6393716297e1a2b628d88300b2f2
-    new: 830948eb68265ac7f3f364aa9801550feafec0d6
+  - ref: refs/heads/linux-4.4.y
+    old: 3b41c631678a15390920ffc1e72470e83db73ac8
+    new: 2fa6d276eaf36d503af64f1f9adeb6747d6b2c9a
