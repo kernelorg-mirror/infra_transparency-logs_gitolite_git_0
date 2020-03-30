@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 30 Mar 2020 00:24:26 -0000
-Message-Id: <160435781144.22617.6623986891611486825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 30 Mar 2020 00:36:58 -0000
+Message-Id: <160435781155.22617.314215782604618701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 14c1fe699cad9cb0acda4559c584f136d18fea50
-    new: 7111951b8d4973bda27ff663f2cf18b663d15b48
-  - ref: refs/heads/master
-    old: 16fbf79b0f83bc752cee8589279f1ebfe57b3b6e
-    new: 7111951b8d4973bda27ff663f2cf18b663d15b48
+  - ref: refs/heads/kbuild
+    old: 51e406417950d9a614ddbb1d7769ea210b8717b0
+    new: 5f662eb61cbd399c7fd79bd49a211194fb2becd1
