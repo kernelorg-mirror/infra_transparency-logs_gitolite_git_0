@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 30 Mar 2020 20:03:42 -0000
-Message-Id: <160435783666.22617.3452588614211944881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
+Date: Mon, 30 Mar 2020 20:20:24 -0000
+Message-Id: <160435783673.22617.11295316597193157141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: legion
+repo: pub/scm/linux/kernel/git/legion/kbd
 changes:
-  - ref: refs/tags/for-linus-hmm
-    old: f1f34ee0e0ea9a1cb22bc62e8f394518a8389bd1
-    new: d0eb630302289ef90b0486091a2780f3d75ce623
+  - ref: refs/heads/master
+    old: 88ae58fe8a223d11307accc36cc293133a18e7ac
+    new: b01f34d8f55e7cdc6d4d64f75cfb9cf80e83fc9e
