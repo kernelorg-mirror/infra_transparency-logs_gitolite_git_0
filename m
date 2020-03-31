@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Tue, 31 Mar 2020 08:13:59 -0000
-Message-Id: <160435784966.22617.11984742513732962938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 31 Mar 2020 08:16:04 -0000
+Message-Id: <160435784975.22617.315833236753278389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/pci/endpoint
-    old: bad7590c1e81a5e2641a3b92860522226817b024
-    new: 42cd904e03e802cd29dff08929a800e823d3b98f
+  - ref: refs/heads/x86-misc-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 1032f32645f8a650edb0134d52fa085642d0a492
