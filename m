@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Tue, 31 Mar 2020 17:07:57 -0000
-Message-Id: <160435785813.22617.17657183568202136349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 31 Mar 2020 17:07:47 -0000
+Message-Id: <160435785821.22617.1645776898973582700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: 79540d133ed6f65a37dacb54b7a704cc8a24c52d
-    new: 41c55ea6c2a7ca4c663eeec05bdf54f4e2419699
+  - ref: refs/heads/queue
+    old: 9dd7bd1a8661f657c2a6b9af3146ed34c9730d79
+    new: c96e77dfdae059b72873d672dc46d1e883bf497a
