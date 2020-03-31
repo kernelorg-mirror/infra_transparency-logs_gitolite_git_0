@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 31 Mar 2020 07:57:23 -0000
-Message-Id: <160435784818.22617.9127346199413082957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 31 Mar 2020 07:58:09 -0000
+Message-Id: <160435784829.22617.4041074745878816004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/x86-cleanups-for-linus
-    old: 3c749b81ee99ef1a01d342ee5e4bc01e4332eb75
-    new: a2150327250efa866c412caee84aaf05ebff9a8f
+  - ref: refs/heads/master
+    old: 7922cadb4caa99d59080a3af71f8a0674ff3c3b8
+    new: 813cedb089b971915fac5b532ac76b2af8dae59f
