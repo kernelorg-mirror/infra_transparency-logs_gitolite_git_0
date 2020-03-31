@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 31 Mar 2020 16:27:40 -0000
-Message-Id: <160435785739.22617.8159706240549752701@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 31 Mar 2020 16:28:29 -0000
+Message-Id: <160435785750.22617.3331335143030062686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/queue
-    old: 7f1464ae0e9f833d1004d3d3631d9aee7cb7fbb4
-    new: 9dd7bd1a8661f657c2a6b9af3146ed34c9730d79
+  - ref: refs/heads/master
+    old: 458ef2a25e0cbdc216012aa2b9cf549d64133b08
+    new: cad18da0afb1bc7b37d73a74067ab7ff5974897c
