@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/cros-ec-tests
-Date: Tue, 31 Mar 2020 19:25:29 -0000
-Message-Id: <160435785958.22617.4236572160602414753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Tue, 31 Mar 2020 19:49:14 -0000
+Message-Id: <160435785969.22617.726902019685395867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/cros-ec-tests
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/master
-    old: dfc68505440f79648daa02a7d2627e984edd6e16
-    new: b344c17c0f6b9afeb2dd441984cc734c51b9d751
+  - ref: refs/heads/vhost
+    old: 60d1bf92d3fd2939aa1ff93eb1ca8433a20a5e5d
+    new: 40a93695c52ccd807fc3d3383911a6e835217259
