@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 01 Apr 2020 21:23:43 -0000
-Message-Id: <160435789350.22617.4012558734376355057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 01 Apr 2020 21:48:32 -0000
+Message-Id: <160435789358.22617.1857241700027320975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/pu
-    old: c3d21906bb54cd1960599170eb548491e3335ebc
-    new: cec67470a32a962fb7b804de3b80d74b938c3d54
+  - ref: refs/heads/pending-fixes
+    old: 771732386d6d432929a4b34b06df4e5da23e2595
+    new: 700297ff160a843dcde7ccd11f97385f1b5f771e
