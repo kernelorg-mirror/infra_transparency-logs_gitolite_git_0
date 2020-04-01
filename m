@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Wed, 01 Apr 2020 22:40:24 -0000
-Message-Id: <160435789533.22617.11510805125648696783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 01 Apr 2020 22:58:14 -0000
+Message-Id: <160435789540.22617.10852930761483545977@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
   - ref: refs/heads/master
-    old: e5ff49d1dfba672fa275bd73f9626838d5529c8f
-    new: 31ca88ecbfa2c7cae4c90c52e6e885b934526474
+    old: 7111951b8d4973bda27ff663f2cf18b663d15b48
+    new: ffc1c20c46f74e24c3f03147688b4af6e429654a
+  - ref: refs/tags/for-linus-merged
+    old: 238d6f1b6d87555dc87debe324b5cb48162be163
+    new: e8bd95abe309efbbb7fe2854052f46e97bac64f9
