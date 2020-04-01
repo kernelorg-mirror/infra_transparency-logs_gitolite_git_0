@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Wed, 01 Apr 2020 17:59:38 -0000
-Message-Id: <160435789127.22617.8099860046124987364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 01 Apr 2020 18:04:39 -0000
+Message-Id: <160435789136.22617.7641378383008019793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 2ce94bc4e056d3e48291aac87a95ebd2a86348ba
-    new: 1a323ea5356edbb3073dc59d51b9e6b86908857d
+    old: 4661c1bc2f1da7089789faa60bbbbaa07a5b33f8
+    new: 14c8ccf215cec6e05c4105f74db95fbb189d27b7
