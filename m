@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Wed, 01 Apr 2020 23:36:42 -0000
-Message-Id: <160435789569.22617.14076595736261539509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Wed, 01 Apr 2020 23:50:14 -0000
+Message-Id: <160435789576.22617.6322284949940837778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/20200401-blktrace-fix-uaf
-    old: 0000000000000000000000000000000000000000
-    new: 497c296f6921a823c354733db81f4181eb6552d1
+  - ref: refs/heads/pu
+    old: cec67470a32a962fb7b804de3b80d74b938c3d54
+    new: 3c6e5f4a70c80fb7942b8ee9109d57dea14e1723
