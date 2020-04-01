@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
-Date: Wed, 01 Apr 2020 17:45:22 -0000
-Message-Id: <160435789053.22617.2311560062070531153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Wed, 01 Apr 2020 17:49:04 -0000
+Message-Id: <160435789063.22617.10235554085732116172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wei.liu
-repo: pub/scm/linux/kernel/git/hyperv/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/hyperv-next
-    old: a6a5aa4b0179d0ec24aefe7126c5a8ac2593b013
-    new: 86fd319b92405fb8b52fcbbf9a8720c3d40458af
+  - ref: refs/heads/master
+    old: 7f80ccfe996871ca69648efee74a60ae7ad0dcd9
+    new: 1a323ea5356edbb3073dc59d51b9e6b86908857d
