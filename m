@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 01 Apr 2020 19:00:13 -0000
-Message-Id: <160435789218.22617.1032072797470683457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 01 Apr 2020 19:06:36 -0000
+Message-Id: <160435789225.22617.8980456023674036829@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/i2c/for-5.7
-    old: 0000000000000000000000000000000000000000
-    new: df576beee53ac97fe0a413430e623e658805891d
+  - ref: refs/heads/master
+    old: 14c8ccf215cec6e05c4105f74db95fbb189d27b7
+    new: 3eaf2f114d0bc25429dd7efd11dccd55d52c7ec1
