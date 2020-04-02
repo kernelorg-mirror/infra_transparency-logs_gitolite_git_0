@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Thu, 02 Apr 2020 16:47:58 -0000
-Message-Id: <160435790408.22617.7789369896094790640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Thu, 02 Apr 2020 16:58:29 -0000
+Message-Id: <160435790417.22617.6492657817537182746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/rtc-next
-    old: 04b3f5186e8b6aa1e9f1250f28e1d2d350e2cead
-    new: 3edf29d9d585237c53f06e44227c4b36c8794222
+  - ref: refs/heads/pci/endpoint
+    old: 42cd904e03e802cd29dff08929a800e823d3b98f
+    new: e48ba3eb29a280d2d7cf62be6cf5cce6a26cba82
