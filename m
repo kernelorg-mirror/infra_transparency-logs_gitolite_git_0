@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 02 Apr 2020 14:32:53 -0000
-Message-Id: <160435790195.22617.4454262353838741368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Thu, 02 Apr 2020 14:34:48 -0000
+Message-Id: <160435790206.22617.7820651242923061699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/for-next/core
-    old: 15cd0e675f3f76b4d21c313795fe0c23df0ee20f
-    new: e16e65a02913d29a7b27c4e3a415ceec967b0629
+  - ref: refs/heads/master
+    old: fb33c6510d5595144d585aa194d377cf74d31911
+    new: 7111951b8d4973bda27ff663f2cf18b663d15b48
