@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 02 Apr 2020 09:13:07 -0000
-Message-Id: <160435789849.22617.11291802744727372485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Thu, 02 Apr 2020 09:16:11 -0000
+Message-Id: <160435789858.22617.12400475649959255067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/x86-asm-for-linus
-    old: 183ef7adf4ed638ac0fb0c3c9a71fc00e8512b61
-    new: 1651e700664b4597ddf4f8adfe435252a0d11277
+  - ref: refs/heads/master
+    old: c89e9565cf37fee0f917abaacc8e87880c76d27c
+    new: 7f30548da656b9a6092e441b1179b4dbd7472a21
