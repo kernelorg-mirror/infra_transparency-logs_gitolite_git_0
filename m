@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Thu, 02 Apr 2020 14:45:00 -0000
-Message-Id: <160435790283.22617.13257017744413238211@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 02 Apr 2020 15:29:02 -0000
+Message-Id: <160435790291.22617.12584441763272758029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/vhost
-    old: 38738544edcd01616114e2cf16e6fed306f41a3a
-    new: 5de4e0b7068337cf0d4ca48a4011746410115aae
+  - ref: refs/heads/master
+    old: 379b2752061cf080314539bc5e4ebdaab80d56cd
+    new: 0d188f73aa5fd99ba3eedc2bc80f6960f909b755
