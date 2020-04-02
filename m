@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 02 Apr 2020 17:10:32 -0000
-Message-Id: <160435790448.22617.7892803342785585456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 02 Apr 2020 17:15:21 -0000
+Message-Id: <160435790458.22617.17590876125593789143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/ceph-sync-stall
-    old: b04616a4785178001baf34a62cb94cbc8edd370b
-    new: 5a8ea0090ed805b22f08eff848fbfe5b3f662d5c
+  - ref: refs/heads/master
+    old: 7f80ccfe996871ca69648efee74a60ae7ad0dcd9
+    new: 1a323ea5356edbb3073dc59d51b9e6b86908857d
