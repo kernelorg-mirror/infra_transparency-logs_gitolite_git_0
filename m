@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 02 Apr 2020 18:43:23 -0000
-Message-Id: <160435790791.22617.11661859758703304368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 02 Apr 2020 18:47:17 -0000
+Message-Id: <160435790801.22617.10654465353489500313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-next
-    old: 5c6cd7021a05a02fcf37f360592d7c18d4d807fb
-    new: dbdd24eaac4ecc482e2d433175c0e82b9f107bef
   - ref: refs/heads/master
-    old: bf20193685bb6fd0ff37df2c43bf7f58a0152acf
-    new: 894e03ce5d84920487bd10094f8875953efed654
+    old: 5b68dec43a9955fc1d03089bfe9149ab9bf9ad59
+    new: e10724accbbb0332949c5c73f503af91d8df1443
+  - ref: refs/merge-requests/87/head
+    old: 0000000000000000000000000000000000000000
+    new: e10724accbbb0332949c5c73f503af91d8df1443
+  - ref: refs/merge-requests/87/merge
+    old: 0000000000000000000000000000000000000000
+    new: 26c1a7030ec28c2f38cb0f9f358502724ee1c3d1
