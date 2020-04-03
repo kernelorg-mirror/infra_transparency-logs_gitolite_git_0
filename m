@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Fri, 03 Apr 2020 16:12:54 -0000
-Message-Id: <160435792286.22617.10047349826940387916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
+Date: Fri, 03 Apr 2020 16:14:46 -0000
+Message-Id: <160435792296.22617.10651167199221028723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/spdx
 changes:
-  - ref: refs/heads/master
-    old: 207146d12f224d420db8d67e86ceff53d3768cb7
-    new: 47bec119bedea0d283ded3d4ee29f19f3939ff4d
+  - ref: refs/tags/spdx-5.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: f17efe426a9bd40c63af404d5b5351432eb45ba4
