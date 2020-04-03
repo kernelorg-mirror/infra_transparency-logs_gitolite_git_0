@@ -1,85 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ltsi/ltsi-kernel
-Date: Fri, 03 Apr 2020 16:29:17 -0000
-Message-Id: <160435792306.22617.2097943071429689353@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 03 Apr 2020 16:29:41 -0000
+Message-Id: <160435792317.22617.1117541266491274910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/ltsi/ltsi-kernel
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/3.0-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 72ff68280383529bbb6f9ea997c255e7aced0b1e
-  - ref: refs/heads/3.10-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: bfc866cac27f1b023454006d9ec3840d3061f8af
-  - ref: refs/heads/3.14-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 8f39ddeb62efa227b6524b75d200ea04d81c754d
-  - ref: refs/heads/3.4-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 5b002874eb2b2071c01508e91bb969b0d38bf03e
-  - ref: refs/heads/4.1-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 8d8adabc3cc8dfbd508c3e16dadfdf56c4318d72
-  - ref: refs/heads/4.9-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 4c1066d8a8011ff4353f756852a8da294dee9f9b
   - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: 7e7a74e5dccf1f99bd91126e4e16a96fdf9e6725
-  - ref: refs/tags/v3.0.101-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 052240bb66f49fcce3edd640b8227f7e8ddf3120
-  - ref: refs/tags/v3.0.38-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: e7c547c9ffa42767462e74ad589a7b47c68314ca
-  - ref: refs/tags/v3.0.79-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 0e774e6eebe4ade1c02663619ae0f39e6568aa45
-  - ref: refs/tags/v3.10.28-ltsi-rc1
-    old: 0000000000000000000000000000000000000000
-    new: d4b726aedd8a958db73f4990d004a40f82b256df
-  - ref: refs/tags/v3.10.31-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: f272ef785fc59e95458a854989e6853e4f2ba875
-  - ref: refs/tags/v3.14.24-ltsi-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 16acd5b0df36260b70fbeae2a9fc898664b27b70
-  - ref: refs/tags/v3.14.28-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 6c1487f520cab97e26b8eb5ebf9c6df84afd89c5
-  - ref: refs/tags/v3.4.25-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: f34f5d20751c2313872f60b714b0088d44942096
-  - ref: refs/tags/v3.4.46-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 887d64989e03184d446dec320f1e7e3f03077cb9
-  - ref: refs/tags/v3.4.81-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 3189088552e7b1e7bb5c2e5189af2b1db205dacb
-  - ref: refs/tags/v3.4.91-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: fba2241b65d41c35cdc4a9b1fc83b2acf2af86e9
-  - ref: refs/tags/v4.1.15-ltsi-rc2
-    old: 0000000000000000000000000000000000000000
-    new: bcb0b1350cc2763f6b9a91d9f2ff13eb42d3be5a
-  - ref: refs/tags/v4.1.17-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 4d427a8cc284eab50aba1c3e536885922cd82d27
-  - ref: refs/tags/v4.14.70-ltsi-rc1
-    old: 0000000000000000000000000000000000000000
-    new: a8d82d1c5fb6c2023d21e48f0155a7d98977222c
-  - ref: refs/tags/v4.14.73-ltsi-rc2
-    old: 0000000000000000000000000000000000000000
-    new: fbe04185b1f5541c41a4d238f319286a9efd087c
-  - ref: refs/tags/v4.14.75-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 5e38f7223adc81a09763f49f41f1c67e76125df5
-  - ref: refs/tags/v4.9.51-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 7c25a39471d655e163aacf37b62bc33da18f5af1
+    old: 1a323ea5356edbb3073dc59d51b9e6b86908857d
+    new: bef7b2a7be28638770972ab2709adf11d601c11a
