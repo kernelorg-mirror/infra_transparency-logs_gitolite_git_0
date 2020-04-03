@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 03 Apr 2020 16:29:41 -0000
-Message-Id: <160435792317.22617.1117541266491274910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Fri, 03 Apr 2020 16:54:41 -0000
+Message-Id: <160435792327.22617.11270294607418254170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: 1a323ea5356edbb3073dc59d51b9e6b86908857d
-    new: bef7b2a7be28638770972ab2709adf11d601c11a
+  - ref: refs/tags/libnvdimm-fixes-5.6-rc8
+    old: f50242d95f825705b4334d24a6e7b5038c65c546
+    new: 0000000000000000000000000000000000000000
