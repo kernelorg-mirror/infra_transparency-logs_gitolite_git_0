@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Fri, 03 Apr 2020 01:12:05 -0000
-Message-Id: <160435791234.22617.3801072015393133499@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 03 Apr 2020 01:14:22 -0000
+Message-Id: <160435791241.22617.13512498957973502476@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: 11648b8339f840d4b1f4c54a1abec8025d9e077d
-    new: 255a69a94b8cbbcfef142137b5e7f99b5d168771
+  - ref: refs/heads/dm-5.7
+    old: fdd5b7d474f826bd2e97bb30b808cf962a3567ee
+    new: 5dd2653b281cb43addd071ec8bd525d46fff7e46
