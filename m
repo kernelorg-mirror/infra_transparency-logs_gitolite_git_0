@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 03 Apr 2020 13:56:33 -0000
-Message-Id: <160435792116.22617.5574337121193467895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Fri, 03 Apr 2020 14:46:28 -0000
+Message-Id: <160435792126.22617.9980427308816911384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/for-linus
-    old: 16fbf79b0f83bc752cee8589279f1ebfe57b3b6e
-    new: b3027f88cffbdfa83c1323dd84ea73b96521767d
-  - ref: refs/heads/for-next
-    old: 1ba0b52ea73bd46ff053edea21f5630f5277fefe
-    new: b3027f88cffbdfa83c1323dd84ea73b96521767d
+  - ref: refs/heads/urgent
+    old: 4905450b9255089ec1828882e0480831e535ccc5
+    new: 33da38529f13f938a73107aa2dc7c3b4e786967a
