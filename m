@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Fri, 03 Apr 2020 04:40:46 -0000
-Message-Id: <160435791362.22617.2323721529146867330@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Fri, 03 Apr 2020 04:54:13 -0000
+Message-Id: <160435791369.22617.3674514052576196661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/linus
-    old: fcb90d51c375d09a034993cda262b68499e233a4
-    new: 755bddd1e4eaf9178758bd554c60aaab46fc42ba
+  - ref: refs/heads/master
+    old: 7111951b8d4973bda27ff663f2cf18b663d15b48
+    new: bef7b2a7be28638770972ab2709adf11d601c11a
