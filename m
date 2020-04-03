@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Fri, 03 Apr 2020 16:55:51 -0000
-Message-Id: <160435792338.22617.1360947546175300699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Fri, 03 Apr 2020 16:57:02 -0000
+Message-Id: <160435792348.22617.14108398194065476524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/libnvdimm-for-next
-    old: 6ab3463a5fcd92546c795fd3c4e44ff242a4bf32
-    new: f6d2b802f80d0ca89ee1f51c1781b3f79cdb25d5
+  - ref: refs/heads/master
+    old: 219d54332a09e8d8741c1e1982f5eae56099de85
+    new: 7111951b8d4973bda27ff663f2cf18b663d15b48
+  - ref: refs/heads/linux-5.6.y
+    old: 0000000000000000000000000000000000000000
+    new: 9fbe5c87eaa9b72db08425c52c373eb5f6537a0a
+  - ref: refs/heads/linux-5.6.y-rt
+    old: 0000000000000000000000000000000000000000
+    new: be0ee11d10b24b74d194786bbfc30c754157fbe8
+  - ref: refs/heads/linux-5.6.y-rt-patches
+    old: 0000000000000000000000000000000000000000
+    new: 4661d7776a9a5b8cc4aee1a6928536246f1333d3
