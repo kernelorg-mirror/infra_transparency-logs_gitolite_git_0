@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 04 Apr 2020 20:41:13 -0000
-Message-Id: <160435793295.22617.1690771283984931041@gitolite.kernel.org>
+Date: Sat, 04 Apr 2020 21:08:17 -0000
+Message-Id: <160435793303.22617.4825916112962215555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: rafael
 repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
   - ref: refs/heads/pm-sleep-core
-    old: 902f42019544ff66d6af164fc383e51ad3fe6ddb
-    new: bc95fd57b878a950c92e57ce8e2bd9d33a40d0cf
+    old: bc95fd57b878a950c92e57ce8e2bd9d33a40d0cf
+    new: a52086e57479bf4eb7e328aefc491dcb0c2da475
