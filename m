@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Sat, 04 Apr 2020 09:02:10 -0000
-Message-Id: <160435792987.22617.6990785501933398418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 04 Apr 2020 09:14:49 -0000
+Message-Id: <160435792998.22617.11395654208094408275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/testing
-    old: 7efa001dcdaf6819ded4840fadea9806cd5d7401
-    new: c77f198d38fa7c8507ac5c26b3285bcdc2c121a7
+  - ref: refs/heads/staging-testing
+    old: e41d25a3f8a9d3d9a89527a77e687bd308a847a8
+    new: 2577408b68c05a5b85d95d0e60f51509d4a1a674
