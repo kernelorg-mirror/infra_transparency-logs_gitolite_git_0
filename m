@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sat, 04 Apr 2020 08:47:49 -0000
-Message-Id: <160435792976.22617.11619103880530838747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Sat, 04 Apr 2020 09:02:10 -0000
+Message-Id: <160435792987.22617.6990785501933398418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/tags/char-misc-5.7-rc1
-    old: e0b450f84bf4219edd61d2dc60e503df5e26c233
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/testing
+    old: 7efa001dcdaf6819ded4840fadea9806cd5d7401
+    new: c77f198d38fa7c8507ac5c26b3285bcdc2c121a7
