@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sat, 04 Apr 2020 09:16:12 -0000
-Message-Id: <160435793043.22617.17852489266636754629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
+Date: Sat, 04 Apr 2020 09:18:23 -0000
+Message-Id: <160435793054.22617.9788008611604456182@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+repo: pub/scm/linux/kernel/git/gregkh/spdx
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 885a64715fd81e6af6d94a038556e0b2e6deb19c
-    new: 5364abc57993b3bf60c41923cb98a8f1a594e749
+  - ref: refs/tags/spdx-5.7-rc1
+    old: f17efe426a9bd40c63af404d5b5351432eb45ba4
+    new: 0000000000000000000000000000000000000000
