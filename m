@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 05 Apr 2020 13:05:37 -0000
-Message-Id: <160435793664.22617.7564157578958255415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sun, 05 Apr 2020 13:06:10 -0000
+Message-Id: <160435793675.22617.2807604318216633189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/irq-urgent-2020-04-05
-    old: 0000000000000000000000000000000000000000
-    new: e8ff6b3c32b0e272b53ee0ff6e2dabc34b29c2f1
+  - ref: refs/heads/pm-sleep-core
+    old: 3aa654e1e731ad8f8aff1a937e09fae14380b6e5
+    new: 23f07bd3e2657c99e1b70392bbedc773e3bc51b9
