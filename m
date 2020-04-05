@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 05 Apr 2020 10:42:50 -0000
-Message-Id: <160435793591.22617.15909878554247731122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/deps
+Date: Sun, 05 Apr 2020 11:43:54 -0000
+Message-Id: <160435793598.22617.2401275608135570243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/deps
 changes:
-  - ref: refs/heads/pm-sleep-core
-    old: a52086e57479bf4eb7e328aefc491dcb0c2da475
-    new: 3aa654e1e731ad8f8aff1a937e09fae14380b6e5
+  - ref: refs/heads/master
+    old: 0d48db3e842ae7f2c39ffa69d5d99467ed8b2a90
+    new: 4ed2597f16e20c3322cd484cd4a48eb9a7870914
