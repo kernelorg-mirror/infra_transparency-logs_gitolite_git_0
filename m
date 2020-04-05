@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Sun, 05 Apr 2020 19:47:40 -0000
-Message-Id: <160435793938.22617.3009480179323449289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sun, 05 Apr 2020 19:48:00 -0000
+Message-Id: <160435793949.22617.1250285157631553149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 3fc2326d3474a5e4df2449f5e3043f7298501334
-    new: 471b4cf7e3a46222531a895f90228ea164b1b857
+    old: 7111951b8d4973bda27ff663f2cf18b663d15b48
+    new: c48b07226bd41f4053aa2024c5e347183c04deb5
