@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 06 Apr 2020 12:15:47 -0000
-Message-Id: <160435794407.22617.6359229243412691719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Mon, 06 Apr 2020 12:53:38 -0000
+Message-Id: <160435794417.22617.18190117064491718406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/i2c/for-5.7
-    old: df576beee53ac97fe0a413430e623e658805891d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/i2c/for-next
-    old: ae7a83a5275b45966fe48318424b572c18aec01c
-    new: a10c9c710f9ecea87b9f4bbb837467893b4bef01
+  - ref: refs/heads/linux-next
+    old: c9b9f5f8c0f3cdb893cb86c168cdaa3aa5ed7278
+    new: 516c305cbe3569824919a316c79cccc4afe0c324
+  - ref: refs/heads/vhost
+    old: 5de4e0b7068337cf0d4ca48a4011746410115aae
+    new: 644151fba03be7ffdbae9f15a2e798a2f50cacf0
