@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Mon, 06 Apr 2020 19:52:42 -0000
-Message-Id: <160435795493.22617.179454478270762677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 06 Apr 2020 19:54:08 -0000
+Message-Id: <160435795502.22617.633131557377550558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master
-    old: db5c97f02373917efe2c218ebf8e3d8b19e343b6
-    new: 4734b0fefbbf98f8c119eb8344efa19dac82cd2c
+  - ref: refs/heads/parisc-5.7-1
+    old: 0000000000000000000000000000000000000000
+    new: 106c90922e1e0cd5fcbb34be8ebbb3e8a8e71909
