@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 06 Apr 2020 04:25:47 -0000
-Message-Id: <160435794144.22617.10040999828149019551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Mon, 06 Apr 2020 04:41:54 -0000
+Message-Id: <160435794154.22617.10879128026569213125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
+  - ref: refs/heads/devel
+    old: adb0dd358470c5e12f8fc16cdabc3c706c4389b8
+    new: 123c141ae360b3895a2d06f03999253460b8d027
   - ref: refs/heads/master
-    old: 57021046c3316f8a6970506b09ec83337a4f5304
+    old: 7111951b8d4973bda27ff663f2cf18b663d15b48
+    new: a10c9c710f9ecea87b9f4bbb837467893b4bef01
+  - ref: refs/heads/next_master
+    old: 27a8b6c16291760cfb7d955c58d8e34dc27ec9dc
     new: b2e2a818a01717ba15c74fd355f76822b81a95f6
-  - ref: refs/tags/next-20200406
-    old: 0000000000000000000000000000000000000000
-    new: 94f59c45f4a53e553a92e8d4cce6cc1e51ba9dad
