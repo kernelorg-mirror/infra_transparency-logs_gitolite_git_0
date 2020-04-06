@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Mon, 06 Apr 2020 13:41:58 -0000
-Message-Id: <160435794482.22617.1111671736370842755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Mon, 06 Apr 2020 13:44:14 -0000
+Message-Id: <160435794489.22617.6763929793131152754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master
-    old: b2faf2047019c6290a4373ae214738f4fbfbf2f1
-    new: 46adeb1600bfc28b950f73e82eff66df8fced8a2
+  - ref: refs/tags/ovl-update-5.7
+    old: 0000000000000000000000000000000000000000
+    new: 5dfca090a4614b92ea43f38a3e5950ea5df9fcd2
