@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Mon, 06 Apr 2020 14:15:25 -0000
-Message-Id: <160435794516.22617.7709152610136561128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 06 Apr 2020 14:20:50 -0000
+Message-Id: <160435794522.22617.1162211688714075835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/omapdrm/bridge/devel-with-dsi
-    old: 53dbd92b29939d18842e57d6d277374d24c1a6c2
-    new: 0c37858c58eb18d9c9b16bdef3aff2537cacb423
+  - ref: refs/heads/staging-testing
+    old: e7b6875944e61bec586ede80b95727cd55381e1e
+    new: a038fb67b5f3c71c7b9d7492076b8f5abbab925d
