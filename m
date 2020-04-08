@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Wed, 08 Apr 2020 18:19:18 -0000
-Message-Id: <160435798646.22617.17800729609827587403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 08 Apr 2020 18:32:46 -0000
+Message-Id: <160435798656.22617.12713933605049101497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-next
-    old: 76426e238834f0927dee9925e8832179b8d56d6e
-    new: a0d1c951ef08ed24f35129267e3595d86f57f5d3
+  - ref: refs/heads/pm-sleep-core
+    old: 47c5299ea0b7e0a5e0cf1eccd4ec7fe4fdf6c477
+    new: a10300155e14f5644294172cfda77106ee71e236
