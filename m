@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Wed, 08 Apr 2020 16:40:08 -0000
-Message-Id: <160435798536.22617.7252553322531432264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Wed, 08 Apr 2020 16:47:41 -0000
+Message-Id: <160435798547.22617.6787428983686587371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/sanity-checks
+  - ref: refs/tags/riscv-for-linus-5.7
     old: 0000000000000000000000000000000000000000
-    new: ba07dcd12a671404601124c049c88a28eb22832c
+    new: e8c0ac88e8912b7d36d9b2dbee859dd665cd2e3e
