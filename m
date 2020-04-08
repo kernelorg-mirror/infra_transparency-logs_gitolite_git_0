@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 08 Apr 2020 07:11:31 -0000
-Message-Id: <160435798156.22617.8704517382991650717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
+Date: Wed, 08 Apr 2020 07:11:42 -0000
+Message-Id: <160435798163.22617.8585365452845745343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux
 changes:
-  - ref: refs/heads/topic/trx40-workaround
-    old: 0000000000000000000000000000000000000000
-    new: c2687485a1a28f706eeeaf73c2f454512bf702ae
+  - ref: refs/heads/linux-5.6.y
+    old: 9fbe5c87eaa9b72db08425c52c373eb5f6537a0a
+    new: f9fb85751506e75ecffaa498896efbb0c886adda
