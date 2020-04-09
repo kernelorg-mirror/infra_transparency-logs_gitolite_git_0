@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Thu, 09 Apr 2020 17:16:35 -0000
-Message-Id: <160435799803.22617.9293365740481564481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Thu, 09 Apr 2020 17:19:09 -0000
+Message-Id: <160435799811.22617.1922049729463066641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/master
-    old: 5f0224a6ddc3101ab9664a5f7a6287047934a079
-    new: 022e9d6090599c0593c78e87dc9ba98a290e6bc4
+  - ref: refs/heads/arm64/vdso-cleanup
+    old: 78fcfb3a811172cb5d73fdac814b9a8451eb6b77
+    new: d02f4f3e0bab17635aaff5537dd1064f9d848f39
