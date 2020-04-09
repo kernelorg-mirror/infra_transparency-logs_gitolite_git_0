@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/deps
-Date: Thu, 09 Apr 2020 10:15:30 -0000
-Message-Id: <160435799183.22617.5192586272134096386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Thu, 09 Apr 2020 10:20:47 -0000
+Message-Id: <160435799190.22617.3652426991357073877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/deps
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
   - ref: refs/heads/master
-    old: 5891cd43e4d8c16b42fafcdfb93c20e1aad87eee
-    new: 01d601ccffa5786af4a89f39e8743106101c21b5
+    old: 7f30548da656b9a6092e441b1179b4dbd7472a21
+    new: ff4f2b965e28c5675f8f849a04e3b8fcfade5366
