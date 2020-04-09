@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 09 Apr 2020 16:47:23 -0000
-Message-Id: <160435799740.22617.10915520441796751048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Thu, 09 Apr 2020 16:52:11 -0000
+Message-Id: <160435799750.22617.4152533471001361834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: wei.liu
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/tags/arm64-fixes
-    old: cbef79806b6b4bfda6a0efc18b58e71bc6021c7c
-    new: 40520c284c68083363f6c67edf03b898ffba0e3f
+  - ref: refs/heads/hyperv-fixes
+    old: 032d4a4802209fe25ce44deb2c002dccf663925f
+    new: 97d9f1c43bedd400301d6f1eff54d46e8c636e47
