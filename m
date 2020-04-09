@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Thu, 09 Apr 2020 13:36:03 -0000
-Message-Id: <160435799391.22617.17987611695006851331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 09 Apr 2020 14:04:20 -0000
+Message-Id: <160435799398.22617.4041234321271331954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/objtool-queue
-    old: 7c3c2efb6acd1a60d1b0c8846fca5e66b9d21fe3
-    new: 9e51ed17c87f7c8bf3c2ff4e33f8fe5199bd51d2
+  - ref: refs/heads/master
+    old: 5c03af634824ed33964aa050b4049916f28b24f8
+    new: 5306e51bbca5c0e9c5f218c41d87442af4269265
