@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 09 Apr 2020 16:15:04 -0000
-Message-Id: <160435799705.22617.17617363833610274173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
+Date: Thu, 09 Apr 2020 16:18:25 -0000
+Message-Id: <160435799712.22617.15853231842715272971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: rppt
+repo: pub/scm/linux/kernel/git/rppt/linux
 changes:
-  - ref: refs/heads/kvm-arm64/vgic-fixes-5.7
-    old: 0000000000000000000000000000000000000000
-    new: 3e99a445a8932389f0687fa53adeeb435211e70a
+  - ref: refs/heads/memblock/all-have-node-map
+    old: b51eefe8b95decbe1cfc197b09dfcc0a7c060de0
+    new: fdd9f2b8db1aeb12e7f0b871a79af336f4cb9045
