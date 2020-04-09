@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Thu, 09 Apr 2020 00:44:17 -0000
-Message-Id: <160435799018.22617.14579622641032384136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Thu, 09 Apr 2020 01:27:05 -0000
+Message-Id: <160435799025.22617.4795128672530267730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
   - ref: refs/heads/for-next
-    old: 08814ce496f70dace66c201dbdc1f6d2d4ed2f4c
-    new: 52e6dd8037a1ad74bdb50e966ad615a6d7b6cd34
+    old: e304af8727dd515315dde08ce453df0e6897afc0
+    new: b40f5228c5f63c0c847ff9203e87e7b1a1334035
