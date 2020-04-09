@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 09 Apr 2020 11:42:19 -0000
-Message-Id: <160435799289.22617.14291292986715049486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pali/linux
+Date: Thu, 09 Apr 2020 11:44:02 -0000
+Message-Id: <160435799299.22617.17352927740582085155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: pali
+repo: pub/scm/linux/kernel/git/pali/linux
 changes:
-  - ref: refs/heads/perf/core
-    old: a241c89060e9290377f16258a16fa60f091ba8f7
-    new: 6a31f07c7615d5bf984d0464c2bb4098aa513cc5
+  - ref: refs/tags/v5.6
+    old: 0000000000000000000000000000000000000000
+    new: 0ad2c0e5fc7bd5c5a60f88be1174271410254e32
+  - ref: refs/heads/pci-aardvark
+    old: 0000000000000000000000000000000000000000
+    new: fd8c9cb81680a4025a49d69f386cca6cf7b7d6fb
