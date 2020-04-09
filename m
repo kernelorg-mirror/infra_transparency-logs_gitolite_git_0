@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Thu, 09 Apr 2020 11:06:20 -0000
-Message-Id: <160435799241.22617.10661299698593764472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 09 Apr 2020 11:11:44 -0000
+Message-Id: <160435799248.22617.9789334498555574019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/kasan
-    old: 0000000000000000000000000000000000000000
-    new: 4e468b5bea223bdfc3fb3012eda8d41621dd0a90
+  - ref: refs/heads/master
+    old: 1640ef7dfde8e6f0781b3b2a3d5f22d8fdbe789a
+    new: 4488ec82655a9bc14963a79578ea85dded64d01a
