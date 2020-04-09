@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Thu, 09 Apr 2020 20:00:35 -0000
-Message-Id: <160435799991.22617.4711236500703328483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Thu, 09 Apr 2020 20:01:55 -0000
+Message-Id: <160435799998.22617.14559033685753867933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: bleung
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/mtd/fixes
-    old: def9d2780727cec3313ed3522d0123158d87224d
-    new: 2098c564701c0dde76063dd9c5c00a7a1f173541
+  - ref: refs/heads/chrome-platform-5.7-fixes
+    old: 0000000000000000000000000000000000000000
+    new: a46387712da12b61bf1ce1a3f63b60a17b098960
