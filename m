@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Fri, 10 Apr 2020 18:13:24 -0000
-Message-Id: <160435801220.22617.10095428385988246274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 10 Apr 2020 18:14:42 -0000
+Message-Id: <160435801230.22617.15416456745570593612@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/linux-4.4.y-cip-rt-rebase
-    old: 29e2064519fa8d7aae47dfd7fb239b93929fef2e
-    new: d81839120b5830eaeaaebda3cb51a24d047c2ae2
+  - ref: refs/tags/scsi-misc
+    old: 0d7d6f3d5ff039ebfaf44d29d25f3120276096fb
+    new: 07c133cd3b9b71b89e3c4470c9e59b9682b3f80b
