@@ -1,34 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 10 Apr 2020 09:18:35 -0000
-Message-Id: <160435800365.22617.1740599206776928625@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 10 Apr 2020 09:40:59 -0000
+Message-Id: <160435800375.22617.2916316905420907715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/queue/4.14
-    old: b3c01df93abf0cfde35b429321203553d5002950
-    new: 219cb45b2ba201202e3e0d62fbd2a6b36b1da4fd
-  - ref: refs/heads/queue/4.19
-    old: 30947711d9b3ce8135c1cf4d42eef41ab0ee3c16
-    new: 6084c79dff00cb9496f564e2bd0d390a1073ceed
-  - ref: refs/heads/queue/4.4
-    old: ee7bfe4b9eafad982d1378db606686a1aa8be30f
-    new: d860734809b0e8c24dd237216de42bb3540676f2
-  - ref: refs/heads/queue/4.9
-    old: f815bc793b7025319e79d5b4ac2355af48fab77e
-    new: ac2b0cc00809489857954cb8b01823fbc030905d
-  - ref: refs/heads/queue/5.4
-    old: 8571d3a74f636af17f016222bb825ca7db1910e5
-    new: c9d55b92a3ab00788dedb628697bf2dee127dd7a
-  - ref: refs/heads/queue/5.5
-    old: 82dd081b5aefa133673482860344827b12552ee3
-    new: 716c94ff3e74412e7653da3bd3bab37389e2417f
-  - ref: refs/heads/queue/5.6
-    old: c8e5f6b50504102c0346a4b643634039dbe4ce61
-    new: 6bb290d0403586b7dcdf501c2ac7cfd432f940c1
+  - ref: refs/heads/acpi
+    old: 33ae7f715e30a674599c7f57dce0512b6051edbf
+    new: 0214da7cce2030f1a71fb555e2967faf3b92aebf
+  - ref: refs/heads/pm
+    old: 54032b863b56b0e5313bfcd6ef0818943c59c4f4
+    new: a31434bcd4cb73b13cd8136c3cbba966dd01f058
+  - ref: refs/tags/pm-5.7-rc1-3
+    old: 0000000000000000000000000000000000000000
+    new: 685782bac37b462011c737c3e45221816302a086
+  - ref: refs/tags/acpi-5.7-rc1-3
+    old: 0000000000000000000000000000000000000000
+    new: e7c77fb0a434411c6c5f07215a82925155d2b357
