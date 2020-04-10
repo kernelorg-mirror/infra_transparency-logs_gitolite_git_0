@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Fri, 10 Apr 2020 14:25:16 -0000
-Message-Id: <160435800856.22617.10968247034408084815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Fri, 10 Apr 2020 14:31:32 -0000
+Message-Id: <160435800867.22617.2846144691164192808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: wei.liu
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/tags/for-linus-5.7-ofs1
-    old: 0000000000000000000000000000000000000000
-    new: 963003a2c18b9ac2bc8f95a9f21fa23e8ba6fd4d
+  - ref: refs/heads/hyperv-fixes
+    old: 97d9f1c43bedd400301d6f1eff54d46e8c636e47
+    new: c30f3a90eac542273d8460e1acb1fbb048d11993
