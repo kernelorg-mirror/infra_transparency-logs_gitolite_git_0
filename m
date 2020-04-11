@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Sat, 11 Apr 2020 03:17:29 -0000
-Message-Id: <160435801577.22617.8935532937611529699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
+Date: Sat, 11 Apr 2020 03:17:27 -0000
+Message-Id: <160435801588.22617.15262920822873496835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next-history
 changes:
-  - ref: refs/tags/kbuild-v5.7-2
+  - ref: refs/heads/master
+    old: 0434e521ce3b67f8305d91c3300e93821270cddf
+    new: 11ecafc691e130cff72cc793ee085f5e4a6e127e
+  - ref: refs/tags/next-20200411
     old: 0000000000000000000000000000000000000000
-    new: ada2ec08071cea2c8d8a9c4cb97d75bf79bc3404
+    new: d94b5a2749556d90806984dab1868315e12a9adb
