@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Sat, 11 Apr 2020 22:41:12 -0000
-Message-Id: <160435802319.22617.11357050564594666874@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Sat, 11 Apr 2020 23:10:06 -0000
+Message-Id: <160435802330.22617.16441364087868797668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/netlink-validation
-    old: a816c94eb42278758c2e17c9206247d9fd107df0
-    new: f58d4244f1913e1cb0fba75af0166327801d577c
+  - ref: refs/heads/pu
+    old: 4005b22a19bb4f0dc93313d75344ad3a9ef656b8
+    new: 8403a535bd5be9fc7cb75e2879804aedae8fe94c
