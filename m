@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Sat, 11 Apr 2020 04:55:34 -0000
-Message-Id: <160435801599.22617.7023113597033936231@gitolite.kernel.org>
+Date: Sat, 11 Apr 2020 04:56:22 -0000
+Message-Id: <160435801609.22617.5914793972377387475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: vgupta
 repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
   - ref: refs/heads/topic-zol-remove
-    old: f99cae5917cbdb1770c80efae00095d183fe4098
-    new: e32a0a5c68c5b5c75d7843fab698542f089e4dab
+    old: e32a0a5c68c5b5c75d7843fab698542f089e4dab
+    new: 248993da37813b6fdd65b1ba61c64169a0e2b82b
