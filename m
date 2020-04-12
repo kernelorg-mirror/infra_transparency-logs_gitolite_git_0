@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Sun, 12 Apr 2020 17:49:23 -0000
-Message-Id: <160435802743.22617.3771251805326636299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 12 Apr 2020 18:09:05 -0000
+Message-Id: <160435802754.22617.12652678085231252619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/pt-cleanups/5level-fixup
-    old: 97a866958b7ddb8fef2a361e0646b41fbba82728
-    new: 825d13a53b0d99168801fe6d311b3285ea69a87c
+  - ref: refs/heads/master
+    old: b032227c62939b5481bcd45442b36dfa263f4a7c
+    new: 4f8a3cc1183c442daee6cc65360e3385021131e4
