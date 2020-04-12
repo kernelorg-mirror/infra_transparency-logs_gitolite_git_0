@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
-Date: Sun, 12 Apr 2020 13:17:48 -0000
-Message-Id: <160435802648.22617.13988333882235955034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 12 Apr 2020 13:21:55 -0000
+Message-Id: <160435802655.22617.482284729546683796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jfern
-repo: pub/scm/linux/kernel/git/jfern/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 4f362407ba091ba0a33fcafd221493610051cb86
-    new: 7fba0600feb25ee41dc0d3f216277ac11d479a2f
+  - ref: refs/tags/timers-urgent-2020-04-12
+    old: 0000000000000000000000000000000000000000
+    new: 218bfe2dac70886069948e2006402f992a2d1a7e
