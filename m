@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 13 Apr 2020 17:20:51 -0000
-Message-Id: <160435805305.22617.2511015692842974518@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 13 Apr 2020 17:37:19 -0000
+Message-Id: <160435805312.22617.15952232313809655411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next/kspp
-    old: dda632f1bc6da784baab8069e26547e3f4144dbe
-    new: c7527373fe28f97d8a196ab562db5589be0d34b9
+  - ref: refs/heads/x86/urgent
+    old: 5871c72d659e5c312b9ad635034cab59f7786a98
+    new: 8f3d9f354286745c751374f5f1fcafee6b3f3136
