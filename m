@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 13 Apr 2020 00:18:38 -0000
-Message-Id: <160435803040.22617.5279813847057364107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 13 Apr 2020 01:06:20 -0000
+Message-Id: <160435803047.22617.8586594109799381244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 70dab33a3abe8e132c53f9c4f8f596aa3956bbea
-    new: 4b86b0f144be5939a981f1d27f806c8a46b5182e
+  - ref: refs/tags/kconfig-v5.7
+    old: f647f3f4c0205965f2541e5c4e210b9d65c33610
+    new: 0000000000000000000000000000000000000000
