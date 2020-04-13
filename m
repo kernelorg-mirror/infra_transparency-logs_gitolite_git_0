@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Mon, 13 Apr 2020 16:04:45 -0000
-Message-Id: <160435805094.22617.11339441088467032070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 13 Apr 2020 16:05:56 -0000
+Message-Id: <160435805101.22617.18096686418875556192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/dev
-    old: bdbabe54112d04c05819ebebf4e6f88ae863d436
-    new: 0c699795ba2bf3a13b604e133262959bd8b32bc2
+  - ref: refs/heads/topic/usb-trx40
+    old: 0000000000000000000000000000000000000000
+    new: ca8bb0f553528765b8775f269584f38ad682ae81
