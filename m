@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Mon, 13 Apr 2020 11:56:24 -0000
-Message-Id: <160435804558.22617.10055316433635847107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
+Date: Mon, 13 Apr 2020 11:55:32 -0000
+Message-Id: <160435804569.22617.15668381474326293021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: abelloni
+repo: pub/scm/linux/kernel/git/at91/linux
 changes:
-  - ref: refs/heads/master
-    old: 5b240e5e573313d4750fd2cc948114d06152c07d
-    new: 107b9a25bbfbb60ed97da24bb213f75edf9c2fbb
+  - ref: refs/heads/at91-defconfig
+    old: 5db889502897d075adc9f0f829c03af0c0f2fd14
+    new: 6a2ab88ca789804cad89d558625147edd26a1d37
