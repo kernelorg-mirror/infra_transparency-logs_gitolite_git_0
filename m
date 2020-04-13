@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
-Date: Mon, 13 Apr 2020 21:53:22 -0000
-Message-Id: <160435805562.22617.18219981139438593106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 13 Apr 2020 21:54:09 -0000
+Message-Id: <160435805571.22617.1999022201840943059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dlemoal
-repo: pub/scm/linux/kernel/git/dlemoal/zonefs
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: fb33c6510d5595144d585aa194d377cf74d31911
-    new: 8f3d9f354286745c751374f5f1fcafee6b3f3136
+  - ref: refs/heads/dev
+    old: b38ba23cf89d2c88b01e1286b35620bd8ea4fb1b
+    new: c06acbc00b783c62dea8bcfcfe867a5fc26eab09
