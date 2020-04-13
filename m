@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 13 Apr 2020 07:35:30 -0000
-Message-Id: <160435803336.22617.2141544286744232405@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 13 Apr 2020 07:35:53 -0000
+Message-Id: <160435803348.22617.12880672397438097277@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/v5.6
+  - ref: refs/heads/v5.6-clk/fixes
+    old: ac787d915beb6dd0c3c8908bfe2d6fa6fc8b065f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/v5.7-clk/fixes
     old: 0000000000000000000000000000000000000000
-    new: 0ad2c0e5fc7bd5c5a60f88be1174271410254e32
-  - ref: refs/tags/v5.7-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 424aeb7bac4af3be0964d0b578a385efb0b82930
+    new: cec9d101d70a3509da9bd2e601e0b242154ce616
