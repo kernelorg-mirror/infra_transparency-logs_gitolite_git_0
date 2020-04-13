@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Mon, 13 Apr 2020 21:04:42 -0000
-Message-Id: <160435805533.22617.16129314849663927116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Mon, 13 Apr 2020 21:06:49 -0000
+Message-Id: <160435805540.22617.8289699444718673994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/for-next
-    old: 87c3d579c8ed0eaea6b1567d529a8daa85a2bc6c
-    new: f05ec5073fdea165d13624322d6fc4d295bccc65
+  - ref: refs/heads/master
+    old: 5c762c3bc226cbfc2d7384b46985a885267961a7
+    new: fe821d64e60cee2abc4347b3f67e8a3d698777a0
