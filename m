@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 13 Apr 2020 15:58:52 -0000
-Message-Id: <160435805024.22617.8824982132004319617@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
+Date: Mon, 13 Apr 2020 16:00:25 -0000
+Message-Id: <160435805031.22617.4427163278000881734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux
 changes:
-  - ref: refs/tags/v2.6.11-tree
-    old: 5dc01c595e6c6ec9ccda4f6f69c131c0dd945f8c
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/cpupower
+    old: 2de7fb60a4740135e03cf55c1982e393ccb87b6b
+    new: 8f3d9f354286745c751374f5f1fcafee6b3f3136
