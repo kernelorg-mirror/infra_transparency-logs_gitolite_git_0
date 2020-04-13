@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 13 Apr 2020 16:05:56 -0000
-Message-Id: <160435805101.22617.18096686418875556192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 13 Apr 2020 16:05:57 -0000
+Message-Id: <160435805108.22617.10105615217556654394@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/topic/usb-trx40
-    old: 0000000000000000000000000000000000000000
-    new: ca8bb0f553528765b8775f269584f38ad682ae81
+  - ref: refs/heads/kunit
+    old: e23349af9ee25a5760112a2f8476b94a4ec86f1c
+    new: 8f3d9f354286745c751374f5f1fcafee6b3f3136
