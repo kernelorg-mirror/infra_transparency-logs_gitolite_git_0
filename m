@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-5.2.y
-Date: Mon, 13 Apr 2020 16:16:32 -0000
-Message-Id: <160435805155.22617.17303032472355043445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Mon, 13 Apr 2020 16:16:29 -0000
+Message-Id: <160435805164.22617.2198112360077773243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux-5.2.y
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/linux-5.2.y
-    old: 5cb31ea41dc6f6c001a043a748a31e523bb54c2d
-    new: 231e9687b9ee64192715ff88e47267d5242975f9
+  - ref: refs/heads/fixes-togreg
+    old: 63e78393a8ebbca39db01c679e52520cf72a24da
+    new: 1d50d0951844b55fd0409b93352b48add4580600
