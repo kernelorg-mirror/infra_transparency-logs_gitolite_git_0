@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
-Date: Mon, 13 Apr 2020 20:56:09 -0000
-Message-Id: <160435805519.22617.15236197647627314926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 13 Apr 2020 20:59:28 -0000
+Message-Id: <160435805526.22617.18353030909378295843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jfern
-repo: pub/scm/linux/kernel/git/jfern/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/rcu/dev
-    old: eb5fd01f81869ad10ac674e93e37d03f3d3428c9
-    new: 37fc686dd6987500fd7505ea5da292c566958281
+  - ref: refs/heads/master
+    old: 790666ffb08681c259db8d4b01d5d284cd493e9d
+    new: 604abec333a0efb44fd8bc610aa0b1151dd0f612
+  - ref: refs/merge-requests/88/head
+    old: 0000000000000000000000000000000000000000
+    new: 604abec333a0efb44fd8bc610aa0b1151dd0f612
+  - ref: refs/merge-requests/88/merge
+    old: 0000000000000000000000000000000000000000
+    new: 9825a82d661fafc8a59119c595732fcf07cf75d9
