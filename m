@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Mon, 13 Apr 2020 04:39:52 -0000
-Message-Id: <160435803187.22617.1373081740595068124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 13 Apr 2020 05:13:45 -0000
+Message-Id: <160435803194.22617.14261202163930845224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/checkpatch_fixes
-    old: 7e1b5d088136a18fee01a49fee7d4fe69ce26334
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/codec
-    old: 285420170bc4d9cc44735c326a65a7b1b51c9f53
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sdw_intel
-    old: 92f622bc276a0b9281df3d145ebaffb904f0d290
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 8e79683820fb8342546531d795ad49efcd23e8f9
+    new: 1718760f88f77adc713f2ce2e3ee67012ffc1ef1
