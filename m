@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 13 Apr 2020 16:16:29 -0000
-Message-Id: <160435805164.22617.2198112360077773243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
+Date: Mon, 13 Apr 2020 16:16:51 -0000
+Message-Id: <160435805173.22617.484179707238982882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: 63e78393a8ebbca39db01c679e52520cf72a24da
-    new: 1d50d0951844b55fd0409b93352b48add4580600
+  - ref: refs/heads/master
+    old: a3975490de5a1c0dee31ccb958123397d052888c
+    new: c11b9885961cc8921811b80234b9565505e1e5ff
+  - ref: refs/tags/v5.2.37
+    old: 0000000000000000000000000000000000000000
+    new: c11b9885961cc8921811b80234b9565505e1e5ff
