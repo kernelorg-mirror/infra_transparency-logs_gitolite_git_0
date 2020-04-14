@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 14 Apr 2020 10:27:30 -0000
-Message-Id: <160435806845.22617.16330086801412168954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Tue, 14 Apr 2020 10:34:38 -0000
+Message-Id: <160435806852.22617.13821682059640813014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/x86/urgent
-    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-    new: b296695298d8632d8b703ac25fe70be34a07c0d9
+  - ref: refs/heads/arm64/vdso-cleanup
+    old: d02f4f3e0bab17635aaff5537dd1064f9d848f39
+    new: 3574c2a2c1b19f2472de3f964d5c8866e225e118
