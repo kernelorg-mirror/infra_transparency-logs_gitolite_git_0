@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 14 Apr 2020 10:36:33 -0000
-Message-Id: <160435806859.22617.11264175871717556163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Tue, 14 Apr 2020 10:38:46 -0000
+Message-Id: <160435806866.22617.4950241646372233354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/kvm-arm64/vgic-fixes-5.7
-    old: 3e99a445a8932389f0687fa53adeeb435211e70a
-    new: 971a9a8a90263f60dbce6b47b1c1df37c3aa2049
+  - ref: refs/heads/master
+    old: e154659ba39a1c2be576aaa0a5bda8088d707950
+    new: 7ea862048317aa76d0f22334202779a25530980c
