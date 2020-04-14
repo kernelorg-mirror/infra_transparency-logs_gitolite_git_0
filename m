@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/xfstests-dev
-Date: Tue, 14 Apr 2020 11:54:37 -0000
-Message-Id: <160435807113.22617.1931988234004211216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 14 Apr 2020 11:56:08 -0000
+Message-Id: <160435807121.22617.17626271888865045801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/xfstests-dev
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/syncfs
-    old: 39b4d796888bc4f26eefced9fb936246b467865c
-    new: 6a3e8cda72b83ce3fc6ad3705824fcd05b409e2d
+  - ref: refs/heads/master
+    old: 3286203a008cee5b08ea763309eee587e80539b9
+    new: 2e294b99e1a257c24a133ea3fd0d40144ad4cdbd
