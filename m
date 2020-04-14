@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Tue, 14 Apr 2020 16:18:23 -0000
-Message-Id: <160435807960.22617.6067169480511425511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Tue, 14 Apr 2020 16:20:36 -0000
+Message-Id: <160435807967.22617.7344414439260353739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/tags/regmap-add-bus-update-bits
-    old: 0000000000000000000000000000000000000000
-    new: abe8b3c8700b3f990419889cf441f45a4e2ecb83
+  - ref: refs/heads/master
+    old: 104e6898ca3e79d98439e45994fde12a521d7c93
+    new: 57ce53f1ac024eb2948e81f903928e46e60546e1
