@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Tue, 14 Apr 2020 09:37:11 -0000
-Message-Id: <160435806755.22617.13353269603619159662@gitolite.kernel.org>
+Date: Tue, 14 Apr 2020 09:37:31 -0000
+Message-Id: <160435806764.22617.13291619154593471191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,30 +11,27 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/earlydebug
-    old: e11ded06b26f2ad5c443a8838ef32d5c4d594008
-    new: 31d4c90d80a321a146f4d7130e9a3bb6a39476fe
-  - ref: refs/heads/master
-    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
-    new: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-  - ref: refs/heads/stmpe
-    old: 8d6761b790b0786c3a7a5ac22f40383a08656b4c
-    new: 4f115ab2a9a69f1bbd73d9115df60b3b0093ce70
-  - ref: refs/heads/tc3589x-gpiohack-test
-    old: 73028616c79cd09b7bfdb9df069b295339eadea1
-    new: 868f118d3d58276fcd3d961418bf49bc48aa8c57
-  - ref: refs/heads/tcm
-    old: c58807b8835f09fd5a8628e4ba9503cf8747817b
-    new: 01a19e1b9a0521c42bcb85fbeeb557a2285758f0
-  - ref: refs/heads/ux500
-    old: 1ce1dcafc62f4d3d273a68bd576a2d0a36858325
-    new: 3af69e01daf7002c2aaf428b2da87e7180007546
-  - ref: refs/heads/ux500-defconfig
-    old: 0361aeb8a06abbe9ac50440b0b63d62d3a9cec08
-    new: cca968a1de4cf7e82eb205be176de65dc4912ab8
-  - ref: refs/heads/ux500-dts
-    old: 2118c8fd9889a5e76fe91547dcaa6f16ef165172
-    new: 2ae6193a1b95a128d040f0181d592bbf2705407b
-  - ref: refs/heads/ux500-href520
-    old: b20a24222d6ca276c0f1f47d14060a53ff74756a
-    new: d556f61124ae10049218dd7dcc86340545bbf1bd
+  - ref: refs/tags/v5.6
+    old: 0000000000000000000000000000000000000000
+    new: 0ad2c0e5fc7bd5c5a60f88be1174271410254e32
+  - ref: refs/tags/v5.6-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f955178516c014cb4e40b6ce10f227fa0a6c2ae2
+  - ref: refs/tags/v5.6-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 7ac2ca549c3b362873332019d4f62e71b0deab4a
+  - ref: refs/tags/v5.6-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 2d43e16f5cfa0628825a884f732e18b2e789262c
+  - ref: refs/tags/v5.6-rc5
+    old: 0000000000000000000000000000000000000000
+    new: f63824d61a49150788a0cc3f8376b48d717bed3e
+  - ref: refs/tags/v5.6-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 5ec385dc02674cffa933f3f4ede6b060f085e273
+  - ref: refs/tags/v5.6-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 94a1322324e41cee460d20c465f712a4fe8f436a
+  - ref: refs/tags/v5.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 424aeb7bac4af3be0964d0b578a385efb0b82930
