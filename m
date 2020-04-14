@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Tue, 14 Apr 2020 09:22:08 -0000
-Message-Id: <160435806705.22617.5041960915034587140@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 14 Apr 2020 09:26:39 -0000
+Message-Id: <160435806712.22617.10797307382820931562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/for-5.7/upstream-fixes
-    old: b1bd0f75288f60e8d142a1b3e979ed0192c04931
-    new: 640e403b1fd24e7f31ac6f29f0b6a21d285ed729
-  - ref: refs/heads/for-next
-    old: 046bf47017ff1efd3950f15455cda7e70aee6faf
-    new: 2cd6edda85985a75aaf12e5845a0d5ef5fffd538
+  - ref: refs/heads/rdma-next
+    old: 12a78a3adfb438fa38e6c09e4d4f3a2fc828864e
+    new: df893bcbf8aa233a3791cda01c762c8c2df54ff3
+  - ref: refs/heads/testing/rdma-next
+    old: 63351bf0a87a649a7df648f9ed003d84a3d5550e
+    new: 601e47d88d5be6437260dcb8a1c65be0cdcce28b
