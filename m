@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Wed, 15 Apr 2020 10:23:37 -0000
-Message-Id: <160435809523.22617.16305323877711325986@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Wed, 15 Apr 2020 10:24:28 -0000
+Message-Id: <160435809531.22617.8678924400318479757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 5f6c1273b4e20236c82da6be642d9d4c14b7cde1
-    new: 9ecb464393a87fc4093cd1ff04689e3a3ad8bad9
+  - ref: refs/heads/review-andy
+    old: e278dcb7048b1a27b559e34b0f5f0e50f06221a2
+    new: b1dff474c27f64fbe7c4114883ae1b2eae05a147
