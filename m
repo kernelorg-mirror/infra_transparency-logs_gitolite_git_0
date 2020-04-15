@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Wed, 15 Apr 2020 02:07:23 -0000
-Message-Id: <160435808870.22617.2137112784243644760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 15 Apr 2020 02:13:18 -0000
+Message-Id: <160435808879.22617.5213957275084775255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/topic-zol-remove
-    old: a8a3f635306d6df3190880d1fd2fc32e55ba58af
-    new: 79f0a95b85a9af0927252156615ee3a14c2dd8de
+  - ref: refs/tags/mkp-scsi-fixes
+    old: 1c28bc0dfc8c2a1e9be29c41a43c1f404a076d93
+    new: c700a2d45d9f2eed0b8a8fb65028efe02a4472c6
