@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Wed, 15 Apr 2020 02:33:01 -0000
-Message-Id: <160435808957.22617.15960345623986657621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Wed, 15 Apr 2020 02:38:16 -0000
+Message-Id: <160435808964.22617.1840741663891740161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 708f75b95f51edac07660d56587a227041a20f08
-    new: f7aa895f62914a332c7f4ead7579ecf6ffc06162
+  - ref: refs/heads/ps3-queue
+    old: 5715a0467c557bb6fecfdc7176c98592169e45ca
+    new: e638ff683aff9658eb34885952512a91cef675ef
