@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
-Date: Wed, 15 Apr 2020 20:09:01 -0000
-Message-Id: <160435810744.22617.11543913623862018321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 15 Apr 2020 20:25:33 -0000
+Message-Id: <160435810751.22617.4015784859150385636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/lr/mmp-adma
-    old: 0000000000000000000000000000000000000000
-    new: 0472b4080244b76f57a1cea507e193e6a063e850
+  - ref: refs/heads/master
+    old: 6ea22ec2a6c0b068a19e1d5c55d23a8cf057f9b7
+    new: e2ab275b697e7ee6ac3c8707f7ef95b606eb74b3
