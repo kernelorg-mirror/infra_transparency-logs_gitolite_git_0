@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 15 Apr 2020 13:07:37 -0000
-Message-Id: <160435809867.22617.11861526204656505007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
+Date: Wed, 15 Apr 2020 13:15:47 -0000
+Message-Id: <160435809876.22617.12465089022975324334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: gustavoars
+repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
   - ref: refs/heads/master
-    old: a8906113576b96a8943ed9f5e6a8582745134b1d
-    new: b38c20e13a51acb7e3bb388e9cc17d5fc905e7d9
+    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
+    new: 8632e9b5645bbc2331d21d892b0d6961c1a08429
