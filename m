@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 15 Apr 2020 21:31:13 -0000
-Message-Id: <160435810866.22617.8217904998245044438@gitolite.kernel.org>
+Date: Wed, 15 Apr 2020 21:31:24 -0000
+Message-Id: <160435810873.22617.18330065830674350292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/gpio-devm-cleanup
-    old: d2a6cc2035a0099009614ef80fbf7db46e837ee6
+  - ref: refs/heads/gpio-docs
+    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
     new: 0000000000000000000000000000000000000000
