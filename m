@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Wed, 15 Apr 2020 21:01:56 -0000
-Message-Id: <160435810804.22617.3165411495079718873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/b4/b4
+Date: Wed, 15 Apr 2020 21:08:52 -0000
+Message-Id: <160435810814.22617.7005549627291639569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: mricon
+repo: pub/scm/utils/b4/b4
 changes:
-  - ref: refs/heads/topic-zol-remove
-    old: 79f0a95b85a9af0927252156615ee3a14c2dd8de
-    new: dd3d8b7c069c13783b2ec9e54a63fd3adc24e53a
+  - ref: refs/heads/master
+    old: c4469dc30c30f629b1d725b663d80e8a78956c61
+    new: 4b017e7ccadfe95f88fdd5c6834960eb4c6b0a11
