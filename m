@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 15 Apr 2020 12:16:47 -0000
-Message-Id: <160435809712.22617.4987499446617149339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 15 Apr 2020 12:17:00 -0000
+Message-Id: <160435809719.22617.17223941341258075848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 24bfc04aad052975a407ef1af896502d22cd5b42
-    new: 9c6375b791159094e7a3a03954ba9ce4761201e1
+  - ref: refs/heads/for-5.7
+    old: 86332c343491c6d2228a1e0c80b1ea98a2653d20
+    new: 906746ba26d0b45688f4c3b730c35f765dc958ba
