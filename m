@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Wed, 15 Apr 2020 19:06:03 -0000
-Message-Id: <160435810623.22617.16357179811337818709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Wed, 15 Apr 2020 19:06:30 -0000
+Message-Id: <160435810629.22617.11726538519912536644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/heads/master
-    old: 91fac45cd0061854633036695cf37a11befa8062
-    new: 78b877113f6ed39c96f2e78b8e1fbb13c225377a
+  - ref: refs/heads/lr/mmp2-clk-audio-gpu
+    old: 0000000000000000000000000000000000000000
+    new: 3dc167b0785d17689c4527ca55afe3b3a7c5adff
