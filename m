@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 15 Apr 2020 13:57:04 -0000
-Message-Id: <160435810077.22617.15816653966849642529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
+Date: Wed, 15 Apr 2020 13:58:49 -0000
+Message-Id: <160435810091.22617.8456933912916498787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/misc
 changes:
-  - ref: refs/heads/kvm-arm64/vgic-fixes-5.7
-    old: 416d88bf18ffda1d6fc32b813bf73943b26d0240
-    new: 460249d876460758671c6e5964704e9613bf638c
+  - ref: refs/heads/arm64-bti-kernel
+    old: 0000000000000000000000000000000000000000
+    new: f761ddafe984cbfab5c2eface7b0069007d94d55
