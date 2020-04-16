@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Thu, 16 Apr 2020 10:21:14 -0000
-Message-Id: <160435811708.22617.18064873751126926361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 16 Apr 2020 10:32:04 -0000
+Message-Id: <160435811715.22617.9007129201132402758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: c7cb4ffa8eaad40b43ad1483d1f1406833a1790b
-    new: 0276393f77f5be980e0ba6931c65bd8a9ffc6627
+  - ref: refs/heads/staging-testing
+    old: ce920326663b3df22c94ade99a8b234baa6ccaa5
+    new: 4ddf14470bd7c552cbc017e7788491ded6bd8bff
