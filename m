@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Thu, 16 Apr 2020 12:30:45 -0000
-Message-Id: <160435811910.22617.179151131470008963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 16 Apr 2020 12:35:13 -0000
+Message-Id: <160435811920.22617.9110081342165323072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/for-next
-    old: 560d9e6bc878f2c12051127045d227f2859f1ce0
-    new: 4fa3b1c417377c352208ee9f487e17cfcee32348
+  - ref: refs/heads/master
+    old: 4e2b112c91b63a183d2608606b35c6e1c04c55f6
+    new: 8f0b7d765d827492ed8cbf5d4f2b71b2338c794d
