@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Thu, 16 Apr 2020 13:38:27 -0000
-Message-Id: <160435812193.22617.12267541675795192389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 16 Apr 2020 13:47:42 -0000
+Message-Id: <160435812204.22617.8994961440465823033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/no-klp-arch
-    old: 3dee5569db286b350323589f996a4f1d7aedaaca
-    new: 52910078b3e29c4d2e5ffe7aea662ea0684aae8f
+  - ref: refs/heads/usb-testing
+    old: ab455450fe15f84837ea63e73d194dbef1cc00c7
+    new: e9010320f2d953156fdaa65b54ac868d8ad67c16
