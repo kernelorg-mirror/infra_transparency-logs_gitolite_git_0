@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 16 Apr 2020 20:17:01 -0000
-Message-Id: <160435812938.22617.14986069689544742403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Thu, 16 Apr 2020 20:17:16 -0000
+Message-Id: <160435812948.22617.3494387492880738576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 31b22120194b5c0d460f59e0c98504de1d3f1f14
-    new: ad4e80a639fc61d5ecebb03caa5cdbfb91fcebfc
+  - ref: refs/tags/devicetree-fixes-for-5.7
+    old: 415513b141d0ed2515d89dfddafc2029f4d31119
+    new: ce4d97e005c69745a775c6c603e5c373d5fe04a2
