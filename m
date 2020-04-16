@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 16 Apr 2020 08:24:52 -0000
-Message-Id: <160435811468.22617.8536247712823099294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Thu, 16 Apr 2020 08:39:18 -0000
+Message-Id: <160435811478.22617.14850409141448476765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/master
-    old: 2cf3f69ff8b2d67f7f24076573685ea3114c6b32
-    new: 1030eb5ea1451558015c119bb7d4b6ddca6caa0f
+  - ref: refs/heads/next
+    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
+    new: cbb5494ebce5dfafab27de01e7e8bfe6d7c6a27f
