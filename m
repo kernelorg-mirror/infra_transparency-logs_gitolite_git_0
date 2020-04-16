@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 16 Apr 2020 13:13:59 -0000
-Message-Id: <160435812141.22617.10065225523648467034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Thu, 16 Apr 2020 13:21:49 -0000
+Message-Id: <160435812152.22617.15372484562000858563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/linux-5.5.y
-    old: 925b893a76b0b9718c748d05935dab1670cf9f1b
-    new: 23ca98930364cb8a4bdc5a27feb6d7fe29668e47
+  - ref: refs/heads/gpio/for-next
+    old: ea06a482a47c41f5d04565dffbc21156bcfdd3e8
+    new: 96d7c7b3e6545612c1d37944621fdd611afd6adf
