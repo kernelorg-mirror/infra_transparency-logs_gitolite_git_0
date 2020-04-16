@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 16 Apr 2020 20:04:48 -0000
-Message-Id: <160435812895.22617.13899917559298904934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Thu, 16 Apr 2020 20:16:00 -0000
+Message-Id: <160435812906.22617.11975290126480438354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
   - ref: refs/heads/for-next
-    old: 8267d8fb4819afa76b2a54dca48efdda6f0b1910
-    new: 31b22120194b5c0d460f59e0c98504de1d3f1f14
+    old: ce6a086aebfdbadb57046e48c299d0bb87dbc83d
+    new: ce01b5b5386f3a7c48d76c90b5281134ea3e0589
+  - ref: refs/heads/for-5.8/mcp2221
+    old: 0000000000000000000000000000000000000000
+    new: 328de1c519c5c0925151cae47944a1c1a0333bcd
