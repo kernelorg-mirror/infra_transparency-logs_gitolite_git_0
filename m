@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Fri, 17 Apr 2020 07:58:34 -0000
-Message-Id: <160435813754.22617.16806704450724395253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 17 Apr 2020 08:00:42 -0000
+Message-Id: <160435813763.22617.10032628606493608619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/driver-core-linus
-    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-    new: 739604734bd8e4ad71a6a902473109b2d2904890
+  - ref: refs/heads/irq/irqchip-5.7
+    old: 42b841c493156998134699887eecadaff3190584
+    new: 44a987d0a436d27ea5e3cf2ae7ae653de6e58327
