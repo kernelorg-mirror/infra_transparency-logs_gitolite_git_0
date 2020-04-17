@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/deps
-Date: Fri, 17 Apr 2020 14:01:46 -0000
-Message-Id: <160435814757.22617.12230509297028719813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 17 Apr 2020 14:08:16 -0000
+Message-Id: <160435814764.22617.14990340815701282499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/deps
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 1bc1cf70d896994ea9c0e42b459144e9afcf7b78
-    new: edb2f082f0026d31097ff61d67aa9cf7b262b2d1
+  - ref: refs/heads/pm
+    old: a31434bcd4cb73b13cd8136c3cbba966dd01f058
+    new: 2c127c46ec98ff0f1cdb236321bdd54e6e43fcf5
+  - ref: refs/tags/pm-5.7-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f537f134e85785cc63d51857580778c3472f8bc0
