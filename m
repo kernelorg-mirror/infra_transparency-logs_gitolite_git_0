@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 17 Apr 2020 11:11:30 -0000
-Message-Id: <160435814503.22617.15096800266800216007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 17 Apr 2020 11:15:57 -0000
+Message-Id: <160435814510.22617.12480653356854261341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/gfs2-iopen
-    old: c748e1ec9bd20d71265a148042f6bc97ffc5f343
-    new: bd437e630fee648b79999e617d48bb07ae76f8eb
+  - ref: refs/heads/for-next/scmi
+    old: 4d09852b6f0126cafc45d070de589c7bf64fdd17
+    new: a2fe63248225d974b0035e2fce65ff8c0ea3c5c7
