@@ -1,46 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 17 Apr 2020 14:54:30 -0000
-Message-Id: <160435814967.22617.16994662215740308297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Fri, 17 Apr 2020 14:59:39 -0000
+Message-Id: <160435814975.22617.18198314687494184446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/tags/v4.14.176
+  - ref: refs/heads/arm/fixes
     old: 0000000000000000000000000000000000000000
-    new: 53a681671b862ed7df53f52c1f8793b53b27dd16
-  - ref: refs/tags/v4.19.115
-    old: 0000000000000000000000000000000000000000
-    new: a026986d1ff19c63849706a9eaf477fe995557c2
-  - ref: refs/tags/v4.19.116
-    old: 0000000000000000000000000000000000000000
-    new: 5968766b63f500596c962915b54f10661842d406
-  - ref: refs/tags/v4.4.219
-    old: 0000000000000000000000000000000000000000
-    new: d4803ebc93b412c6cae7b7936543260a9b87eb97
-  - ref: refs/tags/v4.9.219
-    old: 0000000000000000000000000000000000000000
-    new: 65e0446e545c787be45b4e5502d20aa2d83241e8
-  - ref: refs/tags/v5.4.32
-    old: 0000000000000000000000000000000000000000
-    new: 5a3f3bcc23bf88614e766117ec78f4330b05c691
-  - ref: refs/tags/v5.4.33
-    old: 0000000000000000000000000000000000000000
-    new: 1b9aaa78b414b871e32079f4e4af9e8800e45c2c
-  - ref: refs/tags/v5.5.17
-    old: 0000000000000000000000000000000000000000
-    new: e4e067f369a9b64c5c739731c281fb3879f1b362
-  - ref: refs/tags/v5.5.18
-    old: 0000000000000000000000000000000000000000
-    new: 346753cb3b88d4bc0585bd75d3d580c587e7284b
-  - ref: refs/tags/v5.6.4
-    old: 0000000000000000000000000000000000000000
-    new: f28acf987eac3009d90eb10afa4cbde209ed4ab1
-  - ref: refs/tags/v5.6.5
-    old: 0000000000000000000000000000000000000000
-    new: 5fa2f418d55a31ffb5f608e748d945d8dac2d1fd
+    new: 681a54dde379f1331cbf2d18e49bd0cb7330a32f
