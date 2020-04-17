@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 17 Apr 2020 08:21:57 -0000
-Message-Id: <160435813838.22617.3751068806535263340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 17 Apr 2020 08:27:22 -0000
+Message-Id: <160435813848.22617.7490041105779303226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/topic/usb-trx40
-    old: 57c57a54e6337ba99462d330a1a9c26240138db9
-    new: f712f43cde361ed06b0b0760643ae2c23586736d
+  - ref: refs/heads/master
+    old: 1030eb5ea1451558015c119bb7d4b6ddca6caa0f
+    new: cc0bda9147a5197f905f63177531e91b33c59420
