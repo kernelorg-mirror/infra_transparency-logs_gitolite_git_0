@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 17 Apr 2020 08:03:15 -0000
-Message-Id: <160435813795.22617.6230551557459777271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 17 Apr 2020 08:09:25 -0000
+Message-Id: <160435813806.22617.12699658245493832671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/tty-next
-    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-    new: a8e7346b7c0a3b33963e5e043e2c612fdf69de34
+  - ref: refs/tags/irqchip-fixes-5.7-2
+    old: 0000000000000000000000000000000000000000
+    new: 402395f9e02bd8d14244b453e7d98152377334b8
