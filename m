@@ -1,34 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 17 Apr 2020 04:27:21 -0000
-Message-Id: <160435813539.22617.12746849162777734716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 17 Apr 2020 04:48:03 -0000
+Message-Id: <160435813549.22617.11472108872108525761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/queue/4.14
-    old: 33c662950b0495dbdda45cd8b627b883b84f2932
-    new: a74f619022cd690b57306ccc1e7b10a4d73f88b8
-  - ref: refs/heads/queue/4.19
-    old: 1dbe122c47c9ed78a0fe3c08adfe8f56403c5743
-    new: 45fb969d04dd78e35f530dce80f7d74f20be459c
-  - ref: refs/heads/queue/4.4
-    old: 757f5ceaaa7cb9e1aecfccbfbc61fd4f9c68752e
-    new: 4da0601832e045cd52a9039a55a3dd47bb610274
-  - ref: refs/heads/queue/4.9
-    old: e93a5203b88ee829b3f0793d618c943730a03b71
-    new: e3b067a1cde7800a1b75337b4ef5ae8b7b140ff9
-  - ref: refs/heads/queue/5.4
-    old: 6c5e4fa04755aa79949e6deadfda2006a990f1ae
-    new: 59c2eeac425e4c7ed1c3b126a5aa060202da3642
-  - ref: refs/heads/queue/5.5
-    old: 77f4659daefa6419e3b06cf406ac14e90ea74628
-    new: 963b34f64a9dbccbca5ee90a972ccd0db6177ec0
-  - ref: refs/heads/queue/5.6
-    old: ee3b980df05b6f2ab597cb079d1bd18d8375aef1
-    new: 30f1b02fed0339eaafa0551fcaded8289b3f6aa8
+  - ref: refs/heads/akpm
+    old: 572a70db833c69d68394cf40deee394cfdf4965e
+    new: 7a330aa1f8db1e6e2b401d8334434a3a43ee3620
+  - ref: refs/heads/akpm-base
+    old: 265d317161bd226c9635630232b3851b1b671dfd
+    new: 7e0322b9862adcfad3b7a53c9b84de7e21a825a7
+  - ref: refs/heads/master
+    old: a3ca59b9af21e68069555ffff1ad89bd2a7c40fc
+    new: ea16390b6f2d61f0db6fadc8c512c012c1edd1b9
+  - ref: refs/heads/stable
+    old: 8632e9b5645bbc2331d21d892b0d6961c1a08429
+    new: 2fcd80144b93ff90836a44f2054b4d82133d3a85
+  - ref: refs/tags/next-20200117
+    old: 47d165137826055902504de885f64560d53d583a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20200417
+    old: 0000000000000000000000000000000000000000
+    new: aca23a09905b3f22c3133011ae2aa42301c378f9
