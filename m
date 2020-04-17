@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Fri, 17 Apr 2020 13:13:39 -0000
-Message-Id: <160435814629.22617.1376189748572747713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 17 Apr 2020 13:21:05 -0000
+Message-Id: <160435814639.22617.11761232939184380196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/for-next
-    old: 5f3b82a168d597099dfc20e47e9389c1f7d0c11b
-    new: 3dbf1ee6abbb30d21db0649b93a34576da64ab00
+  - ref: refs/heads/for-5.8
+    old: 5ba8e3e75361c68c1120080d7ffe8839bf11c06d
+    new: 59fc9ad5cb108bce18043281c7cf67f2b425d55d
