@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
-Date: Fri, 17 Apr 2020 07:41:58 -0000
-Message-Id: <160435813691.22617.9530321812619962882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Fri, 17 Apr 2020 07:43:47 -0000
+Message-Id: <160435813699.22617.6629128218693220696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linkinjeon
-repo: pub/scm/linux/kernel/git/linkinjeon/exfat
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/dev2
-    old: 0000000000000000000000000000000000000000
-    new: f8cfd4e877fab75a3411eb9075bbb6458e75a18f
+  - ref: refs/heads/master
+    old: 93e2d04a1888668183f3fb48666e90b9b31d29e6
+    new: 2fcd80144b93ff90836a44f2054b4d82133d3a85
