@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Fri, 17 Apr 2020 06:15:08 -0000
-Message-Id: <160435813576.22617.16252488265894735956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Fri, 17 Apr 2020 06:18:44 -0000
+Message-Id: <160435813585.22617.15112481692253020999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/for-next
-    old: 63dc90feaa204437b8aed700eb7d572c581fbe19
-    new: f0f7a674d4df1510d8ca050a669e1420cf7d7fab
-  - ref: refs/heads/xfs-5.7-fixes
-    old: 63dc90feaa204437b8aed700eb7d572c581fbe19
-    new: f0f7a674d4df1510d8ca050a669e1420cf7d7fab
-  - ref: refs/tags/xfs-5.7-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: 142b89d1a64017ef2470ee01a00247c5b2e31fa8
+  - ref: refs/heads/for-linus-5.7
+    old: 6b51fd3f65a22e3d1471b18a1d56247e246edd46
+    new: 74f4c438f22ca3fff157fb45e694805931487c55
