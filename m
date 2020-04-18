@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Sat, 18 Apr 2020 11:23:25 -0000
-Message-Id: <160435816299.22617.17107998666269619204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 18 Apr 2020 14:48:46 -0000
+Message-Id: <160435816306.22617.15283598496748394772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/misc-next
-    old: b49de86b13cfcf03e822b72bca587e562ed04970
-    new: 3d978716a678be921d54b1d7541aa88f95bc6e5b
+  - ref: refs/heads/rcu-tasks.2020.04.16a
+    old: 0000000000000000000000000000000000000000
+    new: d8ca464c5927a02c7643a2167c11de520a7e06f1
