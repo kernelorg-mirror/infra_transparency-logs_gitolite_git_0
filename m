@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sat, 18 Apr 2020 11:10:48 -0000
-Message-Id: <160435816291.22617.15347302475601820983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Sat, 18 Apr 2020 11:23:25 -0000
+Message-Id: <160435816299.22617.17107998666269619204@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: c10b57a567e4333b9fdf60b5ec36de9859263ca2
-    new: 10e2890241f3e0a85ad154700a5406acff9d9ade
+  - ref: refs/heads/misc-next
+    old: b49de86b13cfcf03e822b72bca587e562ed04970
+    new: 3d978716a678be921d54b1d7541aa88f95bc6e5b
