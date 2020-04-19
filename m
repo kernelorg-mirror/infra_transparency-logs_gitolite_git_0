@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sun, 19 Apr 2020 20:12:29 -0000
-Message-Id: <160435817602.22617.5351580354839653239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Sun, 19 Apr 2020 20:22:58 -0000
+Message-Id: <160435817609.22617.8173143487256729928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/heads/master
-    old: 7e8b1f33fb93a94dd6511b06b52f43d7c4b03719
-    new: 47787557b8a6f178e074c850476c1487f8b243c7
+  - ref: refs/heads/lr/mmp2-clk-audio-gpu
+    old: e11bbb257788e49b83af7e81ac762ede3489def7
+    new: 2a1d6d9af30e19ee685fa78c0d657c6dccf1454f
