@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sun, 19 Apr 2020 12:38:26 -0000
-Message-Id: <160435817093.22617.12433237777676710157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Sun, 19 Apr 2020 12:54:23 -0000
+Message-Id: <160435817103.22617.9729367090775031318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/v5.8-armsoc/dts64
-    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-    new: ce33988fb69828dfcb5825f9086d9dc2b37a9282
+  - ref: refs/heads/mlx5-next
+    old: 826096d84f509d95ee8f72728fe19c44fbb9df6b
+    new: 333fbaa0255b8d471fc7ae767ef3a1766c732d6d
