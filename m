@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sun, 19 Apr 2020 03:20:29 -0000
-Message-Id: <160435816720.22617.3367460890020889837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krisman/unicode
+Date: Sun, 19 Apr 2020 03:25:12 -0000
+Message-Id: <160435816729.22617.10023485016564614477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: krisman
+repo: pub/scm/linux/kernel/git/krisman/unicode
 changes:
-  - ref: refs/heads/master
-    old: 7070eea5e95a3c1ea30b9afcedd8d29efcc28477
-    new: 0fde6e3b55a15a13f3b5aa484a79fe5298c1ed40
+  - ref: refs/heads/for-next
+    old: aa28b98d6dbcdb1c822b53f90e509565dfc450b0
+    new: d269543a1dcb29d198f1e8f0dd0a249a563bc2ee
