@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 20 Apr 2020 15:26:48 -0000
-Message-Id: <160435819398.22617.16605247895540368036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 20 Apr 2020 15:30:51 -0000
+Message-Id: <160435819410.22617.11002696519625466492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: ae83d0b416db002fe95601e7f97f64b59514d936
-    new: fec874a81b3ec280b91034d892a432fc71fd1522
+  - ref: refs/heads/for-5.7
+    old: 4e902f8464b4505b5579fc5fea2a19737e7c1784
+    new: c74a793806537d8564064cfb1b58488c3d4b70c9
