@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 20 Apr 2020 02:07:27 -0000
-Message-Id: <160435817883.22617.12656806016397357934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Mon, 20 Apr 2020 02:48:49 -0000
+Message-Id: <160435817893.22617.12652157864718751894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/dev
-    old: 2ff1b8268456b1a476f8b79672c87d32d4f59024
-    new: 1952fda8f5b6a91a9bf427f284d4d5ad8d47c6a7
+  - ref: refs/heads/master
+    old: dbfd2884f62c78c08e93d9da4b3d48fcd07280f7
+    new: a3b9c52a1771bb063828bdfd917a00a27dc30a9c
