@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 20 Apr 2020 22:32:47 -0000
-Message-Id: <160435820309.22617.12909333119207649780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Mon, 20 Apr 2020 22:33:43 -0000
+Message-Id: <160435820319.22617.11241654899643098943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/tags/v5.7-rc2-dts
-    old: 0000000000000000000000000000000000000000
-    new: 30332cecd7a9e8181baf171883ba353d5b08819d
+  - ref: refs/heads/mediatek-drm-next
+    old: aa52f3e4607d006ae634f059bd142a7457aa8c54
+    new: 6bd4763fd532cff43f9b15704f324c45a9806f53
