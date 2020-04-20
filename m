@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Mon, 20 Apr 2020 05:34:41 -0000
-Message-Id: <160435817983.22617.15835588552545813550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
+Date: Mon, 20 Apr 2020 05:34:52 -0000
+Message-Id: <160435817990.22617.1756785436171902274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: andersson
+repo: pub/scm/linux/kernel/git/andersson/remoteproc
 changes:
-  - ref: refs/heads/testing
-    old: 29e4276667e24ee6b91d9f91064d8fda9a210ea1
-    new: 9f0cadc32d738f0f0c8e30be83be7087c7b85ee5
+  - ref: refs/heads/rproc-next
+    old: c78bc072ac80823a5934574e791325dd6817ec10
+    new: 4df4f8be8b3e9ce807ba47c030893d711abe6ee3
