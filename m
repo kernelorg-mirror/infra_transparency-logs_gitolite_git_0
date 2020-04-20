@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 20 Apr 2020 12:55:57 -0000
-Message-Id: <160435819082.22617.9826407795880164784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/fbtest
+Date: Mon, 20 Apr 2020 13:03:30 -0000
+Message-Id: <160435819091.22617.11859506187957381685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/fbtest
 changes:
-  - ref: refs/heads/perf/core
-    old: 12e89e65f446476951f42aedeef56b6bd6f7f1e6
-    new: dff9eda7c1b6b15445a7505e511bb6ade8bbe153
+  - ref: refs/heads/master
+    old: 1dda6d8a1ac1ff1c7b93e89f6ee7020f24be8ee8
+    new: 301c91b578bb3d0c783f223ff376c39dfde21ff6
