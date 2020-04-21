@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Tue, 21 Apr 2020 07:39:32 -0000
-Message-Id: <160435821180.22617.13118287073308438860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Tue, 21 Apr 2020 07:53:15 -0000
+Message-Id: <160435821191.22617.9170529478351625370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/rtc-fixes
-    old: bb6d3fb354c5ee8d6bde2d576eb7220ea09862b9
-    new: 8f3d9f354286745c751374f5f1fcafee6b3f3136
+  - ref: refs/heads/master
+    old: 1f8fbe9c93faf1dd56c7268126f9ffe10750f193
+    new: a176e114ace4cca7df0e34b4bd90c301cdc6d653
