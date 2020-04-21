@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Tue, 21 Apr 2020 23:50:59 -0000
-Message-Id: <160435822942.22617.6003582050495908714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Tue, 21 Apr 2020 23:56:10 -0000
+Message-Id: <160435822949.22617.7473839334292879939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/objtool-queue
-    old: 760da44ec676ec67d855cbdda6b3b2a3ca1f4d99
-    new: 5920038dc2aa75b7aa3f5ca767b06a71c67cf897
+  - ref: refs/heads/pu
+    old: dc0e2c4892c31f348bacc13d1a83370debfee401
+    new: 0a406133ffce41c73f7d3a03ebc291706d7b8020
