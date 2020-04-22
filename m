@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Wed, 22 Apr 2020 16:10:55 -0000
-Message-Id: <160435824146.22617.4976012357744282366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 22 Apr 2020 16:10:58 -0000
+Message-Id: <160435824157.22617.5801083432194752725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/sched/core
-    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-    new: f2320af78bea80db1f15b0ca14c07010bebf4465
+  - ref: refs/heads/fixes
+    old: d2f1606edabd9ebba096b0efb133558f1aad6e88
+    new: d450be75af03d3cb1f3147e307975c2676a53b40
