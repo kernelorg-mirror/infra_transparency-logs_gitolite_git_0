@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Wed, 22 Apr 2020 16:34:27 -0000
-Message-Id: <160435824329.22617.13354017925738739038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Wed, 22 Apr 2020 16:37:35 -0000
+Message-Id: <160435824337.22617.402722126655443772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/tags/linux-kselftest-5.7-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 82126bdb224f46a44276579a0a9bbe05106640ea
+  - ref: refs/heads/arm64/pauth-cleanup
+    old: 631f23630f18f940d6b818072003786b24dd1f2e
+    new: e2b444c798dabbf9371afe1a137ab3c61d349dcc
