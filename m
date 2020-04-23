@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/linux
-Date: Thu, 23 Apr 2020 03:34:01 -0000
-Message-Id: <160435825476.22617.12271135146487118596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Thu, 23 Apr 2020 03:52:59 -0000
+Message-Id: <160435825488.22617.10482078119608335703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/linux
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/5.8/sd-revalidate
-    old: 0000000000000000000000000000000000000000
-    new: 2b420bf7cefd944821033b3415ed82d2462b6b0a
+  - ref: refs/heads/arm64-fixes-for-5.7
+    old: 28810eecae08f9458a44831978e36f14ed182c80
+    new: 7710f80ecd9c74544a22557ab581cf603e713f51
