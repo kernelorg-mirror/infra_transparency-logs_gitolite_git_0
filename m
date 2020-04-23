@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 23 Apr 2020 15:15:31 -0000
-Message-Id: <160435826685.22617.6119078071116974398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 23 Apr 2020 15:18:06 -0000
+Message-Id: <160435826694.22617.16985258816957553481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: d600a27e8757b2b03d88892fde80eae97a359634
-    new: f2a931a7186c0aded1e106546f0212d021d6647c
+  - ref: refs/heads/kvm-arm64/vgic-fixes-5.7
+    old: 1091aaf6ce3ae79c4de1793a3f0fb41cec58ce64
+    new: b55962e6385d68304d208d133cd870c3b22c7ba5
