@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
-Date: Thu, 23 Apr 2020 13:21:32 -0000
-Message-Id: <160435826418.22617.9228237087890620982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 23 Apr 2020 13:23:58 -0000
+Message-Id: <160435826428.22617.2025101799351094351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wei.liu
-repo: pub/scm/linux/kernel/git/hyperv/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/hyperv-next
-    old: c8080810e788ed7c8b94d4e9316f02d2e39c310e
-    new: 4c20ef150e954b8c35904619ba62ca53ca70d693
+  - ref: refs/heads/usb-linus
+    old: 0df9433fcae02215c8fd79690c134d535c7bb905
+    new: 94f9c8c3c404ee1f7aaff81ad4f24aec4e34a78b
