@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pali/linux
-Date: Thu, 23 Apr 2020 17:38:00 -0000
-Message-Id: <160435826977.22617.6925684458327052684@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 23 Apr 2020 17:50:34 -0000
+Message-Id: <160435826987.22617.15894558107582457825@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pali
-repo: pub/scm/linux/kernel/git/pali/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/pci-aardvark
-    old: 91c8bc4ac65d31d6ea44cca41d1d145a5ce94d6f
-    new: 59f41ef3ece31390ef3a32784e491b14e9301893
+  - ref: refs/heads/fixes
+    old: 5bd73286d50fc242bbff1aaddb0e97c4527c9d78
+    new: 3815f1be546e752327b5868af103ccdddcc4db77
