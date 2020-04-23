@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Thu, 23 Apr 2020 09:17:56 -0000
-Message-Id: <160435826031.22617.6212726945015500989@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 23 Apr 2020 09:27:32 -0000
+Message-Id: <160435826038.22617.6325027060605823183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/efi-next
-    old: ebda90801f800f9ade17970a68235ee8b4e9df19
-    new: 7ec4123f9426a03ef8129b9301c128a5693426b1
+  - ref: refs/heads/staging-testing
+    old: 710c451fbcb24959c575a96dff28bcf48c819fe2
+    new: 4e1d96306d8b8790bc157afa233dc2a2be86ccf5
