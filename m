@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Fri, 24 Apr 2020 10:23:43 -0000
-Message-Id: <160435828042.22617.16576556186029705749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 24 Apr 2020 10:31:09 -0000
+Message-Id: <160435828052.22617.5348188314781066410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/ib-mfd-x86-usb-watchdog-v5.7
-    old: 0000000000000000000000000000000000000000
-    new: 37a4ba2175e378919fdae8efd0a2cad13d843a94
+  - ref: refs/heads/for-5.7
+    old: 41d91ec3de8a90167159275bde7ed65768723556
+    new: c38b608504aa1ad8bfa00d85abd61cffad57f27f
