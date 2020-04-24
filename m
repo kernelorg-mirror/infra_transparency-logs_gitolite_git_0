@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Fri, 24 Apr 2020 11:14:09 -0000
-Message-Id: <160435828104.22617.8126169749236127280@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 24 Apr 2020 11:19:58 -0000
+Message-Id: <160435828115.22617.3412538323061780842@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-next
-    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-    new: 7e73aa90a38c8815acea7af71e285658bf5ab879
+  - ref: refs/heads/master
+    old: ae83d0b416db002fe95601e7f97f64b59514d936
+    new: 7adc4b399952f439cfd43ee041ec9451ad9f567f
