@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Fri, 24 Apr 2020 18:29:59 -0000
-Message-Id: <160435829008.22617.13998257680196608191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Fri, 24 Apr 2020 18:34:51 -0000
+Message-Id: <160435829019.22617.8789798326452478786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/for-next
-    old: ad8adad93371e096d61732f905fcb96a0448d601
-    new: 1b33de7c26ca9b5f1cb09b126766fc0b54223fd7
+  - ref: refs/heads/for-rc
+    old: 83a2670212215a569ed133efc10c92055c96cc8c
+    new: 47c370c1a5eea9b2f6f026d49e060c3748c89667
