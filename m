@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 24 Apr 2020 16:01:01 -0000
-Message-Id: <160435828663.22617.10617984270757714923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 24 Apr 2020 16:02:42 -0000
+Message-Id: <160435828670.22617.15073690096243319214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/afs-fixes
-    old: 069846d204fa31bae0fcaa9a2bca865a527e9aab
-    new: 1b0728572cb10bad83cf12827dc5a954dbc9c556
-  - ref: refs/tags/afs-fixes-20200424
-    old: 0000000000000000000000000000000000000000
-    new: 12b3fc8393048b59d3ab0957d69878abcd30fdd3
+  - ref: refs/heads/dm-5.8
+    old: 57b0427e9857765453b8038360e7204543dba1f4
+    new: 42dfec0984d6c084a33ec7997b2b792fd0fc628c
