@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 24 Apr 2020 06:27:18 -0000
-Message-Id: <160435827636.22617.144372604080705782@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Fri, 24 Apr 2020 06:37:37 -0000
+Message-Id: <160435827648.22617.14080188749385298446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/tags/v5.7-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a288422dfe80c0cd6612c9057f64242c6e0b7511
+  - ref: refs/heads/gpio/for-current
+    old: 6409d049ce28bef35e13dfb8699fc7ee27469ba1
+    new: 19c26d90ff4ca08ef2a2fef23cc9c13cfbfd891e
