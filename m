@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Fri, 24 Apr 2020 10:31:30 -0000
-Message-Id: <160435828062.22617.2461898768111170271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 24 Apr 2020 10:40:41 -0000
+Message-Id: <160435828073.22617.11142855840743520032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
   - ref: refs/heads/master
-    old: f0f383347ced96416d5e3062f8bb2b0f99ac9d5b
-    new: d7b14112a51a6cc9807b5c66144b71647e44fe1c
+    old: 5cc58a9ecfa1bbf5fb587ec65e42f15dd5051238
+    new: b6b5c42e3bab939d357d800fd313e3c995164065
