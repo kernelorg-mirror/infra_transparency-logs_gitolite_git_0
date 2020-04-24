@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Fri, 24 Apr 2020 16:44:30 -0000
-Message-Id: <160435828857.22617.16477689767029890945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 24 Apr 2020 16:53:22 -0000
+Message-Id: <160435828868.22617.18183292344340771205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/pending
-    old: ec0e04102d2ccc5410a14c8cbfd1f5b375b192f2
-    new: 18bf540ab8e0bd7f9137d04dc656a8d809a6e6e7
-  - ref: refs/tags/iwlwifi-next-sent-for-review-2020-04-24-2
-    old: 0000000000000000000000000000000000000000
-    new: 18bf540ab8e0bd7f9137d04dc656a8d809a6e6e7
+  - ref: refs/heads/next
+    old: 997b7e98990cd44243651827e4efa366d9885907
+    new: 7c67f54661fcc8d141fb11abbab1739f32e13b03
