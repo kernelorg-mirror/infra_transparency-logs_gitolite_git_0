@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 24 Apr 2020 22:24:01 -0000
-Message-Id: <160435829430.22617.4559241724683479312@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 24 Apr 2020 22:25:13 -0000
+Message-Id: <160435829437.22617.14775851462123000944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/for-next
-    old: b8178c2dfcee807179dfcf290ec1914b1dbad873
-    new: 78fb6bd02578eb1d527e5a49d1c1bc3c0f9ac836
+  - ref: refs/heads/master
+    old: 4544db3f848f1d5d0f48d39c22c9636aecf73cf6
+    new: 8e9ccd0f26b082139c985ed8c0bbe2e44c2ffe2c
