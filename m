@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Fri, 24 Apr 2020 13:32:11 -0000
-Message-Id: <160435828321.22617.7881614348224945938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Fri, 24 Apr 2020 13:41:27 -0000
+Message-Id: <160435828328.22617.14854178290736506801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/for-5.8
-    old: 148c01d176237115d9c2805f6d29c0b6a72fbd10
-    new: 82f25bd73c0bee4d29df47007a4f7290695b7db7
+  - ref: refs/tags/iwlwifi-next-for-kalle-2020-04-24-2
+    old: 0000000000000000000000000000000000000000
+    new: d39863798198b7e282a7ee77f009f1c81415078b
