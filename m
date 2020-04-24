@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 24 Apr 2020 07:27:25 -0000
-Message-Id: <160435827706.22617.3341470031839956600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Fri, 24 Apr 2020 07:31:02 -0000
+Message-Id: <160435827716.22617.7910373806185484518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/master
-    old: 1ad78fceb7760d22b69750cd13eae3fa87daad0c
-    new: 8c02d96ec35f90b5a33735b23a4b7feb3bcae437
+  - ref: refs/heads/edac-misc
+    old: 58d66175d4615097f3832e5733c64b9a3536ccec
+    new: b2f9fb0d671f31e8af410a057eb429af3c17ec66
