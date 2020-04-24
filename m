@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 24 Apr 2020 11:28:19 -0000
-Message-Id: <160435828156.22617.14302699358698344876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pali/linux
+Date: Fri, 24 Apr 2020 11:29:47 -0000
+Message-Id: <160435828163.22617.2379685985830392060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: pali
+repo: pub/scm/linux/kernel/git/pali/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 8ec64e4f208a18fd0f7671c0466d25704af627f7
-    new: d4bba510e8c2fa62db1def20f499def63141a7e5
-  - ref: refs/heads/for-next
-    old: d9827b0574936705ff8a10198fbc261bb42a3462
-    new: 00d41ad51c31c56a9b173455230e86519ef7d9bd
+  - ref: refs/heads/pci-aardvark
+    old: 59f41ef3ece31390ef3a32784e491b14e9301893
+    new: 11fbf5bbecd6ac3df12ec76b2c4c4f047d364766
