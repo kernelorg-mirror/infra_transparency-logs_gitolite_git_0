@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Fri, 24 Apr 2020 15:52:43 -0000
-Message-Id: <160435828636.22617.4877350330388227855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/trace-cmd/trace-cmd
+Date: Fri, 24 Apr 2020 16:00:06 -0000
+Message-Id: <160435828646.22617.14061565520540819073@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: rostedt
+repo: pub/scm/utils/trace-cmd/trace-cmd
 changes:
-  - ref: refs/heads/for-next/kspp
-    old: 3ba225b506a2e0a6942eb99fceb799f29220bcea
-    new: c214e3044b74a4ec97f54f34eb94e693baab5282
+  - ref: refs/heads/master
+    old: d1e5a16e304df56ffd75c997ecad0f8e29c8c5f5
+    new: 2119c1135ec105ab2d59fec8fc4624f7c7b8c6e4
