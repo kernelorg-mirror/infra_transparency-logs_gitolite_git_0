@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 24 Apr 2020 10:31:09 -0000
-Message-Id: <160435828052.22617.5348188314781066410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Fri, 24 Apr 2020 10:31:30 -0000
+Message-Id: <160435828062.22617.2461898768111170271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/for-5.7
-    old: 41d91ec3de8a90167159275bde7ed65768723556
-    new: c38b608504aa1ad8bfa00d85abd61cffad57f27f
+  - ref: refs/heads/master
+    old: f0f383347ced96416d5e3062f8bb2b0f99ac9d5b
+    new: d7b14112a51a6cc9807b5c66144b71647e44fe1c
