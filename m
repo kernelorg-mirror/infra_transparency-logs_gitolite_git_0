@@ -1,61 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Fri, 24 Apr 2020 12:50:39 -0000
-Message-Id: <160435828217.22617.734823955269791854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Fri, 24 Apr 2020 12:52:31 -0000
+Message-Id: <160435828223.22617.11972085734097506701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/v5.4-rt-rebase
-    old: 0000000000000000000000000000000000000000
-    new: c6f387638439ac593f0614ee8fd7f623415d76f4
-  - ref: refs/tags/v4.19.116
-    old: 0000000000000000000000000000000000000000
-    new: 5968766b63f500596c962915b54f10661842d406
-  - ref: refs/tags/v4.19.117
-    old: 0000000000000000000000000000000000000000
-    new: d40cd5b7a6f704e3af6b5977d20a4eadc80df653
-  - ref: refs/tags/v4.19.118
-    old: 0000000000000000000000000000000000000000
-    new: 28f2451f44307f2f6bfd76930441de946d53c701
-  - ref: refs/tags/v5.4.33
-    old: 0000000000000000000000000000000000000000
-    new: 1b9aaa78b414b871e32079f4e4af9e8800e45c2c
-  - ref: refs/tags/v5.4.33-rt20
-    old: 0000000000000000000000000000000000000000
-    new: a24136fa1b3a3e4b899ba6effe10218c9f58c29c
-  - ref: refs/tags/v5.4.34
-    old: 0000000000000000000000000000000000000000
-    new: f221be0382f66be844032fe053c0a20c8d8f0449
-  - ref: refs/tags/v5.4.34-rt21
-    old: 0000000000000000000000000000000000000000
-    new: 36370f4f6de05489d9c745e4e4ee9fbfd4213ecb
-  - ref: refs/tags/v5.4.34-rt21-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 100179c2d48fea327a7f4e442131e1565af4b6ff
-  - ref: refs/tags/v5.4.35
-    old: 0000000000000000000000000000000000000000
-    new: d12605f4f3dc1a25322f9a445279436e49ce48f5
-  - ref: refs/tags/v5.5.18
-    old: 0000000000000000000000000000000000000000
-    new: 346753cb3b88d4bc0585bd75d3d580c587e7284b
-  - ref: refs/tags/v5.5.19
-    old: 0000000000000000000000000000000000000000
-    new: 466fa16da5898d23d65fe6ba3c1765c39b663e9d
-  - ref: refs/tags/v5.6.5
-    old: 0000000000000000000000000000000000000000
-    new: 5fa2f418d55a31ffb5f608e748d945d8dac2d1fd
-  - ref: refs/tags/v5.6.6
-    old: 0000000000000000000000000000000000000000
-    new: 3978bd3ef434c9eeb8161802029e5667ab9ae5c7
-  - ref: refs/tags/v5.6.7
-    old: 0000000000000000000000000000000000000000
-    new: 44e8b94aa090f158896b77c892166957cda72f7d
-  - ref: refs/tags/v5.7-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a288422dfe80c0cd6612c9057f64242c6e0b7511
+  - ref: refs/heads/next
+    old: b96c648a87a3636af23623d3fd3542d6a13bceaa
+    new: 4eb8320bd1aaa7e69d039f2c251735e3ef0b9a38
+  - ref: refs/tags/efi-next
+    old: 51c18b3f98f80fba9c00a445f8d046483f05823b
+    new: 876276edb36470edd5c449ac2d23afad970d91b2
