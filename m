@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Sat, 25 Apr 2020 15:21:58 -0000
-Message-Id: <160435830187.22617.6153616737216490200@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Sat, 25 Apr 2020 15:43:59 -0000
+Message-Id: <160435830200.22617.11613494119051616544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/dm-5.8
-    old: 42dfec0984d6c084a33ec7997b2b792fd0fc628c
-    new: ddc1316e185f6ab4a74656b4879a15ec23cdec31
+  - ref: refs/heads/for-linus
+    old: 61e713bdca3678e84815f2427f7a063fc353a1fc
+    new: 6ade99ec6175ab2b54c227521e181e1c3c2bfc8a
