@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 25 Apr 2020 08:59:03 -0000
-Message-Id: <160435829856.22617.18271507385698073770@gitolite.kernel.org>
+Date: Sat, 25 Apr 2020 09:06:57 -0000
+Message-Id: <160435829867.22617.9161206839790607932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/objtool-urgent-2020-04-25
+  - ref: refs/tags/perf-urgent-2020-04-25
     old: 0000000000000000000000000000000000000000
-    new: e7247ebd3bd66f0ee1af563076be5b3271594ba9
+    new: 30932582d3c6753cba442bd7e4551afc8026314e
