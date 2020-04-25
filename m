@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Sat, 25 Apr 2020 09:36:21 -0000
-Message-Id: <160435829911.22617.13425479106232741849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
+Date: Sat, 25 Apr 2020 09:36:36 -0000
+Message-Id: <160435829920.22617.16380016787370748528@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/linux
 changes:
-  - ref: refs/heads/orc/core
+  - ref: refs/heads/sev-es-client-v5.7-rc2
     old: 0000000000000000000000000000000000000000
-    new: 7292de5cd81a4de9e836088724aee9d90f0b1a8f
+    new: d145adbc6f48a45af59f5878a14d7ac5af86a707
