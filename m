@@ -1,34 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sat, 25 Apr 2020 23:38:18 -0000
-Message-Id: <160435830424.22617.5898722036543450513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Sat, 25 Apr 2020 23:45:04 -0000
+Message-Id: <160435830433.22617.4271632736107434238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/tags/core-urgent-2020-04-19
-    old: 0000000000000000000000000000000000000000
-    new: afce0f6760e9f3d18b2dd0e596967248bca25d93
-  - ref: refs/tags/irq-urgent-2020-04-19
-    old: 0000000000000000000000000000000000000000
-    new: a03a625f145436f68c2eeb2ae4e11d52851cc567
-  - ref: refs/tags/perf-urgent-2020-04-19
-    old: 0000000000000000000000000000000000000000
-    new: 8e3c4ae60fdaa5d1b84728c227d02ca753594fe7
-  - ref: refs/tags/sched-urgent-2020-04-19
-    old: 0000000000000000000000000000000000000000
-    new: 50bc99ac106aa1cfe76a0594bb80e97cc8085739
-  - ref: refs/tags/timers-urgent-2020-04-19
-    old: 0000000000000000000000000000000000000000
-    new: 6091aaba010898ce0f854f420c93d9f486420be7
-  - ref: refs/tags/v5.7-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a288422dfe80c0cd6612c9057f64242c6e0b7511
-  - ref: refs/tags/x86-urgent-2020-04-19
-    old: 0000000000000000000000000000000000000000
-    new: 9776f2cb65aa1a6d0c4454f521d957d415f02309
+  - ref: refs/heads/master
+    old: b4f633221f0aeac102e463a4be46a643b2e3b819
+    new: b2768df24ec400dd4f7fa79542f797e904812053
+  - ref: refs/heads/merge
+    old: 5d23fec1ac1d385a5c4f29252fd91c84c6ea4ccc
+    new: 54dc28ff5e0b3585224d49a31b53e030342ca5c3
