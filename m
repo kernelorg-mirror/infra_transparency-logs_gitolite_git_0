@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Sat, 25 Apr 2020 10:30:03 -0000
-Message-Id: <160435829990.22617.11712964658906475939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 25 Apr 2020 10:54:11 -0000
+Message-Id: <160435829999.22617.17247167967987616620@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/no-klp-arch
-    old: b8be2b6b60611f7977170e8e2a91a39ec422af1a
-    new: 937c267aaf1b0c381d3ce382870fbe95057c070f
+  - ref: refs/heads/staging-testing
+    old: bf42304b55f59af5e71c86e46291705023dce62e
+    new: 46abf997419c8f4bf23ac2aaf1f1e773fe6cb20d
