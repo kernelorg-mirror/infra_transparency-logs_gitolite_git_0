@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Sat, 25 Apr 2020 12:13:37 -0000
-Message-Id: <160435830067.22617.14984343448795714205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 25 Apr 2020 13:30:48 -0000
+Message-Id: <160435830078.22617.8911302382202516452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/tags/riscv-efi-for-v5.8
-    old: 0feab0df28635c1d5a6491c9b97db194a645d1df
-    new: 5c2bd107070b5978e833beb42332a5d399cf7ae9
+  - ref: refs/heads/master
+    old: a575de2da5e20c31f4ffcb1df555c199ad77fc20
+    new: bf42304b55f59af5e71c86e46291705023dce62e
