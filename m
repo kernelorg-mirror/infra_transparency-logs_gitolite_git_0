@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 25 Apr 2020 09:30:30 -0000
-Message-Id: <160435829894.22617.18190388140512240719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 25 Apr 2020 09:32:30 -0000
+Message-Id: <160435829903.22617.1494049231027291658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/timers-urgent-2020-04-25
+  - ref: refs/heads/kvm-arm64/fixes-5.7-2
     old: 0000000000000000000000000000000000000000
-    new: 52bc9cca28bee875b0b78f325d0b26c0444d7cd2
+    new: 26976044a071b2eb72e475ad9de3fd414de9f794
