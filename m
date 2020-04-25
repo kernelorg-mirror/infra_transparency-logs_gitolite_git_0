@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Sat, 25 Apr 2020 12:04:53 -0000
-Message-Id: <160435830057.22617.18363392224002600187@gitolite.kernel.org>
+Date: Sat, 25 Apr 2020 12:13:37 -0000
+Message-Id: <160435830067.22617.14984343448795714205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: ardb
 repo: pub/scm/linux/kernel/git/efi/efi
 changes:
   - ref: refs/tags/riscv-efi-for-v5.8
-    old: 798805ca245ff5c66952f062bc50cdcbb7f45656
-    new: 0feab0df28635c1d5a6491c9b97db194a645d1df
+    old: 0feab0df28635c1d5a6491c9b97db194a645d1df
+    new: 5c2bd107070b5978e833beb42332a5d399cf7ae9
