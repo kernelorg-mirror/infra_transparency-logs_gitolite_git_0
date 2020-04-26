@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sun, 26 Apr 2020 02:19:32 -0000
-Message-Id: <160435830486.22617.6071124985249039689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
+Date: Sun, 26 Apr 2020 02:47:28 -0000
+Message-Id: <160435830493.22617.1926843182869188107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: jfern
+repo: pub/scm/linux/kernel/git/jfern/linux
 changes:
-  - ref: refs/heads/master
-    old: 10395e99f4a6f67d53b89f143f610ee954c24531
-    new: 6033cebdfff9b10192eb254e8cc60fedd595ea7f
+  - ref: refs/tags/chromeos-4.19-ht-april-25
+    old: 0000000000000000000000000000000000000000
+    new: 5264b190069fdbf141356780e7dedbc923151b88
