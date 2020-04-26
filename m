@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Sun, 26 Apr 2020 01:31:58 -0000
-Message-Id: <160435830449.22617.15665553792988499138@gitolite.kernel.org>
+Date: Sun, 26 Apr 2020 01:39:52 -0000
+Message-Id: <160435830460.22617.14840075895295574916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,15 @@ service: git-receive-pack
 user: clrkwllms
 repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/v4.9-rt
-    old: a3ddf39c50c383f479faafde2e4e2167568724cb
-    new: fa4709dd0976bb6d19337941f9b0a087bc454fc6
-  - ref: refs/heads/v4.9-rt-rebase
-    old: 94b5940b86af6277e691c643181b7e4a495e7538
-    new: 19e34504d0067dd5fcaa2323eb13e8cb7401a0ad
-  - ref: refs/tags/v4.9.220-rt143
+  - ref: refs/heads/v4.14-rt
+    old: aad6ed737a078d30926be3205fa67b03018a6ded
+    new: 6b24e91362c8e9c78750c3325e757033856be392
+  - ref: refs/heads/v4.14-rt-rebase
+    old: b02f8f51c6d109570fe30ccf3a28276804b585a5
+    new: a21fca3c9bf6f9a14dc9516ab8dfe176ceaa46d8
+  - ref: refs/tags/v4.14.177-rt82
     old: 0000000000000000000000000000000000000000
-    new: a8633b32988220712c58ada830c5c6b543e0cf9c
-  - ref: refs/tags/v4.9.220-rt143-rebase
+    new: 25a1ad0cec1901d9635fe8213d9e769fc618e3bc
+  - ref: refs/tags/v4.14.177-rt82-rebase
     old: 0000000000000000000000000000000000000000
-    new: 14f1c6a201bb88ffb774232be3fed804875ad586
+    new: 57f16b99745814ab17e515a9cd5f06d113d4623f
