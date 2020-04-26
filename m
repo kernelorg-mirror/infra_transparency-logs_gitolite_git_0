@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Sun, 26 Apr 2020 07:07:36 -0000
-Message-Id: <160435830623.22617.12514096824238280567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sun, 26 Apr 2020 07:24:21 -0000
+Message-Id: <160435830633.22617.8299088121852411102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/v4.14.177
-    old: 0000000000000000000000000000000000000000
-    new: 7d05f9028bd6db1cd7d17f13c13a948bebb34c94
-  - ref: refs/tags/v4.4.220
-    old: 0000000000000000000000000000000000000000
-    new: c7e428cd02e297723d8a2771bc1f46dc38367203
-  - ref: refs/tags/v4.9.220
-    old: 0000000000000000000000000000000000000000
-    new: b50f591b77128850f9b311ddc3b520e5fd52d8fd
+  - ref: refs/heads/for-linus
+    old: 4b63340b9b0e6fd0ca9b1a254abd77a78973824b
+    new: cc18b2f4f3f1d7ed3125ac1840794f9feab0325c
+  - ref: refs/heads/master
+    old: 6a1e9731f9fb8d5b47566555aac2cea333a2014f
+    new: 3b6c0c2a918a4ca080468ffb8af32acf8b892b14
