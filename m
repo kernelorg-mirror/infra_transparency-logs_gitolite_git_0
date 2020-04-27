@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 27 Apr 2020 21:34:51 -0000
-Message-Id: <160435833247.22617.15475947191501716416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 27 Apr 2020 21:40:26 -0000
+Message-Id: <160435833255.22617.16845122571558856842@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 008057775d98ed23ea717539e77c5c2fe29b8743
-    new: 00fc220049d5f35c8602a35ff3313df8886370b7
+  - ref: refs/heads/dev.2020.04.27a
+    old: 0000000000000000000000000000000000000000
+    new: 57e72e53ca32c848c780be651122976394030b37
+  - ref: refs/heads/dev.2020.04.27b
+    old: 0000000000000000000000000000000000000000
+    new: 7722079a3582e437e52e6d62ee0f1b119b07ea05
