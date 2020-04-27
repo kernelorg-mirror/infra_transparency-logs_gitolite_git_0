@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Mon, 27 Apr 2020 17:20:23 -0000
-Message-Id: <160435832608.22617.3302250853605157366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Mon, 27 Apr 2020 17:26:45 -0000
+Message-Id: <160435832616.22617.7836977176433533432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/master-pending
-    old: e0553005d3728301a249791a9dc1b172b52eda82
-    new: 963b9312d4bc34232aa9459fc490795af45a5ed6
-  - ref: refs/heads/pending
-    old: b1670eba5ccf8b7f00fd9a87337dc75892d586e8
-    new: b0a246d52dd0fcc80ec985c71af62997109786d7
+  - ref: refs/heads/master
+    old: 6e98d8a888717d2ae46135f1c2c675f2743ce1d0
+    new: f0e3defa3e26dab7ca2bb2a2fa629b734724fa10
