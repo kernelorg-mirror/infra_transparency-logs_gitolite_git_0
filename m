@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Mon, 27 Apr 2020 14:40:51 -0000
-Message-Id: <160435832371.22617.2356571250046100741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 27 Apr 2020 15:02:31 -0000
+Message-Id: <160435832378.22617.7423073073276725914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 45c43276d02a32876c7e1f9f0d04580595141b3d
-    new: 12724c018c964596aa277489fd287d5c3506361a
+  - ref: refs/heads/for-5.8
+    old: 77060f4f71dfb08309f461766d2e7453ce68aa76
+    new: 2d744ecf2b98405723a2138a547e5c75009bc4e5
