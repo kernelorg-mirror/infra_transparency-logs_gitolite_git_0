@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-leds
-Date: Mon, 27 Apr 2020 12:27:37 -0000
-Message-Id: <160435832136.22617.6103351720609451545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 27 Apr 2020 12:28:52 -0000
+Message-Id: <160435832143.22617.7563620529447533467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-leds
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-next
-    old: cef8ec8cbd21ac3dbb4e22adc752c8c183efa4a8
-    new: c85c7cdef3c906d316bf04c0e452d45cf9452c67
+  - ref: refs/heads/master
+    old: 69485f1560f988b7443dbb30784917f8e45d0438
+    new: 0e6777905d41ca1b677e39fba75f14685e74bdb2
