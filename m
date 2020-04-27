@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Mon, 27 Apr 2020 19:44:51 -0000
-Message-Id: <160435833025.22617.9622308346561104841@gitolite.kernel.org>
+Date: Mon, 27 Apr 2020 19:48:53 -0000
+Message-Id: <160435833035.22617.5953455362296040169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,21 @@ service: git-receive-pack
 user: wagi
 repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/v4.4-rt
-    old: 604d02652563e86888169fd24301c4c3855eb6f2
-    new: 2a1573bd8805c11aa1cce2998bc55396633e596b
-  - ref: refs/heads/v4.4-rt-rebase
-    old: d426e2dd44c838d197734eb34ab4f8475c5c78d7
-    new: 388cf52a3de68bd01dced3c2ae45e00b6acf7c66
-  - ref: refs/tags/v4.4.220-rt196
+  - ref: refs/tags/v4.4.217-rt193
     old: 0000000000000000000000000000000000000000
-    new: 0a1d67646d46c25e2f8eb5eebd655e6114bc1ded
-  - ref: refs/tags/v4.4.220-rt196-rebase
+    new: 8b415fb28b526c1bc97683dc3e9691095ab59cbd
+  - ref: refs/tags/v4.4.217-rt193-rebase
     old: 0000000000000000000000000000000000000000
-    new: a53d0a1997b77d80c451b910b3923dcafc362d83
+    new: fd567c5ead9747e158259efa6ba89dbcf695f277
+  - ref: refs/tags/v4.4.218-rt194
+    old: 0000000000000000000000000000000000000000
+    new: 72ca0fc7dd56d4ba57e7775073f119ec1dcedeef
+  - ref: refs/tags/v4.4.218-rt194-rebase
+    old: 0000000000000000000000000000000000000000
+    new: c3ba29e3e6b7cde91bf5f2bb3c594f483cb11fd8
+  - ref: refs/tags/v4.4.219-rt195
+    old: 0000000000000000000000000000000000000000
+    new: dcf4700a2454bae1532db764fe8a889945b587c2
+  - ref: refs/tags/v4.4.219-rt195-rebase
+    old: 0000000000000000000000000000000000000000
+    new: b991427caaf73186637e6955a3a90cff467501ca
