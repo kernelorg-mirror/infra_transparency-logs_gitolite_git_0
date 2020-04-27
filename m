@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 27 Apr 2020 06:55:10 -0000
-Message-Id: <160435831377.22617.15025390817010927697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 27 Apr 2020 07:10:20 -0000
+Message-Id: <160435831385.22617.16768744419416675401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: c3dc7597138308cc4bf7bd3bd440683bd355f821
-    new: 82c1852adff25aaf9500c9467bf4a8a1d40db275
-  - ref: refs/tags/v5.7-rc3
+  - ref: refs/heads/work.sysctl
     old: 0000000000000000000000000000000000000000
-    new: d0709bb6da2ab6d49b11643e98abdf79b1a2817f
+    new: 32927393dc1ccd60fb2bdc05b9e8e88753761469
