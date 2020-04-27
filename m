@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Mon, 27 Apr 2020 20:55:26 -0000
-Message-Id: <160435833225.22617.7792236649676054091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
+Date: Mon, 27 Apr 2020 21:04:18 -0000
+Message-Id: <160435833233.22617.12550345452588521289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf
 changes:
-  - ref: refs/tags/v4.4.220-rt197-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 507eb54ae9dd13be8b4b2e0fe64a263ac18a3abf
+  - ref: refs/heads/master
+    old: 52a90612fa6108d20cffd3cf6a2c228e2f3619f7
+    new: 18f02ad19e2c2a1d9e1d55a4e1c0cbf51419151c
