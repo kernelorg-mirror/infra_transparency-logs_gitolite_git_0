@@ -1,46 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Mon, 27 Apr 2020 15:32:48 -0000
-Message-Id: <160435832391.22617.4572586873854654856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 27 Apr 2020 15:38:37 -0000
+Message-Id: <160435832399.22617.214269356821831533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: f8788d86ab28f61f7b46eb6be375f8a726783636
-    new: 6a8b55ed4056ea5559ebe4f6a4b247f627870d4c
-  - ref: refs/heads/for-next/memory-hotremove
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/arm_sdei
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/amu
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/final-cap-helper
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/cpu_ops-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/misc
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/asm-annotations
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/asm-cleanups
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/kernel-ptrauth
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next/perf
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-5.8
+    old: dc234825997ec6ff05980ca9e2204f4ac3f8d695
+    new: bbb336f39efcb1b5498f65f59f9af5773ad6dc2b
