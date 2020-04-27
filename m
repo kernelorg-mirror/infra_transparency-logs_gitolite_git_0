@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Mon, 27 Apr 2020 10:15:55 -0000
-Message-Id: <160435831869.22617.14970637697525687528@gitolite.kernel.org>
+Date: Mon, 27 Apr 2020 10:15:58 -0000
+Message-Id: <160435831880.22617.6590197056399287670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/master
-    old: 26d2beaa77c29499dd17d5f86949a17707f3d087
-    new: 6abb16bef41e6b410969fad560a639bc3c3fb2d7
-  - ref: refs/heads/next
-    old: 33a8b496016f2e3c046f5bf289f7da9b3872a3ca
-    new: 3b00933301fc465d966fa1f83274dff95e82046a
-  - ref: refs/heads/renesas-arm-dt-for-v5.8
-    old: 124eb5dc4ca5f4beeef1c0f29f3a053a0d0f5e46
-    new: cf8ae446bbcbf5c48214eb7ddaa6ac6e12f4633d
+  - ref: refs/tags/renesas-devel-2020-04-27-v5.7-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 1f5c96da91ace01af8adf053a962ae2aec357c44
+  - ref: refs/tags/renesas-next-2020-04-27-v5.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 902e5a70e76dd991a041e7ea3ac3141ce93448b5
+  - ref: refs/tags/v5.7-rc3
+    old: 0000000000000000000000000000000000000000
+    new: d0709bb6da2ab6d49b11643e98abdf79b1a2817f
