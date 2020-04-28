@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Tue, 28 Apr 2020 18:47:51 -0000
-Message-Id: <160435834854.22617.7849062831811302859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 28 Apr 2020 19:06:07 -0000
+Message-Id: <160435834862.22617.16028578574639547626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-next
-    old: ddc1316e185f6ab4a74656b4879a15ec23cdec31
-    new: 9423f4e86fcd2268b941ba013515324366ae5c90
+  - ref: refs/heads/driver-core-testing
+    old: 96fa72ffb2155dba9ba8c5d282a1ff19ed32f177
+    new: 48ebea5026d692c5ab0a7d303f0fe1f8ba046e0f
