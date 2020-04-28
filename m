@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 28 Apr 2020 16:15:57 -0000
-Message-Id: <160435834555.22617.142699109989324723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Tue, 28 Apr 2020 16:16:56 -0000
+Message-Id: <160435834562.22617.8328338542804239184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/for-5.8
-    old: 48dd1a7938e37d6d6414a20266394f858b37f10a
-    new: f0ca7b249c7305c9b9781f7dbcb8d294e0086808
+  - ref: refs/heads/fixes
+    old: b9f960201249f20deea586b4ec814669b4c6b1c0
+    new: aa72f1d20ee973d68f26d46fce5e1cf6f9b7e1ca
