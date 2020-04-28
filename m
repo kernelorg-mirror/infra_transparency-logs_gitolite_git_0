@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Tue, 28 Apr 2020 01:18:23 -0000
-Message-Id: <160435833428.22617.14949763930528533278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 28 Apr 2020 02:15:17 -0000
+Message-Id: <160435833437.22617.15503595032673405588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/for-linus
-    old: 38347374ae3f1ec4df56dd688bd603a64e79a0ed
-    new: d5a5e5b5fa7b86c05bf073acc0ba98fa280174ec
-  - ref: refs/heads/master
-    old: 7842087b0196d674ed877d768de8f2a34d7fdc53
-    new: 9d17ad2369dcc9beda0785cf5960222dbdd6c9df
-  - ref: refs/heads/next
-    old: 7842087b0196d674ed877d768de8f2a34d7fdc53
-    new: 9d17ad2369dcc9beda0785cf5960222dbdd6c9df
+  - ref: refs/tags/mkp-scsi-fixes
+    old: 4c3d1478a229c43ab4a647e953c7ea88887440c4
+    new: 50a05def2cb90ec546d6a32acd8c1b93b50e74fd
