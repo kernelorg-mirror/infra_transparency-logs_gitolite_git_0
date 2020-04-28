@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Tue, 28 Apr 2020 19:55:53 -0000
-Message-Id: <160435835059.22617.11950518401216914860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Tue, 28 Apr 2020 20:01:26 -0000
+Message-Id: <160435835066.22617.10255444474026831148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/topic-zol-remove
-    old: dd3d8b7c069c13783b2ec9e54a63fd3adc24e53a
-    new: bc44856c00c323436192ecb07490d6dec95f9cc3
+  - ref: refs/heads/versatile-dts-next
+    old: 97e0bc44e9aa1b4c3cbf040989e4e07a5b779a96
+    new: d67ef24adf3c3fbaed62c31551d6e36f24fece16
