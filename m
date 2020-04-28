@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Tue, 28 Apr 2020 19:46:09 -0000
-Message-Id: <160435834987.22617.2344416889617916119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 28 Apr 2020 19:49:00 -0000
+Message-Id: <160435834994.22617.3469898484107342247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/objtool-ffunction-sections-loop
-    old: 0000000000000000000000000000000000000000
-    new: 378b51c9d9c894dc3294bc460b4b0869e950b7c5
+  - ref: refs/heads/master
+    old: b26d1e2b60284dc9f66ffad9ccd5c5da1100bb4b
+    new: a6bbdf2e750f245d219d39f3c3d06ace2c5871e6
