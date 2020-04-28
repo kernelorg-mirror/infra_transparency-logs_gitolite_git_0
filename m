@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
-Date: Tue, 28 Apr 2020 09:40:58 -0000
-Message-Id: <160435833866.22617.15541030288726842184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 28 Apr 2020 09:42:55 -0000
+Message-Id: <160435833874.22617.8509418068629826479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/pinctrl/samsung
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-next
-    old: b577a279914085c6b657c33e9f39ef56d96a3302
-    new: f354157a7d184db430c1a564c506434e33b1bec5
-  - ref: refs/heads/pinctrl-next
-    old: b577a279914085c6b657c33e9f39ef56d96a3302
-    new: f354157a7d184db430c1a564c506434e33b1bec5
+  - ref: refs/heads/master
+    old: 9ebf9a6de847e187b1cd1bc6e96c0a10711508ab
+    new: df03a8ae803beea4b22a407bb51aa77ed551eb55
