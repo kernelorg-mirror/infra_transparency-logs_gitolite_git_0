@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Tue, 28 Apr 2020 19:26:02 -0000
-Message-Id: <160435834909.22617.3032136299341925781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Tue, 28 Apr 2020 19:31:56 -0000
+Message-Id: <160435834916.22617.10308119638714425568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/for-next
-    old: ddd86c9534e186b4f043b7b828f984b90f9ff40a
-    new: 7c1c5e38fd31e89391211c0b3e5000666c7d6126
+  - ref: refs/heads/stable
+    old: 19f9a563b518c3754f646b7cb50337b8b087469d
+    new: 69585114bd6838c32e5cee462dc5386e70e51441
