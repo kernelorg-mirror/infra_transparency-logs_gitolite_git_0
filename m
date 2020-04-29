@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Wed, 29 Apr 2020 00:02:33 -0000
-Message-Id: <160435835281.22617.14195663627047283998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 29 Apr 2020 00:07:41 -0000
+Message-Id: <160435835290.22617.13970430484780254661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
   - ref: refs/heads/master
-    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-    new: 6a8b55ed4056ea5559ebe4f6a4b247f627870d4c
+    old: 44dd5efc97dae0dc09ea9316597826c8b0fd1578
+    new: 790ab249b55d75fdb427b92f81964cd7cb525eec
