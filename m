@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 30 Apr 2020 09:02:14 -0000
-Message-Id: <160435837644.22617.706004886355203294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Thu, 30 Apr 2020 09:10:12 -0000
+Message-Id: <160435837651.22617.10066664360237809607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: 76f969fe6ff149c7748894dcf881218f84873d67
-    new: 0d5260b66c5581c8a5855a5f49e298e48e8baf82
+  - ref: refs/heads/setns_pidfd
+    old: d8522db495cddb092534bf03fd1daa7812054376
+    new: 88857007504993c7d59bcb48cbf56219453413e7
