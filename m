@@ -1,58 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 30 Apr 2020 22:00:45 -0000
-Message-Id: <160435839517.22617.3119657991788370104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
+Date: Thu, 30 Apr 2020 22:04:01 -0000
+Message-Id: <160435839524.22617.8123326560335974241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: gustavoars
+repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
-  - ref: refs/tags/block-5.7-2020-04-09
-    old: 0000000000000000000000000000000000000000
-    new: 29f0e773a6b9d8f9d0534c5e5ea850d70c75a33f
-  - ref: refs/tags/block-5.7-2020-04-10
-    old: 0000000000000000000000000000000000000000
-    new: 755a7531ef9ce668017c3a68fe941b0704f87007
-  - ref: refs/tags/block-5.7-2020-04-17
-    old: 0000000000000000000000000000000000000000
-    new: 8572c190fbeb032bd3e6f3426f1ad6e68bce79fe
-  - ref: refs/tags/block-5.7-2020-04-24
-    old: 0000000000000000000000000000000000000000
-    new: 17aa7680c0f8005424927d7547b3748b0ef32b99
-  - ref: refs/tags/for-5.7/block-2020-03-29
-    old: 0000000000000000000000000000000000000000
-    new: 6287394d9d4281aeb843fb7c2a8a715ecc2ec298
-  - ref: refs/tags/for-5.7/dm-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: 831ef16d00dbc303be864ff40837f73899696f40
-  - ref: refs/tags/for-5.7/drivers-2020-03-29
-    old: 0000000000000000000000000000000000000000
-    new: fbdd33b02a999ce8881eadeaaa280f9e4d3f2eb7
-  - ref: refs/tags/for-5.7/io_uring-2020-03-29
-    old: 0000000000000000000000000000000000000000
-    new: f30fa1a35b76151aecfcaa651d2dc4eaf167d65c
-  - ref: refs/tags/for-5.7/libata-2020-03-29
-    old: 0000000000000000000000000000000000000000
-    new: afb63db3c9d395ed67596d25dad283bce25e4845
-  - ref: refs/tags/io_uring-5.7-2020-04-09
-    old: 0000000000000000000000000000000000000000
-    new: d29327b67ba576bff158bfc6f9db32eab9b4bd61
-  - ref: refs/tags/io_uring-5.7-2020-04-17
-    old: 0000000000000000000000000000000000000000
-    new: 8a2582d878bd2b8301faa4dd610dd700845e7f61
-  - ref: refs/tags/io_uring-5.7-2020-04-24
-    old: 0000000000000000000000000000000000000000
-    new: b02558dae3c104b9861d52d2302ad64745a561f9
-  - ref: refs/tags/libata-5.7-2020-04-09
-    old: 0000000000000000000000000000000000000000
-    new: 383873f5b32e5ba01ce213ca114be992b9ed38fc
-  - ref: refs/tags/libata-5.7-2020-04-17
-    old: 0000000000000000000000000000000000000000
-    new: 14dc5c2af87a75f188d79303f59da7dd2a4aca25
-  - ref: refs/tags/libata-5.7-2020-04-24
-    old: 0000000000000000000000000000000000000000
-    new: 7a0548f2d97016fee1b597d57ac104bd7c79d116
+  - ref: refs/heads/for-next/kspp
+    old: c298f72a534d7c3f8d6402a77cdc38f57314c666
+    new: f7e2b2478af237b3e88abab3ee0e2b163c624a68
