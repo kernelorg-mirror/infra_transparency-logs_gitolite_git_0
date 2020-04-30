@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Thu, 30 Apr 2020 14:19:41 -0000
-Message-Id: <160435838185.22617.7088580881799620016@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 30 Apr 2020 14:20:41 -0000
+Message-Id: <160435838196.22617.13549399037089188778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
+  - ref: refs/heads/i2c/for-next
+    old: d92067dace29fef52d51cfe7553c9e70c24c91aa
+    new: 38d357bdc5c61fd9bc58a8dbdcaafd1b9e319940
   - ref: refs/heads/master
-    old: 18f02ad19e2c2a1d9e1d55a4e1c0cbf51419151c
-    new: 7f645462ca01d01abb94d75e6768c8b3ed3a188b
+    old: 6a8b55ed4056ea5559ebe4f6a4b247f627870d4c
+    new: 1d2cc5ac6f6668cc15216d51051103c61467d7e8
