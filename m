@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 01 May 2020 02:18:10 -0000
-Message-Id: <160435841251.22617.719322481358240981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 01 May 2020 02:50:01 -0000
+Message-Id: <160435841258.22617.8199967613367505853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-next
-    old: 78fb6bd02578eb1d527e5a49d1c1bc3c0f9ac836
-    new: bd4a4179ed42e34107ce202ab4893eaf851fc7fd
+  - ref: refs/heads/master
+    old: 1d2cc5ac6f6668cc15216d51051103c61467d7e8
+    new: c45e8bccecaf633480d378daff11e122dfd5e96d
