@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Fri, 01 May 2020 04:45:28 -0000
-Message-Id: <160435841477.22617.2505641588996449088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 01 May 2020 04:50:02 -0000
+Message-Id: <160435841485.22617.6807182941008327585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/master
-    old: ab51cac00ef2859f20a73d33a53f3a8987b65e11
-    new: 6a8b55ed4056ea5559ebe4f6a4b247f627870d4c
+  - ref: refs/heads/io_uring-5.7
+    old: 76444f0083e2a2b098eeedb9de2ee6e57a16cc58
+    new: 33176e2d7fe4804a75d7d08bdbc777845d9ae9e3
