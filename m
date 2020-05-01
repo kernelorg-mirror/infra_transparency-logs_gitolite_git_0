@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Fri, 01 May 2020 16:54:21 -0000
-Message-Id: <160435842183.22617.13697529548833862531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Fri, 01 May 2020 17:13:07 -0000
+Message-Id: <160435842194.22617.9977664342402069896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/master
-    old: 7711b06b6b05761172d45a984399b890d708fd32
-    new: 57b02108af020707aba9adc85e5983d10eb2360e
+  - ref: refs/heads/for-next
+    old: 97ed79f4931964069fc3be7ae5122c3026273f9e
+    new: e83a2e443468664af5421ef5a3499980a4493248
