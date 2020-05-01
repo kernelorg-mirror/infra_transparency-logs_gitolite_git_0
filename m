@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux-compat
-Date: Fri, 01 May 2020 08:39:28 -0000
-Message-Id: <160435841687.22617.6324329690694474941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 01 May 2020 08:56:55 -0000
+Message-Id: <160435841697.22617.12007738718390803992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux-compat
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 7b513c499d83f5f31045c587fa78c935804547c6
-    new: 0e5da602f919e6c2431840aa3db2631f79ac238b
+  - ref: refs/heads/kvm-arm64/fixes-5.7-2
+    old: a6cc1be1983046ce6452cc86cf8d4b41b914dbe8
+    new: 0225fd5e0a6a32af7af0aefac45c8ebf19dc5183
