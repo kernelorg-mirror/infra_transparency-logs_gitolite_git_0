@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Fri, 01 May 2020 12:25:01 -0000
-Message-Id: <160435841855.22617.15831799173942622585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Fri, 01 May 2020 12:35:25 -0000
+Message-Id: <160435841862.22617.13412688770427121284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/dm-zoned.v4
-    old: 9f8e2bfc1f9ea7c6f18fc74c4174bb23600f2af4
-    new: 430015e986352ba283b873e832f0d94cdfc099ce
+  - ref: refs/heads/for-next
+    old: 0edb259c98fcffef6916503282eb6e3133878b9a
+    new: 32a86efce3aa00d2665883002e43db0ff72816e7
