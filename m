@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Fri, 01 May 2020 12:35:25 -0000
-Message-Id: <160435841862.22617.13412688770427121284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Fri, 01 May 2020 12:36:55 -0000
+Message-Id: <160435841868.22617.1505818857553939041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/for-next
-    old: 0edb259c98fcffef6916503282eb6e3133878b9a
-    new: 32a86efce3aa00d2665883002e43db0ff72816e7
+  - ref: refs/heads/iommu/fixes
+    old: c6f4ebdeba4cff590594df931ff1ee610c426431
+    new: b52649aee6243ea661905bdc5fbe28cc5f6dec76
+  - ref: refs/heads/next
+    old: ff68eb23308e6538ec7864c83d39540f423bbe90
+    new: b52649aee6243ea661905bdc5fbe28cc5f6dec76
