@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 01 May 2020 13:50:01 -0000
-Message-Id: <160435841994.22617.9957990367812092451@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Fri, 01 May 2020 14:48:17 -0000
+Message-Id: <160435842000.22617.8945815619408413062@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
   - ref: refs/heads/for-next
-    old: 95f78d19c346dda496656cae5eb8149e369817fa
-    new: 22118003f90fcceba8b4cd021298e72dbf076fbf
-  - ref: refs/heads/io_uring-5.7
-    old: 33176e2d7fe4804a75d7d08bdbc777845d9ae9e3
-    new: 3fd44c86711f71156b586c22b0495c58f69358bb
+    old: b0e4aa97ea4b58881b85697a6f5628d1839d8e59
+    new: 97ed79f4931964069fc3be7ae5122c3026273f9e
