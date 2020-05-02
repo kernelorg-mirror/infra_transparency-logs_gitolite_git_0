@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sat, 02 May 2020 06:06:19 -0000
-Message-Id: <160435842884.22617.15519136662067845114@gitolite.kernel.org>
+Date: Sat, 02 May 2020 06:06:28 -0000
+Message-Id: <160435842895.22617.16621187212180489826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/wip-crypto-testmgr-check-src
-    old: 0000000000000000000000000000000000000000
-    new: 4ec63b184cafdc50a1e9672850dc52b411a5457b
+  - ref: refs/heads/wip-testmgr-check-src
+    old: c447132757b8409239f7898a17b98a96bbcc2aba
+    new: 0000000000000000000000000000000000000000
