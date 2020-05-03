@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Sun, 03 May 2020 09:47:51 -0000
-Message-Id: <160435843802.22617.3943642155145843359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 03 May 2020 11:21:51 -0000
+Message-Id: <160435843813.22617.8657411059712992518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/pt-cleanups/pXd-consolidation
-    old: 0000000000000000000000000000000000000000
-    new: 3938b8b12f4104fa561dc8148c4547d315af3893
+  - ref: refs/heads/master
+    old: a71b0152cb71f999906f950665640124fa5243df
+    new: feac378e7dc3f76bd27f813d2b06f44f4325d4e8
