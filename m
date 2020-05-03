@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/deps
-Date: Sun, 03 May 2020 13:11:25 -0000
-Message-Id: <160435843849.22617.4282466168939196136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sun, 03 May 2020 13:31:44 -0000
+Message-Id: <160435843857.22617.9855514998456630972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/deps
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 7c2d0d04b9adce60ff2a7a1cec8edd679546fdd3
-    new: 0921d721cf0766105334de140ba0a78ca1147931
+  - ref: refs/heads/work.epoll
+    old: 0000000000000000000000000000000000000000
+    new: a6515b3a741094963bb3da56f4af989ab29029f5
