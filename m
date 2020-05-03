@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Sun, 03 May 2020 00:18:47 -0000
-Message-Id: <160435843723.22617.16564671822102113876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Sun, 03 May 2020 02:06:46 -0000
+Message-Id: <160435843729.22617.7616619376769159560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 21d4cdf8b3c4352c38a36acee4c5bdc44cf5a1bc
-    new: 1d7a7128a2e9e1f137c99b0a44e94d70a77343e3
+  - ref: refs/heads/mlx5-next
+    old: 2dc8b5246d2c94f732c02e7a688d8a9c0c65361f
+    new: 78cf56d8729edb2f66152b6982664c3b3a4ffcbb
