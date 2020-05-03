@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Sun, 03 May 2020 00:16:11 -0000
-Message-Id: <160435843712.22617.8375069942533236083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Sun, 03 May 2020 00:18:47 -0000
+Message-Id: <160435843723.22617.16564671822102113876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/master
-    old: cbca9abc73acf779a3110baa0d3c66960951b1fa
-    new: d10409db4cda0ab56d500de5658b9c6851301c2a
+  - ref: refs/heads/for-next
+    old: 21d4cdf8b3c4352c38a36acee4c5bdc44cf5a1bc
+    new: 1d7a7128a2e9e1f137c99b0a44e94d70a77343e3
