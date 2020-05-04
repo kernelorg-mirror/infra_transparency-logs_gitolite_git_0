@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 04 May 2020 09:10:50 -0000
-Message-Id: <160435844794.22617.1977500936645331841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 04 May 2020 09:10:52 -0000
+Message-Id: <160435844801.22617.6047486036417435490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/next
-    old: 055042bedd4e0af8186266b189b81e73e708b82b
-    new: ac1261b64d4a1a1b6d90f303bd2fbf2680f32688
+  - ref: refs/heads/for-next
+    old: 68c391e9f66b993d8a93b5b0fccee9af6a9cc360
+    new: 50b95b609e2dd7552ebd007e5fd2a2dc820ae534
+  - ref: refs/heads/v5.8-armsoc/dts64
+    old: de70083cbaabb86c282f421b070b041236ba6f4b
+    new: baf540db599c33cd7ef06052f67495a205bd3aa6
