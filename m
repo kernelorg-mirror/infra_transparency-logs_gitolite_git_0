@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Mon, 04 May 2020 22:14:30 -0000
-Message-Id: <160435846688.22617.6380435690177992749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Mon, 04 May 2020 22:17:53 -0000
+Message-Id: <160435846698.22617.16513415830051747950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 4f8a21a6a9335fdf0952af3cadfa88c33dddacd6
-    new: 1e189f267015a098bdcb82cc652d13fbf2203fa0
+  - ref: refs/heads/stable
+    old: 14e360e211e2415ba2fd8672040316f7fb7c6fa6
+    new: 51e13634f5ae8826b9741f0244cbdee2154155e4
