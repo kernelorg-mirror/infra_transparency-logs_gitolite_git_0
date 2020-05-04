@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
-Date: Mon, 04 May 2020 11:41:00 -0000
-Message-Id: <160435845086.22617.16834766622458815492@gitolite.kernel.org>
+Date: Mon, 04 May 2020 11:41:32 -0000
+Message-Id: <160435845097.22617.7458120909519898193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: jfern
 repo: pub/scm/linux/kernel/git/jfern/linux
 changes:
-  - ref: refs/tags/rcu-dont-scan-idle-task
+  - ref: refs/tags/rcu-dynticks-may4-rebased
     old: 0000000000000000000000000000000000000000
-    new: 703f13b98a950b55e69045659dd4259c5ee51fab
-  - ref: refs/tags/rcu-dont-call-task-exit-task-rcu
-    old: 0000000000000000000000000000000000000000
-    new: b3ac57eb37b34bd1dfe89dcf491d0b49e4221c3b
+    new: e0162a67b0f654bc2d5f192d865c56ec6872c9d0
