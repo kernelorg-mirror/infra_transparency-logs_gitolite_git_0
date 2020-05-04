@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
-Date: Mon, 04 May 2020 20:42:06 -0000
-Message-Id: <160435846396.22617.10203613293097673738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/trace-cmd/trace-cmd
+Date: Mon, 04 May 2020 20:44:21 -0000
+Message-Id: <160435846407.22617.14845329530563004467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/devel
+user: rostedt
+repo: pub/scm/utils/trace-cmd/trace-cmd
 changes:
-  - ref: refs/heads/x86/entry
-    old: 541826c5796f8c00230e400f1c4e0dc2849d17bc
-    new: c52f46f16c0d414c7a2653042aacaa8a6f459c84
+  - ref: refs/heads/master
+    old: e36f7f66ad3dd51ea5a5e3dd18c8f63f33155bc1
+    new: b8172596bb4084359d1887529ac5afc8bb39900d
