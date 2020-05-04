@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 04 May 2020 09:10:52 -0000
-Message-Id: <160435844801.22617.6047486036417435490@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 04 May 2020 09:12:09 -0000
+Message-Id: <160435844809.22617.1153915636507927946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 68c391e9f66b993d8a93b5b0fccee9af6a9cc360
-    new: 50b95b609e2dd7552ebd007e5fd2a2dc820ae534
-  - ref: refs/heads/v5.8-armsoc/dts64
-    old: de70083cbaabb86c282f421b070b041236ba6f4b
-    new: baf540db599c33cd7ef06052f67495a205bd3aa6
+  - ref: refs/heads/master
+    old: 9c35677b50bec59d675b2e7ce9ed6df3dd8e2cef
+    new: 3fd3983ee55e4451bed0b496e20fb6866365a3bb
