@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Mon, 04 May 2020 21:54:11 -0000
-Message-Id: <160435846629.22617.11847361802350876553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Mon, 04 May 2020 21:54:45 -0000
+Message-Id: <160435846637.22617.12754187144980282815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/tags/v4.19.120-1
-    old: 0000000000000000000000000000000000000000
-    new: 61a4e9460844d894f07bd89af2ab3f3f29a850d5
+  - ref: refs/heads/master
+    old: 76417829245d1ff11b8d9027d2ec1f652a583786
+    new: 3f2c84c2a2b716da36c01c609b6e594030ebc3e3
