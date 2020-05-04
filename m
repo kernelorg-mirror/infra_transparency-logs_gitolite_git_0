@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Mon, 04 May 2020 12:25:54 -0000
-Message-Id: <160435845154.22617.1646109995555002812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 04 May 2020 12:27:06 -0000
+Message-Id: <160435845161.22617.119079180232359468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/next
-    old: 45591da765885f7320a111d290b3a28a23eed359
-    new: 827216cbb2a071b02346d4ffbcbd78ffe4224e71
+  - ref: refs/heads/for-5.7
+    old: 49c22696348d6e7c8a2ecfd7e60fddfe188ded82
+    new: 454b3766de45f8508b343e509fdde959b4ff289c
