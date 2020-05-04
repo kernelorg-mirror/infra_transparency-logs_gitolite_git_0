@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 04 May 2020 08:56:18 -0000
-Message-Id: <160435844732.22617.585454966302307872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 04 May 2020 08:59:33 -0000
+Message-Id: <160435844738.22617.3624029795575076853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/fixes
-    old: 3d1fc455a59b652a1d429825123e4c8153b7c576
-    new: 4f302642b70c1348773fe7e3ded9fc315fa92990
-  - ref: refs/heads/next
-    old: 00dc22e626f9a1da676a96018fb48061058627a7
-    new: bd96f1b2f43a39310cc576bb4faf2ea24317a4c9
+  - ref: refs/heads/master
+    old: ddc38f1190c250b1418384c8471f1e65907ece1c
+    new: 8908a2d6a325085a2622427847f4f0b015c5bc70
+  - ref: refs/tags/ath-202005040856
+    old: 0000000000000000000000000000000000000000
+    new: 8908a2d6a325085a2622427847f4f0b015c5bc70
