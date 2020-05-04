@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 04 May 2020 23:22:12 -0000
-Message-Id: <160435846809.22617.17448827829210386836@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 04 May 2020 23:24:20 -0000
+Message-Id: <160435846819.22617.3741774897872566716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/f31
-    old: 6096c99eeda2231d19ddd58fa2159ba670ea34df
-    new: 662b93129691cbd401373947f611a72fa064c9c0
-  - ref: refs/tags/kernel-5.6.10-200.fc31
-    old: 0000000000000000000000000000000000000000
-    new: 662b93129691cbd401373947f611a72fa064c9c0
+  - ref: refs/heads/master
+    old: 00f8a3f1e3593baf20643daa4cc02e377e3d8f15
+    new: 286b99fb6beef37ad4bdefa64a229352d5fabc43
