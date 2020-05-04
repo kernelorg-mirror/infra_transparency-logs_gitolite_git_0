@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 04 May 2020 14:17:35 -0000
-Message-Id: <160435845439.22617.2759976724865500522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 04 May 2020 14:27:24 -0000
+Message-Id: <160435845447.22617.5332992384065269496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/setns_pidfd
-    old: 1a82a440b6226ebdf4fc6cdc5a8b3a88e5abf899
-    new: 3712f65cad0974e371baf695c24ed03313ce29c1
+  - ref: refs/tags/for_autotest
+    old: 569466cb1759159a0dae96381f27d012046d1aa1
+    new: 4f51700a85d13266ed66d441876fc9443e235705
+  - ref: refs/tags/for_autotest_next
+    old: 569466cb1759159a0dae96381f27d012046d1aa1
+    new: 4f51700a85d13266ed66d441876fc9443e235705
+  - ref: refs/tags/for_upstream
+    old: 569466cb1759159a0dae96381f27d012046d1aa1
+    new: 4f51700a85d13266ed66d441876fc9443e235705
