@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
-Date: Mon, 04 May 2020 22:24:59 -0000
-Message-Id: <160435846729.22617.14969932772374361395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 04 May 2020 22:31:40 -0000
+Message-Id: <160435846740.22617.16088572879267450578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
   - ref: refs/heads/master
-    old: 42c139d03a9accb4cdb439cf6af3b60114413571
-    new: 1307235ee7aa7c4e91b5c9ca8b6ab1036a6f4c9b
-  - ref: refs/tags/v5.2.39
-    old: 0000000000000000000000000000000000000000
-    new: 1307235ee7aa7c4e91b5c9ca8b6ab1036a6f4c9b
+    old: d917b4a9d323cb75d887dac094d11565fa2425df
+    new: 3ed95593b5463a8ae86ebcec67af93a47469ee86
