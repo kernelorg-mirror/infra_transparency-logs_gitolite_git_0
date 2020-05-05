@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Tue, 05 May 2020 02:58:34 -0000
-Message-Id: <160435846973.22617.10534433853395936963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Tue, 05 May 2020 03:22:01 -0000
+Message-Id: <160435846980.22617.1387007788498636560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 changes:
-  - ref: refs/heads/testing
-    old: b870ce03d9d9f94d0aee869a812e3b3c5a7e8423
-    new: 1cf8e579e673d71606d8bf25fb24438181007eda
+  - ref: refs/heads/next
+    old: f8dd5b44f2f1151db8bc0d077e57edb1f65da4f9
+    new: f48f4fd9fefb1e3a2f6bc249aef88f951be58e17
