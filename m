@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 05 May 2020 18:29:14 -0000
-Message-Id: <160435848550.22617.432791484575450399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 05 May 2020 18:40:34 -0000
+Message-Id: <160435848561.22617.2331473493032001873@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 1f4c797b748cd09e0efc8c7098de48c9baa6e026
-    new: cfc831e37cff985693a6bd5d9cce5a98ade7473f
+  - ref: refs/heads/master
+    old: 354d86141796a45e9c57c13d66bf2294d4c0d8e7
+    new: 3e1853e4e1137ba0a4d314521d153852dbf4aff5
