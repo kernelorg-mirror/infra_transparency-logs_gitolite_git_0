@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Tue, 05 May 2020 09:06:44 -0000
-Message-Id: <160435847350.22617.5729385598348864618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 05 May 2020 09:15:16 -0000
+Message-Id: <160435847358.22617.5394845855720962477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/next
-    old: ac1261b64d4a1a1b6d90f303bd2fbf2680f32688
-    new: 0b8d9fc9953fde4ea3eb3191d986ca2d01eb783c
+  - ref: refs/heads/master
+    old: 2a173ec993baa6a97e7b0fb89240200a88d90746
+    new: 5615e74f48dcc982655543e979b6c3f3f877e6f6
