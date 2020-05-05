@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Tue, 05 May 2020 07:59:13 -0000
-Message-Id: <160435847249.22617.11537919759116674220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 05 May 2020 08:00:00 -0000
+Message-Id: <160435847256.22617.15329153328217540604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-devel
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/renesas-arm-dt-for-v5.8
-    old: 727f9cb4eb753ff60fe94da26603f677663430ca
-    new: 48ad3c4a334ad1e583f5159f43c3623ecaffc9f9
+  - ref: refs/heads/sh-pfc
+    old: 41fe32ecc7aff4527a4ee477870d9b1164be95a4
+    new: b0bee6e883181aa874af72b66e6008302e070b1c
+  - ref: refs/heads/sh-pfc-for-v5.8
+    old: 41fe32ecc7aff4527a4ee477870d9b1164be95a4
+    new: b0bee6e883181aa874af72b66e6008302e070b1c
