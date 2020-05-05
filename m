@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 05 May 2020 00:00:48 -0000
-Message-Id: <160435846845.22617.14933801065640061315@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Tue, 05 May 2020 00:04:16 -0000
+Message-Id: <160435846856.22617.6707866993883849221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/master
-    old: 5ef58e29078261ef5195c7fee74768546b863182
-    new: 9851a0dee7c28514f149f7e4f60ec1b06286cc1b
+  - ref: refs/heads/jd/shorter-socket-lock
+    old: 0000000000000000000000000000000000000000
+    new: 9dedf50dd0929207b5239488caaea0403089effe
