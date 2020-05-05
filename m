@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Tue, 05 May 2020 23:43:23 -0000
-Message-Id: <160435849124.22617.16521008537069341367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 05 May 2020 23:51:29 -0000
+Message-Id: <160435849132.22617.9037015458347026543@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/fixes
-    old: d6d5161280b3d57163f5310f0a0007cdeb729984
-    new: 12fdf6c4bfaa0b3718b4bc9badf77c357716a903
+  - ref: refs/tags/v5.7-rockchip-clk-fixes1
+    old: 0000000000000000000000000000000000000000
+    new: 0d611455b20dd8ec15ed0ae9163d6124180faeba
