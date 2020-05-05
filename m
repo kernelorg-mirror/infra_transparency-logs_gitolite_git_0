@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Tue, 05 May 2020 05:03:48 -0000
-Message-Id: <160435847021.22617.202820770204736009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 05 May 2020 05:10:10 -0000
+Message-Id: <160435847032.22617.13088130942697308517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/tags/v5.7-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a288422dfe80c0cd6612c9057f64242c6e0b7511
+  - ref: refs/tags/mkp-scsi-queue
+    old: fd4c980bc4b01f1f8d6f86a673acf8a73760a106
+    new: 580202d3afca6b7eacf57955ddf29c5a18456f97
