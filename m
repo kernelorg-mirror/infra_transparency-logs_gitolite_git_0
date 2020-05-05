@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 05 May 2020 07:55:29 -0000
-Message-Id: <160435847212.22617.8542843173683092101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Tue, 05 May 2020 07:55:56 -0000
+Message-Id: <160435847219.22617.10372377123012107193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/fixes
-    old: a7b778357ca48df71bbaad6612beaca30bd96e54
-    new: 3c1b14c147ebadd4f7ca3b519202dc5d580b971d
+  - ref: refs/heads/for-next
+    old: 555cbc753ca9b5aca547551e0712869285d6acbe
+    new: 03661ed0c49abd4b28c672e756fd6800028a35a7
+  - ref: refs/heads/for-5.8/intel-ish
+    old: 0000000000000000000000000000000000000000
+    new: 0b66fb3e6b7a53688f8e20945ac78cd3d832c65f
