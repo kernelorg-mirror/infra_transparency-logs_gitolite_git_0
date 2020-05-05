@@ -1,55 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
-Date: Tue, 05 May 2020 14:02:09 -0000
-Message-Id: <160435847820.22617.17060658728653654068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 05 May 2020 14:08:07 -0000
+Message-Id: <160435847826.22617.1943124046704400192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/devel
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/entry-base
-    old: 0000000000000000000000000000000000000000
-    new: e9ca1ad4f9e5825c603739d077ffcdda15ea3a90
-  - ref: refs/tags/entry-v4-part1
-    old: 0000000000000000000000000000000000000000
-    new: 14cb1a357994bf9d8624928dd116936ad2a25503
-  - ref: refs/tags/entry-v4-part2
-    old: 0000000000000000000000000000000000000000
-    new: 9af88b627a655cbaf28b9a6ca7a19687fd147053
-  - ref: refs/tags/entry-v4-part3
-    old: 0000000000000000000000000000000000000000
-    new: 4b8dc8cb0bd528426cff1c3259b618bb7c2d189a
-  - ref: refs/tags/entry-v4-part4
-    old: 0000000000000000000000000000000000000000
-    new: 14b8ec757f473746230c5091f4600d105da23aa0
-  - ref: refs/tags/entry-v4-part5
-    old: 0000000000000000000000000000000000000000
-    new: a8fe2454835a7edd46f725735a6f1ea2e1de48c5
-  - ref: refs/tags/v5.6
-    old: 0000000000000000000000000000000000000000
-    new: 0ad2c0e5fc7bd5c5a60f88be1174271410254e32
-  - ref: refs/tags/v5.6-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 2d43e16f5cfa0628825a884f732e18b2e789262c
-  - ref: refs/tags/v5.6-rc5
-    old: 0000000000000000000000000000000000000000
-    new: f63824d61a49150788a0cc3f8376b48d717bed3e
-  - ref: refs/tags/v5.6-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 5ec385dc02674cffa933f3f4ede6b060f085e273
-  - ref: refs/tags/v5.6-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 94a1322324e41cee460d20c465f712a4fe8f436a
-  - ref: refs/tags/v5.7-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 424aeb7bac4af3be0964d0b578a385efb0b82930
-  - ref: refs/tags/v5.7-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a288422dfe80c0cd6612c9057f64242c6e0b7511
-  - ref: refs/tags/v5.7-rc3
-    old: 0000000000000000000000000000000000000000
-    new: d0709bb6da2ab6d49b11643e98abdf79b1a2817f
+  - ref: refs/heads/for-5.8
+    old: e37687c98ab9ee5872e672b81c44932cf5356d58
+    new: c48e0c533e72ca264ac914addccab8a328806ed3
