@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 05 May 2020 08:23:24 -0000
-Message-Id: <160435847290.22617.4355525811599361990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Tue, 05 May 2020 08:27:00 -0000
+Message-Id: <160435847298.22617.8177061196175613993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: fd54f1400bc0c25c36a4d49f2ed29823cb05ad43
-    new: fcdd941246be0d42ae664662d194f9ee21ae3640
+  - ref: refs/heads/net-next
+    old: 27f7823f6f70ad3337d752ae08ae4baf48569946
+    new: 3949952694db97321e66e47206f2159f56c6147b
