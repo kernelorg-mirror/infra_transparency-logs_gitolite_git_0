@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 05 May 2020 19:50:02 -0000
-Message-Id: <160435848745.22617.13559895685151802387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Tue, 05 May 2020 19:55:25 -0000
+Message-Id: <160435848756.22617.7348216294493662823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/io_uring-5.7
-    old: 2fb3e82284fca40afbde5351907f0a5b3be717f9
-    new: 7f13657d141346125f4d0bb93eab4777f40c406e
+  - ref: refs/heads/queue-rc
+    old: d10321f2394c03fb503e38c93adcef95a3b48d5c
+    new: c02c6004a2166cc189cee7be3f9b253ad61bf0cd
