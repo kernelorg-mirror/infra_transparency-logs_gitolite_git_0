@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Tue, 05 May 2020 09:49:02 -0000
-Message-Id: <160435847385.22617.2909248620163556967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Tue, 05 May 2020 09:56:26 -0000
+Message-Id: <160435847395.22617.6793179889020421673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/for-viro
-    old: 231acc72565c77729e137cc456e8bef2a032f96b
-    new: a845fd1410598b9f3d01302b5e92db189b042df2
+  - ref: refs/heads/pci/dwc
+    old: 0000000000000000000000000000000000000000
+    new: bf7116204657cabf6f74b5ade32424d04f480338
