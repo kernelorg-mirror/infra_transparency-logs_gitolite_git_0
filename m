@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Tue, 05 May 2020 17:34:05 -0000
-Message-Id: <160435848466.22617.16525356788442112894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 05 May 2020 17:59:51 -0000
+Message-Id: <160435848476.22617.11907958336341368141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: 0501fe734fd75ed93b3417266127bfc37b07459b
-    new: 0ecb90b33c4f4c20b859b1f1245b65e36e963cff
+  - ref: refs/heads/omap-for-v5.8/dt-timer
+    old: 0000000000000000000000000000000000000000
+    new: ac819eda7cc96656df50897848ffe5dfe9a3cb7c
