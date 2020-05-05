@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Tue, 05 May 2020 07:44:21 -0000
-Message-Id: <160435847192.22617.1627224388511272126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Tue, 05 May 2020 07:50:27 -0000
+Message-Id: <160435847198.22617.14972308522636458908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/for-next
-    old: de285b938cf330b30acfdb037d14018d38292c3e
-    new: fa4c8ec6feaa3237f5d44cb8c6d0aa0dff6e1bcc
+  - ref: refs/heads/master
+    old: c101e9bbce4ae2947b35a660f17d617fc3827595
+    new: 47cf1b422e6093aee2a3e55d5e162112a2c69870
