@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/rtc-tools
-Date: Tue, 05 May 2020 20:10:47 -0000
-Message-Id: <160435848788.22617.14817421794416158040@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Tue, 05 May 2020 20:16:16 -0000
+Message-Id: <160435848798.22617.2555182240282816740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/rtc-tools
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
   - ref: refs/heads/master
-    old: 440f08b49b14e475faea3f6d54a01bc837e97a6b
-    new: d3f6e86ccdda179fb3ea1b82f962f435148599d1
+    old: b38eb47f48d0133298f3d12be3960be2632e8f70
+    new: 9ea833022b5c887a242c0e3567f540c91f8611e6
