@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Wed, 06 May 2020 02:10:59 -0000
-Message-Id: <160435849240.22617.6244863052018068555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Wed, 06 May 2020 02:17:32 -0000
+Message-Id: <160435849248.22617.8125910496852502682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/for-linus
-    old: 5caab2da63207d6d631007f592f5219459e3454d
-    new: 9747070c11d6ae021ed7a8e96e2950ed46cd53a9
+  - ref: refs/heads/ci-for-usb-stable
+    old: 7cbf3dd3139ab4683d9cffe9d6972a1dbe3ecaa6
+    new: b3f3736ac305dd0affe6570d3f3c86ab598fb584
