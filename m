@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 06 May 2020 19:25:02 -0000
-Message-Id: <160435850429.22617.12234954903926366999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/docsko/korg
+Date: Wed, 06 May 2020 19:27:42 -0000
+Message-Id: <160435850439.22617.7756153093462756199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: mricon
+repo: pub/scm/docs/docsko/korg
 changes:
   - ref: refs/heads/master
-    old: 533b8745903d495f44a4cabba047a779f41b9be9
-    new: 2e345a10590231533765dad248d7f82dfdb950df
-  - ref: refs/merge-requests/89/head
-    old: 0000000000000000000000000000000000000000
-    new: 0bcb1f1af3eeb17c150090b25c3f90e28c36a8aa
-  - ref: refs/merge-requests/89/merge
-    old: 0000000000000000000000000000000000000000
-    new: 856cb64bd729593ad5558146495b57a636427322
+    old: 70b4d6ebf81aedee7cb04ab23aa20ff7b1ab6fa5
+    new: ccd47730cc5facead380de19d813df2ba9ce65ac
