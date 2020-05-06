@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Wed, 06 May 2020 09:37:26 -0000
-Message-Id: <160435849626.22617.14414027502390661267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Wed, 06 May 2020 09:39:04 -0000
+Message-Id: <160435849633.22617.1880362665353549682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/next
-    old: 0b8d9fc9953fde4ea3eb3191d986ca2d01eb783c
-    new: 4026229934f6ca0cb44af7b9df00e647b2f1f787
-  - ref: refs/tags/efi-next
-    old: 876276edb36470edd5c449ac2d23afad970d91b2
-    new: 8240e9b8004f053bb3cca35a3ba5d26860fd9775
+  - ref: refs/heads/kasan
+    old: ec7c3e0a5840add09caa03306f009070e1d1243a
+    new: be5e8ade85ef2b31b199c647e3ab9f474f0e41af
