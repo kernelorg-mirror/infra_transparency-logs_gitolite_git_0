@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Wed, 06 May 2020 08:14:26 -0000
-Message-Id: <160435849510.22617.7198717945816114994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Wed, 06 May 2020 08:15:28 -0000
+Message-Id: <160435849517.22617.10677526835812628179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/topic-zol-remove
-    old: 6f8d0b36083cfb25beed3a8972c58237b83f45e5
-    new: badcdcd78d112893d6b0c46ef18a7354f22afc4f
+  - ref: refs/heads/rdma-next
+    old: dc454e06fdc86bb23e6208ba94b5791f9eda9962
+    new: 6f09e979a1784ac86d3cdac1749d13864d26331f
+  - ref: refs/heads/testing/rdma-next
+    old: a7c448788e5de8f9263168b2c431bf4157e4b906
+    new: 6fefdf5b6b3303c41c2b6d64ca2da02d0bd16c11
