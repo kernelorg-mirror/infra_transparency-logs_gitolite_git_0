@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Wed, 06 May 2020 00:02:24 -0000
-Message-Id: <160435849159.22617.5821938789225303200@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Wed, 06 May 2020 00:22:20 -0000
+Message-Id: <160435849166.22617.11463482501748707540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 88b4194f5c9c6e0c34caae1f4dcd7fb7c851f178
-    new: 73cb8e2a5863ccc5215660f5123db621bd57dff7
+  - ref: refs/heads/mediatek-drm-next
+    old: b4a5a7ef8e035267f6aa3e5110110a2c8d1fe8d7
+    new: a086a24f37e4e9fddbb17b55d864e40603cb4270
