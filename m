@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 06 May 2020 06:20:44 -0000
-Message-Id: <160435849415.22617.14299119049599032831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 06 May 2020 06:21:12 -0000
+Message-Id: <160435849423.22617.8950344022431880325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/queue/5.4
-    old: e08d04118b7f3a4151b3e50eb0a285ff7f9715d0
-    new: ca4967a35bbd51b30988e61303d5ecda28bfe42c
-  - ref: refs/heads/queue/5.6
-    old: c8db2ce1ac34e36cee6ab9e4edb7f3850bd17f43
-    new: d1e0072365f73af38e12cfe4bcf8cc7e53ff6f49
+  - ref: refs/heads/staging-next
+    old: d97a9d7aea04574959178557fa4c34efed64655a
+    new: 2e11cc1ab790ccbc7c7f6ed74c0f40b85c561dc7
