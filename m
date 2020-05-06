@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 06 May 2020 16:34:00 -0000
-Message-Id: <160435850226.22617.14511107893943889991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 06 May 2020 16:42:15 -0000
+Message-Id: <160435850237.22617.11214110403611115325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/next
-    old: 072381677d656c03fdb3a8060a9f262b325bfa2b
-    new: 250815b08bc545cb97d66c6df45a408282324417
+  - ref: refs/heads/queue
+    old: 26f942a70f9aac1542440cf95e92f22dce536163
+    new: 4bde9b8ce2a8391e5e3320ead6ea57addb4f5614
