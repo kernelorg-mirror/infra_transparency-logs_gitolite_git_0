@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 06 May 2020 13:15:08 -0000
-Message-Id: <160435849905.22617.15906887778924109573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 06 May 2020 13:18:42 -0000
+Message-Id: <160435849916.22617.18331708020859598998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 0d855a83095adc953cc9a0df8998a2f916242695
-    new: f708d71aef7d6fe5a8ab530b5c3e8864b84d906f
+  - ref: refs/heads/bpf/d_path
+    old: 0000000000000000000000000000000000000000
+    new: ed858d0ed554e5ef163a35fc9adfe3fe34505aff
