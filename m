@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Wed, 06 May 2020 14:35:27 -0000
-Message-Id: <160435850058.22617.13711231830748514463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Wed, 06 May 2020 14:44:17 -0000
+Message-Id: <160435850066.22617.13608146109661509589@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/dev
-    old: 58a1c829bd7b26765aaf65eafa88a29bc82bbf18
-    new: a4f426eb805e219c172059541990c416ea17b6e7
+  - ref: refs/tags/usb-serial-5.7-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 9dd7749b8e12b624d12044309e864f69fe2f1ea4
