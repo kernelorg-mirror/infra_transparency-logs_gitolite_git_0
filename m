@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 06 May 2020 17:40:14 -0000
-Message-Id: <160435850324.22617.16050066535038960292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 06 May 2020 17:48:21 -0000
+Message-Id: <160435850332.22617.15920662091925042365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-rc5
-    old: 1826a01e87b185f213320c95c1e0a1ad03bc7218
-    new: 0ae899b6b384acbd451a0daba127babfd3c0c132
+  - ref: refs/heads/master
+    old: 903660d017731c73a9f8c06a2f85368fd1175efe
+    new: f44f8f932e0550e9afa4492bdbcd2b7747989cfe
