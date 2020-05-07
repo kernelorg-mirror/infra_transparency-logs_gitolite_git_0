@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 07 May 2020 15:29:22 -0000
-Message-Id: <160435852030.22617.16756351098758741500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Thu, 07 May 2020 15:31:33 -0000
+Message-Id: <160435852038.22617.1129279307167474521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/for-next/scmi
-    old: f7199cf489027ae38a9a82312d13025f7aefa0b8
-    new: 5a897e3ab42942e0fff51738357b1e0f91690dcf
+  - ref: refs/heads/for-next
+    old: 840d493dff1abb0cb0d73417148a3eeecd5f30d9
+    new: c199507993ede3f63d0deae7e2cbc2f5462c6452
+  - ref: refs/heads/xfs-5.8-merge
+    old: 840d493dff1abb0cb0d73417148a3eeecd5f30d9
+    new: c199507993ede3f63d0deae7e2cbc2f5462c6452
+  - ref: refs/tags/xfs-5.8-merge-2
+    old: 0000000000000000000000000000000000000000
+    new: 22a3fad77161305ba343e6a39b8e58b43e74110d
