@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 07 May 2020 08:26:03 -0000
-Message-Id: <160435851419.22617.17410269355537051037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Thu, 07 May 2020 08:29:41 -0000
+Message-Id: <160435851429.22617.8794789210754703593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/for-next/fixes
-    old: 20bf6ebaec5f72a0254a50f50750fd99193b28f5
-    new: 027d0c7101f50cf03aeea9eebf484afd4920c8d3
+  - ref: refs/heads/for-usb-linus
+    old: fd5ec80a1190f047f17f08af4596a90bda9f9d47
+    new: 20e070ba98c34889d5a668bd4a2730e84a86dadf
