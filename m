@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Thu, 07 May 2020 05:17:48 -0000
-Message-Id: <160435851239.22617.12579599336059934045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Thu, 07 May 2020 05:19:04 -0000
+Message-Id: <160435851248.22617.10137783977244013768@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/cpufreq/arm/linux-next
-    old: 2dea651680cea1f3a29925de51002f33d1f55711
-    new: cf1e0449ac478e419daf3c3f03721878fe7fa2be
+  - ref: refs/heads/backport-5.3.y
+    old: 56bbcb1d5b75938cadbe5b8b506bf53e4ea67385
+    new: c497ae168d41253636b53623e11f3bf3b881e5ab
