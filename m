@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Thu, 07 May 2020 08:29:41 -0000
-Message-Id: <160435851429.22617.8794789210754703593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Thu, 07 May 2020 08:32:36 -0000
+Message-Id: <160435851438.22617.12935932676609934017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: fd5ec80a1190f047f17f08af4596a90bda9f9d47
-    new: 20e070ba98c34889d5a668bd4a2730e84a86dadf
+  - ref: refs/heads/2020-05-05/clone_invalid_flags
+    old: af514cc8cde51c71743d0db6dad8f2ef783f7155
+    new: ecd7000a6cd11db315427f979356e4d5ba661962
