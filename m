@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Thu, 07 May 2020 18:14:09 -0000
-Message-Id: <160435852400.22617.12651067627401863228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 07 May 2020 18:20:25 -0000
+Message-Id: <160435852410.22617.17376257855161733732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/for-next
-    old: 0618c372868777d287168965bbcfe5f963d34893
-    new: a3e93c7c62a6b45d6d9207818f0cf4041d7e1163
-  - ref: refs/heads/libxfs-5.7-sync
-    old: 0000000000000000000000000000000000000000
-    new: a3e93c7c62a6b45d6d9207818f0cf4041d7e1163
-  - ref: refs/tags/v5.7.0-rc0
-    old: 0000000000000000000000000000000000000000
-    new: 5cef34cd9e78e054fa69b844324016720b78950c
+  - ref: refs/heads/ftrace/urgent
+    old: c1bf5153ef307461e22228ad1ddc31d922a9d531
+    new: 8842604446d1f005abcbf8c63c12eabdb5695094
