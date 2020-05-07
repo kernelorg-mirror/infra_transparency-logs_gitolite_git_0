@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Thu, 07 May 2020 11:25:55 -0000
-Message-Id: <160435851667.22617.11621090968400223239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 07 May 2020 11:26:11 -0000
+Message-Id: <160435851678.22617.12994001285282320874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tsbogend
-repo: pub/scm/linux/kernel/git/mips/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/mips-next
-    old: ce61b490965e6d4068641cf33b8ecf6864c3e105
-    new: da706e5034c34602e0fb199e5be712ab7bf2c028
+  - ref: refs/heads/master
+    old: c1927a3ea889bb4e132f923bf39d554c647cb53a
+    new: ae07a26163cf0295804e0175fc5c25c86384dc59
