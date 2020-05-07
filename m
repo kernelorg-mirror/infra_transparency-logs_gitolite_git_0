@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Thu, 07 May 2020 12:02:35 -0000
-Message-Id: <160435851747.22617.1387275306438813180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 07 May 2020 12:18:10 -0000
+Message-Id: <160435851756.22617.3631891187699492614@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 471b4cf7e3a46222531a895f90228ea164b1b857
-    new: 2a74d408f4b65d603e42f6e7b6b905ac81825fc9
+  - ref: refs/heads/for-5.8
+    old: adb69968074a22376074aaa7f7971d93636b4332
+    new: c16e923dd635d383026a306acea540b8e0706c88
