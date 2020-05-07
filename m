@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Thu, 07 May 2020 09:11:02 -0000
-Message-Id: <160435851509.22617.13280004129887248391@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Thu, 07 May 2020 09:20:22 -0000
+Message-Id: <160435851520.22617.2235760244831788699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/2020-05-05/clone_invalid_flags
-    old: aad3a837267dc4727f7b2913e303a02218a1118f
-    new: 267a46e4be2c6e7ec5323cdc7ffa1c94be999db5
+  - ref: refs/heads/next
+    old: 250815b08bc545cb97d66c6df45a408282324417
+    new: 6003887f86fd6f876b22da6c34a2834603beeaf5
