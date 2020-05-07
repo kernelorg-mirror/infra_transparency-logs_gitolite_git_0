@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 07 May 2020 07:11:32 -0000
-Message-Id: <160435851344.22617.16812317779017760577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Thu, 07 May 2020 07:14:05 -0000
+Message-Id: <160435851351.22617.4329973822874002478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/for-next
-    old: 79263c3bceb738567ba96bef4940ac58c07a415c
-    new: df1fceacb24853d79f41a1dd717b32ab08fa5f3f
-  - ref: refs/heads/master
-    old: 965171678b8126384ca0f39f6d1a399e99c4eefc
-    new: a897281c39c62093f90f10b02f4472a6de07a12b
+  - ref: refs/heads/stm32-next
+    old: b5a087139db2aa1f10d79d4b5486386e7493743c
+    new: 7d4d46ba051bd706fed1aea1f3996d18a2ad1a62
