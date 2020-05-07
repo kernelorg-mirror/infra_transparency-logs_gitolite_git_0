@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Thu, 07 May 2020 19:21:29 -0000
-Message-Id: <160435852468.22617.4366014048378313187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Thu, 07 May 2020 19:28:45 -0000
+Message-Id: <160435852475.22617.18302695805344979319@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/stable-0.4.y
-    old: 2ceffc04de08acb337b4c0ea768688fba16dfe69
-    new: f903c40d31f21bb1018a16751bb50f2364a7e3c6
+  - ref: refs/heads/urgent
+    old: 588af83485064eb5106d33ed7d033877db5a2f61
+    new: adb96adcc600d807c48c57e259ece1a517f61436
