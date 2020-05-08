@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 08 May 2020 07:44:14 -0000
-Message-Id: <160435853319.22617.3974181405892770533@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Fri, 08 May 2020 07:46:11 -0000
+Message-Id: <160435853328.22617.7117767815093791579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/testing
-    old: 0dcfc9a16fa87ab74ba8586072ba8dea9462acc0
-    new: 5d8ed37ba5e52f2b0c249e2508ca244fcd9709d9
+  - ref: refs/tags/aspeed-5.8-devicetree
+    old: ca5cca53e336a3e5f448692a9d8cbc8a93363d14
+    new: 97b1edc7a2707326f89bb1feb28c1f40b2ecf423
