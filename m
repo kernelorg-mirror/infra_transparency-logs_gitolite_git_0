@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Fri, 08 May 2020 14:03:17 -0000
-Message-Id: <160435853874.22617.3246074266395206789@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 08 May 2020 14:04:27 -0000
+Message-Id: <160435853883.22617.508111336604542838@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/pending
-    old: d3d2674cc6ff10e89bfbace7b943c09fb9052cca
-    new: 4e4a3d08f47b663ff8359fb434386008dbeee71e
-  - ref: refs/tags/iwlwifi-next-sent-for-review-2020-05-08
+  - ref: refs/tags/staging-5.7-rc5
     old: 0000000000000000000000000000000000000000
-    new: 4e4a3d08f47b663ff8359fb434386008dbeee71e
+    new: a743739db4fb3cd7c57b756b7e458f7b2498e8eb
