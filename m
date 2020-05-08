@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 08 May 2020 19:54:53 -0000
-Message-Id: <160435854368.22617.8619921059987270651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Fri, 08 May 2020 20:02:23 -0000
+Message-Id: <160435854378.22617.11716600692245485741@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/f30
-    old: 3f0879d42d2dbd25c28f6dcd98a7937b0cde848a
-    new: 9aaf181d41427f55e091c4b52738f6dbd6194b06
-  - ref: refs/tags/kernel-5.6.11-100.fc30
-    old: 0000000000000000000000000000000000000000
-    new: 9aaf181d41427f55e091c4b52738f6dbd6194b06
+  - ref: refs/heads/next-integrity
+    old: 2592677c0486e64a08e0b930a7dfa6fbf77e6fc1
+    new: 0c4395fb2aa77341269ea619c5419ea48171883f
