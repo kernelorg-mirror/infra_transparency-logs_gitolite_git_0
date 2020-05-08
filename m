@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 08 May 2020 17:29:20 -0000
-Message-Id: <160435854245.22617.2271098668445117699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 08 May 2020 17:32:50 -0000
+Message-Id: <160435854252.22617.12665712723435456718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/for-next
-    old: 197694d09af5b8a15c6d012c11f1b71ec094c3fa
-    new: de80f184535d7e350554b118f23651690423663b
+  - ref: refs/heads/fixes-base
+    old: 1d2ff149b263c9325875726a7804a0c75ef7112e
+    new: b36522150e5b85045f868768d46fbaaa034174b2
