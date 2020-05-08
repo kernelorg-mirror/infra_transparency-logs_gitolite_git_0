@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Fri, 08 May 2020 15:17:39 -0000
-Message-Id: <160435853980.22617.10952221581693408332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 08 May 2020 15:24:17 -0000
+Message-Id: <160435853987.22617.14344087479562144354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
   - ref: refs/heads/fixes
-    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-    new: 0e698dfa282211e414076f9dc7e83c1c288314fd
+    old: 738b150ecefbffb6e55cfa8a3b66a844f777d8fb
+    new: 2de00450c0126ec8838f72157577578e85cae5d8
