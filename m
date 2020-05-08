@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Fri, 08 May 2020 10:15:33 -0000
-Message-Id: <160435853486.22617.14118800450463169408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 08 May 2020 10:28:53 -0000
+Message-Id: <160435853493.22617.12259011610062273471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 0e698dfa282211e414076f9dc7e83c1c288314fd
-    new: f92f26f2ed2c9f92c9270c705bca96310c3cdf5a
+  - ref: refs/heads/for-5.8
+    old: c16e923dd635d383026a306acea540b8e0706c88
+    new: 2d6201ee1123325c089008570bd5ddea3c5b131a
