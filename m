@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 08 May 2020 07:05:27 -0000
-Message-Id: <160435853259.22617.1919307841053770740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
+Date: Fri, 08 May 2020 07:07:39 -0000
+Message-Id: <160435853266.22617.4439648822633002627@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: hare
+repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
-  - ref: refs/heads/clk-selectable
+  - ref: refs/heads/dm-zoned.v5
     old: 0000000000000000000000000000000000000000
-    new: 5e7d1a8278f980674e63884d1d3f6f2b02fd3fa5
+    new: b5e1562bffa643aa8d84fbf714b34320ca87effa
