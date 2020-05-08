@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 08 May 2020 14:01:45 -0000
-Message-Id: <160435853865.22617.17987740081312991450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Fri, 08 May 2020 14:03:17 -0000
+Message-Id: <160435853874.22617.3246074266395206789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/tags/tty-5.7-rc5
+  - ref: refs/heads/pending
+    old: d3d2674cc6ff10e89bfbace7b943c09fb9052cca
+    new: 4e4a3d08f47b663ff8359fb434386008dbeee71e
+  - ref: refs/tags/iwlwifi-next-sent-for-review-2020-05-08
     old: 0000000000000000000000000000000000000000
-    new: d7d3c0ac14e8d55987f563d72b34f3adca78031e
+    new: 4e4a3d08f47b663ff8359fb434386008dbeee71e
