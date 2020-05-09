@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Sat, 09 May 2020 08:06:06 -0000
-Message-Id: <160435855108.22617.16343881693926743189@gitolite.kernel.org>
+Date: Sat, 09 May 2020 08:09:01 -0000
+Message-Id: <160435855118.22617.1698044588234179812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: balbi
 repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/fixes
-    old: 3c1b14c147ebadd4f7ca3b519202dc5d580b971d
-    new: 6e507644209b4a043363e165855a3a3050c4d40e
+  - ref: refs/tags/fixes-for-v5.7-rc5
+    old: 0000000000000000000000000000000000000000
+    new: d0be9750b8758c296e469d027afce9c055668e13
