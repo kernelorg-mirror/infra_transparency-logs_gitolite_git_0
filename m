@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 09 May 2020 16:50:02 -0000
-Message-Id: <160435855203.22617.6095955069192847654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux-fpga
+Date: Sat, 09 May 2020 18:08:11 -0000
+Message-Id: <160435855212.22617.12953437894257402530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: mdf
+repo: pub/scm/linux/kernel/git/mdf/linux-fpga
 changes:
-  - ref: refs/heads/io_uring-5.7
-    old: 63ff822358b276137059520cf16e587e8073e80f
-    new: c96874265cd04b4bd4a8e114ac9af039a6d83cfe
+  - ref: refs/tags/fpga-for-5.8
+    old: 0000000000000000000000000000000000000000
+    new: 135d9e0906df33ce76c7d0aea0867106b0f82f83
