@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
-Date: Sat, 09 May 2020 08:28:34 -0000
-Message-Id: <160435855129.22617.1923440300140811772@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Sat, 09 May 2020 09:04:08 -0000
+Message-Id: <160435855139.22617.11409810132973158731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mani
-repo: pub/scm/linux/kernel/git/mani/mhi
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/mhi-next
-    old: 18dc393d5e14e57c4e5c7a03f7612a460552e1d9
-    new: 79ee1cda1d92c2c2ce41d3a2c7d00db6ddfa367c
+  - ref: refs/heads/mediatek-drm-next
+    old: a086a24f37e4e9fddbb17b55d864e40603cb4270
+    new: 4b8305ea5d09d90516c181857f6159bacbd59d56
