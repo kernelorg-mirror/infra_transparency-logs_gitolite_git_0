@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Sat, 09 May 2020 21:41:36 -0000
-Message-Id: <160435855391.22617.17986963901875549717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Sat, 09 May 2020 22:13:21 -0000
+Message-Id: <160435855398.22617.12289939563153137389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: kuba
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
   - ref: refs/heads/master
-    old: 9d17ad2369dcc9beda0785cf5960222dbdd6c9df
-    new: 0f58daaacca9fdc078eadfcfaa19e467b264cb28
-  - ref: refs/heads/next
-    old: 9d17ad2369dcc9beda0785cf5960222dbdd6c9df
-    new: 0f58daaacca9fdc078eadfcfaa19e467b264cb28
+    old: 2c674bec76d35b75c7c730f863424387c9e9633a
+    new: 0d5c56a220a0fdc1f56ed3898c5166ae5a7c7d50
