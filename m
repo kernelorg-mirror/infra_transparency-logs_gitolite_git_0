@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Sat, 09 May 2020 13:46:51 -0000
-Message-Id: <160435855160.22617.2761867362382983756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Sat, 09 May 2020 14:54:53 -0000
+Message-Id: <160435855168.22617.808414208038222290@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bgix
-repo: pub/scm/bluetooth/bluez
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: 360ba4dd83580ef5d6ce3f6e06a712820f3ea216
-    new: 82b2d4cf5e677ba823865d698d0ace7907bb21e0
+  - ref: refs/heads/exec-next
+    old: aab560037ee79656c1bfdf55e13d2f4baa5ea5a0
+    new: a9dcb602836fb503292252f8ff87f64f92a6e5a1
+  - ref: refs/heads/for-next
+    old: f6445b94e09aef0df1a0b68d46edcc6b1af55b40
+    new: 32bfd238920faf0633b2eddda403ec3cd2a3a6c5
