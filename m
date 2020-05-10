@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sun, 10 May 2020 21:12:47 -0000
-Message-Id: <160435856585.22617.16186087340627826868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
+Date: Sun, 10 May 2020 21:37:32 -0000
+Message-Id: <160435856596.22617.15795608692745766273@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
 changes:
-  - ref: refs/heads/master
-    old: 6a8b55ed4056ea5559ebe4f6a4b247f627870d4c
-    new: c14cab2688d09b851349acbb83e5fce8e0d4ca42
+  - ref: refs/tags/realtek-soc-for-5.8
+    old: 0000000000000000000000000000000000000000
+    new: ca6efb05ea1d18f6787028d5509232ef21784975
