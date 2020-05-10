@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Sun, 10 May 2020 12:00:12 -0000
-Message-Id: <160435856322.22617.8803776799214907998@gitolite.kernel.org>
+Date: Sun, 10 May 2020 12:24:39 -0000
+Message-Id: <160435856329.22617.2647867338326560770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,9 @@ service: git-receive-pack
 user: joro
 repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/iommu/fixes
-    old: 119b2b2c3e256f4bcff7439acc25ac1e9f1aaa4e
-    new: fb3637a113349f53830f7d6ca45891b7192cd28f
-  - ref: refs/heads/master
-    old: 2698b03a20c514a3bccd2d788dc0fc54f03ca1dd
-    new: 0bfbc7a80495cadc7779c538b2453c906f183899
-  - ref: refs/heads/next
-    old: 2673183070d8610eb021457051dad573fd696c5d
-    new: a1ae3ea82d8be294d3399c6bd288d7a45890b4fc
+  - ref: refs/tags/iommu-fixes-v5.7-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 1d6be1a4777ef8b27a467d62a2c3c84d2ecf1019
+  - ref: refs/tags/v5.7-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 6142b53a0b14856e032da7f14178ae7b63b2a09d
