@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Sun, 10 May 2020 23:03:47 -0000
-Message-Id: <160435856710.22617.10496234395914779621@gitolite.kernel.org>
+Date: Sun, 10 May 2020 23:03:54 -0000
+Message-Id: <160435856718.22617.9895871835905602704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: bleung
 repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/tags/v5.7-rc5
-    old: 0000000000000000000000000000000000000000
-    new: b80e93f86a3e9938c9c46c4456d0d6d83c07974e
+  - ref: refs/heads/master
+    old: 0e698dfa282211e414076f9dc7e83c1c288314fd
+    new: 2ef96a5bb12be62ef75b5828c0aab838ebb29cb8
