@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 10 May 2020 16:15:39 -0000
-Message-Id: <160435856381.22617.11534506341684433902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Sun, 10 May 2020 16:27:28 -0000
+Message-Id: <160435856388.22617.4616667428366999114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/master
-    old: 50a059ceace8dbec72ae100a64861abe5dcbba2e
-    new: 280f79a824b98dcc42d34ea58c2112132c83ef73
+  - ref: refs/heads/for-next
+    old: 75ffb420aa715a3275bde04b64b101e91fe1f2b5
+    new: fa7cc725a343e305bef78e8d65be48f37d3f7720
