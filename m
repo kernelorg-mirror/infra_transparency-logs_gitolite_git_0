@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Sun, 10 May 2020 23:21:28 -0000
-Message-Id: <160435856752.22617.10973554074554657871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
+Date: Sun, 10 May 2020 23:50:34 -0000
+Message-Id: <160435856759.22617.3378198007482723915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: jfern
+repo: pub/scm/linux/kernel/git/jfern/linux
 changes:
-  - ref: refs/tags/v5.7-rc5-dts
+  - ref: refs/tags/core-sched-irq-pause-upstream-rfc-may20
     old: 0000000000000000000000000000000000000000
-    new: b4c13a22983a0760d321c11076b0597ba0dc7580
+    new: 5b463af74f91f1b479b9fc4bf5b0fd2ad2555e01
