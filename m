@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
-Date: Sun, 10 May 2020 23:56:58 -0000
-Message-Id: <160435856769.22617.1876781249391033568@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/deps
+Date: Sun, 10 May 2020 23:59:03 -0000
+Message-Id: <160435856778.22617.691392974544274116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jfern
-repo: pub/scm/linux/kernel/git/jfern/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/deps
 changes:
-  - ref: refs/heads/coresched
-    old: 0000000000000000000000000000000000000000
-    new: 84a07e85b3eeb44dc28428a925698f454ff31329
+  - ref: refs/heads/master
+    old: 0921d721cf0766105334de140ba0a78ca1147931
+    new: c69ab8748ffa085e09ca00a0c3fc71cccc8682b9
