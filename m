@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Sun, 10 May 2020 05:37:36 -0000
-Message-Id: <160435855718.22617.18154900443133718989@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+Date: Sun, 10 May 2020 06:27:21 -0000
+Message-Id: <160435855726.22617.14018606546571110131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
 changes:
-  - ref: refs/heads/wip-fsverity
-    old: e1b63f9c0109d990d27f48b219bd17c9db29b4bd
-    new: ae473a555b39b510b9dd5d24c019ba72e92f9d36
+  - ref: refs/heads/master
+    old: 7f236c79570642d466c5acab890b26c3a07f4f7a
+    new: 201ccea189466a367eb890c628fba4f96ce96d44
