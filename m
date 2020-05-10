@@ -1,28 +1,100 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sun, 10 May 2020 08:37:01 -0000
-Message-Id: <160435856228.22617.3065924913852396076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 10 May 2020 08:37:15 -0000
+Message-Id: <160435856235.22617.14146723163299624673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/queue/4.14
-    old: 48e96a50ea9ef39d9b2f629371da425f4138af32
-    new: 555607444814b98a9f5ea6059818ada18934474b
-  - ref: refs/heads/queue/4.19
-    old: f87823fe6f49d63fa5f41d49eae4aef7324dbca6
-    new: 7df3ad6d037806d48b2c0b68a46b6bc247cd0e41
-  - ref: refs/heads/queue/4.9
-    old: 066b408d6493150bd00649e049d407b4ff0a2503
-    new: 1d0e13eecd5eaba6e16d53594e3f5037c1942c6d
-  - ref: refs/heads/queue/5.4
-    old: 2e536b8bd6566784be61393a581a0a05cc7f55b7
-    new: 80adcba9e7e0f13e27062b8236f30426d587c9e3
-  - ref: refs/heads/queue/5.6
-    old: f02c559699c639ab2ea04c6c24afce78b695debe
-    new: d01f3fdedede17b35f06427e48cfd64b084e396d
+  - ref: refs/heads/atomic/core
+    old: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core/debug
+    old: 0f7cda2b824bb2afe0d75716a8664117fa03f5e0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core/headers
+    old: 960786422fe90a86e81131f5dbd902cb5ebf8760
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core/mm
+    old: 8a8c600de5dc1d9a7f4b83269fddc80ebd3dd045
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core/printk
+    old: b29c6ef7bb1257853c1e31616d84f55e561cf631
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core/rseq
+    old: 83b0b15bcb0f700e7c1d070aae2e7841170a4c33
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core/rslib
+    old: ede7c247abfaeef62484cfff320b072ec2b1dca0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core/speculation
+    old: 0336e04a6520bdaefdb0769d2a70084fa52e81ed
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core/stacktrace
+    old: 4b48512c2e9c63b62d7da23563cdb224b4d61d72
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/efi/irqchip
+    old: a23d3bb05ccbd815c79293d2207fedede0b3515d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/irq/for-block
+    old: 6da4b3ab9a6e9b1b5f90322ab3fa3a7dd18edb19
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/locking/atomics
+    old: bdf37b4dd35d2517cadc10735cd33022da7df133
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sched/wait
+    old: b3fc5c9bb373661224906bf434c09ca0de032e82
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/amd-nb
+    old: 210ba1201ff950b3d05bfd8fa5d47540cea393c0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/dax
+    old: 8780356ef630aa577fd4daa49e49b79674711fae
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/debug
+    old: e55a73251da335873a6e87d68fb17e5aabb8978e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/dma
+    old: f79b1c573cb4dc551919f81ed5797419f6fc1f3a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/early-printk
+    old: d2266bbfa9e3e32e3b642965088ca461bd24a94f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/grub2
+    old: e7b66d16fe41722350ba87f5788052ef53ee28bb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/iopl
+    old: e3cb0c7102f04c83bf1a7cb1d052e92749310b46
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/irq
+    old: 8725fcd99a3084a7a15a6e70882bfa3fe7925f52
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/kaslr
+    old: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/mpx
+    old: 6848ac7ca39a226ede5df7af0efcc4ef0611e99c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/mtrr
+    old: 4fc265a9c9b258ddd7eafbd0dbfca66687c3d8aa
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/olpc
+    old: 17b57b1883c1285f3d0dc2266e8f79286a7bef38
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/paravirt
+    old: 46938cc8ab91354e6d751dc0790ddb4244b6703a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/pti-urgent
+    old: c40a56a7818cfe735fc93a69e1875f8bba834483
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/topology
+    old: eb876fbc248e6eb4773a5bc80d205ff7262b1bb5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/uv
+    old: 8945d96f7b3ead56e053ac79b8f7b0de98a30bfe
+    new: 0000000000000000000000000000000000000000
