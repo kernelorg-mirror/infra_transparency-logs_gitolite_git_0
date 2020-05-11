@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
-Date: Mon, 11 May 2020 04:42:31 -0000
-Message-Id: <160435857013.22617.7954670039197008549@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Mon, 11 May 2020 05:27:59 -0000
+Message-Id: <160435857020.22617.17561892037555157468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/jd/netns-specific-uapi
-    old: 3822861e42c143098c55ec85543499bed43e0660
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/jd/nft-version-detection
-    old: 85501fb0b605b10956b4f8f056d093087e4088ea
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/md/openbsd
-    old: 97916bfb6b0f3c87806647df94f4ec317028c2f9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/devel
+    old: cba604e18df12ad73c3d9017b634892444794ede
+    new: 7f065cdd7f480e2254559c7ee2c82abbd3ab221d
+  - ref: refs/heads/next_master
+    old: dfd71d381f7e1aa118e0368774aa05f5c4a48870
+    new: 30e2206e11ce27ae910cc0dab21472429e400a87
