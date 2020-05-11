@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Mon, 11 May 2020 09:37:17 -0000
-Message-Id: <160435857462.22617.6940961430797712567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Mon, 11 May 2020 09:37:32 -0000
+Message-Id: <160435857472.22617.8810188164147068785@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/pci/tegra
-    old: 0000000000000000000000000000000000000000
-    new: 63605f1cfcc56bcb25c48bbee75a679d85ba7675
+  - ref: refs/heads/android-3.18-preview
+    old: 718597d1599bd918c173a7b210156ea17757d069
+    new: b4dab13cbff465ddec5c791b83e9ef1068703985
