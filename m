@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 11 May 2020 22:53:14 -0000
-Message-Id: <160435858980.22617.17769186762564375171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 11 May 2020 22:53:19 -0000
+Message-Id: <160435858991.22617.2651292734806974176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/recovery
-    old: 0996c1b3d724d2791c51bffb64004e290c3f6115
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 0e698dfa282211e414076f9dc7e83c1c288314fd
+    new: 2ef96a5bb12be62ef75b5828c0aab838ebb29cb8
