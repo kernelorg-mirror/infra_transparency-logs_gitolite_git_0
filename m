@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
-Date: Mon, 11 May 2020 04:21:19 -0000
-Message-Id: <160435856989.22617.8093226491089281624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 11 May 2020 04:30:19 -0000
+Message-Id: <160435856997.22617.8628396865822783717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/notes/signatures/tar
-    old: c6291cafb18d72c9b654ab4d6f058beed1e6740f
-    new: d80c8295abe7d0d104bbb9e7ce41e38d9642dc65
+  - ref: refs/heads/uaccess.net
+    old: 0000000000000000000000000000000000000000
+    new: 60571e7b0333d9a1a659608ab1c7490f25514b9a
