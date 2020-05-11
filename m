@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 11 May 2020 16:37:07 -0000
-Message-Id: <160435858070.22617.4671688976103398934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 11 May 2020 16:39:27 -0000
+Message-Id: <160435858081.22617.9756189157161460442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/btrfs-pending
-    old: 47230008c719949253d6b9010a56e2860e423d97
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/dm-5.8
+    old: 580d206a4321a146ef4637f14f2fc6d0d5c72c12
+    new: 70978208ec91d798066f4c291bc98ff914bea222
