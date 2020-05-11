@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 11 May 2020 08:51:12 -0000
-Message-Id: <160435857355.22617.2657411994654134164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Mon, 11 May 2020 08:52:40 -0000
+Message-Id: <160435857365.22617.17909632199151992139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/for-next
-    old: 366b8149fbff1965f9e25bb27dd4698d654be270
-    new: b5c08eb306abe5f00bee7220e8d3b62040edf28e
-  - ref: refs/heads/for-v5.8
-    old: 366b8149fbff1965f9e25bb27dd4698d654be270
-    new: b5c08eb306abe5f00bee7220e8d3b62040edf28e
+  - ref: refs/heads/fixes
+    old: c077dc5e0620508a29497dac63a2822324ece52a
+    new: 45a3fe3bf93b7cfeddc28ef7386555e05dc57f06
