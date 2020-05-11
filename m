@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Mon, 11 May 2020 14:55:32 -0000
-Message-Id: <160435857954.22617.12650949064353397877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Mon, 11 May 2020 14:37:19 -0000
+Message-Id: <160435857965.22617.10077710323737429743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/master
-    old: 56fdcfa871b47db66739d46a97f192d52b931c66
-    new: be0906c6537350ec8e879a9c25c7b47a400a4d8a
+  - ref: refs/tags/v4.19.115-rt49
+    old: 0000000000000000000000000000000000000000
+    new: 1950682ef2be7cdaa398c7e92446eb2805676026
+  - ref: refs/tags/v4.19.115-rt50
+    old: 0000000000000000000000000000000000000000
+    new: ccc989ad3fc0e5a86250b7318ed9dcba32e1f95f
+  - ref: refs/tags/v4.19.120-cip25-rt10-rebase
+    old: 0000000000000000000000000000000000000000
+    new: ce5fc1c8b871c8fdedfb4d57b102aaf7ecdd5c21
+  - ref: refs/tags/v4.19.120-rt52
+    old: 0000000000000000000000000000000000000000
+    new: fd915a6815b06f776aa15dc7900ccdb1e18eb843
