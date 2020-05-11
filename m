@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Mon, 11 May 2020 19:34:27 -0000
-Message-Id: <160435858641.22617.6929555519169858275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfsprogs-dev
+Date: Mon, 11 May 2020 19:40:54 -0000
+Message-Id: <160435858650.22617.18146498597296475061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfsprogs-dev
 changes:
-  - ref: refs/heads/for-next
-    old: 503ee1ae82f7aa573181c47bff00c7acb7213059
-    new: a4dda7e60faf62a03b1949538ba0ff1b30ef721b
+  - ref: refs/heads/master
+    old: 0cfb2952319d237f1d079097810546f24e3883bf
+    new: 0618c372868777d287168965bbcfe5f963d34893
