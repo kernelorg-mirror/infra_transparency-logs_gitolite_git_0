@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Tue, 12 May 2020 05:51:34 -0000
-Message-Id: <160435859457.22617.318106061153444638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Tue, 12 May 2020 05:55:32 -0000
+Message-Id: <160435859465.22617.3391471006283236354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/wip-test-dummy-encryption
-    old: e753b8378bd75271c08827dfc037bd2eee0b525b
-    new: 3401801b9e29c95126ac1b3fb324d25f540048a8
+  - ref: refs/heads/kbuild
+    old: 46277ac76f35af38d8cfe255b7cba9b782a52ad4
+    new: 19f0db6712c2cfd649912f6735600d5717e31c21
