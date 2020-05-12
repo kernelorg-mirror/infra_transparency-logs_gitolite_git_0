@@ -1,22 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Tue, 12 May 2020 12:20:03 -0000
-Message-Id: <160435860196.22617.12520115329837480675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Tue, 12 May 2020 12:34:46 -0000
+Message-Id: <160435860207.22617.6706953937629305409@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/tags/samsung-soc-5.8
+  - ref: refs/heads/akpm
+    old: d472048a0871e540360f9f42d6d619026585eb6e
+    new: 5f458e572071a54841b93f41e25fbe8ded82df79
+  - ref: refs/heads/akpm-base
+    old: 37bccb0f7f1e4957b0d635f035dc4d090b5c1dba
+    new: 452f04ae72c21b8f4c2b6cb4da96539ed9d9bdad
+  - ref: refs/heads/master
+    old: 4b20e7462caa697f8a2cdab04ed8a5881cc65427
+    new: e098d7762d602be640c53565ceca342f81e55ad2
+  - ref: refs/heads/stable
+    old: c14cab2688d09b851349acbb83e5fce8e0d4ca42
+    new: 152036d1379ffd6985262743dcf6b0f9c75f83a4
+  - ref: refs/tags/next-20200212
+    old: 38c409ce39422db29a17653c087777fb3cbd4478
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20200512
     old: 0000000000000000000000000000000000000000
-    new: 049d92e4e504ded72cc2eff8d612002c1bf14602
-  - ref: refs/tags/samsung-defconfig-5.8
+    new: d46056448c1d17ba4897d371b393a1444978d3df
+  - ref: refs/tags/v5.7-rc5
     old: 0000000000000000000000000000000000000000
-    new: 4b67b6d326722a8c13a2dac93933c7927792da41
-  - ref: refs/tags/samsung-dt-5.8
-    old: 0000000000000000000000000000000000000000
-    new: b01b37b50019ba8a1cc755f18afb6a498272ad33
+    new: b80e93f86a3e9938c9c46c4456d0d6d83c07974e
