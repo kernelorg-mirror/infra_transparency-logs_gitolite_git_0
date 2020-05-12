@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 12 May 2020 07:39:25 -0000
-Message-Id: <160435859545.22617.14426004887199052619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 12 May 2020 07:40:26 -0000
+Message-Id: <160435859555.22617.11799773207838456739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/for-linus
-    old: 7900e81797613b92f855f9921392a7430cbdf88c
-    new: 1b94e59d30afecf18254ad413e953e7587645a20
   - ref: refs/heads/master
-    old: 5c95cce399dddcfeb364c3982bd400e9a17cf909
-    new: 75de2427eff759c7718a616018723c2b5d92cd86
+    old: 7a6c99c4004baae4c431d430964ffbdf84360295
+    new: bf86f050c21a9c0cdc22b732c1236db907bdb31c
+  - ref: refs/tags/ath-202005120736
+    old: 0000000000000000000000000000000000000000
+    new: bf86f050c21a9c0cdc22b732c1236db907bdb31c
