@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 12 May 2020 11:12:13 -0000
-Message-Id: <160435859945.22617.4473595927613514127@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/slimbus
+Date: Tue, 12 May 2020 11:12:24 -0000
+Message-Id: <160435859955.22617.6410957091133645042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: srini
+repo: pub/scm/linux/kernel/git/srini/slimbus
 changes:
-  - ref: refs/heads/master
-    old: 4c9951b6652e89661552d1a2dbb575b842fa87e0
-    new: 1a485b686d4c0f6a62dd74f6932abdd3d5072e12
+  - ref: refs/heads/for-next
+    old: b23f2e2df6c9d7197de0ad1d176fa2ee08fb2a52
+    new: f9a478d658a2346c75d364843399d42c37632abd
