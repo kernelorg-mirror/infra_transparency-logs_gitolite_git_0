@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 12 May 2020 07:53:44 -0000
-Message-Id: <160435859581.22617.6344250315312308576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhiramat/linux
+Date: Tue, 12 May 2020 07:54:03 -0000
+Message-Id: <160435859589.22617.16676918559805749346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mhiramat
+repo: pub/scm/linux/kernel/git/mhiramat/linux
 changes:
-  - ref: refs/heads/testing/fixes
-    old: ba28fe0e65f49ee813d5114a1a1746a72ecfa752
-    new: 07aa17095faf7d57587349ad3817b0d7985ebde3
+  - ref: refs/heads/kprobes/core
+    old: a9dab1aebcb407c776b0e9b6566348705a670eb8
+    new: 790475f752dfd7ac08b8de822e22244579a6bcf4
