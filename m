@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 12 May 2020 14:31:40 -0000
-Message-Id: <160435860479.22617.12330464656931232992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Tue, 12 May 2020 14:35:57 -0000
+Message-Id: <160435860486.22617.15145800071780494721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/locking/kcsan
-    old: 97a9474aeb789183a1d0712e66a4283860279ac9
-    new: cdd28ad2d8110099e43527e96d059c5639809680
+  - ref: refs/heads/fixes
+    old: a3b923842626d7dc36c824e1eb281f93fa3de6eb
+    new: 05d18ae1cc8a0308b12f37b4ab94afce3535fac9
