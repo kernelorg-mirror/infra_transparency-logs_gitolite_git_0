@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 12 May 2020 12:18:57 -0000
-Message-Id: <160435860182.22617.4629513002487661763@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 12 May 2020 12:20:03 -0000
+Message-Id: <160435860196.22617.12520115329837480675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/topic/renesas-overlays
-    old: 6e01ba51c31bed8c7231ec1608622f185f1342d2
-    new: 6a9098963e8232e6ebaee1a8e348ee1d20102733
+  - ref: refs/tags/samsung-soc-5.8
+    old: 0000000000000000000000000000000000000000
+    new: 049d92e4e504ded72cc2eff8d612002c1bf14602
+  - ref: refs/tags/samsung-defconfig-5.8
+    old: 0000000000000000000000000000000000000000
+    new: 4b67b6d326722a8c13a2dac93933c7927792da41
+  - ref: refs/tags/samsung-dt-5.8
+    old: 0000000000000000000000000000000000000000
+    new: b01b37b50019ba8a1cc755f18afb6a498272ad33
