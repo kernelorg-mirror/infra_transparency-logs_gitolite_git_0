@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Tue, 12 May 2020 08:25:23 -0000
-Message-Id: <160435859674.22617.86019381554011640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 12 May 2020 08:28:54 -0000
+Message-Id: <160435859682.22617.3180645444717639862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/gpio-v5.7-2
-    old: 0000000000000000000000000000000000000000
-    new: cc90e7e4dfd7f29c4fd5ab7b1bada4fd010f1805
+  - ref: refs/heads/tty-next
+    old: 1cc18584e5acfd845464616b66fb2fd81eff467e
+    new: cf9c94456ebafc6d75a834e58dfdc8ae71a3acbc
