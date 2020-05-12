@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Tue, 12 May 2020 16:54:24 -0000
-Message-Id: <160435860798.22617.6731958318281826989@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Tue, 12 May 2020 17:07:58 -0000
+Message-Id: <160435860808.22617.13780007894563284315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/wip-test-dummy-encryption
-    old: 3401801b9e29c95126ac1b3fb324d25f540048a8
-    new: 74ecb38313c0436f045bdd756a93cfdcc31afc6a
+  - ref: refs/heads/for-next
+    old: 478efc79ee32a3f1227cda49295ef24cda8b114c
+    new: 454b9c1ffd422bfd5cfb7212a66a00a0d8a2c1b4
