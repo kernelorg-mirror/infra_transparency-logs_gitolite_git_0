@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
-Date: Tue, 12 May 2020 00:26:51 -0000
-Message-Id: <160435859180.22617.3837980596002997673@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Tue, 12 May 2020 00:35:20 -0000
+Message-Id: <160435859191.22617.8965653011310266668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: andersson
-repo: pub/scm/linux/kernel/git/andersson/remoteproc
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 2ba92c0428de12eee3a6610216c8801d21aec620
-    new: 4b3e1e43bd8d0ad3ed0be49490f9f10796eecc2a
+  - ref: refs/heads/drivers-for-5.8
+    old: 02d8ecc18b8f392389ac9e7b785b0230ecb80833
+    new: 8f09210d89e7a6feb07699b4e73a7c34f39554e4
