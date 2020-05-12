@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Tue, 12 May 2020 10:30:27 -0000
-Message-Id: <160435859850.22617.18371791256789967011@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Tue, 12 May 2020 10:31:11 -0000
+Message-Id: <160435859857.22617.10068717779055825099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/pidfd
-    old: f7f50521d7aad52a14c296553ef3a0b7b88326bf
-    new: b3d938292306de38743eb8b0a01e2d7ba7e8d540
+  - ref: refs/heads/urgent
+    old: adb96adcc600d807c48c57e259ece1a517f61436
+    new: f633887d1d1ef6019c781c17976b958191c2761d
