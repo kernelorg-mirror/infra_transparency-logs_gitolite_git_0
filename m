@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Tue, 12 May 2020 22:34:40 -0000
-Message-Id: <160435861409.22617.16037964407160242839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Tue, 12 May 2020 22:52:09 -0000
+Message-Id: <160435861416.22617.6903003513140545711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: 5fc70e350edd30fb22d2f9b4e6d680c5471890ff
-    new: cf520c64301204afa8272a94cc2e1495a425446a
-  - ref: refs/heads/next
-    old: 5fc70e350edd30fb22d2f9b4e6d680c5471890ff
-    new: cf520c64301204afa8272a94cc2e1495a425446a
+  - ref: refs/heads/wip-test-dummy-encryption
+    old: 74ecb38313c0436f045bdd756a93cfdcc31afc6a
+    new: af41bb5a02eb2f8a5da0e7655e31d6d3fdbc3f1e
