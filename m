@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Wed, 13 May 2020 14:40:26 -0000
-Message-Id: <160435862603.22617.17155311844272924343@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Wed, 13 May 2020 14:48:12 -0000
+Message-Id: <160435862610.22617.5854387189888808075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/gnss-linus
+  - ref: refs/heads/20200513-kernel-read-sym
     old: 0000000000000000000000000000000000000000
-    new: 2ef96a5bb12be62ef75b5828c0aab838ebb29cb8
+    new: 9d9a75f8cb4a55e4711629cd38f9ea76b68827da
