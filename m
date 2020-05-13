@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/silo
-Date: Wed, 13 May 2020 22:26:36 -0000
-Message-Id: <160435863340.22617.10752079144886105823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Wed, 13 May 2020 22:29:52 -0000
+Message-Id: <160435863351.22617.7238846893533329280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/silo
+user: tsbogend
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/master
-    old: fcf8ffb4fba3ea72353c111ab7dc210eaae89223
-    new: 39836b3d2580f6785e675e07571053bca3f0551c
+  - ref: refs/heads/mips-next
+    old: 125be5868eaa5ceb9d0b5a21e281aca6c9c16a9b
+    new: b6b6c318006b680a467451846aea65397074c59d
