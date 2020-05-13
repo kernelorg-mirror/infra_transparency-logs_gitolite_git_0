@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 13 May 2020 16:31:43 -0000
-Message-Id: <160435862824.22617.6169997013584488857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Wed, 13 May 2020 16:34:17 -0000
+Message-Id: <160435862831.22617.12683759741782422344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/tags/omap-for-v5.8/soc-signed
-    old: 0000000000000000000000000000000000000000
-    new: 996ec0f1ac17ae9f4be066aebf1aca9259395ee6
+  - ref: refs/heads/next
+    old: 913b99f70feb1cd9fb4bbcb302a029b4b9bee454
+    new: eb4a6de4962ecacb5717a45057efc60bb2eca892
