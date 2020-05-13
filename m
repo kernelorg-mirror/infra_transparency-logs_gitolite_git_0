@@ -1,16 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 13 May 2020 15:56:50 -0000
-Message-Id: <160435862714.22617.12619571114405527167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/staging
+Date: Wed, 13 May 2020 16:01:14 -0000
+Message-Id: <160435862720.22617.8795146100113821362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/staging
 changes:
-  - ref: refs/heads/mlx5-next
-    old: b6ca09cb156d349e6fdde8a8466ec15b902d1419
-    new: 9254f8ed15b6dcc9b04b9ad32863a7518cc5a5b1
+  - ref: refs/tags/v5.6
+    old: 0000000000000000000000000000000000000000
+    new: 0ad2c0e5fc7bd5c5a60f88be1174271410254e32
+  - ref: refs/tags/v5.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 424aeb7bac4af3be0964d0b578a385efb0b82930
+  - ref: refs/tags/v5.7-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a288422dfe80c0cd6612c9057f64242c6e0b7511
+  - ref: refs/tags/v5.7-rc3
+    old: 0000000000000000000000000000000000000000
+    new: d0709bb6da2ab6d49b11643e98abdf79b1a2817f
+  - ref: refs/tags/v5.7-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 6142b53a0b14856e032da7f14178ae7b63b2a09d
+  - ref: refs/tags/v5.7-rc5
+    old: 0000000000000000000000000000000000000000
+    new: b80e93f86a3e9938c9c46c4456d0d6d83c07974e
