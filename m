@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 13 May 2020 08:27:16 -0000
-Message-Id: <160435861881.22617.10945379455010979526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 13 May 2020 08:30:44 -0000
+Message-Id: <160435861889.22617.5360868683483885559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: ff20460e94af5d11ebffd9d97c1eaa00e520ecbe
-    new: 309b81f0fdc4209d998bc63f0da52c2e96340d4e
+  - ref: refs/heads/devel
+    old: 29f9f8e1fc93d7fd78d16c9b09fbc2b5c41d6959
+    new: ed43f2b4e78069ee02687e5a562e1ecd15cbef4f
+  - ref: refs/heads/for-next
+    old: aa0334bd4c82739553e96a60c732279e4bc643c5
+    new: ccec57d2a1fbc5b2c2e75647fab08a2b8a662c68
