@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Wed, 13 May 2020 20:06:47 -0000
-Message-Id: <160435863083.22617.8710098431180470719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/openfirmware
+Date: Wed, 13 May 2020 20:08:57 -0000
+Message-Id: <160435863093.22617.2154954844410883524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/network/ethtool/ethtool
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/openfirmware
 changes:
-  - ref: refs/heads/master
-    old: e59fdcd23b27dd13d2d70c3e6e44dca80bdf5b12
-    new: 684f3e6c31bd096ef50725267957e0423b7932c6
+  - ref: refs/heads/lr/mmp3-4
+    old: 0000000000000000000000000000000000000000
+    new: 80f3da5ab46b3b9531b08bb0dc6c87d925ea3d7e
