@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/quota/quota-tools
-Date: Wed, 13 May 2020 09:19:53 -0000
-Message-Id: <160435861930.22617.9778851789414529071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 13 May 2020 09:23:02 -0000
+Message-Id: <160435861940.22617.1006920811598632153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/utils/quota/quota-tools
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 110b4a4011655fb650f82c88312ba44d7e249060
-    new: fdd774bf08e56872ae4c0420e0f01efa25e715d6
+    old: af504d762b7f4b7eaacab64d49e7ae12b132f7d5
+    new: 72affec1b895aec4018f1cede23d9d48fd4b9866
