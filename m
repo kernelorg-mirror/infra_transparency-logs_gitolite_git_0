@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/openfirmware
-Date: Wed, 13 May 2020 20:08:57 -0000
-Message-Id: <160435863093.22617.2154954844410883524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Wed, 13 May 2020 20:12:02 -0000
+Message-Id: <160435863104.22617.2276248060369433234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/openfirmware
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/lr/mmp3-4
-    old: 0000000000000000000000000000000000000000
-    new: 80f3da5ab46b3b9531b08bb0dc6c87d925ea3d7e
+  - ref: refs/heads/master
+    old: ea13d71887bd589d2f08ca74a3e1961dd68b678d
+    new: 1b2f08df0a886e0565c71821d5230cba395f5c18
