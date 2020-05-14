@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 14 May 2020 12:07:27 -0000
-Message-Id: <160435864246.22617.6452278416242617133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Thu, 14 May 2020 12:37:53 -0000
+Message-Id: <160435864253.22617.515448604185523322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/testing/next
-    old: 405a813dbc9e261f9a025386c04f0d133996995e
-    new: 55f322974cbe2878bcfaec3804257c68ac90ee6f
+  - ref: refs/heads/stm32-next
+    old: f572f485898a3a570acf33be6db7e8f02c303751
+    new: f0c2df217c809e367be2004e8e34bbcf3533cb1f
