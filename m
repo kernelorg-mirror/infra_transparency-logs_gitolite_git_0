@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Thu, 14 May 2020 17:26:15 -0000
-Message-Id: <160435864649.22617.11498361951170240202@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Thu, 14 May 2020 17:27:22 -0000
+Message-Id: <160435864658.22617.17888968483270624223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/for-5.8
-    old: c50ad6dbf6cc1d1671a3cd5618b3a52c495b78ca
-    new: 9bcbabafa19b9f27a283777eff32e7d66fcef09c
+  - ref: refs/heads/next-general
+    old: 3e27a33932df104f4f9ff811467b0b4ccebde773
+    new: 60cf7c5ed5f7087c4de87a7676b8c82d96fd166c
