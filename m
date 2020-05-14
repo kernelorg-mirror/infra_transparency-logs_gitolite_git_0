@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 14 May 2020 16:21:35 -0000
-Message-Id: <160435864534.22617.6522184442350475942@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Thu, 14 May 2020 16:22:40 -0000
+Message-Id: <160435864541.22617.41683527180856878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/master
-    old: d38bd513c9bd54b080ba6c27a5a8eda44c491b2a
-    new: cc66050b90d2666c9acdd20461aa16a236b900df
+  - ref: refs/heads/for-review/acpi-iort-id-rework
+    old: 9c3839ce902c451c20b095d341dddcffb71a2cb5
+    new: 4582b00b57ab0807e87d54621173a29352109551
