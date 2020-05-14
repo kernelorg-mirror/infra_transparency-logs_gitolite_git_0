@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Thu, 14 May 2020 20:12:17 -0000
-Message-Id: <160435865097.22617.7164540747755167075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 14 May 2020 20:12:22 -0000
+Message-Id: <160435865108.22617.7668175607036813335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/orc/urgent
-    old: 97a408167cc09f1cfa0de31a7b70dd88868d743f
-    new: d6ac7215a84ca92b895fdd2e1aa546729417e6e6
+  - ref: refs/heads/master
+    old: b8c158395119be62294da73646a3953c29ac974b
+    new: 865e525db666767eb7bbcfc7d4ce7326b2b19271
