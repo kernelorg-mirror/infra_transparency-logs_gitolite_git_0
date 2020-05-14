@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Thu, 14 May 2020 15:54:46 -0000
-Message-Id: <160435864527.22617.5283469340135623864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 14 May 2020 16:21:35 -0000
+Message-Id: <160435864534.22617.6522184442350475942@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/tags/stm32-dt-for-v5.8-1
-    old: 0000000000000000000000000000000000000000
-    new: 7d2f8d55f7bda51675f48a3c18eef0d6344fa8e0
+  - ref: refs/heads/master
+    old: d38bd513c9bd54b080ba6c27a5a8eda44c491b2a
+    new: cc66050b90d2666c9acdd20461aa16a236b900df
