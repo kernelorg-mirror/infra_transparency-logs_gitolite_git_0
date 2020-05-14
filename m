@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 14 May 2020 17:09:03 -0000
-Message-Id: <160435864624.22617.13471040166987520874@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 14 May 2020 17:12:46 -0000
+Message-Id: <160435864631.22617.5101111942212978249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-next
-    old: 44eaf01834bc7414ab5298d097ed4e142a714420
-    new: 2e374fada9514fe10561a41838a52dc05f0317b4
+  - ref: refs/heads/dev.2020.05.14a
+    old: 0000000000000000000000000000000000000000
+    new: 514375f17d28a6d9bc86d0ad441bea7d81a0c068
+  - ref: refs/heads/dev.2020.05.09a
+    old: 0000000000000000000000000000000000000000
+    new: f947b264331dde395e790628cf7c41f632cad098
