@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Thu, 14 May 2020 10:42:04 -0000
-Message-Id: <160435864093.22617.9702742260889934300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 14 May 2020 10:43:59 -0000
+Message-Id: <160435864103.22617.3123838781557204262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/intel-pinctrl-v5.8-1
-    old: 0000000000000000000000000000000000000000
-    new: 6c917abc1ab7f53efed480bbac474e3d983cccb3
+  - ref: refs/heads/testing/next
+    old: d47b0062a8ad6c5060c84439745c3ce7d21d6bb9
+    new: 1a31a103ce6e5a49c4c04e0709a0da431bcbadd4
