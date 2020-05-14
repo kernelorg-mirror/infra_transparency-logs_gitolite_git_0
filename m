@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 14 May 2020 16:37:47 -0000
-Message-Id: <160435864557.22617.2075194496675831721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 14 May 2020 16:43:41 -0000
+Message-Id: <160435864565.22617.7004814905051316326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-linus
-    old: 1b94e59d30afecf18254ad413e953e7587645a20
-    new: b590b38ca305d6d7902ec7c4f7e273e0069f3bcc
-  - ref: refs/heads/master
-    old: 75de2427eff759c7718a616018723c2b5d92cd86
-    new: 67372cccc149132f055661ff9949915f892ffc7d
+  - ref: refs/heads/usb-linus
+    old: 1449cb2c2253d37d998c3714aa9b95416d16d379
+    new: a0e710a7def471b8eb779ff551fc27701da49599
