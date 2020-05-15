@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 15 May 2020 09:11:03 -0000
-Message-Id: <160435866466.22617.3708564033707288063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
+Date: Fri, 15 May 2020 09:15:07 -0000
+Message-Id: <160435866477.22617.17272142729317656911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: jikos
+repo: pub/scm/linux/kernel/git/livepatching/livepatching
 changes:
-  - ref: refs/heads/acme_core
-    old: e55f523c4ea01d980dee132e05dbcd392789acfa
-    new: 8139f7e64c95146a2ff6a8c11eb15c9c134a06a0
+  - ref: refs/heads/for-5.8/klp-module-fixups
+    old: e3cad841d3d659785146c090813337bb4d4e528b
+    new: f55d9895884b1e816f95b5109b4b3827ae18c4ab
+  - ref: refs/heads/for-next
+    old: 1a0601ade9e132a03fd3e957f6f27e1ed89c1b2e
+    new: 8631420cac7db95f362c32eb22c47356575f316e
