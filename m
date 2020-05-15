@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 15 May 2020 21:35:39 -0000
-Message-Id: <160435868267.22617.13979476653737088771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/b4/b4
+Date: Fri, 15 May 2020 21:44:35 -0000
+Message-Id: <160435868275.22617.1655902147696365808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: mricon
+repo: pub/scm/utils/b4/b4
 changes:
-  - ref: refs/heads/arm/fixes
-    old: e5585a7cebec2eae7dfc427acd64969d6c985031
-    new: d5fef88ccbd3a2d3674e6cc868804a519ef9e5b6
+  - ref: refs/heads/master
+    old: 49b6717b785b82258f3647c79095673a8a3d8bac
+    new: e4e1f6e35d147bb567e3c2d996e628fe1ca6467a
