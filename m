@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 15 May 2020 07:52:25 -0000
-Message-Id: <160435865944.22617.152293028357274675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pali/linux
+Date: Fri, 15 May 2020 07:52:48 -0000
+Message-Id: <160435865952.22617.3804174848959314608@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: pali
+repo: pub/scm/linux/kernel/git/pali/linux
 changes:
-  - ref: refs/heads/kspp/o_exec/v1
-    old: 0000000000000000000000000000000000000000
-    new: 1335373d8e64329ca8131d2932406168d60115b4
+  - ref: refs/heads/mwifiex
+    old: 6a142220eb22cb1605db1d1dce43bec88118523d
+    new: bec1d6ca618b560ad6c5c8e6d1970ae84587d331
