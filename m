@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Fri, 15 May 2020 13:30:33 -0000
-Message-Id: <160435866857.22617.10039822617256804386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jes/fsverity-utils
+Date: Fri, 15 May 2020 13:35:55 -0000
+Message-Id: <160435866864.22617.12303977809088060318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: jes
+repo: pub/scm/linux/kernel/git/jes/fsverity-utils
 changes:
   - ref: refs/heads/master
-    old: b28464a550c536296439b5785ed8852d1e15b35b
-    new: 85e5d839847af54efab170f2b1331b2a6421e647
+    old: 6585eb4968a0f3f0811bd8707ff5b04c78cf1c5e
+    new: ae75f37c4ade32dffda0e440ffc93a7249e5aade
