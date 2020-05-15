@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Fri, 15 May 2020 14:35:06 -0000
-Message-Id: <160435867046.22617.15560948102418693874@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Fri, 15 May 2020 14:36:15 -0000
+Message-Id: <160435867055.22617.11130875972638026116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/tags/for-5.8-i2c
-    old: 55e61e3305d576dac2516a1e8f0d5b4360d30662
-    new: 7ad4caa5982d74089868937b463b923d55b203bc
-  - ref: refs/tags/tegra-for-5.8-arm64-dt
-    old: 5949d5d27efed67fdd462fceda3c9156d980adf3
-    new: 69cad7d3e30bc53562a1612bc074f17e3687a72f
+  - ref: refs/heads/driver-core-testing
+    old: c8be6af9ef16cf44d690fc227a0d2dd7a526ef05
+    new: 93d2e4322aa74c1ad1e8c2160608eb9a960d69ff
