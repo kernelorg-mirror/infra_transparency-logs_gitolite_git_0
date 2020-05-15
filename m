@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 15 May 2020 21:33:36 -0000
-Message-Id: <160435868251.22617.69833871247050155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
+Date: Fri, 15 May 2020 21:35:43 -0000
+Message-Id: <160435868259.22617.8203276725575750256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf
 changes:
-  - ref: refs/heads/arm/fixes
-    old: 39572dd33b780e49077a0db038e4e38604719094
-    new: e5585a7cebec2eae7dfc427acd64969d6c985031
-  - ref: refs/heads/arm/soc
-    old: 2fcf53350810d0e2af9ef57a57957c6c739c5647
-    new: 9d281a4f6fd61341da2fd08bf0b9449ed72b40e3
-  - ref: refs/heads/for-next
-    old: 39572dd33b780e49077a0db038e4e38604719094
-    new: 3de0799350dced4cae786397a6bbafbadbdf1175
+  - ref: refs/heads/master
+    old: 8e1381049ed5d213e7a1a7f95bbff83af8c59234
+    new: f85c1598ddfe83f61d0656bd1d2025fa3b148b99
+  - ref: refs/tags/v5.7-rc5
+    old: 0000000000000000000000000000000000000000
+    new: b80e93f86a3e9938c9c46c4456d0d6d83c07974e
