@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
-Date: Fri, 15 May 2020 10:44:34 -0000
-Message-Id: <160435866655.22617.8401867731168190157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 15 May 2020 11:03:58 -0000
+Message-Id: <160435866662.22617.1786501182936492587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpirko
-repo: pub/scm/linux/kernel/git/jpirko/libteam
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 95037b14e011f236d8b0fbb72e6bf5a88efae101
-    new: 5ba661e5b1378297f60c5567ab0c9b499aa773f0
+  - ref: refs/heads/irq/its-balance-mappings
+    old: eaaad0ba802fc811f434f7760900a1b582ec53f3
+    new: 83c5e7942dc8a6bba7056f153ca40aafd8b6affe
