@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Fri, 15 May 2020 14:33:55 -0000
-Message-Id: <160435867039.22617.6229800486379428211@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Fri, 15 May 2020 14:35:06 -0000
+Message-Id: <160435867046.22617.15560948102418693874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: 2ef96a5bb12be62ef75b5828c0aab838ebb29cb8
-    new: 1ea34b2988554af8a83a44a0a8e5aaa9e5a60c64
+  - ref: refs/tags/for-5.8-i2c
+    old: 55e61e3305d576dac2516a1e8f0d5b4360d30662
+    new: 7ad4caa5982d74089868937b463b923d55b203bc
+  - ref: refs/tags/tegra-for-5.8-arm64-dt
+    old: 5949d5d27efed67fdd462fceda3c9156d980adf3
+    new: 69cad7d3e30bc53562a1612bc074f17e3687a72f
