@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 15 May 2020 09:06:13 -0000
-Message-Id: <160435866455.22617.3616053352237133566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Fri, 15 May 2020 09:11:03 -0000
+Message-Id: <160435866466.22617.3708564033707288063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: e6ff3b37a47bb69d6f799d468f0a48cc701773ac
-    new: dcc98883502a76a969099b9e6570dfa482b111db
+  - ref: refs/heads/acme_core
+    old: e55f523c4ea01d980dee132e05dbcd392789acfa
+    new: 8139f7e64c95146a2ff6a8c11eb15c9c134a06a0
