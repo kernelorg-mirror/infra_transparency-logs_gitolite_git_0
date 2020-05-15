@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 15 May 2020 01:48:26 -0000
-Message-Id: <160435865689.22617.10405325187028292858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Fri, 15 May 2020 02:11:11 -0000
+Message-Id: <160435865696.22617.11341177329365837573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: 5b0004d92b4511c39db0df23aa84395722f1d706
-    new: b92d44b5c2efe70dbe7fc44fdd2ad46f8612418a
+  - ref: refs/heads/libnvdimm-pending
+    old: 91f5d81d2c7bb6dd0733e74204b0515e165f9b7b
+    new: bb12557751a16ec04d801b01492257f720e4718e
