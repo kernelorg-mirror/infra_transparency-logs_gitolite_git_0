@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 15 May 2020 14:50:01 -0000
-Message-Id: <160435867098.22617.9700880488486084657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 15 May 2020 14:53:50 -0000
+Message-Id: <160435867106.22617.17736599451810983959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-5.8/io_uring
-    old: 8469508951d4a324b2df3b5bad75e99922c3b798
-    new: 63b671cd204aeb68f843e213525e60a472671f73
-  - ref: refs/heads/for-next
-    old: 13d9194146bcd27ffb813792ac65550e71d92b71
-    new: e6513c11fd215207b9286b2f63b9f13fcd03fe3f
+  - ref: refs/heads/bleeding-edge
+    old: f6a95d1e7ba3e9abbffe4285627dd68e14613373
+    new: b3abb55e3275afbfbf0af2c374f5a06ad7bc8507
+  - ref: refs/heads/linux-next
+    old: fbe093dd16f4eb35746ca73c063d6290a494a93a
+    new: 8ef6544598d61aab12b6b4613971bf53256b14eb
+  - ref: refs/heads/testing
+    old: fbe093dd16f4eb35746ca73c063d6290a494a93a
+    new: 8ef6544598d61aab12b6b4613971bf53256b14eb
