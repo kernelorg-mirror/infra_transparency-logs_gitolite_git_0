@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 15 May 2020 21:17:54 -0000
-Message-Id: <160435868197.22617.10492807140432656495@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Fri, 15 May 2020 21:18:51 -0000
+Message-Id: <160435868205.22617.16545117106639795550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/tags/v5.7-rc3
+  - ref: refs/tags/apparmor-pr-2020-05-15
     old: 0000000000000000000000000000000000000000
-    new: d0709bb6da2ab6d49b11643e98abdf79b1a2817f
-  - ref: refs/tags/v5.7-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 6142b53a0b14856e032da7f14178ae7b63b2a09d
-  - ref: refs/tags/v5.7-rc5
-    old: 0000000000000000000000000000000000000000
-    new: b80e93f86a3e9938c9c46c4456d0d6d83c07974e
+    new: 6524d161f65d944a69c835f06367165534c5c95b
