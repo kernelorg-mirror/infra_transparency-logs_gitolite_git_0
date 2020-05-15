@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 15 May 2020 19:59:22 -0000
-Message-Id: <160435868022.22617.15705455433334513928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Fri, 15 May 2020 20:00:43 -0000
+Message-Id: <160435868032.22617.128194507959624336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/for-next/pstore
-    old: 77921842febf1e48ae28bc791f3418283bde46cf
-    new: dcaa1e76b774398d32576838c1352ed57a6d6674
+  - ref: refs/heads/for-5.7/upstream-fixes
+    old: 6507ef10660efdfee93f0f3b9fac24b5e4d83e56
+    new: fb68ada81e65d593b51544fa43c284322107a742
+  - ref: refs/heads/for-next
+    old: 20324d3399c4c3bdace0c3edf6040f42df86c8ea
+    new: 6ab875d19f3b6b2f8aa986637c19581c2893075e
