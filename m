@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/fsverity-utils
-Date: Fri, 15 May 2020 13:35:55 -0000
-Message-Id: <160435866864.22617.12303977809088060318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 15 May 2020 13:35:54 -0000
+Message-Id: <160435866871.22617.9232866328741733606@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/fsverity-utils
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 6585eb4968a0f3f0811bd8707ff5b04c78cf1c5e
-    new: ae75f37c4ade32dffda0e440ffc93a7249e5aade
+  - ref: refs/heads/staging-testing
+    old: 8a01032e02c8a0fb3e9f33791023b62dee73cc03
+    new: b50220c136c0a080230438562057a10880a0a123
