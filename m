@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Sat, 16 May 2020 01:05:22 -0000
-Message-Id: <160435868572.22617.16417055735606256215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 16 May 2020 01:59:57 -0000
+Message-Id: <160435868582.22617.8624841289539841228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/dev-test
-    old: ac291d698f38ce0230416fdadb4076a9c0b3d385
-    new: 64f9324c8e90d50a6963b28467195d5e8a06df56
+  - ref: refs/heads/rcu/next
+    old: 13aa649de5d2e4fa2a5f3b54832d32604a360af2
+    new: 53281c92e73ab42f7dec96595dec2476fa8d0a34
