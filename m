@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
-Date: Sat, 16 May 2020 19:08:07 -0000
-Message-Id: <160435869103.22617.5580651887753844682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
+Date: Sat, 16 May 2020 19:08:44 -0000
+Message-Id: <160435869110.22617.8993027684372207231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/devel
+user: matthias.bgg
+repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
-  - ref: refs/tags/entry-v7-base
-    old: 0000000000000000000000000000000000000000
-    new: a91a5417182c850d8ff88e29bb840f02142a4f2e
+  - ref: refs/heads/for-next
+    old: 03856970fef52447778cc9168adca46f11179b69
+    new: 931dde8affeba746f4c3c6ec30eb08b1adc24fc5
