@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 16 May 2020 04:50:03 -0000
-Message-Id: <160435868655.22617.5907694033063038062@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 16 May 2020 05:49:07 -0000
+Message-Id: <160435868666.22617.1194536550102659218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/io_uring-5.7-2020-05-15
-    old: 0000000000000000000000000000000000000000
-    new: 0ce9e203c849519c248dfd0add3308b800cce949
+  - ref: refs/heads/x86/cleanups
+    old: 66648766ef38d8d6c48ded2f59cf98420aec2cdb
+    new: 6255c161a08564e4f3995db31f3d64a5fd24738b
