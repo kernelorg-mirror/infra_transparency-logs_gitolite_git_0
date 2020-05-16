@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
-Date: Sat, 16 May 2020 19:03:45 -0000
-Message-Id: <160435869082.22617.10811152791733597316@gitolite.kernel.org>
+Date: Sat, 16 May 2020 19:04:16 -0000
+Message-Id: <160435869092.22617.13099459181103892339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: matthias.bgg
 repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
-  - ref: refs/heads/v5.7-next/dts32
-    old: b386ab582cdf4faf18126e1285cbe7beb1b43c87
-    new: 189881af810d452b592ee958db43eb4c57df9803
+  - ref: refs/heads/for-next
+    old: b14f2f16ee1481b16a4aa2ea47a837d4b29f0775
+    new: 03856970fef52447778cc9168adca46f11179b69
