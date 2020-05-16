@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 16 May 2020 15:07:57 -0000
-Message-Id: <160435868865.22617.8612776120422401791@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 16 May 2020 15:08:37 -0000
+Message-Id: <160435868875.22617.10141077725295534086@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/testing
-    old: cef077e6aa4c7dbe2f23e1201cf705f9540ec467
-    new: 6198bdb48922c03348724d1a4d528d34c548abaa
+  - ref: refs/heads/x86/fpu
+    old: 16171bffc829272d5e6014bad48f680cb50943d9
+    new: 55e00fb66fd5048f4a3ee357018fd26fc527abca
