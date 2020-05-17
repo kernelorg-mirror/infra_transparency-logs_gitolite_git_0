@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Sun, 17 May 2020 09:48:00 -0000
-Message-Id: <160435869359.22617.6945069743610009562@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 17 May 2020 09:53:26 -0000
+Message-Id: <160435869367.22617.1894886520388377392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/urgent
-    old: 6d18c58caf5b45ee8fb0cd90e4e109605ad7d5c4
-    new: b4f1874c62168159fdb419ced4afc77c1b51c475
-  - ref: refs/tags/efi-urgent
-    old: 1c3597292869bb72d57b78fe6ccfc747dc3e6c65
-    new: 8c5f253b5d5648f061658fadf405f0b66658ca55
+  - ref: refs/heads/kbuild
+    old: 19f0db6712c2cfd649912f6735600d5717e31c21
+    new: 93644dbefb852833d8acc98b219b579cc542a546
