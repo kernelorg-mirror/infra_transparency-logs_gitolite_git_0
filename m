@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 17 May 2020 20:10:09 -0000
-Message-Id: <160435869820.22617.9229197855234309193@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Sun, 17 May 2020 20:42:28 -0000
+Message-Id: <160435869827.22617.13741818377691073398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/master
-    old: 5a9ffb954a3933d7867f4341684a23e008d6839b
-    new: 9b1f2cbdb6d3062c468d3f9b579501f0f7ce330b
+  - ref: refs/heads/ux500-dts
+    old: 2ae6193a1b95a128d040f0181d592bbf2705407b
+    new: 4908471e1ed767504ccfe3561e3a72c7458b1138
