@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Sun, 17 May 2020 21:36:55 -0000
-Message-Id: <160435869850.22617.17175549659698305445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rw/ubifs
+Date: Sun, 17 May 2020 21:40:03 -0000
+Message-Id: <160435869858.22617.7304729039381661196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: rw
-repo: pub/scm/linux/kernel/git/mtd/linux
+repo: pub/scm/linux/kernel/git/rw/ubifs
 changes:
-  - ref: refs/heads/mtd/fixes
-    old: 2098c564701c0dde76063dd9c5c00a7a1f173541
-    new: d5baa0ec83de3739de003f3706c2ddd428f61001
+  - ref: refs/heads/next
+    old: 3676f32a98cd6ed4481c21bceb8b4829d4b6d1cf
+    new: 0e7572cffe442290c347e779bf8bd4306bb0aa7c
