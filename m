@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 17 May 2020 23:52:24 -0000
-Message-Id: <160435870163.22617.14872706147115561580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Sun, 17 May 2020 23:54:32 -0000
+Message-Id: <160435870173.22617.8388699046566954283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/master
-    old: 9b1f2cbdb6d3062c468d3f9b579501f0f7ce330b
-    new: b9bbe6ed63b2b9f2c9ee5cbd0f2c946a2723f4ce
-  - ref: refs/tags/v5.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
+  - ref: refs/tags/mediatek-drm-next-5.8
+    old: 39fcaaa94f7b260d90220427ce44cfe1b9163bb6
+    new: 0f50c005020adcb3b35225dbf352ca10cf8ad4ef
