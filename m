@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
-Date: Mon, 18 May 2020 07:39:58 -0000
-Message-Id: <160435870497.22617.13148160471867180363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 18 May 2020 07:45:33 -0000
+Message-Id: <160435870505.22617.16922713619990920011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/uniphier-dt-v5.8
-    old: 0000000000000000000000000000000000000000
-    new: bd5d43be2c2a8fe1736a2cbac6bf92236b3e4e8c
-  - ref: refs/tags/uniphier-dt64-v5.8
-    old: 0000000000000000000000000000000000000000
-    new: e6366b03a195f1d2a5c073ed1ab8db761376ba8a
+  - ref: refs/heads/master
+    old: d53b1162d72a24c8bd2b03116d83070b4e770eaa
+    new: dbfe7d74376e187f3c6eaff822e85176bc2cd06e
