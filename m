@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 18 May 2020 15:53:21 -0000
-Message-Id: <160435871819.22617.16201865434512051336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 18 May 2020 15:55:02 -0000
+Message-Id: <160435871826.22617.4294945521432290669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: bot-korg-remail
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: 99a76173dbb318f0c52f25f3a8914dd9e75243e2
-    new: c6f78a1e43df8ea79b378ac968f581d35e3e5ea3
+  - ref: refs/heads/for-rc
+    old: f0abc761bbb9418876cc4d1ebc473e4ea6352e42
+    new: 221e97d6fb6606100f9b06f7f55a3346be6ee2c0
