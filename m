@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 18 May 2020 00:50:02 -0000
-Message-Id: <160435870180.22617.2055456244760352828@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
+Date: Mon, 18 May 2020 01:18:08 -0000
+Message-Id: <160435870188.22617.17525479920871047899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: linkinjeon
+repo: pub/scm/linux/kernel/git/linkinjeon/exfat
 changes:
-  - ref: refs/heads/for-5.8/io_uring
-    old: 058d596e479a93a7d44be250669313f66f01910f
-    new: 268e9cb784b94a0eb0d3284516edddaa7e73c84d
+  - ref: refs/heads/master
+    old: b4f633221f0aeac102e463a4be46a643b2e3b819
+    new: b9bbe6ed63b2b9f2c9ee5cbd0f2c946a2723f4ce
