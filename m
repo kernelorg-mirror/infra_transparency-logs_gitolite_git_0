@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 18 May 2020 09:17:46 -0000
-Message-Id: <160435870739.22617.2725270098270279713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brodo/linux
+Date: Mon, 18 May 2020 09:19:54 -0000
+Message-Id: <160435870747.22617.822552318629997040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: brodo
+repo: pub/scm/linux/kernel/git/brodo/linux
 changes:
-  - ref: refs/heads/scmi_integ
-    old: d83781d18130043ea2922f2469b91b91fa019547
-    new: bd1a17564ade5e2b90fbe014f8ade163c8b502d4
+  - ref: refs/heads/pcmcia-next
+    old: a8c122f72d944f0e77b58c8b44a539a8f0e39017
+    new: 46d0797906633d82bd50ef26780ee39fac5d27d6
