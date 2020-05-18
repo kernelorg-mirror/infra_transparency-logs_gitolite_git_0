@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Mon, 18 May 2020 15:07:18 -0000
-Message-Id: <160435871697.22617.5168045517901304120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Mon, 18 May 2020 15:10:38 -0000
+Message-Id: <160435871704.22617.36366459548755479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/at91/linux
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/tags/at91-5.8-dt
-    old: 0000000000000000000000000000000000000000
-    new: 0b0c2655ef6bd2ed5873ff146b99c7fe89523963
+  - ref: refs/heads/for.5-7
+    old: a4fe2b4d87c9f2298ae6a641a7a64bc941d079d0
+    new: 0000000000000000000000000000000000000000
