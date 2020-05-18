@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Mon, 18 May 2020 18:52:04 -0000
-Message-Id: <160435872244.22617.6723975794587304184@gitolite.kernel.org>
+Date: Mon, 18 May 2020 18:52:05 -0000
+Message-Id: <160435872252.22617.11430723360281269857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: andersson
 repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/arm64-for-5.8
-    old: 39f3d3bb05a43414905aba33f6250e8ddaea38b6
-    new: 909bc56cb0085c1ad3c787a7bebe80ed754ff608
+  - ref: refs/heads/ci-next
+    old: e9fb07ff0a66aa73a9a8acffe20d153d94d60904
+    new: 6b2ac645f43efc35eff06a8affb9348ff1ab9e78
