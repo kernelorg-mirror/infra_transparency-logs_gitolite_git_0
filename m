@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 18 May 2020 09:24:08 -0000
-Message-Id: <160435870796.22617.10920913304935781314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Mon, 18 May 2020 09:30:39 -0000
+Message-Id: <160435870807.22617.6314747302873782224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/m68k-queue
-    old: c7630f6386a3bf73cca7b07bb2d038f41658177e
-    new: 4684d38e4d478644c6c5c9cc484d45fe747bfced
+  - ref: refs/heads/jd/fqhash
+    old: 1f01d4e013bfb7e20a21c3948d0ca026d85731e6
+    new: 80419ae4859f157c9269ccba2d6a1f64fa244099
