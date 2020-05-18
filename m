@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Mon, 18 May 2020 15:14:27 -0000
-Message-Id: <160435871726.22617.1684246941497736551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
+Date: Mon, 18 May 2020 15:16:17 -0000
+Message-Id: <160435871733.22617.9969189269769451353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: pmladek
+repo: pub/scm/linux/kernel/git/printk/linux
 changes:
-  - ref: refs/tags/v5.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
+  - ref: refs/heads/for.5-7
+    old: e8cc2b97ca5aa12152c302b2f5d41d125e55ab1f
+    new: 0000000000000000000000000000000000000000
