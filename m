@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 18 May 2020 17:33:32 -0000
-Message-Id: <160435872050.22617.10484950913250354554@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 18 May 2020 17:35:08 -0000
+Message-Id: <160435872061.22617.13173487015317275018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/for-5.7
-    old: 0e36f32f6b6c4c86a6bf3d6f0940831691b0a3b0
-    new: 8ba4dc3cff8cbe2c571063a5fd7116e8bde563ca
+  - ref: refs/heads/linux-4.19.y
+    old: 31c38da5c0fd8f2f12c5bcd47fbe90a9d87c0d99
+    new: ff1170bc0ae95f29422b828165e36382a33b2dd3
