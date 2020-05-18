@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Mon, 18 May 2020 02:01:31 -0000
-Message-Id: <160435870210.22617.6060956560041884097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Mon, 18 May 2020 02:21:48 -0000
+Message-Id: <160435870217.22617.12135846190995397970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/testing/fam1
-    old: a8c30e1fa8ff56edec6549e61ebe187aefe3d094
-    new: 8c8adc271674feebc952b65a797761a0f33f2e47
+  - ref: refs/heads/master
+    old: cf520c64301204afa8272a94cc2e1495a425446a
+    new: 04e49867fad1f4a0739862bb15133f96ace1d190
+  - ref: refs/heads/next
+    old: cf520c64301204afa8272a94cc2e1495a425446a
+    new: 04e49867fad1f4a0739862bb15133f96ace1d190
