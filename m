@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Mon, 18 May 2020 07:38:25 -0000
-Message-Id: <160435870490.22617.11599971864991407118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Mon, 18 May 2020 07:39:58 -0000
+Message-Id: <160435870497.22617.13148160471867180363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tsbogend
-repo: pub/scm/linux/kernel/git/mips/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/mips-next
-    old: 2971317ab04a38e34be5f4d62a65000b63857686
-    new: 8be26bab0ea2097ab1d7bca85fb3b2e295faf5ec
+  - ref: refs/tags/uniphier-dt-v5.8
+    old: 0000000000000000000000000000000000000000
+    new: bd5d43be2c2a8fe1736a2cbac6bf92236b3e4e8c
+  - ref: refs/tags/uniphier-dt64-v5.8
+    old: 0000000000000000000000000000000000000000
+    new: e6366b03a195f1d2a5c073ed1ab8db761376ba8a
