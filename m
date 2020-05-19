@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krisman/unicode
-Date: Tue, 19 May 2020 05:10:37 -0000
-Message-Id: <160435873445.22617.16373624909325879171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 19 May 2020 05:13:29 -0000
+Message-Id: <160435873453.22617.2190186470918592714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krisman
-repo: pub/scm/linux/kernel/git/krisman/unicode
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: cfeb007a96b15cafe1b8cc7aa8d43da77a97b7ae
-    new: 22646759d87c1e0085c3c473d25ed6ad0d6a8e75
+  - ref: refs/heads/dev-queue
+    old: cbcbf4f29548030710cedcaccbdacb5851a1f112
+    new: 7c7dd63d321082aff5fb170d27beab8a756e3434
