@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Tue, 19 May 2020 15:31:10 -0000
-Message-Id: <160435874485.22617.8112269472652531017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 19 May 2020 15:33:28 -0000
+Message-Id: <160435874495.22617.14668588309199329909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/tags/clk-v5.8-samsung
-    old: 0000000000000000000000000000000000000000
-    new: 52a03e6e06c50681320db8e34f104d16cf604159
+  - ref: refs/heads/master
+    old: 59929cd1fec508a48ea2a04d8f2e4fdef907a2cd
+    new: 2bcc6eb793d47123222323c54abadcece4fef6b5
