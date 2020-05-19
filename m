@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
-Date: Tue, 19 May 2020 09:02:17 -0000
-Message-Id: <160435873788.22617.16081389032365231842@gitolite.kernel.org>
+Date: Tue, 19 May 2020 09:05:38 -0000
+Message-Id: <160435873795.22617.9093231025487790942@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pmladek
 repo: pub/scm/linux/kernel/git/printk/linux
 changes:
-  - ref: refs/heads/for-5.8
-    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-    new: bdb7f05309267ac5dce1dd78a5b246552743a95f
+  - ref: refs/heads/for-next
+    old: 2ef96a5bb12be62ef75b5828c0aab838ebb29cb8
+    new: 1e89a3c14e47c6a89b1d1bdf52a7d33d5a2c2ccf
