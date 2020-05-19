@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 19 May 2020 20:39:04 -0000
-Message-Id: <160435875235.22617.7583144415011120684@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+Date: Tue, 19 May 2020 21:01:56 -0000
+Message-Id: <160435875242.22617.3721127683626129658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
 changes:
-  - ref: refs/tags/noinstr-rcu-2020-05-19
-    old: 0000000000000000000000000000000000000000
-    new: 5f06a6ee7d86bbd871bf3ad4ba7a6c8805876f1a
+  - ref: refs/heads/master
+    old: aeaf88b3c981344cf7c6a933eaddf173f1a881ff
+    new: 55dfd5d67c45d13ed4ac65006e96a5e06fd4c040
