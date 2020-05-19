@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 19 May 2020 15:09:15 -0000
-Message-Id: <160435874425.22617.8129344387981106296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 19 May 2020 15:13:17 -0000
+Message-Id: <160435874433.22617.13232898798572813362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/staging-testing
-    old: cf5ffd22e409e2cb7a7adc1f69fbcb92c335e273
-    new: 8da047603bbcfddda6eb6ebbee0dc52c34badc6e
+  - ref: refs/heads/master
+    old: 96586dd9268d26b278a1dd9110080001a6acbb0f
+    new: 59929cd1fec508a48ea2a04d8f2e4fdef907a2cd
