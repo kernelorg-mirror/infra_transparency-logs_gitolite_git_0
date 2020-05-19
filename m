@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
-Date: Tue, 19 May 2020 13:35:33 -0000
-Message-Id: <160435874073.22617.4925497257982571112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 19 May 2020 13:40:19 -0000
+Message-Id: <160435874083.22617.18342918208745081363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 1307235ee7aa7c4e91b5c9ca8b6ab1036a6f4c9b
-    new: 86c1cda5bffa18d52124c82ab4c32f4ac779bcd7
+  - ref: refs/heads/for-5.8
+    old: 7db097dcddef6718aee850d9d9ba4a29c8a9c7d9
+    new: 73da2352075adb24868229f9463736a5dd331b95
