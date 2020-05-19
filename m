@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 19 May 2020 16:08:41 -0000
-Message-Id: <160435874562.22617.8842389225307512869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 19 May 2020 16:11:45 -0000
+Message-Id: <160435874568.22617.1588575792666692834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/omap-for-v5.8/dt
-    old: e88ba436e5615f5bb94deecbbb924227b15bbebb
-    new: 0b4edf111870b83ea77b1d7e16b8ceac29f9f388
+  - ref: refs/heads/for-next
+    old: 508578f2f5601816ea29bec5cda00ea7d95a856d
+    new: 188b1f949bde0d0afec706192b58a11c83223252
+  - ref: refs/heads/xfs-5.8-merge
+    old: 508578f2f5601816ea29bec5cda00ea7d95a856d
+    new: 188b1f949bde0d0afec706192b58a11c83223252
+  - ref: refs/tags/xfs-5.8-merge-6
+    old: 0000000000000000000000000000000000000000
+    new: cdcbcea10d7389609327e29b6d006d2c0d6f7480
