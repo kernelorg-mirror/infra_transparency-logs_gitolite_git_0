@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Tue, 19 May 2020 22:23:50 -0000
-Message-Id: <160435875338.22617.11926116517118884844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Tue, 19 May 2020 22:30:16 -0000
+Message-Id: <160435875349.22617.6367128895820084133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: aaf4ae403c5acff9127e81446bb858719d3b120f
-    new: 6ca672ed87a6f8812fa408ea0b3161e68ce2351e
+  - ref: refs/heads/fixes
+    old: 784233a6d4a56f1d0e6e4490fbf38d3cce5742ec
+    new: 4e89b7210403fa4a8acafe7c602b6212b7af6c3b
