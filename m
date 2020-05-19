@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
-Date: Tue, 19 May 2020 07:00:09 -0000
-Message-Id: <160435873550.22617.8291204242314100009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 19 May 2020 07:03:51 -0000
+Message-Id: <160435873561.22617.9438583968653030000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/pinctrl/samsung
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/samsung-pinctrl-5.8
+  - ref: refs/heads/master
+    old: d43a155ee0b2ec13e234c629013fc6c53f3dd071
+    new: 8656af701da16f567274245f7ffd0e7cca067d0d
+  - ref: refs/tags/ath-202005190656
     old: 0000000000000000000000000000000000000000
-    new: bd97a8714e1a951c1203b676b528f82a4111b6ea
+    new: 8656af701da16f567274245f7ffd0e7cca067d0d
