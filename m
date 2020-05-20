@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 20 May 2020 12:14:16 -0000
-Message-Id: <160435876661.22617.11499630438011590441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Wed, 20 May 2020 12:36:11 -0000
+Message-Id: <160435876668.22617.16626304023282571438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: c5d6082d35e0bcc20a26a067ffcfddcb5257e580
-    new: 128516e49de67d10d52fba62ef8d482b220ac4b0
+  - ref: refs/heads/master
+    old: 2ef96a5bb12be62ef75b5828c0aab838ebb29cb8
+    new: b9bbe6ed63b2b9f2c9ee5cbd0f2c946a2723f4ce
