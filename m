@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 20 May 2020 14:17:44 -0000
-Message-Id: <160435876884.22617.7676800044751614764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+Date: Wed, 20 May 2020 14:21:25 -0000
+Message-Id: <160435876895.22617.12124546331495580180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
 changes:
-  - ref: refs/heads/tmp.perf/core
-    old: 4a7db7a35d5f478379e5c3c97d6f115c6e0bfc14
-    new: 7c0f89a9fd0df01edf0a8ae8bc8edc878592d58c
+  - ref: refs/heads/linux-3.16.y-rc
+    old: e5a5cf092d58ad7988b9d6959e942ec138dc4efd
+    new: 31cff88f1d17cbf917488a8f31256b6d0438e31a
