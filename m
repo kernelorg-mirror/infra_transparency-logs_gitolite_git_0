@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Wed, 20 May 2020 14:11:13 -0000
-Message-Id: <160435876871.22617.6552731727094692853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 20 May 2020 14:14:51 -0000
+Message-Id: <160435876878.22617.13784262726213528349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/tags/ovl-fixes-5.7-rc7
-    old: 0000000000000000000000000000000000000000
-    new: bc7dae69b29e44d38bb80c7b1ca3809aa563080c
+  - ref: refs/heads/2020-05-16/ipv6_route_max_sizes
+    old: 042cd04ca67a96a179652286256a4138aaa501ea
+    new: 927ba1acd79779b25ea400749eb846f4eb4b636c
