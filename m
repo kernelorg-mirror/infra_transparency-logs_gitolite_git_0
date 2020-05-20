@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 15 May 2020 03:33:48 -0000
-Message-Id: <160435875823.22617.14213713706981191940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 20 May 2020 02:27:15 -0000
+Message-Id: <160435875830.22617.9443988040240371187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/dm-5.8
-    old: ec6c5a3b6abfc3bf50090c2301fe85cb67084294
-    new: 6c871f63986b34c7768080259ddf5991c55ee385
+  - ref: refs/tags/mkp-scsi-queue
+    old: 5be952167963fc002222da6946f95b64d47bc5f5
+    new: 5f025e34f67b195754386814494fb69a1380f809
