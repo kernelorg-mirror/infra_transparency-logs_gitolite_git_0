@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 20 May 2020 17:45:54 -0000
-Message-Id: <160435877217.22617.7395957874874557903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Wed, 20 May 2020 17:50:22 -0000
+Message-Id: <160435877224.22617.12912181081767321127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/tags/efi-arm-no-relocate-for-rmk
-    old: ff54f39ad5c574e6006137920740a5a6c2abac42
-    new: ea7d9a03c1a942b615a15ef421b1dcd49bed5c28
+  - ref: refs/heads/for-next/acpi
+    old: 701dafe0670c736c0131328c0fd64c1190f0bb0c
+    new: 50c8ab8d9fbf5b18d5162a797ca26568afc0af1a
+  - ref: refs/heads/for-next/cpufeature
+    old: eeb2d87ece1219cff33e5107c2a6d57803354d15
+    new: f73531f0257f6bac44a8c9d5c2f3a3ccaea3d1e9
