@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 20 May 2020 09:29:17 -0000
-Message-Id: <160435876515.22617.1411972700105580789@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 20 May 2020 09:30:04 -0000
+Message-Id: <160435876521.22617.11360320381315648763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/queue-next
-    old: 7bdfcacc67a688c38496a34c04ba0a61795654b2
-    new: 325b6b1a4c1bbf74169ba5edb659a2fcaee20f83
-  - ref: refs/heads/queue-rc
-    old: d3f969b182c56501c4bef0988540d7ebb54cd8ce
-    new: a90a283743c94b4ba44bc4e4ab64881076f4f85e
+  - ref: refs/heads/ib-mfd-hwmon-5.8
+    old: 0000000000000000000000000000000000000000
+    new: 3bce5377ef66a8700dcf7a9cb89b7aeb99326cb7
