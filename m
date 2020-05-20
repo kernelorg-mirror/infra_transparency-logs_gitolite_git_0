@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 20 May 2020 23:07:34 -0000
-Message-Id: <160435877687.22617.14799720185524562285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 20 May 2020 23:27:24 -0000
+Message-Id: <160435877695.22617.17733987934431638485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/testing
-    old: cd189be196f9be9cb80c63f85994534e2a127f6d
-    new: 8190b37541ee6d6b2b24f7136236a3c61520545d
+  - ref: refs/heads/pci/virtualization
+    old: 0000000000000000000000000000000000000000
+    new: efaa35873d66bf4a4903f757333692766e34e448
