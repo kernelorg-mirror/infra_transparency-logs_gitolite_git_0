@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
-Date: Wed, 20 May 2020 19:43:29 -0000
-Message-Id: <160435877341.22617.9591159186379196707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 20 May 2020 19:47:57 -0000
+Message-Id: <160435877348.22617.16318325492751013647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/palo
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: fe4887aa5ee6b3296978c659884bc109c23545e7
-    new: f89b081d290a5983bc0956bab56f297535345368
+  - ref: refs/heads/dm-5.8
+    old: 5b113e74d904d69010f8d522a0d26107b5b8fec1
+    new: 22604877e010f82656bcb20a0123dae083da8a92
