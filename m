@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 20 May 2020 20:39:30 -0000
-Message-Id: <160435877449.22617.4877133952765809934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 20 May 2020 20:41:26 -0000
+Message-Id: <160435877459.22617.5406748508924570413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/ceph-fscache-iter
-    old: aa106f9d1da532ec6167fc31009619b26f68407c
-    new: dd30af9185f80cb37a460728ceea2c26464176b5
+  - ref: refs/heads/add_spi_reset
+    old: 0000000000000000000000000000000000000000
+    new: 9c6ef042a48b949cd92dce0cb2f90586a6ea8c77
