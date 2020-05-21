@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 21 May 2020 11:10:10 -0000
-Message-Id: <160435878676.22617.1893269520241193471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
+Date: Thu, 21 May 2020 11:22:02 -0000
+Message-Id: <160435878682.22617.18003288517938997093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: linkinjeon
+repo: pub/scm/linux/kernel/git/linkinjeon/exfat
 changes:
-  - ref: refs/heads/smccc_v1_2_soc_id
-    old: a9b4999a429a008a270234b8342325d3ac76ee96
-    new: 69a7243f462e7daab7a2d633e59581c78847fcb9
+  - ref: refs/heads/work.namecase
+    old: 8db3119c42ff043fc2373721276185af45315e4d
+    new: 935198300c99d0fe3615282c12c8fd82bcdd9a90
