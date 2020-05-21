@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux-compat
-Date: Thu, 21 May 2020 04:35:19 -0000
-Message-Id: <160435878138.22617.17598736575444258291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 21 May 2020 05:18:06 -0000
+Message-Id: <160435878148.22617.1466615230339594931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux-compat
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/notes/signatures/tar
-    old: 079d62da1caf97b5561f7b4bebede572e0a2f364
-    new: fceb438c5efc3c725bf6a70adeddb6f80901cfa8
+  - ref: refs/heads/fixes
+    old: 05d18ae1cc8a0308b12f37b4ab94afce3535fac9
+    new: f2e6b75f6ee82308ef7b00f29e71e5f1c6b3d52a
