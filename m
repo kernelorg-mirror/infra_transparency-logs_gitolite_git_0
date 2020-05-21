@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Thu, 21 May 2020 22:28:53 -0000
-Message-Id: <160435879974.22617.15667088762423975905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux-compat
+Date: Thu, 21 May 2020 22:30:38 -0000
+Message-Id: <160435879984.22617.15359531956926957833@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux-compat
 changes:
-  - ref: refs/tags/apparmor-pr-2020-05-21
-    old: 0000000000000000000000000000000000000000
-    new: 060237206f0268a56e14ba5cf3b1057d0b3df7b4
+  - ref: refs/heads/master
+    old: 89178f2191ed1d3b74aa8225e7ec82b709f74b86
+    new: c5629aaeb9263a357e6d4836cb1aa116f8dd2239
