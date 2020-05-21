@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/quota/quota-tools
-Date: Thu, 21 May 2020 08:19:13 -0000
-Message-Id: <160435878458.22617.4968801291127429843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 21 May 2020 08:41:05 -0000
+Message-Id: <160435878469.22617.7495381673360515548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/utils/quota/quota-tools
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: fdd774bf08e56872ae4c0420e0f01efa25e715d6
-    new: 13bb8c2daca0f1c1099ce6ba9dcb23319f7955d0
+  - ref: refs/heads/usb-next
+    old: d49292025f79693d3348f8e2029a8b4703be0f0a
+    new: e9ccc35b86653cb15e9bffbe2cbef8781ea2c1dd
