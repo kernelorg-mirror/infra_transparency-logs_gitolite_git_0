@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 21 May 2020 01:50:02 -0000
-Message-Id: <160435877933.22617.15644087687994760461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 21 May 2020 01:54:39 -0000
+Message-Id: <160435877945.22617.13436842498588495941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/master
-    old: 115a54162a6c0d0ef2aef25ebd0b61fc5e179ebe
-    new: b85051e755b0e9d6dd8f17ef1da083851b83287d
+  - ref: refs/heads/topic-zol-remove
+    old: 5d4c7fa17baa5074e77b429bd30b561d6f8f5ce5
+    new: 3138fa6a1832fdb830784a9781e63d739c0fdef7
