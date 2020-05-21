@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/rdma
-Date: Thu, 21 May 2020 01:09:20 -0000
-Message-Id: <160435877859.22617.15609907140958697205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 21 May 2020 01:10:28 -0000
+Message-Id: <160435877871.22617.6477386265086927618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/rdma
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/for-next
-    old: 52c81f47f0d2680f0b2e7b61c1fa4d8ad35f3020
-    new: f11e0ec55f0c80ff47693af2150bad5db0e20387
+  - ref: refs/heads/v5.8-armsoc/dts64
+    old: 2b99e6196663199409540fb95798dba464e34343
+    new: b2cb68e864222eb3cc1d7c3c06edc40469699983
+  - ref: refs/tags/v5.8-rockchip-dts64-1
+    old: 0000000000000000000000000000000000000000
+    new: 1e9ff416d31b104031633f148fbec321bc0c1f0f
