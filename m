@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Thu, 21 May 2020 16:47:58 -0000
-Message-Id: <160435879120.22617.10968034808530566385@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 21 May 2020 16:53:53 -0000
+Message-Id: <160435879130.22617.15278204953010262948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: b8fad4bcd02210912de8cbdefcd77e9ca743a575
-    new: f0fe1cd9e4fe2e937f452561b62c4ab9d0989ece
+  - ref: refs/heads/for-linus
+    old: 2450d0644dea63a5ee8f29d1fb5a0904af5c31b0
+    new: 83c813e237b8edf0fe8184ccdf3dc9622202084c
+  - ref: refs/heads/for-next
+    old: 57155a88f9237b7411f41241046d278f53460d9c
+    new: 2226db50aef2131aaeeffd66a66c8c86a1fd1245
