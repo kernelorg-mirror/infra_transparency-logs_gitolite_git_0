@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pali/linux
-Date: Thu, 21 May 2020 09:01:14 -0000
-Message-Id: <160435878525.22617.12383072841899721267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 21 May 2020 09:01:47 -0000
+Message-Id: <160435878532.22617.7215023390435060599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pali
-repo: pub/scm/linux/kernel/git/pali/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/mwifiex
-    old: bec1d6ca618b560ad6c5c8e6d1970ae84587d331
-    new: 28be19a5884e53d50829cc74f4cfd041097e7d17
+  - ref: refs/heads/driver-core-linus
+    old: 44e960490ddf868fc9135151c4a658936e771dc2
+    new: 4ef12f7198023c09ad6d25b652bd8748c965c7fa
