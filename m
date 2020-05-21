@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
-Date: Thu, 21 May 2020 17:01:25 -0000
-Message-Id: <160435879151.22617.5109123039675572932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Thu, 21 May 2020 17:07:11 -0000
+Message-Id: <160435879158.22617.14434150908845382449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: matthias.bgg
-repo: pub/scm/linux/kernel/git/matthias.bgg/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 1a17baffc684f9bcac1f7d32d2089d344190546d
-    new: 93fb92576566d6a23dc05c5d8f409a5ff2283f9f
+  - ref: refs/heads/add_spi_reset
+    old: 9c6ef042a48b949cd92dce0cb2f90586a6ea8c77
+    new: aef2b35882b04b0715dc8ed0f104c670cd3756f3
