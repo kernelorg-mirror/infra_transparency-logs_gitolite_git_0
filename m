@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 21 May 2020 20:20:49 -0000
-Message-Id: <160435879528.22617.6674109697050089360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 21 May 2020 20:23:03 -0000
+Message-Id: <160435879534.22617.12331152405489054440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/droid4-pending-v5.7
-    old: 6d7c0f75a5228752b8be07391febb3f7ed7ae3e0
-    new: c79f709cdba38b9a054d444f4eabc0e1126f06cc
+  - ref: refs/heads/pci/switchtec
+    old: 0000000000000000000000000000000000000000
+    new: b8af85492fbf1acfb63b1f83e4faafbaa11c73eb
