@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Fri, 22 May 2020 11:40:09 -0000
-Message-Id: <160435880967.22617.7253734175645860480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 22 May 2020 12:01:25 -0000
+Message-Id: <160435880976.22617.12814652767847207075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/pci/pci-bridge-emul
+  - ref: refs/heads/queue
+    old: 9d5272f5e36155bcead69417fd12e98624e7faef
+    new: 902eca2cda9938b3e79dadc77f2f96cbce285df9
+  - ref: refs/heads/nested-svm
     old: 0000000000000000000000000000000000000000
-    new: 1446978d560fd708af4dfc10863109bc098e5b26
+    new: 850f639a80bad29ce2f6f53ac816ba1333324fa0
