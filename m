@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 22 May 2020 15:19:43 -0000
-Message-Id: <160435881509.22617.13390804431759633591@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Fri, 22 May 2020 15:39:31 -0000
+Message-Id: <160435881516.22617.7134138122674661637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: 71fae0e6668e7bd1496b5f93187e7a6d2176d1a4
-    new: 2a41d0f91443f4b6f2aa5b046b4f1b41957fc1c2
+  - ref: refs/heads/gpio/for-next
+    old: 3831c051dfbf58595085e432acc00ad4efcf54cc
+    new: 47a3734b03904bbccbba0c8f78cf2b0f0aa157e7
