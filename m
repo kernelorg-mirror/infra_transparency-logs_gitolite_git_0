@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Fri, 22 May 2020 06:21:53 -0000
-Message-Id: <160435880576.22617.13967240223337509420@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 22 May 2020 06:39:50 -0000
+Message-Id: <160435880582.22617.16623943916122981400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/queue-next
-    old: 2c8a342dd80964943c70b8d9dc3b9c2191a2e9bc
-    new: 0cf14b62fbda8174704735a58284c57fdba64bee
+  - ref: refs/heads/for-next
+    old: d6de0fcfaa994f794a9560754f7bc89a0eec8ecd
+    new: 98bc42f0093538854eecb87cfdae53930c74fe83
