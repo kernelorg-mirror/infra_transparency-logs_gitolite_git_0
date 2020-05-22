@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Fri, 22 May 2020 03:45:23 -0000
-Message-Id: <160435880449.22617.16023855815297615439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Fri, 22 May 2020 03:47:24 -0000
+Message-Id: <160435880459.22617.5285942896462608030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/xfs-async-inode-reclaim
-    old: 0000000000000000000000000000000000000000
-    new: a6b06a056446a604d909fd24f24c78f08f5be671
+  - ref: refs/heads/opp/linux-next
+    old: ceedbb067a3717ddaa8609ee0565b53ee9422c9c
+    new: 9c07a24d9d978ab60fa9d9e9b6ecc643bee66d02
