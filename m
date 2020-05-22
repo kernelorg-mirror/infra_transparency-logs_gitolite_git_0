@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Fri, 22 May 2020 02:29:03 -0000
-Message-Id: <160435880375.22617.17519348202705324176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Fri, 22 May 2020 02:34:45 -0000
+Message-Id: <160435880382.22617.1341622099437673870@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/add_spi_reset_v2
+  - ref: refs/heads/for-next
     old: 0000000000000000000000000000000000000000
-    new: 7f59edb8e358aedaafcd3228b5a5d355071ff8a3
+    new: 0e698dfa282211e414076f9dc7e83c1c288314fd
