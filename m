@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 22 May 2020 13:14:19 -0000
-Message-Id: <160435881209.22617.16559821137809610440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 22 May 2020 13:14:33 -0000
+Message-Id: <160435881219.22617.6703101056223219835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
   - ref: refs/heads/for-linus
-    old: e881587896db7a10902579c44350a01f7557a6d8
-    new: c48d2e2735eb0ad18318721bcc12b20d452c4b3b
+    old: 7bdca7b2e5521c5c65d1b9fa5c75d198d51369ae
+    new: a8526ae95e0934ad4c2a4ae556cedb56c3f552a0
   - ref: refs/heads/for-next
-    old: 6027a24c33db663f731cb5c832a510b5d4579c69
-    new: 9a9616fe0a3c3c764cb5d58eea468b49fa43af9b
+    old: 95a220eb04f4e93096241b30810a3e868dbd3686
+    new: e78e8e2474d11f466be3a77cf106d508775e7029
