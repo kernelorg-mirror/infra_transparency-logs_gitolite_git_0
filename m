@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 22 May 2020 22:03:14 -0000
-Message-Id: <160435881997.22617.17869845762314188922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/b4/b4
+Date: Fri, 22 May 2020 22:13:39 -0000
+Message-Id: <160435882005.22617.13323304963803825134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: mricon
+repo: pub/scm/utils/b4/b4
 changes:
-  - ref: refs/heads/renesas/defconfig-2
-    old: 0000000000000000000000000000000000000000
-    new: 44b6141ebe936808fc59b386e3e259bef6c9bba6
+  - ref: refs/heads/master
+    old: a73711ad65e0f5d9ad155713fea2e609cd7fc188
+    new: 34bcb457865d0b58e08486b2ceb80e9067717e60
