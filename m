@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Fri, 22 May 2020 16:00:08 -0000
-Message-Id: <160435881557.22617.1745505256022188969@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 22 May 2020 16:05:24 -0000
+Message-Id: <160435881564.22617.9794782870463009186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/next
-    old: f2b26a43ff8587494c5e54a90b72e6c608b4f208
-    new: 27cd5511feffea3956d081585316272795e45bce
-  - ref: refs/tags/efi-changes-for-v5.8
-    old: bd924aa01462add757de5cf651ae9382763d590a
-    new: 2b94c4e6d5669b34664994492b497f257cd9dbe3
+  - ref: refs/heads/locking/kcsan
+    old: ffed638b6a2180da8fd002a46632d746af72b299
+    new: b91caf58f6fb88738f444cf40d247475c367de47
