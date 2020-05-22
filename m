@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
-Date: Fri, 22 May 2020 20:20:18 -0000
-Message-Id: <160435881903.22617.7209487849561433014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+Date: Fri, 22 May 2020 20:20:31 -0000
+Message-Id: <160435881910.22617.17990797673918270813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,7 +9,7 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
 changes:
   - ref: refs/heads/linux-3.16.y
     old: 92f17c867833bbfdaced034629afb8e30a19e882
