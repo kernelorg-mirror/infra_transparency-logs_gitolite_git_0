@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
-Date: Fri, 22 May 2020 00:17:09 -0000
-Message-Id: <160435880186.22617.14179569373219522603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 22 May 2020 00:17:35 -0000
+Message-Id: <160435880197.22617.11971264623324421351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
   - ref: refs/heads/master
-    old: 92cd235ced0a4f144d6cbc024c594e71642424da
-    new: 4a954e94d64196de405c68365e7571c03f1097b7
+    old: d8bed686ab96169ac80b497d1cbed89300d97f83
+    new: b0301a5a288d804374b194e755180967ff7a295b
