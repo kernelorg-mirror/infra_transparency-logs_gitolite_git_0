@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Fri, 22 May 2020 19:30:49 -0000
-Message-Id: <160435881870.22617.15358625740906803376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/ricoh-sp100
+Date: Fri, 22 May 2020 19:32:32 -0000
+Message-Id: <160435881880.22617.3126370913677779637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/ricoh-sp100
 changes:
-  - ref: refs/heads/next
-    old: 5627f9cffee73dca9762135b6a8c7ab7213f31e2
-    new: 558ae0355a91c7d28fdf4c0011bee6ebb5118632
+  - ref: refs/heads/master
+    old: 2d15c3c727bf00d06fdde915842c022677963fb3
+    new: 6985869fb26feeb109487b5f7970ea19ad19ea67
