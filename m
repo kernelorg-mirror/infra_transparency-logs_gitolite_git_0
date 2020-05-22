@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 22 May 2020 16:05:24 -0000
-Message-Id: <160435881564.22617.9794782870463009186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 22 May 2020 16:08:09 -0000
+Message-Id: <160435881571.22617.4004428128426724992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/locking/kcsan
-    old: ffed638b6a2180da8fd002a46632d746af72b299
-    new: b91caf58f6fb88738f444cf40d247475c367de47
+  - ref: refs/heads/dm-5.8
+    old: a16b7dee302d2040d9e1fedff2161d1aceda0e8c
+    new: b4756d43a1dd2cfb778eb3cef3ba2efd2dcd5263
