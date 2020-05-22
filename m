@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
-Date: Fri, 22 May 2020 12:56:05 -0000
-Message-Id: <160435881135.22617.2973124606958739452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Fri, 22 May 2020 13:01:07 -0000
+Message-Id: <160435881143.22617.4024597900792780801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jfern
-repo: pub/scm/linux/kernel/git/jfern/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/coresched
-    old: 747884643d073cb62b10872e25df35f4a8bc5c43
-    new: 925f39f0f49da13c0abcbf45c5bdb43c01ab90e0
+  - ref: refs/tags/tegra-for-5.8-firmware-v2
+    old: 0000000000000000000000000000000000000000
+    new: 93dc2f5d27e44a58e2bff37d776cd7af8d846850
