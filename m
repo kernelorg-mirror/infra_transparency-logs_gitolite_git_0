@@ -1,16 +1,145 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 22 May 2020 21:58:31 -0000
-Message-Id: <160435881981.22617.5026854582112468242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Fri, 22 May 2020 22:01:02 -0000
+Message-Id: <160435881988.22617.16205238052513240378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/dev-queue
-    old: c9ff716f8260d895cc85faaa5ccccb762e01a113
-    new: 2f66053489dd2b502f8977f08a89ec8b8d338984
+  - ref: refs/heads/at91/soc
+    old: bb1a0e87e1c54cd884e9b92b1cec06b186edc7a0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/broadcom/devicetree
+    old: 14e1eb5a91a96d9e1ce8051f752b7b6645bc8e10
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/broadcom/soc-arm64
+    old: feefd39ab6bb6a746364ef00c39cce2e33a0fde7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/drivers/arm-scmi
+    old: 57c45d4d8a9d78c962e9ddfc4fb2d3210f34f966
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/drivers/tee
+    old: 758ecf13a41a9dc4f019c1381566132ef46c08ee
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fsl/dpaa2
+    old: 461c3ac0dc46ba7fc09628aadf63c81253c4c3de
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/gemini/dt
+    old: 6e97f0aaca4ca778905dd1dc667cbf379f4cae15
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hisi/drivers
+    old: a6dd255bdd7d00bbdbf78ba00bde9fc64f86c3a7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/imx/defconfig
+    old: 61097b57dd079b5ba7b41127d2045198003f9da4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/imx/driver
+    old: 2a52651292ad9e642d205ce2ece2686d3b3395a7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/imx/dt
+    old: 2d42fa311df749e847769a86748a8c2d20687973
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/imx/dt-bindings
+    old: 53b61224ca40dc454b94b5d705d17f19e780299a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/imx/dt64
+    old: 630952e1f816814e2fafbbaecfe90bcfe3e117d3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/imx/soc
+    old: 756931e058ec3dc625f85a09ae0c3143d2a6ef72
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/keystone/dt64
+    old: ad3bcb0f484ceab287bb127f416ab4921c512396
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mediatek/dt32
+    old: 5afc2b83ac2811ee931f5c1e6a606950ecdb4c46
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mediatek/soc
+    old: 2faccb56ee6b93bc7dda3c6b5316bc2b025ec27d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mvebu/soc
+    old: afb80cf1e6f612d3f2736d74bcd8ade096f2c9bb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/omap/defconfig
+    old: 98c2cc359f8fa67992eb715f89f19390d70e135d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/omap/pm33xx
+    old: 73321b5f4dafc0a0e7389174ba7eaf558291a188
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/omap/sysc-drop-pdata
+    old: 104d56b3e3766931ff1a1d786d2fcce908daaaf7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/omap/sysc-drop-pdata-ti81xx
+    old: 0143b9fd06ed6da93fd8c6b3393f5d4de7a01ba9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/omap/ti-sysc-fix
+    old: aef067e8e95d856bc09557a91e740b2d6a81a6ae
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/qcom/defconfig64
+    old: 1788e7a932076205d0e43024f457dd0a05ded592
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/qcom/driver
+    old: de722e410661b9c9173a82af4329d337d341f777
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/qcom/dt-arm64
+    old: dfaf16014f55eebbb2a812c8ebdc6ce30681bb81
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/renesas/drivers
+    old: 4ff27112282e5482d618ea93837fe416af671bc2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/renesas/dt-bindings
+    old: 1e95b4f8faaa6033f59423256e5e3a750cb3ee90
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/renesas/dt64
+    old: 721b76195b31467e56851fbab3855e700f281270
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/renesas/dt64-2
+    old: e30f56800e69db6d2763a1f7f64dfcc79f9b5ea7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rockchip/dt
+    old: 9b505cf5499071ad4eb2b992d6b42a330b00a3ff
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/socfpga/dt-2
+    old: bd76a4f94239023106210178bb4c36abce3cee3f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/stm32/soc
+    old: 62c1594d38805938e566b059573c0b1e49da6b70
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sunxi/soc
+    old: 614215c8636aeb61961b3eb5030999a2254b3b52
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/tegra/arm-soc
+    old: 650a941c341b880dae451e36dd8e47f3762a3909
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/tegra/cpuidle
+    old: 382ac8e22b90e6334d373da03c17b319458b258e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/tegra/defconfig
+    old: 224c6632050481885368d5b7f3db56254a34c247
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/tegra/dt64
+    old: 84eaaf7500036f292f5563b39a983c492d5b12ae
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/tegra/firmware
+    old: 6c2d3a14b7aff13f74fb2331d9a54202c66bea4d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/tegra/memory
+    old: 141267bffd1dc19a76e4d50e3e4829f85a806875
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ti/sysc
+    old: b2745d92bb015cc4454d4195c4ce6e2852db397e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/versatile/dt
+    old: bee7ff37ecf17317ef9295a6ab6e607db034f8a3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/zynq/soc
+    old: 1a1a9fafc6a2536835b38886ca4afe50d19dd2b9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/zynq/soc-arm64
+    old: 4b9cbf5084e2ed72181a544b48bdcea91463061b
+    new: 0000000000000000000000000000000000000000
