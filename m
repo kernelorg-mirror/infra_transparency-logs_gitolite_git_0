@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 22 May 2020 21:36:32 -0000
-Message-Id: <160435881957.22617.1688873229790545591@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
+Date: Fri, 22 May 2020 21:55:34 -0000
+Message-Id: <160435881965.22617.16401427800570213080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: jfern
+repo: pub/scm/linux/kernel/git/jfern/linux
 changes:
-  - ref: refs/heads/master
-    old: 2a330b533462bea0967e723ff12787daa5a608f8
-    new: 199671eadd47181583a72b1630ee0a76a5990afe
+  - ref: refs/tags/core-sched-simplify-pick-task-4.19
+    old: 0000000000000000000000000000000000000000
+    new: a9a39233fbafd00ba8e1b55c067dd5accd32bd37
