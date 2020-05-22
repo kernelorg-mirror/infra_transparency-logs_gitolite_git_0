@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 22 May 2020 19:56:14 -0000
-Message-Id: <160435881895.22617.7264719532633135053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
+Date: Fri, 22 May 2020 20:20:18 -0000
+Message-Id: <160435881903.22617.7209487849561433014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable
 changes:
+  - ref: refs/heads/linux-3.16.y
+    old: 92f17c867833bbfdaced034629afb8e30a19e882
+    new: babf7e4a11200d94219dcebd64f50e6304bbde2e
   - ref: refs/heads/master
-    old: 440b07fab1d7a27ed42dae40c9586a1bdd950104
-    new: 1450819e2308128872bd2e97e267e68d8f92ce1c
+    old: 92f17c867833bbfdaced034629afb8e30a19e882
+    new: babf7e4a11200d94219dcebd64f50e6304bbde2e
+  - ref: refs/tags/v3.16.84
+    old: 0000000000000000000000000000000000000000
+    new: 7361f9c15805c637f147b616e7a9da1d25ba792a
