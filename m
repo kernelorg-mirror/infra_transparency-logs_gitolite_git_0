@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sat, 23 May 2020 08:49:06 -0000
-Message-Id: <160435882626.22617.3670178260012596985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Sat, 23 May 2020 09:08:29 -0000
+Message-Id: <160435882636.22617.7087395694400081043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: wei.liu
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/heads/char-misc-next
-    old: c9cf27d9dee20193660b6582e4e6d6b315bff217
-    new: 709b41b56a16a5901a89dcaeb75d2233f80d9e55
+  - ref: refs/heads/hyperv-next
+    old: db5871e85533f06ffe1795c1cb9b9153860d1e4f
+    new: afaa33da08abd10be8978781d7c99a9e67d2bbff
