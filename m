@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Sat, 23 May 2020 01:21:38 -0000
-Message-Id: <160435882264.22617.14514899131302545611@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Sat, 23 May 2020 01:22:59 -0000
+Message-Id: <160435882276.22617.7183990776734191293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 2f66053489dd2b502f8977f08a89ec8b8d338984
-    new: 6c4ccd36c9e55143b41bb73190aed4ad778e5c12
+  - ref: refs/tags/imx-drivers-5.8
+    old: 0000000000000000000000000000000000000000
+    new: 2cd924cc5a8328748cdd16a646dda22419d9bc8f
