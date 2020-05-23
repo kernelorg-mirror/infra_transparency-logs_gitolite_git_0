@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Sat, 23 May 2020 22:53:51 -0000
-Message-Id: <160435883175.22617.9925663758231371968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 23 May 2020 23:00:28 -0000
+Message-Id: <160435883182.22617.2967010278767688418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/v4.19.124-cip27-rebase
+  - ref: refs/heads/i2c/remove_unneeded_debugfs
     old: 0000000000000000000000000000000000000000
-    new: bc544684a97ece1f8c4505e27d48279f84b193b4
+    new: 5803f1cf0cd14e2670014b24108a88ccf677a723
