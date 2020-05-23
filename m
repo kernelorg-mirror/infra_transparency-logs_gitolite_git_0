@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Fri, 22 May 2020 23:46:37 -0000
-Message-Id: <160435882201.22617.10230085803792128072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Sat, 23 May 2020 00:25:48 -0000
+Message-Id: <160435882210.22617.10868040363189508094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/tags/mlx5-updates-2020-05-22
-    old: 0000000000000000000000000000000000000000
-    new: bf4259766aa0252146bd557ad2c83788e6f02693
+  - ref: refs/heads/wip/jgg-for-next
+    old: 6d1e7ba241e990b5c6ba7fdaa03d466f852f3c9e
+    new: a94dae867c5663f36c950b82832e146a6c2f0e42
