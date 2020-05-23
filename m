@@ -1,16 +1,37 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Sat, 23 May 2020 10:32:11 -0000
-Message-Id: <160435882720.22617.10887490034347476422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Sat, 23 May 2020 10:38:06 -0000
+Message-Id: <160435882727.22617.6955527237069620309@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/do_fork_removal_nios2
+  - ref: refs/tags/v5.6-rc7
     old: 0000000000000000000000000000000000000000
-    new: e3d10035084c4bb86e9aded6fe73636f35cd444f
+    new: 94a1322324e41cee460d20c465f712a4fe8f436a
+  - ref: refs/tags/v5.6
+    old: 0000000000000000000000000000000000000000
+    new: 0ad2c0e5fc7bd5c5a60f88be1174271410254e32
+  - ref: refs/tags/v5.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 424aeb7bac4af3be0964d0b578a385efb0b82930
+  - ref: refs/tags/v5.7-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a288422dfe80c0cd6612c9057f64242c6e0b7511
+  - ref: refs/tags/v5.7-rc3
+    old: 0000000000000000000000000000000000000000
+    new: d0709bb6da2ab6d49b11643e98abdf79b1a2817f
+  - ref: refs/tags/v5.7-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 6142b53a0b14856e032da7f14178ae7b63b2a09d
+  - ref: refs/tags/v5.7-rc5
+    old: 0000000000000000000000000000000000000000
+    new: b80e93f86a3e9938c9c46c4456d0d6d83c07974e
+  - ref: refs/tags/v5.7-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
