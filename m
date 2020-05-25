@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Mon, 25 May 2020 19:24:16 -0000
-Message-Id: <160435886032.22617.2578173505153721826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 25 May 2020 19:27:41 -0000
+Message-Id: <160435886042.22617.6769283844162908111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/master
-    old: 34bcb457865d0b58e08486b2ceb80e9067717e60
-    new: 59be08453137a3b9c6a25dc6787b5066a88a84cd
+  - ref: refs/heads/pu
+    old: 03ad9d713089bcd503cb4b800463fbbfadc4fa79
+    new: 89923d24a3cc30fdbbb5431bab5c7c9065fd9fd4
