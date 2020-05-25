@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 25 May 2020 06:53:33 -0000
-Message-Id: <160435884352.22617.15735409270487020402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 25 May 2020 06:57:04 -0000
+Message-Id: <160435884362.22617.10916904060158899443@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/do_fork_removal_sparc
-    old: 47121b95e9cd7f3f3a1baa7f6b7cfd6881a8c41b
-    new: 60adc9458a9bf6bcfe8a40f625f8199887a1125a
+  - ref: refs/tags/char-misc-5.7-rc7
+    old: 8b4f8fb1cd302b3e53708b78d7e1ae315ada30a9
+    new: 0000000000000000000000000000000000000000
