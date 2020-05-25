@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 25 May 2020 13:58:23 -0000
-Message-Id: <160435885197.22617.16611090583061401980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/pciutils/pciutils
+Date: Mon, 25 May 2020 13:59:47 -0000
+Message-Id: <160435885208.22617.9111122583897624192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: mj
+repo: pub/scm/utils/pciutils/pciutils
 changes:
   - ref: refs/heads/master
-    old: ceabbb57c57af87ef2adf4d2d9d8461f9e743c4c
-    new: 740284135e0c12ba2443034f6131319c98dfffd6
+    old: 1ae94881c9f30d274fe55f4c3677510da5d789fd
+    new: d10c2aa13a3d4785ca5bffe5d8610264805fc8a8
