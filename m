@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 25 May 2020 15:34:26 -0000
-Message-Id: <160435885678.22617.6261003816555224887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 25 May 2020 15:35:38 -0000
+Message-Id: <160435885688.22617.8213657965318349814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/crypto-pending
-    old: 9d7c342d52b6729a05f05a5c52e7a3a1fe67be92
-    new: dc871dc690afc50be037c77ce5e693508c627e8e
+  - ref: refs/heads/linux-4.4.y
+    old: d72237c1e00f85e5df1c040280d50561c8a28329
+    new: 064e02224e1fe8ecdea1d594eeeadf850b6bba72
