@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Mon, 25 May 2020 19:54:47 -0000
-Message-Id: <160435886085.22617.16364641887379469416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/b4/b4
+Date: Mon, 25 May 2020 20:05:20 -0000
+Message-Id: <160435886094.22617.12755949065312985280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: mricon
+repo: pub/scm/utils/b4/b4
 changes:
-  - ref: refs/heads/master
-    old: 55153ceee2948269c0359bd97fc0d58a26139c87
-    new: 3ddd9a208e283315774ffceaeb7876a9c13cb29b
+  - ref: refs/heads/stable-0.5.y
+    old: 0000000000000000000000000000000000000000
+    new: 0919ba80c3fcbbf9027abb75a5ecb0b6619337dd
+  - ref: refs/tags/v0.5.0
+    old: 0000000000000000000000000000000000000000
+    new: ec373ee9ff2d5db194bd943b5d8db7c38d4932a8
