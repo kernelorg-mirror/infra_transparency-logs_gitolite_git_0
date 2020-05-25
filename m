@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Mon, 25 May 2020 09:15:31 -0000
-Message-Id: <160435884728.22617.11305155802929646445@gitolite.kernel.org>
+Date: Mon, 25 May 2020 09:18:13 -0000
+Message-Id: <160435884735.22617.15792425058361067832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: brgl
 repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: 47a3734b03904bbccbba0c8f78cf2b0f0aa157e7
-    new: 22e4ebd05890cf2d9423ed7a35f18b0937c0cb3b
+  - ref: refs/heads/gpio/for-current
+    old: 558ab2e8155e5f42ca0a6407957cd4173dc166cc
+    new: 98f7d1b15e87c84488b30ecc4ec753b0690b9dbf
