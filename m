@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Mon, 25 May 2020 20:20:12 -0000
-Message-Id: <160435886135.22617.17114978071771653381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Mon, 25 May 2020 20:35:55 -0000
+Message-Id: <160435886144.22617.17427097600472334634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/next
-    old: 59ed0186f21322539283e0ada8b0e692051b5445
-    new: f2f7dd2ff6af8306c4f03f8aa4c754cb9c0dc911
-  - ref: refs/heads/pu
-    old: 89923d24a3cc30fdbbb5431bab5c7c9065fd9fd4
-    new: 34bebfeefc2dc84fa6b611da7f3ccd5af4e1a724
+  - ref: refs/heads/tip-ras-core
+    old: f9f121a33fb0530ab436db93fdfded11f6aae762
+    new: 4d37444a762f4c35289ac86fe880e018731701f9
