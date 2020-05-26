@@ -1,28 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 26 May 2020 22:41:42 -0000
-Message-Id: <160435888427.22617.387955957223914504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 26 May 2020 22:42:15 -0000
+Message-Id: <160435888438.22617.11140987501214440678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/clk-renesas
-    old: e8b81b1ea35628aa46547f485aef14172513718a
-    new: 571a6b4755e85fe5266ac66fddfaf6db9b4891cc
-  - ref: refs/heads/clk-imx
+  - ref: refs/heads/dev
+    old: 3c6bfc74bf08b2ded1b62965e511ab5b788d5893
+    new: eede76664b37b990a2d1ed90b0242e31ba6ad6a0
+  - ref: refs/heads/dev.2020.05.25b
     old: 0000000000000000000000000000000000000000
-    new: 5484bb83efafd3fef7c2cd1a8a220a9ca06f7c2c
-  - ref: refs/heads/clk-allwinner
-    old: 0000000000000000000000000000000000000000
-    new: 33b52f7cc99ee526b61c081e3a20d94bca41ffac
-  - ref: refs/heads/clk-samsung
-    old: 0000000000000000000000000000000000000000
-    new: fe95d2e92efad656cdbbda3980e829892fc30c9d
-  - ref: refs/heads/clk-tegra
-    old: 0000000000000000000000000000000000000000
-    new: c60037f0d78088f2f542ac23fb30a0bb68b68ed1
+    new: 39d28156618fd7787f3363cf66d77918c94abc54
