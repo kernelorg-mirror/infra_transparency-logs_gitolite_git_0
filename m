@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Tue, 26 May 2020 12:48:58 -0000
-Message-Id: <160435887593.22617.10646690001454330238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 26 May 2020 13:28:36 -0000
+Message-Id: <160435887600.22617.17999636245938965283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/stable-0.5.y
-    old: 0919ba80c3fcbbf9027abb75a5ecb0b6619337dd
-    new: 53ec526927fb224c4252ef172d248bef7d4b1081
+  - ref: refs/heads/pending
+    old: c7e12d92078f1789c8409523f81ad89fa8fe4bd8
+    new: 0198fd741fe6a3adc78ff056e7830bcf448fda33
