@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Tue, 26 May 2020 19:52:40 -0000
-Message-Id: <160435888134.22617.12643852058926346858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
+Date: Tue, 26 May 2020 20:12:36 -0000
+Message-Id: <160435888145.22617.14912502303508647547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/bpf
 changes:
-  - ref: refs/heads/for-5.8
+  - ref: refs/heads/pr/adjust-csum
     old: 0000000000000000000000000000000000000000
-    new: 6b6ebb34744b21467aa01be7c53cc570fc41f70d
+    new: 6ca0c254c50598d1dd47a04d5bac2a64713b7f15
