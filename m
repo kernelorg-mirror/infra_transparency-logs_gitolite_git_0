@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Tue, 26 May 2020 20:34:13 -0000
-Message-Id: <160435888207.22617.9271923447888478362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Tue, 26 May 2020 20:34:50 -0000
+Message-Id: <160435888218.22617.448503820506463174@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: will
-repo: pub/scm/linux/kernel/git/will/linux
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/sparc32
-    old: ff67fde2d57046b5e3d5a612bd8bf8586fdb158d
-    new: 9d6e5189864e43123290740a99d6f16e0d1cd800
+  - ref: refs/heads/for-next/acpi
+    old: 50c8ab8d9fbf5b18d5162a797ca26568afc0af1a
+    new: 09cda9a71350e61d8803058470697b95f3d3b4cb
+  - ref: refs/heads/for-next/vdso
+    old: 7e9f5e6629f62865e67b8a02a5b522dd9af890bd
+    new: 20363b59ad4f98859a86de6aeff010bee74208a8
