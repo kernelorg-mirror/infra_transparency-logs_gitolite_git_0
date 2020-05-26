@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Tue, 26 May 2020 00:57:20 -0000
-Message-Id: <160435886582.22617.17576439611258294889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Tue, 26 May 2020 01:06:31 -0000
+Message-Id: <160435886593.22617.6713008623255325941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/20200525-taint-firmware-net-small-uapi
-    old: 0000000000000000000000000000000000000000
-    new: 9e1891aea1c5ad669ff7889aa77ed2a2a44706a4
+  - ref: refs/heads/master
+    old: 0cada33241d9de205522e3858b18e506ca5cce2c
+    new: 15c973858903009e995b2037683de29dfe968621
