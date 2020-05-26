@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Tue, 26 May 2020 08:55:57 -0000
-Message-Id: <160435886894.22617.10980683410174432737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
+Date: Tue, 26 May 2020 08:58:08 -0000
+Message-Id: <160435886900.22617.13047411496328957249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/linux-bcache
 changes:
-  - ref: refs/tags/thunderbolt-for-v5.8
-    old: 0000000000000000000000000000000000000000
-    new: 580d1c4e8b20b7cd4e258572341781b542cc09a9
+  - ref: refs/heads/for-next
+    old: 36ff1ad1c86a6adef7901ca6bbc264a1770b99b2
+    new: 99dd9e8e685e4ca6d2b3cfbc33b9eab9177ea3f8
