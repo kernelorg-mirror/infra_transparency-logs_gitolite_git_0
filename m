@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 26 May 2020 23:50:02 -0000
-Message-Id: <160435888497.22617.13518231927439692382@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 26 May 2020 23:59:12 -0000
+Message-Id: <160435888504.22617.17641558861672412206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/for-5.8/io_uring
-    old: 0bf0eefdab52d9f9f3a1eeda32a4fc7afe4e9219
-    new: 6f88cc176a3358c54bb6c38c8afee3f3a42faf54
   - ref: refs/heads/for-next
-    old: 9ae405d0386b19ec3b6d2c080fa7535f5a781d4c
-    new: c9f90cfe14fbd3883882cbdd2186f264c631c432
+    old: a94dae867c5663f36c950b82832e146a6c2f0e42
+    new: ebd6e96b33a23fe84d1a64441a04d7bc91ccc519
+  - ref: refs/heads/for-rc
+    old: 189277f3814c36133f4ff0352f4b5194a38486b6
+    new: db857e6ae548f0f4f4a0f63fffeeedf3cca21f9d
