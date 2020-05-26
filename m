@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 26 May 2020 09:54:19 -0000
-Message-Id: <160435887032.22617.1907904109495237256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 26 May 2020 09:55:42 -0000
+Message-Id: <160435887040.22617.14375768406876937415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 57f50b0e3e7b83df3ea6b9ea0e42954a22d2cb6f
-    new: c0c8bbc2673385da942a5192c34bae89ff7f2a64
+  - ref: refs/heads/for-5.8
+    old: f202272cabf276441174dc05ad8b94d3c1174877
+    new: edc475bee00b18f6de16ce3e6da8fdec8b476302
