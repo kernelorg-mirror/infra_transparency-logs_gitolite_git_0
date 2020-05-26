@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
-Date: Tue, 26 May 2020 08:14:34 -0000
-Message-Id: <160435886759.22617.1057852477933754038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 26 May 2020 08:15:07 -0000
+Message-Id: <160435886771.22617.10839682267219677393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/linux-bcache
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 922fe0970b69cd5286854ffca1f04e323283f12b
-    new: 36ff1ad1c86a6adef7901ca6bbc264a1770b99b2
+  - ref: refs/tags/kvm-s390-next-5.8-1
+    old: 0000000000000000000000000000000000000000
+    new: 66d0c79aa505c1402fdf39a33bcdfd3d6071fda6
