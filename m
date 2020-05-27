@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Wed, 27 May 2020 04:12:55 -0000
-Message-Id: <160435888803.22617.9151602560857440935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Wed, 27 May 2020 04:14:50 -0000
+Message-Id: <160435888810.22617.9795288667903784395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/opp/linux-next
-    old: 9c07a24d9d978ab60fa9d9e9b6ecc643bee66d02
-    new: 3aa3870d71b536127bb6af88c1dbfb4672ba4173
+  - ref: refs/heads/kvm-ppc-next
+    old: 9a5788c615f52f6d7bf0b61986a632d4ec86791d
+    new: 5857145d2d61771a07f4141c491536ce7bbc7c7a
