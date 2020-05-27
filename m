@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Wed, 27 May 2020 16:17:21 -0000
-Message-Id: <160435890092.22617.8671230203441226153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 27 May 2020 16:18:27 -0000
+Message-Id: <160435890102.22617.12597728814172079987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/mlx5-updates-2020-05-26
-    old: 8d7092083ed8c3e7eda3e84924e4785e794a29b2
-    new: 640b23e7e6bda413120dfa7daaba57b8f92bb216
+  - ref: refs/heads/queue
+    old: 6d987e9b000eb30d0f314e7e6635a81052686d7b
+    new: f271471521c2e6df8770ab6eaa88c615acbd4088
