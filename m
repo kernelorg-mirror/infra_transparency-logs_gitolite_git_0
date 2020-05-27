@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 27 May 2020 23:03:41 -0000
-Message-Id: <160435890915.22617.7792944937132237512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 27 May 2020 23:20:58 -0000
+Message-Id: <160435890926.22617.8743763836781554254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/x86/fixes
-    old: 7142be5bc1214759f2a80628802c2484bb9cd332
-    new: f4f71efc91b9eae5e3dae21c9aee1c70cf5f370e
+  - ref: refs/heads/misc
+    old: 47742bde281b2920aae8bb82ed2d61d890aa4f56
+    new: 22617e21633142dd2b81541cb3b95d6fb59aa85f
