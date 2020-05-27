@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 27 May 2020 12:15:21 -0000
-Message-Id: <160435889483.22617.6798924564270955346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 27 May 2020 12:25:04 -0000
+Message-Id: <160435889494.22617.8228096074028999597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bentiss
-repo: pub/scm/linux/kernel/git/hid/hid
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: 605890a8e841c9292309b9fc89c88f438f179e46
-    new: 5d7d489e9129000525ae2090e6c9254e56c6a9d6
+  - ref: refs/heads/for-5.7
+    old: 53a58bf96bcdd47c670a957920f3a1bcf7215b39
+    new: f4aa5e214eeaf7f1c7f157526a5aa29784cb6a1f
