@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
-Date: Wed, 27 May 2020 19:03:21 -0000
-Message-Id: <160435890541.22617.4762697558112259175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse-dev
+Date: Wed, 27 May 2020 19:09:21 -0000
+Message-Id: <160435890548.22617.109778485637154025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jfern
-repo: pub/scm/linux/kernel/git/jfern/linux
+user: lucvoo
+repo: pub/scm/devel/sparse/sparse-dev
 changes:
-  - ref: refs/tags/chromeos-4.19-ht-pilot
-    old: 0000000000000000000000000000000000000000
-    new: 71c8e2e7be6065c78f8bde3dffce762b2e94a660
+  - ref: refs/heads/master
+    old: f0fe1cd9e4fe2e937f452561b62c4ab9d0989ece
+    new: 3fa54adf79940efa0515ab9946d1f48cff095cf0
