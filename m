@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Wed, 27 May 2020 10:14:38 -0000
-Message-Id: <160435889261.22617.12175426388169883415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Wed, 27 May 2020 10:19:39 -0000
+Message-Id: <160435889271.22617.10337017838296277389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/misc-next
-    old: 864db9b0d451ade75511b60a99bf4ec5a41a4a00
-    new: 82bd9c500b4d994248516f2fa2c0953e2f49db7c
+  - ref: refs/heads/char-misc-testing
+    old: 3234ac664a870e6ea69ae3a57d824cd7edbeacc5
+    new: 0cfcfb314dec614aeee04cac0563c2b31ff9d1ef
