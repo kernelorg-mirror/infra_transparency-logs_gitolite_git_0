@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 27 May 2020 06:47:08 -0000
-Message-Id: <160435888924.22617.14195942060816485660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 27 May 2020 06:47:35 -0000
+Message-Id: <160435888936.22617.16128493241797574896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 59dd36f41ea6a5c69c1f737125251df2ff8eb5ce
-    new: 156ad7f9e0b39cfa0ed02e42c6e1c258c4e81e05
+  - ref: refs/heads/for-mfd-next
+    old: 12e5bf757a1fd03c5d736942428732be641daa1c
+    new: 7edd363421dab1d4806802ac65613d1c0ec85824
