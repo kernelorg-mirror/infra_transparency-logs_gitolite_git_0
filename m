@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pali/linux
-Date: Wed, 27 May 2020 11:09:53 -0000
-Message-Id: <160435889370.22617.17502138273631228777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Wed, 27 May 2020 11:15:49 -0000
+Message-Id: <160435889381.22617.17755943714650868580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pali
-repo: pub/scm/linux/kernel/git/pali/linux
+user: tsbogend
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/sdio-sysfs
-    old: d60aeeb9c14b18b138f761a142270037a8abb817
-    new: 4012dfe6a977e7070050210d2dc8894b8af39f20
+  - ref: refs/heads/mips-next
+    old: 6af2aa7f6695ba73436083ce2e4c1a4ebc6af765
+    new: 31e1b3efa802f97a17628dde280006c4cee4ce5e
