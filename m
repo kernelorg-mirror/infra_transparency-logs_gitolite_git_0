@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Wed, 27 May 2020 05:44:06 -0000
-Message-Id: <160435888837.22617.6628047857272584438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krisman/unicode
+Date: Wed, 27 May 2020 05:53:21 -0000
+Message-Id: <160435888844.22617.10888077791709227672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: krisman
+repo: pub/scm/linux/kernel/git/krisman/unicode
 changes:
-  - ref: refs/heads/for-next
-    old: 2a9de298ac25578c699e7883d4d823cbd82896ce
-    new: 18fed02fb59c5b8e31fe4849619eb86c342df38b
+  - ref: refs/tags/unicode-next-v5.8-fixed
+    old: 0000000000000000000000000000000000000000
+    new: 397459b7577692ea5fdbf0e537db626583a72e00
