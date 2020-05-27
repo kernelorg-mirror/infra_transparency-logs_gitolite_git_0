@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 27 May 2020 09:45:33 -0000
-Message-Id: <160435889228.22617.1319617772333265886@gitolite.kernel.org>
+Date: Wed, 27 May 2020 09:47:58 -0000
+Message-Id: <160435889236.22617.6498151756237804890@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: bentiss
 repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/for-5.8/multitouch
-    old: 02d102f0af89b2163d097f4457a5320494625849
-    new: 40d5bb87377a599d0405af765290f28aaa6abb1e
+  - ref: refs/heads/for-next
+    old: 4e15d04f7fadd6b21149f9d6067d03246377aaff
+    new: 605890a8e841c9292309b9fc89c88f438f179e46
