@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 28 May 2020 10:48:34 -0000
-Message-Id: <160435892064.22617.12183873839939629285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 28 May 2020 10:53:22 -0000
+Message-Id: <160435892070.22617.13875708846292552927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/fsl/driver
-    old: 0000000000000000000000000000000000000000
-    new: e9e4ef9116b12951eaee3f8447ba9bbb40ab3620
+  - ref: refs/heads/master
+    old: ecfa4dad6f7d338a61417763252d8778e60c1f35
+    new: e4253d3ca40d12e2b4b19c1150ca0ef2d4482958
