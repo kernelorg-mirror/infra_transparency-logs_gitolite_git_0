@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 28 May 2020 08:59:06 -0000
-Message-Id: <160435891635.22617.14761402003286356249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Thu, 28 May 2020 09:01:38 -0000
+Message-Id: <160435891647.22617.9956125617674275283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/net-next-mlx5
-    old: b047936020f568d9189f6279cf16d3aee87357d5
-    new: e4a0bb7f67162f42bfd1b4df0f457dcd0f69754f
+  - ref: refs/heads/dev-test
+    old: e7cda1ee94f464e02e356319aec7d83ccba8cab4
+    new: 43807ec936ee07f66dfae56e8759a76285854caa
