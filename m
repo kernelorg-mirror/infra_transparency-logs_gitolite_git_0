@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 28 May 2020 11:11:43 -0000
-Message-Id: <160435892099.22617.11286239726076953098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 28 May 2020 11:32:39 -0000
+Message-Id: <160435892108.22617.6377239987559107955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/keystone/dts
-    old: 0000000000000000000000000000000000000000
-    new: 644c5a582261ecdf1df41b11d05d10a1cccc0a66
+  - ref: refs/heads/master
+    old: 53a232f7ac307775353562c43bfb0884d5216edc
+    new: 3b87be37c9b6fc38e021178370478747ea3fedab
