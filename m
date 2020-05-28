@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Thu, 28 May 2020 00:12:20 -0000
-Message-Id: <160435890948.22617.9732188186303672615@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 28 May 2020 00:16:52 -0000
+Message-Id: <160435890959.22617.9049961249509358923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/for-greg/5.4-11
-    old: 8cf1ee625cf869374b87c1005df1c46865f54ad6
-    new: 52a75af7464f9234219e3df23d23ee486e180e07
+  - ref: refs/heads/wip/jgg-for-rc
+    old: c85f4abe66bea0b5db8d28d55da760c4fe0a0301
+    new: 1acba6a817852d4aa7916d5c4f2c82f702ee9224
