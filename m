@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Thu, 28 May 2020 07:22:33 -0000
-Message-Id: <160435891365.22617.4330083596217079517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Thu, 28 May 2020 07:29:13 -0000
+Message-Id: <160435891376.22617.3919063799092432412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/staging-next
-    old: c2312ff575fcaed96889d5bb5392afcc604c9442
-    new: 36cf583eaff3458abbfac144c5e4d417a23fa1a1
+  - ref: refs/heads/master
+    old: 06952dada04332e1892249fc05bca39a77b0e163
+    new: 58ca0060ec4e51208d2eee12198fc55fd9e4feb3
