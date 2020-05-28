@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Thu, 28 May 2020 14:07:20 -0000
-Message-Id: <160435892586.22617.4367604125894375181@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Thu, 28 May 2020 14:09:44 -0000
+Message-Id: <160435892593.22617.15961055425858043609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/gfs2-iopen
-    old: 6908c2eb2027bf4c23c1845390f3fccd76edd631
-    new: cc684583b2dd3a5818e1951cbc8caa699a3055a0
+  - ref: refs/heads/exec-testing
+    old: bb6108934507ef1ac534afdef0db20dcd242c5fa
+    new: ae3b0f8b5fa66b5679ae638f4991b55a81309a64
