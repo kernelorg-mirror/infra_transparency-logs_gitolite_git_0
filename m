@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/gnss
-Date: Fri, 29 May 2020 07:47:44 -0000
-Message-Id: <160435894019.22617.17056037888981462937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Fri, 29 May 2020 07:52:13 -0000
+Message-Id: <160435894030.22617.2746364480154829229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/gnss
+user: rzhang
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/tags/gnss-5.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 08db33406e31b22245c499c5b6525c4940afd3bb
+  - ref: refs/heads/thermal/linux-next
+    old: 79799562bf087b30d9dd0fddf5bed2d3b038be08
+    new: 64488908b523f91f6396762e2997454b84013be7
