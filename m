@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 29 May 2020 15:08:30 -0000
-Message-Id: <160435895144.22617.3414498890536980698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 29 May 2020 15:11:10 -0000
+Message-Id: <160435895156.22617.4652689884874660218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/work.misc
-    old: 7b1476111295e4f1834c2f791acb06b9bd17449c
-    new: cc23402c1c2de8b1815212f3924cdbc3cda02b94
+  - ref: refs/heads/afs-operation
+    old: 1f3c3f47e3f51601284088e397bdc243a1ee77d3
+    new: 028362346b339f27505b0eb27e7c7f68cd0fc8b9
