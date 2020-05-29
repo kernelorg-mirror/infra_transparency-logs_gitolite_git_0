@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Fri, 29 May 2020 10:38:34 -0000
-Message-Id: <160435894446.22617.634399521860930951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 29 May 2020 10:40:59 -0000
+Message-Id: <160435894453.22617.7901761279856159790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 3ffb93ba326f40b47b17a4e8b3399c0fa2e8cee6
-    new: f6a23d85d078c2ffde79c66ca81d0a1dde451649
+  - ref: refs/heads/staging-testing
+    old: 36cf583eaff3458abbfac144c5e4d417a23fa1a1
+    new: 77f55d1305c11fb729b88f2c3f7881ba0831fa6f
