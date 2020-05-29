@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Fri, 29 May 2020 08:31:19 -0000
-Message-Id: <160435894188.22617.14084755672691167229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 29 May 2020 08:32:20 -0000
+Message-Id: <160435894198.22617.6094044817674920439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 4f9340b8148f4e3885678cbc0685a7e581d9a6e2
-    new: 0f6a82638f62ae270f3ef109fb181bec3b731233
+  - ref: refs/heads/net-next-mlx5
+    old: 54b7e1b921ee141688bedfa50d61ecb00945149b
+    new: c0cc73b79123e67b212bd537a7af88e52c9fbeac
