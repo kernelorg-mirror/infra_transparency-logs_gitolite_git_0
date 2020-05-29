@@ -1,76 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Fri, 29 May 2020 22:21:54 -0000
-Message-Id: <160435896184.22617.12229139483375551742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Fri, 29 May 2020 22:28:09 -0000
+Message-Id: <160435896195.22617.17279293384291955745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/v5.4-rt-rebase
-    old: 3f246b83335c94bf85688c4663503c39567a476e
-    new: 33b56f5f77e3ec79091ac2d5f973e8b4dda6e8f0
-  - ref: refs/tags/v3.16.84
+  - ref: refs/heads/for-greg/4.14-0
     old: 0000000000000000000000000000000000000000
-    new: 7361f9c15805c637f147b616e7a9da1d25ba792a
-  - ref: refs/tags/v4.14.181
+    new: 4573a70c25d43e6717887efe60cc0deba7de6c43
+  - ref: refs/heads/for-greg/4.19-0
     old: 0000000000000000000000000000000000000000
-    new: a86b6e05824fd4cb7fcb2e4bc9bea4d618388623
-  - ref: refs/tags/v4.14.182
+    new: 50642a81e301cc9ed05d9217ce78ea02a2b949b8
+  - ref: refs/heads/for-greg/4.4-0
     old: 0000000000000000000000000000000000000000
-    new: 615a73f39365636aec2c3a922a0b66ddb298bf92
-  - ref: refs/tags/v4.19.123
+    new: 8d3114d26f2061a8eb593fa2794385edc55cb03e
+  - ref: refs/heads/for-greg/4.9-0
     old: 0000000000000000000000000000000000000000
-    new: 8384ce618f00d83dbf74d7376b4bdd375cc941ab
-  - ref: refs/tags/v4.19.124
+    new: 1bef63a7f44f44ec3f395742b192cf2886fa2e88
+  - ref: refs/heads/for-greg/5.4-0
     old: 0000000000000000000000000000000000000000
-    new: f74a7c5971db6526d76a031ae2e8b2368477c154
-  - ref: refs/tags/v4.19.125
+    new: d7e1cc8ac8dc22467fc6dccd0941e8d7bc3222aa
+  - ref: refs/heads/for-greg/5.6-0
     old: 0000000000000000000000000000000000000000
-    new: 99a36fae9b2cc23335114cd55145acce0aaeb0b1
-  - ref: refs/tags/v4.4.224
-    old: 0000000000000000000000000000000000000000
-    new: fdad28412967fe156467e74b9203c3dc59680261
-  - ref: refs/tags/v4.4.225
-    old: 0000000000000000000000000000000000000000
-    new: c966c0b1f141c4457ee81d66a2c30af45685f893
-  - ref: refs/tags/v4.9.224
-    old: 0000000000000000000000000000000000000000
-    new: d1dc7078f0cf360a634a4e3d6bb5663753c8180e
-  - ref: refs/tags/v4.9.225
-    old: 0000000000000000000000000000000000000000
-    new: e5b84e678c129c3ec13c94823e05e1dc8f7f6fcf
-  - ref: refs/tags/v5.4.41
-    old: 0000000000000000000000000000000000000000
-    new: cf1a927b39a8e15239c5c9156529a6fd04432398
-  - ref: refs/tags/v5.4.42
-    old: 0000000000000000000000000000000000000000
-    new: 38591488005ac468c320606bc0120f418b43f5eb
-  - ref: refs/tags/v5.4.43
-    old: 0000000000000000000000000000000000000000
-    new: c3d670ee0e22c24953f0bad3b69174398fdb9fd8
-  - ref: refs/tags/v5.4.43-rt25
-    old: 0000000000000000000000000000000000000000
-    new: a0a1bb4f333e025eb53d4c6f17d942808345ebd6
-  - ref: refs/tags/v5.4.43-rt25-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 4cddc600485403c21af93fe1fe248ba3bf5bc548
-  - ref: refs/tags/v5.6.13
-    old: 0000000000000000000000000000000000000000
-    new: 4744105335bd0ec336decce42bf829a08ebcc635
-  - ref: refs/tags/v5.6.14
-    old: 0000000000000000000000000000000000000000
-    new: 3cea042187390d19e229815c417ee91a741f4cb7
-  - ref: refs/tags/v5.6.15
-    old: 0000000000000000000000000000000000000000
-    new: c280c9baf08261e02ed1d332c12cf6c4fbdf5d3b
-  - ref: refs/tags/v5.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
-  - ref: refs/tags/v5.7-rc7
-    old: 0000000000000000000000000000000000000000
-    new: effde58ab3a6dc1211e9395066beba7e2c59d762
+    new: 4a7325353e13ac6e29e4c549ce2c5372e2db825c
