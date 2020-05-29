@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 29 May 2020 13:36:10 -0000
-Message-Id: <160435894756.22617.2541468593445978694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 29 May 2020 13:37:58 -0000
+Message-Id: <160435894765.22617.1359739847096966808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/for-5.8
-    old: 0c680ffb99ea4022b97fbbf831da46b0f90958a5
-    new: c1f615e4f463b1620fff51d1c08a5e83c1683d6b
+  - ref: refs/heads/parisc-5.7-2
+    old: 0000000000000000000000000000000000000000
+    new: a56075db38536394afbf21119cea6ec85ed1fa04
