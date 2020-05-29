@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 29 May 2020 20:55:41 -0000
-Message-Id: <160435895910.22617.3769205701177190179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 29 May 2020 21:05:13 -0000
+Message-Id: <160435895920.22617.1395987431759280651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/dev-queue
-    old: 45b4d6b09113096a49c6a1fbfaf9cb7efe5e6427
-    new: 4b1ba063a5a5cf9c533aa0b2ca8a423df159773e
+  - ref: refs/heads/for-5.8
+    old: 48325655290869dbcdc356478bde4606d79d600e
+    new: 81227f49bd272cbcd9bb4650b250519c8aa22065
