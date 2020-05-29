@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Fri, 29 May 2020 22:19:23 -0000
-Message-Id: <160435896168.22617.15118957251586169941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Fri, 29 May 2020 22:19:52 -0000
+Message-Id: <160435896175.22617.11982267636131667547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/v5.4-rt
-    old: 330792a083cc43f74636ab6e2c57d3be79845d29
-    new: 2a84edbec2cb7d50c72e51a1021aff9c4c3bb800
+  - ref: refs/tags/armsoc-fixes-v5.7
+    old: 0000000000000000000000000000000000000000
+    new: cd2315232dc2e6c9c1b1a094302f279d64f219b3
