@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 29 May 2020 23:03:59 -0000
-Message-Id: <160435896265.22617.9770085440116291558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 29 May 2020 23:04:14 -0000
+Message-Id: <160435896274.22617.1602345230780828626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-linus
-    old: 7c18c66cec5c01682c2e1a038b59bc41ee891bfa
-    new: 0c0c5b8fabe596a7322f0b9b93b88f489b3f4bb3
-  - ref: refs/heads/for-next
-    old: ae27f5a16659b1f4efdd704603df268955457cf6
-    new: fb02b9eb4e335f8965badd1e6ee24fdc284cb395
+  - ref: refs/heads/watchdog-next
+    old: 554ca4bc793317ca3b32ba2ffdd0c7745f7b2536
+    new: b7d29913eb6ed03202f6327dfe53e8d2ffcd413a
