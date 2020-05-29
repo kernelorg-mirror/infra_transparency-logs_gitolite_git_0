@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
-Date: Fri, 29 May 2020 10:58:32 -0000
-Message-Id: <160435894480.22617.11958842348965910769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Fri, 29 May 2020 11:04:13 -0000
+Message-Id: <160435894492.22617.2814549882184023382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/dev-test
-    old: 0ea43edba457d6d6b3de9dd69c239035904e7f23
-    new: 34f853b849eb6a509eb8f40f2f5946ebb1f62739
+  - ref: refs/heads/tty-testing
+    old: 9eb90d57b55a0af499e8fee14ef942e80ad5f6f9
+    new: 161f63803b572955799074fd1fe0efedb63beaef
