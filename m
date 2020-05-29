@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/focal
-Date: Fri, 29 May 2020 19:50:53 -0000
-Message-Id: <160435895687.22617.13796961926896353298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 29 May 2020 19:54:26 -0000
+Message-Id: <160435895697.22617.15700528743941322653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/focal
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/pr/bpf-backports
-    old: d9c242baaa7044e28da522ce28011ad185b94640
-    new: 34a747ce3d91c704665dcbbc0d324f34ef195044
+  - ref: refs/heads/for-linus
+    old: b8d2fd9c2bd903256e6c255e053044831c571670
+    new: 7c18c66cec5c01682c2e1a038b59bc41ee891bfa
+  - ref: refs/heads/for-next
+    old: 56d4f7879b7a49c7777aff39d592ac1ecb02c84f
+    new: ae27f5a16659b1f4efdd704603df268955457cf6
