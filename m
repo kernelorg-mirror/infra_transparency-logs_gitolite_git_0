@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 29 May 2020 13:21:50 -0000
-Message-Id: <160435894742.22617.11757395435216300128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Fri, 29 May 2020 13:22:32 -0000
+Message-Id: <160435894749.22617.16671164420677466261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/for-5.8
-    old: 67866ff9b7a7d9d4a3030efaadb079290ebaf967
-    new: 28ff437a44fa618a14bc7402c7472b278af4c9eb
+  - ref: refs/heads/edac-for-next
+    old: 8cacb5ff9e003131af3e71d1a3d92d08a0b34144
+    new: daeb3bc9a92fdf8d240c728f7c6a7d9f0a5533a3
