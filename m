@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 29 May 2020 17:50:23 -0000
-Message-Id: <160435895416.22617.13174364774514736180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl-pkcs11-export
+Date: Fri, 29 May 2020 17:52:27 -0000
+Message-Id: <160435895424.22617.1193626975166047065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/openssl-pkcs11-export
 changes:
-  - ref: refs/heads/for-5.8
-    old: 08ba93064eab23974000737a06dd869cc8a7758f
-    new: d62069c22eda3caeca97f6713a9ed2662ef1346d
+  - ref: refs/heads/master
+    old: df083380c6c9844f732856e650c419f400164515
+    new: 50b4f9446f03ca87e71966fef60ef35ce454bd7b
