@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Fri, 29 May 2020 07:54:15 -0000
-Message-Id: <160435894041.22617.13346355695720381053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 29 May 2020 07:54:46 -0000
+Message-Id: <160435894052.22617.13224757225647838976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/tags/v4.19.120-cip25-rt10
-    old: 0000000000000000000000000000000000000000
-    new: 89ef07f79826d56983444d9e4571a12d096e92df
+  - ref: refs/heads/net-next-mlx5
+    old: f1d3cbe48dcf4bc99ecaa7ca64d88b4c716aa542
+    new: 3ea36416e375edf0db31ed4d69d3b41d43238d10
