@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dborkman/focal
-Date: Fri, 29 May 2020 16:10:45 -0000
-Message-Id: <160435895270.22617.9830097300114105684@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 29 May 2020 16:32:24 -0000
+Message-Id: <160435895282.22617.11680459539410497715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/dborkman/focal
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: 3c24d247a86bb82cf89e640a241696387203ef0e
+  - ref: refs/heads/afs-operation
+    old: 028362346b339f27505b0eb27e7c7f68cd0fc8b9
+    new: 0295d9a491871fb70f3e5792955d8ae0801a7ae5
