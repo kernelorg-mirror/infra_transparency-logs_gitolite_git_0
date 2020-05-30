@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sat, 30 May 2020 01:11:47 -0000
-Message-Id: <160435896537.22617.3175099202744181122@gitolite.kernel.org>
+Date: Sat, 30 May 2020 01:17:48 -0000
+Message-Id: <160435896550.22617.8861621771939560364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-5.8
-    old: 6e28a0c3e073220b8966575325321df78faa4a0a
-    new: fcbbcc325bc2dd90212de19b520c190b6fbeddae
+  - ref: refs/heads/for-linus
+    old: 321e05fb6e41171522c1d32dcc595f27dfc7143c
+    new: e59712354022003b706edec9b881a12dd06dda04
+  - ref: refs/heads/for-next
+    old: e2ed42d5dd4c1ebfb4d401e5444fc2b5128fbe3e
+    new: a223688634e2ba37c4517801c246944f779146b3
