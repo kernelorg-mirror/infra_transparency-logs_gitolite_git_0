@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Sat, 30 May 2020 14:29:02 -0000
-Message-Id: <160435896813.22617.10223537285314299082@gitolite.kernel.org>
+Date: Sat, 30 May 2020 14:29:21 -0000
+Message-Id: <160435896823.22617.13474342939967124129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: kvalo
 repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/master
-    old: 8656af701da16f567274245f7ffd0e7cca067d0d
-    new: d65d83eb94663b62061155dd36f19fe82fd4828a
-  - ref: refs/tags/ath-202005301420
-    old: 0000000000000000000000000000000000000000
-    new: d65d83eb94663b62061155dd36f19fe82fd4828a
+  - ref: refs/heads/ath-next
+    old: 25ca180ad380a0c7286442a922e7fbcc6a9f6083
+    new: 37b76986ebd72aae2c613b94b805e67eaea558b6
+  - ref: refs/heads/ath-qca
+    old: 0cffeeded030294b7e3327a5a1d96e45992b6a78
+    new: 16b321b3ffda5a753bd549330f1dbb7868f682ac
