@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Wed, 29 Apr 2020 12:45:10 -0000
-Message-Id: <160435898552.22617.6228177204399024974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Sat, 30 May 2020 18:46:20 -0000
+Message-Id: <160435899811.22617.4231972635370071937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: tudor.ambarus
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/heads/setns_pidfd
-    old: ef75d3fc90f0e9a9225e4cfe5ba040c9e7011b29
-    new: 44214eced4a6a09abfde2e72f594b3b52281d6ae
+  - ref: refs/heads/spi-nor/next
+    old: 8a2644d5f3608822925c9204a3d19a8e3025fd4a
+    new: dec18bd8f4f2c600df581c075d59747e73bf6f3f
