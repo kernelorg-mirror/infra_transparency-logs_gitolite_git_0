@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Sat, 30 May 2020 21:03:04 -0000
-Message-Id: <160435899837.22617.4668429864271758073@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Sat, 30 May 2020 21:09:22 -0000
+Message-Id: <160435899844.22617.2311399615686055577@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
-  - ref: refs/heads/experimental
-    old: 54a4bc811e3250eb54d29c04327f3937c7952aab
-    new: 58f5f64e39076d14c9bf7fae7ad5da4e6d68b1b8
+  - ref: refs/heads/master
+    old: b2b05cfab64c5e79cf0c2f286606e4b2a689c18f
+    new: a2ca89383322fe8a74fe06a8e3b4ee90dc0ddc76
