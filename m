@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
-Date: Sat, 30 May 2020 21:11:31 -0000
-Message-Id: <160435899851.22617.9331227493786640649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 30 May 2020 21:14:17 -0000
+Message-Id: <160435899859.22617.4620799922047941567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/palo
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/v2.13
-    old: 1da20fd4f77c70f84dbfd5668d057ce011fc8dc0
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/i2c/for-next
+    old: a951e77c1780475e09b8b0f1f6eebd7de4f951b5
+    new: bc2cc7f2c1de764702c6bd37cc82641fcec3ee8c
