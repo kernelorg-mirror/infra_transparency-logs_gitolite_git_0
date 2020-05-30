@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 30 May 2020 12:43:10 -0000
-Message-Id: <160435896725.22617.2531900191190453652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Sat, 30 May 2020 12:49:47 -0000
+Message-Id: <160435896735.22617.13034757626125412258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: e9e371341e3084d92691143145ad9b1de48e5d6b
-    new: 4a786cc36028b1917c823993a325eb09c2863ab7
+  - ref: refs/heads/pend/hotplug
+    old: 0000000000000000000000000000000000000000
+    new: cd0e31371c14f2d39ef3a49f18473b97550c1c10
