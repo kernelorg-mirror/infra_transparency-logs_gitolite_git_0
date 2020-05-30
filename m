@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Sat, 30 May 2020 03:53:04 -0000
-Message-Id: <160435896616.22617.5187597756742027035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Sat, 30 May 2020 04:20:32 -0000
+Message-Id: <160435896625.22617.7710178938657982187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/exec-testing
-    old: ae3b0f8b5fa66b5679ae638f4991b55a81309a64
-    new: 56305aa9b6fab91a5555a45796b79c1b0a6353d1
+  - ref: refs/tags/mlx5-cleanup-2020-05-29
+    old: 1ee78536c624ef000747ccaa16526807b9805714
+    new: af2adb5c23bfd9cdf2695e063d6d1b910ca884a2
