@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Sat, 30 May 2020 00:57:50 -0000
-Message-Id: <160435896510.22617.5088110896698045306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Sat, 30 May 2020 01:09:16 -0000
+Message-Id: <160435896523.22617.4448912212641659430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/for-next
-    old: bf4ae088cc9029e36ce8378c4abb58233d88ebfb
-    new: 9e2b6ed41f8f99c97b13c9d15cbef235dbd97fb6
+  - ref: refs/heads/dev
+    old: e7cda1ee94f464e02e356319aec7d83ccba8cab4
+    new: 34f853b849eb6a509eb8f40f2f5946ebb1f62739
