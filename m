@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux-fpga
-Date: Sun, 31 May 2020 21:29:26 -0000
-Message-Id: <160435900471.22617.5961253280446449634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Sun, 31 May 2020 21:31:18 -0000
+Message-Id: <160435900482.22617.3581755360580564098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdf
-repo: pub/scm/linux/kernel/git/mdf/linux-fpga
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/for-5.8
-    old: a2b9d4eadb7727772698d06e4cbeb1a1e2538675
-    new: 2d80c057efda0198a5993255710629e9418149d2
+  - ref: refs/heads/master
+    old: d9a81a225277686eb629938986d97629ea102633
+    new: bdc48fa11e46f867ea4d75fa59ee87a7f48be144
