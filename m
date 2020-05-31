@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 31 May 2020 16:45:10 -0000
-Message-Id: <160435900325.22617.404663046529734016@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Sun, 31 May 2020 16:45:44 -0000
+Message-Id: <160435900336.22617.8931647552907752130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
   - ref: refs/heads/master
-    old: 1cb1f7eccf98b023673677173d6f1b079bedcd8f
-    new: d1d55692f64a6b7a5b4452b8207a544f30fcf6a7
+    old: a7ea1372d7bfc8f2e2ec88783e0601af122665ee
+    new: c085c10210d122d9ca854b591fefba07541a78ff
