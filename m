@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Sun, 31 May 2020 16:25:32 -0000
-Message-Id: <160435900293.22617.2881956527146950493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl-pkcs11-export
+Date: Sun, 31 May 2020 16:33:48 -0000
+Message-Id: <160435900303.22617.1909354783846114837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/openssl-pkcs11-export
 changes:
   - ref: refs/heads/master
-    old: 784688993ebac34dffe44a9f2fabbe126ebfd4db
-    new: d9a81a225277686eb629938986d97629ea102633
+    old: 2775d618030d7067d26e72c659ba76d6a69c41a2
+    new: ff66d4281367d1ddcc510c83c144af10595bdbfe
