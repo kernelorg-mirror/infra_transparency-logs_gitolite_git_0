@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
-Date: Mon, 01 Jun 2020 06:18:15 -0000
-Message-Id: <160435902110.22617.6531485419238647663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Mon, 01 Jun 2020 06:29:34 -0000
+Message-Id: <160435902117.22617.15069388554329030806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/fs/fscrypt/fscrypt
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/tags/fsverity-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 990db11a60733c4972ac610dede9338a3ee277f9
+  - ref: refs/heads/master
+    old: 183be6f967fe37c3154bfac39e913c3bafe89d1b
+    new: bdc48fa11e46f867ea4d75fa59ee87a7f48be144
