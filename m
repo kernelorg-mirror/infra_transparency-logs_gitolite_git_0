@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/i3c/linux
-Date: Mon, 01 Jun 2020 18:45:47 -0000
-Message-Id: <160435904003.22617.3093511778742727939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 01 Jun 2020 18:50:02 -0000
+Message-Id: <160435904009.22617.1410639920196687820@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bbrezillon
-repo: pub/scm/linux/kernel/git/i3c/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/i3c/for-5.8
+  - ref: refs/tags/for-5.8/io_uring-2020-06-01
     old: 0000000000000000000000000000000000000000
-    new: d510f1a015a24187249e378f67c5901d288d3ff6
+    new: 8391d977fd15092d071c3aa582067437a11be18b
