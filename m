@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pali/linux
-Date: Mon, 01 Jun 2020 10:27:53 -0000
-Message-Id: <160435902428.22617.10545254771330478322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Mon, 01 Jun 2020 11:06:26 -0000
+Message-Id: <160435902436.22617.8572927109454867938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pali
-repo: pub/scm/linux/kernel/git/pali/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/pci-aardvark-fix
-    old: 419c691080f078e40cb489d3f6fcdb2c776df851
-    new: ecc1ade0d6ea93e6e7d5018e3e4a6aadfcfb2759
+  - ref: refs/tags/regmap-v5.8
+    old: 0000000000000000000000000000000000000000
+    new: 0f2c0bbc7048d157001cd6378a3f5b5f134df600
