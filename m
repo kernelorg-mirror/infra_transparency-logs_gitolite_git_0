@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Mon, 01 Jun 2020 23:08:54 -0000
-Message-Id: <160435904674.22617.1608041234384341827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Mon, 01 Jun 2020 23:19:14 -0000
+Message-Id: <160435904684.22617.12623507348285873282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
   - ref: refs/heads/master
-    old: 0c0b939fd956c22be60a4da8e1d7a40f63e80d31
-    new: f5ca73d9d9f09a89be85ee39f30b2be78e078ae1
+    old: efd7ed0f5f2d07ccbb1853c5d46656cdfa1371fb
+    new: 9a25c1df24a6fea9dc79eec950453c4e00f707fd
