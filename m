@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Mon, 01 Jun 2020 17:09:49 -0000
-Message-Id: <160435903662.22617.14480477509533463775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 01 Jun 2020 17:11:45 -0000
+Message-Id: <160435903669.22617.4389847305706260921@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/v5.7-rc6
+  - ref: refs/heads/ath11k-qca6390-bringup
+    old: 7f2aca90d49b9d6d85a7d712421e1d02ce4bba2f
+    new: d63a45325ba8378b7fd477083fcadc41ca7c1bc8
+  - ref: refs/tags/ath11k-qca6390-bringup-202006011710
     old: 0000000000000000000000000000000000000000
-    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
-  - ref: refs/tags/v5.7-rc7
-    old: 0000000000000000000000000000000000000000
-    new: effde58ab3a6dc1211e9395066beba7e2c59d762
+    new: d63a45325ba8378b7fd477083fcadc41ca7c1bc8
