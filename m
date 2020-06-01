@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
-Date: Mon, 01 Jun 2020 05:45:18 -0000
-Message-Id: <160435902037.22617.16998198609704752857@gitolite.kernel.org>
+Date: Mon, 01 Jun 2020 05:45:45 -0000
+Message-Id: <160435902049.22617.5646856273805306238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,18 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/gregkh/spdx
 changes:
-  - ref: refs/heads/spdx-linus
-    old: 6a8b55ed4056ea5559ebe4f6a4b247f627870d4c
-    new: 3d77e6a8804abcc0504c904bd6e5cdf3a5cf8162
+  - ref: refs/tags/v5.7
+    old: 0000000000000000000000000000000000000000
+    new: 6499c53216d11948deb2e39ccc9ca9824b8f38ab
+  - ref: refs/tags/v5.7-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 6142b53a0b14856e032da7f14178ae7b63b2a09d
+  - ref: refs/tags/v5.7-rc5
+    old: 0000000000000000000000000000000000000000
+    new: b80e93f86a3e9938c9c46c4456d0d6d83c07974e
+  - ref: refs/tags/v5.7-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
+  - ref: refs/tags/v5.7-rc7
+    old: 0000000000000000000000000000000000000000
+    new: effde58ab3a6dc1211e9395066beba7e2c59d762
