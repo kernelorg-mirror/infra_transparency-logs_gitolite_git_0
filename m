@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Mon, 01 Jun 2020 16:45:25 -0000
-Message-Id: <160435903451.22617.15953552745120453981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 01 Jun 2020 16:48:27 -0000
+Message-Id: <160435903460.22617.3008798778890799004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: d817474dfa35bc79809183920ae075d3ed727549
-    new: 8fd2fb389bcf886e6dfa3f6b3abe0396599ecafe
+    old: d963565ba19c38f97e47e34cbcd0e03024e412c9
+    new: da537013bfdc7b9a7cf19576344cd972e1e9a5e2
