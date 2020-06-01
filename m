@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Mon, 01 Jun 2020 21:14:28 -0000
-Message-Id: <160435904403.22617.2794495128678727009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Mon, 01 Jun 2020 21:19:10 -0000
+Message-Id: <160435904413.22617.11812691707035731078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: mricon
+repo: pub/scm/docs/kernel/ksmap
 changes:
   - ref: refs/heads/master
-    old: 6158d0ed576d568cf18a138c3596e6255c9bac29
-    new: 4f6f9f259ca845de1f7df63efcd5ad438b1d241b
+    old: 1528a1c8fbd15103b02ce3d735355097b5774b5f
+    new: 1edd2af857a9c94ad71d25a0b6c420253affb71b
