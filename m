@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Mon, 01 Jun 2020 19:20:52 -0000
-Message-Id: <160435904123.22617.7462564498536929013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Mon, 01 Jun 2020 19:19:42 -0000
+Message-Id: <160435904132.22617.9004433981353041710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: 5b6743fb2c2a1fcb31c8b227558f537095dbece4
-    new: eae9d3c0167df840e821317040efcf0ca6789cb9
+  - ref: refs/heads/misc-next
+    old: 830b9a13ab1976116ecf35d86537653c539067cb
+    new: 5eb3ce12fd09253f5463222382e163df5f53942b
