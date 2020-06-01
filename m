@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 01 Jun 2020 14:50:01 -0000
-Message-Id: <160435903270.22617.7334140861855161805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Mon, 01 Jun 2020 15:13:52 -0000
+Message-Id: <160435903277.22617.14602998601469946497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/heads/async-buffered.6
-    old: b360d424ce02f5ff1594e50342abb471da74e39e
-    new: fcdda63d2f20fc2c25a880b3e95f02ba32215443
-  - ref: refs/heads/async-readahead
-    old: 77ca3affd737b5ca9f4222ead263a55b5a663e79
-    new: 466112c0ae3c1ffddc035612397e93beb5e05ee1
+  - ref: refs/heads/lr/mmp-dts
+    old: 2c47eb24dcbc3be335a64d0f789a8b8258968553
+    new: e09306ac28bec5e11b2b993f793dc9310b0d6471
