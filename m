@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 01 Jun 2020 14:24:36 -0000
-Message-Id: <160435903204.22617.11424228906606099803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhiramat/linux
+Date: Mon, 01 Jun 2020 14:35:44 -0000
+Message-Id: <160435903214.22617.1442535571951431987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mhiramat
+repo: pub/scm/linux/kernel/git/mhiramat/linux
 changes:
-  - ref: refs/heads/f31
-    old: 25001cfdc3a5c83bcc2abe06ef913ff2a096d84c
-    new: 4f5f5e8632038b087a42726e0120d39c2f943bc2
-  - ref: refs/tags/kernel-5.6.15-200.fc31
-    old: 0000000000000000000000000000000000000000
-    new: 4f5f5e8632038b087a42726e0120d39c2f943bc2
+  - ref: refs/tags/ftracetest-requires-v1
+    old: ce86058193bb6071f32f3b1b93d8702f0954521a
+    new: c67f5bc4ea903c63e52ee8ea5ffb2ffb2a0155bf
