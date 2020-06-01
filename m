@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Mon, 01 Jun 2020 00:34:50 -0000
-Message-Id: <160435901742.22617.6894793986558454988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
+Date: Mon, 01 Jun 2020 01:02:23 -0000
+Message-Id: <160435901753.22617.3960030373777907859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: linkinjeon
+repo: pub/scm/linux/kernel/git/linkinjeon/exfat
 changes:
   - ref: refs/heads/master
-    old: 39884604b11692158ce0c559fc603510b96f8c2e
-    new: 1079a34c56c535c3e27df8def0d3c5069d2de129
+    old: 9cb1fd0efd195590b828b9b865421ad345a4a145
+    new: 3d77e6a8804abcc0504c904bd6e5cdf3a5cf8162
