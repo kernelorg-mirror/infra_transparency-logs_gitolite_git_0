@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
-Date: Mon, 01 Jun 2020 15:14:56 -0000
-Message-Id: <160435903300.22617.10354006406057761095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Mon, 01 Jun 2020 15:20:18 -0000
+Message-Id: <160435903307.22617.15233684035489598462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/lr/ariel
-    old: 5e95d4296066082f719125a0e67982de862ac7e1
-    new: 9ed1175fc3bcd984b7e86b3262a7cf3e19139e05
+  - ref: refs/heads/master
+    old: 354efaec3895f004382414f2df17e7d820e695f6
+    new: 2c78aba2fbae44b9edc94de9aa6e15a7a12aab11
