@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhiramat/linux
-Date: Mon, 01 Jun 2020 14:00:07 -0000
-Message-Id: <160435903146.22617.10395553930097881882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 01 Jun 2020 14:07:26 -0000
+Message-Id: <160435903153.22617.9068665884741823118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhiramat
-repo: pub/scm/linux/kernel/git/mhiramat/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/ftracetest-requires-v1
-    old: 0000000000000000000000000000000000000000
-    new: ce86058193bb6071f32f3b1b93d8702f0954521a
+  - ref: refs/tags/for-5.7-tag
+    old: 8940450f9742ae6bd3d50f09bb02ccb2122c1720
+    new: 0000000000000000000000000000000000000000
