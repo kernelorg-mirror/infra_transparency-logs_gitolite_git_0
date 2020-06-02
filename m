@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Tue, 02 Jun 2020 11:14:55 -0000
-Message-Id: <160435905533.22617.1567301458819192376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
+Date: Tue, 02 Jun 2020 11:18:39 -0000
+Message-Id: <160435905543.22617.17354610141065918949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: legion
+repo: pub/scm/linux/kernel/git/legion/kbd
 changes:
-  - ref: refs/heads/xarray.v4
-    old: 0000000000000000000000000000000000000000
-    new: 4196b2277d94baee7703987a4a6b9c30214e0da7
+  - ref: refs/heads/master
+    old: d0845373afafd548dbcd906797b029f5133dd29d
+    new: fa24de470e817cb9ad0c8f727f6c743d197da228
