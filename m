@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Tue, 02 Jun 2020 03:09:59 -0000
-Message-Id: <160435904934.22617.2995610715254822797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Tue, 02 Jun 2020 03:20:07 -0000
+Message-Id: <160435904941.22617.8850684316722645217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
   - ref: refs/heads/master
-    old: c100a7ab2504f9e6fe6b6d3f9a010a8ea5ed30a3
-    new: 0ee050a84a2986193060a7cf2241e993fbfc4f30
+    old: d057eaf2e0d3ed440e1c48c38892f1cca6eb86a7
+    new: c232ad7b93fdf67e95f6b07b8242b42ff73984f9
