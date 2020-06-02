@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Tue, 02 Jun 2020 20:03:43 -0000
-Message-Id: <160435906605.22617.7791788482278260758@gitolite.kernel.org>
+Date: Tue, 02 Jun 2020 20:05:23 -0000
+Message-Id: <160435906612.22617.9742263974366429402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,12 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/keystone/dts-5.7
-    old: 0000000000000000000000000000000000000000
-    new: 7856488bd83b0182548a84d05c07326321ae6138
-  - ref: refs/heads/baikal/drivers-1
-    old: 0000000000000000000000000000000000000000
-    new: 83ca8b3e8f213f49cc68b5c1fbcf88ebb24671eb
+  - ref: refs/heads/arm/dt
+    old: 36e29139cd472a91978b14c3045ce25869172ab9
+    new: 9ad249abe7b8f6f0d2d876bde860b1c511d71d7b
+  - ref: refs/heads/arm/soc
+    old: e4df11cb99bff88cff976981eb8016ebd325a16f
+    new: d2353bad2c1eef7a1228645fbb21e7887c633d12
+  - ref: refs/heads/for-next
+    old: 71cf8963c33b40b60e66ece52cc384b0218dff16
+    new: 536b63efd215900771a0269e9f457183b2c62a70
