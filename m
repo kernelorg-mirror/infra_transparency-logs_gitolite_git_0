@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pali/linux
-Date: Tue, 02 Jun 2020 12:03:30 -0000
-Message-Id: <160435905638.22617.9368252193134232793@gitolite.kernel.org>
+Date: Tue, 02 Jun 2020 12:03:51 -0000
+Message-Id: <160435905649.22617.10811552117377533079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 user: pali
 repo: pub/scm/linux/kernel/git/pali/linux
 changes:
-  - ref: refs/heads/mrvl-firmware-filename
+  - ref: refs/tags/v5.7
     old: 0000000000000000000000000000000000000000
-    new: 0902f446be7bd24b70b34083e7038216f2bd7851
+    new: 6499c53216d11948deb2e39ccc9ca9824b8f38ab
+  - ref: refs/tags/v5.7-rc7
+    old: 0000000000000000000000000000000000000000
+    new: effde58ab3a6dc1211e9395066beba7e2c59d762
