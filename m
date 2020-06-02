@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 02 Jun 2020 11:50:49 -0000
-Message-Id: <160435905617.22617.15408110352324599168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dash/dash
+Date: Tue, 02 Jun 2020 11:54:08 -0000
+Message-Id: <160435905627.22617.486153395095379767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: herbert
+repo: pub/scm/utils/dash/dash
 changes:
-  - ref: refs/heads/perf/metric_test
-    old: 8d1e1dd3a59d7185f545edcabbf91a39964d7a53
-    new: b8fbf96214fbac1fa5ee90672c1b32de98ec6fd7
+  - ref: refs/heads/master
+    old: 39279293fa358fa8bd681f8ae27bdf11d3a66b53
+    new: 7638476c18f2a8451b05d49f4e767ee1f98cfc17
