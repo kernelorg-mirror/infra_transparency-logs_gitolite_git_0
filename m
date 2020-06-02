@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Tue, 02 Jun 2020 10:37:06 -0000
-Message-Id: <160435905441.22617.10742195236605098266@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 02 Jun 2020 10:45:16 -0000
+Message-Id: <160435905453.22617.1170207025175848408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tsbogend
-repo: pub/scm/linux/kernel/git/mips/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/mips_5.8
-    old: 0000000000000000000000000000000000000000
-    new: 8a1ffd3732ad1bca79f84942e725220f96c5b93e
+  - ref: refs/heads/for-5.8
+    old: 263b81dc6c932c8bc550d5e7bfc178d2b3fc491e
+    new: 8bdd79dae1ff5397351b95e249abcae126572617
