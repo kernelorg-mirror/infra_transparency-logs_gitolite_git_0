@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Tue, 02 Jun 2020 10:18:40 -0000
-Message-Id: <160435905332.22617.15056454445022096260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 02 Jun 2020 10:18:59 -0000
+Message-Id: <160435905338.22617.14278532182928534578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 45ebf73ebcec88a34a778f5feaa0b82b1c76069e
-    new: bdc48fa11e46f867ea4d75fa59ee87a7f48be144
+  - ref: refs/heads/linux-4.9.y
+    old: 0caa48a831ad71261258bc9760aac0df7d4feeb5
+    new: 6915714f12d07947cc3e82cf34852597ff239b17
