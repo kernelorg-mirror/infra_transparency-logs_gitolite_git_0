@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/ras-tools
-Date: Tue, 02 Jun 2020 16:56:09 -0000
-Message-Id: <160435906225.22617.1222330808517445990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 02 Jun 2020 16:57:44 -0000
+Message-Id: <160435906233.22617.541320588220443608@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/ras-tools
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/master
-    old: 8be7d2c31ba1514dce4f28ee886fe7719156fbc3
-    new: a850a9da964ae23541f5a1d3f117fe43856a8933
+  - ref: refs/heads/whatamess
+    old: 63dc90feaa204437b8aed700eb7d572c581fbe19
+    new: 84acb173f506d7b2cdbe31ca8af196c2d48e39cb
