@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 02 Jun 2020 20:33:28 -0000
-Message-Id: <160435906666.22617.15453921374233743455@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Tue, 02 Jun 2020 20:35:35 -0000
+Message-Id: <160435906672.22617.6062455651295953416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/master
-    old: f359287765c04711ff54fbd11645271d8e5ff763
-    new: 194098915ac74daddca9d6ed46fd11be57f45e16
+  - ref: refs/heads/20200602-block-fixes-v2
+    old: 0000000000000000000000000000000000000000
+    new: 67f79e4965cb7bffef18a41708811b1c0e8623ea
