@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 02 Jun 2020 16:39:11 -0000
-Message-Id: <160435906198.22617.16013831256129153944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Tue, 02 Jun 2020 16:43:25 -0000
+Message-Id: <160435906205.22617.4037777876757398506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: wei.liu
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/heads/droid4-pending-v5.7
-    old: c79f709cdba38b9a054d444f4eabc0e1126f06cc
-    new: b2b25eea2fe65311299d1353d5ba4b06546306e1
+  - ref: refs/tags/hyperv-next-signed
+    old: 28785765f1b2169085a70296307bb5b45220df6f
+    new: 089149691a6a9b5a452d8d5a66c1d73326cbc4f4
