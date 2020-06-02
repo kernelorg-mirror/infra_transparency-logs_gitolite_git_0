@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Tue, 02 Jun 2020 21:36:32 -0000
-Message-Id: <160435906742.22617.1587568155156192665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 02 Jun 2020 21:39:23 -0000
+Message-Id: <160435906751.22617.6802872149690229162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/tag-chrome-platform-for-v5.8
-    old: 0000000000000000000000000000000000000000
-    new: bde16a2b77136fc16006383b34a10314f976c8db
+  - ref: refs/heads/perf/metric_test
+    old: b8fbf96214fbac1fa5ee90672c1b32de98ec6fd7
+    new: d80c3ec24ec4d263ee4b37dfaa39ffd5ae824b51
