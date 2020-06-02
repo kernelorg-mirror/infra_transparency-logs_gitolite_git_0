@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
-Date: Tue, 02 Jun 2020 05:13:29 -0000
-Message-Id: <160435905010.22617.10528256692173107477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Tue, 02 Jun 2020 06:12:11 -0000
+Message-Id: <160435905018.22617.14929141111168356229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linkinjeon
-repo: pub/scm/linux/kernel/git/linkinjeon/exfat
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/dev
-    old: b676fdbcf4c8424f3c02ed7f31576d99b963bded
-    new: 5b25efd280ac1a7a70a452ee3e78e8bed4334059
+  - ref: refs/heads/master
+    old: bc790a382e7de1c2167e0e0a1b63ebba58fcbd44
+    new: 586852c24344d1e44880f89d607ae8ac9b3587cf
