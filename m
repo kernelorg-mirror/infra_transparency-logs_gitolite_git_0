@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pali/linux
-Date: Tue, 02 Jun 2020 12:03:51 -0000
-Message-Id: <160435905649.22617.10811552117377533079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
+Date: Tue, 02 Jun 2020 12:05:11 -0000
+Message-Id: <160435905660.22617.15983543560758713895@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pali
-repo: pub/scm/linux/kernel/git/pali/linux
+user: legion
+repo: pub/scm/linux/kernel/git/legion/kbd
 changes:
-  - ref: refs/tags/v5.7
-    old: 0000000000000000000000000000000000000000
-    new: 6499c53216d11948deb2e39ccc9ca9824b8f38ab
-  - ref: refs/tags/v5.7-rc7
-    old: 0000000000000000000000000000000000000000
-    new: effde58ab3a6dc1211e9395066beba7e2c59d762
+  - ref: refs/heads/master
+    old: 3e281cd1434578867e4e5736b438211302941fc6
+    new: 2dc95f8b51ccf851c94c5414564337eb832f8fb5
