@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 02 Jun 2020 18:15:19 -0000
-Message-Id: <160435906334.22617.3264443201704465505@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 02 Jun 2020 18:16:38 -0000
+Message-Id: <160435906344.22617.13246491226918340121@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/perf-tools-2020-06-02
-    old: 0000000000000000000000000000000000000000
-    new: 5189b6c60019b4e35afc83a6fbd69c4ff511a227
+  - ref: refs/heads/dev
+    old: 230f38bba350380c51083a73a49cfc873e4ae6c3
+    new: c88ad6e8ec38d815293ba174dd0d7d75a011b7fc
