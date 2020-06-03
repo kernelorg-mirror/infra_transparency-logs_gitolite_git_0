@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Wed, 03 Jun 2020 22:20:46 -0000
-Message-Id: <160435908551.22617.16176289373994419716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 03 Jun 2020 22:25:05 -0000
+Message-Id: <160435908561.22617.5037094631857047432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/fix-rpi4-v2
-    old: 0000000000000000000000000000000000000000
-    new: 49783ba67f75da3490d2c01ed9b445d8a89bbb0d
+  - ref: refs/heads/master
+    old: 38696e33e2bdf91cbbc7a2291dc6db862d9dfd42
+    new: 039aeb9deb9291f3b19c375a8bc6fa7f768996cc
