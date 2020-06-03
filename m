@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc-next
-Date: Wed, 03 Jun 2020 01:47:12 -0000
-Message-Id: <160435907123.22617.15781045864795182822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
+Date: Wed, 03 Jun 2020 02:04:52 -0000
+Message-Id: <160435907133.22617.15700863035109909401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc-next
+user: ebiggers
+repo: pub/scm/fs/fscrypt/fscrypt
 changes:
-  - ref: refs/heads/master
-    old: 7104e162b772c777d84298f25c8431da4cf5206d
-    new: 824c874abc1d99121934364647dd8ed7e71ce08e
+  - ref: refs/heads/inline-encryption
+    old: 33329a999cac7829601156ae9c89e2c0906823c6
+    new: e80eb05a1f84e487707c489261590340d01f56d9
