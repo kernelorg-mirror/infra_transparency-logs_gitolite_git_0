@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Wed, 03 Jun 2020 08:56:58 -0000
-Message-Id: <160435907769.22617.16527624412543837339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Wed, 03 Jun 2020 09:01:54 -0000
+Message-Id: <160435907777.22617.18215602189093922501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/tags/backlight-next-5.8
-    old: 0000000000000000000000000000000000000000
-    new: 3246fd83fb34b199ed47ec94c22e4d79775869ef
+  - ref: refs/heads/ci-for-usb-next
+    old: 6dbbbccdba6118b30837c42f3d356ecf0aaf4a1f
+    new: c4100ef2dd424401e51feb1a5b574096a398f458
