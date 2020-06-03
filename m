@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Wed, 03 Jun 2020 07:34:40 -0000
-Message-Id: <160435907659.22617.15848781706320306654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
+Date: Wed, 03 Jun 2020 07:47:07 -0000
+Message-Id: <160435907670.22617.9886910333531050550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux
 changes:
   - ref: refs/heads/master
-    old: 7111951b8d4973bda27ff663f2cf18b663d15b48
+    old: 3d77e6a8804abcc0504c904bd6e5cdf3a5cf8162
     new: d6f9469a03d832dcd17041ed67774ffb5f3e73b3
-  - ref: refs/tags/media/v5.8-1
-    old: 0000000000000000000000000000000000000000
-    new: 992cbf9f0c172c1a176b3e3bd27711e6772f227b
