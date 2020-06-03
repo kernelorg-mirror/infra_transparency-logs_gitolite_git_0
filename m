@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Wed, 03 Jun 2020 21:08:58 -0000
-Message-Id: <160435908389.22617.12651469256730794719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 03 Jun 2020 21:10:28 -0000
+Message-Id: <160435908400.22617.7778718541368919881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 0ee050a84a2986193060a7cf2241e993fbfc4f30
-    new: 41f651b442fa4ef2b562573aa4da1b6a644eed76
+    old: 9bf9511e3d9f328c03f6f79bfb741c3d18f2f2c0
+    new: 38696e33e2bdf91cbbc7a2291dc6db862d9dfd42
