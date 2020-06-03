@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Tue, 02 Jun 2020 23:50:46 -0000
-Message-Id: <160435907046.22617.12567018375672626799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 03 Jun 2020 00:26:44 -0000
+Message-Id: <160435907054.22617.6866904445911844725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: c232ad7b93fdf67e95f6b07b8242b42ff73984f9
-    new: 9e9537a1da07414a906acf678cbd18864b4f9820
+  - ref: refs/heads/for-next
+    old: 70ae395550333607bda245db5270211b6ef8ab00
+    new: 87d9e568496aeb519f1da61f54ac0dcb8d37561e
