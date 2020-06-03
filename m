@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 03 Jun 2020 23:32:25 -0000
-Message-Id: <160435908657.22617.17169445270757818481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 03 Jun 2020 23:45:00 -0000
+Message-Id: <160435908668.22617.5936407988696574169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/kspp/uninit/macro
-    old: ce64545163f553d8d5247687b20affb3f961eb29
-    new: 4a35033d989be5e3f2a03e90e05cecd4adf28fb1
+  - ref: refs/heads/trace/for-next
+    old: a00574036c261421721fa770ccd21a1012e1fbbd
+    new: daceabf1b494c9e40a93fcc323b1258f557f65a1
