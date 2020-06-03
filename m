@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 03 Jun 2020 22:46:57 -0000
-Message-Id: <160435908578.22617.11396173760338686908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 03 Jun 2020 22:47:19 -0000
+Message-Id: <160435908589.22617.2078511084239039221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/kspp/uninit/macro
-    old: 0000000000000000000000000000000000000000
-    new: 76328e0de15bb20807db5034c3b5ff956ddb7743
+  - ref: refs/heads/rxrpc-fixes
+    old: f45d01f4f30b53c3a0a1c6c1c154acb7ff74ab9f
+    new: 90710df3215cdfc11402e8b7c3991214d0760977
