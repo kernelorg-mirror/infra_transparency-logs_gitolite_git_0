@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
-Date: Wed, 03 Jun 2020 08:25:19 -0000
-Message-Id: <160435907728.22617.5350119118252107021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Wed, 03 Jun 2020 08:25:57 -0000
+Message-Id: <160435907735.22617.846204054545485791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/linux-bcache
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/async-reg
-    old: 076ec2cb9af80499cb1ce902a08d56ba74b7a321
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-usb-linus
+    old: 0e8b1ab1c1e693f2f760014be857643b79371dc0
+    new: e86696d4b87d31a4993ef9856d350650554bad2f
