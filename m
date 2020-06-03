@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 03 Jun 2020 22:16:25 -0000
-Message-Id: <160435908534.22617.6081958338826099344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 03 Jun 2020 22:18:34 -0000
+Message-Id: <160435908541.22617.11134317103457245977@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/devel
-    old: a8173820f441ab3e2a45c4bb66b70da9a57a349e
-    new: 74910e15ab25f95f162bc4d4a634d029186543ce
-  - ref: refs/heads/for-next
-    old: 5e9fc19f525b67967cc10d3ca8e85214fc3c26bd
-    new: 74910e15ab25f95f162bc4d4a634d029186543ce
+  - ref: refs/heads/pending-fixes
+    old: 4973fabb59f61553da8b677333357e016550eeef
+    new: 4ce9138f1bd4aa7b70d042445b6ac98c39e569ed
