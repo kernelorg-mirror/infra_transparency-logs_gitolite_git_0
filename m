@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Wed, 03 Jun 2020 22:55:08 -0000
-Message-Id: <160435908621.22617.4666448862869755714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Wed, 03 Jun 2020 23:07:40 -0000
+Message-Id: <160435908633.22617.7070471198230781675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/for-linus/kspp
-    old: 1e6e9d0f4859ec698d55381ea26f4136eff3afe1
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/merge
+    old: 758987f4f8ba70edaa472bac1c9f4fc315caadb9
+    new: 4d693fec1ba1858063ff5ce0062ea83696115b1f
