@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 03 Jun 2020 21:21:48 -0000
-Message-Id: <160435908455.22617.15647059105563799476@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Wed, 03 Jun 2020 21:27:28 -0000
+Message-Id: <160435908466.22617.8050687666293497489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/tags/core_core_updates_for_5.8
-    old: 0000000000000000000000000000000000000000
-    new: cfc7d83cc70e15e8b8e81c485e763c8d6e14d287
+  - ref: refs/heads/next-integrity
+    old: 536409515b5215b2135913ad3f5ae43fcf3faee2
+    new: 6cc7c266e5b47d3cd2b5bb7fd3aac4e6bb2dd1d2
