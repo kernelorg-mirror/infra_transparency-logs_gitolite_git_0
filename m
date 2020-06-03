@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 03 Jun 2020 04:11:13 -0000
-Message-Id: <160435907257.22617.5885900439293716931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Wed, 03 Jun 2020 04:11:27 -0000
+Message-Id: <160435907264.22617.6454299313577473196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/testing
-    old: 2c8009745e8fcb2aad4326296f5182a6f86883bc
-    new: 9ebde8924982c844706c97d547bcf09dd6116a0d
+  - ref: refs/tags/libcap-2.36
+    old: 0000000000000000000000000000000000000000
+    new: bb57c557f4172d22d6ed529bb618a905fde9aa2a
+  - ref: refs/tags/libcap-korg-2.36
+    old: 0000000000000000000000000000000000000000
+    new: 40b4f9a1aec00fd4be3f0fe6446870674c76d82c
