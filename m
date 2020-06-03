@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 03 Jun 2020 14:31:52 -0000
-Message-Id: <160435907976.22617.3581964560089103083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 03 Jun 2020 14:38:40 -0000
+Message-Id: <160435907983.22617.13773993764957927665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/queue/4.19
-    old: f5cc9809280d4ed6c8bec206a674fa072fd867bc
-    new: 6d1b27b10c840ea28d9d2158cdeae779a3cba542
-  - ref: refs/heads/queue/5.4
-    old: a2460ff24b4cdb6c09b736534fe9189c1eb8bed3
-    new: 47a0c3702321360c7de312d4e4a50e38ed661319
-  - ref: refs/heads/queue/5.6
-    old: f1737bb19b1ef9727d130bfcf94de07843163bd6
-    new: 66ba2b2f101780059b016a94b68feaf934bc2f9b
+  - ref: refs/heads/close_range
+    old: 73f9c4f3e0419d09a50485a4e9de09d6b96f3dad
+    new: a1b0e7680bc2e156b098d6cef3016b4cfcd3e902
