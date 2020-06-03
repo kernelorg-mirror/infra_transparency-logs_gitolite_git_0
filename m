@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
-Date: Wed, 03 Jun 2020 03:27:19 -0000
-Message-Id: <160435907216.22617.14225352221308552278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 03 Jun 2020 03:42:32 -0000
+Message-Id: <160435907223.22617.4075458130097727153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linkinjeon
-repo: pub/scm/linux/kernel/git/linkinjeon/exfat
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/dev
-    old: 5b25efd280ac1a7a70a452ee3e78e8bed4334059
-    new: 03b8f4ae2318e30ba034b15aaad872f6aaddb4c6
+  - ref: refs/heads/topic/ppc-kvm
+    old: b1f9be9392f090f08e4ad9e2c68963aeff03bd67
+    new: bf8036a4098d1548cdccf9ed5c523ef4e83e3c68
