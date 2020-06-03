@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Wed, 03 Jun 2020 22:18:34 -0000
-Message-Id: <160435908541.22617.11134317103457245977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
+Date: Wed, 03 Jun 2020 22:20:46 -0000
+Message-Id: <160435908551.22617.16176289373994419716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: sstabellini
+repo: pub/scm/linux/kernel/git/sstabellini/xen
 changes:
-  - ref: refs/heads/pending-fixes
-    old: 4973fabb59f61553da8b677333357e016550eeef
-    new: 4ce9138f1bd4aa7b70d042445b6ac98c39e569ed
+  - ref: refs/heads/fix-rpi4-v2
+    old: 0000000000000000000000000000000000000000
+    new: 49783ba67f75da3490d2c01ed9b445d8a89bbb0d
