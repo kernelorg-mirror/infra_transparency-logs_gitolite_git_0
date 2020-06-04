@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
-Date: Thu, 04 Jun 2020 19:41:47 -0000
-Message-Id: <160435910131.22617.5889524614688445088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 04 Jun 2020 19:45:02 -0000
+Message-Id: <160435910139.22617.16892737153320143208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/livepatching/livepatching
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: a811c1fa0a02c062555b54651065899437bacdbe
-    new: 9fb4c5250f10dc4d8257cd766991be690eb25c5b
+  - ref: refs/tags/for-linus-merged
+    old: e8bd95abe309efbbb7fe2854052f46e97bac64f9
+    new: af566e777867355a20a52d5c9a0eab9c2e5a8f3d
