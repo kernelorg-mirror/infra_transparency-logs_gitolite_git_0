@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 04 Jun 2020 19:30:27 -0000
-Message-Id: <160435910074.22617.567974851834668794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 04 Jun 2020 19:31:02 -0000
+Message-Id: <160435910081.22617.3875223895337345851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/ceph-fscache-iter-experimental
-    old: 35bf323c283f26f2c7d7b190224d1d05a562d161
-    new: 65a41635da3676810b1518351664853359ed77b0
+  - ref: refs/heads/master
+    old: 38696e33e2bdf91cbbc7a2291dc6db862d9dfd42
+    new: 9fb4c5250f10dc4d8257cd766991be690eb25c5b
