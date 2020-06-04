@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 04 Jun 2020 03:45:59 -0000
-Message-Id: <160435909055.22617.2104834371243675891@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Thu, 04 Jun 2020 03:53:27 -0000
+Message-Id: <160435909062.22617.14615768251488554085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/kspp/uninit/v5.7/macro
-    old: 4ffcbd1b1ae068478fdffdb64faad38370684c61
-    new: 8cf948c097215aca0d5d1886a9a161049a750d66
+  - ref: refs/heads/secure_uffd_v5.9
+    old: 0000000000000000000000000000000000000000
+    new: d08ac70b1e0dc71ac2315007bcc3efb283b2eae4
