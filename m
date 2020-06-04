@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Thu, 04 Jun 2020 01:12:26 -0000
-Message-Id: <160435908797.22617.5328243454058563261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Thu, 04 Jun 2020 01:22:39 -0000
+Message-Id: <160435908805.22617.18413533546970063304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/close_range
-    old: 3b2d18eb4d01a709a679ad25d646a0d7bbaf6db8
-    new: 498e7e844fe6e3f3306b2cd1b5e926e1cd394b99
+  - ref: refs/heads/master
+    old: 7f51955783af33b6f0d6eb58024cbadfc7a07530
+    new: e4488cac31347efd6d9f785a8fdef7167560f3b6
