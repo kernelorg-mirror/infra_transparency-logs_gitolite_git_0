@@ -1,88 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 04 Jun 2020 02:30:20 -0000
-Message-Id: <160435908890.22617.8251902707969450305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 04 Jun 2020 02:36:13 -0000
+Message-Id: <160435908897.22617.5268033217482280139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/rcu/test
-    old: f5978744fd874b7775e73958d64f3e0b2082957b
-    new: 825986b77e4306c8d88168d071ddc0051fbc4433
-  - ref: refs/tags/core-kprobes-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 03f6115f5190080916e449a9b5d68e77e30fffb7
-  - ref: refs/tags/core-rcu-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 05b0b4be8606d2f472f90e8c7ba94b8e43bd9d5c
-  - ref: refs/tags/core_core_updates_for_5.8
-    old: 0000000000000000000000000000000000000000
-    new: cfc7d83cc70e15e8b8e81c485e763c8d6e14d287
-  - ref: refs/tags/efi-core-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 1c12948691b918664dad99e0067b119e973fd46d
-  - ref: refs/tags/irq-core-2020-06-02
-    old: 0000000000000000000000000000000000000000
-    new: 5596608141e1c7d61f61e9e93df4237d15e5ffa1
-  - ref: refs/tags/locking-core-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 46f2405c826df54e773994647e6598f8996882c9
-  - ref: refs/tags/locking-kcsan-2020-06-02
-    old: 0000000000000000000000000000000000000000
-    new: b99618a06ac0e5580c516833b853ee0dfa3c9ebf
-  - ref: refs/tags/objtool-core-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: b66dd4e5db5b522600de1d82dd18e5ecaa8fad4a
-  - ref: refs/tags/perf-core-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 791e866f98cd3ef57865ed7dd0eb2d6696a764f0
-  - ref: refs/tags/sched-core-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 2f76cbbadef8108c17f41e58df6c97fa5643f1a6
-  - ref: refs/tags/sched-core-2020-06-02
-    old: 0000000000000000000000000000000000000000
-    new: a45f1a829b2a40b149664d24745dc4fca459061f
-  - ref: refs/tags/smp-core-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: a543b48b2d07b850abd3ba7fee30154883f0a893
-  - ref: refs/tags/timers-core-2020-06-02
-    old: 0000000000000000000000000000000000000000
-    new: db9c5527b4788d294b2c6cd0490362e2a936521c
-  - ref: refs/tags/x86-boot-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 2c8f55c007acf8b9caaa397016fd81cc85097dab
-  - ref: refs/tags/x86-build-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 56a1d088ab393ee9036c288f27ff96bf890c9130
-  - ref: refs/tags/x86-cleanups-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 239b0a86a5c14567db9fbab46ef97cf9ebdecfaf
-  - ref: refs/tags/x86-cpu-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 157670d61d065a7a6ca11a2de73785390937a2db
-  - ref: refs/tags/x86-fpu-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 81755ec2a11af8affe70da9ba82dc0d75124457e
-  - ref: refs/tags/x86-mm-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: b03e682f916addc9267d2598495d3e9a73fde853
-  - ref: refs/tags/x86-platform-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 3749ede0f68ebe85c7a250f2d9b3f38cb7109727
-  - ref: refs/tags/x86-timers-2020-06-03
-    old: 0000000000000000000000000000000000000000
-    new: 8cdbbc117139dbcbd190e2d8c4bd616f012963e9
-  - ref: refs/tags/x86-vdso-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 252b9be0075d465a891f08b56f5956393a7bd762
-  - ref: refs/tags/x86_cache_updates_for_5.8
-    old: 0000000000000000000000000000000000000000
-    new: e94af5618252365b96757970f97e85e939ce6d77
-  - ref: refs/tags/x86_microcode_for_5.8
-    old: 0000000000000000000000000000000000000000
-    new: 250febb248d957c8ae1a4d440f71c6bb895fcca6
+  - ref: refs/heads/kbuild
+    old: 5e079fa2fc281e8cff0fd971f5951cd68fd3bb12
+    new: 05e2c12a1fddd921823b916d732b34b40d6b0acf
