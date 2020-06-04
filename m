@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Thu, 04 Jun 2020 01:22:39 -0000
-Message-Id: <160435908805.22617.18413533546970063304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
+Date: Thu, 04 Jun 2020 01:33:23 -0000
+Message-Id: <160435908811.22617.14108770969866744616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: linkinjeon
+repo: pub/scm/linux/kernel/git/linkinjeon/exfat
 changes:
-  - ref: refs/heads/master
-    old: 7f51955783af33b6f0d6eb58024cbadfc7a07530
-    new: e4488cac31347efd6d9f785a8fdef7167560f3b6
+  - ref: refs/heads/dev
+    old: 03b8f4ae2318e30ba034b15aaad872f6aaddb4c6
+    new: 657ff37dfcd188b21198e6d05216cc819ef01c80
