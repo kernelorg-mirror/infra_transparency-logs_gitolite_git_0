@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 04 Jun 2020 14:43:01 -0000
-Message-Id: <160435909785.22617.2230662709531937072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 04 Jun 2020 14:50:27 -0000
+Message-Id: <160435909792.22617.11931452050352724175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: 1e10d136459d991bbcd1cd306147fddd9b0bf4a5
-    new: 8b1161ec8eaba3fa3f7d86e4a7b9a623a1bf2a01
+  - ref: refs/heads/dm-5.8
+    old: 00440e68281426c2dff07aae10147869693760fc
+    new: 81cb107701f9b3f7e6c5195e0eeaa8db8a85abab
