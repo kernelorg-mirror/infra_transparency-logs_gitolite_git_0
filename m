@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Thu, 04 Jun 2020 21:40:34 -0000
-Message-Id: <160435910342.22617.1346622052098858264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 04 Jun 2020 21:42:19 -0000
+Message-Id: <160435910353.22617.17846079082177243482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 49b23575943c04b6711107cfd08ad2b3ae4e81f5
-    new: e7ed83d6fa1a00d0f2ad0327e73d3ea9e7ea8de1
+  - ref: refs/heads/dev-queue
+    old: 1ce658b95bf35a2d655bef40caa780543ec2a319
+    new: bb74886dd020cb7d62869fc4a57c50b8bda718ad
