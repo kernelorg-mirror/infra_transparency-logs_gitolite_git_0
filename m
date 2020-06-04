@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 04 Jun 2020 12:54:43 -0000
-Message-Id: <160435909645.22617.5067001512551956713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Thu, 04 Jun 2020 13:12:24 -0000
+Message-Id: <160435909653.22617.10979771712307284784@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: gregkh
+repo: pub/scm/docs/kernel/website
 changes:
-  - ref: refs/heads/rxrpc-fixes
-    old: 90710df3215cdfc11402e8b7c3991214d0760977
-    new: fe3b50b1cd5388a97a7f72c11733d820aebbe6d6
+  - ref: refs/heads/master
+    old: 6ed3814973c65f211093165347a790a46ad27442
+    new: 9693fe6eb7c4645d55f94671a29508dd9e737b4f
