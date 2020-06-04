@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Thu, 04 Jun 2020 02:15:49 -0000
-Message-Id: <160435908863.22617.8194827359831412306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Thu, 04 Jun 2020 02:20:40 -0000
+Message-Id: <160435908873.22617.546075311753837316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
   - ref: refs/heads/master
-    old: 63a4b9cca4ba3aa4101051402cbbe946ced17a49
-    new: 00ca8df5468e90bbf1256ec90fc9ae14b1706ccc
+    old: 20bc3fb00092897e662bbe4fb2242f6a2e5fbd0c
+    new: e95ad984c12811a5896641bef5417889f6fcbdce
