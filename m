@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 05 Jun 2020 23:45:51 -0000
-Message-Id: <160435912104.22617.15058467238669395442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Fri, 05 Jun 2020 23:52:38 -0000
+Message-Id: <160435912111.22617.13539027181015217537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/master
-    old: b25c6644bfd3affd7d0127ce95c5c96c155a7515
-    new: aaa2faab4ed8e5fe0111e04d6e168c028fe2987f
+  - ref: refs/tags/for-v5.8
+    old: 0000000000000000000000000000000000000000
+    new: c78c9a94c964aeca5dca10bd39f813921f4e56a6
