@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Fri, 05 Jun 2020 01:52:14 -0000
-Message-Id: <160435910668.22617.11082930244749878464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/microwatt
+Date: Fri, 05 Jun 2020 02:47:28 -0000
+Message-Id: <160435910676.22617.9264253946736870474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: joel
+repo: pub/scm/linux/kernel/git/joel/microwatt
 changes:
-  - ref: refs/heads/testing
-    old: 80ca2006daf67a8695a7e4a542e48fc686dcfb5d
-    new: 8035c65eea0c7358f7cd2c645571b088b0548f32
+  - ref: refs/heads/microwatt-5.7
+    old: 7ff6cfe651bed00847ca229074c81ce314d254d2
+    new: c8ba27e4f7698c202834aadf5fe94862677982b9
