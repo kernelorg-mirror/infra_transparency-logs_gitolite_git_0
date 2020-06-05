@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Fri, 05 Jun 2020 15:41:10 -0000
-Message-Id: <160435911634.22617.8615362364314612652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Fri, 05 Jun 2020 15:45:00 -0000
+Message-Id: <160435911641.22617.8658878562804242692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 1bfa3b3f66ef48bdabe0eb2a7c14e69f481dfa25
-    new: e4932ae6b3e99266032be944cbfa7986692ecf0b
+  - ref: refs/heads/linux-4.4.y
+    old: 41abde194a1da77d2c08b058c36a1aa049af2ab9
+    new: 376b000289543593c29ce2e92b932cbdeba22b1b
