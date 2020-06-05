@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Fri, 05 Jun 2020 11:16:36 -0000
-Message-Id: <160435911248.22617.15106062600271271474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 05 Jun 2020 12:21:06 -0000
+Message-Id: <160435911259.22617.9539898733221518382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/next-integrity-testing
-    old: ce445e23880b8fd9291c900e265db0501a67e3e1
-    new: c8cfa89b0a2df7f8495f6cd0a0b9d574b3f0b5c7
+  - ref: refs/heads/kvm-arm64/ptrauth-fixes
+    old: 0000000000000000000000000000000000000000
+    new: e727e6008a24e8b3b7ee7933829386dc4ac25ea6
