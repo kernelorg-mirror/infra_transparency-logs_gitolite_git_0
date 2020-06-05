@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Fri, 05 Jun 2020 23:52:38 -0000
-Message-Id: <160435912111.22617.13539027181015217537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
+Date: Fri, 05 Jun 2020 23:56:03 -0000
+Message-Id: <160435912118.22617.7959133224384595305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
 changes:
-  - ref: refs/tags/for-v5.8
-    old: 0000000000000000000000000000000000000000
-    new: c78c9a94c964aeca5dca10bd39f813921f4e56a6
+  - ref: refs/heads/master
+    old: e5979668e52f887aeaa48951f04e594def7875d1
+    new: 566c7dc17a669a703afa26319aa035d05688f0dc
