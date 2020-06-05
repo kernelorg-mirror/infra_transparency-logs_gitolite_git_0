@@ -1,64 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 05 Jun 2020 14:39:18 -0000
-Message-Id: <160435911579.22617.15521116108552835184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Fri, 05 Jun 2020 14:43:43 -0000
+Message-Id: <160435911591.22617.9242686325165369753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/block-5.7-2020-05-01
+  - ref: refs/heads/ath11k-qca6390-bringup
+    old: eb3786ec973041580e16452cc752d24dfc14950e
+    new: 6f57a4d38b4e79c1d97a251040e7cb354da9778d
+  - ref: refs/tags/ath11k-qca6390-bringup-202006051443
     old: 0000000000000000000000000000000000000000
-    new: 14b0b2f76b2761b5f7c3954fe1b3917b1ae2b3fb
-  - ref: refs/tags/block-5.7-2020-05-09
-    old: 0000000000000000000000000000000000000000
-    new: 1195016419494db326db5bb01d26f34b077f2ad2
-  - ref: refs/tags/block-5.7-2020-05-16
-    old: 0000000000000000000000000000000000000000
-    new: 862076f82f09e340feb83e81e788e53d9b880079
-  - ref: refs/tags/block-5.7-2020-05-22
-    old: 0000000000000000000000000000000000000000
-    new: d43bb54a723ee28acdbf32fd6abb935c1d860238
-  - ref: refs/tags/block-5.7-2020-05-29
-    old: 0000000000000000000000000000000000000000
-    new: 2425af0df97e0e2458fa935c074ab45940de736b
-  - ref: refs/tags/for-5.8/block-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 1c9ede85b190a9c9c4e515f26f41f61916378bae
-  - ref: refs/tags/for-5.8/dm-changes
-    old: 0000000000000000000000000000000000000000
-    new: 242a05c73616527e9480afc902154a341d940a97
-  - ref: refs/tags/for-5.8/drivers-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 2fc55613a04e1a6de37446d90df30abc205a8873
-  - ref: refs/tags/for-5.8/io_uring-2020-06-01
-    old: 0000000000000000000000000000000000000000
-    new: 8391d977fd15092d071c3aa582067437a11be18b
-  - ref: refs/tags/io_uring-5.7-2020-05-01
-    old: 0000000000000000000000000000000000000000
-    new: 757e7633f66fb9fc4c39677c62d2da65a9018b24
-  - ref: refs/tags/io_uring-5.7-2020-05-08
-    old: 0000000000000000000000000000000000000000
-    new: 11f8002f1adc4a8dc8f803412b20e78f26df94e4
-  - ref: refs/tags/io_uring-5.7-2020-05-15
-    old: 0000000000000000000000000000000000000000
-    new: 0ce9e203c849519c248dfd0add3308b800cce949
-  - ref: refs/tags/io_uring-5.7-2020-05-22
-    old: 0000000000000000000000000000000000000000
-    new: ee5729859072a8dd597d26c2bcbdd2c0b18d054a
-  - ref: refs/tags/next-20200605
-    old: 0000000000000000000000000000000000000000
-    new: 0bba138620c337bda3548fd967ea20a15e63bf1e
-  - ref: refs/tags/v5.7
-    old: 0000000000000000000000000000000000000000
-    new: 6499c53216d11948deb2e39ccc9ca9824b8f38ab
-  - ref: refs/tags/v5.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
-  - ref: refs/tags/v5.7-rc7
-    old: 0000000000000000000000000000000000000000
-    new: effde58ab3a6dc1211e9395066beba7e2c59d762
+    new: 6f57a4d38b4e79c1d97a251040e7cb354da9778d
