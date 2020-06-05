@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-5.2.y
-Date: Fri, 05 Jun 2020 00:26:02 -0000
-Message-Id: <160435910602.22617.8899874971870556593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 05 Jun 2020 00:59:13 -0000
+Message-Id: <160435910610.22617.6867606921756789002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux-5.2.y
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/linux-5.2.y
-    old: cce9d5e68ae756a8808046c4bf8a1d2dcb3a840e
-    new: 7c820c1e8b8008776bfe11e0d7ae6b7334229f07
+  - ref: refs/heads/dm-5.8
+    old: fcda2937696909eae0beeeb176947bf32ca2607d
+    new: d776dc57aea4f0dfae2173c52538becfca54ab9f
