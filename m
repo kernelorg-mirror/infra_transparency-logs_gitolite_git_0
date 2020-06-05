@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 05 Jun 2020 13:19:47 -0000
-Message-Id: <160435911396.22617.11885164259102982975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 05 Jun 2020 13:27:42 -0000
+Message-Id: <160435911404.22617.1399311405292807118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/kvm-arm64/ptrauth-fixes
-    old: e727e6008a24e8b3b7ee7933829386dc4ac25ea6
-    new: e91fc83d942e7ce98dd54d7a4ee789c5c75d7c6d
+  - ref: refs/heads/scmi_mhu_dt_changes
+    old: 1730fd25fb630d9c85a7d7610bc56bcd0f2533d0
+    new: 0b90d8bf8b4d0a48e0fa93d61e170f8b514a48e5
