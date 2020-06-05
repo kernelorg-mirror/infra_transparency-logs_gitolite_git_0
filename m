@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Fri, 05 Jun 2020 08:05:48 -0000
-Message-Id: <160435911088.22617.18401676299700466972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Fri, 05 Jun 2020 08:13:09 -0000
+Message-Id: <160435911099.22617.7614605865961809580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/master
-    old: 43d2ce3b443d06abef21a6a612560f57c5989ea3
-    new: 9147d2ad8abb73cea5799323fc73ccdaf675826f
+  - ref: refs/heads/for-review/acpi-iort-id-rework
+    old: 96b1693609c03499b4100671b323e3976bd0dd28
+    new: 0b31c5c587c7ad0842da9373d06178f738bd9e10
