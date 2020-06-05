@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 05 Jun 2020 13:07:36 -0000
-Message-Id: <160435911388.22617.10056381860296544514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 05 Jun 2020 13:19:47 -0000
+Message-Id: <160435911396.22617.11885164259102982975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 00ca8df5468e90bbf1256ec90fc9ae14b1706ccc
-    new: 08541925ec1b5887fc91e59a4bc253d54757c4c6
+  - ref: refs/heads/kvm-arm64/ptrauth-fixes
+    old: e727e6008a24e8b3b7ee7933829386dc4ac25ea6
+    new: e91fc83d942e7ce98dd54d7a4ee789c5c75d7c6d
