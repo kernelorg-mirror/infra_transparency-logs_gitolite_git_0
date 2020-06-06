@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 06 Jun 2020 17:27:57 -0000
-Message-Id: <160435912320.22617.6469502283779548542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sat, 06 Jun 2020 17:51:19 -0000
+Message-Id: <160435912330.22617.15403175163510102367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/pci/virtfn_add_bus
-    old: 72a8ddb4c38bb5a20533eb2c0e13cb7932cc5770
-    new: 48ae0e4502c43059c04adbd2ea5855850bb32453
+  - ref: refs/heads/for-linus
+    old: 642aa86eaf8f1e6fe894f20fd7f12f0db52ee03c
+    new: 8dd06ef34b6e2f41b29fbf5fc1663780f2524285
