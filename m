@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Sat, 06 Jun 2020 01:53:47 -0000
-Message-Id: <160435912140.22617.760914012910713524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Sat, 06 Jun 2020 03:48:21 -0000
+Message-Id: <160435912149.22617.13254159881613693297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: 41f651b442fa4ef2b562573aa4da1b6a644eed76
-    new: cadbd1245acecf5d91f07834e2820b0e2a91faf9
+  - ref: refs/heads/testing
+    old: 8035c65eea0c7358f7cd2c645571b088b0548f32
+    new: f425e06dd03fa7b5a23452d32c70700c764e49e0
