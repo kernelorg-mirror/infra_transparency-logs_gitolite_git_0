@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Sat, 06 Jun 2020 17:51:19 -0000
-Message-Id: <160435912330.22617.15403175163510102367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/pciutils/pciutils
+Date: Sat, 06 Jun 2020 18:04:23 -0000
+Message-Id: <160435912337.22617.732863516853847545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: mj
+repo: pub/scm/utils/pciutils/pciutils
 changes:
-  - ref: refs/heads/for-linus
-    old: 642aa86eaf8f1e6fe894f20fd7f12f0db52ee03c
-    new: 8dd06ef34b6e2f41b29fbf5fc1663780f2524285
+  - ref: refs/heads/master
+    old: c64dc900d0567dd8e8a26ab0a0102be6072986fc
+    new: b82e2393babab6467f40be2ff3fa94582260f104
