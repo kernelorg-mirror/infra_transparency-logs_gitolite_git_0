@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Sun, 07 Jun 2020 12:04:30 -0000
-Message-Id: <160435912776.22617.7136338532223870335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Sun, 07 Jun 2020 12:05:31 -0000
+Message-Id: <160435912787.22617.7716177703514208817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/notes/signatures/tar
-    old: d46229490b69f8d8519690558e71f32d57b6690b
-    new: 356cc61ba71d02b1498674c2e7b62473e09662e7
+  - ref: refs/tags/apparmor-pr-2020-06-07
+    old: 0000000000000000000000000000000000000000
+    new: a962fae2c4699e4958a314b23f4754a29c5b92dc
