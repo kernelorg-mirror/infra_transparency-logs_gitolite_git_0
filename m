@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Sun, 07 Jun 2020 20:13:03 -0000
-Message-Id: <160435913095.22617.7271364083977177582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Sun, 07 Jun 2020 20:44:09 -0000
+Message-Id: <160435913102.22617.8920451505880438609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkubecek
-repo: pub/scm/network/ethtool/ethtool
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/heads/master
-    old: 0b5e31c8d6b00ad2e97e3ea159cb2c98f7f41b71
-    new: c07ea9e10498a09a08cc9b507704471d4d7f505b
+  - ref: refs/tags/apparmor-pr-2020-06-07
+    old: a962fae2c4699e4958a314b23f4754a29c5b92dc
+    new: 0000000000000000000000000000000000000000
