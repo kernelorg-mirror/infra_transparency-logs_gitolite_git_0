@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
-Date: Mon, 08 Jun 2020 00:51:43 -0000
-Message-Id: <160435913235.22617.4744574112884724395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 08 Jun 2020 01:41:21 -0000
+Message-Id: <160435913243.22617.11743788329058716072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linkinjeon
-repo: pub/scm/linux/kernel/git/linkinjeon/exfat
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-5.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 1d84b9b0ef8877d2adef4b181451763e571debba
+  - ref: refs/heads/rcu/test
+    old: 825986b77e4306c8d88168d071ddc0051fbc4433
+    new: af7b4801030c07637840191c69eb666917e4135d
