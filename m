@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 08 Jun 2020 15:38:30 -0000
-Message-Id: <160435914303.22617.1215065036570790821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 08 Jun 2020 15:48:02 -0000
+Message-Id: <160435914312.22617.17559450150925541735@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/do_fork_removal
-    old: e9b5f67188cec59c7cdacf196ab87832365a6d67
-    new: 982e86070c6b91cb923eed66d200c0a274031a52
+  - ref: refs/heads/linux-next
+    old: 5947e801f2e11738b9d4cae4be979dee2c9a8bb6
+    new: 30bbd465a449eca0e6e03ba006af1899aa8dafff
