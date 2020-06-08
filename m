@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Mon, 08 Jun 2020 21:52:51 -0000
-Message-Id: <160435914888.22617.6793324692438001437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 08 Jun 2020 22:10:13 -0000
+Message-Id: <160435914895.22617.5825036299686820637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: ff3c595a0522a9bd9c462edce166b2d37b345bbc
-    new: 27ee7e41e5f5e3f134ce985fec03b1386f30e45f
+  - ref: refs/tags/linux-kselftest-kunit-5.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: d819ed3575d40fd1ce4dae31a068e8b491420ef8
