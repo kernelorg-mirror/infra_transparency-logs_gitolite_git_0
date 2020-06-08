@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 08 Jun 2020 22:32:36 -0000
-Message-Id: <160435914926.22617.13099675991452011165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
+Date: Mon, 08 Jun 2020 22:37:41 -0000
+Message-Id: <160435914937.22617.14281194331583241817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
 changes:
-  - ref: refs/heads/do_fork_removal
-    old: 982e86070c6b91cb923eed66d200c0a274031a52
-    new: 1f320dedcbb70fe8d9c6f57a437f84ba6f301088
+  - ref: refs/heads/master
+    old: 9ca4f6e0f0c0da33bdd409d12eaed9fe9e6d38fc
+    new: 6b0582dd6cab6c06cdacb02938701100256537eb
+  - ref: refs/tags/v5.2.44
+    old: 0000000000000000000000000000000000000000
+    new: 6b0582dd6cab6c06cdacb02938701100256537eb
