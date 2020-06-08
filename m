@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Mon, 08 Jun 2020 22:43:34 -0000
-Message-Id: <160435914955.22617.6082104514054672869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 08 Jun 2020 22:58:08 -0000
+Message-Id: <160435914961.22617.6191539654669242225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: e4bdb161fbb94e741a060e6dc69ab690ab5624da
-    new: f988267443a4f5adf0762de04335a4ee63b3a18c
+  - ref: refs/heads/dev-queue
+    old: 6634c8726bddce98fde3f5820b4f211b1dfa7b67
+    new: bbc2d8461b6e102c8cfc095f422a08279e6520fc
