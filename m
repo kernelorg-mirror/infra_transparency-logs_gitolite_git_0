@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 08 Jun 2020 10:38:24 -0000
-Message-Id: <160435913783.22617.5678137094003853555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
+Date: Mon, 08 Jun 2020 10:41:35 -0000
+Message-Id: <160435913793.22617.7292867730243520482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: legion
+repo: pub/scm/linux/kernel/git/legion/kbd
 changes:
   - ref: refs/heads/master
-    old: af30725c132e2e5c5369b60369ff0771fde7d4ff
-    new: 1713116fa907cc7290020f0d8632ec646d2936f8
-  - ref: refs/tags/next-20200608
-    old: 0000000000000000000000000000000000000000
-    new: d84d5fa4425a27b3752fb5c5b28edf87b86ff571
+    old: 2dc95f8b51ccf851c94c5414564337eb832f8fb5
+    new: 669fecbb65a316241a58e12c13f5b63ebc35deb9
