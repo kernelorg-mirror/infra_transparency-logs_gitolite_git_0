@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Mon, 08 Jun 2020 20:02:25 -0000
-Message-Id: <160435914727.22617.11858663521516087171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 08 Jun 2020 20:03:51 -0000
+Message-Id: <160435914734.22617.3785432008967769513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/notes/signatures/tar
-    old: db00dbe6b76951f1d9d67f3bddb04fc445d8405f
-    new: d76d0233beec59091f5ecc8e986dc0312389a42d
+  - ref: refs/heads/master
+    old: 23fc02e36e4f657af242e59175c891b27c704935
+    new: abfbb29297c27e3f101f348dc9e467b0fe70f919
