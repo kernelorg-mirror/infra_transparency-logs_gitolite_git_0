@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Mon, 08 Jun 2020 15:37:21 -0000
-Message-Id: <160435914293.22617.12023193653527915398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 08 Jun 2020 15:38:30 -0000
+Message-Id: <160435914303.22617.1215065036570790821@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master-pending
-    old: 6fe1ed81020e3ee70da97bc7932c45df281cd6a7
-    new: 4d6b8d0837bbfbfec7b96018e76e993835c33eae
-  - ref: refs/heads/pending
-    old: 43b5ac634bb35b39065cf1edf47b216722cc8227
-    new: 16913f7a9b012177278f0a513e850abe01701291
+  - ref: refs/heads/do_fork_removal
+    old: e9b5f67188cec59c7cdacf196ab87832365a6d67
+    new: 982e86070c6b91cb923eed66d200c0a274031a52
