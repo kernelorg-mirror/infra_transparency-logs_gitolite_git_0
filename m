@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 08 Jun 2020 09:13:30 -0000
-Message-Id: <160435913696.22617.8663262616947306680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 08 Jun 2020 09:16:16 -0000
+Message-Id: <160435913707.22617.3719338089895088966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/vhost
-    old: f3861bc96a7e130943e1975e571ae62c0319b064
-    new: 14eb2a63ac79e40d813686dbd44b14a235f968f1
-  - ref: refs/tags/for_linus
-    old: 939eda4c7c6cc662ac32496078b315e95aa1bf2d
-    new: 786596e740c827e8713769856d7e63871b8b0c71
+  - ref: refs/heads/ath11k-qca6390-bringup
+    old: 63534edccd9f216189c3b505a9ad14c4cc6f66c9
+    new: 132d04765d2a4aca6d30f6f8b7648bf3e2d91449
+  - ref: refs/tags/ath11k-qca6390-bringup-202006080916
+    old: 0000000000000000000000000000000000000000
+    new: 132d04765d2a4aca6d30f6f8b7648bf3e2d91449
