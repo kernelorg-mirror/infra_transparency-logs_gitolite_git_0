@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux-fpga
-Date: Tue, 09 Jun 2020 15:41:23 -0000
-Message-Id: <160435915874.22617.3644881365086344855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 09 Jun 2020 15:41:33 -0000
+Message-Id: <160435915881.22617.15910697291518688964@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdf
-repo: pub/scm/linux/kernel/git/mdf/linux-fpga
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/fpga-fixes-for-5.8
-    old: 0000000000000000000000000000000000000000
-    new: 7fbabf59988ece9af2036b3efaf3381de9688a81
+  - ref: refs/heads/perf/urgent
+    old: 9fb4c5250f10dc4d8257cd766991be690eb25c5b
+    new: ffaecd7d1f88a955f0b321749de8c0158f973afd
