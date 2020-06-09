@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
-Date: Tue, 09 Jun 2020 17:11:47 -0000
-Message-Id: <160435915975.22617.5680027544235533347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 09 Jun 2020 17:15:06 -0000
+Message-Id: <160435915981.22617.18113557145732703044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 582af5cb2973430c5a6b19f9d346a74977b9b7a5
-    new: 534b67c46042059501de7c44256f1c249ede56c4
+  - ref: refs/heads/afs-fixes
+    old: 1b0728572cb10bad83cf12827dc5a954dbc9c556
+    new: 2ac958cbb74fa2951989fef1e90421a07477b84b
+  - ref: refs/remotes/linus/master
+    old: 435faf5c218a47fd6258187f62d9bb1009717896
+    new: abfbb29297c27e3f101f348dc9e467b0fe70f919
+  - ref: refs/tags/afs-fixes-20200609
+    old: 0000000000000000000000000000000000000000
+    new: 9b511e69064ff2d68e93d958cdba07405efe9c11
