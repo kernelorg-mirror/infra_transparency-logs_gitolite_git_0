@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 09 Jun 2020 10:17:16 -0000
-Message-Id: <160435915476.22617.4794731454389199585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Tue, 09 Jun 2020 10:20:39 -0000
+Message-Id: <160435915485.22617.13618843963492833042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: 2f0e61aec205ff34a17c83872edf233eecea4032
-    new: 8d85a961ac6f97a51175b862830cd7571ac825bc
+  - ref: refs/heads/misc-next
+    old: d87f3018b01e6145cbb25f80cf634662fb8da701
+    new: 12d2ac3ed63546101389851d5c2a9a8a555f2d07
