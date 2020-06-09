@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Tue, 09 Jun 2020 23:06:58 -0000
-Message-Id: <160435917138.22617.17491913245613031634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
+Date: Tue, 09 Jun 2020 23:14:57 -0000
+Message-Id: <160435917147.22617.14637571169038065300@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: linkinjeon
+repo: pub/scm/linux/kernel/git/linkinjeon/exfat
 changes:
-  - ref: refs/heads/net-next
-    old: bcd398aed391c0f9d04374d25a358503f1e8472e
-    new: 6eb80878823d6c9f11814b6e2e795b522d95ae46
+  - ref: refs/heads/master
+    old: 3d77e6a8804abcc0504c904bd6e5cdf3a5cf8162
+    new: 5b14671be58d0084e7e2d1cc9c2c36a94467f6e0
