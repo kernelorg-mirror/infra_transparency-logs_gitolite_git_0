@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Tue, 09 Jun 2020 20:42:26 -0000
-Message-Id: <160435916808.22617.7918300559243079526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 09 Jun 2020 20:43:00 -0000
+Message-Id: <160435916818.22617.4423881767476776486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/tags/fuse-update-5.8
-    old: 0000000000000000000000000000000000000000
-    new: 4b0ba8523b5df062b379d0f050394d9d73e61638
+  - ref: refs/heads/next
+    old: 382561a0f11c4995d48ab82670412f8d6c418430
+    new: 8c9469aae3c6758b063bef76e42e2b1681a85f03
