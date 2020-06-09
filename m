@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/pgpkeys
-Date: Tue, 09 Jun 2020 17:57:12 -0000
-Message-Id: <160435916249.22617.6424115898573300890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Tue, 09 Jun 2020 17:57:31 -0000
+Message-Id: <160435916259.22617.8454009369785745968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/kernel/pgpkeys
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: 3667e4d1b187a97abdc076821e745b41a34901ca
-    new: 007750b0e063c8aa6942c57e678fd101f8766430
+  - ref: refs/tags/juno-fix-5.8
+    old: 0000000000000000000000000000000000000000
+    new: 4dc9e1b29035e6faba1bb8f6ebd67cf65188568c
