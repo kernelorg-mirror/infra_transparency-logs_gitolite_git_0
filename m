@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 09 Jun 2020 03:38:03 -0000
-Message-Id: <160435915153.22617.10159056730508300236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 09 Jun 2020 04:17:32 -0000
+Message-Id: <160435915164.22617.6514645938871897226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/dev
-    old: 5fbfdba6984edb5bd87db1f4d9604031b01dda48
-    new: b7b911d59dacb47511a1e604bbfa901beb108305
+  - ref: refs/heads/for-next
+    old: 6dcde60efd946e38fac8d276a6ca47492103e856
+    new: 8cc0072469723459dc6bd7beff81b2b3149f4cf4
+  - ref: refs/heads/xfs-5.8-merge
+    old: 6dcde60efd946e38fac8d276a6ca47492103e856
+    new: 8cc0072469723459dc6bd7beff81b2b3149f4cf4
+  - ref: refs/tags/xfs-5.8-merge-9
+    old: 0000000000000000000000000000000000000000
+    new: e64229741d77b2f252bddaac2c22feb2bc515c3a
