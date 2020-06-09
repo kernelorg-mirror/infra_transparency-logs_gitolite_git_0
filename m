@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Tue, 09 Jun 2020 01:37:50 -0000
-Message-Id: <160435915092.22617.831163101605033832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/deps
+Date: Tue, 09 Jun 2020 01:43:30 -0000
+Message-Id: <160435915100.22617.11939544474072139536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/deps
 changes:
   - ref: refs/heads/master
-    old: ebec0a8651a5ebb7d0919fe00f38df201d58184a
-    new: 3d2a2ec4fdf62abdb3e068f840a5d078ea35a73a
+    old: e440ca9bb7d24fc0114dbead9b7eb81a1b1ee4ad
+    new: f9c31e1968ccc78f1e8eb8926a645b9524ffddc7
