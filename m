@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 09 Jun 2020 17:57:31 -0000
-Message-Id: <160435916259.22617.8454009369785745968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
+Date: Tue, 09 Jun 2020 17:57:50 -0000
+Message-Id: <160435916269.22617.5977889088778422755@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf
 changes:
-  - ref: refs/tags/juno-fix-5.8
-    old: 0000000000000000000000000000000000000000
-    new: 4dc9e1b29035e6faba1bb8f6ebd67cf65188568c
+  - ref: refs/heads/master
+    old: 1f2436229bf64ac040f2f5018df059c21fc5526a
+    new: 487082fb7bd2a32b66927d2b22e3a81b072b44f0
