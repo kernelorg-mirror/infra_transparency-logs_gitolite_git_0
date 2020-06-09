@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-rc
-Date: Tue, 09 Jun 2020 18:03:01 -0000
-Message-Id: <160435916322.22617.16850449112315310966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 09 Jun 2020 18:04:31 -0000
+Message-Id: <160435916333.22617.2913990099812971930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-rc
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/linux-3.16.y-rc
-    old: 31cff88f1d17cbf917488a8f31256b6d0438e31a
-    new: efc2b05ec5099e0ab7db2daa8ea20411405a3629
+  - ref: refs/heads/dev
+    old: f6f1566ffb39bc0e156945ab971859e2a4f7be73
+    new: 80deed982386c332f0d048b31dd8ac5d31d567b3
+  - ref: refs/heads/dev.2020.06.08a
+    old: 0000000000000000000000000000000000000000
+    new: 4c9801b68a39e6b46a6abc19f0dee39474d45984
