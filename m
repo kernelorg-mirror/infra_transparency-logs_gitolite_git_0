@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Wed, 10 Jun 2020 11:37:35 -0000
-Message-Id: <160435917808.22617.6486565580839155993@gitolite.kernel.org>
+Date: Wed, 10 Jun 2020 11:41:59 -0000
+Message-Id: <160435917815.22617.18167646355795212794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: dborkman
 repo: pub/scm/linux/kernel/git/bpf/bpf
 changes:
   - ref: refs/heads/master
-    old: 8ca8d4a841730c02e77bf3c87bf658cc44f364b9
-    new: 32022fd97ed34f6812802bf1288db27c313576f4
+    old: 32022fd97ed34f6812802bf1288db27c313576f4
+    new: 47f6bc4ce1ff70d7ba0924c2f1c218c96cd585fb
