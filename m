@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 10 Jun 2020 13:12:02 -0000
-Message-Id: <160435917963.22617.2512979569078199045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 10 Jun 2020 13:22:40 -0000
+Message-Id: <160435917974.22617.3577173606072622737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/topic/dma-fix
-    old: efbf2eb3083cc868450ce5af0ddb92010e4c0506
-    new: 065eee18716dd22a8d273ce4fafe0502e42a68d7
-  - ref: refs/heads/topic/dma-fix2
-    old: de846f4c8c865ca0fe3952ee80ad165f4c64ea34
-    new: 52d81fe984044945de0fb8cb2fca62309dda6a81
+  - ref: refs/heads/next
+    old: 7ae2f3db6167aa7184529fdacd1de72619baf93b
+    new: a6a0abd19b6022e3a18a50ee84142b438eac0b39
