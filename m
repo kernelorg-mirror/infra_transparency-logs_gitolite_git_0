@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Wed, 10 Jun 2020 21:42:12 -0000
-Message-Id: <160435918784.22617.9625097709887237391@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Wed, 10 Jun 2020 21:42:39 -0000
+Message-Id: <160435918792.22617.16454089271774818765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/stable-0.5.y
-    old: e91425dad88988afa4959f4462c90bf06229664b
-    new: 23b8948263478946a08095e4b5e4629e926dd4d9
+  - ref: refs/heads/proc-linus
+    old: 9d78edeaec759f997c303f286ecd39daee166f2a
+    new: 058f2e4da79b23afb56ce3d03d907d6cdd36f2b8
