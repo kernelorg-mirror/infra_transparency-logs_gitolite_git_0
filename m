@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 10 Jun 2020 06:31:45 -0000
-Message-Id: <160435917561.22617.5064141388626463807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Wed, 10 Jun 2020 06:41:43 -0000
+Message-Id: <160435917571.22617.16340475712606125155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/topic/dma-fix
-    old: 0000000000000000000000000000000000000000
-    new: cef734d7e27e6c8ecfabdc5596647ed3405ab43f
+  - ref: refs/heads/crypto-pending
+    old: 88f39b844c47a0dc307b095e3e281b587258c022
+    new: 696c93b259379214696e03c8447ed77d0f568252
