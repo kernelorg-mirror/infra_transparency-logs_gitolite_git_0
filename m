@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 10 Jun 2020 01:59:06 -0000
-Message-Id: <160435917261.22617.17594416152205676868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 10 Jun 2020 02:00:59 -0000
+Message-Id: <160435917272.22617.4481743115301307501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/wip-crypto
-    old: 0000000000000000000000000000000000000000
-    new: 0beec7b1ffca8764dd80df3e032258ed80387522
+  - ref: refs/tags/mkp-scsi-queue
+    old: 0ae837edb769e0a28c166d74e5b27017b6851f3f
+    new: 39746933139ff6b20ff7f6d4f25fb3472f9cf446
