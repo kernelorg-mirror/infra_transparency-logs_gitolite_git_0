@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Wed, 10 Jun 2020 19:50:33 -0000
-Message-Id: <160435918579.22617.3649852731611246712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Wed, 10 Jun 2020 20:04:30 -0000
+Message-Id: <160435918586.22617.15519228998742671423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: cadbd1245acecf5d91f07834e2820b0e2a91faf9
-    new: 42323db3955557b223268ec4196acb77308ab204
+  - ref: refs/heads/proc-next
+    old: 9d78edeaec759f997c303f286ecd39daee166f2a
+    new: 058f2e4da79b23afb56ce3d03d907d6cdd36f2b8
