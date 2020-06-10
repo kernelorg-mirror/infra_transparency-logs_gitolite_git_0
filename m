@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
-Date: Wed, 10 Jun 2020 15:21:39 -0000
-Message-Id: <160435918041.22617.10755850836213846928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Wed, 10 Jun 2020 15:30:05 -0000
+Message-Id: <160435918048.22617.1059972565853606403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/devel
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/heads/rebase/entry
-    old: db67df5751abc4196115ff95a55138ec0672d789
-    new: b8ebf8ec0122e303cb70e63716bffae5e46548aa
+  - ref: refs/heads/master
+    old: d875ed4d1614f84903167ff038bdd9e677f460c2
+    new: 31e68df7c38220f4144a45b8e3d1663f6348ee7e
