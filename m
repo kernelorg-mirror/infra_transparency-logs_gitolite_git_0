@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 10 Jun 2020 12:29:56 -0000
-Message-Id: <160435917922.22617.3817680773824524228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Wed, 10 Jun 2020 12:33:33 -0000
+Message-Id: <160435917932.22617.18194051970969002193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jwboyer
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/acpica-osl
-    old: e72eed438628164dd5991b01b181edded8908d6c
-    new: 3537ee81aa84bbcf47f7239f1053686d71bea47d
+  - ref: refs/heads/master
+    old: d9880b1a9c30a4d1947f03a134867d3f8ffec706
+    new: 887d2a103c2bdd267dbca5bed39b1b493d6cbe13
