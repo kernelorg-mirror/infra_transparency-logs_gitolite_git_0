@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 10 Jun 2020 17:00:19 -0000
-Message-Id: <160435918156.22617.17095616206503653440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Wed, 10 Jun 2020 17:00:22 -0000
+Message-Id: <160435918164.22617.14082204086727788445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: agruen
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/devel/seccomp/addfd/v3.2
-    old: 0000000000000000000000000000000000000000
-    new: 0ed435ef6e0a669dbf7a562441ebb86432708712
+  - ref: refs/heads/for-next
+    old: 0d28cb42c695914fae1b0fc75af0a163ad1fc794
+    new: 9d05a7c0c539038a49d01e873731c8e7111eb555
