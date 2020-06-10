@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Wed, 10 Jun 2020 18:58:33 -0000
-Message-Id: <160435918453.22617.8580494966815195383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
+Date: Wed, 10 Jun 2020 19:03:27 -0000
+Message-Id: <160435918461.22617.7089928869617186702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/devel
 changes:
-  - ref: refs/heads/misc-next
-    old: 12d2ac3ed63546101389851d5c2a9a8a555f2d07
-    new: 354d75e50db4b64320167fc502dab4f10210f113
+  - ref: refs/heads/rebase/ras
+    old: 58fb30e0b5b9a46f76e3160f4be910503e3e9dc9
+    new: 6aa7af66169815267aff8fac623f9b4cd0f56b4a
