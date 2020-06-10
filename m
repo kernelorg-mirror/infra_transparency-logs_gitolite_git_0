@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 10 Jun 2020 10:30:53 -0000
-Message-Id: <160435917740.22617.1265106140231211817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 10 Jun 2020 10:39:39 -0000
+Message-Id: <160435917747.22617.3973586100034861800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/tip/tip
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/sched/urgent
-    old: 18f855e574d9799a0e7489f8ae6fd8447d0dd74a
-    new: bfb9fbe0f7e70ec5c8e51ee55b6968d4dff14456
+  - ref: refs/heads/i2c-probe
+    old: 1e0b780fe425a2f6bab2c955e142409b2007e32a
+    new: d9836f0767d6cbb02d662af7dda747d68d18f6db
