@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 10 Jun 2020 10:57:16 -0000
-Message-Id: <160435917753.22617.1474774555358699793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 10 Jun 2020 11:03:43 -0000
+Message-Id: <160435917761.22617.7890889230761081052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/gmsl/dev
-    old: 3f765e0e68a956b3d50c5320e07713427f5a26ba
-    new: 406241b95becdda74baddd9c8eedbc2c376d9e23
+  - ref: refs/heads/for-linus
+    old: fdc967a9657df1ebe913cc22791793d7b8ea808a
+    new: 3580c8a2d813fdcc3f0159342812ff8ff19efa3d
+  - ref: refs/heads/for-next
+    old: fdc967a9657df1ebe913cc22791793d7b8ea808a
+    new: 3580c8a2d813fdcc3f0159342812ff8ff19efa3d
