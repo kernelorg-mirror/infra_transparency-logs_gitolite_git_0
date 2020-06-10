@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 10 Jun 2020 17:00:22 -0000
-Message-Id: <160435918164.22617.14082204086727788445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/firmware
+Date: Wed, 10 Jun 2020 17:01:39 -0000
+Message-Id: <160435918171.22617.5388216725489372899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/firmware
 changes:
-  - ref: refs/heads/for-next
-    old: 0d28cb42c695914fae1b0fc75af0a163ad1fc794
-    new: 9d05a7c0c539038a49d01e873731c8e7111eb555
+  - ref: refs/heads/master
+    old: 8ba6fa665c52093ddc0d81137fc3c82cee2c5ef8
+    new: 887d2a103c2bdd267dbca5bed39b1b493d6cbe13
