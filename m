@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 10 Jun 2020 05:09:26 -0000
-Message-Id: <160435917448.22617.8640675868375137755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Wed, 10 Jun 2020 05:09:45 -0000
+Message-Id: <160435917458.22617.7531234971463231091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/pci
-    old: 16884391c750d0c5e863f55ad7aaaa146fc5181e
-    new: 154d739763d557af357236a774fb26aea121069e
+  - ref: refs/heads/20200608-blktrace-fixes-v2
+    old: 0000000000000000000000000000000000000000
+    new: 33b2aed79adc1d6b78833f75b8d17777e5fffe36
