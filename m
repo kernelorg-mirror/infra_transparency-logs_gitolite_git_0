@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Wed, 10 Jun 2020 20:46:45 -0000
-Message-Id: <160435918649.22617.4464995896860248200@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-5.2.y
+Date: Wed, 10 Jun 2020 20:49:46 -0000
+Message-Id: <160435918659.22617.1602230945458862894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux-5.2.y
 changes:
-  - ref: refs/heads/master
-    old: 0bfbc7a80495cadc7779c538b2453c906f183899
-    new: 48ccc05252f6051b0f62ecded67005400691e271
-  - ref: refs/heads/next
-    old: 431275afdc7155415254aef4bd3816a1b8a2ead0
-    new: 672cf6df9b8a3a6d70a6a5c30397f76fa40d3178
+  - ref: refs/heads/linux-5.2.y
+    old: 4bc9d81a77e458a4c4138131e5c8da03d328a647
+    new: 4928af06cc4c84ae85fbf0f3243465fb7c2018f7
+  - ref: refs/tags/v5.2.45
+    old: 0000000000000000000000000000000000000000
+    new: f74c892a910768de468ce8e2c2eafadbffbdc3be
