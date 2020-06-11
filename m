@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 11 Jun 2020 19:36:14 -0000
-Message-Id: <160435920452.22617.12286199911178893025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 11 Jun 2020 19:46:41 -0000
+Message-Id: <160435920460.22617.8141068177277411228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/queue-rc
-    old: 0fd82bec2a5c8569d6649948427429f4c79eb39b
-    new: 062199720f7e681c5f858b494de36a00a42d7874
+  - ref: refs/heads/master
+    old: e8de4575cf7601917c2eae9f8ee1a8ee3d9be2a7
+    new: 2dca74a40e1e7ff45079d85fc507769383039b9d
