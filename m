@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 11 Jun 2020 12:05:24 -0000
-Message-Id: <160435919759.22617.3427396747971698454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Thu, 11 Jun 2020 12:05:18 -0000
+Message-Id: <160435919770.22617.7555345955983706664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,17 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
   - ref: refs/heads/devel
-    old: 74910e15ab25f95f162bc4d4a634d029186543ce
-    new: f6d984418ffde19322fd149105200224ac2bc089
+    old: 94873f6b46f8c103759c28adc121a58022972d01
+    new: c6a30c7904a4a7e78661f82d2ead1a3f9973b708
   - ref: refs/heads/fixes
-    old: e9bdf7e655b9ee81ee912fae1d59df48ce7311b6
-    new: cdf59728a3cdfdf59f517329d40eb2257b3fe7d0
+    old: 54a28f059d637fed9d5da7080be88a10f4f2b5e4
+    new: 02e1254d7740d1df8cc5e760a442d3c835f73066
   - ref: refs/heads/for-next
-    old: 74910e15ab25f95f162bc4d4a634d029186543ce
-    new: cdf59728a3cdfdf59f517329d40eb2257b3fe7d0
-  - ref: refs/heads/gpio-charger-mentioned
-    old: 0000000000000000000000000000000000000000
-    new: f9e5824140b913437cc820c3f8bb33353ee4961d
+    old: 94873f6b46f8c103759c28adc121a58022972d01
+    new: 02e1254d7740d1df8cc5e760a442d3c835f73066
+  - ref: refs/heads/master
+    old: b9bbe6ed63b2b9f2c9ee5cbd0f2c946a2723f4ce
+    new: 5b14671be58d0084e7e2d1cc9c2c36a94467f6e0
