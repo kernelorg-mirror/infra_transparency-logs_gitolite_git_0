@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 11 Jun 2020 18:05:30 -0000
-Message-Id: <160435920273.22617.9629173690701763277@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable
+Date: Thu, 11 Jun 2020 18:06:42 -0000
+Message-Id: <160435920282.22617.2893008885014365804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable
 changes:
+  - ref: refs/heads/linux-3.16.y
+    old: babf7e4a11200d94219dcebd64f50e6304bbde2e
+    new: 16f3f0d74b2069038a24f69952f0c19ad7c48d9a
   - ref: refs/heads/master
-    old: 70cf53b21c50e5dc4cef4f15140325fa5db7c720
-    new: 49b3deaad3452217d62dbd78da8df24eb0c7e169
-  - ref: refs/heads/next
-    old: 70cf53b21c50e5dc4cef4f15140325fa5db7c720
-    new: 49b3deaad3452217d62dbd78da8df24eb0c7e169
-  - ref: refs/heads/queue
-    old: 70cf53b21c50e5dc4cef4f15140325fa5db7c720
-    new: 49b3deaad3452217d62dbd78da8df24eb0c7e169
+    old: babf7e4a11200d94219dcebd64f50e6304bbde2e
+    new: 16f3f0d74b2069038a24f69952f0c19ad7c48d9a
+  - ref: refs/tags/v3.16.85
+    old: 0000000000000000000000000000000000000000
+    new: db6650f7eabceced99d63122c7f372c9783fd097
