@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Thu, 11 Jun 2020 12:06:16 -0000
-Message-Id: <160435919781.22617.5996590148396982036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
+Date: Thu, 11 Jun 2020 12:24:29 -0000
+Message-Id: <160435919790.22617.13053576678369639362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: jpirko
+repo: pub/scm/linux/kernel/git/jpirko/libteam
 changes:
-  - ref: refs/tags/v5.7
-    old: 0000000000000000000000000000000000000000
-    new: 6499c53216d11948deb2e39ccc9ca9824b8f38ab
-  - ref: refs/tags/v5.7-rc7
-    old: 0000000000000000000000000000000000000000
-    new: effde58ab3a6dc1211e9395066beba7e2c59d762
+  - ref: refs/heads/master
+    old: bbffa4223299c18e9886e423f80909b560713e5e
+    new: 5dc1566f446660b5cf4050b81a1ecffbd9d718dc
