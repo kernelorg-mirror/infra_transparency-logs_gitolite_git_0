@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
-Date: Fri, 12 Jun 2020 06:41:03 -0000
-Message-Id: <160435921068.22617.5191668234962285088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Fri, 12 Jun 2020 06:45:47 -0000
+Message-Id: <160435921080.22617.6705296970469109037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/printk/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/for-linus
-    old: 8b390ab725fddc443bb0082a6c67e82e25bfba7e
-    new: 2a9e5ded9543436620a7fbc9329ddcc32bf97bc7
+  - ref: refs/heads/linus
+    old: 320bdbd816156f9ca07e5fed7bfb449f2908dda7
+    new: a3c48a9e5085ddde042e92a4e191bdcdc5b0fb9f
