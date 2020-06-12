@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Fri, 12 Jun 2020 19:22:36 -0000
-Message-Id: <160435921621.22617.1854588663748236380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Fri, 12 Jun 2020 19:23:56 -0000
+Message-Id: <160435921630.22617.2326411253076094631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/proc-linus
-    old: 058f2e4da79b23afb56ce3d03d907d6cdd36f2b8
-    new: ef1548adada51a2f32ed7faef50aa465e1b4c5da
-  - ref: refs/heads/proc-next
-    old: 058f2e4da79b23afb56ce3d03d907d6cdd36f2b8
-    new: ef1548adada51a2f32ed7faef50aa465e1b4c5da
+  - ref: refs/heads/mount_setattr
+    old: 0000000000000000000000000000000000000000
+    new: 9e8533d6504241b2b9299f0e3a7454fc66268acb
