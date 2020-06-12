@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 12 Jun 2020 13:00:58 -0000
-Message-Id: <160435921400.22617.7107964290913066386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Fri, 12 Jun 2020 13:06:10 -0000
+Message-Id: <160435921407.22617.2295866214122780019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: mkubecek
+repo: pub/scm/network/ethtool/ethtool
 changes:
   - ref: refs/heads/master
-    old: 42612e7763315cf5d43c4422781e75f9ee57597a
-    new: b791d1bdf9212d944d749a5c7ff6febdba241771
+    old: c07ea9e10498a09a08cc9b507704471d4d7f505b
+    new: c5d7ef9ad12f94cd34f7a0ce4aff3c0974e2e746
