@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Fri, 12 Jun 2020 11:30:29 -0000
-Message-Id: <160435921371.22617.17656131195721801169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 12 Jun 2020 11:36:18 -0000
+Message-Id: <160435921379.22617.4021557794156963854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-review/acpi-iort-id-rework
-    old: 58364a30829b3f168fc65c7ce94f0d9354f052fe
-    new: f132d2709e970c283bc800e9000fb529ed8f8271
+  - ref: refs/tags/for-linus
+    old: 2b9019806d331ec65a5fe288314638e410b5a6ad
+    new: 1c55891ebad63950f97ed0c1fec08703d9fb821d
