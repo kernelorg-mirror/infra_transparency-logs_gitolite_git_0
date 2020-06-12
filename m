@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
-Date: Fri, 12 Jun 2020 07:59:26 -0000
-Message-Id: <160435921213.22617.11510913107066586838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Fri, 12 Jun 2020 07:59:24 -0000
+Message-Id: <160435921221.22617.12974968227333316888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/printk/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/printk-for-5.8-kdb-nmi
-    old: 0000000000000000000000000000000000000000
-    new: 4c1f259a0384c5ecf27041593dbf14327977d5a6
+  - ref: refs/heads/tty-linus
+    old: af7b4801030c07637840191c69eb666917e4135d
+    new: b791d1bdf9212d944d749a5c7ff6febdba241771
