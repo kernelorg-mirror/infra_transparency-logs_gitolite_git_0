@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Fri, 12 Jun 2020 13:06:10 -0000
-Message-Id: <160435921407.22617.2295866214122780019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Fri, 12 Jun 2020 13:12:01 -0000
+Message-Id: <160435921414.22617.10397260886405725903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkubecek
-repo: pub/scm/network/ethtool/ethtool
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: c07ea9e10498a09a08cc9b507704471d4d7f505b
-    new: c5d7ef9ad12f94cd34f7a0ce4aff3c0974e2e746
+    old: e660b3510eb4b3c06ce1188a1d305b6f653106fc
+    new: 32929e1f4ad9adf71f655028e4dd5d87adb97f52
