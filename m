@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sat, 13 Jun 2020 11:40:12 -0000
-Message-Id: <160435922333.22617.1163230065655947530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Sat, 13 Jun 2020 13:49:16 -0000
+Message-Id: <160435922341.22617.12648019583588273874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/i2c/for-5.8-mirror
-    old: d790eeb3db6aefac39ffa06e598eb31b7352ca4f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: b791d1bdf9212d944d749a5c7ff6febdba241771
+    new: df2fbf5bfa0e7fff8b4784507e4d68f200454318
