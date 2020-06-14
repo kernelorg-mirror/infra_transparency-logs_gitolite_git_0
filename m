@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 14 Jun 2020 08:40:57 -0000
-Message-Id: <160435922629.22617.17890734383781120551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
+Date: Sun, 14 Jun 2020 08:49:17 -0000
+Message-Id: <160435922636.22617.15628153766583932882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/linux-bcache
 changes:
-  - ref: refs/heads/auto-latest
-    old: 4d7f62520f72b9e74bcab99458b189b8d4509a8e
-    new: b8b7f4dc10459dcacafa3441dd44c6fbe880e886
   - ref: refs/heads/master
-    old: 464820db3821fe55031f062c80f1c37e6c9b51a5
-    new: b8b7f4dc10459dcacafa3441dd44c6fbe880e886
+    old: d6f9469a03d832dcd17041ed67774ffb5f3e73b3
+    new: 96144c58abe7ff767e754b5b80995f7b8846d49b
