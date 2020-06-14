@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
-Date: Sun, 14 Jun 2020 18:27:01 -0000
-Message-Id: <160435922748.22617.10477666721683265603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sun, 14 Jun 2020 18:33:38 -0000
+Message-Id: <160435922758.22617.5206315319407711592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/dev
-    old: 839c0b8af6156c7b08231ffa7eacb2831d9eae0f
-    new: 8f43eb84faeea1c73e3064e33f5e8cf8bdf4753b
+  - ref: refs/heads/renesas/i2c/new_client_device
+    old: af4896c4ebce1192be5fc01a9234e93b0887444b
+    new: 0b90e474bac867ba9bc59c9ce08f2112850a95f9
