@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
-Date: Sun, 14 Jun 2020 21:08:46 -0000
-Message-Id: <160435922857.22617.4258161601878894411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Sun, 14 Jun 2020 21:30:42 -0000
+Message-Id: <160435922868.22617.15037511423635465603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/lr/ariel
-    old: 4d586ea0de8af0daaef44b13621d8a48f6565be2
-    new: 628b7d44188fd681acc813193962362b0670e899
+  - ref: refs/heads/afs-fixes
+    old: 47710341e0b40ea69d07970c83785dbaf9fcac18
+    new: 792e27d1ae0ef970be64beadd2dc7b899e7f6fdf
+  - ref: refs/remotes/linus/master
+    old: b791d1bdf9212d944d749a5c7ff6febdba241771
+    new: 96144c58abe7ff767e754b5b80995f7b8846d49b
