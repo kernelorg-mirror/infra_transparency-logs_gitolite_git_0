@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Sun, 14 Jun 2020 21:30:42 -0000
-Message-Id: <160435922868.22617.15037511423635465603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 14 Jun 2020 21:41:41 -0000
+Message-Id: <160435922879.22617.18237656259071795123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/afs-fixes
-    old: 47710341e0b40ea69d07970c83785dbaf9fcac18
-    new: 792e27d1ae0ef970be64beadd2dc7b899e7f6fdf
-  - ref: refs/remotes/linus/master
-    old: b791d1bdf9212d944d749a5c7ff6febdba241771
-    new: 96144c58abe7ff767e754b5b80995f7b8846d49b
+  - ref: refs/heads/master
+    old: 4a87b197c1da6b16608d5110709e0b3308e25dcd
+    new: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
+  - ref: refs/tags/v5.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 1eca23c384437f4208ccd940846c2920f69b731f
