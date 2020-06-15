@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Mon, 15 Jun 2020 20:15:32 -0000
-Message-Id: <160435926102.22617.7169397212225182860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 15 Jun 2020 20:15:53 -0000
+Message-Id: <160435926109.22617.11008345330481532700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-next/kspp
-    old: 0000000000000000000000000000000000000000
-    new: 4caeb3acd21ffa2496fc3e94398019d4b3415523
+  - ref: refs/heads/kvm-arm64/ptrauth-nvhe
+    old: d013d63a909cc2ee8307595089084f8821bc6a45
+    new: e203610dff04908a8e0b248efd86060d98b930f1
