@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Mon, 15 Jun 2020 21:12:12 -0000
-Message-Id: <160435926456.22617.15061058603593996377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 15 Jun 2020 21:20:55 -0000
+Message-Id: <160435926463.22617.8575538478668483480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/ioctl_ns_get_init_pid
-    old: 152518b0e355ba1bccb552ff3bce0f80bcc0ae6b
-    new: 05031960f0daf065f93732c4eb0a5b91c09b5f88
+  - ref: refs/heads/linux-4.4.y
+    old: 61ef7e7aaf1df32b9a53dda1cdde0caff1293c17
+    new: de22ab06a1e30bf33832e6bb741e0737be45de3f
