@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Mon, 15 Jun 2020 20:05:55 -0000
-Message-Id: <160435926030.22617.516284424118274207@gitolite.kernel.org>
+Date: Mon, 15 Jun 2020 20:06:54 -0000
+Message-Id: <160435926041.22617.8262595997332558518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: gustavoars
 repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
   - ref: refs/heads/for-next/kspp
-    old: 80d0f1dc412c9195ace153d5351db319d52fb770
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 32ce2a8a7f5fe2767769df42209f8f6e87a405ba
