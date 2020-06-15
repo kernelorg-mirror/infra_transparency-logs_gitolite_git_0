@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 15 Jun 2020 22:06:36 -0000
-Message-Id: <160435926527.22617.942857247274158898@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rteval/rteval
+Date: Mon, 15 Jun 2020 22:09:21 -0000
+Message-Id: <160435926534.22617.876286808756104607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: jkacur
+repo: pub/scm/utils/rteval/rteval
 changes:
-  - ref: refs/heads/for-5.9
-    old: 5b8ff89fd72b151d4227b0cc13d1e91698011307
-    new: 0ac87aed5b5ddf734423505b73ce815d67a20113
+  - ref: refs/heads/master
+    old: 7aba0df2cc6072da955ee0ad8bf907dc10cec468
+    new: d136b8b29b0ec90f07d89dfd834e02f8f8e525b6
