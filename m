@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 15 Jun 2020 21:21:31 -0000
-Message-Id: <160435926505.22617.10451861850242516699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 15 Jun 2020 21:56:51 -0000
+Message-Id: <160435926513.22617.13290820651793689348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: aegl
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: f6c346f2d42df9a649df8616aa529f7564b9c0b8
-    new: d694d4388e889e15298d8de938fb4e61e4df75bf
+  - ref: refs/heads/edac-misc
+    old: e9ff6636d3f97a764487999754c0bfee9d2c231e
+    new: 8807e15597492331992a0d749a90a291afa1ed7b
