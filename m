@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Mon, 15 Jun 2020 09:06:46 -0000
-Message-Id: <160435923832.22617.4421126873315076844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+Date: Mon, 15 Jun 2020 09:09:21 -0000
+Message-Id: <160435923841.22617.15127010231925562958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: andy
+repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
 changes:
-  - ref: refs/heads/stm32-next
-    old: 478efaab4720e2795b58e61fc86edf1dbcebfcad
-    new: cb82deacd49f52469c958fbb5f4458896a28e874
+  - ref: refs/heads/fixes
+    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
+    new: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
