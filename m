@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Mon, 15 Jun 2020 17:24:51 -0000
-Message-Id: <160435925511.22617.12321945144448587681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Mon, 15 Jun 2020 17:25:36 -0000
+Message-Id: <160435925521.22617.2040606694528648206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/ceph-fscache-iter-experimental
-    old: 1c7ff49aea3d8b55e7115ca5a4a290c8721407f2
-    new: 867046de23c8f584939198c602b0924f212a609a
+  - ref: refs/heads/master
+    old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
+    new: a15a20acc980342c97d804c5fae1cfc0cd7712a9
