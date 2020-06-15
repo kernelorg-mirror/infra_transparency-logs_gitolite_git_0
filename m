@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 15 Jun 2020 17:03:03 -0000
-Message-Id: <160435925470.22617.779451836499360324@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Mon, 15 Jun 2020 17:05:10 -0000
+Message-Id: <160435925477.22617.9736476307786134256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/acpica-osl
-    old: 57750c6cfb4945a3aa9616dcddbb9c43c00ec158
-    new: 50a4bbf1f6fe6aa0e6be028a80765e58376e9f56
+  - ref: refs/heads/android-3.18-preview
+    old: 86e18c33a29605499d8d604505ab7e9acfc9fa94
+    new: 098a1aa1c0b04267a326b71fa67bd02b7c3bbd63
