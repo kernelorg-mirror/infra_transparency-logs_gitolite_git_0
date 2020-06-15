@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Mon, 15 Jun 2020 20:23:22 -0000
-Message-Id: <160435926154.22617.7839935953285225401@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
+Date: Mon, 15 Jun 2020 20:25:28 -0000
+Message-Id: <160435926160.22617.11549575779831829808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: gustavoars
+repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
-  - ref: refs/tags/v5.8-rc1
+  - ref: refs/tags/flex-array-conversions-5.8-rc2
     old: 0000000000000000000000000000000000000000
-    new: 1eca23c384437f4208ccd940846c2920f69b731f
+    new: b27062bdfee3f3aa750e2a9e4238b1cd27df8e18
