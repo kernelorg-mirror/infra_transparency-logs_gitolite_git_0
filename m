@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Mon, 15 Jun 2020 01:17:09 -0000
-Message-Id: <160435923005.22617.8311878038915220701@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Mon, 15 Jun 2020 01:17:03 -0000
+Message-Id: <160435923012.22617.14332034108135840330@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/master
-    old: 423a9e103669bb799caec691b5a321fde0fd5ad1
-    new: 556079643d3f75d5a8ae39e7e748ab753bf1c2ca
+  - ref: refs/tags/v5.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 1eca23c384437f4208ccd940846c2920f69b731f
