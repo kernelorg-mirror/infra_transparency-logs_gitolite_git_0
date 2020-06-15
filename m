@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Mon, 15 Jun 2020 09:50:17 -0000
-Message-Id: <160435924013.22617.4531286661906670106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 15 Jun 2020 09:51:01 -0000
+Message-Id: <160435924024.22617.13307771532603363997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/v5.7
+  - ref: refs/heads/v5.8-clk/next
+    old: 7b5c597083e78fea79be0d9316e1de018e12ad9c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/v5.9-clk/next
     old: 0000000000000000000000000000000000000000
-    new: 6499c53216d11948deb2e39ccc9ca9824b8f38ab
-  - ref: refs/tags/v5.7-rc5
+    new: 7f6ffbb885d147557bdca471c37b7b1204005798
+  - ref: refs/heads/v5.9-armsoc/dts64
     old: 0000000000000000000000000000000000000000
-    new: b80e93f86a3e9938c9c46c4456d0d6d83c07974e
-  - ref: refs/tags/v5.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
-  - ref: refs/tags/v5.7-rc7
-    old: 0000000000000000000000000000000000000000
-    new: effde58ab3a6dc1211e9395066beba7e2c59d762
-  - ref: refs/tags/v5.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 1eca23c384437f4208ccd940846c2920f69b731f
+    new: c7c4d698cd2882c4d095aeed43bbad6fc990e998
