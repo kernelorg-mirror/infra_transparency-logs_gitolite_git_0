@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Mon, 15 Jun 2020 20:04:39 -0000
-Message-Id: <160435926005.22617.1199445843374066318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 15 Jun 2020 20:05:01 -0000
+Message-Id: <160435926013.22617.3226919960865536258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-linus/kspp
-    old: 80d0f1dc412c9195ace153d5351db319d52fb770
-    new: 32ce2a8a7f5fe2767769df42209f8f6e87a405ba
+  - ref: refs/heads/master
+    old: d5eaed9a4f62561243cd009bf62a34ddae273572
+    new: aea130a6f859731295c19a1f27fbb21f71eae948
