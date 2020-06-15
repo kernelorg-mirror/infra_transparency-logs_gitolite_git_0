@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Mon, 15 Jun 2020 10:05:08 -0000
-Message-Id: <160435924106.22617.17146687964889152128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Mon, 15 Jun 2020 10:05:41 -0000
+Message-Id: <160435924118.22617.12040148304275672468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-devel
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/tags/renesas-devel-2020-06-15-v5.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: c3f80fb2a1ef8c84acef628f372406f7092a5dd3
-  - ref: refs/tags/renesas-next-2020-06-15-v5.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 4c2962de72d060dffe699855b5bf2fc485c7c603
+  - ref: refs/heads/stm32-next
+    old: 1c9aa677623b9579b3d1a6339cc95ffe75a90e25
+    new: 1a21240dd017d55966e55884e817686720c500bd
