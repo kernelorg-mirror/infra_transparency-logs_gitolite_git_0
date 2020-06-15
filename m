@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Mon, 15 Jun 2020 18:34:09 -0000
-Message-Id: <160435925720.22617.2829406411523324954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 15 Jun 2020 18:38:23 -0000
+Message-Id: <160435925731.22617.3511053079318941855@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/ras/ras
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/edac-for-next
-    old: daeb3bc9a92fdf8d240c728f7c6a7d9f0a5533a3
-    new: e9ff6636d3f97a764487999754c0bfee9d2c231e
+  - ref: refs/heads/master
+    old: 78695e5ad8232156f79269cdfb35408523b4eaac
+    new: e2011e3945e2104aa2fd019b31d67ff37b6c3cd2
