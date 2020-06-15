@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Mon, 15 Jun 2020 00:41:32 -0000
-Message-Id: <160435922970.22617.14606816297630789426@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
+Date: Mon, 15 Jun 2020 01:12:23 -0000
+Message-Id: <160435922977.22617.11216099299647388656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs
 changes:
-  - ref: refs/heads/ci-for-usb-next
-    old: c4100ef2dd424401e51feb1a5b574096a398f458
-    new: c71d13f9a868e2ea4d31284bc7975c7ec145167f
+  - ref: refs/heads/master
+    old: b29482fde649c72441d5478a4ea2c52c56d97a5e
+    new: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
