@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 15 Jun 2020 08:06:18 -0000
-Message-Id: <160435923693.22617.13595550084406572130@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Mon, 15 Jun 2020 08:07:10 -0000
+Message-Id: <160435923704.22617.390727222599129133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: tsbogend
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/renesas/i2c/new_probed_device
-    old: 17458d2cc5b8e75c87cf97795e567eab3df783c5
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: dd52cb879063ca5470d5a093c32180ba74fa528e
+    new: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
