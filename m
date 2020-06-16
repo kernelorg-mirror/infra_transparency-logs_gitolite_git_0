@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Tue, 16 Jun 2020 06:17:35 -0000
-Message-Id: <160435927178.22617.8975131267672549080@gitolite.kernel.org>
+Date: Tue, 16 Jun 2020 06:17:41 -0000
+Message-Id: <160435927189.22617.10702464412615056275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jejb
 repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/for-next-base
-    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
-    new: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
+  - ref: refs/heads/for-next
+    old: 42c76c9848e13dbe0538d7ae0147a269dfa859cb
+    new: 112ceff79e89daa020d01933988660bfd95e6d45
