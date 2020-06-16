@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 16 Jun 2020 16:17:32 -0000
-Message-Id: <160435929231.22617.17825692106870443371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 16 Jun 2020 16:26:52 -0000
+Message-Id: <160435929238.22617.6760554495121265177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/ath11k-qca6390-bringup
-    old: 132d04765d2a4aca6d30f6f8b7648bf3e2d91449
-    new: 9554f14dc46032e230ce29f7984c72fb8a45fc7a
-  - ref: refs/tags/ath11k-qca6390-bringup-202006161615
-    old: 0000000000000000000000000000000000000000
-    new: 9554f14dc46032e230ce29f7984c72fb8a45fc7a
+  - ref: refs/heads/afs-fixes
+    old: e5602e1b930f79764f0039494de744168c67938a
+    new: 153eb5e375add7f8b0fd5ff664a2d8ccbbcd2c75
+  - ref: refs/remotes/linus/master
+    old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
+    new: a5dc8300df75e8b8384b4c82225f1e4a0b4d9b55
