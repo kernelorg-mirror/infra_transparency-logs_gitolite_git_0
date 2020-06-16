@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Tue, 16 Jun 2020 12:34:28 -0000
-Message-Id: <160435928502.22617.11430602887999636235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 16 Jun 2020 12:49:54 -0000
+Message-Id: <160435928509.22617.4833436334810817910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/v5.6.17-rt10
-    old: 0000000000000000000000000000000000000000
-    new: 484f243ee00e970e4ae3c84fc4a4df27bb5972dd
-  - ref: refs/tags/v5.6.17-rt10-patches
-    old: 0000000000000000000000000000000000000000
-    new: ca847fff68938047e0ba229eaa9bcd8eb62c1da6
-  - ref: refs/tags/v5.6.17-rt10-rebase
-    old: 0000000000000000000000000000000000000000
-    new: c0052dde3b19bdf62e3f0dfe25ed331d2f9e7dbc
-  - ref: refs/tags/v5.6.18
-    old: 0000000000000000000000000000000000000000
-    new: d48964950e278044c93f4663d69c773ecd2eb22f
+  - ref: refs/heads/master
+    old: 4886dd0dc05ac19c1085ab4955e294849bc27e52
+    new: 4b9c049fb1df653dc71c2562e9c95440e6b92254
