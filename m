@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 16 Jun 2020 14:48:35 -0000
-Message-Id: <160435928894.22617.15616861903874546393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
+Date: Tue, 16 Jun 2020 14:56:36 -0000
+Message-Id: <160435928900.22617.4022866301358277693@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf
 changes:
-  - ref: refs/heads/queue-next
-    old: 0a92c24c799a99e76fc8b7c0dbfa5a4530029081
-    new: cffbc3f42a37f1d7c5611354ab12c8353d6a797c
+  - ref: refs/heads/master
+    old: 6903cdae9f9f08d61e49c16cbef11c293e33a615
+    new: 463f91b0a1f73be920c667eca7840385084d5bde
