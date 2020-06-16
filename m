@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Tue, 16 Jun 2020 10:25:01 -0000
-Message-Id: <160435927807.22617.17524839153920823522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
+Date: Tue, 16 Jun 2020 10:27:57 -0000
+Message-Id: <160435927818.22617.2498385340958509063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+repo: pub/scm/linux/kernel/git/tegra/maint-scripts
 changes:
-  - ref: refs/heads/for-next
-    old: f5641d053d46a9a18fe13f2ecb4a7b4a66d9cdf7
-    new: 85e4b5335e280dee2044f7155e3309cbb0fbc4ee
+  - ref: refs/heads/master
+    old: ac01dd985ea5da709396bbbe7081bf47d569a2a4
+    new: e8ce274012f26c0a58288a664eec75a456805ec6
