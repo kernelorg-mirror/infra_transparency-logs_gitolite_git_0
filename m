@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Tue, 16 Jun 2020 12:30:00 -0000
-Message-Id: <160435928481.22617.328340190052158853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Tue, 16 Jun 2020 12:33:54 -0000
+Message-Id: <160435928488.22617.2029341373842863205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/master
-    old: 31e68df7c38220f4144a45b8e3d1663f6348ee7e
-    new: 4b74c718c57d1697e3228e2c699b0fe9c1d24e97
+  - ref: refs/heads/linux-5.6.y-rt
+    old: 9991a07fc0c2557212860f9f50f20760cbbfce94
+    new: 56b416f1aee1b05d33ed2bdfc31d3f354f037403
+  - ref: refs/heads/linux-5.6.y-rt-patches
+    old: faf9184d748a860718c4381ffcdb65c2385722d7
+    new: 11bf6eb48f4db2117b9eb4875245a68c0340ca92
