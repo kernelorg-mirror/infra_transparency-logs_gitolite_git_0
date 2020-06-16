@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 16 Jun 2020 08:53:10 -0000
-Message-Id: <160435927766.22617.8516923711826617356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Tue, 16 Jun 2020 09:12:06 -0000
+Message-Id: <160435927774.22617.1974153132758142246@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master-pending
-    old: 48df7ebfa7444af57fe1e498936ad73deaf07bad
-    new: 6fcdad6bed482eed5bd1297d558c2822b25573df
-  - ref: refs/heads/pending
-    old: 9958d722b0ed25c0d5e7f4ff930d178491857a58
-    new: 4d87bced89717aee7a697c1de7cc0dc754ebd5fd
+  - ref: refs/heads/kspp/auto-var-init/zero
+    old: 0000000000000000000000000000000000000000
+    new: f0fe00d4972a8cd4b98cc2c29758615e4d51cdfe
