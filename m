@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Tue, 16 Jun 2020 00:25:42 -0000
-Message-Id: <160435926718.22617.14734021080058064939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+Date: Tue, 16 Jun 2020 00:27:45 -0000
+Message-Id: <160435926728.22617.10042518586283470806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
 changes:
-  - ref: refs/heads/tip
-    old: 030d27930858b2a57824940a80b712fc25fbd642
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/5.8-rc1-4.14
+    old: 0000000000000000000000000000000000000000
+    new: a3a7060dbf1cbd67200c603af058706a8affb127
+  - ref: refs/tags/5.8-rc1-4.19
+    old: 0000000000000000000000000000000000000000
+    new: 551162c9bf51fda41d2d5ff5e2c5f70a5800cd5f
+  - ref: refs/tags/5.8-rc1-5.4
+    old: 0000000000000000000000000000000000000000
+    new: c01d16a620d75dc9f2fb597323bdaa3b4e864655
