@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Tue, 16 Jun 2020 01:07:14 -0000
-Message-Id: <160435926814.22617.14719158649085099535@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 16 Jun 2020 01:08:26 -0000
+Message-Id: <160435926823.22617.10521222785665732808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/exynos-drm-fixes
-    old: 81b1a9d7a773b92843de0e2e458ed962ab7e2661
-    new: 7a3868182fb85905d8fe23e9e8126f8e3b22d745
+  - ref: refs/heads/afs-fixes
+    old: 792e27d1ae0ef970be64beadd2dc7b899e7f6fdf
+    new: 596673ae6d19c306f7be61810eea7dccaf3b1863
