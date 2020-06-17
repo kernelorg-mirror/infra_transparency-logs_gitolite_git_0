@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
-Date: Wed, 17 Jun 2020 16:08:45 -0000
-Message-Id: <160435931338.22617.5708691798472822310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Wed, 17 Jun 2020 16:12:19 -0000
+Message-Id: <160435931349.22617.11865101988536366627@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/fs/fscrypt/fscrypt
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/inline-encryption
-    old: e295dca166f07d239494438847a806c712989c5f
-    new: 5738c9c03ce8a6f7ae09783d755bc22938b7f81a
+  - ref: refs/heads/for-5.8
+    old: e680a4098f6404191e0e438a9758715b0bff6d7f
+    new: 95b2c3ec4cb1689db2389c251d39f64490ba641c
