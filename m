@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 17 Jun 2020 12:27:40 -0000
-Message-Id: <160435930745.22617.1295771601187452071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Wed, 17 Jun 2020 12:38:38 -0000
+Message-Id: <160435930757.22617.14740233077293421760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/for-linus
-    old: b3a43d2e3983f6319cd5c2ba4aeeac7bb4dae4cb
-    new: a59b2bdb02650228eb450439dcbdd6369f2fb49c
-  - ref: refs/heads/for-next
-    old: 178765a2796e164bb89cdce108e014b859edea43
-    new: 56b993f134f19cf3bdd21e7dd46500dcbcb97719
+  - ref: refs/heads/master
+    old: 2efb0075a7779fa61bfe01c40aa97f7d23a8e528
+    new: b56d6b6a452e47fee8c70514afb99ccd77ada677
