@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Wed, 17 Jun 2020 13:55:13 -0000
-Message-Id: <160435931044.22617.8495044602188655814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 17 Jun 2020 14:02:44 -0000
+Message-Id: <160435931051.22617.10093339429616457967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/edac-for-next
-    old: 8807e15597492331992a0d749a90a291afa1ed7b
-    new: 17ed808ad243192fb923e4e653c1338d3ba06207
+  - ref: refs/heads/fixes
+    old: 0bdcfa182506526fbe4e088ff9ca86a31b81828d
+    new: b55129f97aeefd265314e12d98935330e011a14a
+  - ref: refs/heads/fixes-test
+    old: 0bdcfa182506526fbe4e088ff9ca86a31b81828d
+    new: b55129f97aeefd265314e12d98935330e011a14a
+  - ref: refs/heads/master
+    old: a5dc8300df75e8b8384b4c82225f1e4a0b4d9b55
+    new: 69119673bd50b176ded34032fadd41530fb5af21
+  - ref: refs/heads/next-test
+    old: b2f7aff54d10f344bc8424ab98d29e028486ba26
+    new: 9d7d80a443b962d67db4fbd4b832081f4d7df4a8
