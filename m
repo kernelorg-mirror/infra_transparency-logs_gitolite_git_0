@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Wed, 17 Jun 2020 14:43:29 -0000
-Message-Id: <160435931179.22617.16764705678837177402@gitolite.kernel.org>
+Date: Wed, 17 Jun 2020 14:43:37 -0000
+Message-Id: <160435931187.22617.18342103542743247250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/stable/linux
 changes:
-  - ref: refs/tags/v5.7.3
-    old: 0000000000000000000000000000000000000000
-    new: fd5c823516f2006aaf1ff93fdd82e70b406bf0d8
+  - ref: refs/notes/signatures/tar
+    old: 4c2365f00f75ce6daaf34d0b8bd6c631f499d574
+    new: 27b9a9e1028814552ff8cedf146ac7d4fc9debab
