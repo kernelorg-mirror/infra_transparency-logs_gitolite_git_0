@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 17 Jun 2020 16:35:29 -0000
-Message-Id: <160435931513.22617.18158062638709400176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Wed, 17 Jun 2020 16:35:34 -0000
+Message-Id: <160435931522.22617.10376696524703083132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
+  - ref: refs/heads/for-linus
+    old: d3b2d8523d7397346aff9a1ec6665ff3a5ba30de
+    new: 82228364de4a587d3950f01dd4206905f0f9777b
   - ref: refs/heads/for-next
-    old: 64611a15ca9da91ff532982429c44686f4593b5f
-    new: da8996250a7cb9fd6a262dc899258ad0f4021b68
-  - ref: refs/tags/v5.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 1eca23c384437f4208ccd940846c2920f69b731f
+    old: 907e53eb0ff8d1007b9c8963b2b2bdd54b418b30
+    new: e6ad256a03efe352f59b0f0804739c6d3d89f694
