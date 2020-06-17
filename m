@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Wed, 17 Jun 2020 16:35:30 -0000
-Message-Id: <160435931506.22617.17704817060947295308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 17 Jun 2020 16:35:29 -0000
+Message-Id: <160435931513.22617.18158062638709400176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/locking/wip-cna
+  - ref: refs/heads/for-next
+    old: 64611a15ca9da91ff532982429c44686f4593b5f
+    new: da8996250a7cb9fd6a262dc899258ad0f4021b68
+  - ref: refs/tags/v5.8-rc1
     old: 0000000000000000000000000000000000000000
-    new: 5e1baf21ba6f7d3611ab424a6d41a15a67f6ab09
+    new: 1eca23c384437f4208ccd940846c2920f69b731f
