@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Wed, 17 Jun 2020 05:02:22 -0000
-Message-Id: <160435930149.22617.16480181225467215113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Wed, 17 Jun 2020 05:55:56 -0000
+Message-Id: <160435930155.22617.4189586812820647701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
   - ref: refs/heads/master
-    old: 78f577f89447b138982b512ce71bc13a4160e487
-    new: c17b1b06c00f23339ea3c5e17d19fac38115520f
+    old: a4902d914e508f3691fa7ef885a76d2b7e735805
+    new: be01369859b8aa07346e497381bb46d377da0d8c
