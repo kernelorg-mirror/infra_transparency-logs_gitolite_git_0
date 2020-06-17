@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Wed, 17 Jun 2020 12:41:21 -0000
-Message-Id: <160435930778.22617.15415686065430176022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 17 Jun 2020 12:50:16 -0000
+Message-Id: <160435930789.22617.15514792832683439462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/v1.4.x
-    old: 88e2fba887df316a96d817dbf139687acfc3b64b
-    new: 4e11bda01c99b0ed2e122afa54be2b80eabf3ed5
+  - ref: refs/heads/soc_custom_attr
+    old: 2a5869985d95eefa9aa2d5fe6366ef3ac47deb32
+    new: 2b4113a135a1a16acdd4474c7250f26af1cb7dbb
