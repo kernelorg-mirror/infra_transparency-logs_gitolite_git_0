@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
-Date: Wed, 17 Jun 2020 00:30:43 -0000
-Message-Id: <160435929872.22617.2119184580848075716@gitolite.kernel.org>
+Date: Wed, 17 Jun 2020 00:30:44 -0000
+Message-Id: <160435929879.22617.5242655890540773125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jkirsher
 repo: pub/scm/linux/kernel/git/jkirsher/ethtool
 changes:
-  - ref: refs/heads/master
-    old: 684f3e6c31bd096ef50725267957e0423b7932c6
-    new: c5d7ef9ad12f94cd34f7a0ce4aff3c0974e2e746
+  - ref: refs/tags/v5.7
+    old: 0000000000000000000000000000000000000000
+    new: 0d63bbac5fac60bc9f6aa438878ffdf5259aad53
