@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 18 Jun 2020 14:37:07 -0000
-Message-Id: <160435932963.22617.8266438333074997712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Thu, 18 Jun 2020 14:38:09 -0000
+Message-Id: <160435932970.22617.16650613604560976244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/tip/tip
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/locking/core
-    old: 19f545b6e07f753c4dc639c2f0ab52345733b6a8
-    new: c935cd62d3fe985d7f0ebea185d2759e8992e96f
+  - ref: refs/heads/for-next
+    old: 0414897ac89ff1569e7613a46fa144cfe785e18d
+    new: 3d0c88d3776b7b68388be69c00b7bb8954a036fa
