@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 18 Jun 2020 19:50:28 -0000
-Message-Id: <160435933509.22617.11837688043379116332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/song/linux
+Date: Thu, 18 Jun 2020 19:52:53 -0000
+Message-Id: <160435933517.22617.5753913475447267754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: song
+repo: pub/scm/linux/kernel/git/song/linux
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
-    new: a7ca4c3ebe6994ba88eb23576b2c3901b08e1dec
+  - ref: refs/heads/pmu-share
+    old: 0000000000000000000000000000000000000000
+    new: fb3027f6ab8bd64d0798a291b72f127a9d893ac2
