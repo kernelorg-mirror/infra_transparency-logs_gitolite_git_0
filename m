@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Thu, 18 Jun 2020 20:07:45 -0000
-Message-Id: <160435933555.22617.1543989153481714350@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Thu, 18 Jun 2020 20:13:52 -0000
+Message-Id: <160435933562.22617.14625823958089028009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/for-curr
-    old: 040ece2a3c1503c0a7e327034510367747c27a5f
-    new: 10011f7d95dea311c0f2a3ea6725b5a2e97015a8
+  - ref: refs/heads/queue-4.14
+    old: 3e6530c859299d7d5d8a1b96c04077a9c4e17f1f
+    new: f1b648e59efb0f1ed26a6c119e7ea5e565476c0d
