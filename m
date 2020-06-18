@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 18 Jun 2020 00:02:19 -0000
-Message-Id: <160435932123.22617.6766042400141894518@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Thu, 18 Jun 2020 00:34:55 -0000
+Message-Id: <160435932134.22617.12621580315364461781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/net-rc
-    old: c151cd858a23b67ea65d0d33231ed7df5e10b043
-    new: 3c250fa09c72f5f5a0a9f93951381a74d23a453b
+  - ref: refs/heads/libnvdimm-pending
+    old: 0e20076693c64b6fb95654cbbf760d1c90e4d369
+    new: 4aed2b11d3788ea72f1b2a786fef22f9a1cb7d32
