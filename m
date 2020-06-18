@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Thu, 18 Jun 2020 19:22:51 -0000
-Message-Id: <160435933469.22617.1974275295983122848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 18 Jun 2020 19:23:41 -0000
+Message-Id: <160435933481.22617.10410921972195917526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/queue-4.14
-    old: e6a1e01e9af51fa74872291834d73ca5da3e73a5
-    new: 3e6530c859299d7d5d8a1b96c04077a9c4e17f1f
+  - ref: refs/tags/perf-tools-fixes-2020-06-02
+    old: 0000000000000000000000000000000000000000
+    new: 9b7aa7fc227858cc2b068426f654f0a9ed78154b
