@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Thu, 18 Jun 2020 06:28:06 -0000
-Message-Id: <160435932322.22617.11184901518629709021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 18 Jun 2020 06:38:01 -0000
+Message-Id: <160435932332.22617.17139426030648032744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 7be250b4d059771c47be00ec8d4df7f47e4ac77c
-    new: f68bfc2668b2e090b5b2f55cce93aad42fb08c6c
+  - ref: refs/heads/dev-queue
+    old: b45ab1bdb49cc8142100eb0e990b1271dd8f985a
+    new: 29f9c9c802f01da87fb13c835a65505965f7ac68
