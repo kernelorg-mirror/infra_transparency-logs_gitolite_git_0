@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Thu, 18 Jun 2020 20:23:16 -0000
-Message-Id: <160435933570.22617.5451288827399405594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse-dev
+Date: Thu, 18 Jun 2020 20:26:25 -0000
+Message-Id: <160435933577.22617.2896120650131780026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: lucvoo
+repo: pub/scm/devel/sparse/sparse-dev
 changes:
-  - ref: refs/heads/queue-4.14
-    old: f1b648e59efb0f1ed26a6c119e7ea5e565476c0d
-    new: 8b6108902afa825459880b3249e920be3c3bb5b2
+  - ref: refs/heads/master
+    old: c17b1b06c00f23339ea3c5e17d19fac38115520f
+    new: 27caae403c96b4e683c1816cdcc8b6776f02f82b
