@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 18 Jun 2020 14:36:58 -0000
-Message-Id: <160435932956.22617.4775684462819171680@gitolite.kernel.org>
+Date: Thu, 18 Jun 2020 14:37:07 -0000
+Message-Id: <160435932963.22617.8266438333074997712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: peterz
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/locking/header
-    old: 0000000000000000000000000000000000000000
+  - ref: refs/heads/locking/core
+    old: 19f545b6e07f753c4dc639c2f0ab52345733b6a8
     new: c935cd62d3fe985d7f0ebea185d2759e8992e96f
