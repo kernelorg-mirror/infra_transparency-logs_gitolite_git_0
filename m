@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Thu, 18 Jun 2020 06:49:21 -0000
-Message-Id: <160435932358.22617.5379851084448955553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
+Date: Thu, 18 Jun 2020 07:02:38 -0000
+Message-Id: <160435932365.22617.13186335068223573920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/hda-emu
 changes:
-  - ref: refs/heads/dev-queue
-    old: 359e1d0fa0e19c7a4fcdf99c3bdae0aa534ba1d9
-    new: d05833bb02c743e0f21207d817d9109948d8d4f1
+  - ref: refs/heads/master
+    old: 8241946f5082d5b03c4ec109434ea8a7a43d02cb
+    new: 25156136f87d803115e05c8f16f3c0cc6341447d
