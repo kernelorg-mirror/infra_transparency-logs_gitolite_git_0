@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Thu, 18 Jun 2020 15:12:26 -0000
-Message-Id: <160435933037.22617.16565497670976006706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 18 Jun 2020 15:37:07 -0000
+Message-Id: <160435933044.22617.15829189402032116865@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-review/acpi-iort-id-rework
-    old: 068c01469c2020e85474eaf24b9e7444585bef4e
-    new: 56581a99b982b6954da1a1a3c3560e00a299652c
+  - ref: refs/heads/master
+    old: fd265a818ae78ab5a1fb35e4661437e4ec308214
+    new: c3410029520e7b1389446c34f03c51bb95bbf71b
