@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 18 Jun 2020 04:12:25 -0000
-Message-Id: <160435932209.22617.41754624995745309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 18 Jun 2020 04:39:57 -0000
+Message-Id: <160435932220.22617.6967055658295823871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 5fcb9628fd1227a5f11d87171cb1b8b5c414d9d9
-    new: ce2cc8efd7a40cbd17841add878cb691d0ce0bba
-  - ref: refs/tags/next-20200618
-    old: 0000000000000000000000000000000000000000
-    new: 2a6055b08287df950688613f54ba90544cbacaf9
+    old: 4527a8ad82544b369da0e7b0ad7e828df019475a
+    new: fd265a818ae78ab5a1fb35e4661437e4ec308214
