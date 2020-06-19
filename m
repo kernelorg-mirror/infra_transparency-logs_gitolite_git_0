@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 18 Jun 2020 23:53:52 -0000
-Message-Id: <160435933830.22617.8161097233516004686@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/simoop
+Date: Fri, 19 Jun 2020 00:08:43 -0000
+Message-Id: <160435933837.22617.582747238197538433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: mason
+repo: pub/scm/linux/kernel/git/mason/simoop
 changes:
-  - ref: refs/heads/for-next
-    old: 388d8bdb87e01bcea6d0b2bf797b5f6d7b2401fb
-    new: 026bb845b0fff6dec91fe24511dad7d3067dc3ed
+  - ref: refs/heads/master
+    old: 7011f12b89d17a3191d1d11e3cc39929438bcd9d
+    new: 206dc1c7fb6e0bfddaa9994511eee4be4d749a79
