@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 19 Jun 2020 15:49:40 -0000
-Message-Id: <160435935271.22617.893413790244153125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 19 Jun 2020 15:50:03 -0000
+Message-Id: <160435935282.22617.18362840776274981828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-5.9
-    old: d194a22f504ff366dc2910736c4449dcee57c202
-    new: 0d574c6b59c6ac0ae5b581a2ffb813d446a50a3d
+  - ref: refs/tags/block-5.8-2020-06-19
+    old: 0000000000000000000000000000000000000000
+    new: c726b12056ff2f44d481aafcce78b51260715513
+  - ref: refs/tags/io_uring-5.8-2020-06-19
+    old: 0000000000000000000000000000000000000000
+    new: d53f4da79627a16933a57df5a95cf9d4c4b1aedb
+  - ref: refs/tags/libata-5.8-2020-06-19
+    old: 0000000000000000000000000000000000000000
+    new: 3c83210834e51ea0ebc731b640f199c4b4dae260
