@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 19 Jun 2020 15:56:16 -0000
-Message-Id: <160435935314.22617.14796485263919831541@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Fri, 19 Jun 2020 16:11:19 -0000
+Message-Id: <160435935324.22617.16121801598216538703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/dm-5.9
-    old: 62a11e1ac620b95cb6bc840f67af2735c115c7fd
-    new: 06e788ed59e0095b679bdce9e39c1a251032ae62
+  - ref: refs/tags/linux-kselftest-5.8-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 5175c12f1b2ec172d280990881295d9333c07bb3
