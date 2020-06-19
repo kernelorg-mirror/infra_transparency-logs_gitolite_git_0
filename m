@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 19 Jun 2020 11:09:06 -0000
-Message-Id: <160435934790.22617.12290115702309851585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Fri, 19 Jun 2020 12:13:29 -0000
+Message-Id: <160435934797.22617.8312727306151714428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
   - ref: refs/heads/for-next
-    old: f34a4c9dd4ca44b6af82ca078ff949e74c46071d
-    new: c7440acc859778eed74b223fc41f094133aeaaf0
-  - ref: refs/heads/master
-    old: 03d920976e8b3bee16bea6310b0b95270c74ae01
-    new: 906fe8f9db2574ca755b913f063aaaed9bd47a3e
+    old: f50746b7f51ddf8b1d9671e44c14e4ea34b9c459
+    new: d39413bc11f5a33b302596b40e76ec76c52d9c56
+  - ref: refs/heads/for-5.9/wiimote
+    old: 0000000000000000000000000000000000000000
+    new: c5415c0f86162b165462a4940137e5c48d6e6140
