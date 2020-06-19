@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 19 Jun 2020 16:27:23 -0000
-Message-Id: <160435935335.22617.14744492673709526841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 19 Jun 2020 16:30:13 -0000
+Message-Id: <160435935346.22617.10122171641936776259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/irq/ipi-as-irq
-    old: 432da79adf7f44acce214d545ce401f01728ec49
-    new: 539a884e81e74226a931ac010bbd741683384939
+  - ref: refs/heads/dm-5.8
+    old: da8996250a7cb9fd6a262dc899258ad0f4021b68
+    new: f2cd9a5e85dc25e10f6318bc6fbcb7dcff262561
