@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Fri, 19 Jun 2020 22:18:44 -0000
-Message-Id: <160435935978.22617.6629171051109525167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Fri, 19 Jun 2020 22:25:32 -0000
+Message-Id: <160435935985.22617.14538479276712926848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/heads/cmm/3dclu
-    old: 2c56a79fa5b442509b1d1a8ceb3648f4e50606d5
-    new: a3d5ce7cbbe3c99f324d575e2c005c1b9e32d582
+  - ref: refs/heads/experimental
+    old: 932266666c8eae02b0517cbacd4bb3ea0f51169b
+    new: 31d4ecb4122245bf083052d956d207b9227352bb
