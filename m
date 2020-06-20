@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Fri, 19 Jun 2020 23:19:42 -0000
-Message-Id: <160435936055.22617.15171418089736630883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Sat, 20 Jun 2020 01:20:02 -0000
+Message-Id: <160435936062.22617.11175973004512244038@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/tags/riscv-for-linus-5.8-rc2
+  - ref: refs/tags/trace-v5.8-rc1
     old: 0000000000000000000000000000000000000000
-    new: e3f5b8bb09d293d4a1efe1341471b2ef294a04d1
+    new: 51ce53ae395e2df3e879e63985e4c9a3b989c8f5
