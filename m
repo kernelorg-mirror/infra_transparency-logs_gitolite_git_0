@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Sun, 21 Jun 2020 15:22:14 -0000
-Message-Id: <160435937195.22617.5185284802751883597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Sun, 21 Jun 2020 15:30:23 -0000
+Message-Id: <160435937202.22617.7565085269292260708@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: ce2cc8efd7a40cbd17841add878cb691d0ce0bba
-    new: 5a94f5bc041ea9e4d17c93b11ea6f6a2e5ad361b
-  - ref: refs/tags/next-20200621
-    old: 0000000000000000000000000000000000000000
-    new: 983e127ec7aae5914325839805cdc7657fd36657
+  - ref: refs/heads/for-next/seccomp
+    old: b29bb87cbb0aa6013ab4d5463c87d8f6d2498b1c
+    new: dfbf4ad2ec6c149720e00220f36e6f316a6584a1
