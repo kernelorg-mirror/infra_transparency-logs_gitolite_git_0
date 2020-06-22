@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 22 Jun 2020 05:48:17 -0000
-Message-Id: <160435937692.22617.3937833508905011446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 22 Jun 2020 06:00:56 -0000
+Message-Id: <160435937701.22617.15430195157508692413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/fixes
-    old: 625d3449788f85569096780592549d0340e9c0c7
-    new: 48778464bb7d346b47157d21ffde2af6b2d39110
+  - ref: refs/tags/v5.8-rc2-dts
+    old: 0000000000000000000000000000000000000000
+    new: 0e80f972e48bd6411f84462280773b925d058d98
