@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Mon, 22 Jun 2020 22:03:08 -0000
-Message-Id: <160435940002.22617.11247589722803379812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 22 Jun 2020 22:05:09 -0000
+Message-Id: <160435940009.22617.17456708426303477795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: b1b53d413f16c6b5078edb127e660e67332e4d2f
-    new: 1bdb6c9a1c43fdf9b83b2331dfc6229bd2e71d9b
+  - ref: refs/tags/for-linus
+    old: 1c55891ebad63950f97ed0c1fec08703d9fb821d
+    new: aa56b3b829dbe94e538b8354ab2a097382561ee5
