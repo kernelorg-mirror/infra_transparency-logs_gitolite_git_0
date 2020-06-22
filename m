@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 22 Jun 2020 15:44:45 -0000
-Message-Id: <160435938811.22617.4640436180090499447@gitolite.kernel.org>
+Date: Mon, 22 Jun 2020 15:45:53 -0000
+Message-Id: <160435938822.22617.13767063655067381843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/kspp/uninit/macro
-    old: 2d0e6f87039d3bbf4d54bf426ea7c51bb405b8cc
-    new: 2e6d06799c150fd680b4840b46017a93357fd6e9
+  - ref: refs/heads/for-next/kspp
+    old: 27e264a1cfc84d08d8f8731872cab859c2f9e41a
+    new: e26a3c16e79b9cddbb4242b17abb588452f11076
