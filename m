@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Mon, 22 Jun 2020 15:12:19 -0000
-Message-Id: <160435938721.22617.9703971778051249007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Mon, 22 Jun 2020 15:13:40 -0000
+Message-Id: <160435938728.22617.12607720337910405327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/edac-for-next
-    old: 0f959e19fadf00638b686fdeb70e24dfcc7bbcac
-    new: 399cd3b33cef95c1db070e14e137cdce5a7ddd5b
+  - ref: refs/heads/master
+    old: 19cce531ca0fc89bebaae5b2b725d89b35c89fee
+    new: 19b0d0f2e25914ecd1493ef9db2eef625588fd23
