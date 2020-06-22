@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Mon, 22 Jun 2020 07:57:19 -0000
-Message-Id: <160435938037.22617.13291775527205383182@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Mon, 22 Jun 2020 07:58:13 -0000
+Message-Id: <160435938047.22617.16353823482595904434@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/for-next
-    old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
-    new: 5bae1f08e2853d17ce2ceeca71fe5a3ee03a0a69
+  - ref: refs/heads/xfs-async-inode-reclaim-4
+    old: 0000000000000000000000000000000000000000
+    new: 832cf7c3f1a42e662caff9da758f13c868422b81
