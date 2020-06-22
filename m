@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Mon, 22 Jun 2020 14:53:05 -0000
-Message-Id: <160435938629.22617.9585894578128629573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Mon, 22 Jun 2020 14:53:45 -0000
+Message-Id: <160435938636.22617.763275188274232028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: a01754f56aacdc641c819f983c3c0ad374be77b2
-    new: 19cce531ca0fc89bebaae5b2b725d89b35c89fee
+  - ref: refs/heads/next
+    old: 66b7e05dc0239c5817859f261098ba9cc2efbd2b
+    new: a25e91028ac2f544e0140aff2c9360a0e995dd86
