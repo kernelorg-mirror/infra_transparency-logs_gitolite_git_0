@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Tue, 23 Jun 2020 08:01:23 -0000
-Message-Id: <160435941169.22617.11320035367856935401@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Tue, 23 Jun 2020 08:01:36 -0000
+Message-Id: <160435941182.22617.17819980009243526079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/tags/drm/tegra/for-5.8-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 4570062f0f87553e26df73d983a987203371e86c
+  - ref: refs/heads/usb-linus
+    old: 494a927ccd14088e002cf201aa4e7646f1a0085f
+    new: 08d4ef5cc9203a113702f24725f6cf4db476c958
