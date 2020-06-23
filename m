@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 23 Jun 2020 19:38:02 -0000
-Message-Id: <160435942447.22617.8465354240568811821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 23 Jun 2020 19:39:07 -0000
+Message-Id: <160435942458.22617.6089298319466124947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 28f9f8fb4f405ade488058f817b6cbd108e45e4e
-    new: 852f71942ce71fd9a2bb25667bda53afeb97dcb6
-  - ref: refs/heads/i2c/for-next
-    old: 28f9f8fb4f405ade488058f817b6cbd108e45e4e
-    new: 852f71942ce71fd9a2bb25667bda53afeb97dcb6
-  - ref: refs/heads/master
-    old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
-    new: 48778464bb7d346b47157d21ffde2af6b2d39110
+  - ref: refs/heads/linux-4.4.y
+    old: c7b4f9707dfa8859fe0a0b74aa0683b0fef9387b
+    new: 4e39972981a30c5c4a5a6253f90aecf8c3268cf9
