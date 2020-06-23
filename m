@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 23 Jun 2020 12:38:52 -0000
-Message-Id: <160435941761.22617.17525892776489149996@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
+Date: Tue, 23 Jun 2020 12:38:56 -0000
+Message-Id: <160435941769.22617.18161916817358092675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
 changes:
-  - ref: refs/heads/for-linus
-    old: 1b3bcca2085865c1facfbea9baf2f5cde5dc15e4
-    new: 0d46f69881c34351b6ec523c31225b90ea89ee20
-  - ref: refs/heads/for-next
-    old: 187dc605d2886730838703ac74bc0ca91d57c9d4
-    new: 1045de520b4598fc3cd48933f3e88bac5d4d5e9e
+  - ref: refs/heads/chromeos-3.18__release/core52-81
+    old: 5200d601e1ae8aa55a0a24de1619b1eea7a6a9e4
+    new: cf349b3457b320bf1d895ef5e41b9c99d9b12cf2
+  - ref: refs/tags/chromeos-3.18__release/core52-2020-05-08-2
+    old: 0000000000000000000000000000000000000000
+    new: cf349b3457b320bf1d895ef5e41b9c99d9b12cf2
