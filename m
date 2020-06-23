@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Tue, 23 Jun 2020 10:48:31 -0000
-Message-Id: <160435941498.22617.15963960595487502454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 23 Jun 2020 10:51:38 -0000
+Message-Id: <160435941506.22617.8057010842744806296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/cpufreq/arm/linux-next
-    old: 1fd82b635b6cc7b8b53cbed6b0feb6d7c558d32d
-    new: c318ea261749e36c299f2e4696232625fc79635e
+  - ref: refs/heads/for-5.8
+    old: 1b3bcca2085865c1facfbea9baf2f5cde5dc15e4
+    new: 0d46f69881c34351b6ec523c31225b90ea89ee20
