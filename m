@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 23 Jun 2020 07:17:09 -0000
-Message-Id: <160435940985.22617.6395949834412144622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Tue, 23 Jun 2020 07:17:31 -0000
+Message-Id: <160435940993.22617.3656651383169970014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/next
-    old: 0b545fd17f84184f9536bde68c3521e36c488448
-    new: 719dd77334a0f0152b08c02b30c17f4bb5c0e6e4
+  - ref: refs/heads/drivers-for-5.9
+    old: 73edcd38d7720bb6a761966ea14c0bc64e95dc26
+    new: da2e14c01831e14f9515b80c953c92cb6802b29d
