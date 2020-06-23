@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 23 Jun 2020 09:08:32 -0000
-Message-Id: <160435941377.22617.4801030614214020087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Tue, 23 Jun 2020 09:19:30 -0000
+Message-Id: <160435941388.22617.2525145627481147817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frankja
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/tags/kvm-s390-master-5.8-3
-    old: 0000000000000000000000000000000000000000
-    new: 3c539c124f394f8787b8a75564c04dc8178dc222
+  - ref: refs/heads/testing
+    old: 69119673bd50b176ded34032fadd41530fb5af21
+    new: 8af7b4525acf5012b2f111a8b168b8647f2c8d60
