@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Tue, 23 Jun 2020 00:34:34 -0000
-Message-Id: <160435940477.22617.789552877235712058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 23 Jun 2020 00:44:53 -0000
+Message-Id: <160435940485.22617.13614627041372940139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 1a31ffab16864b9aa1806bae8fd483555f1b989f
-    new: 49efa0e0494d982c422842a63d2228fafe1181a3
+  - ref: refs/heads/lkmm
+    old: a08ae995e32ffd5e54b714f941c7cdde4a83eade
+    new: 3ce5d6935aa24b399e3485b76f4ab8479b3fe3fc
