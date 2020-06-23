@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 23 Jun 2020 08:01:22 -0000
-Message-Id: <160435941159.22617.13074093848635972210@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Tue, 23 Jun 2020 08:01:23 -0000
+Message-Id: <160435941169.22617.11320035367856935401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/master
-    old: 58ba8231287d839ffe3c17fd8270bac95fd7fbfb
-    new: 461f41a3044d436f30e667872f6f82ca4453e693
+  - ref: refs/tags/drm/tegra/for-5.8-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 4570062f0f87553e26df73d983a987203371e86c
