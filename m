@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse-dev
-Date: Wed, 24 Jun 2020 09:15:40 -0000
-Message-Id: <160435944063.22617.5243185637421438666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Wed, 24 Jun 2020 09:21:28 -0000
+Message-Id: <160435944071.22617.16310437790511710033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse-dev
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/fix-gensel
-    old: 7fa5ab17985cb2d6492d35149fda598f1660e43d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-5.8/upstream-fixes
+    old: a5d81646fa294eed57786a9310b06ca48902adf8
+    new: 1ee1369b46de1083238fced60ff718f59de4b8aa
+  - ref: refs/heads/for-next
+    old: 6c9804a4ed4dacd2ed78cb412dd86a58dc4bd61f
+    new: 852b992f0c32ec001a2bbc4f22fdfb3212f7aa1a
