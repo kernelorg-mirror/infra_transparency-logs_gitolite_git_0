@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Wed, 24 Jun 2020 14:02:26 -0000
-Message-Id: <160435944408.22617.12191390490240158479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 24 Jun 2020 14:03:14 -0000
+Message-Id: <160435944416.22617.7718410195314009567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-next
-    old: 8cc0072469723459dc6bd7beff81b2b3149f4cf4
-    new: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
+  - ref: refs/heads/usb-linus
+    old: 302c570bf36e997d55ad0d60628a2feec76954a4
+    new: d0b78265cac9d8b5f7d5c97fa44860d6ab952dc8
