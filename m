@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/phy/linux-phy
-Date: Wed, 24 Jun 2020 13:25:43 -0000
-Message-Id: <160435944295.22617.14679754516028337116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rteval/rteval
+Date: Wed, 24 Jun 2020 13:26:05 -0000
+Message-Id: <160435944304.22617.4378211987543478081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/phy/linux-phy
+user: jkacur
+repo: pub/scm/utils/rteval/rteval
 changes:
-  - ref: refs/heads/fixes
-    old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
-    new: fdc355a03df537bc8d8909b86d1688fe07c7032b
-  - ref: refs/heads/next
-    old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
-    new: 133552bf03edbe3892767a4b64c56e3bed746374
+  - ref: refs/heads/master
+    old: d136b8b29b0ec90f07d89dfd834e02f8f8e525b6
+    new: 0b45cccbe759c9f32bdf9903ed5a5f2a687692ee
