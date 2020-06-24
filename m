@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 24 Jun 2020 11:05:32 -0000
-Message-Id: <160435944191.22617.14694892614057182636@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 24 Jun 2020 11:23:35 -0000
+Message-Id: <160435944200.22617.2287801995384988578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/imx-fixes-5.8
-    old: 0000000000000000000000000000000000000000
-    new: 62a68d34ac57efabaa147774c94e1028193d07be
+  - ref: refs/heads/master
+    old: c8863be9250a39af1648867f23fd93a32ed9255e
+    new: 7122afd6bf45e4b1ef2889d9bc5bc651576fea05
