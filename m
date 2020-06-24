@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 24 Jun 2020 13:45:06 -0000
-Message-Id: <160435944339.22617.1267799329163424821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Wed, 24 Jun 2020 13:45:47 -0000
+Message-Id: <160435944349.22617.5115610925418169700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: agruen
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/master
-    old: c1fa7067e20950292f211dc1287da21dce67c2ae
-    new: 3e9395811708b5ebcf2c5079ff0cb6d18694a3cc
+  - ref: refs/heads/for-next
+    old: 8a9e58a9bb7af04a8112f59ab12089aad9d4c577
+    new: 6551c345fa87f18ebe57ac80cbe5021b68ff60da
+  - ref: refs/tags/gfs2-v5.8-rc2.fixes
+    old: 0000000000000000000000000000000000000000
+    new: 5dd0a7b88c35a7c642aa83be5c824fa378536889
