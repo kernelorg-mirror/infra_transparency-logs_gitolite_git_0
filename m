@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 24 Jun 2020 17:21:34 -0000
-Message-Id: <160435945418.22617.6413957371116289657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 24 Jun 2020 17:23:16 -0000
+Message-Id: <160435945425.22617.12238482546298726107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: e6641978627041e40d6b20faffe0a63e51cee9b2
-    new: e7fdd79d991e3a990940514cbe6817fe3ccf132a
+  - ref: refs/heads/irq/ipi-as-irq-WIP
+    old: faaf7115f2fa418475fdaa7ac98d79e66952d23d
+    new: b10789ab2c387c88a54341a1dd54d88b1bf3b8bb
