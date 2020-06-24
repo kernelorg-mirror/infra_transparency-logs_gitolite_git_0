@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 24 Jun 2020 08:22:59 -0000
-Message-Id: <160435943980.22617.16792229661030295681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Wed, 24 Jun 2020 08:48:41 -0000
+Message-Id: <160435943988.22617.2083396983365681687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/v5.8/psa_ffa
-    old: b5622883322ace9c018f3707cfc459433b68024a
-    new: 737df53aa7a08f071371ddd28b0d81e18a17702b
+  - ref: refs/heads/android-3.18-preview
+    old: a3b07b9f1c787e9903c12c4263397aa8990c9242
+    new: f2d12b9a084cb378e51b8758ecbfa9c651ae02c9
