@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Thu, 25 Jun 2020 22:45:11 -0000
-Message-Id: <160435948022.22617.5607558157674360241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 25 Jun 2020 22:50:02 -0000
+Message-Id: <160435948034.22617.145308201458384747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/master
-    old: 7a5257bc978bc26637c7d6a8fa75851beba0bd80
-    new: 23ca7b2c27185d1a8640583a3b45d98db46db6cd
+  - ref: refs/heads/for-5.9/io_uring
+    old: e05078a7c7989450ac143c4e15c57c9556ef95b2
+    new: 9d2391dd535915b39086b0d479e2341cc10608c5
