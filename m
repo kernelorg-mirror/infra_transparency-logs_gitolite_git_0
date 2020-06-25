@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Thu, 25 Jun 2020 12:47:02 -0000
-Message-Id: <160435946925.22617.17570221790946344721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Thu, 25 Jun 2020 12:48:47 -0000
+Message-Id: <160435946938.22617.8682238572996151182@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/flexcan
-    old: b344d9cb036372dc6918325ca1d53ec3df1182ba
-    new: 6956076ac1f9adc0607d85fab93227d46c84cfd5
+  - ref: refs/heads/fixes
+    old: 48778464bb7d346b47157d21ffde2af6b2d39110
+    new: 8b94a4b92327d061327117e127d7d44a4a43e639
