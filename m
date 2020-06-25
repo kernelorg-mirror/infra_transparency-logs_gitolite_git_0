@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 25 Jun 2020 19:04:23 -0000
-Message-Id: <160435947644.22617.1196055938296384981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Thu, 25 Jun 2020 19:11:21 -0000
+Message-Id: <160435947651.22617.4162461140694893242@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/queue-next
-    old: 5c1ac246a31991a67b7a660da43e69fefb909668
-    new: 39dbeabb1306e838bd8dc313211c1515517a864e
+  - ref: refs/heads/for-5.9
+    old: a7503a9d8fcfac3fefdb63fc61efedef41635e94
+    new: 0c32f8aa0711af177248c2cba9cb105f18e0c9bb
