@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Thu, 25 Jun 2020 08:14:08 -0000
-Message-Id: <160435946432.22617.12579508598678599472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsaenz/linux-rpi
+Date: Thu, 25 Jun 2020 08:17:07 -0000
+Message-Id: <160435946442.22617.10534108773163272352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: nsaenz
+repo: pub/scm/linux/kernel/git/nsaenz/linux-rpi
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 1be8cc8863d920a4ef0050eb06caf2c2d1101873
-    new: aa86df87bce91ca84a308c4ba6c9977657f990a2
+  - ref: refs/heads/for-next
+    old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
+    new: 63e58f2bb9d8e7b56bf2a2ccf607d6bb4340d32a
