@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
-Date: Thu, 25 Jun 2020 12:18:22 -0000
-Message-Id: <160435946890.22617.3912594654781515351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Thu, 25 Jun 2020 12:21:15 -0000
+Message-Id: <160435946901.22617.15659641035975783165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/printk/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/heads/for-5.9-console-return-codes
-    old: 0000000000000000000000000000000000000000
-    new: 5c2fb57af0f42550eb718a3b0b445c81ec923895
+  - ref: refs/heads/master
+    old: 2d3ecdfec9514907084b29b1fb08932da5a5ec7e
+    new: ded410576a6ee8ca021575cd7d9309b2a819878a
