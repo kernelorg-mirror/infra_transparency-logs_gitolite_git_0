@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Thu, 25 Jun 2020 19:59:43 -0000
-Message-Id: <160435947754.22617.13904994173788381475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
+Date: Thu, 25 Jun 2020 20:13:08 -0000
+Message-Id: <160435947765.22617.3233216833348327440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: teigland
+repo: pub/scm/linux/kernel/git/teigland/linux-dlm
 changes:
-  - ref: refs/heads/master
-    old: 2570284060b48f3f79d8f1a2698792f36c385e9a
-    new: f4926d513b4c753c3e831dc619466c82ba192fed
+  - ref: refs/heads/next
+    old: 2a275ea02ab4d7b4a357a04ebd3f600276249aaf
+    new: 7ccfc939caa439f0f74e7ea7ff528b3868c8b166
