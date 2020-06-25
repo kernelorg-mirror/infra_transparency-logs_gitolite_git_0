@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Thu, 25 Jun 2020 01:42:36 -0000
-Message-Id: <160435946142.22617.17680080224285106128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 25 Jun 2020 01:44:15 -0000
+Message-Id: <160435946149.22617.13465265860068192294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
   - ref: refs/heads/master
-    old: 8259d59f59def85194bd71e855176a3b2ef8702f
-    new: 9d7888cbf19c2930992844e69a097dc71e5a7354
+    old: f9bcf96837f158db6ea982d15cd2c8161ca6bc23
+    new: 74765da176a0627e34bacf72826ec60c075cb62c
