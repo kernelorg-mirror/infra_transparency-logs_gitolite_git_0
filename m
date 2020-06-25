@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Thu, 25 Jun 2020 05:13:43 -0000
-Message-Id: <160435946294.22617.8938560798824967122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
+Date: Thu, 25 Jun 2020 06:06:20 -0000
+Message-Id: <160435946305.22617.16467581691941043566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: rppt
+repo: pub/scm/linux/kernel/git/rppt/linux
 changes:
-  - ref: refs/heads/master
-    old: a51243860893615b457b149da1ef5df0a4f1ffc2
-    new: eb2932b00fc75a154bb4607773dc0666924116ad
+  - ref: refs/heads/pgalloc/v0
+    old: 476778a7689deca8d8590c9e2160fbde6ec841f9
+    new: c41df97ff79833caf3b7eb937b65e933316f92ae
