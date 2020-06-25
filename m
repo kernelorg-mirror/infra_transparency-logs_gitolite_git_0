@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 25 Jun 2020 11:05:54 -0000
-Message-Id: <160435946625.22617.5460828425413149622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 25 Jun 2020 11:29:37 -0000
+Message-Id: <160435946633.22617.15298760860498917752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-neg
+  - ref: refs/tags/sound-5.8-rc3
     old: 0000000000000000000000000000000000000000
-    new: 5b99adab4cdc8f24a0cfdf91b6f631bb407e2278
+    new: 838cc1d95b214605d28f39ed95c6d6db4d41eb4f
