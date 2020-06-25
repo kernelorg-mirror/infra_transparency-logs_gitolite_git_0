@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Thu, 25 Jun 2020 08:48:54 -0000
-Message-Id: <160435946560.22617.8520489380910115772@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Thu, 25 Jun 2020 09:00:56 -0000
+Message-Id: <160435946568.22617.14245218764498033188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tsbogend
-repo: pub/scm/linux/kernel/git/mips/linux
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/mips-next
-    old: 2984b3f8c24b87ba4d57e213d593b2f91a4a31dd
-    new: ff711d67b1786ec1e3e4019d615287a2e890e9ab
+  - ref: refs/heads/tip-x86-fpu
+    old: a5eff7259790d5314eff10563d6e59d358cce482
+    new: dca364a883e0ac1f61b4d4e482edf66e63ffcdd2
