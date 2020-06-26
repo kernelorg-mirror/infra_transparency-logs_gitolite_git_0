@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 26 Jun 2020 06:28:41 -0000
-Message-Id: <160435948433.22617.14097523721482385516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Fri, 26 Jun 2020 06:41:13 -0000
+Message-Id: <160435948444.22617.3523819893963103008@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/40GbE
-    old: dc6cfe5d9f4441deec424e658609f9ab9634c3af
-    new: 37d318d7805f25b672bfd74fc694f19a2ee9665d
+  - ref: refs/heads/android-3.18-preview
+    old: f85291b5c5906fc26e43293a6c0914d40048352a
+    new: ede7e136159207b0a0555e0d72d890cd034c696a
