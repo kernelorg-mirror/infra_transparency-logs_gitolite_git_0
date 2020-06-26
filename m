@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Fri, 26 Jun 2020 11:01:08 -0000
-Message-Id: <160435948728.22617.14988335436621035937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 26 Jun 2020 11:04:57 -0000
+Message-Id: <160435948738.22617.7043775674871679318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/pgalloc/v0
-    old: f3f8321719ec934bf03343c58a8e2fb8b167bcb9
-    new: 646e67d2ea906014002b7bdb81719328c8ce4281
+  - ref: refs/heads/master
+    old: d454da17dae4071e0c9a5d4341738164f8adbeb8
+    new: fe0d12d4f82269096f8d0cffc51ca9590814c284
