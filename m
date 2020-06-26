@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Fri, 26 Jun 2020 00:32:35 -0000
-Message-Id: <160435948256.22617.16200451947291519922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 26 Jun 2020 01:05:31 -0000
+Message-Id: <160435948263.22617.9523169417959177740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/seen
-    old: 021f0890959486a10d52b85bdaef31a1baa55fda
-    new: 38fa5342d52f4294928e5756301583ad3f4bb74b
+  - ref: refs/heads/hwmon-next
+    old: e68075933a800390ffa1bc4f93f44b9252b9347c
+    new: 7514cedc325a300ebbfc13e416df29ce9d3f5da8
