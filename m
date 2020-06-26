@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/danielt/linux
-Date: Fri, 26 Jun 2020 11:43:42 -0000
-Message-Id: <160435948794.22617.14631151186987889691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 26 Jun 2020 13:43:53 -0000
+Message-Id: <160435948802.22617.8968272269174080089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: danielt
-repo: pub/scm/linux/kernel/git/danielt/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/kgdb-5.8-rc3
-    old: aebe2de2e279488efa34cb86f71d8a9fbe8afd84
-    new: 78844e00612fa135cec465a948b377080e47f947
+  - ref: refs/heads/for-5.9
+    old: 72ac4a4bef48e67bb26bc5a01d68c8163def013d
+    new: b0a31a78a04839184d6cae93b193e6bd8640145b
