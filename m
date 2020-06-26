@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Fri, 26 Jun 2020 16:13:51 -0000
-Message-Id: <160435949111.22617.782014524328652352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Fri, 26 Jun 2020 16:30:09 -0000
+Message-Id: <160435949118.22617.1760961315164947747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/v5.8/psa_ffa
-    old: 4db8444801e9ac86c8792244f126bfb4ce9c0745
-    new: 64a1d64360c2dd4511de102f7fc9f6942cf38459
+  - ref: refs/heads/arm64/acpi/aml-mappings
+    old: 0000000000000000000000000000000000000000
+    new: 3cd716be41780cf827f7a47c1f9c6d07febc2b01
