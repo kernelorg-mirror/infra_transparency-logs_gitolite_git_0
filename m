@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 26 Jun 2020 19:18:37 -0000
-Message-Id: <160435949264.22617.8649456730125118712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 26 Jun 2020 19:18:57 -0000
+Message-Id: <160435949274.22617.13856470503166870871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/tags/for-5.8/dm-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 681e506c0f2655add03d19d2dec1300364009b1e
-  - ref: refs/tags/next-20200618
-    old: 0000000000000000000000000000000000000000
-    new: 2a6055b08287df950688613f54ba90544cbacaf9
+  - ref: refs/heads/master
+    old: 52660c0ec9e4ec26934ad9eb6f73857ad12fb4e9
+    new: 18c955b730002afdb0f86be39c0d202450acbbfc
