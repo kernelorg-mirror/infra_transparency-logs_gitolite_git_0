@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 26 Jun 2020 17:20:54 -0000
-Message-Id: <160435949148.22617.17837912926855007944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 26 Jun 2020 17:32:13 -0000
+Message-Id: <160435949156.22617.10871661362442981876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/devel/mte-v5
-    old: 3a0b3f397b608babcd9ad1a41e1a315457e56686
-    new: f9d34fe35abb087cc34dea79bbb41e4b5973db56
+  - ref: refs/heads/master
+    old: 9469ea039ea8dcc4e1982b3ac9cbf703d192fe46
+    new: 84ee3a8f76214bd2e1ad84dc915a9f2b64cb7832
