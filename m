@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 26 Jun 2020 05:23:52 -0000
-Message-Id: <160435948415.22617.15449039410046815041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Fri, 26 Jun 2020 05:47:49 -0000
+Message-Id: <160435948423.22617.6227663690421198446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/dev-queue
-    old: fd64cc0c93c0f2ec375e0e9bad6efd34b5a8e7d3
-    new: 231bde72cdbbd7f1dbb80f2c4023bb808e12c9ba
+  - ref: refs/heads/wilc1000-move-out-of-staging
+    old: 0000000000000000000000000000000000000000
+    new: 5625f965d7644b4dc6a71d74021cfe093ad34eea
