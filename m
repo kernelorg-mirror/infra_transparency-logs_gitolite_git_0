@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Sat, 27 Jun 2020 12:02:03 -0000
-Message-Id: <160435950023.22617.4340502278530185869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 27 Jun 2020 12:11:38 -0000
+Message-Id: <160435950030.22617.1151764410117380696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/tags/powerpc-5.8-4
-    old: 0000000000000000000000000000000000000000
-    new: e5597c45a77a12b8974a92f34db4c37e75a7a14f
+  - ref: refs/heads/testing
+    old: f11d59d87b8622d4cf9f856c0b8029fb030d8612
+    new: 4e130dc7b41348b13684f0758c26cc6cf72a3449
