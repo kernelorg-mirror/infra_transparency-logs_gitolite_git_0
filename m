@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
-Date: Sat, 27 Jun 2020 02:32:18 -0000
-Message-Id: <160435949689.22617.798448024168254849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Sat, 27 Jun 2020 03:03:37 -0000
+Message-Id: <160435949697.22617.17553462709811626952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chunkuang.hu
-repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/mediatek-drm-next
-    old: c79484f68b164a4b59c85b7a5008455ddd7af6fb
-    new: c0b8892e2461b5fa740e47efbb1269a487b04020
+  - ref: refs/tags/mkp-scsi-fixes
+    old: c14690f9782c4e95e63968e638981dd6275f5e4d
+    new: f5b736ba2b7b7936dd2df96942e43880d63aa764
