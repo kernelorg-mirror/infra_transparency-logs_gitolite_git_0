@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sat, 27 Jun 2020 17:41:17 -0000
-Message-Id: <160435950158.22617.17791969754120864081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sat, 27 Jun 2020 17:48:44 -0000
+Message-Id: <160435950170.22617.18035168109603895256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/crypto-async-fallback
-    old: 0000000000000000000000000000000000000000
-    new: b9ded9ac3a7bad6ace0bc6af63a23b7d19d75986
+  - ref: refs/heads/fixes-base
+    old: b8f1d1e05817f5e5f7517911b55ea13d2c0438a0
+    new: afe89f115e84edbc76d316759e206580a06c6973
