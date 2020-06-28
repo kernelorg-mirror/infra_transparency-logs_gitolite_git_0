@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 28 Jun 2020 18:26:35 -0000
-Message-Id: <160435951221.22617.3215969606162406254@gitolite.kernel.org>
+Date: Sun, 28 Jun 2020 18:27:17 -0000
+Message-Id: <160435951228.22617.10248799031723625342@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
+user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/rcu/urgent
+  - ref: refs/tags/perf-urgent-2020-06-28
     old: 0000000000000000000000000000000000000000
-    new: b58e733fd774f3f4b49d9e7640d172a57e35200e
+    new: dbfbe0cf48a902bb87113e52793591a4572f7a9b
