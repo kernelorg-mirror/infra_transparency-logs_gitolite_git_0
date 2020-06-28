@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 28 Jun 2020 18:13:28 -0000
-Message-Id: <160435951195.22617.15438182731267564927@gitolite.kernel.org>
+Date: Sun, 28 Jun 2020 18:21:05 -0000
+Message-Id: <160435951205.22617.11915065998339432972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/sched-urgent-for-linus
+  - ref: refs/tags/efi-urgent-2020-06-28
     old: 0000000000000000000000000000000000000000
-    new: 68f7b5cc835de7d5b6c7696533c126018171e793
+    new: 26c8a0a11b1f018d52cbd38a58bee520b9585372
