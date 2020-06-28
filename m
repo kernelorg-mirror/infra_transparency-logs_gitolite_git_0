@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Sun, 28 Jun 2020 01:04:07 -0000
-Message-Id: <160435950328.22617.2199244802263035003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 28 Jun 2020 02:48:19 -0000
+Message-Id: <160435950340.22617.14998643825113644279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: 3fc898571b974f9a05e4e5c1fe17b18548207091
-    new: a39e75458e1ceb7fefaa3a0bd9df21558713cf0d
+  - ref: refs/heads/fixes
+    old: 48778464bb7d346b47157d21ffde2af6b2d39110
+    new: 3fe8f96756bfed33213215ff3688dd44ad35532d
