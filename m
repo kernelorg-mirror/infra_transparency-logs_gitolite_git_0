@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Mon, 29 Jun 2020 15:29:35 -0000
-Message-Id: <160435952835.22617.14463487829255759325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
+Date: Mon, 29 Jun 2020 15:31:07 -0000
+Message-Id: <160435952844.22617.14546861809332092442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: jfern
+repo: pub/scm/linux/kernel/git/jfern/linux
 changes:
-  - ref: refs/heads/master
-    old: ded410576a6ee8ca021575cd7d9309b2a819878a
-    new: a4ff5dcebf2f666aeff4d67d3a1fcffa076e736c
+  - ref: refs/tags/chromeos-4.19-ht-prctl-v2-buggy
+    old: 0000000000000000000000000000000000000000
+    new: 2fd829513913e8ab99912d33ad8eb172966fc359
