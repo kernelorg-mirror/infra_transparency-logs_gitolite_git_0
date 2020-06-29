@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 29 Jun 2020 16:25:21 -0000
-Message-Id: <160435952963.22617.11615200728489537262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Mon, 29 Jun 2020 16:27:00 -0000
+Message-Id: <160435952974.22617.17494458164395613304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/acpica-osl
-    old: 058627033a9332ce5fe07df274e84093b53dea85
-    new: c24adb4c6b822a36a6b83adf995ce9964e9fac7c
+  - ref: refs/heads/ftrace/core
+    old: 72c27b3e97be0b2fca6b5518d299bccbc714a245
+    new: 95430d02036599713405fd17ba0424f38f87c5ed
