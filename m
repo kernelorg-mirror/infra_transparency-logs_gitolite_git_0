@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 29 Jun 2020 09:07:28 -0000
-Message-Id: <160435952120.22617.17210407580820468400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Mon, 29 Jun 2020 09:08:19 -0000
+Message-Id: <160435952131.22617.2991767238964372631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/master
-    old: b1a3d0b3cf6e73bc15128b8be7425e31d54e71c9
-    new: bb07fb8902343173a7a98791e7cd3a79c2b9088f
+  - ref: refs/tags/renesas-devel-2020-06-29-v5.8-rc3
+    old: 0000000000000000000000000000000000000000
+    new: a0e45059ae0f2831a91fd8d050fcbdac8f1388c1
+  - ref: refs/tags/renesas-next-2020-06-29-v5.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: f42ecbcf261a79d77f7f92b642adbcc5692075ef
+  - ref: refs/tags/v5.8-rc3
+    old: 0000000000000000000000000000000000000000
+    new: b47cc0b6f2e3c7bb58280670e8fe4b250066c8a1
