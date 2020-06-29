@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Mon, 29 Jun 2020 17:20:42 -0000
-Message-Id: <160435953135.22617.3567843124541774044@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
+Date: Mon, 29 Jun 2020 17:21:19 -0000
+Message-Id: <160435953143.22617.16229544215386628075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: ebiggers
+repo: pub/scm/fs/fscrypt/fscrypt
 changes:
-  - ref: refs/heads/rwonce/read-barrier-depends
-    old: db18ed792c8e9ab33dc55b59021a1ca6689fd581
-    new: cb0d1eb8128c2a17eb5fa9025fe07172c2bb7445
+  - ref: refs/tags/inline-encryption-v14
+    old: 0000000000000000000000000000000000000000
+    new: 17d4d1e39d71ef3ed561fa93d06559f17021e6f3
