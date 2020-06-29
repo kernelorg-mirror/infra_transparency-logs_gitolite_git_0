@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 29 Jun 2020 06:19:35 -0000
-Message-Id: <160435951827.22617.9849537446818323370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 29 Jun 2020 06:21:02 -0000
+Message-Id: <160435951838.22617.14621026892908146257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/linker/orphans/warn/v4
-    old: 0000000000000000000000000000000000000000
-    new: 1ef6598bf18704bc9312c21a5a4c7d47b9c5d9e0
+  - ref: refs/heads/gregkh
+    old: 6c502ca4df099bd92188c72974091ed35814f938
+    new: b3a5ce874c2619c9b8a6c5bbcfefdb95e0227600
