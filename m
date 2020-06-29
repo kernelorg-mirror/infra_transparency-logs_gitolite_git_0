@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Mon, 29 Jun 2020 07:21:10 -0000
-Message-Id: <160435951941.22617.3499912726529598727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 29 Jun 2020 07:29:39 -0000
+Message-Id: <160435951951.22617.5166571972594143815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/reserved-tags.v5
-    old: 0000000000000000000000000000000000000000
-    new: e72ecbae499d7f31683d8e49cdab9c6bcdaf7aa8
+  - ref: refs/heads/staging-testing
+    old: 347fa58ff5558075eec98725029c443c80ffbf4a
+    new: 7caa0f72459cabae9639ff6e6aa4d3e27fcabbf4
