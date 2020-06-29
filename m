@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Mon, 29 Jun 2020 15:14:17 -0000
-Message-Id: <160435952818.22617.16143916739001522952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Mon, 29 Jun 2020 15:20:54 -0000
+Message-Id: <160435952825.22617.5712773704330119276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: 5923f7777d4bb0bff25315b58a4e75ee627f980b
-    new: 2bdeb3ed547d8822b2566797afa6c2584abdb119
+    old: b513bf8d3352d1d02fdb942b824ae996543ff6fb
+    new: ae8eb80d877649f73ebe3acd9b8cef96d981f1ec
