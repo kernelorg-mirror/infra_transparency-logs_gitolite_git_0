@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 30 Jun 2020 13:19:16 -0000
-Message-Id: <160435954334.22617.5047910314183020474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Tue, 30 Jun 2020 13:20:46 -0000
+Message-Id: <160435954345.22617.1763572147020650452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/for-linux-next
-    old: f9b6b20e1470d5c08412a9d1723ee9f0349eeb6f
-    new: 7bba7782264e3cb8d81ea5ad78c0fa9b313a74e8
+  - ref: refs/heads/regset.sparc
+    old: 9a5f61635dbb139673402d2c556f7dde6c73f55c
+    new: b457f4f7fbef3979f35c2aa27768234887095d72
+  - ref: refs/heads/work.regset
+    old: 5a8f541a6a0799e3dc75d04c2c25e3db3db2f04c
+    new: f847336a211528537e7bc6321e35d12a0f38e399
