@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Tue, 30 Jun 2020 13:35:19 -0000
-Message-Id: <160435954384.22617.17648427793827200823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Tue, 30 Jun 2020 13:44:08 -0000
+Message-Id: <160435954394.22617.1458225252363354348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/for-next
-    old: 159acfa8df28d1a65e19e3cd93c210c9471eeab0
-    new: 7999096fa9cfd0253497c8d2ed9a5a1537521d25
+  - ref: refs/heads/apq8060-domain-fix
+    old: 6f7f4278638e54e994dc3f61c3c15c8b6a6a5fdb
+    new: 0000000000000000000000000000000000000000
