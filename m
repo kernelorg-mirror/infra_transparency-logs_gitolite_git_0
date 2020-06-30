@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Tue, 30 Jun 2020 16:29:39 -0000
-Message-Id: <160435954776.22617.5333186813261402726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
+Date: Tue, 30 Jun 2020 16:43:33 -0000
+Message-Id: <160435954785.22617.17144460096820932372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: ebiggers
+repo: pub/scm/fs/fscrypt/fscrypt
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 0f04317cb87aeeb9f0bce1f77a7a36b905e620d9
-    new: 3ed25d092507b3be51b5adfcda11b259407cf4ef
+  - ref: refs/tags/inline-encryption-v15
+    old: 0000000000000000000000000000000000000000
+    new: f771e986945e4b510317136c1f6b4b215573d4cb
