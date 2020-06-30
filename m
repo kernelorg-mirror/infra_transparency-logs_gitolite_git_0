@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Tue, 30 Jun 2020 06:59:38 -0000
-Message-Id: <160435954102.22617.2729600062928497299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Tue, 30 Jun 2020 07:17:50 -0000
+Message-Id: <160435954112.22617.6475693858688350031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/master
-    old: 0e698dfa282211e414076f9dc7e83c1c288314fd
-    new: 8f3d9f354286745c751374f5f1fcafee6b3f3136
+  - ref: refs/heads/testing
+    old: fffa0edd8562014f6552fc84ebed1c7155ffc6e2
+    new: 9ebcfadb0610322ac537dd7aa5d9cbc2b2894c68
