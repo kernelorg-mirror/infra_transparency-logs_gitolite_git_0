@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 30 Jun 2020 21:30:55 -0000
-Message-Id: <160435955403.22617.331145131266384646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Tue, 30 Jun 2020 21:39:42 -0000
+Message-Id: <160435955410.22617.16450876844669818466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/ftrace/core
-    old: ee320bce8486c668a565425641d0e05e17059a21
-    new: 0450df12985c4331e7823e85b3e3a8d74110326f
+  - ref: refs/heads/pending-fixes
+    old: 0a39298198681fe7b6ad576dc2ae15b326d0344a
+    new: a26ea8c1e000acb6d371254e2c24422225ba3049
