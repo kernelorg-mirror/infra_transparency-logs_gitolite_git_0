@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 30 Jun 2020 14:50:02 -0000
-Message-Id: <160435954651.22617.18086777448365512697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Tue, 30 Jun 2020 14:57:03 -0000
+Message-Id: <160435954659.22617.1148249845052998459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/for-5.9/block
-    old: 42fdc5e49c2be97db112d410d07044e0e2c7d5bb
-    new: 973e466c9fe69de9479e58779e8562f3cb173931
-  - ref: refs/heads/for-next
-    old: 0fd626b8b89d6c1d45403eaec171276efdeac0c5
-    new: c698ae90fb5eb389f79bbed4cf4c8e7d945551d3
+  - ref: refs/heads/rwonce/lto
+    old: 30f3ffc219ab949a5777c710225398ba71dbb839
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rwonce/read-barrier-depends
+    old: cb0d1eb8128c2a17eb5fa9025fe07172c2bb7445
+    new: 951c94e85fd13dc919ba737acd43efd14e6a9181
