@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 30 Jun 2020 17:25:02 -0000
-Message-Id: <160435954856.22617.11667941246545198194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 30 Jun 2020 17:25:32 -0000
+Message-Id: <160435954867.22617.5917945046367030619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/irq/irqchip-5.9
-    old: 8ebf642f3d809b59f57d0d408189a2218294e269
-    new: c15c35a83c01fb25a995fbc4f58fe499f0493813
+  - ref: refs/heads/master
+    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
+    new: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
