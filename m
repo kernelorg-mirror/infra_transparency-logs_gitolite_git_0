@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Wed, 01 Jul 2020 04:12:38 -0000
-Message-Id: <160435957981.22617.6610413875804688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Wed, 01 Jul 2020 04:24:03 -0000
+Message-Id: <160435957991.22617.7950303025779431709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/cpufreq/arm/linux-next
-    old: c318ea261749e36c299f2e4696232625fc79635e
-    new: 450ba5ed2d6757cd9c134dc3959b5d7572454858
+  - ref: refs/heads/dev
+    old: 0e26000ed7deba8e45191e3fe6e7277f783870b7
+    new: 40498df2c08e5e3fe33aa8346be0840678b7fcba
