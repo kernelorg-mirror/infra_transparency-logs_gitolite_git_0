@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Wed, 01 Jul 2020 09:31:46 -0000
-Message-Id: <160435958310.22617.14404229761154651173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 01 Jul 2020 09:39:27 -0000
+Message-Id: <160435958317.22617.18440818772915676406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 6092acaeef364e0cc8457042f8ca755960296654
-    new: 116eb8a78aae0f4af7a59528b6eb92c49eef3261
+  - ref: refs/heads/arm-kasan-v11
+    old: 0000000000000000000000000000000000000000
+    new: d340349d76ad89d65531d4a012772a4a5e19bde1
