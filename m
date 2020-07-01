@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Wed, 01 Jul 2020 10:37:57 -0000
-Message-Id: <160435958366.22617.3588188716705452838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Wed, 01 Jul 2020 10:48:37 -0000
+Message-Id: <160435958376.22617.6812501925378274267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/master
-    old: a4ff5dcebf2f666aeff4d67d3a1fcffa076e736c
-    new: c3df00e36bd46770777b674b28bf83a52180c184
+  - ref: refs/heads/next
+    old: dacb12877d9222e0281b8391e3361fd4c7a7435a
+    new: 4c767ce48cf858971545164c4c53d028e6241c07
