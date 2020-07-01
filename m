@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 01 Jul 2020 09:56:56 -0000
-Message-Id: <160435958334.22617.4740723306399150103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Wed, 01 Jul 2020 10:05:57 -0000
+Message-Id: <160435958345.22617.15595486580893900356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 156b49024ab1ba0791ae5887f5035cd4323404ba
-    new: f1d8fe2e98d11788cabb2ad5c5becfcc95dd81a9
+  - ref: refs/tags/thunderbolt-fix-for-v5.8-rc4
+    old: 0000000000000000000000000000000000000000
+    new: d3b18d511b68b3e0021a69ed32e849bd9333cdc9
