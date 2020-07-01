@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Wed, 01 Jul 2020 07:57:18 -0000
-Message-Id: <160435958155.22617.14861052048870487181@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 01 Jul 2020 08:00:57 -0000
+Message-Id: <160435958163.22617.11537383570090038398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/notes/signatures/tar
-    old: fca7d269ad87f627f39d9f5f69e4587a306a3789
-    new: 16c4c4c9d37bc92d6d49d15d81ab7f50e502df07
+  - ref: refs/heads/x86/urgent
+    old: 009bce1df0bb5eb970b9eb98d963861f7fe353c7
+    new: cced0b24bb545bfe74fea96de84adc23c0146b05
