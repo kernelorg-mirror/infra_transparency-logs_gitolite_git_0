@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 01 Jul 2020 15:30:44 -0000
-Message-Id: <160435958810.22617.16738268827045242269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Wed, 01 Jul 2020 15:32:00 -0000
+Message-Id: <160435958817.22617.4624086201732596732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: e852c2c251ed9c23ae6e3efebc5ec49adb504207
-    new: 853eab68afc80f59f36bbdeb715e5c88c501e680
+  - ref: refs/heads/master
+    old: bba1dc0b55ac462d24ed1228ad49800c238cd6d7
+    new: 64f0013c073a0162a6bd31b33def10cb2b2fe6e0
