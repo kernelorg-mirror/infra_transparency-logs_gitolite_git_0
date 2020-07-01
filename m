@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Wed, 01 Jul 2020 11:23:10 -0000
-Message-Id: <160435958401.22617.15723534763759523378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Wed, 01 Jul 2020 11:29:57 -0000
+Message-Id: <160435958411.22617.17372480622000071864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/pretty
-    old: 272bc75024b4f08ca0c12bda1bc720e33d0791ae
-    new: 5631fdcea1bbe2bcb8c673ff0bb0fdc9fdc2875d
+  - ref: refs/heads/char-misc-next
+    old: 9ebcfadb0610322ac537dd7aa5d9cbc2b2894c68
+    new: ba2104c24aba1fa7e19d53f08c985526a6786d8b
