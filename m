@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 01 Jul 2020 17:16:55 -0000
-Message-Id: <160435958994.22617.12830916687425624288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 01 Jul 2020 17:31:09 -0000
+Message-Id: <160435959002.22617.9160411517619877467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 9ebcfadb0610322ac537dd7aa5d9cbc2b2894c68
-    new: 3022c6a1b4b76c40aab9dcdf5142c501f3d3ae8c
+  - ref: refs/heads/arm64-alt-branches
+    old: 0000000000000000000000000000000000000000
+    new: a44ec67e86993242260385b143c01e6ca06b674a
