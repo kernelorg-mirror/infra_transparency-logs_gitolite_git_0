@@ -1,31 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 01 Jul 2020 14:36:36 -0000
-Message-Id: <160435958763.22617.11138659035516367865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 01 Jul 2020 14:50:03 -0000
+Message-Id: <160435958770.22617.12429097186104751924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/v5.7.7
-    old: 0000000000000000000000000000000000000000
-    new: 6392191d249cac00300106a39995b78ec5eb436f
-  - ref: refs/tags/v5.4.50
-    old: 0000000000000000000000000000000000000000
-    new: a443e75892f469a7cff8f4f321a8fd0049217b9f
-  - ref: refs/tags/v4.19.131
-    old: 0000000000000000000000000000000000000000
-    new: ee7b33789401dc6792708f5be3a6a0598d91e8fe
-  - ref: refs/tags/v4.14.187
-    old: 0000000000000000000000000000000000000000
-    new: 6abc2b5fca619901d2e83f64b6eda0780c13d904
-  - ref: refs/tags/v4.9.229
-    old: 0000000000000000000000000000000000000000
-    new: 4f302902e7c557e17686b5bc43772510c82d224b
-  - ref: refs/tags/v4.4.229
-    old: 0000000000000000000000000000000000000000
-    new: 00afed07b2dc039bd42092de8a96d2942f5877b6
+  - ref: refs/heads/for-5.9/block
+    old: 5a6c35f9af416114588298aa7a90b15bbed15a41
+    new: 6e2fa4dd683a22a7697e7ff51dad499406094d28
+  - ref: refs/heads/for-next
+    old: 6823a8d01793e00f2c99dc710ea604655aaace87
+    new: 8d769aa6db3baed9ef3122f4f48a7732597e664f
