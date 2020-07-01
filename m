@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Wed, 01 Jul 2020 11:47:12 -0000
-Message-Id: <160435958432.22617.14290564683504870236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Wed, 01 Jul 2020 11:53:13 -0000
+Message-Id: <160435958439.22617.6379465858380981525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/gregkh
-    old: 9cf6ffae380061b16b2b4269d4f2e1a50aa2508a
-    new: d5039852e7b1ebc05c95e8f46feeedbee5b78f0e
+  - ref: refs/heads/android-3.18-preview
+    old: 3ed25d092507b3be51b5adfcda11b259407cf4ef
+    new: d8e43aa95672e1bae897da47e5ebb14e069971fb
