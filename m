@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 01 Jul 2020 13:30:06 -0000
-Message-Id: <160435958567.22617.11956859137642921553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 01 Jul 2020 13:41:30 -0000
+Message-Id: <160435958577.22617.5828638125850856350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/tty-testing
-    old: 6fd9fffb6ff54fdb19b57ecb927fe15e99b0b24d
-    new: 44c413d9a51752056d606bf6f312003ac1740fab
+  - ref: refs/heads/timers/disable-compat-vdso
+    old: 0000000000000000000000000000000000000000
+    new: e20a8c8dfecc8cb708cb395ca51fa61ce839d834
