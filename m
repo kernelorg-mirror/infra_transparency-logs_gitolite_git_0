@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Wed, 01 Jul 2020 09:31:16 -0000
-Message-Id: <160435958303.22617.2848397859077265632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 01 Jul 2020 09:31:46 -0000
+Message-Id: <160435958310.22617.14404229761154651173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: 857ca89711de3dbcc674d58a6d7d297ee0bd34e1
-    new: f9200a52eedfe96ae8d9cbf68a363f5409a46117
+  - ref: refs/heads/for-next
+    old: 6092acaeef364e0cc8457042f8ca755960296654
+    new: 116eb8a78aae0f4af7a59528b6eb92c49eef3261
