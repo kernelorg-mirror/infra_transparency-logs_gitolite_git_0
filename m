@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 01 Jul 2020 22:22:29 -0000
-Message-Id: <160435959394.22617.8108015431837541732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 01 Jul 2020 22:22:30 -0000
+Message-Id: <160435959402.22617.10084405033134520253@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 17bbf925c6f86be8c08bc473cb5327c173154596
-    new: 91f77560e4738a9ff090c87f594d771cee254a4e
+  - ref: refs/heads/for-linus
+    old: 509765d8be1a60ecc24383bc30e3f00de927c8cf
+    new: 1f0708a0bd063478376017920bf17ece512c672b
+  - ref: refs/heads/for-next
+    old: 97c08536881f55bc0946d03f7f69980ab6850a8a
+    new: 1c64a1287db6754a65282eceb97d6159f111cd9c
