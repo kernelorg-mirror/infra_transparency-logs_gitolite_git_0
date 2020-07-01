@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Wed, 01 Jul 2020 00:10:16 -0000
-Message-Id: <160435957560.22617.1588566065545714462@gitolite.kernel.org>
+Date: Wed, 01 Jul 2020 00:10:21 -0000
+Message-Id: <160435957567.22617.8902348459312405311@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/misc
 changes:
-  - ref: refs/heads/scratch-6323f13b4d927f52f339f7122676de0b0d1da3c3
+  - ref: refs/heads/scratch-c5477e966728f8e9d1434543d4ee677d515e1078
     old: 0000000000000000000000000000000000000000
-    new: 6323f13b4d927f52f339f7122676de0b0d1da3c3
+    new: c5477e966728f8e9d1434543d4ee677d515e1078
