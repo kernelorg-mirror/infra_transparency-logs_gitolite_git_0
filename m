@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
-Date: Wed, 01 Jul 2020 23:34:55 -0000
-Message-Id: <160435959531.22617.7713183158539610310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl-pkcs11-export
+Date: Wed, 01 Jul 2020 23:34:57 -0000
+Message-Id: <160435959537.22617.18398062667525150801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linkinjeon
-repo: pub/scm/linux/kernel/git/linkinjeon/exfat
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/openssl-pkcs11-export
 changes:
-  - ref: refs/heads/master
-    old: 9ebcfadb0610322ac537dd7aa5d9cbc2b2894c68
-    new: cd77006e01b3198c75fb7819b3d0ff89709539bb
+  - ref: refs/tags/v1.0.0
+    old: ae3f5283b3ca8658384c50d5661bdccd1c44ac36
+    new: 846d0f93ae8a376071ae5692eec64d951aa8a4ea
