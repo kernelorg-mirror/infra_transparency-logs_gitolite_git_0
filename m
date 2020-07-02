@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 02 Jul 2020 22:12:46 -0000
-Message-Id: <160435961157.22617.13175699874305435629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
+Date: Thu, 02 Jul 2020 22:16:39 -0000
+Message-Id: <160435961164.22617.12050269016915537358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: gerg
+repo: pub/scm/linux/kernel/git/gerg/m68knommu
 changes:
-  - ref: refs/tags/mlx5-fixes-2020-07-02
-    old: eb7c645bff11b17478bd23de47646c31707e88be
-    new: a8c03d167e4f6147f95b3cba276b09fbf2479d8c
+  - ref: refs/tags/m68knommu-for-v5.8-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 6a108f2972eac1477f0cb1696eca82da14beb09b
