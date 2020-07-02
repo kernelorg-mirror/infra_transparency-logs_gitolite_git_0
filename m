@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
-Date: Thu, 02 Jul 2020 13:05:09 -0000
-Message-Id: <160435960240.22617.4181269334925396293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 02 Jul 2020 13:15:09 -0000
+Message-Id: <160435960247.22617.5358639157822299742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jfern
-repo: pub/scm/linux/kernel/git/jfern/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/sched/coresched/prctl-v2-with-procfs-buggy
-    old: 0000000000000000000000000000000000000000
-    new: 8be83b2acf14b8e3f16c0484858f6fcf6be1eb5e
+  - ref: refs/heads/for-5.8
+    old: 1eb96c198aff13162de4857e19f9488d59c4acb1
+    new: 5aaec71d605426d5963e17a88d0d9db97ccd3345
