@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 02 Jul 2020 21:03:26 -0000
-Message-Id: <160435960997.22617.348934401023651755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Thu, 02 Jul 2020 21:03:36 -0000
+Message-Id: <160435961004.22617.1625910210526684514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/char-misc-next
-    old: 182486594a6101abe51629d22a585423ed94a2c8
-    new: 52f944ee5d39b6b93797480f9181d3d40ed0d07b
+  - ref: refs/heads/tty-next
+    old: 890814504eeb930c15a1e238c3fff7dfc238b8c9
+    new: 44c413d9a51752056d606bf6f312003ac1740fab
