@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Thu, 02 Jul 2020 19:25:47 -0000
-Message-Id: <160435960832.22617.960415081934214499@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Thu, 02 Jul 2020 19:32:00 -0000
+Message-Id: <160435960843.22617.9792131789778454360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/200GbE
-    old: 0000000000000000000000000000000000000000
-    new: e4b9a72d76a47c11677b4bb0dee24a1fb6efb3e9
+  - ref: refs/heads/working-selinuxns
+    old: 759d5737ef14c698aed119d58b3be2911ee95f71
+    new: 6153429ceb16bfc68aa2a698e54d2bd53d2785fc
