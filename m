@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 02 Jul 2020 11:43:17 -0000
-Message-Id: <160435960140.22617.7420792520492584837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Thu, 02 Jul 2020 11:49:37 -0000
+Message-Id: <160435960147.22617.7499838445750448529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/acpi-osl-mm
-    old: 0000000000000000000000000000000000000000
-    new: 41692e0c56ee5b7ba4b88cc8f790e989f0d58744
+  - ref: refs/heads/misc-next
+    old: b5569b04ea503d826ca36bc89ce3842661a52f56
+    new: 1425d575d4f0e2eba598f52b10d8f1b72c2faa55
