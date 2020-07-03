@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
-Date: Fri, 03 Jul 2020 06:46:38 -0000
-Message-Id: <160435961497.22617.7917373452592719540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Fri, 03 Jul 2020 07:22:38 -0000
+Message-Id: <160435961505.22617.5065229002986009470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linkinjeon
-repo: pub/scm/linux/kernel/git/linkinjeon/exfat
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/dev
-    old: 69a3c5e9036da407cca7402516e35471484fb336
-    new: b0d26c2a20af67ec364fbc2623115c98202cef7a
+  - ref: refs/heads/driver-core-next
+    old: 3022c6a1b4b76c40aab9dcdf5142c501f3d3ae8c
+    new: cad064f1bd5237481d15b72b481809e3f0907dd9
