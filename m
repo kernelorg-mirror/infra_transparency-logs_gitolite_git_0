@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 03 Jul 2020 16:52:46 -0000
-Message-Id: <160435962164.22617.6933954200907254386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Fri, 03 Jul 2020 17:00:09 -0000
+Message-Id: <160435962172.22617.12048665231622968586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-next/misc
-    old: 2a379716f3d76aebc5574155de247b547a0214cc
-    new: a1634a542f74309f843742fa849208bb26e279e4
+  - ref: refs/heads/x86/entry_fixes
+    old: 393810aedd6de02639fbdeecd0f105ef0750570f
+    new: 247fc67685263e0b673e1d7f808182d28ff80359
