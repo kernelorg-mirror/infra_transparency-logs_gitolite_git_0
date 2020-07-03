@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Fri, 03 Jul 2020 05:14:16 -0000
-Message-Id: <160435961448.22617.454195540241208655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/dmaengine
+Date: Fri, 03 Jul 2020 05:30:31 -0000
+Message-Id: <160435961454.22617.15070605540989353419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/dmaengine
 changes:
-  - ref: refs/heads/master
-    old: a3e844af8976dc7397f272eade1bb609050220eb
-    new: 876ac7186ba274c3992e026e4631936de74834ce
+  - ref: refs/heads/fixes
+    old: 5b78fac4b1ba731cf4177fdbc1e3a4661521bcd0
+    new: e3122822a74033ba8d6d9af855078f9ab741e33f
+  - ref: refs/heads/next
+    old: d12ea5591eddf625b7707c018b72e46e8674c3c2
+    new: 3592633e52d2b82a195ee27b0f6fbc977caedf21
