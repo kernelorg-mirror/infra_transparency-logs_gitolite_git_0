@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Fri, 03 Jul 2020 00:42:51 -0000
-Message-Id: <160435961313.22617.14304391737474758926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 03 Jul 2020 00:45:34 -0000
+Message-Id: <160435961324.22617.3335126086678838511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/lto-5.7-1
-    old: 8d7dc482c99ace495e9d8822793f3fc4cb89cd4f
-    new: c64c84bcfe433006bb3364373db8ce290b3ae756
+  - ref: refs/heads/hwmon
+    old: 8b97f9922211c44a739c5cbd9502ecbb9f17f6d1
+    new: 0d242479b3e6f7b5aebea3ef07b8a73c4f45b50c
