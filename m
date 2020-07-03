@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 03 Jul 2020 11:22:43 -0000
-Message-Id: <160435961755.22617.16111114165998490202@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Fri, 03 Jul 2020 11:35:20 -0000
+Message-Id: <160435961763.22617.9076030945889180857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
   - ref: refs/heads/master
-    old: 876ca59234a3df2775dc86acd556518bc9cdf10b
-    new: 588c8cf5b322d25c460447d6e4be9f08081e1ed2
-  - ref: refs/merge-requests/92/head
-    old: 82b6f199cca432d86f038a3264f6db15f3149eba
-    new: 588c8cf5b322d25c460447d6e4be9f08081e1ed2
-  - ref: refs/merge-requests/92/merge
-    old: 6a69f30e978b6b6ee0a17cd0da56169b76282f9a
-    new: 7c33bf2dc718c3171b4636e1b8164b1ae2311f52
+    old: b8fcc4d242c09d14b3e08581f253d59de858908a
+    new: 8fb78e6ea9c5adfacb479851834717894cebcc80
+  - ref: refs/heads/next
+    old: 93580ed92e86d98f1546801d098aa51811d4be3a
+    new: a98d016e408ad2c329e16a60ec10c9d40e0252fb
+  - ref: refs/heads/renesas-arm-defconfig-for-v5.9
+    old: 6e9ca57e32f29172f02452baed7e2bccfb2c54fd
+    new: 1d21a0a32f93e24711b13af493ac5fe728a7be1f
