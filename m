@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Fri, 03 Jul 2020 20:41:43 -0000
-Message-Id: <160435962418.22617.2114405526700845163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 03 Jul 2020 21:11:07 -0000
+Message-Id: <160435962428.22617.10196064153924243298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/testing/fallthrough
-    old: 3f40698528ef85a84ae7bcd885daadf5b541e692
-    new: 3ff61dd9d9a0d66bdc726b28f1773c89341d2b8c
+  - ref: refs/heads/master
+    old: cdd3bb54332f82295ed90cd0c09c78cd0c0ee822
+    new: 7fec3ce50a5d3fc54de9c0e9d43682ea9320b199
