@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 03 Jul 2020 09:01:06 -0000
-Message-Id: <160435961637.22617.1021462979716436467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Fri, 03 Jul 2020 09:02:03 -0000
+Message-Id: <160435961644.22617.5129292550513763521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/devfreq-testing-timer
-    old: f79cd1df7417b96f86ca17cb6e75420a105bd432
-    new: 54d345cdc9feb7f3490de36638d4fd5791c4e458
+  - ref: refs/heads/char-misc-testing
+    old: 52f944ee5d39b6b93797480f9181d3d40ed0d07b
+    new: 7aca462b133300c16213e214bb96e516f1f2784e
