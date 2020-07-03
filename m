@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 03 Jul 2020 03:29:59 -0000
-Message-Id: <160435961374.22617.16918026519635256864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Fri, 03 Jul 2020 04:01:30 -0000
+Message-Id: <160435961384.22617.10720026273215886819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 811d7e375d08312dba23f3b6bf7e58ec14aa5dcb
-    new: 046cc3dd9a2507b8e111714807ab8bf15ea5bb70
+  - ref: refs/tags/mkp-scsi-fixes
+    old: df03ef086f677afdda488bfffa4896c286f4729c
+    new: 663c7999f89a0be2e8d1d4d7ba5c487adf71fd3b
