@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Fri, 03 Jul 2020 04:01:48 -0000
-Message-Id: <160435961429.22617.9344448931318532566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 03 Jul 2020 04:05:31 -0000
+Message-Id: <160435961435.22617.8269392190545721082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/for-next
-    old: e7019c95c40daf8e8a9fa1d5f36eabce2eb8ef6b
-    new: 86f2da1112ccf744ad9068b1d5d9843faf8ddee6
+  - ref: refs/tags/mlx5-updates-2020-07-02
+    old: 0000000000000000000000000000000000000000
+    new: 9a6568d902cd3314b4389cb916eae1cb5e64f9e8
