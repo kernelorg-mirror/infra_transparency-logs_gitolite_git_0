@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 04 Jul 2020 10:47:19 -0000
-Message-Id: <160435962774.22617.6419447705424197030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Sat, 04 Jul 2020 12:12:41 -0000
+Message-Id: <160435962782.22617.17641063473068892498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/kvm-arm64/el2-obj-v4
-    old: 0000000000000000000000000000000000000000
-    new: 8d4aa58b2fe339a1f202b4039b684bc01eb1c68b
+  - ref: refs/heads/for-greg/5.7-6
+    old: 9e32d2faa96a2d46745c57579278fd2482ada13c
+    new: db81fc8177367f845cb7a8475eb75e9126fe3828
