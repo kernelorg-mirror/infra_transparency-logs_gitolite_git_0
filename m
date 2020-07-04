@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sat, 04 Jul 2020 21:56:32 -0000
-Message-Id: <160435963096.22617.11841529562716014990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Sat, 04 Jul 2020 22:04:33 -0000
+Message-Id: <160435963107.22617.13410052276742667987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/master
-    old: b0d754ef35041f921a1a03319b570fdfac9a027e
-    new: 418e787e54a638eb2bf09212a323d920229ee5ef
+  - ref: refs/heads/mediatek-drm-fixes
+    old: dee70f754d1c45cd4e6e79ac0020e464a6dc7ca0
+    new: e9052927941d393b4bed6f295da763172b7829f0
