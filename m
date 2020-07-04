@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sat, 04 Jul 2020 16:30:05 -0000
-Message-Id: <160435962981.22617.11611984560407969314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 04 Jul 2020 16:40:19 -0000
+Message-Id: <160435962992.22617.11200059810065721034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/queue-4.4
-    old: e2a3e26207b9f0dca0bc88e40e9f05efad7a1228
-    new: 71c50f31eec27477c97287aa5a068c04e921be6b
+  - ref: refs/heads/dev.2020.07.02a
+    old: 0000000000000000000000000000000000000000
+    new: 9e4ad971bf0a551b3922c94eda1f361be04dcde2
