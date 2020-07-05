@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
-Date: Sun, 05 Jul 2020 00:11:52 -0000
-Message-Id: <160435963205.22617.8386225216021636192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sun, 05 Jul 2020 00:14:13 -0000
+Message-Id: <160435963215.22617.650225876627417358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chunkuang.hu
-repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/mediatek-drm-next
-    old: 2dd8075d21857b838f8223879f4b845e4a171fd4
-    new: a9d9fea74be285a2885d8f3395042cc4dde27e6a
+  - ref: refs/heads/rcu/next
+    old: e8a2cb2717be343c9837318c28a4a87e4083a4e1
+    new: 856cb917f3b3edc8f81cfdff77fb2cad0c631376
