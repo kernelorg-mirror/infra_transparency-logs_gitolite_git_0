@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 05 Jul 2020 18:16:04 -0000
-Message-Id: <160435963789.22617.1675092165819069354@gitolite.kernel.org>
+Date: Sun, 05 Jul 2020 18:16:23 -0000
+Message-Id: <160435963798.22617.924574114764539444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: maz
 repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/kvm-arm64/misc-5.9
-    old: 2da3ffa6e840b9f8fc65a71326c43b716992861d
-    new: 731532176716e2775a5d21115bb9c5c61e0cb704
+  - ref: refs/heads/kvm-arm64/next-5.9
+    old: 03791437c418a4927e633636a947ff02832d250f
+    new: 498368ca49422060fdaa583eae1d7a1cb70e48c7
