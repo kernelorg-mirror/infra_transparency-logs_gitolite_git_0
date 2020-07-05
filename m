@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Sun, 05 Jul 2020 21:14:09 -0000
-Message-Id: <160435963935.22617.9356513799491919064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sun, 05 Jul 2020 21:50:02 -0000
+Message-Id: <160435963946.22617.12650272086069387506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/cap/v0.2.38
-    old: 0000000000000000000000000000000000000000
-    new: 776f4d1bab76ca2f5fb555cf23ebc2fabc650d6a
-  - ref: refs/tags/libcap-2.38
-    old: 0000000000000000000000000000000000000000
-    new: 4d16cd4c57cd177c60798f73bf33d104d263ee58
-  - ref: refs/tags/libcap-korg-2.38
-    old: 0000000000000000000000000000000000000000
-    new: 4119d8a362aac3ce7679c3bb13d96207a8128923
-  - ref: refs/tags/psx/v0.2.38
-    old: 0000000000000000000000000000000000000000
-    new: 49c2e23c0e212dfa3eb9295563b6f559f6673898
+  - ref: refs/heads/for-5.9/io_uring
+    old: 29d4bdd3e43d45096957c4ed76e560bcf577ece2
+    new: 8b3656af2a37dc538d21e144a5a94bacae05e9f1
+  - ref: refs/heads/for-next
+    old: 96c9fd19348d499b216469d7883afc4a92c190f5
+    new: 593c0f3c162cb279c874db7e6398db480ac5bfb2
+  - ref: refs/heads/master
+    old: cdd3bb54332f82295ed90cd0c09c78cd0c0ee822
+    new: bb5a93aaf25261321db0c499cde7da6ee9d8b164
