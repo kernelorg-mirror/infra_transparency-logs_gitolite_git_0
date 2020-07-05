@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Sun, 05 Jul 2020 23:10:32 -0000
-Message-Id: <160435964050.22617.9680044181146738536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Sun, 05 Jul 2020 23:42:18 -0000
+Message-Id: <160435964057.22617.6331580676541989978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: mkubecek
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/heads/pending-fixes
-    old: 29dbc0a7c3d1bbca1424f6d85c204ae71b9f10a1
-    new: 661b0ff064b6304266aada06d6e6489392410f86
+  - ref: refs/heads/next
+    old: 0000000000000000000000000000000000000000
+    new: 72b68b8626f0208e2ccf14fedca6d54d483ae7bb
