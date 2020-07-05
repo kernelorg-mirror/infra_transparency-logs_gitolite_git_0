@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 05 Jul 2020 14:35:01 -0000
-Message-Id: <160435963474.22617.6447388998018179334@gitolite.kernel.org>
+Date: Sun, 05 Jul 2020 14:37:29 -0000
+Message-Id: <160435963485.22617.6808794479949363593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: chao
 repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/erofs
-    old: e765aed5306794f0fd7691e480a9067d65eda7d4
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/dev-test
+    old: a98864bfd8d13f4a03ebc4335756df727efc42cf
+    new: 4bb18efed79c4aaa3e2bbb3af0374744ab0a2b7b
