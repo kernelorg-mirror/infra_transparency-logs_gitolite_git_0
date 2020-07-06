@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 06 Jul 2020 10:06:06 -0000
-Message-Id: <160435964468.22617.7171481041272327764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
+Date: Mon, 06 Jul 2020 10:11:27 -0000
+Message-Id: <160435964479.22617.2148867483472679967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/devel
 changes:
-  - ref: refs/heads/master
-    old: b3bb3f58beee12a158d922063208c93d74819f5c
-    new: 34fa7604493225fe4b249c8d24164098c2b22bb3
+  - ref: refs/heads/kvm
+    old: 0000000000000000000000000000000000000000
+    new: d7d7aa7cdcda59b53f97b9dffcc01bde96110313
