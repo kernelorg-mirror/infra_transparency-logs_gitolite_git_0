@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 06 Jul 2020 16:42:51 -0000
-Message-Id: <160435965098.22617.15336080558380420637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 06 Jul 2020 16:43:00 -0000
+Message-Id: <160435965107.22617.6922364509470119132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 8b2b6bf381524b9561e0d37d5a913fe9128669ae
-    new: be777184e60c6a60788c91aaf1ed0f5be8441689
+  - ref: refs/tags/scmi-updates-5.8
+    old: 4076786f88e1c3948734f8e86e12e6ce2fe6df38
+    new: 0000000000000000000000000000000000000000
