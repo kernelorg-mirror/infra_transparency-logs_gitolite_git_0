@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Mon, 06 Jul 2020 10:12:24 -0000
-Message-Id: <160435964490.22617.7403626826167236817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 06 Jul 2020 10:27:14 -0000
+Message-Id: <160435964500.22617.10738603261779640843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/usb-next
-    old: 0580baa46ef67069217bfeabd511ea036e58c1c0
-    new: c7614ff9b73a1e6fb2b1b51396da132ed22fecdb
+  - ref: refs/heads/kvm-arm64/fixes-5.8-3
+    old: 0000000000000000000000000000000000000000
+    new: e86a688bce9e2c77087c797504dd3dc97d688a62
