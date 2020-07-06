@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 06 Jul 2020 13:02:43 -0000
-Message-Id: <160435964705.22617.1182268611718745741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+Date: Mon, 06 Jul 2020 13:05:28 -0000
+Message-Id: <160435964712.22617.11416156834308928146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: d55b8eb8876f400791e3465d9bcb4bee09a2a2b8
-    new: 20f359cb236b0e18bfc8ccc12df3bbf7eac1b453
+  - ref: refs/heads/lr/gud2
+    old: 0000000000000000000000000000000000000000
+    new: 75356f96f309fa604cf41ee477b812cc24d06603
