@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 06 Jul 2020 16:05:43 -0000
-Message-Id: <160435965065.22617.6866648518705793204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 06 Jul 2020 16:23:20 -0000
+Message-Id: <160435965071.22617.10013755967080365268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/v5.8-rc4-dts
+  - ref: refs/tags/soc-attr-updates-5.9
     old: 0000000000000000000000000000000000000000
-    new: 72747c375446136a82e01e4f09a1e071bc47087b
+    new: cbfe9f5d7d70b96cf71217352438a6e2e8c31334
