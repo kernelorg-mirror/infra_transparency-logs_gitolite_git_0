@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Mon, 06 Jul 2020 20:31:27 -0000
-Message-Id: <160435965706.22617.8847359942450636600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 06 Jul 2020 20:33:01 -0000
+Message-Id: <160435965717.22617.2859385594616406550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: 7a6498ebcdc0fde4613a20ae405481d49166e8bb
-    new: d47a72152097d7be7cfc453d205196c0aa976c33
+  - ref: refs/heads/fixes
+    old: 377ff83083c953dd58c5a030b3c9b5b85d8cc727
+    new: 0b78c9e8c19b57bf2081cd432841c7fe3f800633
