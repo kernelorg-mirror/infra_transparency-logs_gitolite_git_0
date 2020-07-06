@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 06 Jul 2020 07:49:39 -0000
-Message-Id: <160435964290.22617.4556115366729273877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Mon, 06 Jul 2020 08:09:01 -0000
+Message-Id: <160435964297.22617.3445474477973933429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: f1d8fe2e98d11788cabb2ad5c5becfcc95dd81a9
-    new: d55b8eb8876f400791e3465d9bcb4bee09a2a2b8
+  - ref: refs/heads/master
+    old: 8fb78e6ea9c5adfacb479851834717894cebcc80
+    new: d3c689b3bb330d9b69bb346701ef697a2d662ba8
