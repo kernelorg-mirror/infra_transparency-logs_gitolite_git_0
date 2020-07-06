@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 06 Jul 2020 16:43:13 -0000
-Message-Id: <160435965117.22617.18159058497175191851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Mon, 06 Jul 2020 16:46:21 -0000
+Message-Id: <160435965127.22617.1180691614754002205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/tags/juno-fix-5.8
-    old: 4dc9e1b29035e6faba1bb8f6ebd67cf65188568c
+  - ref: refs/heads/resfs/heads/master
+    old: 887ed53a58d8ad11d19b059df0200e16d6aab9ee
     new: 0000000000000000000000000000000000000000
