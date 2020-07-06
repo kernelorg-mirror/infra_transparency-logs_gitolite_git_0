@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 06 Jul 2020 16:23:20 -0000
-Message-Id: <160435965071.22617.10013755967080365268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/xfstests-dev
+Date: Mon, 06 Jul 2020 16:24:26 -0000
+Message-Id: <160435965079.22617.15356999435852979507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/xfstests-dev
 changes:
-  - ref: refs/tags/soc-attr-updates-5.9
-    old: 0000000000000000000000000000000000000000
-    new: cbfe9f5d7d70b96cf71217352438a6e2e8c31334
+  - ref: refs/heads/fixes
+    old: 7c6c77d779229f8e624adce9b885dc7d815bd1d5
+    new: dc13fceaa8cd3041fbcb4d8bb0e06f24d983e43c
