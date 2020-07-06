@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 06 Jul 2020 01:18:31 -0000
-Message-Id: <160435964083.22617.13451398295510305180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Mon, 06 Jul 2020 01:23:47 -0000
+Message-Id: <160435964094.22617.10292906794075386965@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/testing
-    old: c5950ccc340181d94414c80287a167d956faa55a
-    new: c8fae659b7d3c83c67c67703efc22ee2b3d86d4b
+  - ref: refs/heads/for-next/kspp
+    old: 619e8c5cbd811b29b80233c81b96e797299b55a2
+    new: f8aafdbdfc58f67d90863a1854684e6161efe599
