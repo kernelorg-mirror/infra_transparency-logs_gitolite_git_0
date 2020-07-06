@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Mon, 06 Jul 2020 20:23:08 -0000
-Message-Id: <160435965685.22617.18100763587317067861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Mon, 06 Jul 2020 20:24:47 -0000
+Message-Id: <160435965695.22617.17104300172369693812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/master
-    old: 9e06e8596bc87cad9dd18869a1b1b42132170dd9
-    new: 7a6498ebcdc0fde4613a20ae405481d49166e8bb
+  - ref: refs/heads/next
+    old: 367042eb2569ec2afc1a32fe97a48b53e3745e9d
+    new: 3153aa73f1a5eda24eec08901ed162e674c97543
