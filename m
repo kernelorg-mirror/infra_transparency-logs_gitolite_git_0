@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 07 Jul 2020 17:02:41 -0000
-Message-Id: <160435967508.22617.17567262741729576667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 07 Jul 2020 17:39:41 -0000
+Message-Id: <160435967517.22617.6661966277552479684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/next
-    old: 866f99750e0013385eb9f886f4377ea6f153989f
-    new: 00dc864fea01b3136bfddb4fa74f7b1a7607a0f9
+  - ref: refs/heads/master
+    old: 8c8278a5b1a81e099ba883d8a0f9e3df9bdb1a74
+    new: d47a72152097d7be7cfc453d205196c0aa976c33
