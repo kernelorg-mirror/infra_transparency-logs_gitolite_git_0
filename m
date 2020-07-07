@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/git/git
-Date: Tue, 07 Jul 2020 23:13:31 -0000
-Message-Id: <160435968449.22617.17598293276080997886@gitolite.kernel.org>
+Date: Tue, 07 Jul 2020 23:19:36 -0000
+Message-Id: <160435968460.22617.15630685672196698892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: junio
 repo: pub/scm/git/git
 changes:
   - ref: refs/heads/seen
-    old: ac41b70a12300c0c92ea86b6f3a9304750b7c492
-    new: c7542982de31e06a11ca3328640b5616bee860e1
+    old: c7542982de31e06a11ca3328640b5616bee860e1
+    new: c24c689e59273f2a34d84084e5609e4c1c48fd56
