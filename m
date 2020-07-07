@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Tue, 07 Jul 2020 19:05:41 -0000
-Message-Id: <160435968029.22617.3774666166943613403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Tue, 07 Jul 2020 19:11:30 -0000
+Message-Id: <160435968038.22617.13992571334418611497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: mraynal
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/heads/testing
-    old: c8fae659b7d3c83c67c67703efc22ee2b3d86d4b
-    new: a167eb57954075acaf08b91db6f2ca0609463b32
+  - ref: refs/tags/mtd/fixes-for-5.8-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 7785b6932183b9c49961c520604ed5c5d7268ab0
