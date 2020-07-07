@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Tue, 07 Jul 2020 06:47:29 -0000
-Message-Id: <160435966133.22617.14016562695496125912@gitolite.kernel.org>
+Date: Tue, 07 Jul 2020 06:51:22 -0000
+Message-Id: <160435966141.22617.11274749326598930349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: krzk
 repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
   - ref: refs/heads/for-next
-    old: 20861c746625f5f560b8745e887550065e9c0f82
-    new: 6f084ab097443247cec345165482bc9493a299f4
-  - ref: refs/heads/next/dt64
-    old: 114c9604a59de6f9bbd75964582b6550d314956a
-    new: 229134cc51d739bc99264ee14b7a783d479ce205
+    old: 6f084ab097443247cec345165482bc9493a299f4
+    new: 9ee19d6a833ef07a4e33035dee875b6363a80871
+  - ref: refs/heads/next/dt
+    old: 01ff9ff323665c7a4aa13972a337291bf2d8d24b
+    new: f2ab263105c4f897ca482ae2e9a1ad560ca742d4
