@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Tue, 07 Jul 2020 12:49:51 -0000
-Message-Id: <160435966620.22617.3567824731428443531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 07 Jul 2020 12:50:54 -0000
+Message-Id: <160435966627.22617.12986768709848623706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/xfs/misc
-    old: ea56aef4eb2436cfdbf76fc459d79718374d3960
-    new: 5947254c32a114b49513394fd418c906e0066e35
+  - ref: refs/heads/for-5.9
+    old: 083986c24b38317c958612c5a7d3f270ae708b32
+    new: 318b8a09f295cbf86fd504bcff3769b1fc4a936b
