@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Tue, 07 Jul 2020 18:56:41 -0000
-Message-Id: <160435967967.22617.13341556690393544101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Tue, 07 Jul 2020 18:59:49 -0000
+Message-Id: <160435967976.22617.7534168111285663989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mraynal
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/nand/next
-    old: 91e81150d38842b58133ce1a5d70c88e8f1cf7c1
-    new: d2e639d6ad60fc164b75462bcdf8a43331116fd8
+  - ref: refs/heads/crypto-pending
+    old: eaa5c4058333f55cd92a9f7b16479018ca0b1ae1
+    new: ba708c566bce20c704c20919567d4117eba05c9a
