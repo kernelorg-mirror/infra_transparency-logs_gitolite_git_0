@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Tue, 07 Jul 2020 16:08:24 -0000
-Message-Id: <160435967339.22617.16431129389296395022@gitolite.kernel.org>
+Date: Tue, 07 Jul 2020 16:08:52 -0000
+Message-Id: <160435967346.22617.7414210085541632525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,48 +11,6 @@ service: git-receive-pack
 user: snitzer
 repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/dm-5.8
-    old: d35bd764e6899a7bea71958f08d16cea5bfa1919
-    new: 85067747cf9888249fa11fa49ef75af5192d3988
-  - ref: refs/tags/block-5.8-2020-06-11
-    old: 0000000000000000000000000000000000000000
-    new: 34eee13c3be8cdbe55ff97bf1ac13bf66b512b31
-  - ref: refs/tags/block-5.8-2020-06-19
-    old: 0000000000000000000000000000000000000000
-    new: c726b12056ff2f44d481aafcce78b51260715513
-  - ref: refs/tags/block-5.8-2020-06-26
-    old: 0000000000000000000000000000000000000000
-    new: 87a53f1649851782ea0868dbb3bafb006f78653a
-  - ref: refs/tags/block-5.8-2020-07-01
-    old: 0000000000000000000000000000000000000000
-    new: 9fcbfd9b9a74b06a21e57badcf3eaeba61bbd96d
-  - ref: refs/tags/block-5.8-2020-07-05
-    old: 0000000000000000000000000000000000000000
-    new: c5e339847b3b5aff09ea537c5fc1171906ace1c2
-  - ref: refs/tags/io_uring-5.8-2020-06-11
-    old: 0000000000000000000000000000000000000000
-    new: 482e0ba2dc308dadf515d8b1336f0e6a5266cc3e
-  - ref: refs/tags/io_uring-5.8-2020-06-19
-    old: 0000000000000000000000000000000000000000
-    new: d53f4da79627a16933a57df5a95cf9d4c4b1aedb
-  - ref: refs/tags/io_uring-5.8-2020-06-26
-    old: 0000000000000000000000000000000000000000
-    new: be3248ff68fe581d990d61b6ba4294e576eb71e8
-  - ref: refs/tags/io_uring-5.8-2020-07-01
-    old: 0000000000000000000000000000000000000000
-    new: 04064a972352c84fe69d98822dd816432ba58433
-  - ref: refs/tags/io_uring-5.8-2020-07-05
-    old: 0000000000000000000000000000000000000000
-    new: 98ddcf556501b1fb6371b596ff77aada62e31990
-  - ref: refs/tags/libata-5.8-2020-06-19
-    old: 0000000000000000000000000000000000000000
-    new: 3c83210834e51ea0ebc731b640f199c4b4dae260
-  - ref: refs/tags/v5.8-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 770e1f41c77abae9307e63a70739ba1904b85044
-  - ref: refs/tags/v5.8-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b47cc0b6f2e3c7bb58280670e8fe4b250066c8a1
-  - ref: refs/tags/v5.8-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5d6c002b4f4bf2220e1bbf297571062c4deff969
+  - ref: refs/heads/dm-5.9
+    old: 4e670f43081c81bb1a5fbddb024c750ecd57ddb5
+    new: 70b7868abbfe5c3a5bea1da0db0d46d14f525554
