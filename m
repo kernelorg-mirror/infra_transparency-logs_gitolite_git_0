@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
-Date: Tue, 07 Jul 2020 18:04:44 -0000
-Message-Id: <160435967590.22617.328662057613415504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 07 Jul 2020 18:05:38 -0000
+Message-Id: <160435967597.22617.8700286944468431742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/fs/fscrypt/fscrypt
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
+  - ref: refs/heads/for-linus
+    old: 93b9de223c0135db495c25334e66cb669bef13e2
+    new: 17d51429da722cd8fc77a365a112f008abf4f8b3
   - ref: refs/heads/master
-    old: e3b1078bedd323df343894a27eb3b3c34944dfd1
-    new: 38dff4e50c122690f4c61bbb82717a4005b2fb70
+    old: deae576455bbeb84a3a86bc359d322d66dfc841c
+    new: 08a6caaed8c12a158e88c0e0e1369203f9cff020
+  - ref: refs/heads/next
+    old: deae576455bbeb84a3a86bc359d322d66dfc841c
+    new: 08a6caaed8c12a158e88c0e0e1369203f9cff020
