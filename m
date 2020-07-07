@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 07 Jul 2020 12:52:37 -0000
-Message-Id: <160435966641.22617.15629895155643950957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Tue, 07 Jul 2020 13:14:57 -0000
+Message-Id: <160435966649.22617.14376581405886297150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 1a4cd1ba8d7144d162a086ca70696df2531b46cb
-    new: 8c6da560722f24384b42a050355e309ab6553a01
+  - ref: refs/heads/for-5.8-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 0465337c5599bbe360cdcff452992a1a6b7ed2d4
