@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/librseq/librseq
-Date: Tue, 07 Jul 2020 16:30:01 -0000
-Message-Id: <160435967411.22617.1823286546275090850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/b4/b4
+Date: Tue, 07 Jul 2020 16:30:42 -0000
+Message-Id: <160435967423.22617.17883981573116128702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/libs/librseq/librseq
+user: mricon
+repo: pub/scm/utils/b4/b4
 changes:
   - ref: refs/heads/master
-    old: da5633b496c50a2c95b70a8d75ad21f261c79707
-    new: b848736ef16a9b62807b9036512fb125254aa5c2
+    old: 46c29287b1284e3d5de32107dbfca752fd40c8ed
+    new: 852e334191af5b6bc6825424acc5cfed3891272d
