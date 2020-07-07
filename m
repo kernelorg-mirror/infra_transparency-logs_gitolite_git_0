@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/librseq/librseq
-Date: Tue, 07 Jul 2020 16:48:11 -0000
-Message-Id: <160435967460.22617.745736065531738000@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
+Date: Tue, 07 Jul 2020 16:52:50 -0000
+Message-Id: <160435967470.22617.17988234263974704384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/libs/librseq/librseq
+user: gustavoars
+repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
-  - ref: refs/heads/master
-    old: b848736ef16a9b62807b9036512fb125254aa5c2
-    new: 5714f08dd91e91eef83f621bb92a6173a19deba5
+  - ref: refs/heads/testing/fallthrough
+    old: 223c0b78ef538863e0dc66402ae10b9ea3f5cd49
+    new: 546ab25146146d28acfeb5f5a5cb0946757e6c80
