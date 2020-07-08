@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 08 Jul 2020 23:02:05 -0000
-Message-Id: <160435970763.22617.4754904392772688727@gitolite.kernel.org>
+Date: Wed, 08 Jul 2020 23:04:46 -0000
+Message-Id: <160435970771.22617.10885071232315041807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/fix/modules/exposure/bin
-    old: de7910fa6cdf0528affc89210add22462c5d5509
-    new: 2c79583927bb8154ecaa45a67dde97661d895ecd
+  - ref: refs/heads/for-next/kspp
+    old: 8cba5915d84f425366daa447f4127bfdaba07750
+    new: 26b1a643bdf66721ad4bf71cfb9235c184be8288
