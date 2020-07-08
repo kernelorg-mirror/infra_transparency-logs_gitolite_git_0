@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 08 Jul 2020 21:17:37 -0000
-Message-Id: <160435970447.22617.260423349720897233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/librseq/librseq
+Date: Wed, 08 Jul 2020 21:18:02 -0000
+Message-Id: <160435970463.22617.12080197781023838139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: mdesnoyers
+repo: pub/scm/libs/librseq/librseq
 changes:
   - ref: refs/heads/master
-    old: a20362a144512c83ca533f8fe5b86db1f9bc32f0
-    new: 3ec6f74dc95cef929081be90855a104e11130150
+    old: a799a7badafb73153f80310fc46b3d5ab8f3c753
+    new: 31b44ba22a06cf066a8e3fb8fdade2413a784352
