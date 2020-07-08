@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 08 Jul 2020 18:27:31 -0000
-Message-Id: <160435969992.22617.16966986760708810902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Wed, 08 Jul 2020 18:30:49 -0000
+Message-Id: <160435970005.22617.8647326146467339448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 97d916b6a8dcf2470415e68e6cef5000a5cee8e9
-    new: d88c192d8c466e0d004f451091c409aa87c5ca89
+  - ref: refs/heads/ceph-fscache-iter-experimental
+    old: a39dc55a03ee60bceef875689f3a09b844561ac1
+    new: 618afd0ec506a2e5966f7a160cafc6f93917e3fe
