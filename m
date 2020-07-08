@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Wed, 08 Jul 2020 23:08:50 -0000
-Message-Id: <160435970797.22617.16084233123136492392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 08 Jul 2020 23:29:10 -0000
+Message-Id: <160435970808.22617.14870430946801127842@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/pending-fixes
-    old: 1432f824c2db44ef35b26caa9f81dd05211a75fc
-    new: f11279e61036eebd990b3511aa83bf339ee97ea8
+  - ref: refs/heads/master
+    old: 70824d7b5a317479b0fde2486c234763dc2a558c
+    new: 0fdc3b3ed62566828174e7035e42bd6afedc9469
