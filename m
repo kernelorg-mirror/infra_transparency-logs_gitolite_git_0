@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 08 Jul 2020 15:19:28 -0000
-Message-Id: <160435969485.22617.17059692916209298284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
+Date: Wed, 08 Jul 2020 15:44:53 -0000
+Message-Id: <160435969498.22617.17868131385846595453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: ebiggers
+repo: pub/scm/fs/fscrypt/fscrypt
 changes:
-  - ref: refs/heads/master
-    old: bfe91da29bfad9941d5d703d45e29f0812a20724
-    new: dcde237b9b0eb1d19306e6f48c0a4e058907619f
+  - ref: refs/tags/fscrypt-casefold-v12
+    old: 0000000000000000000000000000000000000000
+    new: b11410d6d818454b250c18cebcdbef3adba7b6ef
