@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 08 Jul 2020 01:41:28 -0000
-Message-Id: <160435968550.22617.1501923243204758176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
+Date: Wed, 08 Jul 2020 01:46:20 -0000
+Message-Id: <160435968561.22617.4671098642155772472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: ebiggers
+repo: pub/scm/fs/fscrypt/fscrypt
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 2439654a019dbbae9e3d204588ecadb39cf2cb0c
-    new: f56beec0e46b26bf053b93d857dc9ec343738bf8
+  - ref: refs/tags/fscrypt-casefold-v10
+    old: 0000000000000000000000000000000000000000
+    new: 8c1a510791c86738b4853c74d69742593b172408
