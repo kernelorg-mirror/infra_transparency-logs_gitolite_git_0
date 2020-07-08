@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 08 Jul 2020 16:47:38 -0000
-Message-Id: <160435969742.22617.16982089091367284085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 08 Jul 2020 16:48:45 -0000
+Message-Id: <160435969754.22617.9102561280203617009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/testing
-    old: a167eb57954075acaf08b91db6f2ca0609463b32
-    new: a44a01d6a1e99bb5e3e54c3f077ed77e23a70fb0
+  - ref: refs/heads/master
+    old: ae8eb80d877649f73ebe3acd9b8cef96d981f1ec
+    new: d0c014111e1923e48147262407593cd0359ae35f
