@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Wed, 08 Jul 2020 22:24:07 -0000
-Message-Id: <160435970644.22617.16438868656874920645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Wed, 08 Jul 2020 22:24:26 -0000
+Message-Id: <160435970656.22617.11270640182603560885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/next
-    old: 9fc54012d7aec4b23f2042dc37b26738f3e68942
-    new: 68df2ed54487679f815d61b750d3bcf733ffd79e
+  - ref: refs/heads/master
+    old: e80a07b244dd6726094da73d58537c131cc0b1a6
+    new: 66846b7d058bbb6e2954b8b84d6480024e72a777
