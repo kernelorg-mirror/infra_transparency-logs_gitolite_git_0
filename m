@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Wed, 08 Jul 2020 16:49:24 -0000
-Message-Id: <160435969766.22617.9831510039194056994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-5.2.y
+Date: Wed, 08 Jul 2020 16:50:36 -0000
+Message-Id: <160435969776.22617.3265069931316270150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux-5.2.y
 changes:
-  - ref: refs/heads/master
-    old: d0c014111e1923e48147262407593cd0359ae35f
-    new: aeeb321a72d0b84c0fe5008dc7c49f0707582ca0
+  - ref: refs/heads/linux-5.2.y
+    old: 9393bf7191ef89f5c90cf88f264b7d57eedf5d2a
+    new: fee9452834cbb706b0ba6b7cbc5405b72eab2155
+  - ref: refs/tags/v5.2.47
+    old: 0000000000000000000000000000000000000000
+    new: 7f65494d0f2da65cfec49785568f711327569484
