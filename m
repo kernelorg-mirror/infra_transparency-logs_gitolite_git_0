@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Wed, 08 Jul 2020 16:35:14 -0000
-Message-Id: <160435969634.22617.4310399981123234506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 08 Jul 2020 16:38:01 -0000
+Message-Id: <160435969646.22617.12271772281301004863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/next
-    old: 65d96351b135c2a694814520a6031f3721020ba9
-    new: 2c3d8dfecedd7f5e24e09730a992b59b1c6f956e
+  - ref: refs/heads/for-5.9
+    old: 318b8a09f295cbf86fd504bcff3769b1fc4a936b
+    new: a7c15187b391d7fe9903903475a94e5cd5b796d6
