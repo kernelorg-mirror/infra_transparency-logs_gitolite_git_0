@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 08 Jul 2020 13:45:58 -0000
-Message-Id: <160435969356.22617.10557035143735563433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 08 Jul 2020 14:23:40 -0000
+Message-Id: <160435969364.22617.7499390244261951076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/for-linux-next
-    old: a8037facf96d4f456e9848d85374e0e89c4cc31a
-    new: 7461a993d8c88ebcd66014f4ec9c1a617f952b70
+  - ref: refs/heads/for-next
+    old: 74f806a17d8431d2e9d902a7c29d65bb52537e80
+    new: 64d933dc4cb6215bd78c22bef4860a9b47e9618b
+  - ref: refs/heads/v5.9-clk/next
+    old: 0a7f99aad259d223ce69c03e792c7e2bfcf8c2c6
+    new: 465931e70881476a210d44705102ef8b6ee6cdb0
