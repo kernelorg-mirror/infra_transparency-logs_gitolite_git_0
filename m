@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/librseq/librseq
-Date: Wed, 08 Jul 2020 20:50:33 -0000
-Message-Id: <160435970405.22617.8592268233804368102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 08 Jul 2020 21:16:08 -0000
+Message-Id: <160435970419.22617.6706618049076982529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/libs/librseq/librseq
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
   - ref: refs/heads/master
-    old: 5714f08dd91e91eef83f621bb92a6173a19deba5
-    new: a799a7badafb73153f80310fc46b3d5ab8f3c753
+    old: 93165ecbe1d0298bdaa9ddc4b4e4ff01831dc6c9
+    new: e80a07b244dd6726094da73d58537c131cc0b1a6
