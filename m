@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
-Date: Wed, 08 Jul 2020 16:45:20 -0000
-Message-Id: <160435969730.22617.12345563303116535185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Wed, 08 Jul 2020 16:47:38 -0000
+Message-Id: <160435969742.22617.16982089091367284085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: ebiggers
-repo: pub/scm/fs/fscrypt/fscrypt
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/inline-encryption
-    old: a43f9ef03aa346a72ea2d7a000be302e807e22ac
-    new: d937b006c542b79e6ca998488d041b15ec47df3b
+  - ref: refs/heads/testing
+    old: a167eb57954075acaf08b91db6f2ca0609463b32
+    new: a44a01d6a1e99bb5e3e54c3f077ed77e23a70fb0
