@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
-Date: Thu, 09 Jul 2020 05:43:15 -0000
-Message-Id: <160435970962.22617.16389245773078878708@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 09 Jul 2020 06:15:13 -0000
+Message-Id: <160435970973.22617.7759275492513428705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 293d6710c49db4928c1f35d196f3006104a12ce2
-    new: 59e9f7918960bfe91e8cf117e9935e672db3d393
+  - ref: refs/heads/devfreq-testing-timer
+    old: b4f1c69d6a525ae99f777b96ea5f46f9d3c620f0
+    new: 0afa56ac6f38b2a218a40d80c6d84967acd754ac
