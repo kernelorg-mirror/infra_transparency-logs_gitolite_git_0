@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 09 Jul 2020 16:18:02 -0000
-Message-Id: <160435972164.22617.6496046066436429349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 09 Jul 2020 16:18:07 -0000
+Message-Id: <160435972175.22617.15325513485694343188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 2fb94e36b6833332057043699d3338228f6e1e2b
-    new: 2136bcf835417779368cdd9acbd060b812d56063
-  - ref: refs/heads/xfs-5.9-merge
-    old: 2fb94e36b6833332057043699d3338228f6e1e2b
-    new: 2136bcf835417779368cdd9acbd060b812d56063
-  - ref: refs/tags/xfs-5.9-merge-3
-    old: 0000000000000000000000000000000000000000
-    new: 937701f01107a64550333f981a3fbf94004d8e79
+  - ref: refs/heads/master
+    old: e80a07b244dd6726094da73d58537c131cc0b1a6
+    new: 66846b7d058bbb6e2954b8b84d6480024e72a777
