@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Thu, 09 Jul 2020 19:38:23 -0000
-Message-Id: <160435972698.22617.2481724928734695075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Thu, 09 Jul 2020 19:42:30 -0000
+Message-Id: <160435972709.22617.1515270638355136172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/generic-devmem
-    old: 8ce3f8eb1244021045d749934cebcaa352fff5cd
-    new: 30023aab90588aa9c32239d7163639ace8b6b848
+  - ref: refs/heads/for-next
+    old: 04535dad73d54425812567498a8dea882c36a5bd
+    new: 34072ee2abd55c40615c10e38644151f2d35aa7c
