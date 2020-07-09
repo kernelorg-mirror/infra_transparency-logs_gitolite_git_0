@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Thu, 09 Jul 2020 23:08:27 -0000
-Message-Id: <160435973010.22617.3240980476032182552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Thu, 09 Jul 2020 23:09:26 -0000
+Message-Id: <160435973018.22617.11332428336899156757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/pending-fixes
-    old: f11279e61036eebd990b3511aa83bf339ee97ea8
-    new: 228d84f5d4f9ba5452fbb21e2c6fbad98bc2d94c
+  - ref: refs/heads/next
+    old: 237389e3015e0f4ceac7cf00c70a59746150561d
+    new: 54b27f9287a7b3dfc85549f01fc9d292c92c68b9
