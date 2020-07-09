@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Thu, 09 Jul 2020 06:26:17 -0000
-Message-Id: <160435970990.22617.1358145114689072634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Thu, 09 Jul 2020 06:33:13 -0000
+Message-Id: <160435971002.22617.10923448740279706146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
   - ref: refs/heads/master
-    old: c45e8bccecaf633480d378daff11e122dfd5e96d
-    new: 0bddd227f3dc55975e2b8dfa7fc6f959b062a2c7
+    old: d005fbb855d3b5660d62ee5a6bd2d99c13ff8cf3
+    new: eadede5f936276e93e62834ffbe1550d305e0921
