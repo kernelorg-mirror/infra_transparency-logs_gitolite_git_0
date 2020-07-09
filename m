@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 09 Jul 2020 07:32:52 -0000
-Message-Id: <160435971111.22617.15993567544907522919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krisman/unicode
+Date: Thu, 09 Jul 2020 07:34:32 -0000
+Message-Id: <160435971119.22617.348297488656453507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: krisman
+repo: pub/scm/linux/kernel/git/krisman/unicode
 changes:
-  - ref: refs/heads/for-next/scmi
-    old: 2a3dd29cd558176610c7c9872804465a079b1c8e
-    new: 760cad1135d76dcde2af6009825e55a6e2f7e85d
+  - ref: refs/tags/unicode-next-v5.9
+    old: 0000000000000000000000000000000000000000
+    new: 48b6ff1e472d3004262e42af4984d5ba2cb8f3a8
