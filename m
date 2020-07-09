@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 09 Jul 2020 13:34:20 -0000
-Message-Id: <160435971805.22617.2492103229377604938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 09 Jul 2020 13:47:47 -0000
+Message-Id: <160435971812.22617.5832554305807824091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: heiko
-repo: pub/scm/linux/kernel/git/s390/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/fixes
-    old: 075ebfe19fa3fa8838d2afdde5e87c86b7953b1e
-    new: 68f50f61ea91f24e1b35f5cf718f49fc02c09aee
+  - ref: refs/heads/master
+    old: 10a0a9cbc567cd4d70e43b5d15f3764b7d21dbc2
+    new: 1f4009146a06bdea8bd9eb9f6daaa55f05621416
