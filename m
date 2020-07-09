@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Thu, 09 Jul 2020 08:00:18 -0000
-Message-Id: <160435971474.22617.10062681365225360714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 09 Jul 2020 08:13:06 -0000
+Message-Id: <160435971482.22617.12394466704936943892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/urgent
-    old: 2dafaab7a2e12fcd96562071c634f484cf6a5cf2
-    new: 769e0fe1171e95d90ea5a2d6d0b2bdc7d5d2e7b2
+  - ref: refs/heads/master
+    old: ff89765a8f57be4225437c0dbed93444ae65d53e
+    new: 10a0a9cbc567cd4d70e43b5d15f3764b7d21dbc2
