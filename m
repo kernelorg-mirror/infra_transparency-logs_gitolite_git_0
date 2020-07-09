@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Thu, 09 Jul 2020 19:48:39 -0000
-Message-Id: <160435972726.22617.2621489899072041139@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Thu, 09 Jul 2020 19:52:02 -0000
+Message-Id: <160435972734.22617.174207426104587223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/master
-    old: 5ca670e58dc4452b8f47158f0e1238d7d756e8b0
-    new: 034508c4396919d915b14ee736d7cbdb79d6c307
+  - ref: refs/heads/generic-devmem
+    old: 30023aab90588aa9c32239d7163639ace8b6b848
+    new: 88d66c8a7e5f9f35adb888b220729899295fbbfd
