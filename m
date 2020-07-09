@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 08 Jul 2020 23:56:34 -0000
-Message-Id: <160435970859.22617.4590716616320313740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Thu, 09 Jul 2020 00:23:24 -0000
+Message-Id: <160435970869.22617.2807539335467408026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
   - ref: refs/heads/next
-    old: b3809f4674cea6e2f5db8a478a39b85851690c7d
-    new: 1f7cf947f884096deafc5ac95f98ef43116f733a
+    old: 2c3d8dfecedd7f5e24e09730a992b59b1c6f956e
+    new: 237389e3015e0f4ceac7cf00c70a59746150561d
