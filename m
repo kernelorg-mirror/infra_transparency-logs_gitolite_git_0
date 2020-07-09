@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 09 Jul 2020 10:53:06 -0000
-Message-Id: <160435971653.22617.10932742747337238446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Thu, 09 Jul 2020 10:57:18 -0000
+Message-Id: <160435971664.22617.6767678853172285971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/for-next/scmi
-    old: 760cad1135d76dcde2af6009825e55a6e2f7e85d
-    new: 8e296b530272c0787d20090b3120028628cafd0b
+  - ref: refs/heads/testing
+    old: 428d2459cceb77357b81c242ca22462a6a904817
+    new: da9bbf0598c9e66b8a46ceabaa6172596795acf2
