@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 09 Jul 2020 14:31:35 -0000
-Message-Id: <160435971900.22617.2729996725834919259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 09 Jul 2020 14:47:58 -0000
+Message-Id: <160435971911.22617.14709648260776813351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,44 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/v4.14.187
-    old: 0000000000000000000000000000000000000000
-    new: 5badcb069ca903efa6d813c42a7a8b2d284b7f5b
-  - ref: refs/tags/v4.14.188
-    old: 0000000000000000000000000000000000000000
-    new: 7883192f1ef98610e079b1aa3aa17e7a6ef55653
-  - ref: refs/tags/v4.19.131
-    old: 0000000000000000000000000000000000000000
-    new: a399059bfde270a3a7500f43d265805c980502f6
-  - ref: refs/tags/v4.19.132
-    old: 0000000000000000000000000000000000000000
-    new: 56f4c9482ccee12c05645da849858abde1473c16
-  - ref: refs/tags/v4.4.229
-    old: 0000000000000000000000000000000000000000
-    new: c17d20891be887af4af2cafb510fae331f6a137f
-  - ref: refs/tags/v4.4.230
-    old: 0000000000000000000000000000000000000000
-    new: b6626adf8886a506905ce9392f6d1d9d3154fb4e
-  - ref: refs/tags/v4.9.229
-    old: 0000000000000000000000000000000000000000
-    new: 5d0860733f50a871ed2e33fd85d4f974d12e3cbb
-  - ref: refs/tags/v4.9.230
-    old: 0000000000000000000000000000000000000000
-    new: 18d01340562c6ce0ad58817d445bad4a795037b0
-  - ref: refs/tags/v5.4.50
-    old: 0000000000000000000000000000000000000000
-    new: 68d4f24164ee76524074128a1f33fa25bf187dbe
-  - ref: refs/tags/v5.4.51
-    old: 0000000000000000000000000000000000000000
-    new: 572d45755f49ef3caf00660d327cb5da9ee33f55
-  - ref: refs/tags/v5.7.7
-    old: 0000000000000000000000000000000000000000
-    new: 4e5819b853828d21f7495ee4e525baefd9e8749f
-  - ref: refs/tags/v5.7.8
-    old: 0000000000000000000000000000000000000000
-    new: 8d1537ebe271cbba7514fd5e0093d107f94c7e95
-  - ref: refs/tags/v5.8-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5d6c002b4f4bf2220e1bbf297571062c4deff969
+  - ref: refs/heads/usb-testing
+    old: acf916c2aae81f7f009c5a53ce7fb54ec41e4c10
+    new: 66f84901b0a70c4436e31c1a2359a862a2177fb8
