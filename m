@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 09 Jul 2020 12:41:54 -0000
-Message-Id: <160435971755.22617.9894257826491064941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Thu, 09 Jul 2020 12:50:29 -0000
+Message-Id: <160435971766.22617.14297843479218790891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: f11f53b70513497509e8c085cc5889018f68a7c5
-    new: 9d981feccfcf0782dbb65652bab5c757dd562dc6
+  - ref: refs/heads/master
+    old: 57c8aa43b9f272c382c253573c82be5cb68fe22d
+    new: 3d2df84548ed88dc3344392d4e5afb8884d05360
+  - ref: refs/heads/ux500
+    old: 0000000000000000000000000000000000000000
+    new: 3cfa435c69f43be12c333744f3af29e167b554f3
+  - ref: refs/remotes/github/master
+    old: 0000000000000000000000000000000000000000
+    new: 08c70fc3a239475122e20b7a21dfae4c264c24f7
