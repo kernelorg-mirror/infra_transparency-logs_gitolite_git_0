@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 09 Jul 2020 06:16:37 -0000
-Message-Id: <160435970983.22617.607811264227069161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
+Date: Thu, 09 Jul 2020 06:26:17 -0000
+Message-Id: <160435970990.22617.1358145114689072634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: hare
+repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
-  - ref: refs/heads/for_next
-    old: a68f93d90fbb3eac7e2ab545f0d79bc4f2eb511b
-    new: 75be15e3691f64fd08db61e2b8342e587ccd0669
+  - ref: refs/heads/master
+    old: c45e8bccecaf633480d378daff11e122dfd5e96d
+    new: 0bddd227f3dc55975e2b8dfa7fc6f959b062a2c7
