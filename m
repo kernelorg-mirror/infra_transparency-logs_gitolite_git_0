@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 09 Jul 2020 15:35:39 -0000
-Message-Id: <160435972077.22617.28733378622482275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 09 Jul 2020 15:38:14 -0000
+Message-Id: <160435972084.22617.16487464365215139683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/scmi_integ
-    old: 878ac2be84455ffa8a6403add69efa6df01bf65a
-    new: 5e0e6edbd7a217e34360fccee06886fe5da4412d
+  - ref: refs/heads/fixes
+    old: c7e4dd5d84fc8718976e2da395524ec6f4c7f93b
+    new: e094fd346021b820f37188aaa6b502c7490ab5b5
