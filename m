@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 10 Jul 2020 08:39:25 -0000
-Message-Id: <160435973590.22617.3620254396207951793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Fri, 10 Jul 2020 08:46:12 -0000
+Message-Id: <160435973597.22617.14540158889708382619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/tags/fixes-for-v5.8-rc3
+  - ref: refs/tags/uniphier-dt-v5.9
     old: 0000000000000000000000000000000000000000
-    new: c069e4b06e06d9e56a962af87fb75794397364b0
+    new: 5bbf4c6b324b251c0f06ba4311701e0699cbe26f
+  - ref: refs/tags/uniphier-dt64-v5.9
+    old: 0000000000000000000000000000000000000000
+    new: 636064f4efa4ad95e960e055c142303bc6e0833f
