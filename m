@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Fri, 10 Jul 2020 08:22:41 -0000
-Message-Id: <160435973557.22617.6135709833917426954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 10 Jul 2020 08:31:22 -0000
+Message-Id: <160435973564.22617.5370530671013913116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/pidfd
-    old: 9976b4476aa8633edeaba664fb9a2d30a6bc4656
-    new: 10c1bb604415e31ed345216779ccf9eead89da4b
+  - ref: refs/heads/master
+    old: ef330736f1ce2b810b1bc69b37ff2f156a8436e2
+    new: 36c11afd20ec86326ea5a5015ece98d023b2cf86
