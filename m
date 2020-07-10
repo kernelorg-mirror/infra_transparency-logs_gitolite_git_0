@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
-Date: Fri, 10 Jul 2020 07:14:22 -0000
-Message-Id: <160435973395.22617.13231375157987451057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Fri, 10 Jul 2020 07:20:04 -0000
+Message-Id: <160435973406.22617.16016804593885927561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/printk/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/printk-rework
-    old: 625d3449788f85569096780592549d0340e9c0c7
-    new: 896fbe20b4e2333fb55cc9b9b783ebcc49eee7c7
+  - ref: refs/heads/devfreq-next
+    old: 761ce740376bd7ab3582a51233550557a5dbbf2a
+    new: ba9e78b08a3f7d7bde5fbef1093657cf89fb94cf
