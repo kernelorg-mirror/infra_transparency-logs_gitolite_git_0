@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Fri, 10 Jul 2020 07:59:22 -0000
-Message-Id: <160435973496.22617.15447315609777205948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Fri, 10 Jul 2020 08:06:58 -0000
+Message-Id: <160435973503.22617.2817233383145188930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/next
-    old: 1c28f95467f33b48d7f1106d7fbeb270233fa0b5
-    new: b13099a4dea69f74bf93c4923d08d12afe3cda95
+  - ref: refs/heads/dt
+    old: c60a5cee6ef88a6ae5aff58f30bc2028674a7efd
+    new: 3b18d1e8481b0a9ee6779f984a39636eb4990b4a
