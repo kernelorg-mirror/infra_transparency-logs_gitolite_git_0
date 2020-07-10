@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Fri, 10 Jul 2020 02:58:21 -0000
-Message-Id: <160435973187.22617.7329678970795321755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Fri, 10 Jul 2020 03:17:13 -0000
+Message-Id: <160435973195.22617.15631496493036711783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/dev
-    old: d03cab6c93d634fe746f55302bbcd28a9eb545a7
-    new: 31acef041716cd718b793dcd7c498c7e0522f67a
+  - ref: refs/heads/fixes
+    old: 9ebcfadb0610322ac537dd7aa5d9cbc2b2894c68
+    new: 70ee5731a40b1f07f151e52c3c4ed27d70d4f9fe
