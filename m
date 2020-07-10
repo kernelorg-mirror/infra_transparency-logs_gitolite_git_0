@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 10 Jul 2020 16:28:40 -0000
-Message-Id: <160435974337.22617.11599095370082386909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Fri, 10 Jul 2020 16:32:36 -0000
+Message-Id: <160435974344.22617.14575183410451622650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/dev-queue
-    old: 25d959ee14d7980e627247c1806cf694e506e3ba
-    new: d5f6a01e4d026aa1005ca74eb703b7c8a33fd561
+  - ref: refs/tags/linux-kselftest-fixes-5.8-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 9e80596cd510b0d259ba44e0b6721ecd6034d4d0
