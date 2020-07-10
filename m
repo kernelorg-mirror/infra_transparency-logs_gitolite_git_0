@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Fri, 10 Jul 2020 15:06:59 -0000
-Message-Id: <160435974128.22617.2103778701679334970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Fri, 10 Jul 2020 15:17:01 -0000
+Message-Id: <160435974140.22617.7214795424720169590@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/asoc-5.9
-    old: 03824376465bb6ce99c7436178767faefadbf035
-    new: 1c62ec5f1a0f9330c251433e6290e9441c7326b9
+  - ref: refs/heads/for-5.9
+    old: 31cf2c3b6f47a90ac0f96899da891a6d710e832b
+    new: c916d6ef53aa6cf0187d33dfab51a2917d4117b7
