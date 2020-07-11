@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Sat, 11 Jul 2020 20:31:48 -0000
-Message-Id: <160435975411.22617.17475241486469577990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Sat, 11 Jul 2020 20:46:03 -0000
+Message-Id: <160435975422.22617.1082263909779963120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/for-next
-    old: 04d2b1ac88e94574429a62839bc0e982cebb854c
-    new: 929f6a183839a4c4aabb38a61e02fe32239e6b59
+  - ref: refs/heads/bpf/d_path
+    old: add984c43d6b1d07670d397623a3ec9e678fd5e0
+    new: 40509cf0d5e2821302fe42b02fa1cffc500fbd65
