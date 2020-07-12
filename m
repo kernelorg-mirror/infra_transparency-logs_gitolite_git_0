@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/morgan/libcap
-Date: Sun, 12 Jul 2020 00:44:05 -0000
-Message-Id: <160435975470.22617.6322102657045299709@gitolite.kernel.org>
+Date: Sun, 12 Jul 2020 00:44:17 -0000
+Message-Id: <160435975477.22617.1209287650131675308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,45 @@ service: git-receive-pack
 user: morgan
 repo: pub/scm/linux/kernel/git/morgan/libcap
 changes:
-  - ref: refs/heads/master
-    old: 6499c6abb90a67519c94442d061928bda9aed15a
-    new: 7434c4e7ef45823df4907d03ad0965db8d058486
+  - ref: refs/tags/cap/v0.2.37
+    old: 0000000000000000000000000000000000000000
+    new: 6499c6abb90a67519c94442d061928bda9aed15a
+  - ref: refs/tags/cap/v0.2.38
+    old: 0000000000000000000000000000000000000000
+    new: 776f4d1bab76ca2f5fb555cf23ebc2fabc650d6a
+  - ref: refs/tags/cap/v0.2.39
+    old: 0000000000000000000000000000000000000000
+    new: 8f6c8ac0ff8cd27bc49db49f8f2365769672cef1
+  - ref: refs/tags/libcap-2.37
+    old: 0000000000000000000000000000000000000000
+    new: dcfa7f1b6a0529a2240d64e552cc6e01f850cc13
+  - ref: refs/tags/libcap-2.38
+    old: 0000000000000000000000000000000000000000
+    new: 4d16cd4c57cd177c60798f73bf33d104d263ee58
+  - ref: refs/tags/libcap-2.39
+    old: 0000000000000000000000000000000000000000
+    new: 1b7c9ceb1fbfcc9ebe906cf05ce2c66b00a56b94
+  - ref: refs/tags/libcap-korg-2.37
+    old: 0000000000000000000000000000000000000000
+    new: 46617107694dc4462b02ded5cf077bb0974e385a
+  - ref: refs/tags/libcap-korg-2.38
+    old: 0000000000000000000000000000000000000000
+    new: 4119d8a362aac3ce7679c3bb13d96207a8128923
+  - ref: refs/tags/libcap-korg-2.39
+    old: 0000000000000000000000000000000000000000
+    new: 1ee6d9370b22868d196d2cd803f2da92afff772a
+  - ref: refs/tags/psx/v0.2.37
+    old: 0000000000000000000000000000000000000000
+    new: 6499c6abb90a67519c94442d061928bda9aed15a
+  - ref: refs/tags/psx/v0.2.38
+    old: 0000000000000000000000000000000000000000
+    new: 49c2e23c0e212dfa3eb9295563b6f559f6673898
+  - ref: refs/tags/psx/v0.2.39
+    old: 0000000000000000000000000000000000000000
+    new: 4780b2180d84987134d30957800d43cc6057dd81
+  - ref: refs/tags/v0.2.37
+    old: 0000000000000000000000000000000000000000
+    new: add5e4c13a14f494c3f7845770b55177010b4ac3
+  - ref: refs/tags/v0.2.39
+    old: 0000000000000000000000000000000000000000
+    new: 502ac9be9fd5453c7f7768e4c97beefb7c6b61b1
