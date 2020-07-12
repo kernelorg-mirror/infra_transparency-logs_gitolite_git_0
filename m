@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Sun, 12 Jul 2020 00:43:54 -0000
-Message-Id: <160435975461.22617.4439397241853042373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/morgan/libcap
+Date: Sun, 12 Jul 2020 00:44:05 -0000
+Message-Id: <160435975470.22617.6322102657045299709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: morgan
-repo: pub/scm/libs/libcap/libcap
+repo: pub/scm/linux/kernel/git/morgan/libcap
 changes:
   - ref: refs/heads/master
-    old: a83d142eca3f5852fa36ebebc7f9351b90ba26d3
+    old: 6499c6abb90a67519c94442d061928bda9aed15a
     new: 7434c4e7ef45823df4907d03ad0965db8d058486
