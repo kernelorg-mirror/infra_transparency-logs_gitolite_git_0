@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Mon, 13 Jul 2020 16:13:10 -0000
-Message-Id: <160435977043.22617.533464073564120703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 13 Jul 2020 16:16:27 -0000
+Message-Id: <160435977050.22617.8388172686036158029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/fscache-iter
-    old: e800497b86a4638085b1fae7b7f0c7683e82e786
-    new: ff12b5a05bd6984ad83e762f702cb655222bad74
+  - ref: refs/heads/master
+    old: d290e72ab69ec80f4c5cf3ecc05b113b8b11ea79
+    new: f48a48d8c31416dd6c530e91275eab866e9d514a
