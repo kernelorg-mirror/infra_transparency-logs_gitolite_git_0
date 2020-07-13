@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Mon, 13 Jul 2020 23:05:28 -0000
-Message-Id: <160435977764.22617.6659241006097702072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
+Date: Mon, 13 Jul 2020 23:09:48 -0000
+Message-Id: <160435977773.22617.8554765798046683625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: linkinjeon
+repo: pub/scm/linux/kernel/git/linkinjeon/exfat
 changes:
-  - ref: refs/heads/fixes
-    old: 70ee5731a40b1f07f151e52c3c4ed27d70d4f9fe
-    new: 11ba468877bb23f28956a35e896356252d63c983
+  - ref: refs/heads/dev
+    old: 4a08c5ce7fc2bddf10b7701be167b0fb00845f19
+    new: c996a9f76420bbc524569457d1c7b3c065c15cba
