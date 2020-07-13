@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
-Date: Mon, 13 Jul 2020 16:00:59 -0000
-Message-Id: <160435977021.22617.3080522200551855147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 13 Jul 2020 16:01:18 -0000
+Message-Id: <160435977029.22617.17680024961011045001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: 483ca5265080479c6504dba5592299042b7e2132
-    new: 5d0af84f1896a65422235a866c8faf05546bde21
-  - ref: refs/tags/v5.2.49
+  - ref: refs/tags/scmi-updates-5.9
     old: 0000000000000000000000000000000000000000
-    new: 5d0af84f1896a65422235a866c8faf05546bde21
+    new: ce91bd1ed00bc63a9ceb762238faabb0737fc592
