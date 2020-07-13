@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Mon, 13 Jul 2020 12:45:45 -0000
-Message-Id: <160435976654.22617.12382046550081272356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Mon, 13 Jul 2020 12:51:53 -0000
+Message-Id: <160435976661.22617.4376415161891138255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/arm64-stacktrace
-    old: 0000000000000000000000000000000000000000
-    new: 8a5e7509c5047050fd13445a7160d50e056d4674
+  - ref: refs/heads/arm/fixes
+    old: 42d3f7e8da1bc55e3109f612c519c945f6587194
+    new: 5516b2c942dcc87905e6a6d343644fb97ab71dec
