@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Mon, 13 Jul 2020 11:52:47 -0000
-Message-Id: <160435976596.22617.5165937745220118347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Mon, 13 Jul 2020 11:53:47 -0000
+Message-Id: <160435976603.22617.4004856249063923660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/master
-    old: b1497fc6576d422fd67102bcc0ed3481582caaf7
-    new: 3d3a06f720856cb897a8541951edd0b8f6f54a98
+  - ref: refs/heads/imx/dt64
+    old: 66dfd9593b88284382f5af12a6f9b1095f7ecbe7
+    new: ac887041c8eb54aabed9755d968c257252e068e3
