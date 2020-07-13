@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse-dev
-Date: Mon, 13 Jul 2020 22:52:54 -0000
-Message-Id: <160435977753.22617.1915269966796773997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Mon, 13 Jul 2020 23:05:28 -0000
+Message-Id: <160435977764.22617.6659241006097702072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse-dev
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/arch
-    old: 0000000000000000000000000000000000000000
-    new: d2947a933574da18bab1ef7b7534199f44cf9e98
+  - ref: refs/heads/fixes
+    old: 70ee5731a40b1f07f151e52c3c4ed27d70d4f9fe
+    new: 11ba468877bb23f28956a35e896356252d63c983
