@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 13 Jul 2020 07:06:32 -0000
-Message-Id: <160435976243.22617.13670938338192657251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 13 Jul 2020 08:00:19 -0000
+Message-Id: <160435976252.22617.225687600313530185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/devel
-    old: e4f74f5fb075a62633d61d8deb0bdd22aa3952d8
-    new: c483940d9c2c153ce8196c840d37e64362969300
-  - ref: refs/heads/master
-    old: 4a21185cda0fbb860580eeeb4f1a70a9cda332a4
-    new: 11ba468877bb23f28956a35e896356252d63c983
-  - ref: refs/heads/next_master
-    old: 36e3135df4d426612fc77db26a312c2531108603
-    new: d31958b30ea3b7b6e522d6bf449427748ad45822
+  - ref: refs/heads/kbuild
+    old: 501e8a82fe30b10c5b87a72d10b85c482659e50b
+    new: 7c4d50d4973b40c53ef6c592b41b0473127e6762
