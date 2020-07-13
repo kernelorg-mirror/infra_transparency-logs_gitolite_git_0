@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Mon, 13 Jul 2020 15:44:26 -0000
-Message-Id: <160435976962.22617.13209654309565690001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 13 Jul 2020 15:47:55 -0000
+Message-Id: <160435976969.22617.18382374701666932327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/pci/xilinx
-    old: 655fc01c187c48c69a9dd172464da3200634ebfe
-    new: e5672b8109a964eab96f8d5bc98c82df2b54dd2c
+  - ref: refs/heads/dm-5.9
+    old: 2bdeb5ad76979d073d7866d12c96ab46576aca68
+    new: 02622abba2dad8357ea94d174c62de67a2a35bea
