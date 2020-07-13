@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Mon, 13 Jul 2020 10:23:18 -0000
-Message-Id: <160435976520.22617.3546667827708808540@gitolite.kernel.org>
+Date: Mon, 13 Jul 2020 10:23:35 -0000
+Message-Id: <160435976527.22617.16802972002031505600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/for-kbuild-bot/current-stable
-    old: 0db8d4bd38e640bf442ee849e898b3beda5121a8
-    new: 05800d541504f36a893a061ae11ee95ede802ca0
-  - ref: refs/heads/for-kbuild-bot/prepare-release
-    old: 0db8d4bd38e640bf442ee849e898b3beda5121a8
-    new: 05800d541504f36a893a061ae11ee95ede802ca0
-  - ref: refs/heads/linux-5.6.y-rt-rebase
-    old: 0db8d4bd38e640bf442ee849e898b3beda5121a8
-    new: 05800d541504f36a893a061ae11ee95ede802ca0
+  - ref: refs/tags/v5.6.19
+    old: 0000000000000000000000000000000000000000
+    new: 2bf00fe28d48ced4c0621ec412e6455b1e3f9f0c
+  - ref: refs/tags/v5.6.19-rt11-patches
+    old: 0000000000000000000000000000000000000000
+    new: ffac0cb939396926a5d73fc122459cdae37485e1
+  - ref: refs/tags/v5.6.19-rt11-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 132202d69908c9569df0ea42628744cb7ac7c895
