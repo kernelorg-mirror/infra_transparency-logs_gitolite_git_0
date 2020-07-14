@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Tue, 14 Jul 2020 01:49:27 -0000
-Message-Id: <160435978157.22617.15257330408422757457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Tue, 14 Jul 2020 02:33:14 -0000
+Message-Id: <160435978167.22617.10120704337223165045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/exynos-drm-fixes
-    old: 38794a5465b752118098e36cf95c59083f9f1f88
-    new: 137d8b3a5c857443f30d180757ba9f0a8ada5782
+  - ref: refs/heads/master
+    old: ae095f0130a0c9780ad8ff560a9106a206179412
+    new: dc22ad68b94c8dfb7ad2da96be946508fc50b059
