@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 14 Jul 2020 08:21:31 -0000
-Message-Id: <160435978386.22617.6542316999376511888@gitolite.kernel.org>
+Date: Tue, 14 Jul 2020 08:24:31 -0000
+Message-Id: <160435978394.22617.12909451738228767173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,20 +12,20 @@ user: bot-stable-queue
 repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
   - ref: refs/heads/queue/4.14
-    old: 0f6edb06ece77b2f311584a1b0bc01643c292a72
-    new: fea1150cbd9b18b9bc40796b17601dc03f2dad0c
+    old: fea1150cbd9b18b9bc40796b17601dc03f2dad0c
+    new: 2df34d94deba3f50f2fd9d2957011ea8cb2ad44c
   - ref: refs/heads/queue/4.19
-    old: c95ef2f429b09dd12a69b160c173f7173b8cc394
-    new: d27c822bfe38728f573296d2928c7b767b2516e8
+    old: d27c822bfe38728f573296d2928c7b767b2516e8
+    new: b5cd2220ffadff2813dd9d1eac77cd943f6af174
   - ref: refs/heads/queue/4.4
-    old: ffeedfe7fd1d93e4f07d3e56811f0c67f5d0c284
-    new: 15dc1c98d0239b50b9e97d74bbfedc3e64d46325
+    old: 15dc1c98d0239b50b9e97d74bbfedc3e64d46325
+    new: 2729c02d57ae915d4923eb5a16e8b964f6825884
   - ref: refs/heads/queue/4.9
-    old: 271c6a0b656ca4192447282c6583d21c82273500
-    new: aecd18d11cf0b2e788c22beed1484a596707db07
+    old: aecd18d11cf0b2e788c22beed1484a596707db07
+    new: a86360ecab6e9624238acb87b6e30b09c61277e8
   - ref: refs/heads/queue/5.4
-    old: 2ae1806417222348359078dae9946350eb4f98fc
-    new: 2473a5ba93e45a3ff3c7d1aa295089988ce8ef9f
+    old: 2473a5ba93e45a3ff3c7d1aa295089988ce8ef9f
+    new: 7fb63c48eb7663a6d9180d870928d94edc5ada49
   - ref: refs/heads/queue/5.7
-    old: d1708f595fe7c22a7b304ad8d3e5df8ce0bc2b6c
-    new: 30b284a3aabfd25c606f9c44932a2c75528b99ad
+    old: 30b284a3aabfd25c606f9c44932a2c75528b99ad
+    new: 2d0246161c04513ed6bb0f0e2c315cce1909db8e
