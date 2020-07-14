@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Tue, 14 Jul 2020 09:46:53 -0000
-Message-Id: <160435978468.22617.12501932722970509274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Tue, 14 Jul 2020 09:52:23 -0000
+Message-Id: <160435978480.22617.15844149270482156287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/testing
-    old: 55a48c7ec75ad8a1f4e39d271e2b5aee21150f65
-    new: 8b404f46dd6ab845d0fa794679329d4089281ccb
+  - ref: refs/heads/master
+    old: f555abfe2923076315e55c275677cb42e91497c5
+    new: b424808115cb0141da851082d84ede20caa2215c
