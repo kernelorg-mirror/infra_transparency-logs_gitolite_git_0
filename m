@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Tue, 14 Jul 2020 09:52:23 -0000
-Message-Id: <160435978480.22617.15844149270482156287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Tue, 14 Jul 2020 09:54:11 -0000
+Message-Id: <160435978489.22617.2457857842550984818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/master
-    old: f555abfe2923076315e55c275677cb42e91497c5
-    new: b424808115cb0141da851082d84ede20caa2215c
+  - ref: refs/heads/usb-next
+    old: eb0c68ea4246252ba56951c6cf5e5d544a342e9e
+    new: e0439cd97573f1c7c6bf98e7a6d63de34daeaf8a
