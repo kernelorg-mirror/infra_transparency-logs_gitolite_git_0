@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Tue, 14 Jul 2020 19:03:29 -0000
-Message-Id: <160435979823.22617.12569898699883541634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Tue, 14 Jul 2020 19:14:20 -0000
+Message-Id: <160435979829.22617.6160056045943106289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/master
-    old: bccf9048549afe54b3c6bc8979ebfddea748da85
-    new: 5e39afccb5d64aa8ce547b89ec9add8e09278ec9
+  - ref: refs/heads/for-next
+    old: 7f2d2223169f596d91dac975574e04669988f17a
+    new: 88f2b1599601b8a889f8aca67b2afe5aee2c750f
