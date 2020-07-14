@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Tue, 14 Jul 2020 19:23:57 -0000
-Message-Id: <160435979883.22617.2719393791774397055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 14 Jul 2020 19:29:03 -0000
+Message-Id: <160435979893.22617.5498534337948958224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/tags/v4.19.131-rt58
+  - ref: refs/heads/for-rc
+    old: 0a03715068794e4b524f66ebbf412ab1f2933f3f
+    new: 11ba468877bb23f28956a35e896356252d63c983
+  - ref: refs/heads/master
+    old: b1b11d0063aab28aaf65f63cff56470bc01dc290
+    new: 11ba468877bb23f28956a35e896356252d63c983
+  - ref: refs/tags/v5.8-rc5
     old: 0000000000000000000000000000000000000000
-    new: 39e2aa1abd310ac72da2d701c1e2388b07c2c203
+    new: 11a2b71ea939c343764c1acd733e10e455cb51e9
