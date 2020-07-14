@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Tue, 14 Jul 2020 01:20:59 -0000
-Message-Id: <160435978084.22617.10418081873816452091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Tue, 14 Jul 2020 01:21:02 -0000
+Message-Id: <160435978093.22617.14720720705450599368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/heads/fixes
-    old: 11ba468877bb23f28956a35e896356252d63c983
-    new: 8b82532c28d0d324928d3eb46f5dde13c3ece1e9
+  - ref: refs/heads/master
+    old: 66a8602f3afd26b26c114fa97394f674b86432d6
+    new: 70be096d77e55db73f43879fc0f9cdef16cba7fe
