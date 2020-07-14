@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Tue, 14 Jul 2020 02:33:14 -0000
-Message-Id: <160435978167.22617.10120704337223165045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Tue, 14 Jul 2020 03:40:13 -0000
+Message-Id: <160435978175.22617.14420847057669538677@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
   - ref: refs/heads/master
-    old: ae095f0130a0c9780ad8ff560a9106a206179412
-    new: dc22ad68b94c8dfb7ad2da96be946508fc50b059
+    old: bfe4c40333065639cf0f364b8ea9e93270781699
+    new: 07dd1b7e68e4b83a1004b14dffd7e142c0bc79bd
