@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 15 Jul 2020 11:42:55 -0000
-Message-Id: <160435980896.22617.1882504388508779765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Wed, 15 Jul 2020 12:05:55 -0000
+Message-Id: <160435980903.22617.2119073221436056209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/gmsl/dev
-    old: 0ee7afa8fd0cf3a613f9d643d42f2c7c9774c204
-    new: 73e3ee66deb28072d44a06d4996854442f049d23
-  - ref: refs/tags/gmsl/v11
-    old: 0000000000000000000000000000000000000000
-    new: 535193482230198fa870ec5dc995bc0de989fd16
+  - ref: refs/heads/beauty
+    old: 44a5936eaca4d88ee2d2acdfa8d8cb523deaeb33
+    new: f1b9a5d87a7d2166edb3cd98506008ba0044d30d
