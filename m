@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Wed, 15 Jul 2020 16:44:42 -0000
-Message-Id: <160435981258.22617.7150939294029771918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Wed, 15 Jul 2020 16:49:06 -0000
+Message-Id: <160435981266.22617.18146470576577510831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/pci/misc
-    old: 3cf0eead9fb895dd91fc1fea0114ca0068d1c1a3
-    new: 00b6fee1ceed7d4643af26b62f7959c767c53c68
+  - ref: refs/heads/master
+    old: b28bd97c1c191ade3736b33f2b24e5b288b90ab4
+    new: 0e20c3e10333326fc63646fa40b159eb88b7e8c8
