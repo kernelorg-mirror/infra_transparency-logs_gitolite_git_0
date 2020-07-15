@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 15 Jul 2020 20:07:11 -0000
-Message-Id: <160435981526.22617.10564094986981448438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Wed, 15 Jul 2020 20:08:49 -0000
+Message-Id: <160435981536.22617.12660883531306943470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/linux-5.7.y
-    old: c2fb28a4b6e42b090d478b30aab47f3fef177964
-    new: 4fa1cbe972543a6ad961cafbe951da29ef4ce4f6
+  - ref: refs/heads/for-next
+    old: 41865980000feefe0b23536ecce02d1c67a3019a
+    new: 8f015890aa6f32978badd7e4ac0ed41a3ebe471b
+  - ref: refs/tags/v5.7.0-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 9be56ece57084322b4d714932f2ff62032a58bbf
