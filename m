@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Wed, 15 Jul 2020 02:58:05 -0000
-Message-Id: <160435980632.22617.11483618241023468695@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Wed, 15 Jul 2020 03:02:18 -0000
+Message-Id: <160435980641.22617.2611655662528054833@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/cpufreq/arm/linux-next
-    old: 512381824ad9a919644536ab250393645151870e
-    new: 21984a777a0ee593016c7537c10a59f80474f96f
+  - ref: refs/heads/master
+    old: 78b48be75727d31164b686d29be50b2552fe0822
+    new: a4abd80fc03628cdefb683a21ae51a4dca7eee3c
