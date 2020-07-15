@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 15 Jul 2020 01:20:49 -0000
-Message-Id: <160435980609.22617.499265368639591977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Wed, 15 Jul 2020 01:21:37 -0000
+Message-Id: <160435980615.22617.7750864366624628123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: rzhang
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 275e79f9556600787b6912d93462fd10ac76f097
-    new: 1cf9e3130ee09336d3ed77fe19e7db8ba3f31217
+  - ref: refs/heads/thermal/fixes
+    old: 3ce315a704b4568616d1b14166cff3430ef07d12
+    new: f3d7fb38976b1b0a8462ba1c7cbd404ddfaad086
