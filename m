@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Wed, 15 Jul 2020 20:20:06 -0000
-Message-Id: <160435981558.22617.11322822432678351941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Wed, 15 Jul 2020 20:28:04 -0000
+Message-Id: <160435981565.22617.2039113061094288913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/master
-    old: d113c0f2e0d2e04e088a9f27ca29c64c3f44c49d
-    new: 1e9451cbda456a170518b2bfd643e2cb980880bf
+  - ref: refs/heads/beauty
+    old: e6ad99439f736afa23970e38288bfecee865f5b1
+    new: 8172848b08876ac489797ab217d60e8ed7f14d08
