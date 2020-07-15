@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Wed, 15 Jul 2020 18:55:59 -0000
-Message-Id: <160435981365.22617.15745537908696370506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 15 Jul 2020 19:02:33 -0000
+Message-Id: <160435981372.22617.10151221139809762538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/beauty
-    old: 41144a4ba1defa8996b15674cbe24d4e6c3ff794
-    new: e6ad99439f736afa23970e38288bfecee865f5b1
+  - ref: refs/tags/omap-for-v5.8/fixes-rc5-signed
+    old: 0000000000000000000000000000000000000000
+    new: d9ae6ab49d7c3f1a6f5bb977ab8f8b620a1c8ee1
