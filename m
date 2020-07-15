@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Wed, 15 Jul 2020 17:01:56 -0000
-Message-Id: <160435981292.22617.12783049962988556753@gitolite.kernel.org>
+Date: Wed, 15 Jul 2020 17:03:33 -0000
+Message-Id: <160435981300.22617.15493066781745075285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: cmarinas
 repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-next/mte
-    old: 5b1978f1f9df3521fdcc31315d9ec31f9d998c22
-    new: 8929f50ddc6dd525ffd537d216d527d527721f40
+  - ref: refs/heads/devel/tlbi-range
+    old: be9ccf9c14054799c54568ddcce1dea61df89e43
+    new: 0000000000000000000000000000000000000000
