@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Wed, 15 Jul 2020 12:05:55 -0000
-Message-Id: <160435980903.22617.2119073221436056209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Wed, 15 Jul 2020 12:10:27 -0000
+Message-Id: <160435980911.22617.15617826502953927089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/beauty
-    old: 44a5936eaca4d88ee2d2acdfa8d8cb523deaeb33
-    new: f1b9a5d87a7d2166edb3cd98506008ba0044d30d
+  - ref: refs/heads/togreg
+    old: f4bf09d5303ab3896604c58363fc705ba649ccb8
+    new: 62a30a292a8283b3022b602964ff7484d5824841
