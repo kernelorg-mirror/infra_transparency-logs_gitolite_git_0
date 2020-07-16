@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 16 Jul 2020 15:11:50 -0000
-Message-Id: <160435983358.22617.6833042408812061520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Thu, 16 Jul 2020 15:16:46 -0000
+Message-Id: <160435983367.22617.2279252161109016097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/ceph-fscache-iter-experimental
-    old: d953648412bd7fceffe0160a1ece8781f63fdbb8
-    new: 32b37a033ea7059a41de0b37c76606b4bec24fb4
+  - ref: refs/tags/char-misc-5.8-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 4d98a50d29243571b661a34b221948091bb5aea7
