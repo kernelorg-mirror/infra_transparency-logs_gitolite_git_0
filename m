@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 16 Jul 2020 15:27:54 -0000
-Message-Id: <160435983465.22617.7361266744347594308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Thu, 16 Jul 2020 15:31:51 -0000
+Message-Id: <160435983476.22617.9649933809155275292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/tags/tty-5.8-rc6
-    old: 0000000000000000000000000000000000000000
-    new: c4b07fe8d496909cc873513f2b40a9a3a47ce9a1
+  - ref: refs/heads/renesas-arm-dt-for-v5.9
+    old: 1e8b1925b49e15ec0a50eb64cb8601d550018c2d
+    new: bb899a12d97cf468585388445de44f0beea8048f
