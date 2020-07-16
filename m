@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/libs/ell/ell
-Date: Thu, 16 Jul 2020 19:26:03 -0000
-Message-Id: <160435983886.22617.5880678533175248748@gitolite.kernel.org>
+Date: Thu, 16 Jul 2020 19:26:28 -0000
+Message-Id: <160435983893.22617.16378383757388356872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: denkenz
 repo: pub/scm/libs/ell/ell
 changes:
   - ref: refs/heads/master
-    old: 9eb4812b4b949914d76139770cf395438c214dcb
-    new: 8a0b9320624149e9707d068e065a7f4575a7b899
+    old: 8a0b9320624149e9707d068e065a7f4575a7b899
+    new: b8a23d48dc9c09a040b6ce13eebcbf1163056cf1
