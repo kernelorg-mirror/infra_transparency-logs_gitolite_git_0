@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Thu, 16 Jul 2020 11:20:47 -0000
-Message-Id: <160435983035.22617.14614626764207249598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Thu, 16 Jul 2020 11:33:54 -0000
+Message-Id: <160435983046.22617.16399083743960466748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tsbogend
-repo: pub/scm/linux/kernel/git/mips/linux
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/mips-next
-    old: a859647b4e6bfeb192284d27d24b6a0c914cae1d
-    new: 67d0662ce9116eb6a5aa62ffd3cf61fce452d4be
+  - ref: refs/heads/rtc-next
+    old: 05513a706b4f8f978c0ecc97b6d99793fbaaaf17
+    new: 4df2ef85f0efe44505f511ca5e4455585f53a2da
