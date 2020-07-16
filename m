@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Thu, 16 Jul 2020 15:32:35 -0000
-Message-Id: <160435983487.22617.4078719949878274255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 16 Jul 2020 15:35:11 -0000
+Message-Id: <160435983498.22617.9270317880649705333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: c928c78b53cf451f22161d033ff78e6dc262097c
-    new: 166faa1a6ac96330dcfe34a33d612d4d9e69cf60
+  - ref: refs/heads/usb-linus
+    old: d1c0d96535d7464d1111727c79d6dac274b8bc4f
+    new: c7300cdf8f683ae00cf74616b5fd14ffac327979
