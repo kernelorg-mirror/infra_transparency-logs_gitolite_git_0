@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Thu, 16 Jul 2020 12:42:30 -0000
-Message-Id: <160435983220.22617.11625940189497267901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 16 Jul 2020 12:47:42 -0000
+Message-Id: <160435983228.22617.16251487806873581792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/merge
-    old: 58a4eb09c4aebaaffa8b4517c71543a41539c096
-    new: 3a60e5fbdc3520d429d7cd6affed5a8daf120c6b
+  - ref: refs/heads/ib-for-each-clump
+    old: 0000000000000000000000000000000000000000
+    new: 3358c938236d6a1be51124fbbb2698e50689d382
