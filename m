@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Thu, 16 Jul 2020 06:42:13 -0000
-Message-Id: <160435982495.22617.13600443272164251847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
+Date: Thu, 16 Jul 2020 07:05:52 -0000
+Message-Id: <160435982506.22617.15010712796876355517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: jberg
+repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
 changes:
-  - ref: refs/heads/master
-    old: 37adf701dd8790fd019c513b7a892d7178170338
-    new: 339ddaa626995bc6218972ca241471f3717cc5f4
+  - ref: refs/heads/chromeos-4.4__release/core54-58
+    old: c4a6ce0bdcd538cb0d3843515370cd1b331db341
+    new: 64894aff2dd890b22e7cf58f2b079c1614402f18
