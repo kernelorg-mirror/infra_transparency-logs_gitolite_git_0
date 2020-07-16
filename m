@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Thu, 16 Jul 2020 05:25:01 -0000
-Message-Id: <160435982254.22617.14580042687650867734@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/song/md
+Date: Thu, 16 Jul 2020 05:50:03 -0000
+Message-Id: <160435982263.22617.6542126073433194874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: song
+repo: pub/scm/linux/kernel/git/song/md
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: f0e1266ed24b8a69655e1ab7fb618dbf6730879b
-    new: 4518dfcf761e3c44632855abcf433236cf7ab6c6
+  - ref: refs/heads/md-next
+    old: 60f80d6f2d07a6d8aee485a1d1252327eeee0c81
+    new: 38ffc01f38cc844ad2b81cdc9b0a087c4fc4c2b8
