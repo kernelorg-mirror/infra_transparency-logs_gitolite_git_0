@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Thu, 16 Jul 2020 22:11:17 -0000
-Message-Id: <160435984236.22617.10718994369509142927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Thu, 16 Jul 2020 22:25:13 -0000
+Message-Id: <160435984244.22617.6576131176397931367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/seen
-    old: 85ed687ef4f95450d0abf764ef81913272baa50d
-    new: d3bbd5b35435b1a7912e223c061744695ce742b3
+  - ref: refs/heads/orc-ret_from_fork-fix
+    old: c2c7976ab36ec7a1469cc13bb894647fbd052f2d
+    new: def9db557912659de5a76a3d7768482cfc92c1e7
