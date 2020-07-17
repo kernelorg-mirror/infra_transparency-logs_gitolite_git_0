@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Fri, 17 Jul 2020 09:09:32 -0000
-Message-Id: <160435984799.22617.2449562224820796749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 17 Jul 2020 09:26:52 -0000
+Message-Id: <160435984810.22617.9837676607267682298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-devel
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/renesas-arm-dt-for-v5.9-tag2
-    old: 0000000000000000000000000000000000000000
-    new: a907fc4733b7be9aaf90f0ccae4dadf03a4f8e00
-  - ref: refs/tags/renesas-drivers-for-v5.9-tag1
-    old: 0000000000000000000000000000000000000000
-    new: fb0f9dc31186914de444f07e6d88b57f9fa23945
-  - ref: refs/tags/renesas-dt-bindings-for-v5.9-tag1
-    old: 0000000000000000000000000000000000000000
-    new: ec3c3529b9c5ba7bc3dda7b9b0b6e8a15ec8d32a
-  - ref: refs/tags/renesas-fixes-for-v5.8-tag1
-    old: 0000000000000000000000000000000000000000
-    new: 0794a4619d5189fc0cd7db1c15b1e03f10bb7ba5
+  - ref: refs/heads/master
+    old: d3396acd5bea591dbe49ba36d017d7bc0ce99ee8
+    new: 6dbd77fb3d2c1486bd8c27b733cef49dd0c17b09
