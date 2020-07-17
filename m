@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/trace-cmd/trace-cmd
-Date: Fri, 17 Jul 2020 15:32:36 -0000
-Message-Id: <160435985863.22617.13648278194991895513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 17 Jul 2020 15:39:11 -0000
+Message-Id: <160435985875.22617.2450435999616223343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/utils/trace-cmd/trace-cmd
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/trace-cmd-v2.9
-    old: 0000000000000000000000000000000000000000
-    new: 04fe5c9ba2e373a8ec042168b95f5317091ccb53
+  - ref: refs/heads/for-5.9
+    old: e752ec8e9216fd72bc2528297b7606071fb60d29
+    new: 2b2d441dcfa4bab4849fa1a792184e66ec4dfd95
