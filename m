@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 17 Jul 2020 13:32:31 -0000
-Message-Id: <160435985556.22617.18208860866259304460@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Fri, 17 Jul 2020 13:45:27 -0000
+Message-Id: <160435985563.22617.195054572857503835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/master
-    old: 37e8cc62319b30927a3147e25b16c3e00b84692f
-    new: e04241512bb69f1fe8ff6eed9402343af436ba75
+  - ref: refs/heads/timers/softirq-v3
+    old: 0000000000000000000000000000000000000000
+    new: 8535956577d0fcd905d9dd75cd44282f4401d294
