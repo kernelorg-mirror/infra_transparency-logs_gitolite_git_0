@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Fri, 17 Jul 2020 13:58:23 -0000
-Message-Id: <160435985627.22617.17112176313180547289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Fri, 17 Jul 2020 14:01:31 -0000
+Message-Id: <160435985638.22617.11895362292742879248@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/orc-ret_from_fork-fix
-    old: 45eb1ee28634423e8a0a7a4d09638e7ce99870af
-    new: eebca95f771af2354aa8f150a1c1fba020530e2e
+  - ref: refs/heads/timers/softirq-v3
+    old: 8535956577d0fcd905d9dd75cd44282f4401d294
+    new: f176eb2a146b422f78d81ec63273487c33b3011d
