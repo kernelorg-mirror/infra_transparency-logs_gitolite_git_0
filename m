@@ -1,31 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 17 Jul 2020 15:16:00 -0000
-Message-Id: <160435985814.22617.6769908494446074097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Fri, 17 Jul 2020 15:15:47 -0000
+Message-Id: <160435985823.22617.6865718679794863501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/queue/4.14
-    old: f5d891ddd8adc2b1ac5e2a880d788e431a9cbd9d
-    new: 62cd2657994c0ac5b54ff4b82161703615dac87c
-  - ref: refs/heads/queue/4.19
-    old: be7d21d01521243e4f91512e2ff1c7df0b021311
-    new: eb01ca7cd1b26cd7224714c3f1d0f6d8b2812834
-  - ref: refs/heads/queue/4.4
-    old: c3cf165791f2c6ca2705f66da40d30e85b8026a9
-    new: 3054e8ff42d28187e5b4631d9c5723a0c8cec8de
-  - ref: refs/heads/queue/4.9
-    old: f2e154a207764a1ef61406084a11571e89aa6c1b
-    new: bb9946fe796de351c3334124fd8787057365ecbb
-  - ref: refs/heads/queue/5.4
-    old: 1cbaaff0fb6438b14d9ea7bc7a94ab4ab09f8b18
-    new: cfacd59ea0cce81c8c67bc10e438ce3d446d2f59
-  - ref: refs/heads/queue/5.7
-    old: fea67fee6ac62c1583efda0c57e832d26654a057
-    new: 32e1507bcb777183e7269afb3112dba0f46e8516
+  - ref: refs/heads/arm/defconfig
+    old: 54ae1055e55049dc799d02cfc06d2ae7ef2beffc
+    new: 67c70aa86f8b796c45a08e0c955dabd826f6d0c6
+  - ref: refs/heads/arm/dt
+    old: 39a85f6d91a1a827985ce44a346a99f68167d0ee
+    new: 6760a29c8817769bfc754bf76899a153451433dc
+  - ref: refs/heads/arm/fixes
+    old: 6d88f162a20adad5ab397323a9eef6bdfd25d1ca
+    new: d56261e00c24fe0b23a689c0cd99ea87c67b1552
+  - ref: refs/heads/arm/soc
+    old: fb4ae31614d56e6c3eb3b45f1ef273f7e7382740
+    new: 62e7df65cad30b6f4f1ba62c86883c0a246b4100
+  - ref: refs/heads/for-next
+    old: eec3b7c0c0f82deb0711b0e1e5c840ba033d236b
+    new: d3b4f319b93a5464c4b9243a9d088c29ed8a2388
+  - ref: refs/heads/arm/newsoc
+    old: 0000000000000000000000000000000000000000
+    new: d846abff949d346ffc0fe31d492c2af00ea40e2e
+  - ref: refs/heads/arm/drivers
+    old: 0000000000000000000000000000000000000000
+    new: a0edee635020de84b73c3d0b33a7a7ea9efc6179
