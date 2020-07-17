@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Fri, 17 Jul 2020 12:26:59 -0000
-Message-Id: <160435985449.22617.15258607827324312397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 17 Jul 2020 12:27:59 -0000
+Message-Id: <160435985460.22617.11545952660312958666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/regmap-fix-v5.8-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 1ecfd5a0fdcd3b0aaa2e5cd11d0eb6c1edd9ccb3
+  - ref: refs/heads/perf/core
+    old: 1f16fcad688552d442ddf1c5d3d8d4152d9bf4af
+    new: 070b3b5ad7bd077e673cad2c591a2ecf49c0b58a
