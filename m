@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlawall/linux
-Date: Fri, 17 Jul 2020 20:38:00 -0000
-Message-Id: <160435986630.22617.8336184360122347313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Fri, 17 Jul 2020 21:02:34 -0000
+Message-Id: <160435986641.22617.8741174170707420285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlawall
-repo: pub/scm/linux/kernel/git/jlawall/linux
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/for-5.9
-    old: 5502a4eb3af819792a6c43b418c401f613a39d02
-    new: 8a13e15ed5e2a0ddceb58c88366295447d3196cc
+  - ref: refs/heads/linux-4.4.y-cip
+    old: fec45d1a4e38bbe5cc9248c9400748c857052bb6
+    new: f0e582bd5a0891c339390c8eb31c4221547565e3
