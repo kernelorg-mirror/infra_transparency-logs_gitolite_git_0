@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 17 Jul 2020 06:06:22 -0000
-Message-Id: <160435984599.22617.6856767382615429273@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/dmaengine
+Date: Fri, 17 Jul 2020 06:11:40 -0000
+Message-Id: <160435984605.22617.17538508413320143555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/dmaengine
 changes:
-  - ref: refs/heads/elan-i2c
+  - ref: refs/heads/topic/xilinx
     old: 0000000000000000000000000000000000000000
-    new: efc8de8880ed5e2f98b4ad2b6c35b0b71f4792b5
+    new: 7cbb0c63de3fc218fd06ecfedb477772a4d12f76
