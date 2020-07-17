@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
-Date: Fri, 17 Jul 2020 18:27:30 -0000
-Message-Id: <160435986308.22617.10069448061352552327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Fri, 17 Jul 2020 18:28:10 -0000
+Message-Id: <160435986320.22617.115611096198952174@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/sev-es-client-tip
+  - ref: refs/heads/tegra/defconfig
     old: 0000000000000000000000000000000000000000
-    new: 57349dbe54433697c5b96bd5d8b5bd7499754d2b
+    new: 3a3cb021b0380e2cbf7e1d158c37402874b54a9a
