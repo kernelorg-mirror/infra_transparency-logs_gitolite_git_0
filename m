@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
 Date: Fri, 17 Jul 2020 12:58:46 -0000
-Message-Id: <160435985506.22617.4416674045826796308@gitolite.kernel.org>
+Message-Id: <160435985513.22617.12366581774150009867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-5.8
-    old: fe0a53044b4bce947045eadd7fa1adbc4685afab
-    new: bd054ece7d9cdd88e900df6625e951a01d9f655e
+  - ref: refs/heads/irq/irqchip-5.9
+    old: c15c35a83c01fb25a995fbc4f58fe499f0493813
+    new: 9e735d642e227d269affb6683b69499f70e94f25
