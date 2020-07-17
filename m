@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 17 Jul 2020 12:51:04 -0000
-Message-Id: <160435985487.22617.14871055290859531071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 17 Jul 2020 12:56:14 -0000
+Message-Id: <160435985498.22617.15345779105826201445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/perf-tools-tests-2020-07-17
-    old: 0000000000000000000000000000000000000000
-    new: 2d2df084e65c1b6cec75cbc572b79e98ff8633a1
+  - ref: refs/heads/master
+    old: a040ec6d8dff70b052ca470e99f577be6ffda297
+    new: 33fb473ba2d6225631f4b4f525ca24a20d83801f
