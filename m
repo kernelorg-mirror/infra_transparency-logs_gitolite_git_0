@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Sat, 18 Jul 2020 00:19:41 -0000
-Message-Id: <160435986907.22617.3321293850110002835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sat, 18 Jul 2020 00:36:35 -0000
+Message-Id: <160435986914.22617.4971578539354556907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-next
-    old: 0a64d9befd915b7770bc577f1db02681d1684b21
-    new: b9912f403029795283fde1811b1312e0e2897068
+  - ref: refs/heads/elan-i2c
+    old: efc8de8880ed5e2f98b4ad2b6c35b0b71f4792b5
+    new: 8d73ec7411e084de8266bc3cb031d85a222458be
