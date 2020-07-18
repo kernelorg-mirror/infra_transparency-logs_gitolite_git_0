@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Sat, 18 Jul 2020 03:25:06 -0000
-Message-Id: <160435987037.22617.8807497757506335428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Sat, 18 Jul 2020 04:23:40 -0000
+Message-Id: <160435987049.22617.9513425771047486742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
   - ref: refs/heads/master
-    old: bfdfa51702dec67e9fcd52568b4cf3c7f799db8b
-    new: e57892f50a07953053dcb1e0c9431197e569c258
+    old: 6a6960135b9a11014c73ea16bf266c96e161ea5d
+    new: b482a84bb03a04b3faba5ea76a2eb247bb38b3a9
