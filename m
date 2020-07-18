@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Sat, 18 Jul 2020 04:23:40 -0000
-Message-Id: <160435987049.22617.9513425771047486742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 18 Jul 2020 06:10:36 -0000
+Message-Id: <160435987060.22617.16122497102095552615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 6a6960135b9a11014c73ea16bf266c96e161ea5d
-    new: b482a84bb03a04b3faba5ea76a2eb247bb38b3a9
+    old: 40225608f0d3bfcf11b5758cffe8d8b6033a6b6f
+    new: 2573f7957fc432dedcd3bf451fe78d580fbf711a
