@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 19 Jul 2020 12:43:37 -0000
-Message-Id: <160435987837.22617.10011493881356953107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Sun, 19 Jul 2020 12:49:23 -0000
+Message-Id: <160435987845.22617.5093426614825195470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/irq-urgent-2020-07-19
-    old: 0000000000000000000000000000000000000000
-    new: 2ac51a220816e7ee31f4ef41f4d16c5276a77fd9
+  - ref: refs/heads/perf/urgent
+    old: dcde237b9b0eb1d19306e6f48c0a4e058907619f
+    new: 25d4e7f513d4f8afcf81cb6f00edf1248b0ff8fc
