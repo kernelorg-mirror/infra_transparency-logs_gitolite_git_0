@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Sun, 19 Jul 2020 15:45:56 -0000
-Message-Id: <160435987928.22617.2246625268506377354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Sun, 19 Jul 2020 16:15:55 -0000
+Message-Id: <160435987940.22617.17986940464442837816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: c23452e6a319bc607b54a1cce9c74c9033565af3
-    new: c61f4d58eefcb057ee7d04d43e72022d0367e7ef
+  - ref: refs/heads/next-integrity-testing
+    old: 55b64b5518a8c5fc2c2b4b984083588b42364793
+    new: 4169a12cf9e3b653b0f523c9e231c960513800b9
