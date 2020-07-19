@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Sat, 18 Jul 2020 23:39:15 -0000
-Message-Id: <160435987511.22617.10858632380317698283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Sun, 19 Jul 2020 01:11:11 -0000
+Message-Id: <160435987521.22617.17745872967067921546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: dd6c3980de7daa8112a0791df730b04f2fcb3c5c
-    new: e140005c44ef962f5ee2a72735ea727e5db7f7f6
+  - ref: refs/tags/socfpga_dts_update_for_v5.9
+    old: 898416b107943bff2b56663b940508c2883d89b9
+    new: 0000000000000000000000000000000000000000
