@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Sun, 19 Jul 2020 17:13:31 -0000
-Message-Id: <160435987974.22617.11176859073267722332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Sun, 19 Jul 2020 18:12:02 -0000
+Message-Id: <160435987985.22617.4346888911385452369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 23ca7b2c27185d1a8640583a3b45d98db46db6cd
-    new: 6f355aab0ddb7edc5fedbd3fd06935827ba2dc6e
+  - ref: refs/heads/perf/metric
+    old: dbe29542ed3d411d9c152dc93f5117169736b298
+    new: 381189a22b2c73353fe793a2cc7bcb6508a87285
