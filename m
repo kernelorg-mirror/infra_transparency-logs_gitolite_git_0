@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dlemoal/zonefs
-Date: Mon, 20 Jul 2020 09:01:17 -0000
-Message-Id: <160435989031.22617.10143136268956772244@gitolite.kernel.org>
+Date: Mon, 20 Jul 2020 09:04:52 -0000
+Message-Id: <160435989042.22617.2243185716050617447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: dlemoal
 repo: pub/scm/linux/kernel/git/dlemoal/zonefs
 changes:
-  - ref: refs/heads/for-next
-    old: 568776f992c4cb5e1b5715dc4ab62e6ae906b80d
-    new: 89ee72376be23a1029a0c65eff8838c262b01d65
+  - ref: refs/heads/for-5.9
+    old: b42122d6cc3a146e396d9feaa098b6beb2bdd54b
+    new: 9176e2a2d4d7bdf0265df210c00cad435f62a940
