@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sun, 19 Jul 2020 23:59:25 -0000
-Message-Id: <160435988211.22617.3088601414743031071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Mon, 20 Jul 2020 00:04:55 -0000
+Message-Id: <160435988220.22617.4323673043017319195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: mkubecek
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/heads/queue-4.14
-    old: c1c9725d074ac1457fc8c5e2c30ded6a2bf1fdb5
-    new: 9cd669e26cc7594fb88d7ba2dc01eebd2809653b
+  - ref: refs/heads/master
+    old: 44b782bce4bc0b41244ad4b0a3c42bc52a70037b
+    new: 9fb3f019bef7f1309d20de84f1f42996bebe4905
