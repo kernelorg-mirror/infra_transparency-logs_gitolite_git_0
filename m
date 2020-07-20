@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Mon, 20 Jul 2020 15:08:45 -0000
-Message-Id: <160435990314.22617.10206891345611762293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Mon, 20 Jul 2020 15:09:52 -0000
+Message-Id: <160435990323.22617.9328121742272943467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/asoc-5.9
-    old: 6b174a49e4e029c289cab8134b03b0bb76ff16c7
-    new: b51820203396a2a47cbb3359f78f3e3a67eba07f
+  - ref: refs/heads/android-3.18-preview
+    old: 33eb27a3c5b0e40447845cdfeb3aaf25e856b110
+    new: 1432c24ba3ab80a2e65b82f965b201e1ffd2da3d
