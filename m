@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 20 Jul 2020 11:22:46 -0000
-Message-Id: <160435989409.22617.12646686912613288200@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 20 Jul 2020 11:22:49 -0000
+Message-Id: <160435989419.22617.9125380436759455655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-linux-next
-    old: 11ba468877bb23f28956a35e896356252d63c983
-    new: 5714ee50bb4375bd586858ad800b1d9772847452
+  - ref: refs/heads/master
+    old: c7b4ab70ef2267fd2fa2b71b56b00b0456d57a0c
+    new: 0da0deb613959dfb4c5db8f9f59a4af7a7882875
