@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 20 Jul 2020 14:27:48 -0000
-Message-Id: <160435990241.22617.5450587023218856980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Mon, 20 Jul 2020 14:28:34 -0000
+Message-Id: <160435990249.22617.15816049872904885445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,17 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
   - ref: refs/heads/devel
-    old: bf3d3999084aac96d60597b2745d81081642a2f7
-    new: 42348547cef0ecf3a79db255f10066ec8593be76
+    old: 80606cb24161d504acb4d89f406d68f72196575e
+    new: edee3bc6589484ec8c32b04c3b83497acfa6102f
   - ref: refs/heads/for-next
-    old: 8d93caaf4f6b7de4a1df082aec932c959ce0b63c
-    new: 7c578fbe574eac3d6dfeed51ddfffd8b4bef9e78
+    old: 70d7cd6c82a906bfc45e5043fed5456d46a92662
+    new: ac7642b67d10ac32951cbc1e5b3e0d2129ecf899
+  - ref: refs/heads/gpio-descriptors-usb
+    old: b84efced84146e09ba546dcbbdf57cc9370f781c
+    new: 01d42eb1dee177f268f991ef51bf732ae18a0def
+  - ref: refs/heads/no-irqchip-nested-threading
+    old: d20743e24eec787d0333d423479ea2f137496f06
+    new: 28fd4dc8077fd00f58588afcf2948401beb1744d
