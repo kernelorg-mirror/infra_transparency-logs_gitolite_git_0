@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 20 Jul 2020 17:57:47 -0000
-Message-Id: <160435990646.22617.12902582460269214472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 20 Jul 2020 18:10:32 -0000
+Message-Id: <160435990652.22617.17889967216897685976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/rcu/next
-    old: 5707b0d017244e614219b84f814afea8caa506a8
-    new: 83d0111cc01cd5ba7ee0a04af9ea7a1c801f13de
+  - ref: refs/heads/dev-queue
+    old: d8ecaeb81c1935000d89bfe0d1a9d9f788fe2e01
+    new: a785469bfb0bb177dbc3a1178ba439c1c922f332
