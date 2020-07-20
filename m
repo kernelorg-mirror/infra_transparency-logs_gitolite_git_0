@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 20 Jul 2020 07:44:40 -0000
-Message-Id: <160435988791.22617.14806547923768386513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rppt/secret-memory-preloader
+Date: Mon, 20 Jul 2020 07:44:52 -0000
+Message-Id: <160435988800.22617.8354078925120981500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: rppt
+repo: pub/scm/linux/kernel/git/rppt/secret-memory-preloader
 changes:
-  - ref: refs/heads/char-misc-next
-    old: fadbfc38dde26d31e901c3c85cf01332cb6a2224
-    new: c4d41d00552754cc8cdd66a52da9b7c203884d49
+  - ref: refs/heads/secretmemfd
+    old: 0000000000000000000000000000000000000000
+    new: 50a6bf4bda239ce821ea34948d8809d5be085267
