@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Mon, 20 Jul 2020 15:31:46 -0000
-Message-Id: <160435990484.22617.844436865137933801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 20 Jul 2020 15:32:10 -0000
+Message-Id: <160435990497.22617.13529478821048387503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 973c34a216faf8b7e39648685d4015b40c56e799
-    new: 71e5108586568a070ea715b7adecaee5cea7a585
+  - ref: refs/heads/for-5.9
+    old: a98bcaa92d3d7a7753e23b3363d90ffdb82e8edb
+    new: f70e472d696059a89e768a07035b28e2f37de5e0
