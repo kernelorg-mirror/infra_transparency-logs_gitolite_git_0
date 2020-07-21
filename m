@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Tue, 21 Jul 2020 01:04:37 -0000
-Message-Id: <160435991257.22617.3602509036206611783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 21 Jul 2020 01:04:56 -0000
+Message-Id: <160435991265.22617.3686223052570953323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/master
-    old: d89d8d4db48b42d22c5b0e0e8a3f82dd00262c44
-    new: 0c17ac5424daaa5fbf4842792f112fb6d7c81841
+  - ref: refs/heads/elan-i2c
+    old: 8d73ec7411e084de8266bc3cb031d85a222458be
+    new: 638e8f75d6b7d123dbcc033c69172c196770bf3e
