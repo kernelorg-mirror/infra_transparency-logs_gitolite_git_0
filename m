@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Tue, 21 Jul 2020 01:09:29 -0000
-Message-Id: <160435991283.22617.9515291238646855310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Tue, 21 Jul 2020 01:13:42 -0000
+Message-Id: <160435991293.22617.15390077403026423190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/fixes
-    old: 38b7c2a3ffb1fce8358ddc6006cfe5c038ff9963
-    new: ba47d845d715a010f7b51f6f89bae32845e6acb7
+  - ref: refs/heads/master
+    old: 5d93518e06b2102253d465e523f16bd4cb5ce859
+    new: 4932893924e9b9cdca8fcee2b87a4fa241cd95e8
