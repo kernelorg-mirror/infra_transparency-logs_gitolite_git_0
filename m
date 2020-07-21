@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 21 Jul 2020 13:52:41 -0000
-Message-Id: <160435992344.22617.15487757940635845218@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 21 Jul 2020 13:56:47 -0000
+Message-Id: <160435992353.22617.9020021233085180967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/hwmon-next
-    old: c2cb4b5777e1464b5bfbc24f86e787e5a29d0cce
-    new: d653fb84aa5cc7095b816da30cfc2d68fe5101a4
+  - ref: refs/heads/master
+    old: 3940514013b2a317afc7ab118270c6f98f9e3e90
+    new: 7a6872b3eeebc0ddd4fd165c517ee66c606fb060
