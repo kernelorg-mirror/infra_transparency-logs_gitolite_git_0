@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Tue, 21 Jul 2020 06:35:17 -0000
-Message-Id: <160435991710.22617.2051434902422948824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Tue, 21 Jul 2020 07:14:19 -0000
+Message-Id: <160435991720.22617.12664557873318267198@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/testing
-    old: 96a208295040c00c85d022720c10ec1a751b9bdb
-    new: b328ecc468f8f92433c9ad82675c0ce9f99b10cf
+  - ref: refs/heads/stm32-next
+    old: 391e437eedc0dab0a9f2c26997e68e040ae04ea3
+    new: a6d1a6328b126b8417d2464ffa1d8424cfbe0c31
