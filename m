@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Tue, 21 Jul 2020 16:13:00 -0000
-Message-Id: <160435992712.22617.1288547382602197922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 21 Jul 2020 16:13:25 -0000
+Message-Id: <160435992723.22617.13836091501060378021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/review-andy
-    old: 66d7182b4bc258c11672a791ba7277eba4820cdb
-    new: f5ee22b279fac2d1b56aeaf595588a196aca2de6
+  - ref: refs/heads/for-helge
+    old: 0000000000000000000000000000000000000000
+    new: e84605ac3738ed108294c9b3528e6a9f1d92d1fe
