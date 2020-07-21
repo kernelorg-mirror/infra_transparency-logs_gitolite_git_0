@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
-Date: Tue, 21 Jul 2020 04:38:20 -0000
-Message-Id: <160435991581.22617.18034882279941042440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Tue, 21 Jul 2020 04:39:36 -0000
+Message-Id: <160435991589.22617.15119462943180965545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linkinjeon
-repo: pub/scm/linux/kernel/git/linkinjeon/exfat
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/tags/exfat-for-5.8-rc7
+  - ref: refs/tags/qcom-arm64-for-5.9
     old: 0000000000000000000000000000000000000000
-    new: 78e2a2fc748e8003f00743d7a9c6a955c75a8b27
+    new: 042072b4d5b81838811355e2785ca147be9826e1
