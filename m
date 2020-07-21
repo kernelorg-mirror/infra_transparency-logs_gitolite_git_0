@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Tue, 21 Jul 2020 00:47:50 -0000
-Message-Id: <160435991138.22617.3815264868244212843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Tue, 21 Jul 2020 00:51:27 -0000
+Message-Id: <160435991149.22617.6653106723632529207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/fscrypt-pending
-    old: 39e1e36d4e2e36ddbf5e6cda91214586b7176c8d
-    new: 562fbc3648bfbc508ad90681836a2b09abb96442
+  - ref: refs/heads/for-next
+    old: 375e2bad2f8c6b7292f5ebf3d43dd4fdfc5baf34
+    new: 7a2ad7eea884a4a0282fe97072a3d529e53a13ea
