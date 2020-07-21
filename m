@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 21 Jul 2020 16:03:18 -0000
-Message-Id: <160435992663.22617.7859384440786875778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Tue, 21 Jul 2020 16:04:24 -0000
+Message-Id: <160435992674.22617.7321680555287757293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/master
-    old: 5714ee50bb4375bd586858ad800b1d9772847452
-    new: 4fa640dc52302b5e62b01b05c755b055549633ae
+  - ref: refs/heads/stm32-next
+    old: bba3508554c38a271a137b78ae1b8d95ddc3d736
+    new: d9b6b5150fba262ca36c01470a4e188b142fe39a
