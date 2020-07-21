@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/eballetbo/chrome-platform
-Date: Tue, 21 Jul 2020 11:41:51 -0000
-Message-Id: <160435992076.22617.10912150660063076712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 21 Jul 2020 11:42:13 -0000
+Message-Id: <160435992086.22617.6316588453128524566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/eballetbo/chrome-platform
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 0000000000000000000000000000000000000000
-    new: 6f89f2000cf0aedaab5f2763e64f195abfeb4c0b
+  - ref: refs/heads/usb-testing
+    old: 6e1c2241f4cecfc21f26f44179d04217c8390338
+    new: d8a849353c9c7710faa260a1fd11918d1f533e86
