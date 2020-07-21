@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Tue, 21 Jul 2020 08:42:03 -0000
-Message-Id: <160435991809.22617.10203028518137259742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Tue, 21 Jul 2020 08:44:27 -0000
+Message-Id: <160435991817.22617.12385402550083455760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/stm32-next
-    old: 4fe663890ac5b3b099f458b20cce13fe8efec12b
-    new: a656ae15e9ce203c45a68b8d517bf006851fe0b2
+  - ref: refs/heads/review-andy
+    old: a5528d72f2894d8f916788ba1dcc1c5d6194c601
+    new: b4f2fcb534875e2e57c96a0358267f2109d68004
