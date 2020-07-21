@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Tue, 21 Jul 2020 07:31:42 -0000
-Message-Id: <160435991731.22617.2044688966331463438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Tue, 21 Jul 2020 07:56:35 -0000
+Message-Id: <160435991742.22617.962783971425151988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/usb-next
-    old: e0439cd97573f1c7c6bf98e7a6d63de34daeaf8a
-    new: d2a4309c1ab6df424b2239fe2920d6f26f808d17
+  - ref: refs/heads/stm32-next
+    old: a6d1a6328b126b8417d2464ffa1d8424cfbe0c31
+    new: c622308f8adf3e51460a2a5fe543602ddb5cbf38
