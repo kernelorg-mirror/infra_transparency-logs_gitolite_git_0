@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Wed, 22 Jul 2020 11:19:05 -0000
-Message-Id: <160435994597.22617.7300905043566560445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Wed, 22 Jul 2020 11:22:12 -0000
+Message-Id: <160435994608.22617.15213419245087760892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/pci/cadence
-    old: 0000000000000000000000000000000000000000
-    new: 4e5f7d9fa08fd0c6d690c3273f7f6178616cb44a
+  - ref: refs/heads/char-misc-testing
+    old: 342c8a1d1d9e418d32fa02d635cf96989f9a986e
+    new: ff36dc6e9654ae511039300b102e8f3d30814859
