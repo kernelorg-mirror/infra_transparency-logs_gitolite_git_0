@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dennis/percpu
-Date: Wed, 22 Jul 2020 23:28:34 -0000
-Message-Id: <160435995653.22617.749281756691984710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 22 Jul 2020 23:34:14 -0000
+Message-Id: <160435995660.22617.14732521851894466624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dennis
-repo: pub/scm/linux/kernel/git/dennis/percpu
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/for-5.9
-    old: 5d8d9e1cf7692d7dd400f12745c60270bac4b11e
-    new: 4fa640dc52302b5e62b01b05c755b055549633ae
+  - ref: refs/tags/v5.9-rockchip-dts32-1
+    old: 0000000000000000000000000000000000000000
+    new: 59de864836279d8865914eb91b2cf21e936cd16f
