@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Wed, 22 Jul 2020 13:28:44 -0000
-Message-Id: <160435994871.22617.8604475625561518446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/pgpkeys
+Date: Wed, 22 Jul 2020 13:30:19 -0000
+Message-Id: <160435994879.22617.1811206366012033937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+user: mricon
+repo: pub/scm/docs/kernel/pgpkeys
 changes:
-  - ref: refs/tags/intel-gpio-v5.9-1
-    old: 0000000000000000000000000000000000000000
-    new: ef796a1692487dbf5654b7ef0027cedfdacb80b9
+  - ref: refs/heads/master
+    old: 19dee6c4936dfc92413a90f1540688d87723c8cf
+    new: e0ca1dbc657beb6accf710f60207f1b0ad4c0e05
