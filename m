@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/song/md
-Date: Wed, 22 Jul 2020 06:46:28 -0000
-Message-Id: <160435993998.22617.8048934076628250440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 22 Jul 2020 07:10:12 -0000
+Message-Id: <160435994008.22617.9901872133634163127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: song
-repo: pub/scm/linux/kernel/git/song/md
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/md-next
-    old: edee9dfe51b77ad6532a1014a7be91b2a423bc37
-    new: c333f9495c451d958c6f4a41e5de2d8f80f79496
+  - ref: refs/heads/master
+    old: 9bcda01f43c1dd8372190fc0b9f6aaf45549f63b
+    new: a2d05adbd5f9fd601dd44f2368ea5396f02e8668
