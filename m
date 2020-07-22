@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 22 Jul 2020 04:19:18 -0000
-Message-Id: <160435993830.22617.1815503097106186657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
+Date: Wed, 22 Jul 2020 04:21:20 -0000
+Message-Id: <160435993839.22617.8084946588790633105@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: andersson
+repo: pub/scm/linux/kernel/git/andersson/remoteproc
 changes:
-  - ref: refs/heads/seen
-    old: 6f5495d712c75f9e56873eef370cc2c8a95f46a7
-    new: ade3c566ec786d701ae54b2001c4519db936abba
+  - ref: refs/heads/rproc-next
+    old: 3afdc59e4390487f04f2435b7e8a6289984e0a1e
+    new: 318130cc9362570f3e9587fab54482683aacbc8f
