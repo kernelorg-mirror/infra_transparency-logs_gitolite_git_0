@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Wed, 22 Jul 2020 15:07:59 -0000
-Message-Id: <160435995040.22617.15228549610746363766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 22 Jul 2020 15:32:00 -0000
+Message-Id: <160435995047.22617.9835203208683172444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: heiko
-repo: pub/scm/linux/kernel/git/s390/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/features
-    old: 3f161e0ae863a0456d00e5a6c9c81098c62ab7fe
-    new: 411155820bb348e71ecc5b1db147b36af98cbc96
-  - ref: refs/heads/fixes
-    old: 3d3af181d370069861a3be94608464e2ff3682e2
-    new: 0cfa112b33aba4473b00151c75b87818a835702a
+  - ref: refs/heads/for-linus
+    old: 61e1f7df86bf3c22ef7994cad3760841d26ca2a4
+    new: d08c30d7a0d1826f771f16cde32bd86e48401791
