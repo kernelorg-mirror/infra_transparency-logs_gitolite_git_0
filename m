@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
-Date: Wed, 22 Jul 2020 10:34:04 -0000
-Message-Id: <160435994536.22617.2847309078908280289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 22 Jul 2020 11:08:54 -0000
+Message-Id: <160435994546.22617.11512314365134632139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: srini
-repo: pub/scm/linux/kernel/git/srini/nvmem
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
+  - ref: refs/heads/for-linus
+    old: 1a1c1f764dbc58294b20cf84066f604f3aba1277
+    new: ab7ab9c5789bdead8bf9c42d0f18cc46b59d195a
   - ref: refs/heads/for-next
-    old: 696fa0a47f97889ca5832b8b540ff5b4eec4ba81
-    new: a24ef5be460b771424db6674f8d3f5d025415821
+    old: 59ca3dd5795b46a726503c3edd48ba44bf1383fe
+    new: 92256df5aa4326ea32d0c401de10388c3ea19240
