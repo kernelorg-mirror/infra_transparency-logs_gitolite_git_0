@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Thu, 23 Jul 2020 15:08:17 -0000
-Message-Id: <160435996682.22617.13809274546525077968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 23 Jul 2020 15:10:59 -0000
+Message-Id: <160435996693.22617.17828039797551106880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: c7b5f2941a045df8cce3d59952817b8bdf0e1173
-    new: 177cd418031b1acfcf73fe3b1af9f3279828681c
+  - ref: refs/heads/driver-core-testing
+    old: b292b50b0efcc7095d8bf15505fba6909bb35dce
+    new: a24c6f7bc923d5e2f3139855eb09b0d480d6b410
