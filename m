@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gclement/mvebu
-Date: Thu, 23 Jul 2020 16:32:18 -0000
-Message-Id: <160435996866.22617.154185020537563650@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 23 Jul 2020 16:38:29 -0000
+Message-Id: <160435996877.22617.5972303341710766407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gclement
-repo: pub/scm/linux/kernel/git/gclement/mvebu
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/mvebu/dt64
-    old: 0000000000000000000000000000000000000000
-    new: 83a3545d9c377c8524a238d22258e0319106f080
+  - ref: refs/heads/master
+    old: 18e137db73e2ae6d307e62ac8430f7326efdb0c3
+    new: 4b6153b0501cf18812cb869c2320c41e51f81adc
