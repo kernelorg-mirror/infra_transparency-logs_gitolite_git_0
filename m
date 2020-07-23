@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 23 Jul 2020 15:06:20 -0000
-Message-Id: <160435996671.22617.2976280119577799262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Thu, 23 Jul 2020 15:08:17 -0000
+Message-Id: <160435996682.22617.13809274546525077968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/arm/dt
-    old: 67598a474fbbb0a323bf07048d750247f1237198
-    new: 3ed75c545d472274ae0aab5a7fd39e15828c2b62
-  - ref: refs/heads/for-next
-    old: a956819df96a94d8d14e31696a0d842e0e5869d2
-    new: 9762d4a26a3aaece7da59338109a81693e3bfc6d
+  - ref: refs/heads/master
+    old: c7b5f2941a045df8cce3d59952817b8bdf0e1173
+    new: 177cd418031b1acfcf73fe3b1af9f3279828681c
