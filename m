@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Thu, 23 Jul 2020 21:18:49 -0000
-Message-Id: <160435997366.22617.16642666237605919314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Thu, 23 Jul 2020 22:10:41 -0000
+Message-Id: <160435997376.22617.3707957794644242152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/tags/davinci-for-v5.9/soc
-    old: 0000000000000000000000000000000000000000
-    new: f70cd37b0f42225e7848051fdfa911730c2044d4
+  - ref: refs/heads/master
+    old: 15be4ea3f07034a50eee2db6f3fefd2bec582170
+    new: 7235ffae3d2cd3dd02ea840b1f51eeb394e40b0d
