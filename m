@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 23 Jul 2020 12:05:11 -0000
-Message-Id: <160435996244.22617.17431658331161711822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Thu, 23 Jul 2020 12:52:27 -0000
+Message-Id: <160435996254.22617.11382371829726940791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/rockchip/dt
-    old: 0000000000000000000000000000000000000000
-    new: 93ca8ac2e8fcea6feb02a40edd2334144b62fc6e
+  - ref: refs/heads/locking/core
+    old: 9a71df495c3d29dab596bb590e73fd8b20106e2d
+    new: c89d240ef194914df3044aebc91dc27b13c4a59d
