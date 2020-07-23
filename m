@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
-Date: Thu, 23 Jul 2020 14:45:37 -0000
-Message-Id: <160435996631.22617.18196156145113825569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Thu, 23 Jul 2020 14:54:50 -0000
+Message-Id: <160435996641.22617.5749206145465307546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brauner
-repo: pub/scm/linux/kernel/git/brauner/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/mount_setattr_struct_v2
-    old: 0000000000000000000000000000000000000000
-    new: 0b737ab8183bc1b6b01253d40d7a04b401de6b6f
+  - ref: refs/heads/char-misc-testing
+    old: 8f27d659dfe67f4d70ba31120d7118055823f667
+    new: 20f7151d63abbb5281ec036197ed822843be1ebf
