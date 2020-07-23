@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Thu, 23 Jul 2020 06:16:57 -0000
-Message-Id: <160435995953.22617.3250419198936652257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Thu, 23 Jul 2020 06:57:53 -0000
+Message-Id: <160435995964.22617.1554145050307747578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/kvm-ppc-next
-    old: 11362b1befeadaae4d159a8cddcdaf6b8afe08f9
-    new: 7ec21d9da57e1ea770fae48e8fabb06c579487a7
+  - ref: refs/heads/for-mfd-next-testing
+    old: 0000000000000000000000000000000000000000
+    new: 76b7c1f07e3d13dfd2ed444bdbe585db523e59f5
