@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 23 Jul 2020 19:15:02 -0000
-Message-Id: <160435997199.22617.3390143451112822638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Thu, 23 Jul 2020 19:43:37 -0000
+Message-Id: <160435997209.22617.7322676484669557752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bgix
-repo: pub/scm/bluetooth/bluez
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
   - ref: refs/heads/master
-    old: 0fe6813888ad2c46b98ac4d40673273b68d79052
-    new: e9db825e99ac12b767fb73b2f05778e8e13cf752
+    old: 27f4c71061999d3341542cbccce01398086ece35
+    new: 5da5a033db7673733c00454c971ddddeffca5966
+  - ref: refs/heads/v5.9/soc
+    old: 0000000000000000000000000000000000000000
+    new: 951e3956863270f664eea42dd359fea6402ce59c
