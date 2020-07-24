@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
-Date: Fri, 24 Jul 2020 13:07:54 -0000
-Message-Id: <160435998504.22617.2806567153986229963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 24 Jul 2020 13:24:34 -0000
+Message-Id: <160435998515.22617.11635972491530467441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: greentime
-repo: pub/scm/linux/kernel/git/greentime/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: d5226fa6dbae0569ee43ecfc08bdcd6770fc4755
-    new: ba47d845d715a010f7b51f6f89bae32845e6acb7
+  - ref: refs/heads/for-5.8
+    old: 5c5f1baee85ae48b1ff50da4cc5e89f496be702c
+    new: dc5fb6d2e8dff0dd61c9b55508c46e73a67e9ea8
