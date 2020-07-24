@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Fri, 24 Jul 2020 13:03:16 -0000
-Message-Id: <160435998408.22617.6237127978077719648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
+Date: Fri, 24 Jul 2020 13:05:14 -0000
+Message-Id: <160435998419.22617.17270458714776911226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/devel
 changes:
-  - ref: refs/heads/pretty
-    old: e25b1935e3565a21625ff20d2a83250cc700fb88
-    new: 07e6740f5766524b186227d38873c90d711aed98
+  - ref: refs/heads/x86/entry
+    old: 7bddd1445fd47160cfd7249b9ec64955039353e6
+    new: 72c3c0fe54a3f3ddea8f5ca468ddf9deaf2100b7
