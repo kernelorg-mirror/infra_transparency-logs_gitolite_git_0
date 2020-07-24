@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gclement/mvebu
-Date: Fri, 24 Jul 2020 08:57:36 -0000
-Message-Id: <160435997960.22617.526745781282792050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Fri, 24 Jul 2020 08:58:29 -0000
+Message-Id: <160435997967.22617.9036533222542356459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gclement
-repo: pub/scm/linux/kernel/git/gclement/mvebu
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/mvebu-dt64-5.9-1
-    old: 0000000000000000000000000000000000000000
-    new: 2d163d0e99c454c676973179b0489cecdbc79210
+  - ref: refs/heads/tty-linus
+    old: 033724d6864245a11f8e04c066002e6ad22b3fd0
+    new: 5fdbe136ae19ab751daaa4d08d9a42f3e30d17f9
