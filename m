@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Fri, 24 Jul 2020 20:05:17 -0000
-Message-Id: <160435999677.22617.6973195194810882436@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 24 Jul 2020 20:06:51 -0000
+Message-Id: <160435999685.22617.14213771100402806693@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 6f24b15925ec83e65d4a143ef560368b5b6bd8ad
-    new: 8b603d0715a372f5827d3a6b19d9568bf854b687
+  - ref: refs/heads/x86/entry
+    old: 7f6fa101dfac8739764e47751d314551f6160c98
+    new: 72c3c0fe54a3f3ddea8f5ca468ddf9deaf2100b7
