@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Fri, 24 Jul 2020 19:23:18 -0000
-Message-Id: <160435999590.22617.5875678066351888278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Fri, 24 Jul 2020 19:25:26 -0000
+Message-Id: <160435999597.22617.4391650489018877962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 8f015890aa6f32978badd7e4ac0ed41a3ebe471b
-    new: 97194e739776675142feeafb44f6f310309875fe
   - ref: refs/heads/master
-    old: 8f015890aa6f32978badd7e4ac0ed41a3ebe471b
-    new: 97194e739776675142feeafb44f6f310309875fe
+    old: 4fa640dc52302b5e62b01b05c755b055549633ae
+    new: f37e99aca03f63aa3f2bd13ceaf769455d12c4b0
