@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Fri, 24 Jul 2020 05:14:56 -0000
-Message-Id: <160435997616.22617.5240006035092001506@gitolite.kernel.org>
+Date: Fri, 24 Jul 2020 05:16:15 -0000
+Message-Id: <160435997625.22617.6802416984058645026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,27 +11,18 @@ service: git-receive-pack
 user: xiang
 repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/tags/v5.6
+  - ref: refs/tags/v5.7
     old: 0000000000000000000000000000000000000000
-    new: 0ad2c0e5fc7bd5c5a60f88be1174271410254e32
-  - ref: refs/tags/v5.7-rc1
+    new: 6499c53216d11948deb2e39ccc9ca9824b8f38ab
+  - ref: refs/tags/v5.8-rc1
     old: 0000000000000000000000000000000000000000
-    new: 424aeb7bac4af3be0964d0b578a385efb0b82930
-  - ref: refs/tags/v5.7-rc2
+    new: 1eca23c384437f4208ccd940846c2920f69b731f
+  - ref: refs/tags/v5.8-rc2
     old: 0000000000000000000000000000000000000000
-    new: a288422dfe80c0cd6612c9057f64242c6e0b7511
-  - ref: refs/tags/v5.7-rc3
+    new: 770e1f41c77abae9307e63a70739ba1904b85044
+  - ref: refs/tags/v5.8-rc3
     old: 0000000000000000000000000000000000000000
-    new: d0709bb6da2ab6d49b11643e98abdf79b1a2817f
-  - ref: refs/tags/v5.7-rc4
+    new: b47cc0b6f2e3c7bb58280670e8fe4b250066c8a1
+  - ref: refs/tags/v5.8-rc4
     old: 0000000000000000000000000000000000000000
-    new: 6142b53a0b14856e032da7f14178ae7b63b2a09d
-  - ref: refs/tags/v5.7-rc5
-    old: 0000000000000000000000000000000000000000
-    new: b80e93f86a3e9938c9c46c4456d0d6d83c07974e
-  - ref: refs/tags/v5.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
-  - ref: refs/tags/v5.7-rc7
-    old: 0000000000000000000000000000000000000000
-    new: effde58ab3a6dc1211e9395066beba7e2c59d762
+    new: 5d6c002b4f4bf2220e1bbf297571062c4deff969
