@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 24 Jul 2020 05:11:43 -0000
-Message-Id: <160435997603.22617.5276178521565477624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
+Date: Fri, 24 Jul 2020 05:13:10 -0000
+Message-Id: <160435997610.22617.6758014982905929738@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/heads/master
-    old: c3cf631749745164c301157e1b0554d79549a4a5
-    new: b59396fda6bc746e54c08465157dc7593b871b29
+  - ref: refs/tags/v5.6-rc5
+    old: 0000000000000000000000000000000000000000
+    new: f63824d61a49150788a0cc3f8376b48d717bed3e
+  - ref: refs/tags/v5.6-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 5ec385dc02674cffa933f3f4ede6b060f085e273
+  - ref: refs/tags/v5.6-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 94a1322324e41cee460d20c465f712a4fe8f436a
