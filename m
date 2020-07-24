@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
-Date: Fri, 24 Jul 2020 23:10:23 -0000
-Message-Id: <160435999835.22617.1340281364467592069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 24 Jul 2020 23:17:15 -0000
+Message-Id: <160435999844.22617.3937224890051115552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/linux-cpupower-5.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8dd333db771c85339073d2421cb94f4b91b143c8
+  - ref: refs/heads/master
+    old: 3d20111cbd42c9ef3116bb629838bcbfea508cda
+    new: 418cca9555be40410bc0c8398e97ed5dc287a928
+  - ref: refs/heads/next
+    old: 4e02568307e449db3ef1899f1a62bfe8bd3f1d21
+    new: bb35597a00a770230f07530d7a826571d0149c33
+  - ref: refs/heads/seen
+    old: 88cae4f10cda6c24dca371e69612cacac54c4f5c
+    new: 111b36a66fe2c03ee1e2db8b5f15b6185bf83b3f
