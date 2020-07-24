@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Fri, 24 Jul 2020 07:12:03 -0000
-Message-Id: <160435997734.22617.1353833608097379573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Fri, 24 Jul 2020 07:29:01 -0000
+Message-Id: <160435997740.22617.1358729707546824383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/master
-    old: 00a09d78ea7ee2180d32280c9157677fef8d204c
-    new: dcd77a69da689e96913adf306b97252a84926b2b
+  - ref: refs/heads/linux-4.19.y-cip
+    old: 8cc0133895916b2a7ea17ae1fa9b37f5157916c9
+    new: 72750517bc5f1718ce3cb3fa75d4cadc05d27eee
