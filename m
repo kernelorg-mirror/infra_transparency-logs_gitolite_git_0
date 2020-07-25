@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 25 Jul 2020 21:20:40 -0000
-Message-Id: <160436000689.22617.5261770391332223460@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/klibc/klibc
+Date: Sat, 25 Jul 2020 21:21:34 -0000
+Message-Id: <160436000696.22617.3557396842563436190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: bwh
+repo: pub/scm/libs/klibc/klibc
 changes:
-  - ref: refs/heads/master
-    old: 1b034c4e09fa8296e00470afb6031e70ba08b833
-    new: 6d4f30c0b4b19ac9337b9058c118045765860918
+  - ref: refs/heads/execstack-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 9370be8552652231e84f8b8424dec81cd8b1b1ab
