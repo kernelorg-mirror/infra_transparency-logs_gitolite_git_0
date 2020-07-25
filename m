@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Sat, 25 Jul 2020 14:01:33 -0000
-Message-Id: <160436000521.22617.14378723424364531212@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 25 Jul 2020 14:13:46 -0000
+Message-Id: <160436000529.22617.12496266830323561428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: c355011a2509fdf6caa2a220e1534d61f14c4801
-    new: 1d458e5b8044d81b96cccfc82e3fd99cbb1eebf9
+  - ref: refs/heads/irq/irqchip-5.9
+    old: 9e735d642e227d269affb6683b69499f70e94f25
+    new: 538b63351607960ff2249460089daa31337ddeba
