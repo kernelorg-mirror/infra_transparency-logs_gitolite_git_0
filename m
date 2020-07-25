@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Sat, 25 Jul 2020 21:11:19 -0000
-Message-Id: <160436000675.22617.11122382896334161223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 25 Jul 2020 21:20:36 -0000
+Message-Id: <160436000682.22617.10204287121497594367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/drivers_soc_for_5.9
-    old: 0000000000000000000000000000000000000000
-    new: e50696d506c7b6d011c8ea67af6b8f8d45c90fd6
+  - ref: refs/heads/locking/core
+    old: 9a71df495c3d29dab596bb590e73fd8b20106e2d
+    new: c84d53051fcb4f3d14d5a245e1d7ee8512bcb199
