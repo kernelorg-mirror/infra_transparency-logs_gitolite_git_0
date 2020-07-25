@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/klibc/klibc
-Date: Sat, 25 Jul 2020 21:51:55 -0000
-Message-Id: <160436000734.22617.11265383559181130722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 25 Jul 2020 22:09:46 -0000
+Message-Id: <160436000741.22617.1108251175440971186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/libs/klibc/klibc
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: eae5223098f32ba5cbb83631cec2579f764ee6ff
-    new: 3df6e74ab78fc63aa025d07fb849ec9508cbf1c2
+  - ref: refs/heads/rcu/next
+    old: 83d0111cc01cd5ba7ee0a04af9ea7a1c801f13de
+    new: c86409b6f860e3da36b14dac6058c722d2cecfd4
