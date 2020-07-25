@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/klibc/klibc
-Date: Sat, 25 Jul 2020 23:17:18 -0000
-Message-Id: <160436000761.22617.11966090797367388120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Sat, 25 Jul 2020 23:57:02 -0000
+Message-Id: <160436000770.22617.1857407370244044286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/libs/klibc/klibc
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
   - ref: refs/heads/master
-    old: 3df6e74ab78fc63aa025d07fb849ec9508cbf1c2
-    new: 23273aa05bdc564eb8ff0565d9df9c3edfffaee9
+    old: 8754e1379e7089516a449821f88e1fe1ebbae5e1
+    new: 04300d66f0a06d572d9f2ad6768c38cabde22179
