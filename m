@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Sat, 25 Jul 2020 20:59:56 -0000
-Message-Id: <160436000667.22617.1811199644792697086@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Sat, 25 Jul 2020 21:11:19 -0000
+Message-Id: <160436000675.22617.11122382896334161223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/master
-    old: 4c6cbe557c48205f9b3d2aae4c166cd66446b240
-    new: eb6779f6f62173672b533cfbbff59758f710fb4f
+  - ref: refs/tags/drivers_soc_for_5.9
+    old: 0000000000000000000000000000000000000000
+    new: e50696d506c7b6d011c8ea67af6b8f8d45c90fd6
