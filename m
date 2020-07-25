@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 25 Jul 2020 15:50:02 -0000
-Message-Id: <160436000553.22617.4257339820428253775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Sat, 25 Jul 2020 16:01:34 -0000
+Message-Id: <160436000560.22617.10711303876326825898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/for-5.9/io_uring
-    old: f56040b81999871973d21f334b4657957422c90e
-    new: 4e147a766da5b3209edbc00d686dbf0124591442
-  - ref: refs/heads/for-next
-    old: 354bad2ac198111af0669370ef5b9238d8c94fda
-    new: 11a0d45f50771ab097f48ccbbdb40cf876b3e9fe
+  - ref: refs/heads/master
+    old: 0f6fdd072a948c498e13310e372030703ff38b63
+    new: 71541abe2df018ebdc8006a7e48875f3b30c0b4b
