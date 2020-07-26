@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/rbootd
-Date: Sun, 26 Jul 2020 15:40:36 -0000
-Message-Id: <160436001326.22617.18208893503733780297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 26 Jul 2020 16:03:06 -0000
+Message-Id: <160436001337.22617.2838894338755672507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/rbootd
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/v2.0-11
-    old: 0000000000000000000000000000000000000000
-    new: 28b8167605d22a6cd641a4607e689c9139cae67f
+  - ref: refs/heads/WIP.core/entry
+    old: bab3ce09b4d3fd2c147e9fc775204f9f7fb08326
+    new: 3d79357e922b95a5886edba63238aee9bac3fc1c
