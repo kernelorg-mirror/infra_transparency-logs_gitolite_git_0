@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
-Date: Sun, 26 Jul 2020 20:27:50 -0000
-Message-Id: <160436001590.22617.7667177669088733907@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 26 Jul 2020 20:29:21 -0000
+Message-Id: <160436001598.22617.17926232612457348837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for-next
-    old: 8a9ff875815944046903199e94eb6127dc0b22c1
-    new: 85e110244fb5d24de905a1d2f424998c7f549530
+  - ref: refs/tags/kbuild-fixes-v5.8-3
+    old: 0000000000000000000000000000000000000000
+    new: c8d7c7abdd05798d7685cfb3520f96194dbd0249
