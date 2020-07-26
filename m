@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/rbootd
-Date: Sun, 26 Jul 2020 10:02:58 -0000
-Message-Id: <160436000972.22617.2256318044853384932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sun, 26 Jul 2020 10:04:51 -0000
+Message-Id: <160436000983.22617.12310562345065243482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/rbootd
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
+  - ref: refs/tags/staging-5.8-rc7
     old: 0000000000000000000000000000000000000000
-    new: 28b8167605d22a6cd641a4607e689c9139cae67f
+    new: 3a04a3cda8a988dff534171a4ca2889fef8954a2
