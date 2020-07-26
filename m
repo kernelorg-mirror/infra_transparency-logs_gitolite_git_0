@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Sun, 26 Jul 2020 09:59:46 -0000
-Message-Id: <160436000962.22617.11793640149685528881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/rbootd
+Date: Sun, 26 Jul 2020 10:02:58 -0000
+Message-Id: <160436000972.22617.2256318044853384932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: deller
+repo: pub/scm/linux/kernel/git/deller/rbootd
 changes:
-  - ref: refs/tags/driver-core-5.8-rc7
+  - ref: refs/heads/master
     old: 0000000000000000000000000000000000000000
-    new: ada2bdc7ccd59f49d84c2c9c2d852d89bfb1de90
+    new: 28b8167605d22a6cd641a4607e689c9139cae67f
