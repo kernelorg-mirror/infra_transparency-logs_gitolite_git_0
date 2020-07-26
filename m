@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Sat, 25 Jul 2020 23:57:05 -0000
-Message-Id: <160436000782.22617.18031378974365936836@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
+Date: Sun, 26 Jul 2020 00:23:17 -0000
+Message-Id: <160436000793.22617.5004680805544852305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: jfern
+repo: pub/scm/linux/kernel/git/jfern/linux
 changes:
-  - ref: refs/tags/v5.8-rc5
+  - ref: refs/tags/core-sched-test-v2
     old: 0000000000000000000000000000000000000000
-    new: 11a2b71ea939c343764c1acd733e10e455cb51e9
-  - ref: refs/tags/v5.8-rc6
-    old: 0000000000000000000000000000000000000000
-    new: e00a63f888eae9670eb3091a98e62a87caa64e1d
+    new: a183ef93172005a5f5e882aaa75b4ab7ee4d0170
