@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Mon, 27 Jul 2020 09:58:32 -0000
-Message-Id: <160436002302.22617.16616528903569758437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Mon, 27 Jul 2020 10:02:09 -0000
+Message-Id: <160436002309.22617.16464200403976821067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/gpio-descriptors-spi
-    old: 0d0a405dc116f71b4570892ed5df360dcda3e14b
-    new: 7ab02f437c564cc0145e7259a4c51b0d05224e98
+  - ref: refs/heads/mount_setattr
+    old: 8aec4de91fe43052c969da59047224a9b04e14ed
+    new: b32290d66ade0505fffdb980b67c9ad4e2e35a11
