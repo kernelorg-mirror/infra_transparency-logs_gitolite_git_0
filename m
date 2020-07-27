@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 27 Jul 2020 11:08:35 -0000
-Message-Id: <160436002596.22617.7647899382257325691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Mon, 27 Jul 2020 11:12:12 -0000
+Message-Id: <160436002603.22617.3920293326909238515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/tags/usb-for-v5.9
+  - ref: refs/heads/pci/hv
     old: 0000000000000000000000000000000000000000
-    new: c48ee99d1cbbcf42c53acd3dcee9c5bd934adde7
+    new: d6af2ed29c7c1c311b96dac989dcb991e90ee195
