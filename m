@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Mon, 27 Jul 2020 23:34:24 -0000
-Message-Id: <160436004246.22617.5820891178935767494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Mon, 27 Jul 2020 23:34:28 -0000
+Message-Id: <160436004256.22617.16534644301465695629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/for-5.9/firmware-activate
-    old: 0000000000000000000000000000000000000000
-    new: d62450f8b77310bc62ef67d60db40d1fd3251da9
+  - ref: refs/heads/for-next
+    old: e6873087cce622bf5af5b519bdf781d086f6b2f4
+    new: 2c887638a5fa1ac5e2491ae911f50d554b604985
