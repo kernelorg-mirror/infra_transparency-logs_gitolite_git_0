@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Mon, 27 Jul 2020 10:18:03 -0000
-Message-Id: <160436002427.22617.4044022102962876742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Mon, 27 Jul 2020 10:32:28 -0000
+Message-Id: <160436002434.22617.11309400066111219585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/secretmemfd/v2
-    old: 4545484c05fb4bd2b701e7c0f4eef20a9792dfc2
-    new: 55d45407e9e250ffe2fb999f7779be2c7d5fd8b6
+  - ref: refs/heads/fuzzing/5.8-rc7
+    old: 0000000000000000000000000000000000000000
+    new: decd312d7b66e788232586d8c0cc0d9b86ddb057
