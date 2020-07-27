@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 27 Jul 2020 14:08:29 -0000
-Message-Id: <160436003236.22617.4176831934340616117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 27 Jul 2020 14:15:16 -0000
+Message-Id: <160436003245.22617.8947842694941306134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/for-next
-    old: 892adcf7364e253cbb242cd79df89296555f113a
-    new: dbcabe9df0571f85d3c5ff085e9d5ad40c690bd3
+  - ref: refs/heads/for-mfd-next
+    old: c61f4d58eefcb057ee7d04d43e72022d0367e7ef
+    new: 5a0376e58b7f0b4bd45933e9cacc059f0e2f0ea4
