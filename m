@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Mon, 27 Jul 2020 16:07:26 -0000
-Message-Id: <160436003536.22617.5615053825161722629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Mon, 27 Jul 2020 16:07:25 -0000
+Message-Id: <160436003543.22617.3707767097977148702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/pci/dwc
-    old: 936fa5cd7b8e3e2a21b434d0f3ac29784ac69791
-    new: c2fa6cf76d204e296e2e295d821500e0b291697d
+  - ref: refs/heads/wip/jgg-for-next
+    old: 8b603d0715a372f5827d3a6b19d9568bf854b687
+    new: 47fda651d5af2506deac57d54887cf55ce26e244
