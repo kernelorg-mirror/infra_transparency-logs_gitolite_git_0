@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Mon, 27 Jul 2020 07:59:12 -0000
-Message-Id: <160436002086.22617.2917108933781397515@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Mon, 27 Jul 2020 08:01:54 -0000
+Message-Id: <160436002097.22617.2223084502236247718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
-  - ref: refs/tags/rm-unicore32
-    old: 0000000000000000000000000000000000000000
-    new: f2db5af42bcaf46cca77fa3a75ba00c999c75949
+  - ref: refs/heads/asm-generic
+    old: 060dc911501f6ee222569304f50962172a52b1d6
+    new: 791ce34437d83bca629ad5149ecf274fefb22d4b
