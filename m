@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Mon, 27 Jul 2020 14:29:18 -0000
-Message-Id: <160436003309.22617.7113735136486222630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Mon, 27 Jul 2020 14:38:09 -0000
+Message-Id: <160436003319.22617.5235002927740147071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/tags/for_autotest
-    old: 0de61abfa78df2992ebd2b0ca7f1ea04e9a91d4f
-    new: 91399e42d9bcee7fbb7b01ca4d77c81049c967ce
-  - ref: refs/tags/for_autotest_next
-    old: 0de61abfa78df2992ebd2b0ca7f1ea04e9a91d4f
-    new: 91399e42d9bcee7fbb7b01ca4d77c81049c967ce
-  - ref: refs/tags/for_upstream
-    old: 0de61abfa78df2992ebd2b0ca7f1ea04e9a91d4f
-    new: 91399e42d9bcee7fbb7b01ca4d77c81049c967ce
+  - ref: refs/heads/master
+    old: f37e99aca03f63aa3f2bd13ceaf769455d12c4b0
+    new: 92ed301919932f777713b9172e525674157e983d
+  - ref: refs/tags/v5.8-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 629727c85a175b5dd28ce5fd9ae40ff3f5c0fcd6
