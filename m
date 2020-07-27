@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 27 Jul 2020 16:53:50 -0000
-Message-Id: <160436003666.22617.16476351125151744140@gitolite.kernel.org>
+Date: Mon, 27 Jul 2020 17:05:47 -0000
+Message-Id: <160436003676.22617.5264463304632747837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/master
-    old: dcb7fd82c75ee2d6e6f9d8cc71c52519ed52e258
-    new: 92ed301919932f777713b9172e525674157e983d
+  - ref: refs/heads/wip-fscrypt
+    old: 81152b7f1a663afb3e6698d9ebd0b4ef2d362087
+    new: 9d1e12afbceb3b8e1dea03feda59b3e3130253c3
