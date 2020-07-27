@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
-Date: Mon, 27 Jul 2020 08:19:55 -0000
-Message-Id: <160436002150.22617.9684241497903490177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Mon, 27 Jul 2020 08:32:40 -0000
+Message-Id: <160436002157.22617.8098196856414970226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
-  - ref: refs/heads/for-next
-    old: ec2e8e5a6826e4aa9b92fbfa540050f4f23f8aa0
-    new: e518e6e0108d58e8f47a09d902ebdd5a5d23de95
+  - ref: refs/heads/asm-generic
+    old: 791ce34437d83bca629ad5149ecf274fefb22d4b
+    new: 214ba3584b2e2c57536fa8aed52521ac59c5b448
