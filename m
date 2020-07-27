@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Mon, 27 Jul 2020 11:59:08 -0000
-Message-Id: <160436002662.22617.6832002656333709188@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 27 Jul 2020 12:07:21 -0000
+Message-Id: <160436002673.22617.15724337754085377521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/arm-smmu-updates
-    old: 7f4106833cfaa7bbfd4af605dccea6024f586a2c
-    new: 97726f4ff70b2e6b2b8ef6716bf8a3d7f907eccf
+  - ref: refs/heads/bleeding-edge
+    old: c92effafc00eaa542ebc45559fb420b2e67efdf4
+    new: 76e583ef1db6d717e38ea30cf6a071ab212760d8
