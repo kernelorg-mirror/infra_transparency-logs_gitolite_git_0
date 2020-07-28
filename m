@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
-Date: Tue, 28 Jul 2020 09:15:36 -0000
-Message-Id: <160436004789.22617.2985082318660153272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Tue, 28 Jul 2020 09:19:38 -0000
+Message-Id: <160436004797.22617.7116292640988579226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: senozhatsky
-repo: pub/scm/linux/kernel/git/printk/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/for-next
-    old: 129650e8519f7ec26e0b8398a0473408a16a47da
-    new: 4b478f21d6fefc5848472eb0d0571cd1a3dca466
+  - ref: refs/heads/aspeed/dt
+    old: 0000000000000000000000000000000000000000
+    new: 2c887638a5fa1ac5e2491ae911f50d554b604985
