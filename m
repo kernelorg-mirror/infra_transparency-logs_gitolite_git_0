@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 28 Jul 2020 09:55:36 -0000
-Message-Id: <160436004896.22617.3442013577331941086@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Tue, 28 Jul 2020 10:02:46 -0000
+Message-Id: <160436004904.22617.16476171610314878605@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/tags/for_autotest
-    old: 738d49d08f42913f6616fc89ba80c3d896484cdc
-    new: 2fede29565b4c726146a3b5b5fb369c82a435317
-  - ref: refs/tags/for_autotest_next
-    old: 738d49d08f42913f6616fc89ba80c3d896484cdc
-    new: 2fede29565b4c726146a3b5b5fb369c82a435317
-  - ref: refs/tags/for_upstream
-    old: 738d49d08f42913f6616fc89ba80c3d896484cdc
-    new: 2fede29565b4c726146a3b5b5fb369c82a435317
+  - ref: refs/heads/pretty
+    old: 88c55ae9bd0d40cb0a0bd2aea74b823fb09c82a9
+    new: c987f9620ff2e8df2e59bce9ebe1e7706830d02b
