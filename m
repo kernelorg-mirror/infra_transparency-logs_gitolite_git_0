@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 28 Jul 2020 10:41:28 -0000
-Message-Id: <160436004991.22617.3569620354970692668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 28 Jul 2020 10:45:14 -0000
+Message-Id: <160436005002.22617.4143321310342137717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 363885d7c62e293fb093c7c355bf5f05fa0a25a9
-    new: f6dfbe31e8fa5cbd5bc89df9d7f0fa0af7e69981
+  - ref: refs/heads/sched/core
+    old: 13efa616124f7eec7d6a58adeeef31864aa03879
+    new: c1b7b8d42b5422627b0a8268416a60748f8d000f
+  - ref: refs/heads/tip
+    old: ca50f743a3bb539d42e63044d1d5247e970cabdd
+    new: 717d4097c72181c30edf8e35b975b5b4377d020a
+  - ref: refs/heads/locking/nmi
+    old: 0000000000000000000000000000000000000000
+    new: ed00495333ccc80fc8fb86fb43773c3c2a499466
