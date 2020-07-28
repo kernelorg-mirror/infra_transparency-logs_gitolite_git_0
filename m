@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Tue, 28 Jul 2020 09:38:09 -0000
-Message-Id: <160436004856.22617.14230555130717197571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
+Date: Tue, 28 Jul 2020 09:47:40 -0000
+Message-Id: <160436004866.22617.6620826101187665471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/tags/mlx5-updates-2020-07-28
-    old: 0000000000000000000000000000000000000000
-    new: 340614082e5743a2adb0321c82c4c03344b871e4
+  - ref: refs/heads/erofs-pending
+    old: 9fecb619c3dd2cbdf0c2b35dc7e81b6d9731d353
+    new: 4caecb25ee8710c6516c898df4fdf1a0c18a79c2
