@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Tue, 28 Jul 2020 10:02:46 -0000
-Message-Id: <160436004904.22617.16476171610314878605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Tue, 28 Jul 2020 10:18:47 -0000
+Message-Id: <160436004912.22617.13829143654411324025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/pretty
-    old: 88c55ae9bd0d40cb0a0bd2aea74b823fb09c82a9
-    new: c987f9620ff2e8df2e59bce9ebe1e7706830d02b
+  - ref: refs/heads/pci/tegra
+    old: e7b856dfcec6d3bf028adee8c65342d7035914a1
+    new: a6fbb4a4a7f0afeec287a7b1e6bdb9e48c75c4d0
