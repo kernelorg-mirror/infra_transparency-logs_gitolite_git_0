@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 28 Jul 2020 15:33:55 -0000
-Message-Id: <160436005307.22617.16156898683974236694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
+Date: Tue, 28 Jul 2020 15:35:00 -0000
+Message-Id: <160436005315.22617.224161376402417909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
 changes:
-  - ref: refs/heads/usb-testing
-    old: 25252919a1050e4e013a40e4c5d2645e677157a0
-    new: fa56dd9152ef955bd21082c5330e4dff8621bca6
+  - ref: refs/heads/for-next
+    old: 4cd87f5bfded0404fa4463c8a3de8abe5327268c
+    new: f046e4a3f0b95bcc410116acbe7e04e648d48f97
