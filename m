@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 29 Jul 2020 10:53:01 -0000
-Message-Id: <160436006597.22617.8002825861416403281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Wed, 29 Jul 2020 11:15:20 -0000
+Message-Id: <160436006605.22617.11887771227743158993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/sched/fifo
-    old: 8b700983de82f79e05b2c1136d6513ea4c9b22c4
-    new: 4fd5750af02ab7bba7c58a073060cc1da8a69173
+  - ref: refs/heads/ceph-fscrypt-experimental
+    old: 97dc738f595683abd7df2761d5a4dd411de88195
+    new: 7234519348303fa6ac19d3acebf2c365d1c6b352
