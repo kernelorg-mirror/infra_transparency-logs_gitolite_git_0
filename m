@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Wed, 29 Jul 2020 17:25:31 -0000
-Message-Id: <160436007709.22617.16916239154431741917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 29 Jul 2020 17:26:35 -0000
+Message-Id: <160436007716.22617.549332781074955988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/config-endian
-    old: 88d1b5feae32df5fc0435516325e1ce6487e9352
-    new: 97df218cd208eb7058a84fff53a20312a85e8f46
-  - ref: refs/heads/linux-next
-    old: 88d1b5feae32df5fc0435516325e1ce6487e9352
-    new: 97df218cd208eb7058a84fff53a20312a85e8f46
-  - ref: refs/heads/vhost
-    old: 88d1b5feae32df5fc0435516325e1ce6487e9352
-    new: 97df218cd208eb7058a84fff53a20312a85e8f46
-  - ref: refs/tags/for_linus
-    old: 184c0738b62de53ea294d44792897aa00346b3c7
-    new: b3018a3f1b3082ca0cb9ea64f04b72ccb020a638
+  - ref: refs/heads/wip/jgg-for-rc
+    old: 5351a56b1a4ceafd7a17ebfdf3cda430cdfd365d
+    new: 81530ab08ef002f90b7dc68f5a69816b0e3be803
