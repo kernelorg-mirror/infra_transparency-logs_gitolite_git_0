@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Wed, 29 Jul 2020 14:07:24 -0000
-Message-Id: <160436007052.22617.891457320165246864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Wed, 29 Jul 2020 14:14:28 -0000
+Message-Id: <160436007062.22617.5576524123729190488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: arnd
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/tags/audit-pr-20200729
+  - ref: refs/tags/arm-soc-5.9
     old: 0000000000000000000000000000000000000000
-    new: f6e1ad69e2972f8d77c35d022ab1f62ae5952f87
+    new: c1a3ac18e4060874d946437246e7850d78eee984
+  - ref: refs/tags/arm-newsoc-5.9
+    old: 0000000000000000000000000000000000000000
+    new: fbd6120acae06ca9a42fd6ceae84c9cae3b7e34f
+  - ref: refs/tags/arm-dt-5.9
+    old: 0000000000000000000000000000000000000000
+    new: 21ef5ec72d68d558b1a7914f9ff7272480e9a7f2
+  - ref: refs/tags/arm-drivers-5.9
+    old: 0000000000000000000000000000000000000000
+    new: 956262a3020c70cc1c76b9ef0cd226a97dba2af4
+  - ref: refs/tags/arm-defconfig-5.9
+    old: 0000000000000000000000000000000000000000
+    new: 8166fff79672d9225a7cd7f9dfc01cf4dc2d37b6
