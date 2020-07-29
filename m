@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 29 Jul 2020 06:00:21 -0000
-Message-Id: <160436006128.22617.3690127258626662442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Wed, 29 Jul 2020 06:12:26 -0000
+Message-Id: <160436006138.22617.10924509623501389421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/queue-next
-    old: 377b1baede36d61c4f72ea8abca2e399c3197c85
-    new: 68dde82208d4a957929647f23d29c546d6bf66ad
-  - ref: refs/heads/queue-rc
-    old: ba375da037fb95c046557a65ad9a0d3c3ccbbdae
-    new: 0bfbd71f126d96a8b559463e3a7ca20dd92623d5
+  - ref: refs/heads/linux-4.4.y-cip
+    old: f0e582bd5a0891c339390c8eb31c4221547565e3
+    new: e3356f8241e045d9e9e07d85d93f92d53ba742b9
