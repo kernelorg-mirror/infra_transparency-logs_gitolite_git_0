@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Wed, 29 Jul 2020 02:09:39 -0000
-Message-Id: <160436005990.22617.5208162005366636076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/song/md
+Date: Wed, 29 Jul 2020 02:50:13 -0000
+Message-Id: <160436005998.22617.16264064761255338760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: song
+repo: pub/scm/linux/kernel/git/song/md
 changes:
-  - ref: refs/tags/usb-ci-v5.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: e01efdb5eedf08562bb7ea198a9cc9c4bc1c8fb1
+  - ref: refs/heads/md-next
+    old: 6f670437955f074d86adc0e4f7838c137c7d8ff4
+    new: 4fdedbcc914e49851eb9f0ac7b8f2fe41407c935
