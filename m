@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 29 Jul 2020 13:52:21 -0000
-Message-Id: <160436007021.22617.18002366507810970698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
+Date: Wed, 29 Jul 2020 13:53:18 -0000
+Message-Id: <160436007031.22617.1747854349300833427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: rppt
+repo: pub/scm/linux/kernel/git/rppt/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 465352676bf1ad6193ab04d3fc5ef4af7f6995e4
-    new: 8ade0c2fabd3f15e334cc1b8e3780477ae7b9662
-  - ref: refs/heads/for-next
-    old: 00577769eeb30a6419613d5c215e8a3324a3dd2c
-    new: 11ba28229f8258164731e42f4c3e93762cb6578e
+  - ref: refs/heads/memblock/iterators-cleanup/v2
+    old: 0000000000000000000000000000000000000000
+    new: 5ac7d288203e2bb6cfebc4eda4a414ee3a7ce2c4
