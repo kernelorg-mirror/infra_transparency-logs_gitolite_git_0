@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
-Date: Wed, 29 Jul 2020 13:22:23 -0000
-Message-Id: <160436006945.22617.655375878373791453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Wed, 29 Jul 2020 13:22:58 -0000
+Message-Id: <160436006952.22617.8255689318494615362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/tags/memory-controller-drv-5.9-2
-    old: 0000000000000000000000000000000000000000
-    new: 4ef4b42242f58d70038e0c8c947a6ea314218f42
+  - ref: refs/heads/dev
+    old: 76ab7b97661164d7ad5b04673acc447bafa73726
+    new: fce84ff0e1fdc88aa9521293a010501141156d3c
