@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Wed, 29 Jul 2020 14:01:35 -0000
-Message-Id: <160436007040.22617.14283294112171968890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Wed, 29 Jul 2020 14:05:49 -0000
+Message-Id: <160436007046.22617.15200105284853733234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/stable-5.8
-    old: 75678579a536777963e0b4a5f637ec0c7e1416e1
-    new: 8ac68dc455d9d18241d44b96800d73229029ed34
+  - ref: refs/heads/config-endian
+    old: 84d40e4b4bc64456abf5ef5663871053b40e84ac
+    new: be9259ad619eb77d00f08b807b70205ec9f93764
+  - ref: refs/heads/linux-next
+    old: 84d40e4b4bc64456abf5ef5663871053b40e84ac
+    new: be9259ad619eb77d00f08b807b70205ec9f93764
+  - ref: refs/heads/vhost
+    old: 84d40e4b4bc64456abf5ef5663871053b40e84ac
+    new: be9259ad619eb77d00f08b807b70205ec9f93764
