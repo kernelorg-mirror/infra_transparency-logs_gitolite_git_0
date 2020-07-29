@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/song/md
-Date: Wed, 29 Jul 2020 02:50:13 -0000
-Message-Id: <160436005998.22617.16264064761255338760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 29 Jul 2020 04:06:43 -0000
+Message-Id: <160436006004.22617.2918528199943348325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: song
-repo: pub/scm/linux/kernel/git/song/md
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/md-next
-    old: 6f670437955f074d86adc0e4f7838c137c7d8ff4
-    new: 4fdedbcc914e49851eb9f0ac7b8f2fe41407c935
+  - ref: refs/tags/mkp-scsi-queue
+    old: 81f08a61558ff89bc00f635f1866341182cda319
+    new: cca7a2abe4ba07dd9d04eadbbca8cf075fdf9aa5
