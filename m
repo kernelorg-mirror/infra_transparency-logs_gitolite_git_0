@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 29 Jul 2020 20:07:23 -0000
-Message-Id: <160436007945.22617.5432602886433830081@gitolite.kernel.org>
+Date: Wed, 29 Jul 2020 20:09:18 -0000
+Message-Id: <160436007955.22617.9281497061810979726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: ebiggers
 repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
   - ref: refs/heads/wip-inlinecrypt
-    old: 01fbaf25a5d1ae988b73338af22b766fec858dc2
-    new: 8195029c5325dff243dcdd296952c9ecb1b3dffc
+    old: 8195029c5325dff243dcdd296952c9ecb1b3dffc
+    new: 6597c64b681e00827d1d7675aaf8db20b27685d4
