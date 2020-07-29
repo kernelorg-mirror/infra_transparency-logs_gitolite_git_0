@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 29 Jul 2020 19:56:59 -0000
-Message-Id: <160436007929.22617.6366776236238645490@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Wed, 29 Jul 2020 19:59:54 -0000
+Message-Id: <160436007937.22617.11329817317460915044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/pci/virtualization
-    old: 3f9a7a13fe4cb6e119e4e4745fbf975d30bfac9b
-    new: 45beb31d3afb651bb5c41897e46bd4fa9980c51c
+  - ref: refs/heads/s3c-multiplatform
+    old: e08936bf3b16d35083359c35018934eb9e470160
+    new: cea9a00765605be676eb3c082a9bbe2d591603e2
