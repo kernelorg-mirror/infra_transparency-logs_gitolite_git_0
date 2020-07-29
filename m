@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Wed, 29 Jul 2020 09:55:44 -0000
-Message-Id: <160436006546.22617.12015306614139156626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 29 Jul 2020 10:07:11 -0000
+Message-Id: <160436006552.22617.17582740609663694636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 795cf36094337b5223c03e151184b50415ca4df5
-    new: b38481347944c76617d0bc144649457901898cc7
+  - ref: refs/heads/timers/late-cpu-1418040
+    old: d30447c04767ecd38109a0a64b027f76c5756b20
+    new: 6d5c0f1becd1e3d590d2bb8585509099a04e3e3d
