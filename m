@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 29 Jul 2020 17:26:35 -0000
-Message-Id: <160436007716.22617.549332781074955988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
+Date: Wed, 29 Jul 2020 17:33:56 -0000
+Message-Id: <160436007724.22617.1786152054537361836@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/heads/wip/jgg-for-rc
-    old: 5351a56b1a4ceafd7a17ebfdf3cda430cdfd365d
-    new: 81530ab08ef002f90b7dc68f5a69816b0e3be803
+  - ref: refs/heads/erofs-pending
+    old: 1f09024ed8dd2b586bfd0216a024e2f8d8321840
+    new: 4b3a9c1b91ed24beaf6dfc42372f77688ff084ba
