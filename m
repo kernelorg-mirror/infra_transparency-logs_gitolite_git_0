@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 29 Jul 2020 12:19:34 -0000
-Message-Id: <160436006867.22617.13558559947909241959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Wed, 29 Jul 2020 12:33:30 -0000
+Message-Id: <160436006878.22617.11630477046128695469@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/master
-    old: e8926783181347365c9f2a9f5b7c4220be6e3b45
-    new: 04b4571786305a76ad81757bbec78eb16a5de582
-  - ref: refs/tags/next-20200729
-    old: 0000000000000000000000000000000000000000
-    new: 243070b35d3cb34430505ee52316121089fb25ae
+  - ref: refs/heads/rdma-next
+    old: 2829e9823b4db315bf1b0d4044c014c69daa22b5
+    new: e438e88e5fe0e812907be35c270140393abda596
