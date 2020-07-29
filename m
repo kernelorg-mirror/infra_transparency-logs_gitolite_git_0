@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Wed, 29 Jul 2020 00:59:14 -0000
-Message-Id: <160436005933.22617.12677375261168335019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/song/md
+Date: Wed, 29 Jul 2020 01:13:44 -0000
+Message-Id: <160436005943.22617.16710093161612246028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: song
+repo: pub/scm/linux/kernel/git/song/md
 changes:
-  - ref: refs/heads/master
-    old: 608b4adab17889576c6636311f495b1a52418c69
-    new: 490ed0b908d371cd9ab63fc142213e5d02d810ee
+  - ref: refs/heads/md-next
+    old: 76d555427b1d71b3687209689932211b75689e8a
+    new: 6f670437955f074d86adc0e4f7838c137c7d8ff4
