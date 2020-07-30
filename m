@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Thu, 30 Jul 2020 04:09:05 -0000
-Message-Id: <160436008510.22617.4501093150210765647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 30 Jul 2020 04:37:56 -0000
+Message-Id: <160436008518.22617.12141502850137695936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/cpufreq/arm/linux-next
-    old: 887d5fc82cb4a532d9b6f3e7d9def08a98569386
-    new: 12322986d5268b05698dc1c6c0ed61fe2528b8ce
+  - ref: refs/heads/master
+    old: d3590ebf6f91350192737dd1d1b219c05277f067
+    new: 83bdc7275e6206f560d247be856bceba3e1ed8f2
