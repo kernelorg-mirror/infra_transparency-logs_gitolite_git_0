@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Thu, 30 Jul 2020 13:56:47 -0000
-Message-Id: <160436009153.22617.12795349796621152089@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Thu, 30 Jul 2020 14:30:56 -0000
+Message-Id: <160436009159.22617.14106601939054252157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/heads/next
-    old: a394cf6e854d40968d43693597532a242019e337
-    new: 0bff2a2e4ffc8ed747def4a9e68daa352aa5a160
+  - ref: refs/heads/master
+    old: 6eec87c73effe0aff226d0bf246f2108728874bc
+    new: c9e8fa0d3f2edd7363679d489c54551dbd8245ca
