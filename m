@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Thu, 30 Jul 2020 09:45:44 -0000
-Message-Id: <160436008915.22617.2507337629125089235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 30 Jul 2020 09:55:58 -0000
+Message-Id: <160436008923.22617.18349609041296281014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-next
-    old: b8fb642afa0277a0a9072fe119c1fce18437de0d
-    new: 6ced5ff0be8e94871ba846dfbddf69d21363f3d7
+  - ref: refs/heads/master
+    old: cbbdfa6f331980c6786b4ca5df53c37b90df3246
+    new: 34ec58b9fd1c0a353892e962fb0d4834d0d7283d
