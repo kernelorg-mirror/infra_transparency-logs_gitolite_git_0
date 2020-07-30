@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Thu, 30 Jul 2020 05:19:51 -0000
-Message-Id: <160436008591.22617.9018424952238041378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Thu, 30 Jul 2020 05:30:00 -0000
+Message-Id: <160436008601.22617.10035971750139731843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/tags/qcom-drivers-for-5.9-2
-    old: 0000000000000000000000000000000000000000
-    new: 28d1d8ae9123d8d73fc566940127e87e59480a1f
+  - ref: refs/heads/cpufreq/arm/linux-next
+    old: dbd10670a3131f2eab71217935711e248177f8c7
+    new: 70fe3f031ba7f436835fd2a339a97f59086b22c9
