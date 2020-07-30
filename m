@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Thu, 30 Jul 2020 18:57:41 -0000
-Message-Id: <160436009532.22617.15033695862241362160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 30 Jul 2020 19:49:36 -0000
+Message-Id: <160436009539.22617.17083169046983966304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/asoc-5.8
-    old: dc5fb6d2e8dff0dd61c9b55508c46e73a67e9ea8
-    new: 20196e0e3840a36defd79e036d4430c482e3ce8d
+  - ref: refs/heads/renesas/i2c/slave-testunit
+    old: 0ba32d91003b1b1ff8a8fd1d74cdb140e7aedafe
+    new: cc4bc911b442183b6a76f4444208790ce4d1d31c
