@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Thu, 30 Jul 2020 05:30:00 -0000
-Message-Id: <160436008601.22617.10035971750139731843@gitolite.kernel.org>
+Date: Thu, 30 Jul 2020 06:10:41 -0000
+Message-Id: <160436008612.22617.4863148833658282054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: vireshk
 repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
   - ref: refs/heads/cpufreq/arm/linux-next
-    old: dbd10670a3131f2eab71217935711e248177f8c7
-    new: 70fe3f031ba7f436835fd2a339a97f59086b22c9
+    old: 70fe3f031ba7f436835fd2a339a97f59086b22c9
+    new: f259eab3ea0e7ed73db91f6358274dd3a9a27d79
