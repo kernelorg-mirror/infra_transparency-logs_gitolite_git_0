@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Thu, 30 Jul 2020 23:06:48 -0000
-Message-Id: <160436009788.22617.14003540046456004456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 30 Jul 2020 23:08:16 -0000
+Message-Id: <160436009798.22617.16592948919114713197@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/ras/ras
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/edac_updates_for_5.9
-    old: 0000000000000000000000000000000000000000
-    new: 20e9fe3f14ff5cd51a02b0648e237992ad9a66f8
+  - ref: refs/heads/dev-queue
+    old: dccda68ab931470b86711ac02350792255206321
+    new: 23a014a87089cebf61978eb5ba06de8a219a2a7e
