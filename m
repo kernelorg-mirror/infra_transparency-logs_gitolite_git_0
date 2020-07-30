@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 30 Jul 2020 15:13:03 -0000
-Message-Id: <160436009194.22617.16073095035603530296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Thu, 30 Jul 2020 15:13:28 -0000
+Message-Id: <160436009201.22617.6687325216206103728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: 41d707b7332f1386642c47eb078110ca368a46f5
-    new: 05837fccb5dc19bf40acfddaa8e74095b0fbe256
+  - ref: refs/heads/next
+    old: 0bff2a2e4ffc8ed747def4a9e68daa352aa5a160
+    new: 16314874b12b451bd5a1df86bcb69745eb487502
