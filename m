@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Thu, 30 Jul 2020 01:48:17 -0000
-Message-Id: <160436008442.22617.12123452144443074237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Thu, 30 Jul 2020 02:23:24 -0000
+Message-Id: <160436008449.22617.17143951041135172767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 9ed23c49bc00a1fde6db8bb147f8f8d2337f2ad7
-    new: 6eec87c73effe0aff226d0bf246f2108728874bc
+  - ref: refs/tags/mkp-scsi-queue
+    old: cca7a2abe4ba07dd9d04eadbbca8cf075fdf9aa5
+    new: c35079d558d0f3cf59a2fc3684aacd2a3055a50d
