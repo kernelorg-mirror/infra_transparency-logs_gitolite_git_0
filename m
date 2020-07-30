@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Thu, 30 Jul 2020 22:27:36 -0000
-Message-Id: <160436009732.22617.7076698831305034265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 30 Jul 2020 22:44:47 -0000
+Message-Id: <160436009742.22617.1923048511266817378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/for-next
-    old: f4124acff8a9bd70f63ebf40b4959d1b5b807db5
-    new: 3f02794888213efb224ef8e38d5d0e0f74b95416
+  - ref: refs/heads/master
+    old: 1c45746c4fafbba5186ed213e042c0a6c57cbec2
+    new: 80546ac4586c0bd326aa7ce80f076646db02bcd0
