@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs
-Date: Fri, 31 Jul 2020 02:56:57 -0000
-Message-Id: <160436010251.22617.8382991583026567924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Fri, 31 Jul 2020 03:05:58 -0000
+Message-Id: <160436010261.22617.12597733906685945457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/dev-test
-    old: 21b0b363f6dd2ed65be42b9b2bec393a221a5034
-    new: 0b777add26fa151931341e3bb1ea0f43f9e5f7f7
+  - ref: refs/heads/fixes
+    old: fa5a198359053c8e21dcc2b39c0e13871059bc9f
+    new: 1b4cab57f3bababb8f2b69c2d8852c5dcdc7448d
