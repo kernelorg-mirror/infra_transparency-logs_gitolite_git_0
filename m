@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
-Date: Fri, 31 Jul 2020 15:57:05 -0000
-Message-Id: <160436011205.22617.10492613335913558683@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Fri, 31 Jul 2020 16:07:40 -0000
+Message-Id: <160436011216.22617.1889775240600591102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tsbogend
-repo: pub/scm/linux/kernel/git/mips/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/mips-next
-    old: c3028b951ed15b7c3409c6d9a69dad615de23d3f
-    new: bc6e8dc112133a60efbede8acde36dd5d1e748a1
+  - ref: refs/heads/socfpga_dts_fix_for_v5.8_v3
+    old: 30a61ce65aa5c0b9458c89836fec608e2682fc4e
+    new: dc2f6ce76fe2a4d34b40d79591b6a4706d4ba7f7
