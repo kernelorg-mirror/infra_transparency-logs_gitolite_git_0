@@ -1,46 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 31 Jul 2020 17:01:07 -0000
-Message-Id: <160436011469.22617.1573598850565369326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Fri, 31 Jul 2020 17:08:43 -0000
+Message-Id: <160436011480.22617.3084420030147292207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/tags/v4.14.190
-    old: 0000000000000000000000000000000000000000
-    new: 25ea7dc86d2f070fe65009457aa2c8839baff1ea
-  - ref: refs/tags/v4.14.191
-    old: 0000000000000000000000000000000000000000
-    new: 3d8bf1b70047c09c51303048584ecac56b7a931a
-  - ref: refs/tags/v4.19.135
-    old: 0000000000000000000000000000000000000000
-    new: e92381bc87b918090790202af5d941a72494b165
-  - ref: refs/tags/v4.19.136
-    old: 0000000000000000000000000000000000000000
-    new: 2c92274d67b24abe870b5f41928078360aab9189
-  - ref: refs/tags/v4.4.232
-    old: 0000000000000000000000000000000000000000
-    new: 2d660d12c2d13550d342a4a4701b2c80e7dd378f
-  - ref: refs/tags/v4.9.232
-    old: 0000000000000000000000000000000000000000
-    new: 08f1325d3e4cc6defb41bec203119eae4410d5a0
-  - ref: refs/tags/v5.4.54
-    old: 0000000000000000000000000000000000000000
-    new: 38842590df33aaff16ed914d118780b7b7ce64da
-  - ref: refs/tags/v5.4.55
-    old: 0000000000000000000000000000000000000000
-    new: 6441b8ddc425d354e6c1d99d8bd6bda8d71b2c5b
-  - ref: refs/tags/v5.7.11
-    old: 0000000000000000000000000000000000000000
-    new: b45d3663d661d0c07410da99ae375faccbf0ef77
-  - ref: refs/tags/v5.7.12
-    old: 0000000000000000000000000000000000000000
-    new: 9d3f80caee5b6549284d5d932f8355c11f8af1e3
-  - ref: refs/tags/v5.8-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 629727c85a175b5dd28ce5fd9ae40ff3f5c0fcd6
+  - ref: refs/heads/for-mfd-next
+    old: 5a0376e58b7f0b4bd45933e9cacc059f0e2f0ea4
+    new: 3ce0baa5b7d899f9085ca3136f43cb765b6cc41d
