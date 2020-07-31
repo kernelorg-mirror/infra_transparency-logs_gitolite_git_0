@@ -1,16 +1,55 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Fri, 31 Jul 2020 01:58:35 -0000
-Message-Id: <160436010173.22617.13739913359758453492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 31 Jul 2020 02:36:14 -0000
+Message-Id: <160436010180.22617.13055530847084460747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/queue-5.4
-    old: 8846ca1c70214b838e507bfdb427b5d219c97d33
-    new: b7b4d968586e1828d53fa8a9f3e455b982d26b1f
+  - ref: refs/heads/v5.4-rt-rebase
+    old: 24ee963d93a35b198c6ca21b38ee73c4e7a16b89
+    new: 240af9c8683a7dfa3961f8439c8a6a369642134b
+  - ref: refs/tags/v4.14.189
+    old: 0000000000000000000000000000000000000000
+    new: 0d27eaf7ec3e678d358de05c2ea4dc48796e9d3d
+  - ref: refs/tags/v4.14.190
+    old: 0000000000000000000000000000000000000000
+    new: 25ea7dc86d2f070fe65009457aa2c8839baff1ea
+  - ref: refs/tags/v4.19.134
+    old: 0000000000000000000000000000000000000000
+    new: 041745cea39edb0d98067704f88cb82f738d11d6
+  - ref: refs/tags/v4.19.135
+    old: 0000000000000000000000000000000000000000
+    new: e92381bc87b918090790202af5d941a72494b165
+  - ref: refs/tags/v4.4.231
+    old: 0000000000000000000000000000000000000000
+    new: 04f4477b2677b1613e335e291f63e377006725d7
+  - ref: refs/tags/v4.9.231
+    old: 0000000000000000000000000000000000000000
+    new: 1f4e460b007d2b5d1ebe9f7f20a7caf1e9ca4f23
+  - ref: refs/tags/v5.4.53
+    old: 0000000000000000000000000000000000000000
+    new: f0c560ca6aa06b4c2a930f958551a32bef54dfc7
+  - ref: refs/tags/v5.4.54
+    old: 0000000000000000000000000000000000000000
+    new: 38842590df33aaff16ed914d118780b7b7ce64da
+  - ref: refs/tags/v5.4.54-rt32
+    old: 0000000000000000000000000000000000000000
+    new: 2e19c399d4277e20bacb7f77b0bd3e303986a60c
+  - ref: refs/tags/v5.4.54-rt32-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 5e561f127292020cb3b105f1f6c7b936024484a8
+  - ref: refs/tags/v5.7.10
+    old: 0000000000000000000000000000000000000000
+    new: 0cfee11cb8918d2578200b3b532693a0c8039f6e
+  - ref: refs/tags/v5.7.11
+    old: 0000000000000000000000000000000000000000
+    new: b45d3663d661d0c07410da99ae375faccbf0ef77
+  - ref: refs/tags/v5.8-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 629727c85a175b5dd28ce5fd9ae40ff3f5c0fcd6
