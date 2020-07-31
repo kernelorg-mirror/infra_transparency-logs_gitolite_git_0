@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 31 Jul 2020 01:19:03 -0000
-Message-Id: <160436010050.22617.1514326433160205998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Fri, 31 Jul 2020 01:22:42 -0000
+Message-Id: <160436010059.22617.6215009054993162316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/clk-next
-    old: 3868afca01f00b4832fcd909c66be11dcffad733
-    new: e836053e7ef67efcb90bbe2971c364f69efd2bd5
-  - ref: refs/heads/clk-mmp
-    old: 0000000000000000000000000000000000000000
-    new: 4aeccdf0671125adee903b651fb134a4759ce161
+  - ref: refs/heads/config-endian
+    old: e235933e6cb64fc3e8a71dc1b873aee4ccfd130a
+    new: fb526380cf5c6771d2d99b2a67aac78738ffd077
+  - ref: refs/heads/linux-next
+    old: e235933e6cb64fc3e8a71dc1b873aee4ccfd130a
+    new: 0adbeeb13028e064258aec9a616b7d80dd9459f4
+  - ref: refs/heads/vhost
+    old: e235933e6cb64fc3e8a71dc1b873aee4ccfd130a
+    new: 0adbeeb13028e064258aec9a616b7d80dd9459f4
