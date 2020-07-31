@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vishal/nvdimm
-Date: Fri, 31 Jul 2020 00:19:17 -0000
-Message-Id: <160436009961.22617.13720480226854994942@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Fri, 31 Jul 2020 00:32:21 -0000
+Message-Id: <160436009971.22617.1719384934805310998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/linux/kernel/git/vishal/nvdimm
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: cbeb0310cfda7b6148f417e36b96539101d7f449
-    new: 49688e654e48ae176b5bfda33d2416b68e607ce8
+  - ref: refs/heads/master
+    old: 366228ed01f6882cc203e3d5b40010dfae0be1c3
+    new: 555a893303872e044fb86f0a5834ce78d41ad2e2
