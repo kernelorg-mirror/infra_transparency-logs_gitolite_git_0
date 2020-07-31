@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
-Date: Fri, 31 Jul 2020 08:19:20 -0000
-Message-Id: <160436010473.22617.9599379488446058942@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 31 Jul 2020 08:31:27 -0000
+Message-Id: <160436010482.22617.11566354420573050529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/meta/cgit
-    old: 0000000000000000000000000000000000000000
-    new: 2e381bbe6165d2b396705108f98a98ccda2bc947
+  - ref: refs/heads/timers/late-cpu-1418040
+    old: 6d5c0f1becd1e3d590d2bb8585509099a04e3e3d
+    new: ed30a222dd894f8241b62ce75b2809c2590c9f70
