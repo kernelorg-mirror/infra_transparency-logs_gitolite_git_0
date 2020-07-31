@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Fri, 31 Jul 2020 12:55:09 -0000
-Message-Id: <160436010850.22617.14651671213414771317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Fri, 31 Jul 2020 13:03:28 -0000
+Message-Id: <160436010861.22617.17953749050554331097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/tags/ceph-fscache-iter.rfcv2
-    old: 0000000000000000000000000000000000000000
-    new: 2f06480e762949fb061e8878a33e0227e1834ecf
+  - ref: refs/heads/pretty
+    old: c987f9620ff2e8df2e59bce9ebe1e7706830d02b
+    new: f9675d66084316adbcf94fd102f8663d4ba66de0
