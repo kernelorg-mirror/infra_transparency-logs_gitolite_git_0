@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 31 Jul 2020 14:03:41 -0000
-Message-Id: <160436010883.22617.15039226210731719541@gitolite.kernel.org>
+Date: Fri, 31 Jul 2020 14:14:36 -0000
+Message-Id: <160436010889.22617.7052214146876965661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mark
 repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/treewide/thread-flags
-    old: 0000000000000000000000000000000000000000
-    new: 605be6854b0575e0fe3e7239898e2055c71a8f28
+  - ref: refs/heads/kcsan/rework
+    old: 955241f84fc94aa66d536d7cb5b1810b55aab91c
+    new: 529a236409edc2d1105b70168fa163bff8d0c58a
