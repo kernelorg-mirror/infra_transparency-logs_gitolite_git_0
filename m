@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Fri, 31 Jul 2020 01:54:08 -0000
-Message-Id: <160436010162.22617.9756977837644399424@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Fri, 31 Jul 2020 01:58:35 -0000
+Message-Id: <160436010173.22617.13739913359758453492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/tags/mlx5-fixes-2020-07-30
-    old: 0000000000000000000000000000000000000000
-    new: eb72c92c7ce8ece1f976d4f96fadb4d0181e159d
+  - ref: refs/heads/queue-5.4
+    old: 8846ca1c70214b838e507bfdb427b5d219c97d33
+    new: b7b4d968586e1828d53fa8a9f3e455b982d26b1f
