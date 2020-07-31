@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Fri, 31 Jul 2020 09:50:00 -0000
-Message-Id: <160436010608.22617.8452326161411397141@gitolite.kernel.org>
+Date: Fri, 31 Jul 2020 09:52:49 -0000
+Message-Id: <160436010616.22617.14603834732693901350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: eballetbo
 repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
   - ref: refs/heads/for-kernelci
-    old: ee5d5cad0dea958df8ac143b7b0ec040a1978f69
-    new: f6069c0943aa72b6fb34a9a684ea043123c8d040
+    old: f6069c0943aa72b6fb34a9a684ea043123c8d040
+    new: ddae87ac99ac5323ea538b840472e757d36c8387
