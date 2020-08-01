@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
-Date: Sat, 01 Aug 2020 17:55:58 -0000
-Message-Id: <160436014501.22617.4119374010915201284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Sat, 01 Aug 2020 18:19:45 -0000
+Message-Id: <160436014509.22617.12618801647916290458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: acbf554c655895939a82ddad2b0e0d0a0532d894
-    new: ab794fd56511ea6e4e53fed89c8af896885127ab
+  - ref: refs/heads/dev-queue
+    old: 9217a41c8ac7e1ca23399f9af7455f1085df9594
+    new: 39281f3019b3c0f461a9bb3c208c361cd2325e9a
