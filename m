@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
-Date: Sat, 01 Aug 2020 07:32:14 -0000
-Message-Id: <160436013914.22617.17083875677383121127@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sat, 01 Aug 2020 09:33:09 -0000
+Message-Id: <160436013922.22617.3139641356777268121@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/backport-5.4.y
-    old: 2c492351adfcb97c1af2f4b521904f2bf14af1b8
-    new: dec8ffb544c2191faa1d646bd6b71776d42cb0d2
+  - ref: refs/heads/usb-next
+    old: ab4dc051d7b39ce31dd7a7c1d7c64fef69178050
+    new: e3ee0e740c3887d2293e8d54a8707218d70d86ca
