@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Sun, 02 Aug 2020 16:33:17 -0000
-Message-Id: <160436015272.22617.14182785531549659773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
+Date: Sun, 02 Aug 2020 16:36:08 -0000
+Message-Id: <160436015284.22617.17950928317686401743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: rppt
+repo: pub/scm/linux/kernel/git/rppt/linux
 changes:
-  - ref: refs/tags/kbuild-fixes-v5.8-4
-    old: 0000000000000000000000000000000000000000
-    new: a4f9718a2a273d0d953ea3df2cd99f93e02a5fe1
+  - ref: refs/heads/memblock/iterators-cleanup/v2
+    old: 4046338ab84326211c6647456c580a9918788ad2
+    new: 931489752732f7d1bd351bd5d95a85639b1293c6
