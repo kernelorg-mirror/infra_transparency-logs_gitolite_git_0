@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Sun, 02 Aug 2020 21:40:05 -0000
-Message-Id: <160436015517.22617.11974206294326139291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rw/ubifs
+Date: Sun, 02 Aug 2020 21:57:12 -0000
+Message-Id: <160436015527.22617.6619533969329157419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: rw
+repo: pub/scm/linux/kernel/git/rw/ubifs
 changes:
-  - ref: refs/heads/seen
-    old: 7f06ff0b08d6414c238d1a2a9298c4e786eb54cb
-    new: e01a34b53ff002cdaabfbf0175913674a9384b32
+  - ref: refs/heads/next
+    old: a7a8f4a1e6b309b5365be784a07bbda1ceab2d9e
+    new: 798b7347e4f29553db4b996393caf12f5b233daf
