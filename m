@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 02 Aug 2020 10:52:13 -0000
-Message-Id: <160436015122.22617.6579363937071578838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
+Date: Sun, 02 Aug 2020 11:14:26 -0000
+Message-Id: <160436015134.22617.11156840182329333774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: rppt
+repo: pub/scm/linux/kernel/git/rppt/linux
 changes:
-  - ref: refs/heads/staging-testing
-    old: 3e338d3c95c735dc3265a86016bb4c022ec7cadc
-    new: 5bbd90550da8f7bdac769b5825597e67183c9411
+  - ref: refs/heads/secretmemfd/v3
+    old: e7bb1317a39fa69757e6a33565c7a29f4f095608
+    new: f379a5315ef462193a2f860592fbba23b9f1a91a
