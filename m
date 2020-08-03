@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/song/md
-Date: Mon, 03 Aug 2020 06:54:39 -0000
-Message-Id: <160436015879.22617.6016903041600035396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
+Date: Mon, 03 Aug 2020 06:58:35 -0000
+Message-Id: <160436015890.22617.16289841463523663513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: song
-repo: pub/scm/linux/kernel/git/song/md
+user: ebiggers
+repo: pub/scm/fs/fscrypt/fscrypt
 changes:
-  - ref: refs/heads/md-next
-    old: 4fdedbcc914e49851eb9f0ac7b8f2fe41407c935
-    new: 45a4d8fd6c7926e7991a1b29233d725fe12935da
+  - ref: refs/tags/fscrypt-for-linus
+    old: 6f0854ee1c7f33998cb85a061cfb797335c16deb
+    new: 25cdca46dfa6d21f10ec862a78f06631dd2150d6
