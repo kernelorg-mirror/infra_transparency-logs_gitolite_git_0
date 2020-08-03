@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan
-Date: Mon, 03 Aug 2020 18:26:41 -0000
-Message-Id: <160436017750.22617.17833520026629069498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 03 Aug 2020 18:37:20 -0000
+Message-Id: <160436017759.22617.14768400207954102029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sschmidt
-repo: pub/scm/linux/kernel/git/sschmidt/wpan
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 88f46b3fe2ac41c381770ebad9f2ee49346b57a2
-    new: e3914ed6cf44bfe1f169e26241f8314556fd1ac1
+  - ref: refs/tags/x86-misc-2020-08-03
+    old: 0000000000000000000000000000000000000000
+    new: fb81f6126ba540b7d2fda0d0e7f1b2612e7e0a28
