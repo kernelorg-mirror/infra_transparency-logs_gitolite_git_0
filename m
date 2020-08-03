@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 03 Aug 2020 12:24:48 -0000
-Message-Id: <160436016749.22617.2250918225025603273@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 03 Aug 2020 12:27:21 -0000
+Message-Id: <160436016760.22617.9938252531932106997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/perf-core-for-linus
+  - ref: refs/heads/f31
+    old: 8f6311a089f1cf03f27d519b65193bf8d6484719
+    new: 843d62f93d0442fee10d639aa4ab4dc6fec685e1
+  - ref: refs/tags/kernel-5.7.11-100.fc31
     old: 0000000000000000000000000000000000000000
-    new: d903b6d029d66e6478562d75ea18d89098f7b7e8
+    new: 13e460d711b1619aafc5a2d588511c361796636b
+  - ref: refs/tags/kernel-5.7.12-100.fc31
+    old: 0000000000000000000000000000000000000000
+    new: 843d62f93d0442fee10d639aa4ab4dc6fec685e1
