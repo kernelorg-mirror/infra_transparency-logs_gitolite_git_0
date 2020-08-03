@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 03 Aug 2020 21:00:38 -0000
-Message-Id: <160436018165.22617.3124690523480049204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Mon, 03 Aug 2020 21:02:16 -0000
+Message-Id: <160436018174.22617.2020478478500997261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/next
-    old: 390f1df8441c88c409b82854216631840c3c1002
-    new: ae86bd9f027080c4c1d1b8575cef50ef1a461ba1
+  - ref: refs/heads/ftrace/core
+    old: 29ce24519c0692ca7d998d7444a9e016a4c44fa7
+    new: c58b46cba71750c6e969625abb1cf3ddabb15e06
