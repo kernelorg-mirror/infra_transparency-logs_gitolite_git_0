@@ -1,28 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Mon, 03 Aug 2020 12:53:31 -0000
-Message-Id: <160436016848.22617.689922087702649838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Mon, 03 Aug 2020 13:05:06 -0000
+Message-Id: <160436016856.22617.17499085314864414737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/fsinfo-core
-    old: 4c5a79e9b772b2d7b8521697fcf068f612c5bb4d
-    new: 19d687f5902b65a158c5bec904d65d0525ea4efe
-  - ref: refs/heads/notifications-pipe-core
-    old: 55cfafc50262741b1adb5f899ab902566ff0ad94
-    new: 841a0dfa511364fa9a8d67512e0643669f1f03e3
-  - ref: refs/remotes/linus/master
-    old: d3590ebf6f91350192737dd1d1b219c05277f067
-    new: bcf876870b95592b52519ed4aafcf9d95999bc9c
-  - ref: refs/tags/fsinfo-core-20200724
+  - ref: refs/heads/for-greg/4.14-12
+    old: 23bf51f29d085f20e586996adc532e49c1176c30
+    new: 3613090f16d3657f354aa8edd46f10a068904b79
+  - ref: refs/heads/for-greg/4.19-12
+    old: 8829be4d1f29b14daddc5d19ed5ceba98a3e9a95
+    new: f8088c409502b365c0afcef54886ca7b6eae22b8
+  - ref: refs/heads/for-greg/4.4-12
+    old: d5a9a0e09219c66c43d9d9e253ffc56c2b0e6447
+    new: 079a4f7c661e8af9a249606576155698ff2eb34d
+  - ref: refs/heads/for-greg/4.9-12
+    old: ace2f35e2bd995f81524d4cf817541a4121823ba
+    new: 3002356ba31a5de707116b7fbe4fcd91f08b8ef3
+  - ref: refs/heads/for-greg/5.4-12
+    old: cbda0764500f5f788a3742ee4772297a267d00fc
+    new: 7317e089317a91fcc41d1e59de757fafcee96c3b
+  - ref: refs/heads/for-greg/5.6-12
+    old: f4c34ae596872a87698d186bc34bdd127b54ddb5
+    new: 70acc091977b04273c3cdc161d5b881f0f4cbd32
+  - ref: refs/heads/for-greg/5.7-12
     old: 0000000000000000000000000000000000000000
-    new: 97ea428713127ef7152395b7c9c752b3a9a13191
-  - ref: refs/tags/v5.8
-    old: 0000000000000000000000000000000000000000
-    new: 6ae53c863e5a0dd2621bb9ad6f94102fc1bb3376
+    new: 0a9ccbaa3a59dd4113d986ed4480fff02b589e7a
