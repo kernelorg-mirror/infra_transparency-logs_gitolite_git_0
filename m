@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 03 Aug 2020 19:21:34 -0000
-Message-Id: <160436017947.22617.16105471608438958287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Mon, 03 Aug 2020 19:30:14 -0000
+Message-Id: <160436017957.22617.15519930136595451070@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: 8b83e730922fc3523718c6068822d23570bd9196
-    new: 8d3bacc33adb9ffe966aaa5e09586e05083b0874
+  - ref: refs/tags/seccomp-v5.9-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 91c53dc036cc72cdf8cf9bdf5daa9c748dd4cfa7
