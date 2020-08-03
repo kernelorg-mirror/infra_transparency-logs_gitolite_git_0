@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Mon, 03 Aug 2020 22:34:09 -0000
-Message-Id: <160436018401.22617.15252474086696757318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Mon, 03 Aug 2020 22:38:36 -0000
+Message-Id: <160436018410.22617.2844098529433132607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
   - ref: refs/heads/master
-    old: 622e32b7d4a6492cf5c1f759ef833f817418f7b3
-    new: 29b3705facb3d2b9f51383aa5ad3962a9105d06b
+    old: 8fe1f016b7d930d1e31622af4ed13f9b90565b7d
+    new: e311cf6a6f4387a7395655ccb545b3ef2301d4fe
