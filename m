@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Mon, 03 Aug 2020 09:16:57 -0000
-Message-Id: <160436016014.22617.17041188890295285116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 03 Aug 2020 09:30:22 -0000
+Message-Id: <160436016026.22617.3134914975641892518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: heiko
-repo: pub/scm/linux/kernel/git/s390/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/s390-5.9-1
-    old: 0000000000000000000000000000000000000000
-    new: a89c35508deec46652a1c64d4b7c6389ce7a1e25
+  - ref: refs/heads/master
+    old: 5714ee50bb4375bd586858ad800b1d9772847452
+    new: bcf876870b95592b52519ed4aafcf9d95999bc9c
