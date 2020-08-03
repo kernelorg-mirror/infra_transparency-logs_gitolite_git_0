@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 03 Aug 2020 18:59:33 -0000
-Message-Id: <160436017859.22617.3533826159629798496@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 03 Aug 2020 19:06:06 -0000
+Message-Id: <160436017870.22617.4530800571834672128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/tasklets-v5.9-rc1
+  - ref: refs/tags/x86-platform-2020-08-03
     old: 0000000000000000000000000000000000000000
-    new: cca2b5c091fe52e5062d1ebb701074918f3beca7
+    new: 1ec556716cced44f714cda78f2f6ed295b1280c7
