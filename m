@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 03 Aug 2020 07:09:40 -0000
-Message-Id: <160436015923.22617.13950545217934085027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 03 Aug 2020 07:31:03 -0000
+Message-Id: <160436015934.22617.12585532611534790305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/testing
-    old: 2a9b9194a5bda8b351e484d4cf6dfbc3b2d80a9a
-    new: 25c0bad2a986a087ba7c62ce69ed81491c9d286a
+  - ref: refs/heads/for-linus
+    old: 7fe3530427e52dd53cd7366914864e29215180a4
+    new: 07c9983b567d0ef33aefc063299de95a987e12a8
+  - ref: refs/heads/for-next
+    old: 7fe3530427e52dd53cd7366914864e29215180a4
+    new: 07c9983b567d0ef33aefc063299de95a987e12a8
+  - ref: refs/heads/master
+    old: 388dc1931e68e2656be7ec0112ae0ef10dfbb44d
+    new: 7d22901ed2bb954061c14513b3c3b73b01f1ccd7
