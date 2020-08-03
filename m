@@ -1,25 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 03 Aug 2020 16:41:26 -0000
-Message-Id: <160436017514.22617.13548626543474339658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Mon, 03 Aug 2020 16:41:55 -0000
+Message-Id: <160436017523.22617.8870248959171536790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: zanussi
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/acpi
-    old: ef0c44c3e51ba051c500620685ee0b476ef2cbdf
-    new: db1da2f52ea5477e917957dd80c1da63affa60e6
-  - ref: refs/heads/pm
-    old: 1740f21af58b89a072f33ae0912d5acf95314f22
-    new: 86ba54fb0816480941cda78a99f107ab2bbd4249
-  - ref: refs/tags/pm-5.9-rc1
+  - ref: refs/heads/v4.19-rt
+    old: 1eebf4069aa37e54330cce9a42608517ea6996fe
+    new: 0d1dd4fe57de5977a6d966ec644c2668d1b01979
+  - ref: refs/heads/v4.19-rt-rebase
+    old: 6265ef0553174b6089ea56bc534d3c517b67d4cb
+    new: 3b8f4a03dd51a7974cc8fae71168fc50965ac3b3
+  - ref: refs/tags/v4.19.135-rt60
     old: 0000000000000000000000000000000000000000
-    new: 5f79b599e9c9682ca38079b01681e6ed2bb3f9d3
-  - ref: refs/tags/acpi-5.9-rc1
+    new: 28684445d9b26dea0d63c932bca1699603fb1e00
+  - ref: refs/tags/v4.19.135-rt60-rebase
     old: 0000000000000000000000000000000000000000
-    new: 10c3ae2e35dc65b355fb1dc1cb1a36ce9df0b7bd
+    new: e61e88167b30a28e0fa24a578c5944a23f5100fa
