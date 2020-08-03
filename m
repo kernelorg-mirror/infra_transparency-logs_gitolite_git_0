@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Mon, 03 Aug 2020 19:33:16 -0000
-Message-Id: <160436017989.22617.10964975537506269055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 03 Aug 2020 19:39:18 -0000
+Message-Id: <160436017997.22617.4353858477817621485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next
-    old: fb820b494acb70e3a20e50935118239c7e5c94dd
-    new: 7cc3d5020bdaaa9ca216081be93c51db3546e199
+  - ref: refs/tags/ras-core-2020-08-03
+    old: 0000000000000000000000000000000000000000
+    new: fbf84bbb4c0437ea75e39d0c5e2a7553113d0e0d
