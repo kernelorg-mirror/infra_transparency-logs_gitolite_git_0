@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
-Date: Mon, 03 Aug 2020 18:19:38 -0000
-Message-Id: <160436017721.22617.4625327657141186350@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 03 Aug 2020 18:24:34 -0000
+Message-Id: <160436017731.22617.16682727679839857370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/hook-test
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 233e941a212101cc2572b5d7ca47c9890d54f460
-    new: 81f1473411c6045c886c27ef8565b8704b017856
+  - ref: refs/tags/x86-microcode-2020-08-03
+    old: 0000000000000000000000000000000000000000
+    new: d0ccb231e8de6fe669b5ed2d15649212212c93f1
