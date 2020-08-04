@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Tue, 04 Aug 2020 09:12:41 -0000
-Message-Id: <160436019498.22617.1831341701981776738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Tue, 04 Aug 2020 09:44:16 -0000
+Message-Id: <160436019508.22617.15057869428991009680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/config-endian
-    old: 5752831c73204afaa143adab2aa20bbc3c0e8cc9
-    new: 49df67415d1be971297fff54ec40e377a39df04f
-  - ref: refs/heads/linux-next
-    old: e880c47abbf7d283967bb6484f0bf3b386676cf0
-    new: fadeff75ab95f5bd756aee0e49cc5b35211a9c74
-  - ref: refs/heads/vhost
-    old: 5752831c73204afaa143adab2aa20bbc3c0e8cc9
-    new: 49df67415d1be971297fff54ec40e377a39df04f
+  - ref: refs/heads/testing
+    old: ac3a0c8472969a03c0496ae774b3a29eb26c8d5a
+    new: 340b92dff2e33ac2f3a5143b98cde71f011eafbf
