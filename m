@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Tue, 04 Aug 2020 07:50:39 -0000
-Message-Id: <160436019297.22617.1474047767284799830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 04 Aug 2020 08:09:34 -0000
+Message-Id: <160436019307.22617.1822177703666358530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/linux-4.19.y-cip
-    old: ed5f9765186cc342cfc250e6b101cea95a921666
-    new: 3f1b8affb0048d546275a135c24819c751e17037
+  - ref: refs/heads/fsinfo-core
+    old: 19d687f5902b65a158c5bec904d65d0525ea4efe
+    new: a78f7bb785ca128f4e79bca7fc00f5a82d086f4c
+  - ref: refs/remotes/linus/master
+    old: bcf876870b95592b52519ed4aafcf9d95999bc9c
+    new: d516840629ccc1aa6b59a0886134688f9b5531a0
