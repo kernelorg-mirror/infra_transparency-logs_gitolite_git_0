@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Tue, 04 Aug 2020 11:38:32 -0000
-Message-Id: <160436019580.22617.13478031749400937201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 04 Aug 2020 12:04:54 -0000
+Message-Id: <160436019590.22617.17660901772178270243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/locks-next
-    old: 5ef159681309621aa8fe06d94397b85b51974d55
-    new: c0842fbc1b18c7a044e6ff3e8fa78bfa822c7d1a
+  - ref: refs/heads/test/seq-oss-serialize
+    old: 0000000000000000000000000000000000000000
+    new: 644a76b2a3b8b9e3528ed389b4dcc625c281b019
