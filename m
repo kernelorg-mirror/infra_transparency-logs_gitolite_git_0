@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 04 Aug 2020 10:48:40 -0000
-Message-Id: <160436019550.22617.9190894956540175177@gitolite.kernel.org>
+Date: Tue, 04 Aug 2020 10:48:44 -0000
+Message-Id: <160436019561.22617.15090369181861464431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/sched-fifo-2020-08-04
+  - ref: refs/heads/sched-fifo-for-linus
     old: 0000000000000000000000000000000000000000
-    new: a227ebbaa4505e9a1acf9d1814062ff78804b296
+    new: 4fd5750af02ab7bba7c58a073060cc1da8a69173
