@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlawall/linux
-Date: Tue, 04 Aug 2020 20:55:43 -0000
-Message-Id: <160436020451.22617.7470810730371183882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 04 Aug 2020 21:28:46 -0000
+Message-Id: <160436020458.22617.3697310665591927314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlawall
-repo: pub/scm/linux/kernel/git/jlawall/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 26e122e97a3d0390ebec389347f64f3730fdf48f
-    new: c0842fbc1b18c7a044e6ff3e8fa78bfa822c7d1a
+  - ref: refs/heads/hwmon-next
+    old: 2fdf8f7f086712bbe296d1d4d4049ca88e7a662d
+    new: e2f75e6b5d766195d2ca584d92995a0dfe467fc7
