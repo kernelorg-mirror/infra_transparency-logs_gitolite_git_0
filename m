@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 04 Aug 2020 16:50:03 -0000
-Message-Id: <160436020201.22617.6955446626875380846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
+Date: Tue, 04 Aug 2020 16:59:26 -0000
+Message-Id: <160436020208.22617.16240623607912996013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: pmladek
+repo: pub/scm/linux/kernel/git/printk/linux
 changes:
-  - ref: refs/tags/for-5.9/block-merge-20200804
+  - ref: refs/tags/printk-for-5.9
     old: 0000000000000000000000000000000000000000
-    new: 7740c94dfb5509822a09c220d3c33916caeeb8f9
+    new: 7ce62968297d9867ed33043b5af4759c040b278d
+  - ref: refs/tags/v5.8
+    old: 0000000000000000000000000000000000000000
+    new: 6ae53c863e5a0dd2621bb9ad6f94102fc1bb3376
