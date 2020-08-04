@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 04 Aug 2020 15:42:48 -0000
-Message-Id: <160436020101.22617.11345339062686897852@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 04 Aug 2020 15:48:47 -0000
+Message-Id: <160436020111.22617.14760377915549224445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: b12a9f599d33859c02ace7ae5e2e8f6b2233ca1e
-    new: 59ce53ceb25b3f2270d37c58ae140d5f203d2c1e
+  - ref: refs/tags/for_autotest
+    old: d7ac8a7142da849657afd03aba712730212481f8
+    new: 9afe508b090bb6303865ebc1e35be5bdbc5d24b5
+  - ref: refs/tags/for_autotest_next
+    old: d7ac8a7142da849657afd03aba712730212481f8
+    new: 9afe508b090bb6303865ebc1e35be5bdbc5d24b5
+  - ref: refs/tags/for_upstream
+    old: d7ac8a7142da849657afd03aba712730212481f8
+    new: 9afe508b090bb6303865ebc1e35be5bdbc5d24b5
