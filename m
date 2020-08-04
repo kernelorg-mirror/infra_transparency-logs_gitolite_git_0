@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 04 Aug 2020 06:31:44 -0000
-Message-Id: <160436019049.22617.3883309782113082980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
+Date: Tue, 04 Aug 2020 06:40:42 -0000
+Message-Id: <160436019060.22617.12436446123876889467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
 changes:
   - ref: refs/heads/master
-    old: 2baa85d6927d11b8d946da2e4ad00dddca5b8da2
-    new: c0842fbc1b18c7a044e6ff3e8fa78bfa822c7d1a
+    old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
+    new: bcf876870b95592b52519ed4aafcf9d95999bc9c
