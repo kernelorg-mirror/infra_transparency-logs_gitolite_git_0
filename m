@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 05 Aug 2020 06:28:49 -0000
-Message-Id: <160436020887.22617.76667341346079806@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/phy/linux-phy
+Date: Wed, 05 Aug 2020 06:33:59 -0000
+Message-Id: <160436020896.22617.4274788358370667017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: vkoul
+repo: pub/scm/linux/kernel/git/phy/linux-phy
 changes:
-  - ref: refs/heads/next
-    old: ac42e4e906b64be68434452c3ad14cb6ef2d1774
-    new: 7f4bc2e8687ecea52177aac30fb153cc076f7022
+  - ref: refs/heads/fixes
+    old: 38b1927e5bf9bcad4a2e33189ef1c5569f9599ba
+    new: e365831fbdd6859a40f7c0f06df8d52219fdea34
