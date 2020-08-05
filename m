@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 05 Aug 2020 20:48:18 -0000
-Message-Id: <160436022205.22617.8320403646682004238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Wed, 05 Aug 2020 20:48:27 -0000
+Message-Id: <160436022212.22617.1356582636111040957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/for-next/seccomp
-    old: c97aedc52dce4c87d4c44de4e6af941cd102600c
-    new: fffe3ae0ee84e25d2befe2ae59bc32aa2b6bc77b
+  - ref: refs/heads/queue-rc
+    old: 83ae5029c64c3e79ff8fec0221575856acc86108
+    new: a825aa7ca12b69cd59054c2340cb0c7d6da6da8f
