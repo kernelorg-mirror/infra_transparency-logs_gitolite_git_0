@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Wed, 05 Aug 2020 18:57:41 -0000
-Message-Id: <160436021976.22617.13868604690025947655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Wed, 05 Aug 2020 19:07:08 -0000
+Message-Id: <160436021983.22617.10727147129148999658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
   - ref: refs/heads/master
-    old: c9e8fa0d3f2edd7363679d489c54551dbd8245ca
-    new: 3dd2d82658197ea473cd00df7b7b16bab7d9f418
+    old: 4c900a6b4e057fc9623240682988e203ae98ca94
+    new: c29f9aa35016729fc0cf72994e8b57f33466b64c
