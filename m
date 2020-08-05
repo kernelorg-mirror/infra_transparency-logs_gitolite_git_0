@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 05 Aug 2020 09:31:18 -0000
-Message-Id: <160436021314.22617.11209456367991883403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Wed, 05 Aug 2020 09:50:49 -0000
+Message-Id: <160436021322.22617.5415835545439164564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/perf/abs_time
-    old: 25b751d5c404933beced4c2a944d614d35bf43ad
-    new: 3986ec6c38642187aac1f19406abb902e602239b
+  - ref: refs/heads/treewide/thread-flags
+    old: 1de8ae7dcc46071ef2a7b710ff7297595bd5554d
+    new: 971e3a9ace1d896ec8f0995037a25808ed6028e9
