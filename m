@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Wed, 05 Aug 2020 02:30:50 -0000
-Message-Id: <160436020750.22617.16610124189968591027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
+Date: Wed, 05 Aug 2020 03:22:42 -0000
+Message-Id: <160436020760.22617.11158620820582754002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: andersson
+repo: pub/scm/linux/kernel/git/andersson/remoteproc
 changes:
-  - ref: refs/heads/hch.init_path
-    old: cc593d22f4772a78b197b904e67b5e4cd67c92d5
-    new: f073531070d24bbb82cb2658952d949f4851024b
+  - ref: refs/heads/rproc-next
+    old: 2f3ee5e481ce850b5b51a306b01a5e9187b206ae
+    new: 62b8f9e99329c92286534d05dac9dc0a6e0ba0cf
