@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Wed, 05 Aug 2020 14:29:49 -0000
-Message-Id: <160436021531.22617.12737038899349549849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 05 Aug 2020 14:30:38 -0000
+Message-Id: <160436021541.22617.10862774532970625803@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/pgalloc/v0
-    old: 4621153963e655b0f73aee5bdb0fe0e869ccc0fb
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: bfc4a993d4dc02e4ad626dd45ad04c4e7c2f6160
+    new: 1d8e24f25daf8cdb978309b6670a4275f77a6c75
