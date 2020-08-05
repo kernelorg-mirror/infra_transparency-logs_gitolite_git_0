@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 05 Aug 2020 15:54:14 -0000
-Message-Id: <160436021726.22617.9943698653056196248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlawall/linux
+Date: Wed, 05 Aug 2020 15:54:23 -0000
+Message-Id: <160436021734.22617.8843451821428074451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jlawall
+repo: pub/scm/linux/kernel/git/jlawall/linux
 changes:
-  - ref: refs/heads/for-5.9
-    old: ddf75be47ca748f8b12d28ac64d624354fddf189
-    new: ae1ba50f1e706dfd7ce402ac52c1f1f10becad68
+  - ref: refs/heads/for-5.10
+    old: 0000000000000000000000000000000000000000
+    new: 11aa95fe22b5440937eb7cc0a655c0ab7964016b
