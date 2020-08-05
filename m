@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
-Date: Wed, 05 Aug 2020 03:22:43 -0000
-Message-Id: <160436020771.22617.263284007430747655@gitolite.kernel.org>
+Date: Wed, 05 Aug 2020 03:25:56 -0000
+Message-Id: <160436020784.22617.12482380844229505101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: andersson
 repo: pub/scm/linux/kernel/git/andersson/remoteproc
 changes:
-  - ref: refs/heads/for-next
-    old: f6cac270d1420d7c297d3807fc5e28d32dcf8dcd
-    new: ca69dba7f13a293f83b08f003cd935c6abfee249
+  - ref: refs/heads/hwspinlock-next
+    old: 7a1e6fb1c606d414320b7498e7f8357d73c972e5
+    new: 35efb0e1d5c60e334ea719586ff2509fde2e613b
