@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Wed, 05 Aug 2020 20:41:03 -0000
-Message-Id: <160436022134.22617.7838259194147254762@gitolite.kernel.org>
+Date: Wed, 05 Aug 2020 20:41:07 -0000
+Message-Id: <160436022141.22617.2083181411838860878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: saeed
 repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/tags/v5.8-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 629727c85a175b5dd28ce5fd9ae40ff3f5c0fcd6
+  - ref: refs/heads/master
+    old: ba47d845d715a010f7b51f6f89bae32845e6acb7
+    new: 92ed301919932f777713b9172e525674157e983d
