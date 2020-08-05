@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Wed, 05 Aug 2020 15:59:43 -0000
-Message-Id: <160436021775.22617.13138224261214886618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 05 Aug 2020 16:13:29 -0000
+Message-Id: <160436021783.22617.6899746925955561654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 8fd2fb389bcf886e6dfa3f6b3abe0396599ecafe
-    new: c75a37bd29126c990ac5801a2b74562ea7837f49
+  - ref: refs/heads/dev-queue
+    old: 84e523bf8c0718fbeec75417fe860319ed7241bc
+    new: 41d6fa351a0181e42767cbfe1364743aaa24c414
