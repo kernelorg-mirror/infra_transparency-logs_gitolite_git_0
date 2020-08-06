@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Thu, 06 Aug 2020 22:30:03 -0000
-Message-Id: <160436024168.22617.12934765621315249027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 06 Aug 2020 22:47:09 -0000
+Message-Id: <160436024179.22617.8117465897306046902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/ux500-golden-v5.8
-    old: 0000000000000000000000000000000000000000
-    new: ab9945d7be2f9f9ef9097b91879ce3773082f38f
-  - ref: refs/heads/ux500-skomer-v5.8
-    old: 0000000000000000000000000000000000000000
-    new: 410e2884e099c1bfea7b0b03c6acee0a76d4b474
+  - ref: refs/heads/seen
+    old: 741a61716a3503614327ff73863789332f29349a
+    new: 453860793b1d3c65d21ea31b529ca3c9fadf9caf
