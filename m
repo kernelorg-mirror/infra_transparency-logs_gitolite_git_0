@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 06 Aug 2020 07:09:33 -0000
-Message-Id: <160436022625.22617.958229733932505876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Thu, 06 Aug 2020 07:16:19 -0000
+Message-Id: <160436022634.22617.6999447514641639234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 0b3898baf61459e1f963dcf893b4683174668975
-    new: 22cd589cd66a3d9cc765d57003fe1deaff256b1f
+  - ref: refs/heads/queue-next
+    old: c86c30548ac381b1010905ed1d3b76c7bdc5c4e9
+    new: 424bb4d8a7c79c03143cca9ebe40f5c879384b6f
