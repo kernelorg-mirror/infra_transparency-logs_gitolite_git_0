@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 06 Aug 2020 09:56:54 -0000
-Message-Id: <160436022716.22617.2803339924842660137@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 06 Aug 2020 10:15:44 -0000
+Message-Id: <160436022723.22617.4770236579248397189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/WIP.locking/urgent
+  - ref: refs/tags/sound-5.9-rc1
     old: 0000000000000000000000000000000000000000
-    new: 7c4c257fea99f39dc639d68017c9d5e573d8e59d
+    new: c2899fcb35868bdb4e8a02379a149ded2fe73884
