@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
-Date: Thu, 06 Aug 2020 14:07:42 -0000
-Message-Id: <160436023159.22617.12853119202284162722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 06 Aug 2020 14:12:12 -0000
+Message-Id: <160436023166.22617.3094365066827854136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: boqun
-repo: pub/scm/linux/kernel/git/boqun/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/arr-rfc-v7-wip
-    old: 0c7f9ca67f1ec47c4377ef0919ab80a5b4a747d6
-    new: 407821fd55ffc5df7f4f66ee59c80fc91fc6b75a
+  - ref: refs/heads/rdma-next
+    old: 601346932551ecbe3566fc168d9ab663bb42ccce
+    new: a3bac0e42d2b9d2e6735bdedb32126d76b91039d
+  - ref: refs/heads/testing/rdma-next
+    old: cb8892ccd67425b782bcf53a4c1231719fdf1e02
+    new: 160000f246fae8f4ab375dc19f158600c26ba8c6
