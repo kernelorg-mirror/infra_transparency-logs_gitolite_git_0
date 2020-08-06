@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 06 Aug 2020 20:11:09 -0000
-Message-Id: <160436023956.22617.15050798429488579659@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Thu, 06 Aug 2020 20:11:51 -0000
+Message-Id: <160436023963.22617.1051217914331816183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/usb-testing
-    old: 47ec5303d73ea344e84f46660fff693c57641386
-    new: 7b4ea9456dd3f73238408126ab00f1d906963d81
+  - ref: refs/heads/master
+    old: 0149e69af2d8ed651e269352d31a00e1ae07595b
+    new: a5cc6cc0415fd6d45060faa4fc801eb75420b5b4
