@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Fri, 07 Aug 2020 13:49:43 -0000
-Message-Id: <160436025166.22617.4988997830513320054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Fri, 07 Aug 2020 13:49:54 -0000
+Message-Id: <160436025173.22617.13382615183727831109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: wei.liu
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/heads/master
-    old: 77b72fa828132a35c8b2e08d3fb07eea80b11895
-    new: 5f4184557a98bb641a7889e280265109c73e2f43
+  - ref: refs/heads/hyperv-fixes
+    old: 77b48bea2fee47c15a835f6725dd8df0bc38375a
+    new: 608a973bd52ef1705941b18f55e39655fcfe9cdb
