@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 07 Aug 2020 11:11:36 -0000
-Message-Id: <160436025070.22617.237708515870864344@gitolite.kernel.org>
+Date: Fri, 07 Aug 2020 11:13:54 -0000
+Message-Id: <160436025077.22617.9930517358074519217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,23 +12,23 @@ user: bot-stable-queue
 repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
   - ref: refs/heads/queue/4.14
-    old: 126006b91c991972fce8c195b60fe99cde1a00aa
-    new: 14b58326976de6ef3998eefec1dd7f8b38b97a75
+    old: 14b58326976de6ef3998eefec1dd7f8b38b97a75
+    new: 9c1855a5406086f6866c652aa9cb17b526b96074
   - ref: refs/heads/queue/4.19
-    old: 2f672818981bd38563b465d4f7e3f957db4fe189
-    new: 961f830af0658ef5ef8a7708786d634a6115f16b
+    old: 961f830af0658ef5ef8a7708786d634a6115f16b
+    new: 2ffcd798fd2c09e84933e75726192627adae8913
   - ref: refs/heads/queue/4.4
-    old: 90f10cdc4a7d7e2378b713b1f5941e0ff6962807
-    new: 65b704e8b658ebddde419d476008138c3be33f02
+    old: 65b704e8b658ebddde419d476008138c3be33f02
+    new: dfd5c982e307f9254335a4196505488c01e93d0c
   - ref: refs/heads/queue/4.9
-    old: 85789f4724056b3f359fea4e077fdc6ae04b36a7
-    new: a13d6300cd68afaac8299635caa7933cc8ffd8b3
+    old: a13d6300cd68afaac8299635caa7933cc8ffd8b3
+    new: 4a5bb63b4ed7fbe97402d59ac0d8bf1c4a86f1d3
   - ref: refs/heads/queue/5.4
-    old: 10eb8aa93b4a4fec8376a8c4e02fa701696be4de
-    new: d9939285fc818425ae92bd99f8c97b6b9ef3bb88
+    old: d9939285fc818425ae92bd99f8c97b6b9ef3bb88
+    new: ab08a57c7a4a6c99c9d068bd177c0c383c192034
   - ref: refs/heads/queue/5.7
-    old: 2d57090d0345e1376ecdf013a29276e8f7dca673
-    new: 4e66893c7de2a28de0c0671d8522e6617a907571
+    old: 4e66893c7de2a28de0c0671d8522e6617a907571
+    new: a95883ce55058b16a9ea5e741281d6ae244e5f4b
   - ref: refs/heads/queue/5.8
-    old: 0000000000000000000000000000000000000000
-    new: 4e66893c7de2a28de0c0671d8522e6617a907571
+    old: 4e66893c7de2a28de0c0671d8522e6617a907571
+    new: a95883ce55058b16a9ea5e741281d6ae244e5f4b
