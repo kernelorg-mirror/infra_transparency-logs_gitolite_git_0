@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
-Date: Fri, 07 Aug 2020 00:27:46 -0000
-Message-Id: <160436024340.22617.2265798332840420052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 07 Aug 2020 00:35:04 -0000
+Message-Id: <160436024346.22617.8062766784616930213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: boqun
-repo: pub/scm/linux/kernel/git/boqun/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/arr-rfc-v7-wip
-    old: 407821fd55ffc5df7f4f66ee59c80fc91fc6b75a
-    new: 584ea19e68b586b4fb2c87c4a67ad2348e08fb36
+  - ref: refs/heads/seen
+    old: 64bb74c06e526faa046ad8192c55f041eecfdc95
+    new: 6ccf8a4d3054ff0461093b719c3c8ed4794f8a9b
