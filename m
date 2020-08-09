@@ -1,16 +1,67 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sun, 09 Aug 2020 08:35:06 -0000
-Message-Id: <160436026129.22617.15114759155674011853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sfr/next-fixes
+Date: Sun, 09 Aug 2020 08:39:08 -0000
+Message-Id: <160436026140.22617.12444979811655245437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: sfr
+repo: pub/scm/linux/kernel/git/sfr/next-fixes
 changes:
   - ref: refs/heads/master
-    old: 18f49d756386f66eb2990b4e607069e98f820ce3
-    new: 188433941048f04581ceb7588272ff9d62464d82
+    old: a10c9c710f9ecea87b9f4bbb837467893b4bef01
+    new: b965b8232dc4e34e1b45f18c60c0c373d8fe1f8b
+  - ref: refs/remotes/origin/master
+    old: 7e63420847ae5f1036e4f7c42f0b3282e73efbc2
+    new: 06a81c1c7db9bd5de0bd38cd5acc44bb22b99150
+  - ref: refs/tags/v5.7
+    old: 0000000000000000000000000000000000000000
+    new: 6499c53216d11948deb2e39ccc9ca9824b8f38ab
+  - ref: refs/tags/v5.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 424aeb7bac4af3be0964d0b578a385efb0b82930
+  - ref: refs/tags/v5.7-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a288422dfe80c0cd6612c9057f64242c6e0b7511
+  - ref: refs/tags/v5.7-rc3
+    old: 0000000000000000000000000000000000000000
+    new: d0709bb6da2ab6d49b11643e98abdf79b1a2817f
+  - ref: refs/tags/v5.7-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 6142b53a0b14856e032da7f14178ae7b63b2a09d
+  - ref: refs/tags/v5.7-rc5
+    old: 0000000000000000000000000000000000000000
+    new: b80e93f86a3e9938c9c46c4456d0d6d83c07974e
+  - ref: refs/tags/v5.7-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
+  - ref: refs/tags/v5.7-rc7
+    old: 0000000000000000000000000000000000000000
+    new: effde58ab3a6dc1211e9395066beba7e2c59d762
+  - ref: refs/tags/v5.8
+    old: 0000000000000000000000000000000000000000
+    new: 6ae53c863e5a0dd2621bb9ad6f94102fc1bb3376
+  - ref: refs/tags/v5.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 1eca23c384437f4208ccd940846c2920f69b731f
+  - ref: refs/tags/v5.8-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 770e1f41c77abae9307e63a70739ba1904b85044
+  - ref: refs/tags/v5.8-rc3
+    old: 0000000000000000000000000000000000000000
+    new: b47cc0b6f2e3c7bb58280670e8fe4b250066c8a1
+  - ref: refs/tags/v5.8-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5d6c002b4f4bf2220e1bbf297571062c4deff969
+  - ref: refs/tags/v5.8-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 11a2b71ea939c343764c1acd733e10e455cb51e9
+  - ref: refs/tags/v5.8-rc6
+    old: 0000000000000000000000000000000000000000
+    new: e00a63f888eae9670eb3091a98e62a87caa64e1d
+  - ref: refs/tags/v5.8-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 629727c85a175b5dd28ce5fd9ae40ff3f5c0fcd6
