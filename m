@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Sun, 09 Aug 2020 16:35:17 -0000
-Message-Id: <160436026431.22617.6575945441444441954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 09 Aug 2020 16:45:25 -0000
+Message-Id: <160436026439.22617.4606949724107445010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/memblock/iterators-cleanup/v3
-    old: 0000000000000000000000000000000000000000
-    new: f0d593460d044672ca2ea065efc283e30dd23ef1
+  - ref: refs/heads/master
+    old: bcf876870b95592b52519ed4aafcf9d95999bc9c
+    new: 06a81c1c7db9bd5de0bd38cd5acc44bb22b99150
