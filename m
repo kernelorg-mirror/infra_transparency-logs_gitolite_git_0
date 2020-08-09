@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Sun, 09 Aug 2020 21:07:23 -0000
-Message-Id: <160436026520.22617.2836406700090741764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sun, 09 Aug 2020 21:59:41 -0000
+Message-Id: <160436026527.22617.11944188076352761479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 87b4ed3cba5f30b39a1e432aef296c9b37f7170c
-    new: 9eb829c5837ce33c50e0871b302185d2abbdb0b4
+  - ref: refs/heads/for-next
+    old: 291592ff795d85d40426a0af1dca1705ea72651e
+    new: bcf876870b95592b52519ed4aafcf9d95999bc9c
