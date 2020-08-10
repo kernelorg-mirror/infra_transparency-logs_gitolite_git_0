@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 10 Aug 2020 17:29:46 -0000
-Message-Id: <160436027920.22617.18067834520485825716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/firmware
+Date: Mon, 10 Aug 2020 17:35:01 -0000
+Message-Id: <160436027931.22617.2302849009942905596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/firmware
 changes:
-  - ref: refs/tags/locking-urgent-2020-08-10
-    old: 4e5772c205c304edd7f030cf0840eab6fa63327d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 74ac3b5a7e7962cd1135ef691c72d48cb5210251
+    new: c331aa9c49ce507d4e5a9a4f2f19115db8e15536
