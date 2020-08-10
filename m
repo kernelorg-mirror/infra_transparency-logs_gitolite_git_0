@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
-Date: Mon, 10 Aug 2020 10:02:09 -0000
-Message-Id: <160436026874.22617.11334071501750973338@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 10 Aug 2020 10:03:36 -0000
+Message-Id: <160436026884.22617.1233667629989365188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/utils/i2c-tools/i2c-tools
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: 0cadafa030496f913dc44ace38513dc57db15c4e
-    new: 6b71cf1a0fd3942f411c6116f55f2c4c23099463
+    old: c34a3e2c5b9ef1274b26b6918ce7036a76593031
+    new: d438151f25c17fbdbdc1a9b5635597d8b391534a
