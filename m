@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/sbc
-Date: Tue, 11 Aug 2020 18:29:24 -0000
-Message-Id: <160436029842.22617.16358268528274876455@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Tue, 11 Aug 2020 18:55:30 -0000
+Message-Id: <160436029853.22617.2002728882799790539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/sbc
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
   - ref: refs/heads/master
-    old: c6df585d420a34c7c29b09c92f4be50f8aa9ecd1
-    new: b606dcb6f28b309fafcb74056a7473bd18ddb42f
+    old: 96aded6321708a9d999a35aedf6eadf1525fb7a3
+    new: e3e0aad543035eeb7f6c2cc12e981894c5d441f5
