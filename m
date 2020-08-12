@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Wed, 12 Aug 2020 09:22:26 -0000
-Message-Id: <160436030147.22617.16677412349884750956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Wed, 12 Aug 2020 09:50:21 -0000
+Message-Id: <160436030153.22617.3725795384904639810@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/xfs-iunlink-item-2
-    old: 0000000000000000000000000000000000000000
-    new: 17b71a2fba3549ea55e8bef764532fd42be1213a
+  - ref: refs/heads/backport-5.4.y
+    old: dec8ffb544c2191faa1d646bd6b71776d42cb0d2
+    new: ec372d9dce9d9d018a09117ccd4e7d7b6ce28e59
