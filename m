@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 12 Aug 2020 04:19:24 -0000
-Message-Id: <160436030105.22617.11613249729222737936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
+Date: Wed, 12 Aug 2020 05:50:17 -0000
+Message-Id: <160436030112.22617.1817081338711426165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: linkinjeon
+repo: pub/scm/linux/kernel/git/linkinjeon/exfat
 changes:
-  - ref: refs/heads/master
-    old: 4c9b89d8981be3b9032f94d0c4dc7eb9c7967a32
-    new: bc09acc9f224c0923794b69534c9bfa999c27b64
-  - ref: refs/tags/next-20200812
+  - ref: refs/tags/exfat-for-5.9-rc1
     old: 0000000000000000000000000000000000000000
-    new: f2003160dad538a6bf5c939d6af81c45a93afbaf
+    new: 50b05cd9f911da88713820c45affabac3da3cddd
