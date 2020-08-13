@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-5.2.y
-Date: Thu, 13 Aug 2020 20:09:54 -0000
-Message-Id: <160436031282.22617.633815988207092857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
+Date: Thu, 13 Aug 2020 20:11:53 -0000
+Message-Id: <160436031289.22617.14828679739242675376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux-5.2.y
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-5.2
 changes:
-  - ref: refs/heads/linux-5.2.y
-    old: 01bd45b628ad1f91d836cb8e02b700f942fd0e8b
-    new: 27f153ed66d958abe8fac99a6bd8f865b0e52c83
+  - ref: refs/heads/master
+    old: 703865c8f1fa59135baa81675f4a6f174bcb4a4f
+    new: ceb2dfde6be578998c4f4f959d15606e4e7a0e9b
   - ref: refs/tags/v5.2.53
     old: 0000000000000000000000000000000000000000
-    new: a1588b722ee7274b79c325dfd18a51734c9e937d
+    new: ceb2dfde6be578998c4f4f959d15606e4e7a0e9b
