@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Thu, 13 Aug 2020 15:16:58 -0000
-Message-Id: <160436031117.22617.13546854329399905085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 13 Aug 2020 15:22:44 -0000
+Message-Id: <160436031124.22617.9038840620227165149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgross
-repo: pub/scm/linux/kernel/git/xen/tip
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/linux-next
-    old: ad25f8cc5ca2c430582e5f6d7559c17df6ad45bc
-    new: 585c6ed738a5ed2a6fd7662fa1d82f25acfa85de
+  - ref: refs/heads/nvme-error-handling-fixes-5.9
+    old: 0000000000000000000000000000000000000000
+    new: 28f618f6bdfb9f5b666f1cc9559c847a48c3c3b6
