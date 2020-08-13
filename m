@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 13 Aug 2020 06:51:27 -0000
-Message-Id: <160436030884.22617.18334382576381755096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Thu, 13 Aug 2020 06:54:12 -0000
+Message-Id: <160436030895.22617.6016797412277898718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/master
-    old: bc09acc9f224c0923794b69534c9bfa999c27b64
-    new: e6d113aca646fb6a92b237340109237fd7a9c770
-  - ref: refs/tags/next-20200813
-    old: 0000000000000000000000000000000000000000
-    new: 838b4007173e265a4a2819280bb7775fd79e9ef9
+  - ref: refs/heads/for-mfd-next
+    old: 3ce0baa5b7d899f9085ca3136f43cb765b6cc41d
+    new: e15d7f2b81d2e7d93115d46fa931b366c1cdebc2
