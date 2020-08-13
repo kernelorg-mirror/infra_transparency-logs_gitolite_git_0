@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse-dev
-Date: Thu, 13 Aug 2020 22:54:37 -0000
-Message-Id: <160436031540.22617.14266422232940757376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Thu, 13 Aug 2020 23:30:24 -0000
+Message-Id: <160436031550.22617.1712448164634820269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse-dev
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
   - ref: refs/heads/master
-    old: 9554805cc1baecf0f4f47b3537078f68b37dd4e0
-    new: 49f7e13a7ac9a582d11e9c1ad01e71740f486601
+    old: ae83d0b416db002fe95601e7f97f64b59514d936
+    new: dddcbc139e96bd18d8c65ef7b7e440f0d32457c2
+  - ref: refs/heads/turbostat
+    old: b95fffb9b4afa8b9aa4a389ec7a0c578811eaf42
+    new: 9d667510eaf6d902282e34315f55e5605eb1ce16
