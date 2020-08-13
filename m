@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 13 Aug 2020 16:44:28 -0000
-Message-Id: <160436031155.22617.12297569971630763031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Thu, 13 Aug 2020 17:44:25 -0000
+Message-Id: <160436031166.22617.2802355939022461536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: heiko
-repo: pub/scm/linux/kernel/git/s390/linux
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/tags/s390-5.9-2
-    old: 0000000000000000000000000000000000000000
-    new: be92b9ffdf4a6cb0956d9e1960239ca98edfca36
+  - ref: refs/heads/kvmalloc-ffs
+    old: 9ed68a5f3d81b2344ae9a9ea0b93578948449f85
+    new: 57e3a00a91849168ae4672aed8cdf38c596b6346
