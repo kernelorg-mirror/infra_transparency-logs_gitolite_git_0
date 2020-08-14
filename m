@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
-Date: Fri, 14 Aug 2020 02:14:05 -0000
-Message-Id: <160436031649.22617.4528009333295734303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linkinjeon/exfat
+Date: Fri, 14 Aug 2020 02:20:23 -0000
+Message-Id: <160436031656.22617.17070991558844595018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/hook-test
+user: linkinjeon
+repo: pub/scm/linux/kernel/git/linkinjeon/exfat
 changes:
-  - ref: refs/heads/master
-    old: 184e0b18da6fcba9e7066d927cff57b34f0cfe74
-    new: fc2eb5648cb2b2b73f11f88745281d26905d93aa
+  - ref: refs/heads/dev
+    old: e764a1e32337aaf325fc5b14a5bbd06eabba4699
+    new: 726a68b203137f56feb0ea329807838bbeed7cdb
