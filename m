@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
-Date: Fri, 14 Aug 2020 16:57:26 -0000
-Message-Id: <160436032233.22617.11277010383563715220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
+Date: Fri, 14 Aug 2020 16:59:10 -0000
+Message-Id: <160436032240.22617.5114031858431231177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: colyli
-repo: pub/scm/linux/kernel/git/colyli/bcache-patches
+repo: pub/scm/linux/kernel/git/colyli/linux-bcache
 changes:
-  - ref: refs/heads/master
-    old: 32ccd0b9372ce0e64028929462b67bae814d0d9a
-    new: da275f71e25c285fb9bea8b548f5639e8908f85b
+  - ref: refs/heads/nvdimm-meta
+    old: 0000000000000000000000000000000000000000
+    new: 3821a8cd1196fdf155605f0747b1a9d4bf6d8cff
