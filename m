@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 14 Aug 2020 19:15:30 -0000
-Message-Id: <160436032356.22617.4088243147910899215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 14 Aug 2020 19:20:30 -0000
+Message-Id: <160436032368.22617.14470433825852897140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/dt/linus
-    old: f516fb704d02fff292cb79a6ad85c56529f7c8cf
-    new: 5f0b06da5cde3f0a613308b89f0afea678559fdf
+  - ref: refs/heads/master
+    old: 602e4c0ff962a5b72523d9bd00332b7f5be5c48c
+    new: 8ecfe3221a699f7e1d731a16a4da8e5c349bf754
