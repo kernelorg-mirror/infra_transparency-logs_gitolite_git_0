@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsaenz/linux-rpi
-Date: Sat, 15 Aug 2020 08:46:14 -0000
-Message-Id: <160436033183.22617.14825162012305483207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Sat, 15 Aug 2020 09:15:32 -0000
+Message-Id: <160436033190.22617.10096132851530784523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsaenz
-repo: pub/scm/linux/kernel/git/nsaenz/linux-rpi
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/arm64-zones
+  - ref: refs/tags/linux-can-fixes-for-5.9-20200815
     old: 0000000000000000000000000000000000000000
-    new: dad7a010ad9f362558a2426173a9eeeedba4c7a6
+    new: 4892d30689bf54f7bed8d0885e0be3412d248f72
