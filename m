@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/linux-bcache
-Date: Sat, 15 Aug 2020 16:42:00 -0000
-Message-Id: <160436033418.22617.10120767132598526580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Sat, 15 Aug 2020 17:08:41 -0000
+Message-Id: <160436033429.22617.12436884145144895053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/linux-bcache
+user: wei.liu
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/heads/nvdimm-meta
-    old: df40e8c0d6f09a9d6216e7ba3bb100b4d8ac8634
-    new: 4809568371583fd9e8b613f1717ef13ae12c3356
+  - ref: refs/heads/hyperv-next
+    old: 7deff7b5b4395784b194bae3631b8333d3423938
+    new: 95c20aa048974ebb6da2e60af8902b5995750030
