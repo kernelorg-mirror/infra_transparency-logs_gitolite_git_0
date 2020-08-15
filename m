@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Sat, 15 Aug 2020 07:57:46 -0000
-Message-Id: <160436033126.22617.9648876885345701221@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sat, 15 Aug 2020 08:18:21 -0000
+Message-Id: <160436033134.22617.15043051279800946642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/master-pending
-    old: 178957bdc0d7777af2b09b7406439aa3953811e8
-    new: d3334e043c4d70b7506ea1e5e2d602960ec1aa86
-  - ref: refs/heads/pending
-    old: e03f0679625105c34e1009018a86c9720421de75
-    new: 2ecb19e51b0b01216874233ea7fbb1eb76fe7d4e
+  - ref: refs/heads/master
+    old: f6706ce12401e228fa5e0ce80dfde56037d042af
+    new: c4b7bf863573798fc798bb07d074d96f81ecca8f
+  - ref: refs/merge-requests/97/merge
+    old: b272ea0bb67a4692f2c36f75dc92a15e2a85ff29
+    new: 84b39e17cc9ec0a5ab460fbb08056b95905455d5
