@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libcap/libcap
-Date: Sat, 15 Aug 2020 21:08:18 -0000
-Message-Id: <160436033539.22617.13916690524009820904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sat, 15 Aug 2020 22:08:36 -0000
+Message-Id: <160436033546.22617.18372680603787239683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/libs/libcap/libcap
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/master
-    old: dbeb06ba295fcac6dd2e602ab489b392647b4a07
-    new: b942b07514bd05657095b1769d975e10414512be
+  - ref: refs/heads/wip-luks2
+    old: 5cb4272f169528cf0a007ea5eca16ce48011e966
+    new: fa11dbb9e308dbf4f2efcb580841eb76a051fd6a
