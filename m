@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Sun, 16 Aug 2020 09:29:26 -0000
-Message-Id: <160436033699.22617.11215099637009211184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 16 Aug 2020 09:37:06 -0000
+Message-Id: <160436033706.22617.774281416075478255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/memblock/iterators-cleanup/v3
-    old: 328d9fb489778cec4b936fe6deacd5bc77d3aeda
-    new: 141c505a288d5f4cd0ba3414c5deb307114d1f61
+  - ref: refs/heads/testing
+    old: 4f9a05eff1263f96157471d75a8f3c9362947b06
+    new: 8dff60263ff9f71d00b3ab12ddf809bdcee3a634
