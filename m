@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Sun, 16 Aug 2020 10:38:00 -0000
-Message-Id: <160436033714.22617.1243139445789737477@gitolite.kernel.org>
+Date: Sun, 16 Aug 2020 11:29:40 -0000
+Message-Id: <160436033723.22617.15531166941761205736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: rppt
 repo: pub/scm/linux/kernel/git/rppt/linux
 changes:
-  - ref: refs/heads/secretmemfd/v3
-    old: f379a5315ef462193a2f860592fbba23b9f1a91a
-    new: 807167124581cd8d39ff386e86fb5f138e650e26
+  - ref: refs/heads/fixes/parisc/pmd_alloc
+    old: 0000000000000000000000000000000000000000
+    new: 3d62be0f8faa67bd72fd83c5f02eca9a5189dfe2
