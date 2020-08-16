@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/prandom
-Date: Sun, 16 Aug 2020 13:36:32 -0000
-Message-Id: <160436033747.22617.2352255579874377244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 16 Aug 2020 13:52:35 -0000
+Message-Id: <160436033755.22617.7569976698980790632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wtarreau
-repo: pub/scm/linux/kernel/git/wtarreau/prandom
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/20200816-siphash-noise
-    old: 0000000000000000000000000000000000000000
-    new: 53533922b12fec1dab3f4534d63d089483ffb97d
+  - ref: refs/heads/master
+    old: 391ccd98f84e87313e368b00dd783ef1815ce43b
+    new: 96f60c034d35f6532d46f6d953ad8222e4ba3a16
