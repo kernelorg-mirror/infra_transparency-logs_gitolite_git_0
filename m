@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Mon, 17 Aug 2020 22:56:10 -0000
-Message-Id: <160436037171.22617.3791332504000800060@gitolite.kernel.org>
+Date: Mon, 17 Aug 2020 22:56:42 -0000
+Message-Id: <160436037178.22617.14033174406096060702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,84 +11,12 @@ service: git-receive-pack
 user: sboyd
 repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/clk-actions
-    old: cb7c6677bfb5c92526df73b20760d65bd9189344
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-amlogic
-    old: bfd35bf9cebc3627fd010c1230e3da154369b016
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-at91
-    old: cb783bbbcf54c36256006895c215e86c5e7266d8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-bcm
-    old: f34e4651ce66a754f41203284acf09b28b9dd955
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-debugfs
-    old: 03111b1088f18f93d38e888c41e8a1e6aba9f8bb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-doc
-    old: 6378cfdcc32d3790b04c953e7766324d8ee04a90
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-fallthru
-    old: 7a346a37e46abd9bfe0e24aa2aabb68d832280b8
-    new: 0000000000000000000000000000000000000000
   - ref: refs/heads/clk-fixes
     old: 1e7468bd9d30a21e059af477106dc5588ae52dff
-    new: 2ce39e75455d7770efdf27acd4ff3346719cdfcd
-  - ref: refs/heads/clk-https
-    old: 5f1d8970d4cdba6ef3b2f3f11ef15edd62ce551a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-imx
-    old: 22b1408b0d282c1cd09846f8e3fe3a1e9b962eb4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-ingenic
-    old: 810797c14508dae3c80eacaa483a900b03fdb780
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-intel
-    old: d310124cd99df5e5011d79f36a6d16d3452de348
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-iproc
-    old: 9f7d5042a64160e20c73d734f9ed5dd8c6bba205
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-kconfig
-    old: bd8548d0dcdab514e08e35a3451667486d879dae
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-microchip
-    old: 53727eb6b3c210e826bb4c9d0aa89f65a5ae9342
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-mmp
-    old: 4aeccdf0671125adee903b651fb134a4759ce161
-    new: 0000000000000000000000000000000000000000
+    new: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
   - ref: refs/heads/clk-next
     old: dd9c697a944a02066877404b01e9fb7dcb3a2218
-    new: 2ce39e75455d7770efdf27acd4ff3346719cdfcd
-  - ref: refs/heads/clk-qcom
-    old: 9f4db31ea09e3c1e25b60b1d93e549fd38360197
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-qoriq
-    old: 92df3a9bf3fd975949122b1779c142c2d007a7dc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-renesas
-    old: 210f7240029ddaef15f94d285e8ab54e9c728d5d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-rockchip
-    old: aab58ace0d14558af73dbc4c4b066000a60deab0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-sirf
-    old: 12b90b40854a8461a02ef19f6f4474cc88d64b66
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-socfpga
-    old: 44a7f3e8222a7345b72a83a26d6d599bba815cf9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-tegra
-    old: fa64023763cf1a3da8bf3341df6c2a47e54fcead
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-unused
-    old: 6cfde88418fe95240e32d2955b51988360ee0942
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/clk-vc5
-    old: 3bca66b08ec833c4506e97371f2c74e7de00792a
-    new: 0000000000000000000000000000000000000000
+    new: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
   - ref: refs/heads/master
     old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
-    new: 2ce39e75455d7770efdf27acd4ff3346719cdfcd
+    new: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
