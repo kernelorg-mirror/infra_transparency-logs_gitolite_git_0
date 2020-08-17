@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Mon, 17 Aug 2020 14:06:22 -0000
-Message-Id: <160436036422.22617.10998037882950781924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Mon, 17 Aug 2020 14:06:27 -0000
+Message-Id: <160436036428.22617.17419857062410057745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/rdma-next
-    old: f0e6dbf4759c482e4397ccb126d889faf17fb65a
-    new: f79ed1644be94330bb2bc97cf5d31e3d6cd35ee3
-  - ref: refs/heads/testing/rdma-next
-    old: 706ce77a1ba72175a46ae5b28687f67cb981537c
-    new: 4f9f51005d95f1a74e3548ae7f595f3b9d5c26d6
+  - ref: refs/heads/queue-next
+    old: 85f691e838d316824fbd725c31688086225406ba
+    new: ec282d40680c9145154657b877587f570837af46
+  - ref: refs/heads/queue-rc
+    old: 29795d7bf2b7baff69dd1f1a7ca30fcd23e9c0e2
+    new: 5560692c27b90acccd7ff26d6f355089faec6128
