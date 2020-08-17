@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 17 Aug 2020 12:15:36 -0000
-Message-Id: <160436035889.22617.13718955402252644101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Mon, 17 Aug 2020 12:17:04 -0000
+Message-Id: <160436035899.22617.10287043682046330039@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jwboyer
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/for-linus
-    old: 3ea884314328f7eb0ce4c37d4e6c36f7c5780cfc
-    new: e5c9b1cfe42c4a63f72be19349384e418bdbc351
-  - ref: refs/heads/for-next
-    old: 3ea884314328f7eb0ce4c37d4e6c36f7c5780cfc
-    new: 67d263acd44f597cf12ee88220133cc8c08c44a1
+  - ref: refs/heads/main
+    old: c331aa9c49ce507d4e5a9a4f2f19115db8e15536
+    new: 33e11ab7e213a06b7479cfa01608294f31ee3683
