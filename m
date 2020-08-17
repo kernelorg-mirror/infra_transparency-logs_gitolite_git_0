@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/memblock
-Date: Mon, 17 Aug 2020 18:53:28 -0000
-Message-Id: <160436036890.22617.2651440675801962561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 17 Aug 2020 19:21:38 -0000
+Message-Id: <160436036898.22617.6121673488234825815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/memblock
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/fixes
-    old: a6e6ccc65338935212f1447ddbdae943a85b66cd
-    new: bd05220c7be3356046861c317d9c287ca50445ba
+  - ref: refs/heads/master
+    old: a1d21081a60dfb7fddf4a38b66d9cef603b317a9
+    new: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
