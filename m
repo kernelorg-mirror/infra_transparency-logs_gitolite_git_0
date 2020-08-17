@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Mon, 17 Aug 2020 09:52:34 -0000
-Message-Id: <160436035087.22617.8668188021013634676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 17 Aug 2020 09:54:48 -0000
+Message-Id: <160436035095.22617.15418975651069650985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/for-next
-    old: bc12a7f8e273e25b044690fc25c9f6a8fa1db39c
-    new: b78974ee32df5ceb003208f8b10069fef0191ffe
-  - ref: refs/heads/for-5.9/upstream-fixes
-    old: 0000000000000000000000000000000000000000
-    new: d71c8008e194bf947fe260110c8553ff91469294
+  - ref: refs/heads/edac-misc
+    old: bd17e0b7714fb7e13f340965470bf5cada535f76
+    new: 8c91b81933d35ae4c3bf524b03595e9ff2198907
