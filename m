@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Mon, 17 Aug 2020 07:20:43 -0000
-Message-Id: <160436034411.22617.11274432048696380769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Mon, 17 Aug 2020 07:34:17 -0000
+Message-Id: <160436034418.22617.9061162541152646949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: tsbogend
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/master
-    old: 4fccd2ff74fbad222c69c7604307e0773a37ab8d
-    new: b3b2854dcf704c1db05d897072f98e8b79398af1
+  - ref: refs/heads/mips-fixes
+    old: 5868347a192afb99b189d72946ab6a321b6115ac
+    new: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
