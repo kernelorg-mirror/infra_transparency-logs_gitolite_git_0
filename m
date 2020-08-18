@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Tue, 18 Aug 2020 13:04:38 -0000
-Message-Id: <160436038527.22617.5639583062359575387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 18 Aug 2020 13:08:51 -0000
+Message-Id: <160436038534.22617.3038353951194025950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/master
-    old: 991384155575d17f220879746020563649ebb425
-    new: a9c328a852e35b3c823d445d0d0bd8c3c37540dc
+  - ref: refs/heads/tty-testing
+    old: 145f5646be67eb5613d9606c5cb5139bb00df8b9
+    new: 465ddff7e4867fcb65e27fa7ff4d0bb0999e4500
