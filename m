@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
-Date: Tue, 18 Aug 2020 02:53:27 -0000
-Message-Id: <160436037595.22617.7485194370693969075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 18 Aug 2020 03:06:57 -0000
+Message-Id: <160436037605.22617.9963283204449725800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/tags/v1.2
-    old: 0000000000000000000000000000000000000000
-    new: db25d82817b3232669fe0ea4b0c29d5f3b6c2384
+  - ref: refs/heads/master
+    old: bfdd5aaa54b0a44d9df550fe4c9db7e1470a11b8
+    new: 7fca4dee610dffbe119714231cac0d59496bc193
