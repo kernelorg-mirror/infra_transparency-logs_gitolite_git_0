@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 18 Aug 2020 08:21:19 -0000
-Message-Id: <160436038026.22617.5035047538430038485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 18 Aug 2020 08:27:32 -0000
+Message-Id: <160436038033.22617.12931681932571044199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-next
-    old: a5b4d0a1b174b2675d7740b92a84e23e5dfe8148
-    new: cf96fbf4839e634977205b8e4dd031448cddb7e6
+  - ref: refs/heads/netlink-validation
+    old: c28d28d9ddee892abbd95a6a5c91a7b7cd8a7608
+    new: 09c32e84e35ef9448e33a00f277795580f838e36
