@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Tue, 18 Aug 2020 05:31:57 -0000
-Message-Id: <160436037814.22617.7897422467857778351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
+Date: Tue, 18 Aug 2020 05:47:05 -0000
+Message-Id: <160436037825.22617.17635482160816995589@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: mani
+repo: pub/scm/linux/kernel/git/mani/mhi
 changes:
-  - ref: refs/heads/for-next
-    old: 747eab70283e4621a549b370ad0cc78876ec4292
-    new: 7b08f25e38ced786fe67bebeb0a36e2c27dbadf4
+  - ref: refs/heads/mhi-next
+    old: d0dc371b39a71aea55160970455d8a37bbf40fb6
+    new: 6ce60c622ef0b5018b52c432f185f94819f9b941
