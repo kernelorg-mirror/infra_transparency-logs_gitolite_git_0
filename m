@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 18 Aug 2020 10:05:22 -0000
-Message-Id: <160436038111.22617.11853611845824317125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 18 Aug 2020 10:07:33 -0000
+Message-Id: <160436038122.22617.14503451643824370045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master-pending
-    old: cb4b35bba6888262d1d52b8799f04e5c788e777f
-    new: 970253f1f378434f72e3c19c71eca1e1a40e3362
-  - ref: refs/heads/pending
-    old: edd58e7003d8b812104164ee6e4dacbc241eae19
-    new: 45b6467afc71b6e19e4ffe264c448409add56f84
+  - ref: refs/heads/usb-linus
+    old: 7a2f2974f26542b4e7b9b4321edb3cbbf3eeb91a
+    new: 7e90057f125c8c852940b848e06e7a72f050fc6f
