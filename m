@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 18 Aug 2020 20:15:48 -0000
-Message-Id: <160436039791.22617.4986543404247757634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 18 Aug 2020 20:20:00 -0000
+Message-Id: <160436039801.22617.8930049173804356592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/dt/linus
-    old: f49c7faf776f16607c948d852a03b04a88c3b583
-    new: e65b85dd0cf1cc2c0453756e468ee9271822ec0b
+  - ref: refs/heads/dev-queue
+    old: e9d265aa2533391064a1a1b6e7727cd8af03a7bc
+    new: 18997f0a86e995155bb0d219f4857cc301b3f76a
