@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 18 Aug 2020 23:50:46 -0000
-Message-Id: <160436040048.22617.1304774000527892597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 18 Aug 2020 23:51:03 -0000
+Message-Id: <160436040059.22617.4197958266570665127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/nvme-error-handling-fixes-5.9
-    old: dfcc5686ac70440abc10bb566c2cd08c099c121d
-    new: 3c30ae62968c200b776a072412a2ac9ef3703439
+  - ref: refs/heads/master
+    old: d4679ffa4563a72c2eec461707f32f835f48e75c
+    new: 8fe6fddd9bfb4798d68c6df674f9d5d33d45c3c0
