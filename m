@@ -1,16 +1,82 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 18 Aug 2020 11:51:35 -0000
-Message-Id: <160436038443.22617.12705987765269823006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nmenon/linux
+Date: Tue, 18 Aug 2020 11:52:15 -0000
+Message-Id: <160436038454.22617.10313237021868563146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: nmenon
+repo: pub/scm/linux/kernel/git/nmenon/linux
 changes:
-  - ref: refs/heads/tty-testing
-    old: a89313825b0657273e1938aea7f13afe9abb44e8
-    new: 145f5646be67eb5613d9606c5cb5139bb00df8b9
+  - ref: refs/tags/am654-fixes-for-v4.20
+    old: 0000000000000000000000000000000000000000
+    new: 76e25c200e5c15f6d18f3351b002da638e6b0204
+  - ref: refs/tags/am654-fixes-for-v5.2
+    old: 0000000000000000000000000000000000000000
+    new: 8a53120340d334b371a1aa299681ee17adb6d48a
+  - ref: refs/tags/am654-for-v4.20
+    old: 0000000000000000000000000000000000000000
+    new: df9ee0bee39912d34a6e18233a0b3dd97a46562e
+  - ref: refs/tags/am654-for-v4.21
+    old: 0000000000000000000000000000000000000000
+    new: d650b46ec6a69177c0e7f002d4d546dea19ff8d3
+  - ref: refs/tags/am654-for-v5.1
+    old: 0000000000000000000000000000000000000000
+    new: c8f0ab2dcba76e8dc2a98636f1e3923ee8b38198
+  - ref: refs/tags/am654-for-v5.1-part2
+    old: 0000000000000000000000000000000000000000
+    new: 09e85a582bfba1777ed440ae9bdccaca0a6e0d56
+  - ref: refs/tags/clk-ti-for-4.20
+    old: 0000000000000000000000000000000000000000
+    new: a32df6efef73b44b4277a3a554ad6485eb4a1bce
+  - ref: refs/tags/keystone-clk-for-5.3-v2
+    old: 0000000000000000000000000000000000000000
+    new: 7378c1d86851ed6ea68d11f19e797562482ae0df
+  - ref: refs/tags/ti-clk-fixes-for-5.4
+    old: 0000000000000000000000000000000000000000
+    new: 27517337ef9213d9ccab7b24d849f220cf0e0a1b
+  - ref: refs/tags/ti-clk-for-5.1
+    old: 0000000000000000000000000000000000000000
+    new: e3ae0dd126db91239e11b60854705c45871a932d
+  - ref: refs/tags/ti-clk-for-5.5
+    old: 0000000000000000000000000000000000000000
+    new: cdbb9abbd3590f0dfda2611fcc1f8221332b7a85
+  - ref: refs/tags/ti-clk-for-5.5-v2
+    old: 0000000000000000000000000000000000000000
+    new: bcd011b45a5abd4349134ad56fe884b417bc1564
+  - ref: refs/tags/ti-clk-for-5.6
+    old: 0000000000000000000000000000000000000000
+    new: ed3abebd964e1e040d6af466ee7b376328f27fd6
+  - ref: refs/tags/ti-k3-config-for-v5.9
+    old: 0000000000000000000000000000000000000000
+    new: 19fa2bae9a3bb8a2f186d617df8f51d64ac3193e
+  - ref: refs/tags/ti-k3-dt-for-v5.8
+    old: 0000000000000000000000000000000000000000
+    new: bac172167b5cc40f5d7844e8304783845c9d2a1c
+  - ref: refs/tags/ti-k3-dt-for-v5.9
+    old: 0000000000000000000000000000000000000000
+    new: c4f48ead65a6ce13387a19d62f9ad07f301bf00c
+  - ref: refs/tags/ti-k3-soc-for-v5.3
+    old: 0000000000000000000000000000000000000000
+    new: 375406d0511448109a6e94e7372957486233ab66
+  - ref: refs/tags/ti-k3-soc-for-v5.4
+    old: 0000000000000000000000000000000000000000
+    new: d952d7cf08c62e8622a7331bbca187d976739113
+  - ref: refs/tags/ti-k3-soc-for-v5.5
+    old: 0000000000000000000000000000000000000000
+    new: 62b914ffab6aca911229da112b2f84262c413cd9
+  - ref: refs/tags/ti-k3-soc-for-v5.6
+    old: 0000000000000000000000000000000000000000
+    new: 48cc51c726cba380da6584e66734da5b92d471d4
+  - ref: refs/tags/ti-k3-soc-for-v5.6-part2
+    old: 0000000000000000000000000000000000000000
+    new: 91744af6ed47bb8facd782dc97f53b89708b7bcd
+  - ref: refs/tags/ti-k3-soc-for-v5.7
+    old: 0000000000000000000000000000000000000000
+    new: baaeb8b3b94c7d6df9d8a884a4f02262810a9d9f
+  - ref: refs/tags/ti-sci-for-5.3-v2
+    old: 0000000000000000000000000000000000000000
+    new: 069d1ee36889891fb31346fb9f5d62731f4469b8
