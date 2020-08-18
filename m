@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Tue, 18 Aug 2020 17:14:57 -0000
-Message-Id: <160436039503.22617.12196020942928064275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Tue, 18 Aug 2020 17:16:16 -0000
+Message-Id: <160436039510.22617.13039092573275856235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/master
-    old: 3ee72ca99288f1de95ec9c570e43f531c8799f06
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ceph-testing
+    old: 0000000000000000000000000000000000000000
+    new: ae24994d2d915c1f73e7f38174b02c35bba5c1f5
