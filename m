@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Tue, 18 Aug 2020 17:36:20 -0000
-Message-Id: <160436039586.22617.10859172697296563254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 18 Aug 2020 17:38:59 -0000
+Message-Id: <160436039597.22617.17356282387872561332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/review-andy
-    old: 5c3c3d59a30e91232254ce737d2a38d120efe428
-    new: 80c1050d3f49693c22bffc2ecd747fb7c37566f8
+  - ref: refs/heads/for-5.10
+    old: 2063818114951882df64681c69457bd9137c1880
+    new: 8bdaa43808b7481eb61b251ae0e4ca308ee1093d
