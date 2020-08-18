@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Tue, 18 Aug 2020 13:30:29 -0000
-Message-Id: <160436038599.22617.18085543311887101825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/docsko/korg
+Date: Tue, 18 Aug 2020 13:34:15 -0000
+Message-Id: <160436038607.22617.4713564260450931748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: mricon
+repo: pub/scm/docs/docsko/korg
 changes:
-  - ref: refs/heads/for-kernelci
-    old: c58031e4493bbe411ea77ff2f2a1823a9117cd04
-    new: 90026247413938332293e10e1a1184106d3fe75b
+  - ref: refs/heads/master
+    old: 3bcb1fa11ad92e5b79d2c447d88f25f03a67db4f
+    new: 9809f44af5a5046f47f7ce8fc0ab17b96c06e462
