@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nmenon/linux
-Date: Tue, 18 Aug 2020 11:59:48 -0000
-Message-Id: <160436038498.22617.13147309928596519581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 18 Aug 2020 12:30:53 -0000
+Message-Id: <160436038506.22617.15555085535453082984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nmenon
-repo: pub/scm/linux/kernel/git/nmenon/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/ti-k3-config-next
-    old: 3506ddd676a3c617d4679382dc9cdbb30d4c69a7
-    new: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
+  - ref: refs/heads/rtnl
+    old: 0000000000000000000000000000000000000000
+    new: 7f96dd365770550bef6f09757774788e87b5f92e
