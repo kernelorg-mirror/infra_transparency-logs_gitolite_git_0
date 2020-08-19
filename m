@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Wed, 19 Aug 2020 17:07:47 -0000
-Message-Id: <160436042336.22617.17351499452620353894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Wed, 19 Aug 2020 17:18:31 -0000
+Message-Id: <160436042345.22617.4581982613533563833@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: f8a4d05b5330695c72ba71e6e2d6a966e3f26100
-    new: 696e0b9d76f7ed72246a7736fcf15088b7ddd17d
+  - ref: refs/heads/nvme-error-handling-fixes-5.9
+    old: f896e97adeb5a5d8db162373087e98ab1f1fcd8e
+    new: 6ba36712399c16744533196b8401cc79b0582f70
