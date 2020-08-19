@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 19 Aug 2020 12:04:46 -0000
-Message-Id: <160436041540.22617.1259098857034209681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 19 Aug 2020 12:09:40 -0000
+Message-Id: <160436041550.22617.5799943206164924842@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-linus
-    old: b7912931e31aaf0dd64f1b870667b9b640bcb3a7
-    new: ff945eff122d7658736dddaf8e61fddd7b14963e
-  - ref: refs/heads/for-next
-    old: d7704017b312c6ff5b18d8a0e9387a44ea753d10
-    new: 87cf76f7f89811edfaac9993f23a9dd9bf8a6df5
+  - ref: refs/heads/usb-linus
+    old: d5643d2249b279077427b2c2b2ffae9b70c95b0b
+    new: ab565f7eb19340af7f33d010ce95a98a1ef3babf
