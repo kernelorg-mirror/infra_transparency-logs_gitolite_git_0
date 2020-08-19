@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 19 Aug 2020 18:03:15 -0000
-Message-Id: <160436042449.22617.7914807119619250423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Wed, 19 Aug 2020 18:05:29 -0000
+Message-Id: <160436042459.22617.3143946362743923758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/for-next
-    old: 552233163db86e72768b85b766de35aa54d009fb
-    new: 1227fc241eb94a992e460e8d00b2dc20d13b18d2
-  - ref: refs/heads/next/dt
-    old: a084c9d2042d43f0b7b514d040e635d8b1fb643a
-    new: 91b440ed2542510ef33ede55c12465b61c8acfa6
-  - ref: refs/heads/next/soc
-    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
-    new: 952c54446a8af7d1bff826c4e167531aa3e97e4f
+  - ref: refs/heads/master
+    old: f98da47b751796f1fe5ebc81b50abf3c0154f240
+    new: 6081231af0fd6b15e88b5ba0189e10695e366ec0
