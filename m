@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 19 Aug 2020 08:07:58 -0000
-Message-Id: <160436040597.22617.1031129214475049471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 19 Aug 2020 08:17:34 -0000
+Message-Id: <160436040603.22617.11650630613974096196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-next
-    old: cf96fbf4839e634977205b8e4dd031448cddb7e6
-    new: 390f789055a05499f7f62312939b6fd88c6ed970
+  - ref: refs/heads/master
+    old: 20c77a5e52d638a21579846a6cafbd9f6e1e56c4
+    new: cacf04d2d31643c44f9396c80c844cff9313759e
