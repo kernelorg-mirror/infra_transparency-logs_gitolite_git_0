@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 19 Aug 2020 05:56:09 -0000
-Message-Id: <160436040387.22617.12544287007886784593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Wed, 19 Aug 2020 06:09:17 -0000
+Message-Id: <160436040394.22617.8607532707247184173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/master
-    old: 83c52faab7b150eb4ffe88e9d874e53aa2fc5b02
-    new: 8eb858df0a5f6bcd371b5d5637255c987278b8c9
-  - ref: refs/tags/next-20200819
-    old: 0000000000000000000000000000000000000000
-    new: 7f4fef0ffa806830f1a2106bb721a300e51ebf3f
+  - ref: refs/heads/queue-rc
+    old: 2520e2c5d10d305741d5652c03a84f7449eef3c1
+    new: 5fda7e32eb50b4e24b01defce329d0fc8b89eaba
