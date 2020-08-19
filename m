@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
-Date: Wed, 19 Aug 2020 09:14:50 -0000
-Message-Id: <160436040962.22617.4870640420897372420@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Wed, 19 Aug 2020 09:41:58 -0000
+Message-Id: <160436040973.22617.17863811012511952015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/printk/linux
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 4f910e5876674f0f557d5ecdc72874a23e07f82f
-    new: 20d6ee092831629e583d6a3abd592f73040fdbec
+  - ref: refs/heads/kernel_clone
+    old: 7df8ccc51bf8a7f61d99d559ad527f5e665d900d
+    new: 80b41442d5a5acb75511670d821b05448274e453
