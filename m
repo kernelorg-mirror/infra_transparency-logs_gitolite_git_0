@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Wed, 19 Aug 2020 19:56:32 -0000
-Message-Id: <160436042593.22617.5950269359291299333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux
+Date: Wed, 19 Aug 2020 20:14:28 -0000
+Message-Id: <160436042602.22617.14563076223120487266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux
 changes:
-  - ref: refs/heads/master
-    old: f4ecc748533d5ef13ccb40beda2d5a68832a5259
-    new: de993be0200ff4287b73beb440439b3d9472e644
+  - ref: refs/heads/lr/nvn-v2
+    old: 0000000000000000000000000000000000000000
+    new: 294f68d1c9e1cd8f982ebd5bd4189c6371aa21e9
