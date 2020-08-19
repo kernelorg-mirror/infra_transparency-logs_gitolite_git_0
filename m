@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
-Date: Wed, 19 Aug 2020 13:23:55 -0000
-Message-Id: <160436041807.22617.17660838514407300471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Wed, 19 Aug 2020 13:25:39 -0000
+Message-Id: <160436041816.22617.6867684603501454210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chunkuang.hu
-repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/mediatek-hdmi-phy
-    old: dfa9a506105e9c00b122f0e435ce422c3dab07c5
-    new: 446c98e68046485c5d2946c0f87ad1a4fda72ba1
+  - ref: refs/heads/topic/ravb-internal-clock-delays-v3
+    old: 041c6874403e6deab5aa6bbb79ddd17b5fe8c8e2
+    new: af754379556d2481900ab8265761df90b29f3591
