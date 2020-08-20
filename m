@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 20 Aug 2020 13:17:20 -0000
-Message-Id: <160436043728.22617.1518970895689460161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Thu, 20 Aug 2020 13:27:21 -0000
+Message-Id: <160436043738.22617.1561958248546323800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/renesas/sdhi/refactor_hw_reset
-    old: 0000000000000000000000000000000000000000
-    new: 5375b059bc296a8f5786bc0fd3e0bd3496cea8f5
+  - ref: refs/heads/next
+    old: 37ea433c66070fcef09c6d118492c36299eb72ba
+    new: 879229311bc8a887f00d827525ea59f23861c1ad
