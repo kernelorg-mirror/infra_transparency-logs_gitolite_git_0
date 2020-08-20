@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
-Date: Thu, 20 Aug 2020 13:07:33 -0000
-Message-Id: <160436043717.22617.9367872764315537580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 20 Aug 2020 13:17:20 -0000
+Message-Id: <160436043728.22617.1518970895689460161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/hook-test
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/main
-    old: 1a23cf324f22302b1d50bec89c1b0b449b03fe40
-    new: af69714aed778743d80e2b737888c0716dd08ed0
+  - ref: refs/heads/renesas/sdhi/refactor_hw_reset
+    old: 0000000000000000000000000000000000000000
+    new: 5375b059bc296a8f5786bc0fd3e0bd3496cea8f5
