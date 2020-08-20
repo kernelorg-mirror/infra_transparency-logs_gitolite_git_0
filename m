@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Thu, 20 Aug 2020 16:32:56 -0000
-Message-Id: <160436044121.22617.533075997012697877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 20 Aug 2020 16:33:28 -0000
+Message-Id: <160436044128.22617.15478097945925833197@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/locking/core
-    old: 992414a18cd4de05fa3f8ff7e1c29af758bdee1a
-    new: 940551f907458e719bbd95b3540ec7366c597108
+  - ref: refs/heads/master
+    old: 9047157b5eeab5e604335417d12be0edbb79f2fd
+    new: b0fe62af5ab214a00d5583d6415be412b82d68b9
