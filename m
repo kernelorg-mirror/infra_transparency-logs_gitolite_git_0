@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Thu, 20 Aug 2020 09:39:50 -0000
-Message-Id: <160436043548.22617.17354660228786248867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Thu, 20 Aug 2020 09:41:17 -0000
+Message-Id: <160436043555.22617.6185554633621918225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/review-andy
-    old: 80c1050d3f49693c22bffc2ecd747fb7c37566f8
-    new: 04d53068508e1b670a46ed9507aeaec7ef6d4ae4
+  - ref: refs/heads/linux-4.19.y-cip
+    old: 87e30ad380b2da89b8fb27e61a38c467a628b102
+    new: 3719661bb5b1732dd21e0e5df97e0e355c57ea7d
