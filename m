@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Thu, 20 Aug 2020 22:31:51 -0000
-Message-Id: <160436045440.22617.1275715842803119547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sfr/next-fixes
+Date: Thu, 20 Aug 2020 22:33:17 -0000
+Message-Id: <160436045447.22617.9367899438958507876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: sfr
+repo: pub/scm/linux/kernel/git/sfr/next-fixes
 changes:
-  - ref: refs/heads/master
-    old: 3aef9bc8209d0629322439fa2d97a8c0a79ba797
-    new: bbfab0dd6b2704305589f500be31c6a10248fb4c
+  - ref: refs/tags/next-fixes-20181012
+    old: 495230c7f6154502f56bd81297974811a3e90aed
+    new: 0000000000000000000000000000000000000000
