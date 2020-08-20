@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Thu, 20 Aug 2020 21:51:25 -0000
-Message-Id: <160436045402.22617.1540374423782462160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 20 Aug 2020 22:11:17 -0000
+Message-Id: <160436045409.22617.4644488368061691085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/fixes
-    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
-    new: 5c1e4f7e9e49b6925b1fb5c507d2c614f3edb292
+  - ref: refs/heads/pci/enumeration
+    old: 0000000000000000000000000000000000000000
+    new: 92ff4b49c2a91b0ffd6a00d4c32f8f792e5336ad
