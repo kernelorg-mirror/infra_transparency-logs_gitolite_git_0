@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Thu, 20 Aug 2020 19:31:15 -0000
-Message-Id: <160436044583.22617.9338475639924927503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 20 Aug 2020 19:33:33 -0000
+Message-Id: <160436044590.22617.13982192206300183385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/asoc-5.10
-    old: 8dba698868b56d850e91337fca3762cb2d26e60a
-    new: 1e15dd6f84172245a071610dea459fbc1443993e
+  - ref: refs/heads/nvme-error-handling-fixes-5.9
+    old: 6ba36712399c16744533196b8401cc79b0582f70
+    new: 40cd06707ea49827161d6a1fcecc489dc8dcec4f
