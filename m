@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
-Date: Thu, 20 Aug 2020 10:06:56 -0000
-Message-Id: <160436043589.22617.3074184072534581709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Thu, 20 Aug 2020 10:23:13 -0000
+Message-Id: <160436043596.22617.2848360424583274617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/notes/signatures/tar
-    old: e8afc9fcca290374aa394a31be123c2bad6ad31d
-    new: 2d51acfc6220820e3183f420fdac77ea055e566a
+  - ref: refs/heads/master
+    old: 808cdaaf524f6beb95e0ea87fc42711dbddef21a
+    new: 7bb86f1c09563f502c6ab0166feacf346e4e8c40
