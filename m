@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Thu, 20 Aug 2020 10:23:13 -0000
-Message-Id: <160436043596.22617.2848360424583274617@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brauner/linux
+Date: Thu, 20 Aug 2020 11:11:31 -0000
+Message-Id: <160436043603.22617.6138789328585886007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: brauner
+repo: pub/scm/linux/kernel/git/brauner/linux
 changes:
-  - ref: refs/heads/master
-    old: 808cdaaf524f6beb95e0ea87fc42711dbddef21a
-    new: 7bb86f1c09563f502c6ab0166feacf346e4e8c40
+  - ref: refs/heads/kernel_clone_v2
+    old: 0000000000000000000000000000000000000000
+    new: 2e391edcfc756a9a3a4c625f7280e6e9d38ca1f3
