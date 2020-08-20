@@ -1,37 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
-Date: Thu, 20 Aug 2020 15:57:10 -0000
-Message-Id: <160436043997.22617.7606820631330162981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Thu, 20 Aug 2020 15:59:52 -0000
+Message-Id: <160436044004.22617.5918738640947051539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/chromeos-4.4__release/core55-46
-    old: 0000000000000000000000000000000000000000
-    new: 11600bb9c341b8cf7850d8fbcc3cc6822003665f
-  - ref: refs/tags/chromeos-4.4__release/core55-2020-08-20
-    old: 0000000000000000000000000000000000000000
-    new: 11600bb9c341b8cf7850d8fbcc3cc6822003665f
-  - ref: refs/heads/chromeos-4.14__release/core55-46
-    old: 0000000000000000000000000000000000000000
-    new: 0a9fe9f299b4bb5e9fd0759f4e8d5f75fe4aaa63
-  - ref: refs/tags/chromeos-4.14__release/core55-2020-08-20
-    old: 0000000000000000000000000000000000000000
-    new: 0a9fe9f299b4bb5e9fd0759f4e8d5f75fe4aaa63
-  - ref: refs/heads/chromeos-4.19__release/core55-46
-    old: 0000000000000000000000000000000000000000
-    new: a4c9576bf2fcbce09cc419fd9f3b983c308a5f33
-  - ref: refs/tags/chromeos-4.19__release/core55-2020-08-20
-    old: 0000000000000000000000000000000000000000
-    new: a4c9576bf2fcbce09cc419fd9f3b983c308a5f33
-  - ref: refs/heads/chromeos-5.4__release/core55-46
-    old: 0000000000000000000000000000000000000000
-    new: fc1c7ede4fed49b55333dc5fc8d5941bd3571bee
-  - ref: refs/tags/chromeos-5.4__release/core55-2020-08-20
-    old: 0000000000000000000000000000000000000000
-    new: fc1c7ede4fed49b55333dc5fc8d5941bd3571bee
+  - ref: refs/heads/next/soc-s3c-cleanup
+    old: f131a4443ea468cd532410c271c229bb39caab08
+    new: ddfe721a48143863d30fd342a6bd203ef98a77f2
