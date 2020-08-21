@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/firmware
-Date: Fri, 21 Aug 2020 21:09:56 -0000
-Message-Id: <160436047797.22617.10371276519788190572@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 21 Aug 2020 21:10:24 -0000
+Message-Id: <160436047808.22617.12513805968464398670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/firmware
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 409ca2346d402399551b8bbdc3e1734b3c88f3a3
-    new: 1da46ba828d3c03d15e953e67b13365aef497405
+  - ref: refs/heads/next
+    old: 0eea6091539b15572cd278b8d62893c058bdb292
+    new: 30969bc8e0751a5e5d44896c0632bc688abfa86f
