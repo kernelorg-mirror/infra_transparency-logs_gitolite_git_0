@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sfr/linux
-Date: Fri, 21 Aug 2020 03:44:28 -0000
-Message-Id: <160436045865.22617.2819079615360255324@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Fri, 21 Aug 2020 03:47:52 -0000
+Message-Id: <160436045874.22617.18114868625501562021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/sfr/linux
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/heads/test
-    old: 7eac66d0456fe12a462e5c14c68e97c7460989da
-    new: fc45f8974252b140023cdccc4a0907853c3ecec8
+  - ref: refs/tags/ext4_for_linus
+    old: 0000000000000000000000000000000000000000
+    new: 08dc562ae4a7696361e123dea88eff065125aa2a
