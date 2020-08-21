@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Fri, 21 Aug 2020 16:37:30 -0000
-Message-Id: <160436047047.22617.8663216544701492871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 21 Aug 2020 16:39:25 -0000
+Message-Id: <160436047057.22617.8946349779662168151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/fixes
-    old: fc26f5bbf19459930b7290c87b65a9ae6a274650
-    new: 07336480ee16e943e688c770024c5d22c1a7169f
+  - ref: refs/heads/for-5.10
+    old: 02532cb80543b50611656a6017bfec7477e2e200
+    new: 23ce1e5c27396e39efabb58714142e8f10ce1f0c
