@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Fri, 21 Aug 2020 18:30:06 -0000
-Message-Id: <160436047276.22617.17660347257651830201@gitolite.kernel.org>
+Date: Fri, 21 Aug 2020 18:32:52 -0000
+Message-Id: <160436047286.22617.10546743415573021316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jaegeuk
 repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
   - ref: refs/heads/dev
-    old: 1440d98013ee35307d107c7d25a2590afdb9e8c4
-    new: 64151e801ca52fbce4cb3e327227ad4e9ed07e0e
+    old: 64151e801ca52fbce4cb3e327227ad4e9ed07e0e
+    new: 4f4f6454c680df0a6d275a36f63525648c8485df
