@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 21 Aug 2020 12:39:48 -0000
-Message-Id: <160436046522.22617.4103867608409532882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
+Date: Fri, 21 Aug 2020 12:40:48 -0000
+Message-Id: <160436046529.22617.12545231533991821349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux
 changes:
-  - ref: refs/heads/x86/static_call
-    old: 0000000000000000000000000000000000000000
-    new: 0aa10eda9453d04e92c313709b4d5a4aa7f036c7
+  - ref: refs/heads/master
+    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
+    new: da2968ff879b9e74688cdc658f646971991d2c56
