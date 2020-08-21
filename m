@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 21 Aug 2020 13:51:44 -0000
-Message-Id: <160436046725.22617.10118907945670375671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Fri, 21 Aug 2020 13:52:40 -0000
+Message-Id: <160436046732.22617.11123460907397196692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/fixes
-    old: 90a9b102eddf6a3f987d15f4454e26a2532c1c98
-    new: 64ef8f2c4791940d7f3945507b6a45c20d959260
-  - ref: refs/heads/fixes-test
-    old: 90a9b102eddf6a3f987d15f4454e26a2532c1c98
-    new: 64ef8f2c4791940d7f3945507b6a45c20d959260
-  - ref: refs/heads/master
-    old: 7eac66d0456fe12a462e5c14c68e97c7460989da
-    new: da2968ff879b9e74688cdc658f646971991d2c56
-  - ref: refs/heads/merge
-    old: 7c25bda14d66718f9fa428808dae289dd84f1da3
-    new: d19274eb71328b768fcebe940a61eac39f8daecc
-  - ref: refs/heads/next-test
-    old: dc76919c80d7128cd46cfa0f1f356e4c12e50229
-    new: 02ee70dacfacaceb80719eee2c9b929170b6440a
+  - ref: refs/heads/for-greg/5.4-6
+    old: 28ceedf8671955b622d2d75b61b0c8ae0a2c3ae1
+    new: 79cfa5c1fc00e9c0bb6c25e127ca51604ba80465
+  - ref: refs/heads/for-greg/5.7-6
+    old: e7eaccc9a569c80de462ef9d00c839384f3a668b
+    new: 13b209dd64fe0d210ced3ee4e24a968ff0b4e272
+  - ref: refs/heads/for-greg/5.8-6
+    old: a53373f807511193e2f98898ef3cbe4ecf3a6427
+    new: 9bb652fc9b46b644e6876be44cd0abfeb57b111a
