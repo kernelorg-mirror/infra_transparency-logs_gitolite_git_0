@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 21 Aug 2020 20:17:32 -0000
-Message-Id: <160436047751.22617.13602029418665875313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlawall/linux
+Date: Fri, 21 Aug 2020 20:33:56 -0000
+Message-Id: <160436047759.22617.9725551328432780448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: jlawall
+repo: pub/scm/linux/kernel/git/jlawall/linux
 changes:
-  - ref: refs/heads/master
-    old: eb4b99a433dc163f49d641847ea32fbb317f45b4
-    new: 291dbf2c94ed956c2269097d1ed859488b08c2bd
+  - ref: refs/heads/for-5.10
+    old: 2bc7c3611a845623db285ecd7f554817bca1fdab
+    new: ae757e2b6af9bd021a2f6293153c38fe13b3a636
