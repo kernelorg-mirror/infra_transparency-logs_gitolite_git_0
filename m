@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 21 Aug 2020 05:03:23 -0000
-Message-Id: <160436045929.22617.14004136815309841731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/song/md
+Date: Fri, 21 Aug 2020 05:04:50 -0000
+Message-Id: <160436045936.22617.17094046951379835220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: song
+repo: pub/scm/linux/kernel/git/song/md
 changes:
-  - ref: refs/heads/master
-    old: 605cbf3d5f20470ec303b79feda3202935f4a142
-    new: 494d311a82bb06a81fa7ef4277367701a792e6ef
-  - ref: refs/tags/next-20200821
-    old: 0000000000000000000000000000000000000000
-    new: 45492a5314d5969e3d8b5f4001bd68daf17b5af9
+  - ref: refs/heads/md-next
+    old: 19948a006a1629739376166df423e69c506da02f
+    new: 2c31a2b2772dd96f7b93579b1efd8c9dd49441b0
