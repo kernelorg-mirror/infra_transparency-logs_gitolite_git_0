@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 21 Aug 2020 14:52:34 -0000
-Message-Id: <160436046847.22617.12535138372960244755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Fri, 21 Aug 2020 14:54:19 -0000
+Message-Id: <160436046854.22617.16581621001382078877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
   - ref: refs/heads/master
-    old: e711df54082b5d2d739e9ee3e46a2bc23b1b3c7c
-    new: d05db492c6bc4263fba1088b33850bda35dc325b
+    old: f3d9054ba8ff1df0fc44e507e3a01c0964cabd42
+    new: 4cfd420f7ef13af4c6f7afee3c4c4a21b49377bc
