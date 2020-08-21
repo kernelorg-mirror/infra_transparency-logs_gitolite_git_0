@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Fri, 21 Aug 2020 02:54:17 -0000
-Message-Id: <160436045827.22617.2068187634974607694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Fri, 21 Aug 2020 03:38:51 -0000
+Message-Id: <160436045834.22617.16797284010848161948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/arm/fixes
-    old: 1ebda87ad906b732af5660c3ee2e896a13292545
-    new: cabe3a137148d1fdcf8eed494a6a881a5d5a8195
-  - ref: refs/heads/for-next
-    old: e4372c7a970393039a6f3e0d73141767226ccb95
-    new: f73e6a0f06d7f399b3248e41b340e25763dab2ca
+  - ref: refs/heads/pci-dw-config-access
+    old: 5e8cd1351d7253aaa8f3e6b607022afa2e57af8e
+    new: 62645842bd85958552314ba85bd14565c16bb392
