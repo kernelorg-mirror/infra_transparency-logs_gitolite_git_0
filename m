@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Sun, 23 Aug 2020 22:38:43 -0000
-Message-Id: <160436049482.22617.39908806744972360@gitolite.kernel.org>
+Date: Sun, 23 Aug 2020 22:38:57 -0000
+Message-Id: <160436049489.22617.16642878632355094646@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: gustavoars
 repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
   - ref: refs/heads/testing/fallthrough
-    old: 0063a804dc07e3738ab92acbf1bb49a98ea45327
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: df561f6688fef775baa341a0f5d960becd248b11
