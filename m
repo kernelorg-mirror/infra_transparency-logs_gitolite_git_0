@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Mon, 24 Aug 2020 20:14:49 -0000
-Message-Id: <160436051284.22617.6304410210703211827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Mon, 24 Aug 2020 20:32:46 -0000
+Message-Id: <160436051295.22617.15404684210419020150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/master
-    old: 7a30af16115959cf5a817ae51429e72c0084fc0c
-    new: 74bd44fccd62b8330e96062b18720ef2367c7acd
+  - ref: refs/heads/next-integrity-testing
+    old: 496b88ddc156d9b207a13cdb46886123f01e0c90
+    new: d7dfd6dedb7bae1fa25bd0d76c860b583327752d
