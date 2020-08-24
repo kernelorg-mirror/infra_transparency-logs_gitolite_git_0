@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 24 Aug 2020 10:49:59 -0000
-Message-Id: <160436050279.22617.3144237599934825397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Mon, 24 Aug 2020 10:52:39 -0000
+Message-Id: <160436050286.22617.12526623569854612727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/devel
-    old: f07dd2bf7b2e7fe89acac6d5d58fd5218c9852ac
-    new: 8a0bfb795125fc79058d7face775f03e0fac2e4a
+  - ref: refs/heads/imx/defconfig
+    old: 07a2b9c1d83796dc3586a33a240aa647079174f3
+    new: 9d1a85c7d90c2949bdad2fb766ce78e9e97b3143
