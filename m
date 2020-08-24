@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
-Date: Mon, 24 Aug 2020 14:51:20 -0000
-Message-Id: <160436050693.22617.7554419604757728345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 24 Aug 2020 15:12:46 -0000
+Message-Id: <160436050701.22617.14978670983730404631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wei.liu
-repo: pub/scm/linux/kernel/git/hyperv/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/hyperv-fixes
-    old: b9d8cf2eb3ceecdee3434b87763492aee9e28845
-    new: b46b4a8a57c377b72a98c7930a9f6969d2d4784e
+  - ref: refs/heads/master
+    old: c3a4e4fe361267d8b9b9f204309741f6546cf1fe
+    new: b49ea62e9692a8f909bb13fcfe1fa5223f0f3c77
