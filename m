@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 24 Aug 2020 13:27:04 -0000
-Message-Id: <160436050571.22617.8104462707179113017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Mon, 24 Aug 2020 13:29:15 -0000
+Message-Id: <160436050578.22617.13040824626129588644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: c1ab22a286809ddf2bda01a9e81964ed14e369f0
-    new: c563a66537d2a8c7baa9ca63574d5604d290ccc8
+  - ref: refs/heads/master
+    old: b3a9e3b9622ae10064826dccb4f7a52bd88c7407
+    new: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
