@@ -1,43 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Mon, 24 Aug 2020 02:30:30 -0000
-Message-Id: <160436049537.22617.4745940997597038036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Mon, 24 Aug 2020 02:33:11 -0000
+Message-Id: <160436049543.22617.10690204592388263149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/armnommu
-    old: 0fcae16923391f655f2eb27e7602469e6e2f082a
-    new: 5e20f1f4560f5fda1c78c3e25f082bd57c617c9c
-  - ref: refs/heads/cf
-    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
-    new: d012a7190fc1fd72ed48911e77ca97ba4521bccd
-  - ref: refs/heads/cfmmu
-    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
-    new: d012a7190fc1fd72ed48911e77ca97ba4521bccd
-  - ref: refs/heads/for-linus
-    old: 863274eebb29402071b837ccab496479598f07e4
-    new: 2217b982624680d19a80ebb4600d05c8586c4f96
-  - ref: refs/heads/for-next
-    old: 89d77da0166df84afecd179e3bf87470350518fe
-    new: 0fdaa525ea1ce4d39d9a21eebdf75eb52073a13f
-  - ref: refs/heads/master
-    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
-    new: d012a7190fc1fd72ed48911e77ca97ba4521bccd
-  - ref: refs/remotes/origin/HEAD
+  - ref: refs/heads/for-greg/4.14-7
+    old: dff5564d747f769cc346c70e2967a3217d3576e0
+    new: 6f98dc5ecf5bd44386be52c706bc281d285768c0
+  - ref: refs/heads/for-greg/4.19-7
+    old: 6d5706daa927f474eac0860f65ca931416bb72de
+    new: 6d069c9db34b39bf7195118875f39fe9065616e2
+  - ref: refs/heads/for-greg/4.4-7
+    old: 559fa677ac2c0b974e184752e64b56cf159cf881
+    new: 7bb2899c70d0a4dccd2aa75ee4d7d11245f63729
+  - ref: refs/heads/for-greg/4.9-7
+    old: 3ae574279cc6c878e408f52decf632cfa3ccb35e
+    new: 437d01c515eac3cc280bc506a69816a6e42bd4c5
+  - ref: refs/heads/for-greg/5.4-7
+    old: af258466224761ceb3afa9636dacdfd080186e56
+    new: a0ef9deb2768aaedb7c628a98eb229817f838b83
+  - ref: refs/heads/for-greg/5.7-7
+    old: 0b6c04175ac65b8c6f44e27ab463eecfe53e7d2d
+    new: 28d1b42acf234c261fa1a1e97aff389e936639c6
+  - ref: refs/heads/for-greg/5.8-7
     old: 0000000000000000000000000000000000000000
-    new: d012a7190fc1fd72ed48911e77ca97ba4521bccd
-  - ref: refs/remotes/origin/WIP-syscall
-    old: 0000000000000000000000000000000000000000
-    new: de25c71cf6b4d9bb49937f96485c8a35c577d567
-  - ref: refs/remotes/origin/master
-    old: 0000000000000000000000000000000000000000
-    new: d012a7190fc1fd72ed48911e77ca97ba4521bccd
-  - ref: refs/tags/v5.9-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a7b66aa9df187c132a48990f82665b9d23ef64d5
+    new: 743d746c54d76775444266eeefac1bf33865f6cf
