@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 24 Aug 2020 11:44:37 -0000
-Message-Id: <160436050401.22617.1829186091383834484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Mon, 24 Aug 2020 11:52:08 -0000
+Message-Id: <160436050408.22617.14699906038519648866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/for-linus
-    old: bd70f2c7c37c4f9ccd70adee257db389304b5d98
-    new: c20e19ad1ba70d156b6af38295839a7e74660585
-  - ref: refs/heads/for-next
-    old: 04ffc5be50305956fba0739745c4fbe50582f5b4
-    new: dc7f17ae11674e6661f31e0adf21ab27e95676aa
+  - ref: refs/heads/master
+    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
+    new: d012a7190fc1fd72ed48911e77ca97ba4521bccd
+  - ref: refs/heads/rdma-next
+    old: 57e038409e0621f71dd93f22a43bd369cf2eecef
+    new: 974b24a3f267f7f25c0484f185e9a782910b178e
+  - ref: refs/heads/rdma-rc
+    old: f252c51200084f87f428c04dce68ea2a88f5199d
+    new: 699d3aa5bf801ae103e932ce47fcce9462cf280b
+  - ref: refs/heads/testing/rdma-next
+    old: e33df37f4d4e0c965880a22f58f01c9cfecea4e7
+    new: 3cc457a780b0cc5b36db20d5375bf58ae9f8de50
+  - ref: refs/heads/testing/rdma-rc
+    old: f252c51200084f87f428c04dce68ea2a88f5199d
+    new: 31b12161d725c66577771727404a068660e622b2
