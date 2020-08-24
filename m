@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Mon, 24 Aug 2020 14:34:42 -0000
-Message-Id: <160436050674.22617.16715477404533992600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Mon, 24 Aug 2020 14:48:59 -0000
+Message-Id: <160436050684.22617.9654840073860720015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/edac-for-next
-    old: e4c5913b9f2eb0a5bbbe698b9dbc2a14e1f52bef
-    new: e9b46cc8e3ebc3427d5981021d6ddd4b9b2ce435
+  - ref: refs/heads/fixes
+    old: c57e8df184fe856d3de2137e8143afac93aac4a3
+    new: 0981b50cd6c7711b721f49f5049d111345fe4062
