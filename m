@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
 Date: Mon, 24 Aug 2020 16:02:33 -0000
-Message-Id: <160436050858.22617.15103886722681324490@gitolite.kernel.org>
+Message-Id: <160436050866.22617.8094185450138873035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/for-5.9-rc2-tag
-    old: 0000000000000000000000000000000000000000
-    new: c268f52d8e45f080d5acb5129fe5f370ee4d7571
+  - ref: refs/heads/100GbE
+    old: 411736a35504785d139d04e0a72222d6e4d1c749
+    new: ada341205cbac0cbaf417131f733e06dd44ff830
