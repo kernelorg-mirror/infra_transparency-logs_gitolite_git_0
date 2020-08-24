@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
-Date: Mon, 24 Aug 2020 14:32:58 -0000
-Message-Id: <160436050653.22617.8338211326535179101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 24 Aug 2020 14:34:22 -0000
+Message-Id: <160436050664.22617.14613260920943045343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eballetbo
-repo: pub/scm/linux/kernel/git/chrome-platform/linux
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/for-kernelci
-    old: a1d2c6d6b152418971989c4e8fe6ef84ad99e2ac
-    new: 7513a82a3c49d3f840186f41c04d9efc3adabb4c
+  - ref: refs/heads/edac-misc
+    old: 8c91b81933d35ae4c3bf524b03595e9ff2198907
+    new: b5fb51340f07a65932af0df82d11db06478439f7
