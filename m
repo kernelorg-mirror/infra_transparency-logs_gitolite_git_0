@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Tue, 25 Aug 2020 21:47:46 -0000
-Message-Id: <160436053454.22617.3124692611322219852@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/markgross/linux
+Date: Tue, 25 Aug 2020 22:03:19 -0000
+Message-Id: <160436053463.22617.12228330753731411863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: markgross
+repo: pub/scm/linux/kernel/git/markgross/linux
 changes:
-  - ref: refs/heads/spi-5.10
-    old: 9442a12d16a974507738e1ca1bf62e3afa39381b
-    new: b0e37c51573323e9513386eb4b8734113377aecd
+  - ref: refs/heads/test
+    old: 0000000000000000000000000000000000000000
+    new: 41de59634046b19cd53a1983594a95135c656997
