@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/dmaengine
-Date: Tue, 25 Aug 2020 15:38:09 -0000
-Message-Id: <160436052766.22617.3315761134592909730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
+Date: Tue, 25 Aug 2020 15:52:49 -0000
+Message-Id: <160436052776.22617.5784597685225489472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/dmaengine
+user: abelloni
+repo: pub/scm/linux/kernel/git/at91/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 112ec61b212200d378963cbafdd736a62e9ddaec
-    new: 78a2f92e4c4a3b775add7f99d04f8acf2fcb48d7
-  - ref: refs/heads/next
-    old: 112ec61b212200d378963cbafdd736a62e9ddaec
-    new: 78a2f92e4c4a3b775add7f99d04f8acf2fcb48d7
+  - ref: refs/heads/at91-dt
+    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
+    new: 25ffa0dde53c14cd6ddc938e39f70db4f8837591
