@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Tue, 25 Aug 2020 15:24:38 -0000
-Message-Id: <160436052755.22617.3767154381702695217@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/dmaengine
+Date: Tue, 25 Aug 2020 15:38:09 -0000
+Message-Id: <160436052766.22617.3315761134592909730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/dmaengine
 changes:
-  - ref: refs/heads/master
-    old: 343d8c6014db5b3397b3eedcb845fdd361c7e665
-    new: ca65a280fb4bc06baa6ea33f42631e489e462604
+  - ref: refs/heads/for-linus
+    old: 112ec61b212200d378963cbafdd736a62e9ddaec
+    new: 78a2f92e4c4a3b775add7f99d04f8acf2fcb48d7
+  - ref: refs/heads/next
+    old: 112ec61b212200d378963cbafdd736a62e9ddaec
+    new: 78a2f92e4c4a3b775add7f99d04f8acf2fcb48d7
