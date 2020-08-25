@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 25 Aug 2020 16:57:44 -0000
-Message-Id: <160436052842.22617.16568071528191817884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 25 Aug 2020 17:11:15 -0000
+Message-Id: <160436052853.22617.2904402166754459826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 8d9290a4a8aa5d46073d558692d66a7190b81b90
-    new: 8dc105befe16b6504ecc17a235b3c22932fa33dc
+  - ref: refs/heads/usb-testing
+    old: 28157b8c7d9a9c92d1da31af486fe4ad39862edd
+    new: cb06b385d5361217764543a1dec746955a094d0b
