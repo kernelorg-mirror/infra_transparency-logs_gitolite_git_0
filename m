@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nmenon/linux
-Date: Tue, 25 Aug 2020 14:07:23 -0000
-Message-Id: <160436052713.22617.17774778289895217284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
+Date: Tue, 25 Aug 2020 14:15:26 -0000
+Message-Id: <160436052719.22617.17715185576481145681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nmenon
-repo: pub/scm/linux/kernel/git/nmenon/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/linux
 changes:
-  - ref: refs/heads/ti-k3-dts-stage
-    old: 0000000000000000000000000000000000000000
-    new: e1b400a5fe53b1cc94924045890d6cae9d35a25a
+  - ref: refs/heads/sev-es-client-tip-5.9
+    old: 7e2e0f5fb47e16dec0e6b81ce2ee36abb4c28eb9
+    new: 6fbaf257043659fc69c9f41de5026886fe2e405c
