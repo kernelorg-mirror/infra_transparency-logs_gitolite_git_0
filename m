@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 24 Aug 2020 23:50:01 -0000
-Message-Id: <160436051763.22617.4001620933982030842@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 25 Aug 2020 00:10:33 -0000
+Message-Id: <160436051774.22617.9420167609327831422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/5.7-stable
-    old: a451911d530075352fbc7ef9bb2df68145a747ad
-    new: b5ddc6a9b603eb4588e885b03e565e5df1d0a09d
-  - ref: refs/heads/5.8-stable
-    old: b101e651782a60eb1e96b64e523e51358b77f94f
-    new: 492cb1c3299f3ce822ea66881f9cc5e823eefe65
+  - ref: refs/heads/master
+    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
+    new: 6a9dc5fd6170d0a41c8a14eb19e63d94bea5705a
+  - ref: refs/tags/v5.9-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a7b66aa9df187c132a48990f82665b9d23ef64d5
