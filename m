@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Tue, 25 Aug 2020 00:59:54 -0000
-Message-Id: <160436051864.22617.3790847464270314695@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
+Date: Tue, 25 Aug 2020 01:01:55 -0000
+Message-Id: <160436051872.22617.1103449552865528104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: jfern
+repo: pub/scm/linux/kernel/git/jfern/linux
 changes:
-  - ref: refs/heads/master
-    old: f97c04c316d8fea16dca449fdfbe101fbdfee6a2
-    new: e2d79cd8875fa8c3cc7defa98a8cc99a1ed0c62f
+  - ref: refs/tags/rcu-segcb-acc-tracing-v6
+    old: 0000000000000000000000000000000000000000
+    new: 197f03f8e0bcf521616fd85660b612bbbd26ac50
