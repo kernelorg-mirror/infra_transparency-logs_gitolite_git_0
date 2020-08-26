@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 26 Aug 2020 16:56:00 -0000
-Message-Id: <160436055098.22617.11287552485847150036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Wed, 26 Aug 2020 17:13:25 -0000
+Message-Id: <160436055108.22617.7058146524738605650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bgix
-repo: pub/scm/bluetooth/bluez
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: c9f7c61fd432e81d114df10f519ebc548e6657cc
-    new: a359a4c405c85818b4ea1f2fd6b1a06af2ad506f
+  - ref: refs/tags/topic/bulk
+    old: dd93df15e28c266b801d3ce5e252b400d92f34bf
+    new: 0000000000000000000000000000000000000000
