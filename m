@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
-Date: Wed, 26 Aug 2020 09:58:42 -0000
-Message-Id: <160436054073.22617.77205333058660112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 26 Aug 2020 10:00:18 -0000
+Message-Id: <160436054080.22617.16977391607281104046@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/devel
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/devicemsi
-    old: 67d94e5e316843b1af2b0c4cf5d4f8e9a91d97b4
-    new: 3385452d246f0e4cfe9fffb2c2b3ee946162d4ff
+  - ref: refs/heads/master
+    old: 7a5af378bcb60d514b939788d62678e8f0bee3af
+    new: d10580035558a09591c7eeb25aecab43356fa2d5
