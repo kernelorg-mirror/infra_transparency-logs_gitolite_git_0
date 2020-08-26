@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 26 Aug 2020 11:43:05 -0000
-Message-Id: <160436054436.22617.17543886757293474142@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Wed, 26 Aug 2020 11:48:33 -0000
+Message-Id: <160436054443.22617.2277455497484094427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/for-next
-    old: c0f4979e90eaa4cd4a63ae95fbf8e65a85150a5f
-    new: 8dc105befe16b6504ecc17a235b3c22932fa33dc
+  - ref: refs/heads/linux-5.7.y
+    old: d992d3dc92e47de7daaf1726660fbb6a2a5ff790
+    new: 6ae4171ed2cd47d945dbd8ce6a2918c00b498022
