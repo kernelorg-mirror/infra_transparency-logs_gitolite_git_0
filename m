@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Wed, 26 Aug 2020 11:11:46 -0000
-Message-Id: <160436054339.22617.4111400147993891624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 26 Aug 2020 11:20:00 -0000
+Message-Id: <160436054350.22617.1780412878262784069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/config-endian
-    old: 8a7c3213db068135e816a6a517157de6443290d6
-    new: 6379344d8856047c67da092bb9f0af69a5d2e258
-  - ref: refs/heads/vhost
-    old: 8a7c3213db068135e816a6a517157de6443290d6
-    new: 6379344d8856047c67da092bb9f0af69a5d2e258
-  - ref: refs/tags/for_linus
-    old: 1f35cfc230304bb4c48f913fd248681cf032c5a8
-    new: faaa61ae828185c32ebd7a5573a02bbd3b7a0d69
+  - ref: refs/heads/for-linus
+    old: d1770b49661ffc8379faadc2e84a81f7a7c11454
+    new: 5baf24ee54f02fecd0ea6e446c902b26441693f6
+  - ref: refs/heads/for-next
+    old: 410c081be7ac494d8115aeab06102e9b72b0c70e
+    new: 18e3a365ee6c919521cd5d78190667819bc3a1ee
