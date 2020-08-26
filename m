@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 26 Aug 2020 15:50:02 -0000
-Message-Id: <160436054984.22617.10148706301896304164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
+Date: Wed, 26 Aug 2020 15:56:17 -0000
+Message-Id: <160436054992.22617.1359099209881879714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: tglx
+repo: pub/scm/linux/kernel/git/tglx/devel
 changes:
-  - ref: refs/heads/block-5.9
-    old: 2d62e6b038e729c3e4bfbfcfbd44800ef0883680
-    new: 79e5dc59e2974a48764269fa9ff544ae8ffe3338
+  - ref: refs/heads/devicemsi
+    old: 3385452d246f0e4cfe9fffb2c2b3ee946162d4ff
+    new: 71cbf478eb6fe6a5dd4c13870a7922a191ec5ef9
