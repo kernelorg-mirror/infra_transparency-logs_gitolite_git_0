@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 26 Aug 2020 13:34:06 -0000
-Message-Id: <160436054635.22617.8474625978340792586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Wed, 26 Aug 2020 13:38:18 -0000
+Message-Id: <160436054641.22617.742297192857180263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: a64f0b6a746f0133e361f4c99e4c17a1e481f6d8
-    new: fe784821d630f71eee1f431f10e08518db42dc02
-  - ref: refs/heads/linux-next
-    old: 4958dfca3d0f6a66ff603d8ffe5a8c232987cc21
-    new: fe784821d630f71eee1f431f10e08518db42dc02
-  - ref: refs/heads/testing
-    old: 4958dfca3d0f6a66ff603d8ffe5a8c232987cc21
-    new: fe784821d630f71eee1f431f10e08518db42dc02
+  - ref: refs/tags/tty-5.9-rc3
+    old: 0000000000000000000000000000000000000000
+    new: a0d36322c0cc56a101ce8a8a06607215524ee23e
