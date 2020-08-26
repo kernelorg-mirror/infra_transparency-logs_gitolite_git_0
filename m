@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Wed, 26 Aug 2020 23:28:38 -0000
-Message-Id: <160436055518.22617.2658334157507499127@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nmenon/linux
+Date: Wed, 26 Aug 2020 23:55:20 -0000
+Message-Id: <160436055524.22617.8986990499054474188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: nmenon
+repo: pub/scm/linux/kernel/git/nmenon/linux
 changes:
-  - ref: refs/heads/master
-    old: d6fc1923d6839a564861e7da06016377a795f6a9
-    new: f09665811b142cbf1eb36641ca42cee42c463b3f
+  - ref: refs/heads/ti-k3-dts-stage
+    old: e1b400a5fe53b1cc94924045890d6cae9d35a25a
+    new: d5fa484d0374c1eec0c83da7b24a2c6dcc51b56a
