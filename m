@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Thu, 27 Aug 2020 11:54:20 -0000
-Message-Id: <160436056314.22617.14099935345749192796@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Thu, 27 Aug 2020 12:05:14 -0000
+Message-Id: <160436056320.22617.14981829959854257577@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/master-pending
-    old: 9a22e6ade97a6e10ee1973865420da0e3263205a
-    new: 5adfa817ca9ab45fd31a5f697fcfc248f0e3561b
-  - ref: refs/heads/pending
-    old: 2484148b980c64cd837f7be3c327116d1b1d0a3a
-    new: 90f28decedc58dc6d59b53f21eb5cd856a7f4ec1
+  - ref: refs/heads/master
+    old: e5b15f5af21afbdd9bf3045b2160bd13661023e8
+    new: 0f733fd75ce0bf653c4a56c03942980ab82a2f38
