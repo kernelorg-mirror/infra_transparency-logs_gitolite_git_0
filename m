@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 27 Aug 2020 22:50:01 -0000
-Message-Id: <160436057354.22617.2433384029651541625@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Thu, 27 Aug 2020 22:53:42 -0000
+Message-Id: <160436057365.22617.5313893370878707727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: clrkwllms
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/5.8-stable
-    old: d0778db02edbe78b55cd439bc32809e0178d23ad
-    new: 8cbee199ec110c337ba1541c85e0e95a37fa218e
-  - ref: refs/heads/io_uring-5.9
-    old: 4bfae9282b92766a7e6be10e99d17c6b2cc9490f
-    new: 5f59069a01bb02c06ce13484fc2e3ee94763ed47
+  - ref: refs/heads/v4.14-rt
+    old: 12bc7963be92af2155fb661bea9f3a420338b54d
+    new: 621094972be038753162aea35d63b4e904c85f46
+  - ref: refs/heads/v4.14-rt-rebase
+    old: 6676c1ed07729b46be26794276b3381656c090a9
+    new: 7a88c17ffceb4db5dd85f952aeff59f000ed252c
+  - ref: refs/tags/v4.14.195-rt94
+    old: 0000000000000000000000000000000000000000
+    new: 288006b615d3774b4335a245183e17db6a909628
+  - ref: refs/tags/v4.14.195-rt94-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 2ffbdf6e48c8057c0400e3867d15d33e9e4cf58e
