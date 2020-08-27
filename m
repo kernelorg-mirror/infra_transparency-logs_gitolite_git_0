@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 27 Aug 2020 13:21:00 -0000
-Message-Id: <160436056474.22617.11921257801890634001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Thu, 27 Aug 2020 13:21:26 -0000
+Message-Id: <160436056483.22617.3503646395504499527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/master
-    old: 8552a434b6a05cc38006733afe6a239ad4d600a2
-    new: 2831a631022eed6e3f800f08892132c6edde652c
+  - ref: refs/heads/linus
+    old: bfe8fe939a049e99e1bda0f81e72a612e83ab446
+    new: c195d66a8a75c60515819b101975f38b7ec6577f
