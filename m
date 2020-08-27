@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nmenon/linux
-Date: Thu, 27 Aug 2020 00:30:27 -0000
-Message-Id: <160436055531.22617.3127740993025683301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 27 Aug 2020 00:38:08 -0000
+Message-Id: <160436055537.22617.9276025193565388054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nmenon
-repo: pub/scm/linux/kernel/git/nmenon/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/ti-k3-dts-stage
-    old: d5fa484d0374c1eec0c83da7b24a2c6dcc51b56a
-    new: 3a02454c92bdd47a4a021c98c959293d726261b8
+  - ref: refs/heads/master
+    old: 8396fb8d916427462e037627cadb829a66a7a463
+    new: f09665811b142cbf1eb36641ca42cee42c463b3f
