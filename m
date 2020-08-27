@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 27 Aug 2020 17:53:14 -0000
-Message-Id: <160436056937.22617.4390320041124818581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Thu, 27 Aug 2020 17:58:55 -0000
+Message-Id: <160436056946.22617.18039468805030734658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: a359a4c405c85818b4ea1f2fd6b1a06af2ad506f
-    new: 8a8e1fd8b3637b5bf36ecbcccb169ddff456e5d9
+  - ref: refs/heads/for-next
+    old: 84f1e8a05d3e41b9ad6916dcee937458299e93b4
+    new: 2cf166bca8a239271ea6386f8eeea1551fef0e50
