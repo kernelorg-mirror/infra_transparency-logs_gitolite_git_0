@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 27 Aug 2020 15:20:43 -0000
-Message-Id: <160436056700.22617.12842760068350139960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Thu, 27 Aug 2020 15:29:22 -0000
+Message-Id: <160436056707.22617.4333726131420929349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/usb_control_msg
-    old: 98bc6ec2d1702223ae89331a6b59f4351711a4f8
-    new: 189c563f4ff0059f4e41b421959b7148f354e831
+  - ref: refs/tags/psy-arm-gpio-charger-immutable-for-5.10-signed
+    old: 0000000000000000000000000000000000000000
+    new: a15853ff8f22b3527edb82dd2d69b6545f71f183
