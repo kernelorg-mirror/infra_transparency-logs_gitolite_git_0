@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jberg/iw
-Date: Thu, 27 Aug 2020 10:58:35 -0000
-Message-Id: <160436056242.22617.11195283239397055256@gitolite.kernel.org>
+Date: Thu, 27 Aug 2020 11:04:14 -0000
+Message-Id: <160436056253.22617.7805564340796298121@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jberg
 repo: pub/scm/linux/kernel/git/jberg/iw
 changes:
   - ref: refs/heads/master
-    old: 8e7cd59f6e2e6c169e14f6cb539017910808c9e9
-    new: b12fc8a84480d25ea791f0dff8cb92d69098c91c
+    old: b12fc8a84480d25ea791f0dff8cb92d69098c91c
+    new: 125abec7daaed2dcc8ec76234038eac2b8a99cec
