@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 27 Aug 2020 15:45:31 -0000
-Message-Id: <160436056713.22617.18204443433252711259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Thu, 27 Aug 2020 15:50:56 -0000
+Message-Id: <160436056720.22617.17863033337103586408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/xfs-5.9-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 125eac243806e021f33a1fdea3687eccbb9f7636
-  - ref: refs/tags/xfs-5.9-fixes-1
-    old: 0000000000000000000000000000000000000000
-    new: 88140c08f2276d8045b78ad007707f0df0741e61
+  - ref: refs/heads/for-next
+    old: e03e3601fb9fc2aa5dc8b483944006c01ffa6aa5
+    new: 39e95bbbac67aea2462acc74253e1f163dd39682
