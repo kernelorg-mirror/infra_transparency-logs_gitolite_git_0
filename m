@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Fri, 28 Aug 2020 05:22:39 -0000
-Message-Id: <160436057622.22617.13732785794658417788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 28 Aug 2020 05:22:55 -0000
+Message-Id: <160436057634.22617.14437940550797015346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: da7955405fb25c11a541234b32d06d9c09f81be6
-    new: 50aba46c234ea6ab3134cebb5ab27885f33a3e5d
+  - ref: refs/heads/omap-for-v5.10/ti-sysc-drop-pdata
+    old: 0000000000000000000000000000000000000000
+    new: 90aa4ed5a43fabd7fc12f84164e20ccae19f5560
