@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Fri, 28 Aug 2020 19:56:11 -0000
-Message-Id: <160436059157.22617.886593309583574131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 28 Aug 2020 19:57:38 -0000
+Message-Id: <160436059165.22617.15629260246780629788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/queue-5.4
-    old: 1b1126cbfd1ae0c734f94e28023869df37b6119f
-    new: bb0c18f726150f446238a46800665d16b1fc718b
+  - ref: refs/heads/master
+    old: 15bc20c6af4ceee97a1f90b43c0e386643c071b4
+    new: 96d454cd2c1668010406ea4c28ab915bcbb747f4
