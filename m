@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/morse/linux
-Date: Fri, 28 Aug 2020 18:09:43 -0000
-Message-Id: <160436059084.22617.1903487359234067274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Fri, 28 Aug 2020 18:16:26 -0000
+Message-Id: <160436059091.22617.3439596506909136064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morse
-repo: pub/scm/linux/kernel/git/morse/linux
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/kvm/at/panic/v3_v5.8.2
-    old: 0000000000000000000000000000000000000000
-    new: 388a37d6962b8013265b2a82e31523ba85f68c6e
+  - ref: refs/heads/linux-4.19.y-cip
+    old: 2ac66f9730331313102c17a4c9bbc9297c7ab470
+    new: d3e3c77f2d6d14374e7ba3d9b42c689875e85851
