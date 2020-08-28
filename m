@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Fri, 28 Aug 2020 10:07:22 -0000
-Message-Id: <160436058021.22617.5216910004055226551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
+Date: Fri, 28 Aug 2020 10:07:37 -0000
+Message-Id: <160436058033.22617.17508374142132508348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: greentime
+repo: pub/scm/linux/kernel/git/greentime/linux
 changes:
-  - ref: refs/tags/mac80211-for-davem-2020-08-28
-    old: 0000000000000000000000000000000000000000
-    new: 57905676c34289a612a04972e2836e659b8d85ef
+  - ref: refs/heads/next
+    old: 0a2e478902c75be12b3e384cfe80b731e659f863
+    new: 54bde873682b467f781f352effdb52d24e0a0c30
