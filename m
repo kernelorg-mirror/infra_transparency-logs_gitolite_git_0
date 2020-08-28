@@ -1,31 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 28 Aug 2020 19:43:14 -0000
-Message-Id: <160436059120.22617.9720330374091906686@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Fri, 28 Aug 2020 19:48:35 -0000
+Message-Id: <160436059128.22617.1628290900802532345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/acpi
-    old: 19fe87fd854a92c746ac73cb91a0bebac07a4618
-    new: 4f31d53c21ec98a2c8973cff759804bd1c217c93
-  - ref: refs/heads/devprop
-    old: 7589238a8cf37331607c3222a64ac3140b29532d
-    new: c15e1bdda4365a5f17cdadf22bf1c1df13884a9e
-  - ref: refs/heads/pm
-    old: cc15fd9892e28689b6e17dbd6e28d00c55d62928
-    new: ef7d960403ecd87276e12b69c26bf0fdd5f21a0e
-  - ref: refs/tags/pm-5.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: ec468ccbb0659becad62866407c03a0e56559b8f
-  - ref: refs/tags/acpi-5.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 5cb0f6bbfc101998850b86c8e112277a1e6061bf
-  - ref: refs/tags/devprop-5.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 4de28c309be21b9bf540758a2ac5502eb5a11427
+  - ref: refs/heads/queue-4.14
+    old: 0baee7f2c49dcd5ebc7a81efd94776622caad49d
+    new: ef40e46adfa75c166ec598d65d3699704810ce36
+  - ref: refs/heads/queue-4.19
+    old: efb538dea04ec64e04834825e63a52eb934dd073
+    new: 336714da5ce16f4f3d4d832ee78c49fe4520ff6a
+  - ref: refs/heads/queue-4.4
+    old: 3b69bfe97d2c6cafaa21c3ace86ffc6c28a658f9
+    new: f99e0b2d1bc8ad14c783236666c178db9477b1a9
+  - ref: refs/heads/queue-4.9
+    old: 02d82120636b1d85d6fc2543874395ef7163a000
+    new: d3bcff767bd6aa38209985e28a8ee042e8a28853
+  - ref: refs/heads/queue-5.4
+    old: 6b585e4958bf70e0ef31daa219d57bdb7e81c6c3
+    new: 741fdf9cba7b53da2152cfe3077ecb77b718b4d4
+  - ref: refs/heads/queue-5.8
+    old: e17bfe98426f91c817c5d0afe6e2f1ad4e528dd6
+    new: 32976a57f1517d3c414e516f34e7b66547927078
