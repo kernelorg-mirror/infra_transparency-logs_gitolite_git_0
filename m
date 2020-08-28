@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 28 Aug 2020 14:28:09 -0000
-Message-Id: <160436058582.22617.15645318189358738878@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 28 Aug 2020 14:31:49 -0000
+Message-Id: <160436058596.22617.17266150000340849316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: b0c9eb37817943840a1a82dbc998c491609a0afd
-    new: d557ea39a5f894630c403b78703ac92b08b7dd62
+  - ref: refs/heads/v5.9/ffa
+    old: faf9d2425684ccce4a3fbd8e5dae2c2c2eb73399
+    new: ebe0dee34024406b90087cf4706786936225d7e6
