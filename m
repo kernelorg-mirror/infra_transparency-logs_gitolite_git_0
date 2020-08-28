@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Fri, 28 Aug 2020 12:50:55 -0000
-Message-Id: <160436058293.22617.14672461318856775506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Fri, 28 Aug 2020 13:14:58 -0000
+Message-Id: <160436058306.22617.998984849165071368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: agruen
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
   - ref: refs/heads/for-next
-    old: c24b9a741b5f292112f2f75091f06a561b665770
-    new: 44ff56c022c03e69c0eae1d25cf4107be3875630
+    old: e28c02b94f9e039beeb5c75198caf6e17b66c520
+    new: 462582b99b6079a6fbcdfc65bac49f5c2a27cfff
