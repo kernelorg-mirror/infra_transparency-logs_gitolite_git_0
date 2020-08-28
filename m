@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/greentime/linux
-Date: Fri, 28 Aug 2020 10:07:37 -0000
-Message-Id: <160436058033.22617.17508374142132508348@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Fri, 28 Aug 2020 10:08:21 -0000
+Message-Id: <160436058046.22617.8485441673274505859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: greentime
-repo: pub/scm/linux/kernel/git/greentime/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/next
-    old: 0a2e478902c75be12b3e384cfe80b731e659f863
-    new: 54bde873682b467f781f352effdb52d24e0a0c30
+  - ref: refs/heads/char-misc-testing
+    old: d162219c655c8cf8003128a13840d6c1e183fb80
+    new: 284f52ac1c6cfa1b2e5c11b84653dd90e4e91de7
