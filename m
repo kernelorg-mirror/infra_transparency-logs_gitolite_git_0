@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Sat, 29 Aug 2020 11:51:51 -0000
-Message-Id: <160436059468.22617.5384805408202264141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sat, 29 Aug 2020 11:59:58 -0000
+Message-Id: <160436059475.22617.10450657340079861189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/linux-4.4.y-cip
-    old: 17f22cd5bf48f872a44231661bd16bbf3fd6754c
-    new: 1b7be081ee9da964a1e1ef4726166d3fec921558
+  - ref: refs/heads/for-next
+    old: 0dc3132e7bda68b00ff62b1554a55399fb2b7c34
+    new: 297f57686b3f634306b6a67a90d5a146392693c2
