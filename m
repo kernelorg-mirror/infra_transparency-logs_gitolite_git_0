@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlawall/linux
-Date: Sat, 29 Aug 2020 19:33:28 -0000
-Message-Id: <160436059790.22617.12566644217403904967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 29 Aug 2020 20:16:51 -0000
+Message-Id: <160436059800.22617.4223074516118676764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlawall
-repo: pub/scm/linux/kernel/git/jlawall/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-5.10
-    old: dc6d5c5b2873e3a33baadd9c7720c5c4ea51c46d
-    new: ea3047aac79bc12dfda32fd676d6d1b2a6e5475d
+  - ref: refs/heads/master
+    old: 4d41ead6ead97c3730bbd186a601a64828668f01
+    new: e77aee1326f7691763aa968eee2f57db37840b9d
