@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sat, 29 Aug 2020 12:01:32 -0000
-Message-Id: <160436059481.22617.715555750085681885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Sat, 29 Aug 2020 13:05:26 -0000
+Message-Id: <160436059488.22617.6834608025762033882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 5b623d23145fbe46ccb920d1e02d1f45cfcfa095
-    new: c97080cee75e53529c3a9576c66e541f046cda09
+  - ref: refs/heads/devfreq-next
+    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
+    new: 4b1e767350fb650640fa1d3eb0bf36c9b7a25b58
