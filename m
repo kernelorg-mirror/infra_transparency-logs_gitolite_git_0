@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 29 Aug 2020 23:27:06 -0000
-Message-Id: <160436059852.22617.1644703635248509861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/klibc/klibc
+Date: Sat, 29 Aug 2020 23:50:12 -0000
+Message-Id: <160436059863.22617.9063377877253523383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: bwh
+repo: pub/scm/libs/klibc/klibc
 changes:
-  - ref: refs/heads/master
-    old: 6a9dc5fd6170d0a41c8a14eb19e63d94bea5705a
-    new: 1127b219ce9481c84edad9711626d856127d5e51
+  - ref: refs/heads/riscv64-enable-relax
+    old: a966c3a12ee8b921dc669647c1fe75b25f72e604
+    new: 83fcb05804497482caab9a77451907f1a5a6a8e2
