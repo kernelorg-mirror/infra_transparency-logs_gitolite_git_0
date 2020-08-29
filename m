@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Sat, 29 Aug 2020 14:07:07 -0000
-Message-Id: <160436059555.22617.4486396623401017225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
+Date: Sat, 29 Aug 2020 15:39:56 -0000
+Message-Id: <160436059562.22617.9407301661957842467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: wsa
+repo: pub/scm/utils/i2c-tools/i2c-tools
 changes:
   - ref: refs/heads/master
-    old: b96c0f42c58133127e73b9a37523a79c730fc033
-    new: c179a7e9c1894ce42f5502c4b94b311a14186880
+    old: 349b18f5660548f8aaae4014a8fbb1a3e71d89c2
+    new: 34806fc4e7090b34e32fa1110d546ab5ce01a6a0
