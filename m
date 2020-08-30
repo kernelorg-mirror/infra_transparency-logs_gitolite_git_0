@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
-Date: Sun, 30 Aug 2020 01:03:59 -0000
-Message-Id: <160436059942.22617.2323714564558817283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Sun, 30 Aug 2020 02:00:27 -0000
+Message-Id: <160436059953.22617.8312361545052790880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chunkuang.hu
-repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/heads/mediatek-drm-cmdq
-    old: 202c8b4f5bb9559709b1a1ddacf448d9b78867a9
-    new: 7dfbef20cec9e9ff63b16d8192696fe2100a3893
+  - ref: refs/heads/master
+    old: 7cbe77af6be0f8726cc273ed39251ccc1a4dab8f
+    new: 7c6fb23d8e70e0b06883373b92f66b580cfff745
