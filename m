@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 30 Aug 2020 16:30:59 -0000
-Message-Id: <160436060112.22617.9196550507827125670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 30 Aug 2020 17:18:00 -0000
+Message-Id: <160436060122.22617.17869419858260668106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 8b0e342dac2f79b4d7fdbd55e64944932efcf97d
-    new: cfea24abcf9a78a7ab78d92af0b9b8422ab340ba
+  - ref: refs/heads/x86/urgent
+    old: e027fffff799cdd70400c5485b1a54f482255985
+    new: 784a0830377d0761834e385975bc46861fea9fa0
