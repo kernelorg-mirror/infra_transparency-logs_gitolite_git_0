@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Sun, 30 Aug 2020 12:22:27 -0000
-Message-Id: <160436060049.22617.16184860718673112665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Sun, 30 Aug 2020 13:42:56 -0000
+Message-Id: <160436060059.22617.13456013162748421283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/tags/v5.9-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a7b66aa9df187c132a48990f82665b9d23ef64d5
+  - ref: refs/heads/imx/dt64
+    old: 76dffe8a91e4a8fd4bd81c9158352437f4b0e504
+    new: 6c1330f2755d9e1dcf5db32afe8461a6000a1b55
