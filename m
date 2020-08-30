@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp
-Date: Sun, 30 Aug 2020 10:29:59 -0000
-Message-Id: <160436060027.22617.8337843511600705777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Sun, 30 Aug 2020 12:03:38 -0000
+Message-Id: <160436060038.22617.3163203440078905919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/lr/ariel
-    old: 9e429325ba97068c34a7e75ef9cf5dc57b480211
-    new: e87454231339f03297ed910d9e36ba37efa1a100
+  - ref: refs/tags/powerpc-5.9-4
+    old: 0000000000000000000000000000000000000000
+    new: 87d639058c7accb419b88955278d5985f59418e3
