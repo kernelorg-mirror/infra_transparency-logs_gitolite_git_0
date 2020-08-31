@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Mon, 31 Aug 2020 09:32:42 -0000
-Message-Id: <160436060811.22617.2107603633221215642@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 31 Aug 2020 09:35:08 -0000
+Message-Id: <160436060819.22617.1329117116748259487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
   - ref: refs/heads/master
-    old: 7bb86f1c09563f502c6ab0166feacf346e4e8c40
-    new: ca19c3db2bf62000101ae8f83c37cd6e0d44d218
+    old: d0e85366d55ae1bed7b67a0a6d7812f295b1e5f1
+    new: 6487dce21c44bfa4c57b41c9d626649f2473470e
