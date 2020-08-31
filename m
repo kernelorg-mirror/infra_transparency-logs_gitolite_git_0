@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 31 Aug 2020 09:40:27 -0000
-Message-Id: <160436060835.22617.16303137619477734344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 31 Aug 2020 09:50:07 -0000
+Message-Id: <160436060845.22617.2097612367043638414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/iio-fixes-for-5.9a
-    old: 0000000000000000000000000000000000000000
-    new: 1b138762780f2fbbb8d6418d4dc471e29a17c558
+  - ref: refs/heads/master
+    old: 7290cabca23c8d5d7c0fe55843762896aa9e6dcd
+    new: 3339e4ff8963876cfa1f233b0c790616a5c54b70
