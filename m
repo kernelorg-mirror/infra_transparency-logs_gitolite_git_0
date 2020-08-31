@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 31 Aug 2020 15:27:39 -0000
-Message-Id: <160436061546.22617.1356165883631410418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 31 Aug 2020 15:27:49 -0000
+Message-Id: <160436061553.22617.12711749230705122840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 5f9e2822d12fe5050da5db0e65924d5ddc86bf29
-    new: 7672dac30435b6e28aebaea189ffcb233e61760d
+  - ref: refs/heads/master
+    old: 9e67b1e3bc176b1d6c7cf17f924ff30369ac6a6a
+    new: 955fe9bbc8e11e5873bc7684f55894468943a485
+  - ref: refs/tags/ath-202008311520
+    old: 0000000000000000000000000000000000000000
+    new: 955fe9bbc8e11e5873bc7684f55894468943a485
