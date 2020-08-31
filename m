@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 31 Aug 2020 16:26:23 -0000
-Message-Id: <160436061621.22617.5881550735864851946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Mon, 31 Aug 2020 17:39:25 -0000
+Message-Id: <160436061629.22617.7543596127320520988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/linus
-    old: 15bc20c6af4ceee97a1f90b43c0e386643c071b4
-    new: f75aef392f869018f78cfedf3c320a6b3fcfda6b
-  - ref: refs/tags/v5.7-rc3
-    old: 0000000000000000000000000000000000000000
-    new: d0709bb6da2ab6d49b11643e98abdf79b1a2817f
+  - ref: refs/tags/mkp-scsi-queue
+    old: 64066a36c1a6e755b22ec4de23af9f23fad4b638
+    new: 8f8316c9d2940506d2824d8ffcbb588d56e61525
