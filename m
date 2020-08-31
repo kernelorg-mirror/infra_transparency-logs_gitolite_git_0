@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Mon, 31 Aug 2020 21:40:49 -0000
-Message-Id: <160436062068.22617.15063950557698187531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 31 Aug 2020 22:33:37 -0000
+Message-Id: <160436062079.22617.9291529231121080516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/kunit-fixes
-    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
-    new: 21a6d1780d5bbfca0ce9b8104ca6233502fcbf86
+  - ref: refs/heads/dev-queue
+    old: 519fb7e329b265992ff13c6e440fb2be04922d72
+    new: ded1eb16975e6be08c28bb3c45d4b371323ab4b2
