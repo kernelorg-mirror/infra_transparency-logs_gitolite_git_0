@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Tue, 01 Sep 2020 16:10:18 -0000
-Message-Id: <160436065113.22617.12610330280345898957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
+Date: Tue, 01 Sep 2020 16:15:41 -0000
+Message-Id: <160436065124.22617.16074721361464618126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/linux
 changes:
-  - ref: refs/heads/ceph-fscrypt-experimental
-    old: 0787a4099be7d9f8f085271b51c84d4347af8a53
-    new: ec14aafe0ded0e324e5256bd509d0d98e42e8fa7
+  - ref: refs/heads/sev-es-client-tip-5.9
+    old: 3473c67e250e93487989052db4b11d245aefb0b0
+    new: ab169db61a920602e784758d854c681b86c633a2
