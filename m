@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
-Date: Tue, 01 Sep 2020 12:28:11 -0000
-Message-Id: <160436064498.22617.14075227282927138301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Tue, 01 Sep 2020 12:35:52 -0000
+Message-Id: <160436064508.22617.16494078626817322337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/printk/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
   - ref: refs/heads/for-next
-    old: 20d6ee092831629e583d6a3abd592f73040fdbec
-    new: b1b58fe90d077624e62ced4cac8bf9416e0ab77c
+    old: c1a371cf80fbc06280cc0064ca99a39d0428ded3
+    new: 2a9b29b289833e42e13fdfb7e082499c1464f25c
+  - ref: refs/heads/master
+    old: 69c1fd97266bcdcfdba1e3ea57773c80e0551e1a
+    new: b51594df17d0ce80b9f9f35394a1f42d7ac94472
