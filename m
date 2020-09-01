@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/docsko/korg
-Date: Tue, 01 Sep 2020 18:51:55 -0000
-Message-Id: <160436065376.22617.5784478657795219589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Tue, 01 Sep 2020 18:59:44 -0000
+Message-Id: <160436065386.22617.7211481871739939898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/docsko/korg
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/master
-    old: 9809f44af5a5046f47f7ce8fc0ab17b96c06e462
-    new: 6b2caf2c29c8f756659f61188273d97f0a7f6315
+  - ref: refs/heads/for-curr
+    old: 4af22ded0ecf23adea1b26ea264c53f9f1cfc310
+    new: 26907eb605fbc3ba9dbf888f21d9d8d04471271d
