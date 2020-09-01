@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Tue, 01 Sep 2020 12:09:36 -0000
-Message-Id: <160436064368.22617.9253429712740395990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
+Date: Tue, 01 Sep 2020 12:09:37 -0000
+Message-Id: <160436064379.22617.15064517398742626615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: pmladek
+repo: pub/scm/linux/kernel/git/printk/linux
 changes:
-  - ref: refs/heads/master
-    old: 7a237c6ee2c7af48723c356461ef80270a52d2c6
-    new: d5f9eea5a251d43412b07f5295d03e97b89ac4a5
+  - ref: refs/heads/printk-rework
+    old: e9c9cea7e52f45f83c02f34480513bc7dd445ed5
+    new: e5e4c07d92339604c1543595cec7e9550e5ea114
