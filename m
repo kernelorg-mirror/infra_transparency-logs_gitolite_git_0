@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
-Date: Tue, 01 Sep 2020 03:18:46 -0000
-Message-Id: <160436063789.22617.1315384182199759588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Tue, 01 Sep 2020 04:38:23 -0000
+Message-Id: <160436063800.22617.10889476613455004786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jfern
-repo: pub/scm/linux/kernel/git/jfern/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 changes:
-  - ref: refs/tags/sched/coresched-rq-copy-idea-notworking
-    old: 0000000000000000000000000000000000000000
-    new: 31024c3c514450efb82659a3da7561f45c4608a0
+  - ref: refs/heads/topic/reg_cleanup
+    old: 2c1b82108b572af6f71c3facbfb90b80649f78fc
+    new: c0eb47e4d7be977ed1bdfd4ef51ffd3d8842b3e2
