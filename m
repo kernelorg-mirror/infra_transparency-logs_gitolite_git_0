@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Tue, 01 Sep 2020 12:42:06 -0000
-Message-Id: <160436064519.22617.12250522378251936833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Tue, 01 Sep 2020 12:43:44 -0000
+Message-Id: <160436064529.22617.4520883551489210584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,23 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 7318a1ef8b5b45e7af035b552e66fa1ff468ce93
-    new: f75aef392f869018f78cfedf3c320a6b3fcfda6b
-  - ref: refs/heads/for-next/core
-    old: 3df14264ad9930733a8166e5bd0eccc1727564bb
-    new: f75aef392f869018f78cfedf3c320a6b3fcfda6b
-  - ref: refs/heads/for-next/vdso
-    old: 0000000000000000000000000000000000000000
-    new: 2a30aca81a72d71e128eb692cc4755f33e317670
+  - ref: refs/heads/iommu/module
+    old: 5d9b58c7a2d1bf5d87be384d4c9a075a590e43cb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm/fixes
+    old: b9bcd61adac84ff70cee2b8f5b0c9695caf694bf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ptrace
+    old: 7a96abe06c7bd1267e810aa35ef59c263b917adb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rwonce/rework
+    old: b398ace5d2ea0b7f00d9f1ce23c647e289c206ca
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sanity-checks
+    old: 0edda0e1de96e5b0f30cd66e75b58e6f3e359570
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sparc32
+    old: 9d6e5189864e43123290740a99d6f16e0d1cd800
+    new: 0000000000000000000000000000000000000000
