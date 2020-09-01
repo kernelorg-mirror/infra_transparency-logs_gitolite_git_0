@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/prandom
-Date: Tue, 01 Sep 2020 08:53:09 -0000
-Message-Id: <160436063987.22617.15503323546209354795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/slimbus
+Date: Tue, 01 Sep 2020 09:02:50 -0000
+Message-Id: <160436063997.22617.14173577829619654448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wtarreau
-repo: pub/scm/linux/kernel/git/wtarreau/prandom
+user: srini
+repo: pub/scm/linux/kernel/git/srini/slimbus
 changes:
-  - ref: refs/heads/20200901-siphash-noise
-    old: 0000000000000000000000000000000000000000
-    new: b4ad8182a9a6cadba67b7441e9294486b43df30e
+  - ref: refs/heads/master
+    old: 8f3d9f354286745c751374f5f1fcafee6b3f3136
+    new: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
