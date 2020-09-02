@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Wed, 02 Sep 2020 13:48:17 -0000
-Message-Id: <160436066606.22617.7967085958529582754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Wed, 02 Sep 2020 13:49:11 -0000
+Message-Id: <160436066617.22617.1185204878906030703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/misc
-    old: dba9455fff1385cd59d749dd11fae26650cffdd1
-    new: ab0d5d118876da0c0550b805b9b1f509f2e56349
-  - ref: refs/heads/xfs/misc
-    old: 15ee2a7d4c1c75f3e997659cd179e3295c5baa58
-    new: ab0d5d118876da0c0550b805b9b1f509f2e56349
+  - ref: refs/heads/for-next.bob6b
+    old: 8aef3eb9d3f560027f23e9690d0eca9427ba520d
+    new: 0000000000000000000000000000000000000000
