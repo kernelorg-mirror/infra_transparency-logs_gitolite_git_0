@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Wed, 02 Sep 2020 10:51:04 -0000
-Message-Id: <160436066479.22617.18293071325389741431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/klibc/klibc
+Date: Wed, 02 Sep 2020 11:00:02 -0000
+Message-Id: <160436066488.22617.10829102385662575800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: bot-korg-remail
+repo: pub/scm/libs/klibc/klibc
 changes:
-  - ref: refs/heads/usb_control_msg
-    old: b696a17243f5a6f102912933a4b231d8e2d4905c
-    new: db9aa2204be68f2de7e5a6bcdfb1d460202b4fc3
+  - ref: refs/heads/ia64-signal-fix
+    old: 56ae41a7d0c41290148093d2b6f4f8a62e9b5dfa
+    new: 121df9277e3f61004817a1bdfe31a508d77b05ab
