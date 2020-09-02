@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Wed, 02 Sep 2020 18:54:39 -0000
-Message-Id: <160436067226.22617.14019171501743014783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 02 Sep 2020 19:12:25 -0000
+Message-Id: <160436067237.22617.1316882755388265252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 27104c3a4d00e1b29e1f6a6209e0e6cb5db4e15e
-    new: b89102f28d2926325d4c10ae3e53e0b1851604de
+  - ref: refs/heads/dev-queue
+    old: 2e9e75c6483efffc91f7b7fe12f9abd124fb6356
+    new: 24a2b536161aa1d540a86a118436068086cde891
