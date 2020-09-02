@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Wed, 02 Sep 2020 03:18:47 -0000
-Message-Id: <160436065961.22617.16287116323156280077@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/stalld/stalld
+Date: Wed, 02 Sep 2020 04:29:49 -0000
+Message-Id: <160436065968.22617.12153674876220180279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: clrkwllms
+repo: pub/scm/utils/stalld/stalld
 changes:
-  - ref: refs/heads/staging
-    old: 32417d7844ab0bc154c39128d9ac026f4f8a7907
-    new: 5cdf0639a18f9f50a245cf5fb38b6b8f4e4f4a14
+  - ref: refs/heads/master
+    old: abe5fe5000aa8d03481ff26750281cb66e0b17eb
+    new: 1c5fb4e9ae5bfaa04b66aff72c9391089eedb428
