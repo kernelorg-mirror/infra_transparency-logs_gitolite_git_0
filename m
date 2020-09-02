@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Wed, 02 Sep 2020 16:32:40 -0000
-Message-Id: <160436066912.22617.9462842932825067748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 02 Sep 2020 16:49:04 -0000
+Message-Id: <160436066919.22617.6010146272054763371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 01144be42d1251aceb703299ab9cdeb894c96878
-    new: a47b10c457eb6b353c81d15a4662cdf298e519ac
+  - ref: refs/heads/dev-queue
+    old: 6d046ecc1304263afa6f58b7617da6927a08fa72
+    new: 2f4a46fb4406158cc5cc6a8e73eebfb64335160f
