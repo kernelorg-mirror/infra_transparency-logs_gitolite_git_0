@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Wed, 02 Sep 2020 16:26:43 -0000
-Message-Id: <160436066903.22617.834327965821511900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Wed, 02 Sep 2020 16:32:40 -0000
+Message-Id: <160436066912.22617.9462842932825067748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/arm64/set_fs-removal
-    old: 0000000000000000000000000000000000000000
-    new: 92f3844c8d3f80e70eda25390ebbc2545d0329e1
+  - ref: refs/heads/master
+    old: 01144be42d1251aceb703299ab9cdeb894c96878
+    new: a47b10c457eb6b353c81d15a4662cdf298e519ac
