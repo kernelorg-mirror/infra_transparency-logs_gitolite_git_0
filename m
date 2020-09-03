@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/ras-tools
-Date: Thu, 03 Sep 2020 22:38:33 -0000
-Message-Id: <160436069502.22617.14870743290834643229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 03 Sep 2020 23:00:31 -0000
+Message-Id: <160436069516.22617.517115313466052418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/ras-tools
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 6b0a86d66540ebee5d15164e98b9f2160f7adf54
-    new: a4e0b6bd25871482e26b2e2eb8ff5a0e11d16134
+  - ref: refs/heads/dev
+    old: 706e2328a69a608948963d19970eeadf0c0fa97a
+    new: f6179b46c20ae5c44a4b19773326c3d75ceec7bc
