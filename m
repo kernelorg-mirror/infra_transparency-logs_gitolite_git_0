@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 03 Sep 2020 09:54:53 -0000
-Message-Id: <160436068330.22617.12615145830082344041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
+Date: Thu, 03 Sep 2020 09:59:45 -0000
+Message-Id: <160436068340.22617.5270517216919707866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: pmladek
+repo: pub/scm/linux/kernel/git/livepatching/livepatching
 changes:
-  - ref: refs/heads/master
-    old: f4987e082bb551c2d28145b578fe4a620dcf9e52
-    new: f9de18f54a7b78b4617831c6154beda54fb8e23c
+  - ref: refs/heads/for-5.10/flive-patching
+    old: 0000000000000000000000000000000000000000
+    new: 318af7b80b6a6751520cf2b71edb8c45abb9d9d8
