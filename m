@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/printk/linux
-Date: Thu, 03 Sep 2020 09:10:07 -0000
-Message-Id: <160436067895.22617.8983982357852159271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 03 Sep 2020 09:11:55 -0000
+Message-Id: <160436067905.22617.14645924229907775243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/printk/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-next
-    old: b1b58fe90d077624e62ced4cac8bf9416e0ab77c
-    new: 04cfbfe5b1b18979e0a9c4e0ae1de74dd48daa5b
+  - ref: refs/tags/omap-for-v5.10/ti-sysc-drop-pdata-signed
+    old: 0000000000000000000000000000000000000000
+    new: 6c188ef9ca80adaa72cea4d7d379e64598af2cd3
