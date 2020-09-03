@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 03 Sep 2020 17:50:43 -0000
-Message-Id: <160436068940.22617.13115443300689981775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 03 Sep 2020 17:58:14 -0000
+Message-Id: <160436068954.22617.1769718869359299961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 261e7818f06ec51e488e007f787ccd7e77272918
-    new: 99f667352f6c938440d9043d0f66f859d6f3d50d
+  - ref: refs/heads/rcu/next
+    old: c104850647b29dc085874a6557d79597fc0051b7
+    new: 706e2328a69a608948963d19970eeadf0c0fa97a
