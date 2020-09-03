@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/livepatching/livepatching
-Date: Thu, 03 Sep 2020 10:00:30 -0000
-Message-Id: <160436068351.22617.12685214947217841024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Thu, 03 Sep 2020 10:00:39 -0000
+Message-Id: <160436068362.22617.7811292785292758911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/livepatching/livepatching
+user: tsbogend
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 338c0aff6dbb0db0e849bfc482015358338dffca
-    new: 59fc1e476962eff9ef259355a9daf912b563aac0
+  - ref: refs/heads/mips-fixes
+    old: 7f25c42feb8737282676ef3ebda8d3988cf932eb
+    new: baf5cb30fbd1c22f6aa03c081794c2ee0f5be4da
