@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/kvmtool
-Date: Thu, 03 Sep 2020 13:48:01 -0000
-Message-Id: <160436068552.22617.12838105929364837139@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 03 Sep 2020 13:48:20 -0000
+Message-Id: <160436068559.22617.5488622877483297198@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/kvmtool
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/rvic
-    old: 0000000000000000000000000000000000000000
-    new: edd6316d8d674741b11972fbf56acb9c68056695
+  - ref: refs/heads/for-5.10
+    old: a57307ca6b661e16f9435a25f376ac277c3de697
+    new: f4c4b1bb2f5a7f034f039c302b56f82344a6dc8c
