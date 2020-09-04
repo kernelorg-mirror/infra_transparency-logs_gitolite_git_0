@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 04 Sep 2020 04:43:43 -0000
-Message-Id: <160436069886.22617.15465304471750342876@gitolite.kernel.org>
+Date: Fri, 04 Sep 2020 04:44:28 -0000
+Message-Id: <160436069897.22617.9129953046442941062@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,30 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: a1ff5b439d1170d843c7e7ceb0fb673239d3c6e9
-    new: ca21b77806a647c15b4e4ab062e8e6efcd979f89
+  - ref: refs/heads/WIP.core/headers
+    old: f37e99aca03f63aa3f2bd13ceaf769455d12c4b0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/WIP.core/urgent
+    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/WIP.fixes
+    old: 719fdd32921fb7e3208db8832d32ae1c2d68900f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/WIP.locking/urgent
+    old: 7b4ea9456dd3f73238408126ab00f1d906963d81
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/WIP.x86/build
+    old: 642d94cf336fe57675e63a91d11f53d74b9a3f9f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/WIP.x86/cleanups
+    old: 23ee3e4e5bd27bdbc0f1785eef7209ce872794c7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/WIP.x86/cpu
+    old: 18445bf405cb331117bc98427b1ba6f12418ad17
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/WIP.x86/entry
+    old: f87032aec41e0b00ae5fa9103eb8e7b2d1f8416b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/WIP.x86/kaslr
+    old: 7b4ea9456dd3f73238408126ab00f1d906963d81
+    new: 0000000000000000000000000000000000000000
