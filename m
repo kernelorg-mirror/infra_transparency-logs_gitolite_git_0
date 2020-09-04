@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 04 Sep 2020 20:50:01 -0000
-Message-Id: <160436071466.22617.4046775438879576077@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Fri, 04 Sep 2020 20:53:23 -0000
+Message-Id: <160436071474.22617.11375656222978644419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
   - ref: refs/heads/master
-    old: fc3abb53250a90ba2150eebd182137c136f4d25a
-    new: 59126901f200f5fc907153468b03c64e0081b6e6
+    old: 689585a7d7d69cf04b5061cd60ae34405cfe4637
+    new: 04d679b85e62d5ee6b4a31c39ae3d110afcd65b7
