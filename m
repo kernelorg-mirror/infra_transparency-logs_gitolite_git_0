@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 04 Sep 2020 16:52:14 -0000
-Message-Id: <160436071283.22617.13679333140116729985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-5.2.y
+Date: Fri, 04 Sep 2020 17:23:30 -0000
+Message-Id: <160436071292.22617.17415063391852271624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux-5.2.y
 changes:
-  - ref: refs/heads/pm
-    old: ef7d960403ecd87276e12b69c26bf0fdd5f21a0e
-    new: f7ce2c3afc938b7d743ee8e5563560c04e17d7be
-  - ref: refs/tags/pm-5.9-rc4
+  - ref: refs/heads/linux-5.2.y
+    old: 1927e44fb3051f3cc379d8ea42cc0dbde3926933
+    new: 7d3881425d9b61d39ade92b5a2d00c46f91713a1
+  - ref: refs/tags/v5.2.59
     old: 0000000000000000000000000000000000000000
-    new: 3a3352b2e0d1fd32286092625b8c2a37495541af
+    new: 5e654d55b038ce8fa80f126f6ef16d134d3ec405
