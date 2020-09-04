@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 04 Sep 2020 06:56:26 -0000
-Message-Id: <160436069955.22617.13085364051056709285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Fri, 04 Sep 2020 07:30:44 -0000
+Message-Id: <160436069964.22617.17819963508227443329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/master
-    old: 3820fcbe5e6dcdee72a2f49f418d142107c5f012
-    new: fefb0ee878eccbe25b6ba5b46347004a9e659e40
+  - ref: refs/heads/for-kernelci
+    old: 0504dda4bfdc8d54cf5ca09a459968fc180cdae8
+    new: 8f0594a0804d1e689ca04a3553081123e91d6f8e
