@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Fri, 04 Sep 2020 01:49:57 -0000
-Message-Id: <160436069742.22617.13565256836870895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 04 Sep 2020 01:57:40 -0000
+Message-Id: <160436069754.22617.18019196458541995628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: b15ac8d6849291dd35944f3f7e7b66d608e99795
-    new: f9cd37a74b2e115088a0ab46d32c4f2518ceb504
+  - ref: refs/tags/perf-tools-fixes-for-v5.9-2020-09-03
+    old: 0000000000000000000000000000000000000000
+    new: af0028e5e688f1544c1097f6575bc22a4bd27e1d
