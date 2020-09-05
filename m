@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 05 Sep 2020 13:20:56 -0000
-Message-Id: <160436071807.22617.1732879077209121750@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Sat, 05 Sep 2020 14:37:12 -0000
+Message-Id: <160436071818.22617.14041640534835466879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/irq/gic-retrigger
-    old: 20ee709881042833cb52cac6e244d2d87546858e
-    new: 53540c01a21a9fdb4864186ca856b89e7c04c6db
+  - ref: refs/heads/master
+    old: d6c07484e90a4ff4cde119ca2c9eb57417f6cd1c
+    new: 48d05103071830b6708a3ecabeddcdef5f3daa44
