@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sun, 06 Sep 2020 22:50:01 -0000
-Message-Id: <160436072636.22617.9016421489136738481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Sun, 06 Sep 2020 23:26:56 -0000
+Message-Id: <160436072647.22617.16060102445254856300@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/master
-    old: dd9fb9bb3340c791a2be106fdc895db75f177343
-    new: a8205e310011f09cc73cd577d7b0074c57b9bb54
+  - ref: refs/heads/mediatek-drm-fixes
+    old: 476ba2a9fbaa6491ce3d1845adb8e00e7ee15f30
+    new: 7eefbe3ccc0ea2969cd7b28b181e997abd29e3fd
