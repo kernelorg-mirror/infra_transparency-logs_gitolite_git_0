@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 06 Sep 2020 17:28:09 -0000
-Message-Id: <160436072498.22617.191960529237799856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Sun, 06 Sep 2020 17:31:16 -0000
+Message-Id: <160436072509.22617.11369497368715716905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: kuba
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/irq/gic-retrigger
-    old: 53540c01a21a9fdb4864186ca856b89e7c04c6db
-    new: 1b57d91b969cda1d2c3530f2e829ca366a9c7df7
+  - ref: refs/heads/master
+    old: 383e3f3ee811e464d6622106a13ba865fd1d27de
+    new: 5f4a8ef384db1e1e1d6132e3fac9c43fe670a4e8
