@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 06 Sep 2020 07:09:50 -0000
-Message-Id: <160436072122.22617.3829085247118362495@gitolite.kernel.org>
+Date: Sun, 06 Sep 2020 07:18:17 -0000
+Message-Id: <160436072133.22617.17483627132622252574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,27 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/WIP.core/rcu
-    old: 07325d4a90d2d84de45cc07b134fd0f023dbb971
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/WIP.locking/core
-    old: 19f545b6e07f753c4dc639c2f0ab52345733b6a8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/WIP.sched/core
-    old: 1f8db4150536431b031585ecc2a6793f69245de2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/WIP.x86/mm
-    old: c30a3e465817f0c5a3c94678edf0fd15585cadd9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/core/objtool
-    old: 7acfe5315312fc56c2a94c9216448087b38ae909
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/smp/hotplug
-    old: 0c09ab96fc820109d63097a2adcbbd20836b655f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/timers/2038
-    old: cfbe271667b7aba03b403aee916ccd457409d2e8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/timers/vdso
-    old: 4a8f81b8c053aad250ee247b219904ada72df9a4
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 0329efca3ba9329e78f92b9d3f09c6802bf80cc8
+    new: 59f8c7a9140d7f9861f8da3b21a7d56a170d1141
