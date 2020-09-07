@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 07 Sep 2020 08:38:53 -0000
-Message-Id: <160436073106.22617.6425345148859759032@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Mon, 07 Sep 2020 08:40:03 -0000
+Message-Id: <160436073116.22617.8974056798683260885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/test/kill-tasklet-v1
-    old: 0000000000000000000000000000000000000000
-    new: a8fa0a90c62974908becb67fc9ddd31f4dad0871
+  - ref: refs/heads/master
+    old: 4afc850e2e9e781976fb2c7852ce7bac374af938
+    new: 1264c1e0cfe55e2d6c35e869244093195529af37
