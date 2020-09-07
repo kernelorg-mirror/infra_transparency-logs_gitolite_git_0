@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Mon, 07 Sep 2020 15:11:45 -0000
-Message-Id: <160436074194.22617.12008976397742161605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libcap/libcap
+Date: Mon, 07 Sep 2020 15:35:15 -0000
+Message-Id: <160436074206.22617.896776893957934192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: morgan
+repo: pub/scm/libs/libcap/libcap
 changes:
-  - ref: refs/heads/pci/cadence
-    old: 0000000000000000000000000000000000000000
-    new: c7e592a6a5413c780f846d9b053fb132fedb63b8
+  - ref: refs/heads/master
+    old: b942b07514bd05657095b1769d975e10414512be
+    new: 79e421f6e0ab5d9d3abe391d9b1f78348a199668
