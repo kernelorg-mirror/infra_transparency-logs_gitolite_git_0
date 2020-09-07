@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Mon, 07 Sep 2020 09:44:21 -0000
-Message-Id: <160436073368.22617.7358074323996960088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Mon, 07 Sep 2020 09:44:51 -0000
+Message-Id: <160436073379.22617.10221608046530892024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 28d9fdf04573cfed6a205220fb038dd444568fa3
-    new: e0d228479ef93f94bb21518df98e56ae9164985c
+  - ref: refs/heads/testing
+    old: 50aba46c234ea6ab3134cebb5ab27885f33a3e5d
+    new: 02a20d4fef3da0278bd2d95c86f48318a9902b76
