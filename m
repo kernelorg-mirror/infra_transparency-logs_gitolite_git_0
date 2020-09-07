@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 07 Sep 2020 11:44:22 -0000
-Message-Id: <160436073704.22617.15715409064769300889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nmenon/linux
+Date: Mon, 07 Sep 2020 11:52:28 -0000
+Message-Id: <160436073714.22617.16171665707155717610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: nmenon
+repo: pub/scm/linux/kernel/git/nmenon/linux
 changes:
-  - ref: refs/heads/for-next/scmi
-    old: f4d51dffc6c01a9e94650d95ce0104964f8ae822
-    new: 3de7b83017bd93d521dc29f475f4c8fc5d61e518
+  - ref: refs/heads/ti-k3-dts-next
+    old: 269a5641b1ed0ac00e9d75b43985407b34540d77
+    new: e5c956c4f36cdd59e775f2285af9a1683374c5a5
+  - ref: refs/heads/ti-k3-next
+    old: 269a5641b1ed0ac00e9d75b43985407b34540d77
+    new: e5c956c4f36cdd59e775f2285af9a1683374c5a5
