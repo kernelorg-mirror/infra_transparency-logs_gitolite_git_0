@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 07 Sep 2020 13:58:33 -0000
-Message-Id: <160436073971.22617.16707471666487620173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Mon, 07 Sep 2020 14:05:06 -0000
+Message-Id: <160436073980.22617.5509430056527522276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/testing/next
-    old: c9bb389c50ce07f0e4e105eb84f5541916bea8e8
-    new: 19a42ddbea1fb6ce8d9006a3ffe3b47bbdb6520e
+  - ref: refs/heads/for-next
+    old: 4b782e3d202856f544d77ce415a16dbde7409367
+    new: 390dda244b619e36952db65f6251ee4b2f0d06e4
+  - ref: refs/heads/for-5.10/wiimote
+    old: 0000000000000000000000000000000000000000
+    new: 5eae59cc876c8c1043d3eb55a2e965bb36e90bba
