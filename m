@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 07 Sep 2020 14:46:28 -0000
-Message-Id: <160436074118.22617.693696693337269647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Mon, 07 Sep 2020 14:48:10 -0000
+Message-Id: <160436074132.22617.13300599893668342688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/f32
-    old: 1f05878a76bc690fa686fe48f565078a74709a83
-    new: 60532d5a9490fc73f220187844c554a299246b4e
-  - ref: refs/tags/kernel-5.8.6-200.fc32
-    old: 0000000000000000000000000000000000000000
-    new: 036dba5dad1fd2d0865f244caacd7f5598f35fc3
-  - ref: refs/tags/kernel-5.8.6-201.fc32
-    old: 0000000000000000000000000000000000000000
-    new: 60532d5a9490fc73f220187844c554a299246b4e
+  - ref: refs/heads/pci/rcar
+    old: 44c9b4cc34672e615e3b609dadff24a99957283f
+    new: d16d538ff49145b153976bd8e124116d369db266
