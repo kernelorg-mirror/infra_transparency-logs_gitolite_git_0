@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Mon, 07 Sep 2020 16:12:56 -0000
-Message-Id: <160436074216.22617.16215224911578080454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Mon, 07 Sep 2020 16:13:29 -0000
+Message-Id: <160436074227.22617.13763803876791177602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/extended_node
-    old: 0000000000000000000000000000000000000000
-    new: caeb72648c30fd1b68ba8eda33b14a1b4a010d93
+  - ref: refs/heads/pci/qcom
+    old: d3d4d028afb785e52c55024d779089654f8302e7
+    new: d0c41f4861386307c721dbfe98639c8cef9ece3b
