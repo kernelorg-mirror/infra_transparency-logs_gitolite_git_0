@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nmenon/linux
-Date: Mon, 07 Sep 2020 11:52:28 -0000
-Message-Id: <160436073714.22617.16171665707155717610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 07 Sep 2020 11:54:32 -0000
+Message-Id: <160436073725.22617.13969449982038733225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nmenon
-repo: pub/scm/linux/kernel/git/nmenon/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/ti-k3-dts-next
-    old: 269a5641b1ed0ac00e9d75b43985407b34540d77
-    new: e5c956c4f36cdd59e775f2285af9a1683374c5a5
-  - ref: refs/heads/ti-k3-next
-    old: 269a5641b1ed0ac00e9d75b43985407b34540d77
-    new: e5c956c4f36cdd59e775f2285af9a1683374c5a5
+  - ref: refs/heads/for-5.9
+    old: 837ba18dfcd4db21ad58107c65bfe89753aa56d7
+    new: ea8be08cc9358f811e4175ba7fa7fea23c5d393e
