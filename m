@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Mon, 07 Sep 2020 14:18:53 -0000
-Message-Id: <160436074009.22617.17644583295254707844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 07 Sep 2020 14:21:15 -0000
+Message-Id: <160436074021.22617.563245254756287937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/next
-    old: 244eb888f9ab86854fc2c1d726cebfd7efbe780c
-    new: 8564551eec8afdc7aaf68853fbcae559426c9fe7
+  - ref: refs/heads/for-linux-next
+    old: f4d51dffc6c01a9e94650d95ce0104964f8ae822
+    new: 02c210a7e42c437fe19fd35c3f768e29c896a0ab
