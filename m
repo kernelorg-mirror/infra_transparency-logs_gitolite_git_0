@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Mon, 07 Sep 2020 11:41:16 -0000
-Message-Id: <160436073693.22617.634882319714051071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 07 Sep 2020 11:44:22 -0000
+Message-Id: <160436073704.22617.15715409064769300889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/asoc-5.9
-    old: 6a0137101f47301fff2da6ba4b9048383d569909
-    new: 20244b2a8a8728c63233d33146e007dcacbcc5c4
+  - ref: refs/heads/for-next/scmi
+    old: f4d51dffc6c01a9e94650d95ce0104964f8ae822
+    new: 3de7b83017bd93d521dc29f475f4c8fc5d61e518
