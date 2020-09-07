@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Mon, 07 Sep 2020 14:48:10 -0000
-Message-Id: <160436074132.22617.13300599893668342688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Mon, 07 Sep 2020 15:00:46 -0000
+Message-Id: <160436074142.22617.9572205150657331702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/pci/rcar
-    old: 44c9b4cc34672e615e3b609dadff24a99957283f
-    new: d16d538ff49145b153976bd8e124116d369db266
+  - ref: refs/heads/for-greg/4.4-9
+    old: 8359a90596fc1517461c1454b0fb18f44e1d2344
+    new: 42a11486ecbbb9c38c78bb794bc01cf3bf13030a
+  - ref: refs/heads/for-greg/4.9-9
+    old: 893afd138ae8808531054c8fbb501c938813a589
+    new: 8602d1dffa2052bd7a15b8fe769bc0f5669cf408
