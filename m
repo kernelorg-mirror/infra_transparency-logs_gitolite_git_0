@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Tue, 08 Sep 2020 15:45:30 -0000
-Message-Id: <160436076715.22617.17935561106639844486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Tue, 08 Sep 2020 15:46:16 -0000
+Message-Id: <160436076726.22617.16835452840263636147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/pci/dwc
-    old: 873b6e21a74c80859e79a61f36f92b919bcb71d0
-    new: cdc82f7e766b47e766c181c7e1e177ddc28aeb28
+  - ref: refs/heads/for-linux-next
+    old: 3363b768475b66f9809ce3834cc7f44c1313efab
+    new: 08671beba8221b5fe35c4155b8bb4ebf1b3ba1d8
