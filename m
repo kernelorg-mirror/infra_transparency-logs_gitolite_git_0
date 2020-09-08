@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 08 Sep 2020 14:51:21 -0000
-Message-Id: <160436076453.22617.17816188471732039509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Tue, 08 Sep 2020 15:04:53 -0000
+Message-Id: <160436076462.22617.13820998700375833516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/pci-dw-cleanups
-    old: 62645842bd85958552314ba85bd14565c16bb392
-    new: 2167c71d88ec99855c3d72dd5e856f0c15554a93
+  - ref: refs/heads/for-next/scmi
+    old: fc3baedcebce87f7baffe6b14a7cd1e6f74daba5
+    new: 916b6a841a3acb1e23b6c6453cc6a3ef5ebe6b0b
