@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 08 Sep 2020 15:22:37 -0000
-Message-Id: <160436076666.22617.17555735818105824815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
+Date: Tue, 08 Sep 2020 15:23:18 -0000
+Message-Id: <160436076675.22617.12256967936295569777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jdelvare
+repo: pub/scm/utils/i2c-tools/i2c-tools
 changes:
-  - ref: refs/heads/linux-5.8.y
-    old: 61434b9b038ccc019f87eaf288e40e5efb2c068b
-    new: 456fe9607f8f8a55179d2527598b8e90a2591e4d
+  - ref: refs/heads/master
+    old: 34806fc4e7090b34e32fa1110d546ab5ce01a6a0
+    new: cdb9eefc6426583c0a52997362b5250effe59926
