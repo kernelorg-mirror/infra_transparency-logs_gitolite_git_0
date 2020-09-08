@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 08 Sep 2020 06:17:00 -0000
-Message-Id: <160436075149.22617.1257867624116521288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 08 Sep 2020 06:23:05 -0000
+Message-Id: <160436075156.22617.12149430203285187478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/testing/fixes
-    old: e161d3b677c0145301f3301b2a2cedb576dffbb0
-    new: ea4bbb80b523b723ec01dcffa9c50af3ba8cf5b4
+  - ref: refs/heads/master-pending
+    old: 4019509b34e08c19f749938ffe88d128e112a51e
+    new: 70a9cfb15bbe04852a7f5372949f5f140543445a
+  - ref: refs/heads/pending
+    old: 586f8e6779fa75ade112cb48606794e034e0ff1d
+    new: 6e9e44d6f9433530206f45eef442b782b8b62ee9
