@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 08 Sep 2020 17:50:01 -0000
-Message-Id: <160436077140.22617.11088958621633249358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Tue, 08 Sep 2020 18:05:00 -0000
+Message-Id: <160436077147.22617.16026017587771994292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/for-5.10/io_uring
-    old: 9c2446cffaf55da88e7a9a7c0a5aeb02a9eba2c0
-    new: db3e97fd62c98ad3b7e7a5754f1156ca5dc337e7
+  - ref: refs/heads/linux-5.9.y
+    old: f75aef392f869018f78cfedf3c320a6b3fcfda6b
+    new: f4d51dffc6c01a9e94650d95ce0104964f8ae822
+  - ref: refs/heads/linux-5.9.y-rt
+    old: 60090a4baeb08367272c3c236824887619dce3f7
+    new: 544f5020384bdd483ac3034187a09f1b7eed237b
+  - ref: refs/heads/linux-5.9.y-rt-patches
+    old: 44720d4bfbf882109ae80c67314d7f8d633261f7
+    new: d7213ac90f5dfb63178b15a993d7d3f1f63f6460
+  - ref: refs/heads/master
+    old: f75aef392f869018f78cfedf3c320a6b3fcfda6b
+    new: f4d51dffc6c01a9e94650d95ce0104964f8ae822
