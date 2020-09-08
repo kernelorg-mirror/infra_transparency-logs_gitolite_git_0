@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Tue, 08 Sep 2020 22:06:28 -0000
-Message-Id: <160436077340.22617.15373691380400633516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Tue, 08 Sep 2020 22:07:13 -0000
+Message-Id: <160436077351.22617.8574379096563318559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/ras/ras
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/edac-for-next
-    old: 8d5d94603eafae03c851f59b36a11b437db43a33
-    new: 66a7eb4cf79228b8debe17312749c4e1e0250d9d
+  - ref: refs/heads/objtool-sibling-fix
+    old: 143dd2403eecd2a7c0391e511711d4f87865306c
+    new: bc906ed62b9b8fb8b6c8582530c2bcc01e1e6850
