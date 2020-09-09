@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Wed, 09 Sep 2020 03:29:23 -0000
-Message-Id: <160436077966.22617.4499973808475932750@gitolite.kernel.org>
+Date: Wed, 09 Sep 2020 03:31:22 -0000
+Message-Id: <160436077977.22617.17049868573403348915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,36 @@ service: git-receive-pack
 user: jaegeuk
 repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/dev-test
-    old: 2cf1646e15fe47505a4bcdef3eda1452424e18f2
-    new: 8467a0eb67bea9ac89aef6e4a4c9aa3d793ecc2b
+  - ref: refs/heads/master
+    old: 9c7d619be5a002ea29c172df5e3c1227c22cbb41
+    new: 34d4ddd359dbcdf6c5fb3f85a179243d7a1cb7f8
+  - ref: refs/tags/v5.8
+    old: 0000000000000000000000000000000000000000
+    new: 6ae53c863e5a0dd2621bb9ad6f94102fc1bb3376
+  - ref: refs/tags/v5.8-rc3
+    old: 0000000000000000000000000000000000000000
+    new: b47cc0b6f2e3c7bb58280670e8fe4b250066c8a1
+  - ref: refs/tags/v5.8-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5d6c002b4f4bf2220e1bbf297571062c4deff969
+  - ref: refs/tags/v5.8-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 11a2b71ea939c343764c1acd733e10e455cb51e9
+  - ref: refs/tags/v5.8-rc6
+    old: 0000000000000000000000000000000000000000
+    new: e00a63f888eae9670eb3091a98e62a87caa64e1d
+  - ref: refs/tags/v5.8-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 629727c85a175b5dd28ce5fd9ae40ff3f5c0fcd6
+  - ref: refs/tags/v5.9-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2ce39e75455d7770efdf27acd4ff3346719cdfcd
+  - ref: refs/tags/v5.9-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a7b66aa9df187c132a48990f82665b9d23ef64d5
+  - ref: refs/tags/v5.9-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 02d49d0a468efe1cd14a85b15501daf9bb4143ea
+  - ref: refs/tags/v5.9-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 58c26e62f075825dc598345e31f0afbcb1da48ef
