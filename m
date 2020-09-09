@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 09 Sep 2020 22:35:00 -0000
-Message-Id: <160436079889.22617.6431951124793251521@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 09 Sep 2020 22:39:12 -0000
+Message-Id: <160436079897.22617.9294249073238047186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/perf-tools-tests-v5.10-2020-09-09
-    old: 0000000000000000000000000000000000000000
-    new: 0b2390524c5c04d20d7a0e0416c0c162cab5e143
+  - ref: refs/heads/dev-queue
+    old: a32740d75aedd6278362550c578f4d5dc6e48edf
+    new: ea6fa379c7229eddc51fdb96dc3e8cbf38b2c315
