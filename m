@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 09 Sep 2020 16:12:25 -0000
-Message-Id: <160436079155.22617.18405622419403007071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 09 Sep 2020 16:16:46 -0000
+Message-Id: <160436079165.22617.16290229278667623332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/ceph-fscrypt-experimental
-    old: 735641ba27e94b45a2b53bad50754b85dbb46d2a
-    new: 6ad2276e9c3cc22b69554b478173f3ba00d04f76
+  - ref: refs/heads/for-5.10
+    old: dd8c0c0b37f1692a1202ea2c6f9d43aa0485faac
+    new: 7a8cca56f75ec9fe94550f846e66d62bc3a2778c
