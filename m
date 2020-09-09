@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 09 Sep 2020 19:18:02 -0000
-Message-Id: <160436079644.22617.16708285894889684064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
+Date: Wed, 09 Sep 2020 19:24:10 -0000
+Message-Id: <160436079650.22617.534846660305809396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-tools
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: d427b693c9b23db0858fdef18aa2863d642e5603
-    new: 043d8d0b64aec7771eacf99412e96bdebe833614
+  - ref: refs/heads/mm/freebsd
+    old: 5185fad106c30f86aa207cdc823c49c6bf500b11
+    new: a5b1bd80f137d3e4cac7541a017376cf8f8bc02c
