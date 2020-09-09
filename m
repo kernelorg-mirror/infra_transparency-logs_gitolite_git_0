@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 09 Sep 2020 16:26:24 -0000
-Message-Id: <160436079198.22617.805190063596601595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 09 Sep 2020 16:43:52 -0000
+Message-Id: <160436079208.22617.6582077349593815787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 00b3c11879d790f51cac6477abe870936a2323ae
-    new: a2f3d4479fe9641672665d495ebec883ac9917b5
-  - ref: refs/heads/wip/jgg-for-rc
-    old: 28b0865714b315e318ac45c4fc9156f3d4649646
-    new: 9e712446a80bba9ede824ff00f2af630ed9ac0be
+  - ref: refs/heads/for-next
+    old: b248b9dd5975c1e16b7918c1dc7eaef7eccfde5f
+    new: 5554743d88483934cabff45943913be0830e66bc
+  - ref: refs/heads/master
+    old: 037b3a524cd1b6de8f4b119a5641c633450ca2b1
+    new: 8bd8fa7df3fd2b5800ccdce7e49469c1f120f40d
