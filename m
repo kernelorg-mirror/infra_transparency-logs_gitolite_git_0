@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 09 Sep 2020 10:59:42 -0000
-Message-Id: <160436078759.22617.9983157150638264995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/danielt/linux
+Date: Wed, 09 Sep 2020 11:02:08 -0000
+Message-Id: <160436078769.22617.9209954897481755257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: danielt
+repo: pub/scm/linux/kernel/git/danielt/linux
 changes:
-  - ref: refs/heads/gpio/for-current
-    old: 214b0e1ad01abf4c1f6d8d28fa096bf167e47cef
-    new: 45ccf6556720293323c20cda717756014ff63007
+  - ref: refs/heads/kgdb/for-next
+    old: 2c308ef41351372a5c23a1047d71db3015ed7a9c
+    new: ece4ceaf2eba1c0da9d6b62bc59a43be6b456548
