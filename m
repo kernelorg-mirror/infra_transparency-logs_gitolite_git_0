@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Wed, 09 Sep 2020 07:10:50 -0000
-Message-Id: <160436078272.22617.17184516255089814963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Wed, 09 Sep 2020 07:16:00 -0000
+Message-Id: <160436078282.22617.6056517653387422810@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 89c6da0379cbc1e0a57b2721688eb3b328708da1
-    new: b5cef6b9dbc4fca9754b914d02d1049c18dfad31
+  - ref: refs/heads/next-fixes
+    old: 667cc3d206b5c4d94217eb30f5b1c78d9e93e6ac
+    new: fd0aed2b3d46f734862c26863461c59012601836
