@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Wed, 09 Sep 2020 06:35:26 -0000
-Message-Id: <160436078077.22617.673249934464386776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Wed, 09 Sep 2020 06:35:38 -0000
+Message-Id: <160436078089.22617.6557817327304597251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/opp/linux-next-build
-    old: 819a8a3108d398d8b44b9d60a91e45973ed11a9e
-    new: 257eba525a2e95245a05036ba7cd6b0da333dc72
+  - ref: refs/heads/for-5.9/upstream-fixes
+    old: 35556bed836f8dc07ac55f69c8d17dce3e7f0e25
+    new: d4f98dbfe717490e771b6e701904bfcf4b4557f0
+  - ref: refs/heads/for-next
+    old: 390dda244b619e36952db65f6251ee4b2f0d06e4
+    new: d7e419beffb5fb0ee1436724400efcf07d9ddc1c
