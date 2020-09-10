@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Thu, 10 Sep 2020 15:52:06 -0000
-Message-Id: <160436081011.22617.2254289034800293270@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Thu, 10 Sep 2020 15:52:19 -0000
+Message-Id: <160436081018.22617.15949786854788198763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/pci/dwc
-    old: cdc82f7e766b47e766c181c7e1e177ddc28aeb28
-    new: fdd056ff7af4111eb8cee1da0b2912c0d4b24fac
+  - ref: refs/heads/master
+    old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
+    new: f4d51dffc6c01a9e94650d95ce0104964f8ae822
