@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 10 Sep 2020 10:21:38 -0000
-Message-Id: <160436080631.22617.17108720725969462818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 10 Sep 2020 10:30:51 -0000
+Message-Id: <160436080641.22617.10773551022939881653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-next
-    old: cf4173c2defa7996eb94ae44475359615047b27e
-    new: 34766a7d60e999f408298ba7986790823a160362
+  - ref: refs/heads/hwmon-next
+    old: d8a5a4228cdcc95cc4fda487c09d8290a9615bf2
+    new: cf33c0393d8667a384dcd6d38d87f765a76a74ff
