@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
-Date: Thu, 10 Sep 2020 13:06:51 -0000
-Message-Id: <160436080837.22617.10972990933554878646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 10 Sep 2020 13:22:35 -0000
+Message-Id: <160436080844.22617.2574470421698251072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/utils/i2c-tools/i2c-tools
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
+  - ref: refs/heads/auto-latest
+    old: 0cc0c12e300558cafbda3fdf775d294aa7ba4629
+    new: 476c1724aea04554c4668a093a4c835001835b3e
   - ref: refs/heads/master
-    old: cdb9eefc6426583c0a52997362b5250effe59926
-    new: 2be6a751baeeaee958fc5a16bddfc92eed04b195
+    old: 0ce72b9be28f1a3e1e91998d5b7ce00e3cc9814a
+    new: 442f591c8007567953033bc1f0bc661ce470d554
