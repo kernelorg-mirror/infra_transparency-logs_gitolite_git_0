@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Thu, 10 Sep 2020 17:25:45 -0000
-Message-Id: <160436081268.22617.1649941628615286536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 10 Sep 2020 17:26:00 -0000
+Message-Id: <160436081279.22617.2221357459456358405@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-devel
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/tags/renesas-devel-2020-09-10-v5.9-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 3bd72e54790a88d8504476f0eb52f4a7bfda2bc5
-  - ref: refs/tags/renesas-next-2020-09-10-v5.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 21ce57f84e5d4dd521219761c405146ba915ded5
+  - ref: refs/heads/clk-renesas
+    old: e41cb217932969a20cea9c44299c449236058e43
+    new: 4919d710ec352b21038e62ed169f81760035fcfb
+  - ref: refs/heads/clk-renesas-for-v5.10
+    old: e41cb217932969a20cea9c44299c449236058e43
+    new: 4919d710ec352b21038e62ed169f81760035fcfb
