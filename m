@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Fri, 11 Sep 2020 18:59:56 -0000
-Message-Id: <160436083397.22617.12972930101012960442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Fri, 11 Sep 2020 19:15:37 -0000
+Message-Id: <160436083408.22617.12763999628686405065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/master
-    old: 561c64e7f85b497bdfa931173069f2c12c2538d3
-    new: 0a6de7932a61ec82aca4f78f71dab7247c897860
+  - ref: refs/heads/fixes
+    old: 29d9f9dd44801a9d24a5e61f8ffb8bbade5c0b13
+    new: 66d18dbda8469a944dfec6c49d26d5946efba218
