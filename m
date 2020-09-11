@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Fri, 11 Sep 2020 23:16:23 -0000
-Message-Id: <160436083628.22617.11968215277916844922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 11 Sep 2020 23:37:00 -0000
+Message-Id: <160436083635.22617.990977621184472230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/ceph-testing
-    old: ae24994d2d915c1f73e7f38174b02c35bba5c1f5
-    new: ba4a6f08d1a723b7c5c2ee7ad5e8162dc9e32dad
+  - ref: refs/heads/seen
+    old: a89fbd90de7608370b03e06c8136e6019093e16d
+    new: bf3e2864f3b977eacf9d5bce29ce128e5a226013
