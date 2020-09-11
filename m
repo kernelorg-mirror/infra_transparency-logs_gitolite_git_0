@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Fri, 11 Sep 2020 05:40:37 -0000
-Message-Id: <160436082110.22617.2013169266333949452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Fri, 11 Sep 2020 05:49:22 -0000
+Message-Id: <160436082120.22617.7155092284390658896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/net-next
-    old: a5df9e82165d5900a3f6991499e9fba15abb033b
-    new: 9bc35a6d9cbc3c3360326fa248cc4a3036a1bad9
+  - ref: refs/tags/aspeed-5.10-devicetree
+    old: 0817428feda819de1b9d4c1273e8fceed817c372
+    new: 47241a630973ef6c83aa81305b79ad1f5f1edf0e
