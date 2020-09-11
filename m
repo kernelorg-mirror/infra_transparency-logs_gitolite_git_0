@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/b4/b4
-Date: Fri, 11 Sep 2020 01:35:31 -0000
-Message-Id: <160436081903.22617.17938113001279553530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 11 Sep 2020 01:57:42 -0000
+Message-Id: <160436081910.22617.1674977545877133292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/b4/b4
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
   - ref: refs/heads/master
-    old: 084f3978c0c86aedf01fc245ffdd95e6ed694d14
-    new: 2ce53de77725127fb93d8f9b443648e5a58b2cf2
+    old: b55353e2cc1415c1ece3ae34a856309b40bb0b4b
+    new: 9984c0bb22dcae688ef8588e2621133850ff49bc
