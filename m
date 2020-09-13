@@ -1,19 +1,94 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 13 Sep 2020 18:17:48 -0000
-Message-Id: <160436084862.22617.16659650489106199398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Sun, 13 Sep 2020 18:42:29 -0000
+Message-Id: <160436084869.22617.15582615284891639761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: olof
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/auto-latest
-    old: d0d05b59a31f1d9d7ff935375db5db94e7c74319
-    new: 326138fc4fb6ba025fa1e9ffc98811a3cfb55769
-  - ref: refs/heads/master
-    old: 84d88dee9e52dafe86bcfaca31516cdb06bf8b13
-    new: 0362cac0487aa27fa919ce4ce041d4ae0ffe6aaf
+  - ref: refs/heads/arm/drivers
+    old: aa10e3cfdb4289d8924a1a0f6859e1e710b2cb76
+    new: bd2fad8cd302ba88b9ae32ac4bfcbddfae443858
+  - ref: refs/heads/for-next
+    old: f443c189585e3799f7fc121375b79840fb05c466
+    new: 6e5fe0090bcdc6bf5e1b44c49d9fc351d1a26a9f
+  - ref: refs/heads/arm/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: ce726b672b1131e75a51643031f73a72e4f6122b
+  - ref: refs/heads/arm/dt
+    old: 0000000000000000000000000000000000000000
+    new: 5f37a0d90360b97d5c01f8570a177ef36428f6f4
+  - ref: refs/heads/arm/soc
+    old: 0000000000000000000000000000000000000000
+    new: 632db90624b150aa9a33692437d3469d9272b0d5
+  - ref: refs/heads/aspeed/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 74976e861309e4bf7f3e7e93f56ca3a6e0e1eca9
+  - ref: refs/heads/aspeed/dt
+    old: 0000000000000000000000000000000000000000
+    new: e89570584d2bcf188af4baaebacfb6998e6326dc
+  - ref: refs/heads/brcm/drivers
+    old: 0000000000000000000000000000000000000000
+    new: fb8a0b80c4bb4d474218d515cca0ec9b9028c6b4
+  - ref: refs/heads/brcm/dt
+    old: 0000000000000000000000000000000000000000
+    new: 1a4a752ee876b7c7d775d73c51decdbf852ba4d5
+  - ref: refs/heads/brcm/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 6534dfbbfab3dee8eb903df9b68556405ab3fa36
+  - ref: refs/heads/brcm/maintainers
+    old: 0000000000000000000000000000000000000000
+    new: 487047b87a6c3b49ce9d694ae765633dd43225a8
+  - ref: refs/heads/brcm/soc
+    old: 0000000000000000000000000000000000000000
+    new: 4e5cafa8b3ea45cb17aa6b538fb439abefc0029e
+  - ref: refs/heads/cleanup/alpine-dt
+    old: 0000000000000000000000000000000000000000
+    new: 5024f03c09e4410db880a900f46fac413cd39855
+  - ref: refs/heads/cleanup/dt
+    old: 0000000000000000000000000000000000000000
+    new: 48d5732cdf57b82ff32d198f7e696386979f8b08
+  - ref: refs/heads/juno/dt
+    old: 0000000000000000000000000000000000000000
+    new: b83ded8a31e314545727bd5ee852a1f65a6ad1e9
+  - ref: refs/heads/memory/cleanups
+    old: 0000000000000000000000000000000000000000
+    new: dd85345abca60a8916617e8d75c0f9ce334336dd
+  - ref: refs/heads/omap/dt
+    old: 0000000000000000000000000000000000000000
+    new: 513f8297f6b14a76346cd049956f1c9a2a48d7aa
+  - ref: refs/heads/omap/pdata
+    old: 0000000000000000000000000000000000000000
+    new: 0d7ce5c5c4e6418c1bb1d7c5ee94de815fdc3041
+  - ref: refs/heads/omap/soc
+    old: 0000000000000000000000000000000000000000
+    new: 501e69b028a47e20cb0d842e267fc5aa5e5230aa
+  - ref: refs/heads/renesas/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 5a87251dac0db8704d4d18b6dc7c23e30804585b
+  - ref: refs/heads/renesas/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 464d9b349be634bd12978f2554b2b0198e56399d
+  - ref: refs/heads/renesas/dt
+    old: 0000000000000000000000000000000000000000
+    new: e9f0fb53ac88c1ccf3728b47c687838b6054f481
+  - ref: refs/heads/samsung/dt
+    old: 0000000000000000000000000000000000000000
+    new: d3604c91566a8b06683482e0c7e2fa9473aa8b9a
+  - ref: refs/heads/samsung/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 7e98d540f21fde5768b4d28f8b3016ac080735b0
+  - ref: refs/heads/samsung/s3c-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: a1342f6a9ff88ad88ff7a981c53ae0869c94d243
+  - ref: refs/heads/tee/i2c-fix
+    old: 0000000000000000000000000000000000000000
+    new: 539f8fc253ece5501fdea1a6aa227d0618374111
+  - ref: refs/heads/versatile/soc
+    old: 0000000000000000000000000000000000000000
+    new: 5d007a09f3c8b9b1421bf267d16d79fd9a11930b
