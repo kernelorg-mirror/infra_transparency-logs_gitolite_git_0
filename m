@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 13 Sep 2020 16:07:37 -0000
-Message-Id: <160436084775.22617.8829623063652786136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 13 Sep 2020 16:32:21 -0000
+Message-Id: <160436084786.22617.16731198827778327015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/irq/ipi-as-irq
-    old: 539a884e81e74226a931ac010bbd741683384939
-    new: cc1e18121f1c8446f4130d78340fc32061e6f70e
+  - ref: refs/heads/master
+    old: 84b1349972129918557b7593c37ae52855bdc2e8
+    new: e4c26faa426c17274884f759f708bc9ee22fd59a
