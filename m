@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux-fpga
-Date: Sun, 13 Sep 2020 22:52:38 -0000
-Message-Id: <160436084977.22617.6258453966127267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 13 Sep 2020 23:13:10 -0000
+Message-Id: <160436084986.22617.10967096872073069816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdf
-repo: pub/scm/linux/kernel/git/mdf/linux-fpga
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/fpga-for-5.10
+  - ref: refs/heads/master
+    old: 5712c3ed549e0dddee096bce24df41db15cb80b5
+    new: 856deb866d16e29bd65952e0289066f6078af773
+  - ref: refs/tags/v5.9-rc5
     old: 0000000000000000000000000000000000000000
-    new: 4c432c182983b3c70817e1d9628f9ad999d9de6f
+    new: 43b10d5a9053d0111bb547ea09abe5e102355d06
