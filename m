@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Sun, 13 Sep 2020 15:59:36 -0000
-Message-Id: <160436084754.22617.12442500047920131670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sun, 13 Sep 2020 16:06:42 -0000
+Message-Id: <160436084765.22617.16332116123250723758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/arm/fixes
-    old: 9c8b0a9c37b757ae06f382668d5a80eae4921339
-    new: a4da411e41892628f35aa180a78b7b0f8f1e3038
-  - ref: refs/heads/for-next
-    old: 210ecbc29884d1281cac17995bd0c26f340ada5b
-    new: f443c189585e3799f7fc121375b79840fb05c466
+  - ref: refs/heads/irq/ipi-as-irq-WIP
+    old: 8a2b7fa019fcca7f2bb70b8778e0155312f9dbe4
+    new: cc1e18121f1c8446f4130d78340fc32061e6f70e
