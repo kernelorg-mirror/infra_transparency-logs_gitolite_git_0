@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 14 Sep 2020 06:51:28 -0000
-Message-Id: <160436085352.22617.14279878247222406788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 14 Sep 2020 07:01:38 -0000
+Message-Id: <160436085359.22617.3015904769901932922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/for-linux-next
-    old: 08671beba8221b5fe35c4155b8bb4ebf1b3ba1d8
-    new: 0d5e4b9b1bac1015a0f3e42bba3b7edd405564c6
+  - ref: refs/heads/devfreq-fixes
+    old: 36c10492e88035b2117a4a4fbd0e99997cc9ed7c
+    new: 428431f022816623abde9bd6b906cb1db73b61bd
