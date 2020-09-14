@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 14 Sep 2020 13:37:21 -0000
-Message-Id: <160436086386.22617.11157602860710125358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 14 Sep 2020 13:53:53 -0000
+Message-Id: <160436086397.22617.15985848264375429428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/for-linus
-    old: ba3b5b3e132fefebef2313b046bb48552f67468a
+  - ref: refs/heads/master
+    old: f4d51dffc6c01a9e94650d95ce0104964f8ae822
     new: 856deb866d16e29bd65952e0289066f6078af773
-  - ref: refs/heads/for-next
-    old: 567bca9e3b921b12115b1a0c6c381e9145afce8b
-    new: 4c66a0efe041fc28dd9700d773dcd99c4ae15b20
