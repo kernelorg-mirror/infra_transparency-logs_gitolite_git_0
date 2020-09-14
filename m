@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Mon, 14 Sep 2020 08:39:29 -0000
-Message-Id: <160436085776.22617.7269572145588310830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chrome-platform/linux
+Date: Mon, 14 Sep 2020 08:49:07 -0000
+Message-Id: <160436085782.22617.2445487832439802572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: eballetbo
+repo: pub/scm/linux/kernel/git/chrome-platform/linux
 changes:
-  - ref: refs/heads/v1.4.x
-    old: 5c8105d8f478dc504d0758ba8fd38cee08e11408
-    new: 452e4bac0c85addf7126ddcd039b323f3beba8f5
+  - ref: refs/heads/for-kernelci
+    old: 43c4109e32e07e1e1a6e7d34ab7d10b775c15eef
+    new: df6a91b042fdb3b043c48504355121f5a02cc2f8
