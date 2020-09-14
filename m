@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 14 Sep 2020 07:16:09 -0000
-Message-Id: <160436085396.22617.10231916194593736927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Mon, 14 Sep 2020 07:16:24 -0000
+Message-Id: <160436085402.22617.6208682720931868621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/extcon-next
-    old: 47af7ca2126919ee98d0d062a04fa56a730b0742
-    new: a67dbeeef8a713e9c6e1067e93b301dca85fc14f
+  - ref: refs/tags/kvm-s390-master-5.9-1
+    old: 0000000000000000000000000000000000000000
+    new: d62bf48d627bb5211a4164cb41e9bb01e9101f21
