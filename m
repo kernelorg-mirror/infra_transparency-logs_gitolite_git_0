@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
-Date: Mon, 14 Sep 2020 15:47:59 -0000
-Message-Id: <160436086610.22617.6983070198859717555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Mon, 14 Sep 2020 15:50:05 -0000
+Message-Id: <160436086618.22617.16012279117810974463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pinctrl/intel
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/tags/intel-pinctrl-v5.9-2
-    old: 0000000000000000000000000000000000000000
-    new: 0edea726f6c2e2457d2b58c728edd0d53f40901b
+  - ref: refs/heads/dev-queue
+    old: 0994a43f504b547ce5ebd6d620773894d3dc83fe
+    new: 328aa5de705abf505970ac01741f03b821cdf031
