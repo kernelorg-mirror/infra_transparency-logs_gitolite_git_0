@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Mon, 14 Sep 2020 03:35:02 -0000
-Message-Id: <160436085169.22617.4610374811615678856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
+Date: Mon, 14 Sep 2020 04:52:48 -0000
+Message-Id: <160436085180.22617.18002904585421727268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-korg-remail
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux
 changes:
-  - ref: refs/heads/akpm-base
-    old: 7274f5752a3b41553a7c4c50ffb31f1008b69533
-    new: d40974eb713ae78b6f32f1604006d2b6955e7f36
   - ref: refs/heads/master
-    old: f37be72473a007d5d66c52f6cdf43fc8c0961f95
-    new: 1e15596ff890ca1ffb7214926f3be3bd8a967d3c
+    old: f4d51dffc6c01a9e94650d95ce0104964f8ae822
+    new: 856deb866d16e29bd65952e0289066f6078af773
