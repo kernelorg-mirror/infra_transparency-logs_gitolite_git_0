@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andy/linux-gpio-intel
-Date: Mon, 14 Sep 2020 14:53:48 -0000
-Message-Id: <160436086492.22617.9625277981969318243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Mon, 14 Sep 2020 15:00:01 -0000
+Message-Id: <160436086499.22617.8441686205049384543@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/andy/linux-gpio-intel
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/tags/v5.9-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a7b66aa9df187c132a48990f82665b9d23ef64d5
-  - ref: refs/tags/v5.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 02d49d0a468efe1cd14a85b15501daf9bb4143ea
-  - ref: refs/tags/v5.9-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 58c26e62f075825dc598345e31f0afbcb1da48ef
-  - ref: refs/tags/v5.9-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 43b10d5a9053d0111bb547ea09abe5e102355d06
+  - ref: refs/heads/rxrpc-next
+    old: 288827d53e8edcca94caf6a507105fcbd20f419d
+    new: 2e5b1e6dbe403110b9cffdc1d5c276b088834e10
