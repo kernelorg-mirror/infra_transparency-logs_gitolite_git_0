@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/toke/linux
-Date: Mon, 14 Sep 2020 15:22:17 -0000
-Message-Id: <160436086534.22617.1449522312283124410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 14 Sep 2020 15:23:42 -0000
+Message-Id: <160436086541.22617.676514767155217316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: toke
-repo: pub/scm/linux/kernel/git/toke/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/bpf-freplace-multi-attach-alt-04
-    old: 43eab599b37e39e4cb7a5c1a0e9aa6f63714404d
-    new: 612e50e5852fab8d6b2bc4db51632e67abaef690
+  - ref: refs/heads/usb_control_msg
+    old: ce3c5070329c08fccbae8e0d0d952ff250c206f8
+    new: 08e2375002fd794cbd26b2662ef83529701c9279
