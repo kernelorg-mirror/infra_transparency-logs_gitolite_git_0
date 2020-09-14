@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 14 Sep 2020 06:32:00 -0000
-Message-Id: <160436085288.22617.2698323866671730870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Mon, 14 Sep 2020 06:33:38 -0000
+Message-Id: <160436085299.22617.2830833702636942327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-next/scmi
-    old: a72d07ec9e96e73075c26052c6bd9f832b71b5d9
-    new: 66d90f6ecee755e9c19a119c9255e80091165498
+  - ref: refs/heads/master
+    old: 78a5b53e9fb4d9a4437b6262b79278d2cd4669c9
+    new: f492ffe414a7cddc4fd7351563300bc8711ca187
+  - ref: refs/heads/next
+    old: 78a5b53e9fb4d9a4437b6262b79278d2cd4669c9
+    new: f492ffe414a7cddc4fd7351563300bc8711ca187
