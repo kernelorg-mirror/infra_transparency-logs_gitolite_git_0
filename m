@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Mon, 14 Sep 2020 08:35:30 -0000
-Message-Id: <160436085757.22617.9184117944292311294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Mon, 14 Sep 2020 08:35:33 -0000
+Message-Id: <160436085767.22617.17209171589559285809@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/v1.5.x
-    old: 1709c0e68c59b869ca71fbe7535f0acad4ce8b57
-    new: 23df3feb6a1b05f2bafa0b4bde58423daa0cb03b
+  - ref: refs/heads/for_next
+    old: d1c10767837c4181f2e054865a58166fc117783b
+    new: c53ec7bcc780fde4916e7a563d68b90b20b0b6bc
