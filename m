@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Mon, 14 Sep 2020 23:58:18 -0000
-Message-Id: <160436087578.22617.13877979024810815652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Tue, 15 Sep 2020 00:01:07 -0000
+Message-Id: <160436087585.22617.14711229343469768183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/master
-    old: b14a9fc45202c37a8540e1afb26b4783666a60c1
-    new: ed6d9b0228132fee03314b276d946fc3f0cc9e4f
+  - ref: refs/heads/drivers-fixes-for-5.9
+    old: 2d241843b6f39abb8818f685e1100253c2bfa8f9
+    new: 7a366707bb6a93baeb1a9ef46c4b9c875e0132d6
