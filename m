@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Tue, 15 Sep 2020 20:18:20 -0000
-Message-Id: <160436090016.22617.9885668262074052380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Tue, 15 Sep 2020 20:21:25 -0000
+Message-Id: <160436090026.22617.13781307903200810195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/tags/fixes-v5.9a
-    old: 0000000000000000000000000000000000000000
-    new: aa75390331b7a4f61c0ec3af76e834249f012978
+  - ref: refs/heads/master
+    old: ed6d9b0228132fee03314b276d946fc3f0cc9e4f
+    new: afb83012cc7236c8f5cefbd0fd4ba628ec34ce02
