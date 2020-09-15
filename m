@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Tue, 15 Sep 2020 13:21:33 -0000
-Message-Id: <160436088926.22617.7206933055126538737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 15 Sep 2020 13:22:40 -0000
+Message-Id: <160436088936.22617.9489987321595619039@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-next
-    old: 3615eb8b0f544e1040598064a2dcd87f724f90a5
-    new: fec38565411f968a8d8ef207412da65857f2a636
+  - ref: refs/heads/f32
+    old: 849f4e9eee1c8baffcae4c14f98d6d6448c2f371
+    new: f5650b980a52651299026a3e4b7b5990bc425193
+  - ref: refs/tags/kernel-5.8.9-200.fc32
+    old: 0000000000000000000000000000000000000000
+    new: f5650b980a52651299026a3e4b7b5990bc425193
