@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 15 Sep 2020 13:11:07 -0000
-Message-Id: <160436088871.22617.12159608030055248790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
+Date: Tue, 15 Sep 2020 13:11:21 -0000
+Message-Id: <160436088881.22617.9789594285969719998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: snawrocki
+repo: pub/scm/linux/kernel/git/snawrocki/clk
 changes:
-  - ref: refs/heads/irq/ipi-as-irq
-    old: 868c41f530cd7064bcf6b9208d8aab33b237e48d
-    new: f504e0fa6933ed9d24c969b139805e711dbf18b0
+  - ref: refs/heads/for-v5.10/next
+    old: ac1ae8baa91f51e89b27f7323e0bd76dd5ac8657
+    new: 3615eb8b0f544e1040598064a2dcd87f724f90a5
