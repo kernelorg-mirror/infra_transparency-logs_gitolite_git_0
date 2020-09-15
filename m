@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 15 Sep 2020 21:36:27 -0000
-Message-Id: <160436090085.22617.17609564045175908066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux-fpga
+Date: Tue, 15 Sep 2020 21:57:18 -0000
+Message-Id: <160436090092.22617.12245052778021021375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mdf
+repo: pub/scm/linux/kernel/git/mdf/linux-fpga
 changes:
-  - ref: refs/heads/dev
-    old: cb5dff81403fbf3d72167f73ebef6191a802e1d1
-    new: 953bb62921006c65c5373b8d6e72c0a70f739d17
+  - ref: refs/heads/for-5.10
+    old: 6cc3f83da9228d3ec6719c395e957a2ece87d59d
+    new: 3dd18d3eacd2f803cf2aa6a1f7fa945910962f82
+  - ref: refs/heads/for-next
+    old: 6cc3f83da9228d3ec6719c395e957a2ece87d59d
+    new: 3dd18d3eacd2f803cf2aa6a1f7fa945910962f82
