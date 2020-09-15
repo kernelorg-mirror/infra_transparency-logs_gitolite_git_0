@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/patch-attestation-poc
-Date: Tue, 15 Sep 2020 19:23:16 -0000
-Message-Id: <160436089933.22617.8081633807001757669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 15 Sep 2020 20:02:28 -0000
+Message-Id: <160436089939.22617.13960589216073922981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/patch-attestation-poc
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: d84aae1c8a03f4fbbc48168371ae5fb8f7921cf5
-    new: 169fb4c015b51271770af28c157fdb87ccff9555
+  - ref: refs/heads/wip/jgg-for-next
+    old: 9e054b13b2f747868c28539b3eb28256e237755f
+    new: db0b8c51d6a83a358dd2b723fce85f960ef2b1cd
