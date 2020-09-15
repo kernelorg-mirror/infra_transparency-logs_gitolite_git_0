@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
-Date: Tue, 15 Sep 2020 15:43:07 -0000
-Message-Id: <160436089561.22617.18253965831787963403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Tue, 15 Sep 2020 15:49:32 -0000
+Message-Id: <160436089569.22617.14522900518776425355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andersson
-repo: pub/scm/linux/kernel/git/qcom/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 602e3341e98ba17153b9e1051bd76c0dbdc7d5d8
-    new: 3f6992f1484bf9b15bab11c67dff5073cd3fa9b4
+  - ref: refs/heads/master
+    old: 856deb866d16e29bd65952e0289066f6078af773
+    new: fc4f28bb3daf3265d6bc5f73b497306985bb23ab
