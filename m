@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Wed, 16 Sep 2020 22:50:09 -0000
-Message-Id: <160436092083.22617.10360297794157405406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Wed, 16 Sep 2020 22:51:05 -0000
+Message-Id: <160436092091.22617.14468275702385824992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/next-integrity-testing
-    old: 455b6c9112eff8d249e32ba165742085678a80a4
-    new: aa662fc04f5b290b3979332588bf8d812b189962
+  - ref: refs/heads/mediatek-drm-fixes
+    old: 7eefbe3ccc0ea2969cd7b28b181e997abd29e3fd
+    new: f53777557f911caf5ff13e32f5f37cd09ffeaf7e
