@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/phy/linux-phy
-Date: Wed, 16 Sep 2020 12:42:37 -0000
-Message-Id: <160436091065.22617.3366955845019819368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 16 Sep 2020 12:53:56 -0000
+Message-Id: <160436091076.22617.4503738934518847469@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/phy/linux-phy
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/next
-    old: ee626660ddbd2723853d0681c903d0baa221b0ce
-    new: 885c4f4d6cf448f6e64f407c48d8cfbecef3fb14
-  - ref: refs/tags/phy-attrs-5.10
-    old: 0000000000000000000000000000000000000000
-    new: f5d0bc830b885b6feb8aec112759779806f4c398
-  - ref: refs/heads/topic/phy_attrs
-    old: 0000000000000000000000000000000000000000
-    new: 0ffcc3787e34d39997343dd52c465bc906ed119b
+  - ref: refs/heads/bleeding-edge
+    old: 8b242d6158c873a230382a10ff1fddc10313935a
+    new: 331088a5f49224955805035d97bd39fade8c3714
+  - ref: refs/heads/linux-next
+    old: 856deb866d16e29bd65952e0289066f6078af773
+    new: 331088a5f49224955805035d97bd39fade8c3714
+  - ref: refs/heads/testing
+    old: 856deb866d16e29bd65952e0289066f6078af773
+    new: 331088a5f49224955805035d97bd39fade8c3714
