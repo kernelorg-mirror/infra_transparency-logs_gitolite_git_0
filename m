@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Wed, 16 Sep 2020 21:41:39 -0000
-Message-Id: <160436091978.22617.12305491596503562385@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 16 Sep 2020 21:46:40 -0000
+Message-Id: <160436091989.22617.9883552575701271322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkubecek
-repo: pub/scm/network/ethtool/ethtool
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: cf12872ebe7d8fac2088e7d2cd5e2a0a5f03499d
-    new: 63130d0b00040136629988a1170da93ae742ca51
+  - ref: refs/heads/pci/acs
+    old: 0000000000000000000000000000000000000000
+    new: 76fc8e854e3b0b4641acf596d4a59f36d9939083
