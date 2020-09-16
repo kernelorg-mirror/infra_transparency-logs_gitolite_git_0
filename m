@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Wed, 16 Sep 2020 12:28:57 -0000
-Message-Id: <160436090992.22617.17860728018916034026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
+Date: Wed, 16 Sep 2020 12:32:22 -0000
+Message-Id: <160436090999.22617.12931476261984855376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: heiko
-repo: pub/scm/linux/kernel/git/s390/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/spdx
 changes:
-  - ref: refs/heads/set_fs
-    old: 01539289d47775d0c6802596a29b02db0fb930ee
-    new: 8378cf97cf039c70ca120b41a4a17f690d032b63
+  - ref: refs/heads/spdx-linus
+    old: 856deb866d16e29bd65952e0289066f6078af773
+    new: 951f3e9f208603f582f20007f16098dbbb0ab76c
