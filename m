@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Wed, 16 Sep 2020 01:22:46 -0000
-Message-Id: <160436090277.22617.7869460467045199209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Wed, 16 Sep 2020 01:32:44 -0000
+Message-Id: <160436090283.22617.432847551589475169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/next-integrity-testing
-    old: f60c826d031817772b634c0cda37794ce6d7946a
-    new: 455b6c9112eff8d249e32ba165742085678a80a4
+  - ref: refs/heads/master
+    old: d317b0a8acfc4b126858e4cdadb03338d22f8ce0
+    new: ffa915f46193b6be780483c8d31cc53f093f6d9a
