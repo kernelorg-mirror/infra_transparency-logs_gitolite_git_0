@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
-Date: Wed, 16 Sep 2020 12:35:03 -0000
-Message-Id: <160436091018.22617.7868419416111208012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nmenon/linux
+Date: Wed, 16 Sep 2020 12:35:42 -0000
+Message-Id: <160436091025.22617.6747208134440031154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/spdx
+user: nmenon
+repo: pub/scm/linux/kernel/git/nmenon/linux
 changes:
-  - ref: refs/heads/spdx-linus
-    old: 6bb951f193efc057c3242a878d70eb8c56efe505
-    new: 5ec4f0ce42210095e633081172a483cc39bac914
+  - ref: refs/heads/ti-k3-dts-next
+    old: 69fba6172b9f03ad1079c9c72f5cf0c623a18c6d
+    new: c5e91b849c807949959045a2fc03754404a74faa
+  - ref: refs/heads/ti-k3-next
+    old: 69fba6172b9f03ad1079c9c72f5cf0c623a18c6d
+    new: c5e91b849c807949959045a2fc03754404a74faa
