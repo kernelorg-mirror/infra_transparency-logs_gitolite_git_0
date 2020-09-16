@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Wed, 16 Sep 2020 09:33:55 -0000
-Message-Id: <160436090703.22617.8635826568133924717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 16 Sep 2020 09:44:17 -0000
+Message-Id: <160436090714.22617.13019265156326563360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/pci/apei
-    old: 0000000000000000000000000000000000000000
-    new: acb52897cc842fae917c4441e0fefbc18133a08c
+  - ref: refs/heads/kvm/protected-memory
+    old: d9455e6eabef4b9be5f33c418a8046e0389edade
+    new: 0000000000000000000000000000000000000000
