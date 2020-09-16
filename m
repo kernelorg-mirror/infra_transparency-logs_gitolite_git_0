@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 16 Sep 2020 11:33:46 -0000
-Message-Id: <160436090916.22617.11303023728268329688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Wed, 16 Sep 2020 11:59:30 -0000
+Message-Id: <160436090924.22617.6830836146118727134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: 0000000000000000000000000000000000000000
-    new: 7f6d9ef478a643b4c8543dbbcbc71c2a0dee3f30
+  - ref: refs/heads/next
+    old: 77e4907fa620af102f4571d4edb0dcc95b4fa083
+    new: 810278da901c15fba475394edb7f1271c3806658
