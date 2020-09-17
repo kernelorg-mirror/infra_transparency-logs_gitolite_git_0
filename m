@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Thu, 17 Sep 2020 19:39:43 -0000
-Message-Id: <160436093964.22617.9452278004694497550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Thu, 17 Sep 2020 19:39:45 -0000
+Message-Id: <160436093974.22617.12124785508786471710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: ccb4cecfc6156e017a86af23f69785822c3100e1
-    new: 2a9e4d5749026cd4be236397c3f2aa7bd204e61b
-  - ref: refs/tags/v172
-    old: 0000000000000000000000000000000000000000
-    new: 2a9e4d5749026cd4be236397c3f2aa7bd204e61b
+  - ref: refs/heads/testing
+    old: 7b9dc60ebd963d639b6931d59810497935db14e5
+    new: 03ebe679176fdc1e20c710345ee8b2a1cc316474
