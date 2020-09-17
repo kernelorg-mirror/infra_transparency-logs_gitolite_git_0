@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 17 Sep 2020 12:42:46 -0000
-Message-Id: <160436093124.22617.2987532515883806842@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 17 Sep 2020 12:57:39 -0000
+Message-Id: <160436093131.22617.5233637831742459474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/ceph-fscrypt-experimental
-    old: 382299d70fc57ad2abe0c3bb64c926eca2cfc574
-    new: 37f8ad1cd6c5f003fc08790aec90a39d3df6c5a1
+  - ref: refs/heads/rcu/next
+    old: 7323bc24b9c5f4d11e9f926eb1d0f3f674f3bd1d
+    new: c07b02aa623dd05d17d5785c0bb88360ff571341
