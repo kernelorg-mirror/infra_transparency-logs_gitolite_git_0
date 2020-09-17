@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 17 Sep 2020 11:38:12 -0000
-Message-Id: <160436092886.22617.18070101694473937462@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Thu, 17 Sep 2020 11:40:10 -0000
+Message-Id: <160436092893.22617.12174382511248628525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/for-next/fixes
-    old: ed888cb0d1ebce69f12794e89fbd5e2c86d40b8d
-    new: 32f6865c7aa3c422f710903baa6eb81abc6f559b
+  - ref: refs/heads/testing
+    old: 8e560a72b4ef64cc04bcf1a10974d2aa54c5266c
+    new: 8ca597dc83000566c4f586814ac8235ebbadaab2
