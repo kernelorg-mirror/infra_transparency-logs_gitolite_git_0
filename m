@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Thu, 17 Sep 2020 04:20:37 -0000
-Message-Id: <160436092410.22617.11457490581053493715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Thu, 17 Sep 2020 04:25:27 -0000
+Message-Id: <160436092417.22617.3341500993724161659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/testing
-    old: a5838be05b6ec914031156b645781cf71c949803
-    new: 5dcb612d7af8233f3ac6e814e77822521a418e6f
+  - ref: refs/heads/drivers-for-5.10
+    old: ba34f977c333f96c8acd37ec30e232220399f5a5
+    new: 2899347249fe7567cb04bb810a85f848fc0ce475
