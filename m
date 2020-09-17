@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Thu, 17 Sep 2020 20:46:52 -0000
-Message-Id: <160436094079.22617.14197890741783723541@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
+Date: Thu, 17 Sep 2020 20:47:50 -0000
+Message-Id: <160436094090.22617.10213280790672171990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/hook-test
 changes:
-  - ref: refs/heads/pci-more-dwc-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: b285c17704ea673ae4525d94f76d04369543ec9b
+  - ref: refs/heads/main
+    old: a75ad6f37ad84ec19b624980c8922dc2e16b4f00
+    new: 20ae24d9303b873f3874f28e1fb6a08d7f8d9253
