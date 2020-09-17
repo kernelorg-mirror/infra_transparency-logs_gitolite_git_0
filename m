@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Thu, 17 Sep 2020 10:04:12 -0000
-Message-Id: <160436092735.22617.5050088211699766129@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
+Date: Thu, 17 Sep 2020 10:06:35 -0000
+Message-Id: <160436092742.22617.3516594351994048858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: snawrocki
+repo: pub/scm/linux/kernel/git/snawrocki/clk
 changes:
-  - ref: refs/heads/gpio/for-current
-    old: 1b02d9e770cd7087f34c743f85ccf5ea8372b047
-    new: 5ad284ab3a01e2d6a89be2a8663ae76f4e617549
+  - ref: refs/heads/for-next
+    old: da75a065ad24e650b50edc2859f975194ec1e5fa
+    new: 0000000000000000000000000000000000000000
