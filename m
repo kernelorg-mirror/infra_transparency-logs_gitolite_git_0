@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/pgpkeys
-Date: Fri, 18 Sep 2020 14:42:18 -0000
-Message-Id: <160436095518.22617.442826777201460219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Fri, 18 Sep 2020 14:49:11 -0000
+Message-Id: <160436095528.22617.2964405598823159442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/kernel/pgpkeys
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/master
-    old: 80204e65b68f46e29f14fc9e501e47ac5f57111d
-    new: ac68195f418f8f1fd06b134f3cac330cf84d33ac
+  - ref: refs/tags/intel-pinctrl-v5.10-1
+    old: 0000000000000000000000000000000000000000
+    new: 039a1d73a47c255eb4bcd8d37bc6ebec118677bf
