@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-visconti
-Date: Fri, 18 Sep 2020 22:41:44 -0000
-Message-Id: <160436096679.22617.17084459966689298171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Fri, 18 Sep 2020 22:55:18 -0000
+Message-Id: <160436096686.22617.10532649735093795162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/iwamatsu/linux-visconti
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/tags/visconti-initial-for-5.10
-    old: 0000000000000000000000000000000000000000
-    new: 668a6bfec930db5cf5b1fd929f0471ccd2fc842b
+  - ref: refs/heads/master
+    old: 3b0379111197fb97f4f46f93946fe30b22a15223
+    new: b6ed6cf4a3acdeab9aed8e0a524850761ec9b152
