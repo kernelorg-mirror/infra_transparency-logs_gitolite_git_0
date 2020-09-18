@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Fri, 18 Sep 2020 08:23:54 -0000
-Message-Id: <160436094917.22617.17057852756737209810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 18 Sep 2020 08:26:53 -0000
+Message-Id: <160436094928.22617.16521319139090889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: bp
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/arm-kill-set_fs-6
-    old: 0000000000000000000000000000000000000000
-    new: 2f6df142351693125bcb0a58d7986d3756f6723d
+  - ref: refs/heads/efi/core
+    old: e9524fb97ab5b41b85e1d3408f8e513433798f3c
+    new: 744de4180a43cb5264c1ba39d98c9eadcb228491
