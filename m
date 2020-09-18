@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Fri, 18 Sep 2020 12:33:42 -0000
-Message-Id: <160436095319.22617.1448436860784464024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Fri, 18 Sep 2020 12:54:07 -0000
+Message-Id: <160436095331.22617.9075792644588077435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/tags/clk-renesas-for-v5.10-tag2
-    old: 0000000000000000000000000000000000000000
-    new: 66488515eb6221d33ccb20327b032c77cb8de43d
-  - ref: refs/tags/renesas-pinctrl-for-v5.10-tag1
-    old: 0000000000000000000000000000000000000000
-    new: 5ee7f3752bfe9b0525391dc1a0a4d37efd1e1edb
+  - ref: refs/heads/for-usb-next
+    old: d74d16cd85737c99bfa63d587521fd77d6790859
+    new: 259ff1cfb3461222d791d33eb674aace059804a5
