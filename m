@@ -1,31 +1,40 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Fri, 18 Sep 2020 15:01:24 -0000
-Message-Id: <160436095559.22617.12786434368764450895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Fri, 18 Sep 2020 15:02:03 -0000
+Message-Id: <160436095570.22617.9352870279721564818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/tags/tegra-for-5.10-dt-bindings
+  - ref: refs/heads/arm/mediatek
+    old: c2c59456e1fcad3f464761c5839399176e3a934a
+    new: 3c213562fb3eba5c27032da219346e73cd240f9b
+  - ref: refs/heads/arm/renesas
+    old: 78aa219022f636f2adda9eb12be0a04b6907a4e0
+    new: d714aaa71594a4869b75689a32b23858e4021173
+  - ref: refs/heads/arm/tegra
+    old: 404d0b308e4f730b1c9b2f33e84a6f7069db94c5
+    new: 675d12acb66bb190d32a3fae187e379f01cbd8ce
+  - ref: refs/heads/iommu/fixes
+    old: 29aaebbca4abc4cceb38738483051abefafb6950
+    new: e97685abd5d711c885053d4949178f7ab9acbaef
+  - ref: refs/heads/next
+    old: c59bc95e9144b2b7f9d06a21e15436fe5b76ef79
+    new: 33608550bc45be88d5dc056837b3de02eade0be7
+  - ref: refs/heads/ppc/pamu
+    old: f5e383ac8b58f421ac0a005f6df4f2e9eefeb93f
+    new: ce433d0f7063ab68de3a998de722d28f7a46d2a1
+  - ref: refs/tags/iommu-fixes-v5.9-rc5
     old: 0000000000000000000000000000000000000000
-    new: 0c059b4e223bf7cb83a233f8903944f5af21293f
-  - ref: refs/tags/tegra-for-5.10-soc
+    new: 0a6ec3221bf4f8e21ab6c9edbbea3614dae61352
+  - ref: refs/tags/v5.9-rc4
     old: 0000000000000000000000000000000000000000
-    new: d45fbf2ec42eb3116c412261c5cda769ebfcfca4
-  - ref: refs/tags/tegra-for-5.10-firmware
+    new: 58c26e62f075825dc598345e31f0afbcb1da48ef
+  - ref: refs/tags/v5.9-rc5
     old: 0000000000000000000000000000000000000000
-    new: c0fd9e7f3fcbd6b713881d8135f67d5544503457
-  - ref: refs/tags/tegra-for-5.10-arm-dt
-    old: 0000000000000000000000000000000000000000
-    new: 81851b12809f1a11b09650795fb5c4664951fe5c
-  - ref: refs/tags/tegra-for-5.10-arm64-dt
-    old: 0000000000000000000000000000000000000000
-    new: 9257995bff995e539269dbdc44c7f075e0177b7a
-  - ref: refs/tags/tegra-for-5.10-arm64-defconfig
-    old: 0000000000000000000000000000000000000000
-    new: 4400eabbce3aeec1aaf03d88e310ffb3c91a0cee
+    new: 43b10d5a9053d0111bb547ea09abe5e102355d06
