@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Fri, 18 Sep 2020 00:04:06 -0000
-Message-Id: <160436094565.22617.4063307131197420173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
+Date: Fri, 18 Sep 2020 00:21:34 -0000
+Message-Id: <160436094573.22617.8430681806271222598@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net
+user: jfern
+repo: pub/scm/linux/kernel/git/jfern/linux
 changes:
-  - ref: refs/heads/master
-    old: 0dfdbc7440870007818277dc02d20d4794178a4f
-    new: ce000c61b0bf96506ad4a537f3218a716b6fadcd
+  - ref: refs/tags/sched/coresched/clone-interface
+    old: 0000000000000000000000000000000000000000
+    new: 62caaf6fca02f59720617339125d686fca7710b1
