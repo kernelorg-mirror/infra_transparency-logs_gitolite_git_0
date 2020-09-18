@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 18 Sep 2020 17:14:02 -0000
-Message-Id: <160436095852.22617.2228569900042632166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 18 Sep 2020 17:15:15 -0000
+Message-Id: <160436095863.22617.6486909074282996769@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/for-next
-    old: be3edcacc4d7c56cf05560d3c3ac499ef8175893
-    new: 6879742885baa13cd95225298c669c736af052f8
+  - ref: refs/heads/arm-p2v-v2
+    old: 4f4b3e7c87aae2657ee2d1eabb5c036e24cbc9f3
+    new: 9199e55a6a1c66d2889f3b840ca1ada9989996f2
