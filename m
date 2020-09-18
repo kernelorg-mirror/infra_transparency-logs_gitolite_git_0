@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Fri, 18 Sep 2020 10:33:38 -0000
-Message-Id: <160436095096.22617.2098984768885658644@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Fri, 18 Sep 2020 10:34:19 -0000
+Message-Id: <160436095103.22617.3680752729609320179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/notes/signatures/tar
-    old: 76620d2f5697b81b5aeeab7aaf09a8e2ccd5e76e
-    new: da4aec2840dfff1c91760d511f9303e9b7c06eaf
+  - ref: refs/heads/fix_invalid_context_at_stop_endpoint
+    old: 9483b48fd7167358d76d86d48790df4301ec7b43
+    new: b3e1df6058f3cc73b5de35d42e2d3a5e8992d4ed
