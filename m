@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Fri, 18 Sep 2020 12:33:18 -0000
-Message-Id: <160436095310.22617.8127576656369161795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 18 Sep 2020 12:33:42 -0000
+Message-Id: <160436095319.22617.1448436860784464024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/wip/jgg-for-next
-    old: b5de0c60cc30c2a3513c7188c73f3f29acc29234
-    new: d677f424c78cf2ae42e97127fa1a4077476da781
+  - ref: refs/tags/clk-renesas-for-v5.10-tag2
+    old: 0000000000000000000000000000000000000000
+    new: 66488515eb6221d33ccb20327b032c77cb8de43d
+  - ref: refs/tags/renesas-pinctrl-for-v5.10-tag1
+    old: 0000000000000000000000000000000000000000
+    new: 5ee7f3752bfe9b0525391dc1a0a4d37efd1e1edb
