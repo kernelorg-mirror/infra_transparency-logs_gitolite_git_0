@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Fri, 18 Sep 2020 15:46:08 -0000
-Message-Id: <160436095663.22617.14602318521957745240@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 18 Sep 2020 15:49:18 -0000
+Message-Id: <160436095674.22617.16666268557062808436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/core
-    old: ba328f82613260a098de7b4aff58743cd8733507
-    new: b34e9b0de3c4117e70f09ae354d763cc4dd85bdf
-  - ref: refs/heads/next
-    old: 33608550bc45be88d5dc056837b3de02eade0be7
-    new: 5e11a44ddcc2f4b6312a1bc777ff80cf10fae007
+  - ref: refs/heads/pm
+    old: d64e6906d188f0ba6a4f82b3f42e0bd0598183fa
+    new: e8dc676e2a35e753fc46664968963f22e6e8af4a
+  - ref: refs/tags/pm-5.9-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 9ff349cb950392eca4c512da3b503a9ad348fd4f
