@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/phy/linux-phy
-Date: Fri, 18 Sep 2020 05:23:32 -0000
-Message-Id: <160436094703.22617.12211229050846438475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/website
+Date: Fri, 18 Sep 2020 05:30:33 -0000
+Message-Id: <160436094711.22617.9140450121537136969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/phy/linux-phy
+user: mtk
+repo: pub/scm/docs/man-pages/website
 changes:
-  - ref: refs/heads/next
-    old: 885c4f4d6cf448f6e64f407c48d8cfbecef3fb14
-    new: 6fd428f7806000d4be141f2ab4b08e2c5e998f05
+  - ref: refs/heads/master
+    old: c69b5bffe01af4f18217eb11c12f838141911305
+    new: 7146a540ffda537b9b80130ecf3041ff33cbb37e
+  - ref: refs/tags/v2020-09-18
+    old: 0000000000000000000000000000000000000000
+    new: cae494123399cdab7db153abeab8f7e06e2840ad
