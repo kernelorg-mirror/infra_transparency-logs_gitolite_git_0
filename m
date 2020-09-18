@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Fri, 18 Sep 2020 20:44:09 -0000
-Message-Id: <160436096216.22617.7368625196969681809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 18 Sep 2020 20:51:42 -0000
+Message-Id: <160436096223.22617.16667787059374565173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/to-build
-    old: 13493fb9fa365a693d6fff190e4637717e0ada74
-    new: 0e682eafe0c8136b33dd418c949196e79c6cbf86
+  - ref: refs/heads/master
+    old: 1d39cd8cf75f79d082ee97f5fd2a6286bcc692c1
+    new: 0e4be9e57e8cb8f2130280c26a2d6de9c06a8500
