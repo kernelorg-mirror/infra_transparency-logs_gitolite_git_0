@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Sat, 19 Sep 2020 00:06:04 -0000
-Message-Id: <160436096777.22617.16900715468345961927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sat, 19 Sep 2020 00:07:22 -0000
+Message-Id: <160436096788.22617.5774872559543776828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/meta/cgit
-    old: c7052685ab5c6b84134237de554ba58b9ceaeebd
-    new: 0e351517c5d34f584ed1ce6f7e162981dc463a1a
+  - ref: refs/heads/regset.followup
+    old: 46e761ed108857a653622348418acac8e24eea09
+    new: dabb494eeae74990884d8c6c8d491697553b8521
