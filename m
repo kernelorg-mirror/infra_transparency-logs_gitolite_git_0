@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Sat, 19 Sep 2020 01:40:41 -0000
-Message-Id: <160436096885.22617.13523073789148887849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Sat, 19 Sep 2020 01:32:47 -0000
+Message-Id: <160436096896.22617.12708513768106832695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
+  - ref: refs/heads/kprobes
+    old: 0000000000000000000000000000000000000000
+    new: 8ef564f2173b4e018933c90b59e0f7ea7afdf8c2
   - ref: refs/heads/master
-    old: 9df25a6a7eece02a0d22ab551d8d9d6f5bc1a24b
-    new: e1ea04e1c6413d207363950c7a3695f1d8acaea3
+    old: 0000000000000000000000000000000000000000
+    new: e4830909824636a83d2165d579a3c2dd9fd990fa
+  - ref: refs/heads/numa
+    old: 0000000000000000000000000000000000000000
+    new: 6b16d0b7567521feee323194be96a2ef965bcbbf
