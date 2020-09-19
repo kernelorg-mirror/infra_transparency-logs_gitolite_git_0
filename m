@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kabel/linux
-Date: Sat, 19 Sep 2020 22:16:03 -0000
-Message-Id: <160436097258.22617.11863458098853029527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Sat, 19 Sep 2020 22:45:19 -0000
+Message-Id: <160436097268.22617.17578292707539149616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kabel
-repo: pub/scm/linux/kernel/git/kabel/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/leds-cleanup-for-pavel
-    old: 720978321c974a07b1448f8fa6fdcd8961354303
-    new: a107c898861a48ac9d9a96fc83df4d74326516f3
+  - ref: refs/heads/seen
+    old: 31fe5509b48aabe4d24d0ea67f47837408752b11
+    new: 66685ff3f8dd0b3f5c848faa693e322204655f81
