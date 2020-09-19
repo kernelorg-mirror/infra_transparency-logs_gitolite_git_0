@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kabel/linux
-Date: Sat, 19 Sep 2020 17:52:42 -0000
-Message-Id: <160436097166.22617.12455787543112679418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Sat, 19 Sep 2020 17:58:13 -0000
+Message-Id: <160436097174.22617.7462833986390335835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kabel
-repo: pub/scm/linux/kernel/git/kabel/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/leds-cleanup-for-pavel
-    old: 0a5bf9ce3a8c157ffa3fb1c8094f4721f59e4a9f
-    new: 720978321c974a07b1448f8fa6fdcd8961354303
+  - ref: refs/heads/arm-p2v-v2
+    old: 5811c2a3a22e544b9eba057102585bc8ed441d2d
+    new: 3795b64ef5dd9e8c68bef0b4d3ee225875294e41
