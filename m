@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
-Date: Mon, 21 Sep 2020 19:07:07 -0000
-Message-Id: <160436100285.22617.6830375994569788456@gitolite.kernel.org>
+Date: Mon, 21 Sep 2020 19:19:12 -0000
+Message-Id: <160436100297.22617.11117145641603205856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jarkko
 repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
   - ref: refs/heads/master
-    old: 7a0c6f4aa8c806d459e622930b761aca05e8d60e
-    new: ef5bfd48c1c20c6c7489c88da722e3efda97cd96
+    old: ef5bfd48c1c20c6c7489c88da722e3efda97cd96
+    new: ca89daf3d1f5a48a6bdcdc5024e24c83bd6f0703
