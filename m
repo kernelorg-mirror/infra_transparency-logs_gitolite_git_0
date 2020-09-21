@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Mon, 21 Sep 2020 23:51:18 -0000
-Message-Id: <160436100883.22617.7561247914537764090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/qcom/linux
+Date: Mon, 21 Sep 2020 23:57:19 -0000
+Message-Id: <160436100894.22617.16841085013829062932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: andersson
+repo: pub/scm/linux/kernel/git/qcom/linux
 changes:
-  - ref: refs/heads/master
-    old: c5a2a132a38619d24d6d115c66cc277594b4fe01
-    new: 18cd9b00fffe416f8c17990519dd80f05b312617
+  - ref: refs/tags/qcom-arm64-fixes-for-5.9
+    old: 0000000000000000000000000000000000000000
+    new: 6f22676d4b360f1706586471a56389900723427a
