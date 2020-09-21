@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Mon, 21 Sep 2020 19:41:55 -0000
-Message-Id: <160436100355.22617.8302461646186887812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 21 Sep 2020 19:48:52 -0000
+Message-Id: <160436100366.22617.6346345919827147831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/asoc-5.9
-    old: 244ac15de75ca62ed7a09c7291b67aeead9e12ac
-    new: 501ef013390b774e8e61000a78d1d640d6c3411d
+  - ref: refs/heads/master
+    old: beaeb4f39bc31d5a5eb6d05465a86af4fe147732
+    new: 98477740630f270aecf648f1d6a9dbc6027d4ff1
