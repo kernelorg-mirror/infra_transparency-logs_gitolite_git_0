@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 21 Sep 2020 11:34:13 -0000
-Message-Id: <160436098461.22617.7005929760036245511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/quota/quota-tools
+Date: Mon, 21 Sep 2020 11:38:53 -0000
+Message-Id: <160436098469.22617.16015519876316998719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: jack
+repo: pub/scm/utils/quota/quota-tools
 changes:
   - ref: refs/heads/master
-    old: 39d16258a1860dda5e2be1cda9de2ca011496381
-    new: c8baef03c6fbc71fd54fe3ca329764bbbb1a7cf3
+    old: 16b60cb9e315ed0e859dba6bea0f206d674d519f
+    new: 4aac5400dfd61416ffe7ff912f32061854e57e45
