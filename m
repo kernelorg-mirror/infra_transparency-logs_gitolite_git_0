@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Mon, 21 Sep 2020 11:29:00 -0000
-Message-Id: <160436098439.22617.17051834351701540746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
+Date: Mon, 21 Sep 2020 11:29:46 -0000
+Message-Id: <160436098446.22617.1531118915996208351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-devel
 changes:
-  - ref: refs/tags/for_autotest
-    old: 738d119586ac3f66cbda326730d1884a044b45eb
-    new: 08c261690eeb18c97fb3a0e3a92a4eeb8e77582f
-  - ref: refs/tags/for_autotest_next
-    old: 738d119586ac3f66cbda326730d1884a044b45eb
-    new: 08c261690eeb18c97fb3a0e3a92a4eeb8e77582f
-  - ref: refs/tags/for_upstream
-    old: 738d119586ac3f66cbda326730d1884a044b45eb
-    new: 08c261690eeb18c97fb3a0e3a92a4eeb8e77582f
+  - ref: refs/heads/master
+    old: 0e18e7dc77dfb309580d17e6cbf8cab058e252e4
+    new: 2724ddd250d74902144976fcdd62844bf586c0ab
