@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Mon, 21 Sep 2020 18:54:12 -0000
-Message-Id: <160436100219.22617.7887897336454004627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 21 Sep 2020 18:58:21 -0000
+Message-Id: <160436100234.22617.6551760248328350175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/testing
-    old: 5dcb612d7af8233f3ac6e814e77822521a418e6f
-    new: ee9efa6a2fef924c811eadea5d772c1b83f5fadd
+  - ref: refs/heads/master
+    old: c65cd4eb74b6373d0926a41d16adcae7f976f18d
+    new: 32a141d548246c63cf1625853983a82275918e5d
+  - ref: refs/merge-requests/107/merge
+    old: a16442513662f6c5147e01f5d1c380ff7e96429d
+    new: 1aa3ca9369405397f626fe776413fea0b6ef0e61
