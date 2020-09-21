@@ -1,34 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 21 Sep 2020 10:41:34 -0000
-Message-Id: <160436098402.22617.6860825282068322093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 21 Sep 2020 10:46:58 -0000
+Message-Id: <160436098409.22617.12357957681892795931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: bot-stable-queue
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/for-greg/4.14-12
-    old: d4ced69b0711ad2222190ff8cf77e0f135e747a4
-    new: 8bf5f102ffa38f1f26303f618830abb78e0eec74
-  - ref: refs/heads/for-greg/4.19-12
-    old: da828eec7b10b2ed7180c1a6eb3ae267a1cc023a
-    new: f696a9f29cadaa3c921cd8501975ad877cd2f167
-  - ref: refs/heads/for-greg/4.4-12
-    old: 079a4f7c661e8af9a249606576155698ff2eb34d
-    new: 4b1ed5dd8553ef838bea4a7b143495551239db38
-  - ref: refs/heads/for-greg/4.9-12
-    old: b55ae24ef3917df8b94c3f926a88d3ea1f2b03b7
-    new: 5c3db613441878ff96859e52c8069c4a98c3fb3b
-  - ref: refs/heads/for-greg/5.4-12
-    old: 29fa655ba17e926d3fb7feb2f0c0ad3bbe96c530
-    new: 4a173ef9b261634c845802bd41d4a87f4095dca6
-  - ref: refs/heads/for-greg/5.7-12
-    old: 13f901c534719e7e3c811a06d649bb2092b26783
-    new: 884a92ff240282e4904e7609d1cc56338fad9c2a
-  - ref: refs/heads/for-greg/5.8-12
-    old: 0000000000000000000000000000000000000000
-    new: e0e12009625e0126afbc78b6d9015f5789850adc
+  - ref: refs/heads/queue/4.14
+    old: e2391eeba9a54e1894b565ae1e007eb92a79d2d0
+    new: 48183e48e29496660ade84744bbb1bb229d3e52e
+  - ref: refs/heads/queue/4.19
+    old: d20266ad7f67da4e4f2ac0ee3dc87e074688e380
+    new: 1858bcdf40b6f9da3530ab332bc76d5f0adfc25d
+  - ref: refs/heads/queue/4.4
+    old: 753a2b628a72795170d32ed7120a4382e2e98b80
+    new: c7aea554c02d56709d55be2e440e9371ea68ffce
+  - ref: refs/heads/queue/4.9
+    old: 8aa8debc0c2437da2d46b5db69302f5a7178ff4c
+    new: fd5c66ebd568b74bfa9dfd15e90dbdadf0c910fb
+  - ref: refs/heads/queue/5.4
+    old: 43c14d04b9f1bc5ba2107f7d1a1d7b89df01c6fe
+    new: 600a5732c3364b0281e3f5aab38bec82312e055d
+  - ref: refs/heads/queue/5.8
+    old: 4b9db4daa50cfdf14c57eeb4e0ffca0088b9a6e7
+    new: c6014f834fbfb330da26c77cc80bfa3d085b4439
