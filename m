@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Mon, 21 Sep 2020 13:43:20 -0000
-Message-Id: <160436099008.22617.1175900827846557148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 21 Sep 2020 13:59:02 -0000
+Message-Id: <160436099015.22617.16487027924982692984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: b0d4e6d812630baf2e8b99b597f9cd8141dd040c
-    new: eabd1f4fd750d22ecec89c6ed04acd8a6803a761
+  - ref: refs/heads/arm-p2v-v2
+    old: b797db7e2d4413304b80773c502de1360e3e7915
+    new: a7a15078a2b04692296e6475c0cd29b49691638e
