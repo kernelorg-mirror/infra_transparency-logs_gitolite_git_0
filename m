@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Mon, 21 Sep 2020 13:38:15 -0000
-Message-Id: <160436099002.22617.11314498595880337134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Mon, 21 Sep 2020 13:43:20 -0000
+Message-Id: <160436099008.22617.1175900827846557148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/heads/misc-next
-    old: 708d9e3e76a589d5362b063f01d1d1c58c0e4184
-    new: a4efc296c0520963aac09a1374e338e14a03e211
+  - ref: refs/heads/master
+    old: b0d4e6d812630baf2e8b99b597f9cd8141dd040c
+    new: eabd1f4fd750d22ecec89c6ed04acd8a6803a761
