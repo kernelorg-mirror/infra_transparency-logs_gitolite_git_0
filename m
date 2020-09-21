@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Mon, 21 Sep 2020 15:48:49 -0000
-Message-Id: <160436099331.22617.8420578575414101586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 21 Sep 2020 15:49:07 -0000
+Message-Id: <160436099339.22617.17892742419479294703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: ba4f184e126b751d1bffad5897f263108befc780
-    new: a31128384dfd9ca11f15ef4ea73df25e394846d1
+  - ref: refs/heads/sunxi/for-next
+    old: 5bcae6ef32b0526a693bfdf01f60330f5fbbdeb3
+    new: b9ee7997d4cc3216006ac8945286584997c2afaf
+  - ref: refs/heads/sunxi/drivers-for-5.10
+    old: 0000000000000000000000000000000000000000
+    new: 1893a2d5264e2004722afecfcea1859f38b3ed82
