@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Mon, 21 Sep 2020 14:12:38 -0000
-Message-Id: <160436099055.22617.2742181373390082880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 21 Sep 2020 14:13:42 -0000
+Message-Id: <160436099069.22617.3254536036457391894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/fscache-iter
-    old: 7591b432837ec8742983d3873c89250b204bfba4
-    new: dd7e47b3480ac6157247778eb11c325fcb1d628b
-  - ref: refs/remotes/linus/master
-    old: 10b82d5176488acee2820e5a2cf0f2ec5c3488b6
-    new: ba4f184e126b751d1bffad5897f263108befc780
+  - ref: refs/heads/bleeding-edge
+    old: 2d7c5a63b9f71d3722461a699730b0ccfd408fd6
+    new: 24a16b940f0be5f822951a86ba0db8664f6d0677
+  - ref: refs/heads/linux-next
+    old: 2d7c5a63b9f71d3722461a699730b0ccfd408fd6
+    new: 24a16b940f0be5f822951a86ba0db8664f6d0677
+  - ref: refs/heads/testing
+    old: 2d7c5a63b9f71d3722461a699730b0ccfd408fd6
+    new: 24a16b940f0be5f822951a86ba0db8664f6d0677
