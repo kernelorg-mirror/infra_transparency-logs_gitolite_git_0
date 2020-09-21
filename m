@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 21 Sep 2020 15:52:01 -0000
-Message-Id: <160436099389.22617.13492382192274967616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 21 Sep 2020 15:52:25 -0000
+Message-Id: <160436099396.22617.9964232343423963387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/tags/sunxi-clk-for-5.10-1
-    old: 0000000000000000000000000000000000000000
-    new: 4e0bf31701720cfe23acf61ae0e8fa9c3074e246
+  - ref: refs/heads/linux-4.4.y
+    old: 29cb01cf281fdf5df5e8fd3e57339676b55a6f83
+    new: a4b8873468970b11a7030171a8668655849e7392
