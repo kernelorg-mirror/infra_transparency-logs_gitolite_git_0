@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
-Date: Mon, 21 Sep 2020 15:46:04 -0000
-Message-Id: <160436099293.22617.12288335369014027746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 21 Sep 2020 15:46:16 -0000
+Message-Id: <160436099303.22617.3291384919604297103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mani
-repo: pub/scm/linux/kernel/git/mani/mhi
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/mhi-next
-    old: ebbc5eba7beb9c260e4277f8e44c7f17fa45d5f4
-    new: efe19067fb72b6ac2f22d7bf3ec4d5b441ef74d8
+  - ref: refs/heads/master
+    old: af41b4f13128d598dc6290fc5ed998a970ce0ae7
+    new: 166479ae417ed59b1a328975fffbd3ed5f907360
