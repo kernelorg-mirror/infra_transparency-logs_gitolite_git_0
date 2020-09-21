@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 21 Sep 2020 13:59:02 -0000
-Message-Id: <160436099015.22617.16487027924982692984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 21 Sep 2020 14:01:01 -0000
+Message-Id: <160436099021.22617.12913342069208507170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/arm-p2v-v2
-    old: b797db7e2d4413304b80773c502de1360e3e7915
-    new: a7a15078a2b04692296e6475c0cd29b49691638e
+  - ref: refs/heads/master-pending
+    old: 39b494a1585d1a05f9eaa1b27fef2228e77ddef6
+    new: 1c0a0793414d985c5b228b041b6fba4277fcfcb9
+  - ref: refs/heads/pending
+    old: af748db3d1a4a02cfb5b70715604c5561a710cc6
+    new: 731ec1e652945593f3a63095247d364d9920b073
