@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mani/linux-actions
-Date: Tue, 22 Sep 2020 08:24:25 -0000
-Message-Id: <160436101537.22617.3336136852205566418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 22 Sep 2020 08:37:29 -0000
+Message-Id: <160436101548.22617.15659749754479502031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mani
-repo: pub/scm/linux/kernel/git/mani/linux-actions
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/actions-bindings-for-v5.10
-    old: 0000000000000000000000000000000000000000
-    new: 3a195e86e453af37ad0aecc8af328f32f8309177
+  - ref: refs/heads/usb-testing
+    old: 2b4534185b61048bf4443d926a1b5ea91a29025b
+    new: 183fba0ab1f90df01836408e52eb9fb63ee753d8
