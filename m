@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Tue, 22 Sep 2020 22:44:18 -0000
-Message-Id: <160436102484.22617.325640065964951756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Tue, 22 Sep 2020 22:46:46 -0000
+Message-Id: <160436102495.22617.591492592576048311@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/pending-fixes
-    old: f073d41c2dcf78960f246a0a47e5f8154cb28c45
-    new: 5849c6655ec33bd5902f0c6231d334b614053a3b
+  - ref: refs/heads/for-next
+    old: 9e054b13b2f747868c28539b3eb28256e237755f
+    new: f5449e74802c1112dea984aec8af7a33c4516af1
