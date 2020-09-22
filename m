@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mani/linux-actions
-Date: Tue, 22 Sep 2020 07:31:25 -0000
-Message-Id: <160436101269.22617.17529102482425964843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 22 Sep 2020 07:33:14 -0000
+Message-Id: <160436101280.22617.609013191031657470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mani
-repo: pub/scm/linux/kernel/git/mani/linux-actions
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/actions-bindings-5.10
-    old: 0000000000000000000000000000000000000000
-    new: 9c47f7074e88c62bbb7ec27920b56e3d40bccd11
+  - ref: refs/heads/master
+    old: 100e4aaaeaa65b02dd6b9427637fe438bab73807
+    new: 50270e97ed548d6fed8692ed89c7d819e9ffdeb0
