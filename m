@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/fscrypt/fscrypt
-Date: Tue, 22 Sep 2020 13:50:22 -0000
-Message-Id: <160436101972.22617.1973741187618037166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Tue, 22 Sep 2020 13:53:45 -0000
+Message-Id: <160436101983.22617.7921067316822604436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/fs/fscrypt/fscrypt
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
   - ref: refs/heads/master
-    old: 4cbbe7b8f3da64273ce8f741150fcd049c45ab48
-    new: 0c6a113b2446e7d4c6b8222fe63518dc2e01e8c1
+    old: 2e2b9daee5eacf80ed4652d3af2729021f94143a
+    new: 5c60a539b9513ff383e4cc4f6ec5938d680606e8
