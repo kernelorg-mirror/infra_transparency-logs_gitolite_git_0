@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
-Date: Tue, 22 Sep 2020 12:27:11 -0000
-Message-Id: <160436101899.22617.16636515791165939903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Tue, 22 Sep 2020 12:35:14 -0000
+Message-Id: <160436101906.22617.17942325028649807165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/utils/i2c-tools/i2c-tools
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: 9cba52b9626413307b994af44695b8a9c0e058be
-    new: 202054c8bc23492dcec50c30f3d981c584ddaa91
+  - ref: refs/heads/fixes-togreg
+    old: 888f7cdc893a67d556187b12f40c9e9710ec1c99
+    new: fdb29f4de1374483291232ae7515e5e7bb464762
