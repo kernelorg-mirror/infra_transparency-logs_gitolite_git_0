@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 22 Sep 2020 09:11:10 -0000
-Message-Id: <160436101613.22617.16968265609595681206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Tue, 22 Sep 2020 09:20:53 -0000
+Message-Id: <160436101623.22617.10452792601002854866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
+  - ref: refs/heads/for-5.9/upstream-fixes
+    old: 5bf2f2f331ad812c9b7eea6e14a3ea328acbffc0
+    new: 2c3468893779480f90b4a7a8e3df0ade0c4b7a75
   - ref: refs/heads/for-next
-    old: 9a7a16a83f7ac4d96e55dc318c405fd319de2938
-    new: bc421f7da477103250ecab17d600055849edcf3d
+    old: 48c97aaf3c30128300ea384249d2d4323a4dc461
+    new: c0cd156ef061782227ab1f9c3100a294de37c6d3
