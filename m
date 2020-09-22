@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 22 Sep 2020 15:17:24 -0000
-Message-Id: <160436102118.22617.8617801946015568371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Tue, 22 Sep 2020 15:28:00 -0000
+Message-Id: <160436102127.22617.9819349793793319619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 8f8bf00b1c00b37ef5c32a642e5c3e0a364182b6
-    new: c413c3102703a453c1312ce2160c6b7ffd55403e
-  - ref: refs/heads/master
-    old: 930717be5fceab886ee2d434510b5e2cdc0ffe15
-    new: 7b36998abe5a001eecb6f59234ccb9f4ef1822d6
+  - ref: refs/heads/android-3.18-preview
+    old: 5e374da01d1f0395255eaaa97ac81d339329becb
+    new: 39697a285e597d4cdad5e3d9b65d1e0dd734f5b6
