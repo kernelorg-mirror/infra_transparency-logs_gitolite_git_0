@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 22 Sep 2020 01:12:14 -0000
-Message-Id: <160436101070.22617.1213835988133847563@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Tue, 22 Sep 2020 02:41:24 -0000
+Message-Id: <160436101080.22617.5520311921896861594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 11004ed5c0bbdc44372dacaae58a3d0ddf92a531
-    new: fd264ce96c382bc2e36eb1f49ac45c5980650244
+  - ref: refs/tags/mlx5-updates-2020-09-21
+    old: 0000000000000000000000000000000000000000
+    new: 1b075f4570ed80cc7cdfe72ed76ba6acdf52691d
