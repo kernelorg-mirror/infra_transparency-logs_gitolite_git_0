@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Tue, 22 Sep 2020 00:17:16 -0000
-Message-Id: <160436100975.22617.8469096723357816760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Tue, 22 Sep 2020 00:18:10 -0000
+Message-Id: <160436100982.22617.10059228956748667698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: c5a2a132a38619d24d6d115c66cc277594b4fe01
-    new: 92ec804f3dbf0d986f8e10850bfff14f316d7aaf
+  - ref: refs/tags/mlx5-fixes-2020-09-18
+    old: 703796116778e4b8b2d560c586a61f15c8c6f5fe
+    new: 618ca18d9985a9bc093157d735ddaeb000465cb4
