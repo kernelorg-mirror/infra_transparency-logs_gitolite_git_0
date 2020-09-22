@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Tue, 22 Sep 2020 15:28:00 -0000
-Message-Id: <160436102127.22617.9819349793793319619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
+Date: Tue, 22 Sep 2020 15:40:44 -0000
+Message-Id: <160436102136.22617.12520022472305005102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: daniel.lezcano
+repo: pub/scm/linux/kernel/git/thermal/linux
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 5e374da01d1f0395255eaaa97ac81d339329becb
-    new: 39697a285e597d4cdad5e3d9b65d1e0dd734f5b6
+  - ref: refs/heads/testing
+    old: 5ac73ab98ed6b071a229a5c96188820a74310a25
+    new: 95753b5e10b19d24caf3c61dcfb3a0655ffe4f0f
