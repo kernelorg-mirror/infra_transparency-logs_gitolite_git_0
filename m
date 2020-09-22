@@ -1,34 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 22 Sep 2020 21:58:13 -0000
-Message-Id: <160436102411.22617.14708833669157721071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 22 Sep 2020 22:12:25 -0000
+Message-Id: <160436102418.22617.17199554438013150331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/rcu/next
-    old: ec179933e2502ebd3cbc31eac42a64d00e0e9c07
-    new: b94e6291a208cee2e8496eabff0b09982d102521
-  - ref: refs/tags/core_urgent_for_v5.9_rc6
-    old: 0000000000000000000000000000000000000000
-    new: 9d6c74f9244d7ee1559744261860e973a4b3c47f
-  - ref: refs/tags/efi-urgent-for-v5.9-rc5
-    old: 0000000000000000000000000000000000000000
-    new: deb3d5600f44159dc5e01ab0aec635b8c2f4b6ae
-  - ref: refs/tags/locking_urgent_for_v5.9_rc6
-    old: 0000000000000000000000000000000000000000
-    new: cf4f190c7ba894a3bbd33d3db340798dad6e3c0c
-  - ref: refs/tags/objtool_urgent_for_v5.9_rc6
-    old: 0000000000000000000000000000000000000000
-    new: c4468f5d82a860902462f52406cf8d3445cec21c
-  - ref: refs/tags/v5.9-rc6
-    old: 0000000000000000000000000000000000000000
-    new: df38e3687160a8a22016c8e41b481de779945364
-  - ref: refs/tags/x86_urgent_for_v5.9_rc6
-    old: 0000000000000000000000000000000000000000
-    new: 13d71dc65d5999c9074eaefc9b2b2f2912e1ca2d
+  - ref: refs/heads/for-next
+    old: 1e4a6deee43aead6e9b9c270492926382f8f3c48
+    new: 06d012031f1e84f6d15d6c1201db9a794d7e8cb1
+  - ref: refs/heads/v5.10-armsoc/dts64
+    old: 9caff35d7eba8e15c996c694a282fd38b2ea345e
+    new: f1ec83f880dbeaceb10d33c40c47aa1769b787e8
