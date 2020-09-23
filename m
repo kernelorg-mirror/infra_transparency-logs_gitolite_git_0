@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Wed, 23 Sep 2020 21:53:06 -0000
-Message-Id: <160436104530.22617.14244762824018672871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 23 Sep 2020 21:54:01 -0000
+Message-Id: <160436104541.22617.15695350869025253457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/kunit-fixes
-    old: 21a6d1780d5bbfca0ce9b8104ca6233502fcbf86
-    new: 67e2fae3b767fd4444f3f161f6420d0d0338a10d
+  - ref: refs/heads/master
+    old: 805c6d3c19210c90c109107d189744e960eae025
+    new: c9c9e6a49f8998e9334507378c08cc16cb3ec0e5
