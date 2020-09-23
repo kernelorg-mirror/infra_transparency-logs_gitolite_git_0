@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 23 Sep 2020 07:22:25 -0000
-Message-Id: <160436103154.22617.16833199030167353931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Wed, 23 Sep 2020 07:27:36 -0000
+Message-Id: <160436103164.22617.5216249882024085213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/perf/inject-speedup-v2
-    old: 0000000000000000000000000000000000000000
-    new: 24f04c6a14e5c2921c54d88a917c96a3d6f37025
+  - ref: refs/heads/master
+    old: b95e796027ced64886f6c6375f754770e4f74949
+    new: c92e9c98f1bf37d0b07ba7eb714a1825184f0863
