@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Wed, 23 Sep 2020 15:29:49 -0000
-Message-Id: <160436103989.22617.18118877516223907744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 23 Sep 2020 15:37:02 -0000
+Message-Id: <160436103997.22617.2974082706838896111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/stm32-next
-    old: 32e3e02068c2551c032b6d826c5c0da820c49191
-    new: ce7e87f61ae713dbe5b10192b9efa9446f89b695
+  - ref: refs/heads/misc-next
+    old: 28314eb24e6cb8124d1e5da2ef2ccb90ec44cc06
+    new: 09c4d27ac71d847fdc5a030a7d860610039d5332
