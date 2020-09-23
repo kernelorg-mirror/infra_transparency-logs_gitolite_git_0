@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 23 Sep 2020 11:53:52 -0000
-Message-Id: <160436103628.22617.16900014678261980275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Wed, 23 Sep 2020 11:56:46 -0000
+Message-Id: <160436103635.22617.7094636342799694859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/rxrpc-rxgk
-    old: 8c0726f9071f990c4c7c31729715763bb659d105
-    new: 4c2aaa3323f47044a1eeb6d176cfac9ae09d825e
+  - ref: refs/heads/queue-next
+    old: 78b82e5e9c9c9dbc3a98dab6302fb23f41ab1c3c
+    new: f69d44b054e3225f9d2968a5f1a64d0d56305bce
