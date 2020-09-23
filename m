@@ -1,19 +1,88 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 23 Sep 2020 16:50:01 -0000
-Message-Id: <160436104153.22617.4543480409306236995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 23 Sep 2020 17:11:36 -0000
+Message-Id: <160436104160.22617.17964838646927178938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-5.10/block
-    old: 0385971754f0aa0507ecd7f0a0f4a48781906eda
-    new: 1fb1a2ad75e33e646d33e42b9ed17d879d472859
-  - ref: refs/heads/for-next
-    old: f0daeea90a5ffbfa38c0fbbf6ccbc67cb34d711e
-    new: 687b971cbabbafb9c0ad36f8a30e1f452448e96e
+  - ref: refs/tags/block-5.8-2020-07-17
+    old: 0000000000000000000000000000000000000000
+    new: 758c5f13e5675f78df7fef7a5aec16592ac779ee
+  - ref: refs/tags/block-5.8-2020-07-30
+    old: 0000000000000000000000000000000000000000
+    new: b71ce9f202a3949dea1e51c5690596680dc214b1
+  - ref: refs/tags/block-5.9-2020-08-14
+    old: 0000000000000000000000000000000000000000
+    new: e9a90fef31b578c908deb689c5f71620907bab40
+  - ref: refs/tags/block-5.9-2020-08-28
+    old: 0000000000000000000000000000000000000000
+    new: 1545d35e0e2f9add5e2cef7e9c09b07a4568de8f
+  - ref: refs/tags/block-5.9-2020-09-04
+    old: 0000000000000000000000000000000000000000
+    new: 7ebb51a08527ac2de68f01f83217cc36d330cd8a
+  - ref: refs/tags/block-5.9-2020-09-11
+    old: 0000000000000000000000000000000000000000
+    new: 6ef104734c17db93b57e719b4b494ab09dd66b10
+  - ref: refs/tags/block-5.9-2020-09-22
+    old: 0000000000000000000000000000000000000000
+    new: c9775a4d436540a73c576bb34b8e3fd4bfde2e3f
+  - ref: refs/tags/for-5.9/block-20200802
+    old: 0000000000000000000000000000000000000000
+    new: 8b74334aa6ee94f71e731f91dfbf02cd8de259f0
+  - ref: refs/tags/for-5.9/block-merge-20200804
+    old: 0000000000000000000000000000000000000000
+    new: 7740c94dfb5509822a09c220d3c33916caeeb8f9
+  - ref: refs/tags/for-5.9/dm-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: e5206b5aef48369bc2f61663f32f1a51931e0399
+  - ref: refs/tags/for-5.9/drivers-20200803
+    old: 0000000000000000000000000000000000000000
+    new: f29b741f776f5896b6833151d3e8b29a707bec13
+  - ref: refs/tags/for-5.9/io_uring-20200802
+    old: 0000000000000000000000000000000000000000
+    new: 8a0a91dde44964db6263f3f79e3acce63c753840
+  - ref: refs/tags/io_uring-5.8-2020-07-12
+    old: 0000000000000000000000000000000000000000
+    new: 7b87cdf614a403682c1e01aa5458e5d7242defb5
+  - ref: refs/tags/io_uring-5.8-2020-07-17
+    old: 0000000000000000000000000000000000000000
+    new: dae3cfbe307db95659987abb61c5e416352212e7
+  - ref: refs/tags/io_uring-5.8-2020-07-24
+    old: 0000000000000000000000000000000000000000
+    new: b2ac4e3ee24d8ceba2639f8d4e1c8e19da91249c
+  - ref: refs/tags/io_uring-5.8-2020-07-30
+    old: 0000000000000000000000000000000000000000
+    new: d5acfbe4cda6a968f74ab14b6195b642af08e4f5
+  - ref: refs/tags/io_uring-5.9-2020-08-14
+    old: 0000000000000000000000000000000000000000
+    new: 15111ae1a1d04d5e2e6e7ec3b496eb5bfc5c03a2
+  - ref: refs/tags/io_uring-5.9-2020-08-15
+    old: 0000000000000000000000000000000000000000
+    new: 0c74781fdcca82efe0ed68fe9dee4338a9560ffe
+  - ref: refs/tags/io_uring-5.9-2020-08-21
+    old: 0000000000000000000000000000000000000000
+    new: 2e3ffee3e5b927d30e42aec08f532cba213a4fdd
+  - ref: refs/tags/io_uring-5.9-2020-08-23
+    old: 0000000000000000000000000000000000000000
+    new: a461d70b69b0e1d03d0912196b8e6ee6d6a82273
+  - ref: refs/tags/io_uring-5.9-2020-08-28
+    old: 0000000000000000000000000000000000000000
+    new: 598a6bcb6d70ce536c6739a83b5063c4b426b5b9
+  - ref: refs/tags/io_uring-5.9-2020-09-04
+    old: 0000000000000000000000000000000000000000
+    new: 4bfe983848306ecb92d4fa2a56b4b207aef2bcbb
+  - ref: refs/tags/io_uring-5.9-2020-09-06
+    old: 0000000000000000000000000000000000000000
+    new: fa746ff20bfb297a65c5e1f959df922e35794312
+  - ref: refs/tags/io_uring-5.9-2020-09-22
+    old: 0000000000000000000000000000000000000000
+    new: bfb6a10482ce0249b0da2c4507d8b858e5e0a2e1
+  - ref: refs/tags/libata-5.9-2020-09-04
+    old: 0000000000000000000000000000000000000000
+    new: d06c317333a7c9dfbae70e9aaaed3ca036df3155
