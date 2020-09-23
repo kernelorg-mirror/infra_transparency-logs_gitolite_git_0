@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Wed, 23 Sep 2020 16:07:29 -0000
-Message-Id: <160436104032.22617.16877044341136745834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Wed, 23 Sep 2020 16:21:48 -0000
+Message-Id: <160436104039.22617.18139787220610206363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/regulator-5.9
-    old: 59ae97a7a9e1499c2070e29841d1c4be4ae2994a
-    new: fbb5a79d2fe7b01c6424fbbc04368373b1672d61
+  - ref: refs/heads/next
+    old: f69237e1e954b469175de4af8487c303d36c5467
+    new: 84b785532887acc21ce439f2ff6fe6c532a2bc98
