@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Wed, 23 Sep 2020 11:11:09 -0000
-Message-Id: <160436103543.22617.3225026240123474768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 23 Sep 2020 11:26:13 -0000
+Message-Id: <160436103550.22617.5124635882258946693@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/for-5.9/upstream-fixes
-    old: 4a6a4c966ccf38b2d74c05bb7c7dd3b94dbb3c30
-    new: ca43ab1e54c0898a6e1b40d99ffd7f57c5c42257
-  - ref: refs/heads/for-next
-    old: fe6f6c38ed1d3636b261d2e53651c8a09c57d85e
-    new: 753c47f17e2a1955e55e8edbd150c876194921c0
+  - ref: refs/heads/rxrpc-rxgk
+    old: 4fe060a4a78621213baa0b436816a3b600b99b6f
+    new: 8c0726f9071f990c4c7c31729715763bb659d105
+  - ref: refs/remotes/linus/master
+    old: 98477740630f270aecf648f1d6a9dbc6027d4ff1
+    new: 805c6d3c19210c90c109107d189744e960eae025
