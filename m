@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Wed, 23 Sep 2020 00:50:42 -0000
-Message-Id: <160436102633.22617.11684911920654544300@gitolite.kernel.org>
+Date: Wed, 23 Sep 2020 00:50:45 -0000
+Message-Id: <160436102644.22617.497726283607805570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mkp
 repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/tags/mkp-scsi-fixes
-    old: c380a896ab8a21470fa68748e0efab7f0cb917e9
-    new: c58706cb90a18d20e176e1a1fc504b8e5c08725e
+  - ref: refs/heads/5.9/scsi-fixes
+    old: 6c5dee18756b4721ac8518c69b22ee8ac0c9c442
+    new: 149415586243bd0ea729760fb6dd7b3c50601871
