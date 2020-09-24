@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Thu, 24 Sep 2020 07:08:36 -0000
-Message-Id: <160436105020.22617.3578807930033941152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Thu, 24 Sep 2020 07:18:31 -0000
+Message-Id: <160436105030.22617.11695417615067474714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/main
-    old: faa76fc10bc5819899d6bc78535d212acaccbd6a
-    new: ce9e1f25a7de457734d0fb314224c99102e7ebbe
+  - ref: refs/heads/for-next
+    old: 5e36666518db60be6526acbdc1c47be13c376517
+    new: 1f2bd2271a105767046e02ecabd39a608270a4c6
