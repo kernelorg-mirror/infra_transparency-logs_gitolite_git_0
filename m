@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 24 Sep 2020 21:48:11 -0000
-Message-Id: <160436106504.22617.5051808170450299270@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 24 Sep 2020 21:50:02 -0000
+Message-Id: <160436106510.22617.7070510061604659269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/dm-5.10
-    old: dd29d4b556979dae3cb6460d019c36073af7a3fc
-    new: 73c19dde386fe00d69f470b655feb907f73b2f0d
+  - ref: refs/heads/io_uring-5.9
+    old: 4eb8dded6b82e184c09bb963bea0335fa3f30b55
+    new: 30c29e86e32a8d5574e71d7502c4e5bd9779e09c
