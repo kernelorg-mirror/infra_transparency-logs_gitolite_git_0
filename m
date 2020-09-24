@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 24 Sep 2020 17:29:05 -0000
-Message-Id: <160436106229.22617.3892820749909850649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 24 Sep 2020 17:29:25 -0000
+Message-Id: <160436106240.22617.18093662968775615259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 4c07ae0ad493b7b2d3dd3e53870e594f136ce8a5
-    new: 648139b5c4291d5de1fbbf00a08e63d76026a097
+  - ref: refs/heads/1GbE
+    old: 8698fb64cc77bf103ab582970965ae851f5f4d72
+    new: 92465620e2348c33293eba028d1785e50ce0a922
