@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Thu, 24 Sep 2020 23:36:36 -0000
-Message-Id: <160436106720.22617.12920971992534767887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 24 Sep 2020 23:37:18 -0000
+Message-Id: <160436106727.22617.14761722953582654543@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/f2fs-pending
-    old: 4a8a0683cd4ca9189605301e9fbcecce42671614
-    new: 0e597f35429de28cde70b0ad16411dd7ef9fa657
+  - ref: refs/heads/rcu/test
+    old: bab80ff3729fa2e807607199805103c8aefd1f9c
+    new: 516c2f87d0d1204a9ea1b36298283f74056a7eab
