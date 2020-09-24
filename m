@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Thu, 24 Sep 2020 15:58:38 -0000
-Message-Id: <160436106117.22617.1675984900453461844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Thu, 24 Sep 2020 16:09:38 -0000
+Message-Id: <160436106125.22617.15338541646937087561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/at24/for-current
-    old: 45df80d7605c25055a85fbc5a8446c81c6c0ca24
-    new: ba4f184e126b751d1bffad5897f263108befc780
+  - ref: refs/heads/master
+    old: 7c7ab580db49cc7befe5f4b91bb1920cd6b07575
+    new: d30a7d54e8481acbb5cc42016c817e598c3d697b
