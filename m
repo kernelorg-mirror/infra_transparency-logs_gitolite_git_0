@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gclement/mvebu
-Date: Thu, 24 Sep 2020 11:07:10 -0000
-Message-Id: <160436105315.22617.7078429423978650651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 24 Sep 2020 11:08:09 -0000
+Message-Id: <160436105328.22617.17817473994897234951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gclement
-repo: pub/scm/linux/kernel/git/gclement/mvebu
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/mvebu-arm-5.10-1
-    old: 0000000000000000000000000000000000000000
-    new: 05dac6ab07b9a37ee76321889c994778e373e482
+  - ref: refs/heads/master
+    old: 2e7e669c2e1105f5fc73d824067f5f06a6714e6c
+    new: 8f53215faa7abca5af8e45b99c1f550b33e6ad4c
