@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
-Date: Thu, 24 Sep 2020 23:09:29 -0000
-Message-Id: <160436106591.22617.8341992817028140441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-stable
+Date: Thu, 24 Sep 2020 23:10:09 -0000
+Message-Id: <160436106598.22617.5565297743158710489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/iwamatsu/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: 0f39fac94abcd00dd408b745660058fde5b3fabc
-    new: 715285d8f9ebb84a74cff8f918f3c372e7efa0bd
+  - ref: refs/heads/linux-4.4.y
+    old: f17c881e4c8899900a5a77e87fb064158d32b05c
+    new: c83e2ad6b8b614ffd95170effbaeea9dbe8ab45d
