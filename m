@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-stable
-Date: Fri, 25 Sep 2020 09:55:11 -0000
-Message-Id: <160436107412.22617.2222286913014855424@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/website
+Date: Fri, 25 Sep 2020 10:02:44 -0000
+Message-Id: <160436107419.22617.13417138935335975885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/iwamatsu/linux-stable
+user: mtk
+repo: pub/scm/docs/man-pages/website
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 8c176e77f8399cbd28bded6a0bd02f75567b54a2
-    new: 241a9224205165babcfada77174533ac18d1bd23
+  - ref: refs/heads/master
+    old: f4dad29d4de9e33aa75a0f5c878d5735bafeb521
+    new: 3982555d985b078652e873e997b5703247f3c871
