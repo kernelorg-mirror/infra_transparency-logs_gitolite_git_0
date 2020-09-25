@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nmenon/linux
-Date: Fri, 25 Sep 2020 12:01:37 -0000
-Message-Id: <160436107609.22617.7572164735444015976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 25 Sep 2020 12:21:26 -0000
+Message-Id: <160436107616.22617.479053868382525151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nmenon
-repo: pub/scm/linux/kernel/git/nmenon/linux
+user: peterz
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/ti-k3-dts-next
-    old: a2178b83ae8f61b2a9fae2aa9a4d4ed2511690a4
-    new: 197bbae9ed8b45aa5c6cacddbcacc3d67e53de3a
-  - ref: refs/heads/ti-k3-next
-    old: b70ea6510fe922b96a1331f02092d0befcba83f7
-    new: 278901327ca6c3c9ed767ec01801af0aab58e758
+  - ref: refs/heads/perf/core
+    old: 221bfce5ebbdf72ff08b3bf2510ae81058ee568b
+    new: a3b1e8451d3fd54fe0df661c2c4f983932b3c0bc
