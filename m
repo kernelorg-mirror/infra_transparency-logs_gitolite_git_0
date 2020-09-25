@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Fri, 25 Sep 2020 11:14:46 -0000
-Message-Id: <160436107481.22617.3738508031905628090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 25 Sep 2020 11:15:35 -0000
+Message-Id: <160436107488.22617.444426592377852552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-5.9/upstream-fixes
-    old: ca43ab1e54c0898a6e1b40d99ffd7f57c5c42257
-    new: d9216d753b2b1406b801243b12aaf00a5ce5b861
-  - ref: refs/heads/for-next
-    old: 753c47f17e2a1955e55e8edbd150c876194921c0
-    new: 12a91574bea919e3a553f06d3ca1faa9dde8a447
+  - ref: refs/heads/bleeding-edge
+    old: c6fdc99d71f335046a3cf4014097576e9907b94b
+    new: 38495a3b12fd3657b0cf552b91b839ed12699a52
+  - ref: refs/heads/linux-next
+    old: a31d518ec48107762495760932218e57b2038289
+    new: c36c636fc57e145bfc38224dfd5b6ecbf446baea
+  - ref: refs/heads/testing
+    old: a31d518ec48107762495760932218e57b2038289
+    new: c36c636fc57e145bfc38224dfd5b6ecbf446baea
