@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Fri, 25 Sep 2020 20:56:48 -0000
-Message-Id: <160436108953.22617.3829260345452568243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/toke/linux
+Date: Fri, 25 Sep 2020 21:02:05 -0000
+Message-Id: <160436108961.22617.9447900932609025413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: toke
+repo: pub/scm/linux/kernel/git/toke/linux
 changes:
-  - ref: refs/heads/seen
-    old: 88c377ed664fa8d5963abdce6ee4284be9ec34fa
-    new: db317b9684557b944cbb3f34b7a7794d3e91238b
+  - ref: refs/heads/bpf-freplace-multi-attach-alt-09
+    old: 251df91f16a5cb9500358abd3a124b179118f961
+    new: 1196251e9bb2d66543b188f2e985e0876eb31346
