@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Fri, 25 Sep 2020 20:31:04 -0000
-Message-Id: <160436108886.22617.742023303840408926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Fri, 25 Sep 2020 20:34:09 -0000
+Message-Id: <160436108893.22617.13480544646754830634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/linux-rolling-lts
-    old: 0000000000000000000000000000000000000000
-    new: 940352df5e00fc2517b5c53057bb76fba920c1b0
+  - ref: refs/heads/master
+    old: bc8befe6f950264f2f4f6cbe267a3e934a15e26b
+    new: 7806f6561cd51de382f7628e7f4ecef4568d88da
