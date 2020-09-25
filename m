@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 25 Sep 2020 22:28:19 -0000
-Message-Id: <160436109057.22617.9611410050719013102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Fri, 25 Sep 2020 22:30:26 -0000
+Message-Id: <160436109068.22617.16886365636752046873@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/queue
-    old: 4bb05f30483fd21ea5413eaf1182768f251cf625
-    new: 8a0eda195bff0e494deadd0b2795b914a74c2650
+  - ref: refs/heads/linux-rolling-lts
+    old: 940352df5e00fc2517b5c53057bb76fba920c1b0
+    new: fa9463ae7a971a19bd62653b4d36dfb353ba77ed
