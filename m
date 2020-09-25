@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Fri, 25 Sep 2020 00:15:22 -0000
-Message-Id: <160436106848.22617.18287728933408456284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
+Date: Fri, 25 Sep 2020 00:16:49 -0000
+Message-Id: <160436106858.22617.12107543454473729773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: aegl
+repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
-  - ref: refs/heads/seen
-    old: b91786725038bc31c019eadd335fe1e348301c03
-    new: 8080e20248bf1dd62b462f93bf59d1df5bdb0e1b
+  - ref: refs/heads/mce_copyin_v2
+    old: 0000000000000000000000000000000000000000
+    new: 522593a52156739dfebfd3101d337f432b46220e
