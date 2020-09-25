@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Fri, 25 Sep 2020 14:39:54 -0000
-Message-Id: <160436108362.22617.2112189616654784589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Fri, 25 Sep 2020 14:40:13 -0000
+Message-Id: <160436108368.22617.16280295787663708154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/100GbE
-    old: 405f4084b5b2e314d479c69f27536cda7889bd44
-    new: f6a07271bb1535d9549380461437cc48d9e19958
+  - ref: refs/tags/wireless-drivers-2020-09-25
+    old: 0000000000000000000000000000000000000000
+    new: 086c82f382cb445b1975060354f2b92a78f300d5
