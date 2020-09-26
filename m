@@ -1,16 +1,91 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sat, 26 Sep 2020 17:08:22 -0000
-Message-Id: <160436109973.22617.11616669885447695831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
+Date: Sat, 26 Sep 2020 17:27:12 -0000
+Message-Id: <160436109980.22617.13393412218264750524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: olof
+repo: pub/scm/linux/kernel/git/soc/soc
 changes:
-  - ref: refs/heads/urezki-pcount.2020.09.26a
-    old: f4f2f1c41dd3d2f6b7ca8189f683b43c62296735
-    new: e9bed2a1239b017d78cec5de66adce0560f6d077
+  - ref: refs/heads/arm/dt
+    old: 5f37a0d90360b97d5c01f8570a177ef36428f6f4
+    new: fffde96eb0b5c6371677e1fb74cd76b7245f0686
+  - ref: refs/heads/arm/fixes
+    old: a4da411e41892628f35aa180a78b7b0f8f1e3038
+    new: f1466cdd82f486252787048ad50b2c6695dc70e6
+  - ref: refs/heads/for-next
+    old: 97b66548a7cc65391270e82d54727371318720b4
+    new: 1234c48249e709ce81f2fe4c3475038d8459c16a
+  - ref: refs/heads/amlogic/dt
+    old: 0000000000000000000000000000000000000000
+    new: 8bcbcdb7293cc24eb7b24b67ef2b29b3a45a49e0
+  - ref: refs/heads/amlogic/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 63fafc5a046b1e21756de691b48f0c70c25e1426
+  - ref: refs/heads/at91/dt
+    old: 0000000000000000000000000000000000000000
+    new: 860b6d803f3d5feab4b67d500b060168a77f9a04
+  - ref: refs/heads/hisi/dt
+    old: 0000000000000000000000000000000000000000
+    new: 3328c656663f59382879992419859d73f359ac59
+  - ref: refs/heads/hisi/dt64
+    old: 0000000000000000000000000000000000000000
+    new: a665b2c1d28403e385054447cc319095527bedde
+  - ref: refs/heads/imx/dt
+    old: 0000000000000000000000000000000000000000
+    new: 05b0852ec99d45cc95d8f587561239a9095c2949
+  - ref: refs/heads/imx/dt-bindings
+    old: 0000000000000000000000000000000000000000
+    new: 8e5910d2dc391b9e8e3e5831b3524f32c419ef18
+  - ref: refs/heads/imx/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 912a6e2ef6dd895929e910e1c4025a0f34b743b6
+  - ref: refs/heads/mediatek/dt
+    old: 0000000000000000000000000000000000000000
+    new: 36f0a5fc5284838c544218666c63ee8cfa46a9c3
+  - ref: refs/heads/mediatek/dt64
+    old: 0000000000000000000000000000000000000000
+    new: f866c471542e6dddca2ab971a85ebc54fd3713a4
+  - ref: refs/heads/qualcomm/dt64
+    old: 0000000000000000000000000000000000000000
+    new: bac12f2569d1e2378d8de59eefbaa1d0ef5101dc
+  - ref: refs/heads/renesas/dt-bindings
+    old: 0000000000000000000000000000000000000000
+    new: b08892556b3f19d95d356b33692247de8303fe05
+  - ref: refs/heads/renesas/dt2
+    old: 0000000000000000000000000000000000000000
+    new: c91dfc9818df5f43c10c727f1cecaebdb5e2fa92
+  - ref: refs/heads/rockchip/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 30a9a8c16865d37bfc0f1859a398ba1b24eec569
+  - ref: refs/heads/samsung/dt2
+    old: 0000000000000000000000000000000000000000
+    new: 6995a4c46331e39646e1bbe4418acf5cf00ef536
+  - ref: refs/heads/samsung/dt64-2
+    old: 0000000000000000000000000000000000000000
+    new: fceeb3f69e5d04353758b03d94da4bec99ffaff9
+  - ref: refs/heads/socfpga/dt
+    old: 0000000000000000000000000000000000000000
+    new: 6e043c658e7917200e6251d1fa67b64c332f0531
+  - ref: refs/heads/sparx5/dt
+    old: 0000000000000000000000000000000000000000
+    new: 5df50128050d01d300f28d9bca4dd89d6d24de3d
+  - ref: refs/heads/stm32/dt
+    old: 0000000000000000000000000000000000000000
+    new: 71593c519f162b5f54bafed085cdddc7a883894d
+  - ref: refs/heads/tegra/dt-bindings
+    old: 0000000000000000000000000000000000000000
+    new: 2312c291f6ac340af88eee0867fdfdfa2299ffc3
+  - ref: refs/heads/tegra/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 639448912ba17a9af9e759efbab37d36c6e29dea
+  - ref: refs/heads/ti-k3/dt
+    old: 0000000000000000000000000000000000000000
+    new: 66db854b1f62dbee48ec7373f149fa30e4b3dd4e
+  - ref: refs/heads/ux500/dt
+    old: 0000000000000000000000000000000000000000
+    new: 78efa6a766eb38282351208031e29289afe9f570
