@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sat, 26 Sep 2020 00:20:50 -0000
-Message-Id: <160436109314.22617.6384800133564560752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Sat, 26 Sep 2020 00:54:52 -0000
+Message-Id: <160436109325.22617.10814022267306317563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/master
-    old: b4f434839e3e269fbd23606a90c1c0cf86039a08
-    new: 6fba737a9320758f076aa7c2eaddd3764d643e5c
+  - ref: refs/heads/for-5.9/upstream-fixes
+    old: d9216d753b2b1406b801243b12aaf00a5ce5b861
+    new: 505f394fa239cecb76d916aa858f87ed7ea7fde4
+  - ref: refs/heads/for-next
+    old: 12a91574bea919e3a553f06d3ca1faa9dde8a447
+    new: 5fcdafd39b50c513309585e8de31cbcddf53ef72
