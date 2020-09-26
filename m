@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 26 Sep 2020 15:17:54 -0000
-Message-Id: <160436109603.22617.13085239523995346980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 26 Sep 2020 15:34:58 -0000
+Message-Id: <160436109610.22617.17210486203964449386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: 48e3fa3b8ec0627f7b7b273913d2b78d13cfdc94
-    new: 4da4ed0215e9b5e47efd3f81f62add87a754ce79
+  - ref: refs/heads/urezki-pcount.2020.09.26a
+    old: 0000000000000000000000000000000000000000
+    new: f4f2f1c41dd3d2f6b7ca8189f683b43c62296735
