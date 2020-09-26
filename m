@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 26 Sep 2020 16:23:50 -0000
-Message-Id: <160436109905.22617.7287790945218545540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Sat, 26 Sep 2020 16:25:01 -0000
+Message-Id: <160436109913.22617.9069859823314348069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: 4da4ed0215e9b5e47efd3f81f62add87a754ce79
-    new: 48f2c6a776fb1eacae2ff93837728443e570d56f
+  - ref: refs/heads/mediatek-cmdq
+    old: ae488effe6326750dc014dd525856d1ba000e3be
+    new: 0cfbfa7082dc5df3b4a97b745c6d34b1dae73bd7
