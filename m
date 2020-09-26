@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Sat, 26 Sep 2020 08:56:45 -0000
-Message-Id: <160436109449.22617.5288745020683095994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Sat, 26 Sep 2020 08:57:12 -0000
+Message-Id: <160436109456.22617.4406048493248330897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gor
-repo: pub/scm/linux/kernel/git/s390/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/tags/s390-5.9-7
-    old: 0000000000000000000000000000000000000000
-    new: 0d333f2eca17d434dbef050987ee659fae0d11ff
+  - ref: refs/heads/urgent
+    old: 336af6a4686d885a067ecea8c3c3dd129ba4fc75
+    new: 1c362628a1de61ac711ad4e629cb6d75cafc2c11
