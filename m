@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Sat, 26 Sep 2020 16:02:52 -0000
-Message-Id: <160436109706.22617.3355930070130667519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sat, 26 Sep 2020 16:03:35 -0000
+Message-Id: <160436109717.22617.14991247911766028388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/notes/signatures/tar
-    old: fbbeb9d853bbfb4a7614ecb9423a6419ddf30ea7
-    new: c94c4947938f80d884619134b5da621ab1be9941
+  - ref: refs/tags/scsi-fixes
+    old: 858da953a12323d89e42b984b2cb98dca2a587cc
+    new: ce1e38aef30517dc675f7a2f857622d887bff64c
