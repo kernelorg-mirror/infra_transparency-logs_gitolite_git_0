@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Sat, 26 Sep 2020 22:20:01 -0000
-Message-Id: <160436110144.22617.11218398797145919832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Sat, 26 Sep 2020 23:01:11 -0000
+Message-Id: <160436110151.22617.16173148198450564914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-korg-remail
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/locking/urgent
-    old: 405fa8ac89e7aaa87282df659e525992f2639e76
-    new: 1550f0378f8e8fba36724b41c538d9dcdb46ca52
+  - ref: refs/heads/mediatek-cmdq
+    old: d0f281aabeafe9413cb0ce243d9981935fcfa079
+    new: f7beb7ddc0755be61412b2f8b52547f0102926d9
