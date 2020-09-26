@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sat, 26 Sep 2020 21:27:27 -0000
-Message-Id: <160436110104.22617.12904110165719685666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/rbootd
+Date: Sat, 26 Sep 2020 21:31:39 -0000
+Message-Id: <160436110114.22617.5928859730495006981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: deller
+repo: pub/scm/linux/kernel/git/deller/rbootd
 changes:
-  - ref: refs/heads/master
-    old: 435be28b0789b3aa679a993f47d5e480f291e604
-    new: 090bc03bc9387b135307dae69a3242173d86de8d
+  - ref: refs/heads/systemd-devel
+    old: 0000000000000000000000000000000000000000
+    new: 298adb8b838e05191c41dd31c724e5980eeb873a
