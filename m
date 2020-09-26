@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Sat, 26 Sep 2020 20:03:39 -0000
-Message-Id: <160436110047.22617.10423799022965568674@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Sat, 26 Sep 2020 20:07:46 -0000
+Message-Id: <160436110053.22617.11071480011104118293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/soc/soc
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/ti-k3/dt
-    old: 66db854b1f62dbee48ec7373f149fa30e4b3dd4e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/f2fs-pending
+    old: 0e597f35429de28cde70b0ad16411dd7ef9fa657
+    new: ef0aef33fd94e5ff247e78ce250faab02b656906
