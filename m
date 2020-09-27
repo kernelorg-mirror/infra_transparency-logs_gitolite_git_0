@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
-Date: Sun, 27 Sep 2020 09:02:32 -0000
-Message-Id: <160436110224.22617.14273201136017191856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mips/linux
+Date: Sun, 27 Sep 2020 09:05:13 -0000
+Message-Id: <160436110231.22617.6172055932965740716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/devel
+user: tsbogend
+repo: pub/scm/linux/kernel/git/mips/linux
 changes:
-  - ref: refs/heads/softirq
-    old: 001a5858df7312f5ed4e6c50bd4e4be0e3774aa8
-    new: d3551db71bcef667ae6c485c9ebd782cb9aa0b74
+  - ref: refs/heads/mips-next
+    old: 063a9966ee1555db2375fa21339199578974b725
+    new: ef923a76c398157a74ec52bd3c81fb77bcdc7cdd
