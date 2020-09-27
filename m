@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sun, 27 Sep 2020 02:55:26 -0000
-Message-Id: <160436110202.22617.2758567903743864601@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
+Date: Sun, 27 Sep 2020 03:38:43 -0000
+Message-Id: <160436110209.22617.13635058669771146425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: mani
+repo: pub/scm/linux/kernel/git/mani/mhi
 changes:
-  - ref: refs/heads/for-next
-    old: 3f7c1b5b31ec2b315b8bee9e0db52c2b963f13da
-    new: e62cd5eb88e68ec85c60c0ca67068e1900257601
-  - ref: refs/heads/work.misc
-    old: a7c9df0446d295daee68bb16c9b3746f3d21b1ef
-    new: f2d077ff1b5c17008cff5dc27e7356a694e55462
+  - ref: refs/heads/mhi-next
+    old: efe19067fb72b6ac2f22d7bf3ec4d5b441ef74d8
+    new: 9646782b1ce0ab71738ef1a6f7bd051469ad7bf0
