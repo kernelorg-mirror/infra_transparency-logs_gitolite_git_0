@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Sun, 27 Sep 2020 21:19:38 -0000
-Message-Id: <160436110542.22617.4914974177149698609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 27 Sep 2020 21:38:47 -0000
+Message-Id: <160436110553.22617.4756739312891310183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/mcp25xxfd-individual
-    old: 9f5823ee25573ceeec4e456e3800c30583810d57
-    new: 699368524f8f6fb74aa91b85b8a6f7752cf3c6e7
+  - ref: refs/heads/master
+    old: 16bc1d5432ebd8e50e480eb300fd2b84afa28286
+    new: a1b8638ba1320e6684aa98233c15255eb803fac7
+  - ref: refs/tags/v5.9-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 050e12cdf1da07b944898cf2e27472c3e8d1d185
