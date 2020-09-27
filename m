@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Sun, 27 Sep 2020 00:44:42 -0000
-Message-Id: <160436110172.22617.8762268276715257093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Sun, 27 Sep 2020 00:49:57 -0000
+Message-Id: <160436110182.22617.13639783271921608505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/seen
-    old: 71174ef26aeb81a99b4f3cacf2ce7c6e53e44b0b
-    new: f87c15f570a9614f5446a3dd73be956569c6650b
+  - ref: refs/heads/mediatek-cmdq
+    old: f7beb7ddc0755be61412b2f8b52547f0102926d9
+    new: 94bdc430ae82399ea727fc8e5ff853c7f180a422
