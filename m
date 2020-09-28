@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Mon, 28 Sep 2020 16:52:35 -0000
-Message-Id: <160436111988.22617.16285268953096546722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Mon, 28 Sep 2020 16:53:47 -0000
+Message-Id: <160436111998.22617.13741808139608457954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
 changes:
-  - ref: refs/heads/for-linus/kspp
-    old: 22e05690453409c96585845983fcabc6fb5eeae1
-    new: e1ea50331eaed753dfbc68e1263228c581cd6a10
+  - ref: refs/heads/trusted-fix
+    old: 0000000000000000000000000000000000000000
+    new: e0ac3655acfcd9a33ba092a741751316261b201f
