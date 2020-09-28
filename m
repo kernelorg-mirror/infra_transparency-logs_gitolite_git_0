@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 28 Sep 2020 14:59:50 -0000
-Message-Id: <160436111757.22617.12658379008956878902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Mon, 28 Sep 2020 14:59:40 -0000
+Message-Id: <160436111765.22617.6054847406261204494@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: mraynal
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/heads/renesas/sdhi/tap_en
-    old: 0000000000000000000000000000000000000000
-    new: 815f4af35a36ed1c774562f5471f4c47b100d3cb
+  - ref: refs/heads/nand/next
+    old: 3d0489c87b9ae6093459539cad99c10a29f1c49d
+    new: f831fb545b530ae86d2384cf0d2dc564929a0da3
