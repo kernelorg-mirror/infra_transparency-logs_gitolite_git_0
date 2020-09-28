@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Mon, 28 Sep 2020 18:40:01 -0000
-Message-Id: <160436112200.22617.18232798884471743488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
+Date: Mon, 28 Sep 2020 18:40:32 -0000
+Message-Id: <160436112211.22617.17663042015868333645@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: martineau
+repo: pub/scm/linux/kernel/git/martineau/linux
 changes:
-  - ref: refs/heads/for-curr
-    old: f4d51dffc6c01a9e94650d95ce0104964f8ae822
-    new: b18b6a1d2b82eb8a2e415e4b1fb1be9027353a5d
+  - ref: refs/heads/kbuild-mptcp-enabled
+    old: 57da6f0185b3f2e1f98fb8bc5c72a30b6d3732e7
+    new: a7c93ebd54147b5050ca48bac658e7ab6ce18387
