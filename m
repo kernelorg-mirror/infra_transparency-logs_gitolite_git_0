@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Mon, 28 Sep 2020 18:40:47 -0000
-Message-Id: <160436112223.22617.13887492132909161226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 28 Sep 2020 18:42:56 -0000
+Message-Id: <160436112230.22617.17665888125566037444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martineau
-repo: pub/scm/linux/kernel/git/martineau/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/kbuild-mptcp
-    old: 531346f5a4531ca65fade2ec1d4c5beea97e5864
-    new: adce5a6feef5e0811b10aa73d4c5abf64c513975
+  - ref: refs/tags/perf-tools-tests-v5.10-2020-09-28
+    old: 0000000000000000000000000000000000000000
+    new: 90ac9f5da96cbbe42574e97a8a21eba779da147a
