@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
-Date: Mon, 28 Sep 2020 16:23:50 -0000
-Message-Id: <160436111928.22617.117310743241100554@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 28 Sep 2020 16:25:24 -0000
+Message-Id: <160436111934.22617.13335614003003912698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gustavoars
-repo: pub/scm/linux/kernel/git/gustavoars/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/testing/fam1-fddi
-    old: 0000000000000000000000000000000000000000
-    new: ce71a10ee8f3bc7ead17c4a4333d6a57455bde2b
+  - ref: refs/heads/master
+    old: a1b8638ba1320e6684aa98233c15255eb803fac7
+    new: a4d63c3732f1a0c91abcf5b7f32b4ef7dcd82025
