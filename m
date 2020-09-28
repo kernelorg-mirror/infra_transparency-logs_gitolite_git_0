@@ -1,19 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 28 Sep 2020 11:30:50 -0000
-Message-Id: <160436111253.22617.14938238177638737898@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 28 Sep 2020 11:32:35 -0000
+Message-Id: <160436111261.22617.8534219646987200167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: bot-stable-queue
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/sunxi/dt-for-5.10
-    old: 96820e359e25c7a61c4c8b994745aaa9d9db6a5e
-    new: 2bd5298af55cfd725f13ff853adcee4d117532cd
-  - ref: refs/heads/sunxi/for-next
-    old: b9ee7997d4cc3216006ac8945286584997c2afaf
-    new: a016897163844465d1e60db96ed4b78333740009
+  - ref: refs/heads/queue/4.14
+    old: 6b9a6fbe66467d884cd7412ba31d29498dca18b5
+    new: 6a7da417b794b9776283aaea1eac445d92ace89b
+  - ref: refs/heads/queue/4.19
+    old: 3e5324f5a221d1e38921c813b8907af92f183e40
+    new: 87c93ea85623c85a29a3bd18fca039fe59461f6f
+  - ref: refs/heads/queue/4.4
+    old: b067cb92c28bf512be770e9eefd4d58a85599da0
+    new: 41caeb00c2fcd5b41322c7ae946f454c81a66263
+  - ref: refs/heads/queue/4.9
+    old: b5bf0a3e38fe01c67aeaab11d874302312ccfac4
+    new: a1e8365d1b041b8203239b05b07e4e8b5c6e1c2b
+  - ref: refs/heads/queue/5.4
+    old: f0968246fb4becc0097bc16000c688352ddff171
+    new: ce41c944ebfcb0f221bc9566fcf0f9cc789bd8d8
+  - ref: refs/heads/queue/5.8
+    old: 999554164a1e45858348bdf1c439883de2a3fe9d
+    new: d18c028cbd8f9b1aab47628b68b506930380c09d
