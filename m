@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Mon, 28 Sep 2020 13:08:43 -0000
-Message-Id: <160436111477.22617.9238457250994017281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
+Date: Mon, 28 Sep 2020 13:09:42 -0000
+Message-Id: <160436111487.22617.3265004349302553299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/patches
 changes:
   - ref: refs/heads/master
-    old: 21439b652b90600eaf0c4d8e15cb96b3bdb95212
-    new: f5bec330e3010450daeb5cb6a94a4a7c54afa306
+    old: da8e19abe98d4e2e9c16e1eb508dd059c440bf0a
+    new: 42e4dab3dbfbf82344ceacacdc039d79feca67a5
