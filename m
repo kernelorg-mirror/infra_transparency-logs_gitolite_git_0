@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 28 Sep 2020 08:42:29 -0000
-Message-Id: <160436111045.22617.12114828031533221792@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 28 Sep 2020 08:49:05 -0000
+Message-Id: <160436111056.22617.4027341948134881089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/scmi_mhu_dt_changes
-    old: 5dbd45159212f5012f4e1723f0a2771f24aaf86d
-    new: b91a79317c4dbcd36edab73038e4ad7166786cfa
+  - ref: refs/heads/for-next
+    old: 352e04291115af2a74c271e0cd3643a632af6b7a
+    new: 50c5feeea0af99a4401fd54fd72bec1333a496ca
+  - ref: refs/heads/for-v5.10
+    old: 352e04291115af2a74c271e0cd3643a632af6b7a
+    new: 50c5feeea0af99a4401fd54fd72bec1333a496ca
+  - ref: refs/heads/master
+    old: 8249fa45a1bcd9c9b7f7dc28d736ca4099f786a7
+    new: 59e0f7c1de77e871c3df8d7a1881abc01fa4b2a2
