@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Mon, 28 Sep 2020 08:55:50 -0000
-Message-Id: <160436111077.22617.749941999240696885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hyperv/linux
+Date: Mon, 28 Sep 2020 09:09:46 -0000
+Message-Id: <160436111086.22617.3861860225072486046@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: wei.liu
+repo: pub/scm/linux/kernel/git/hyperv/linux
 changes:
-  - ref: refs/heads/ia64/rm-discontig
-    old: 0000000000000000000000000000000000000000
-    new: 48b8fc18ec8b258fa20e52983cfecae87f7d6f4c
+  - ref: refs/heads/hyperv-next
+    old: 49971e6bad2da980686368baa34039907f62b516
+    new: 1f3aed01473c41c9f896fbf4c30d330655e8aa7c
