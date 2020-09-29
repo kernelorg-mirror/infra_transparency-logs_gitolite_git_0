@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 29 Sep 2020 11:45:06 -0000
-Message-Id: <160436114060.22617.7061617907191416550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 29 Sep 2020 11:49:42 -0000
+Message-Id: <160436114068.22617.13578314207199404396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/arm64/set_fs-removal
-    old: 6262ef9abc6a1b756eb63f3a5ed7bcd45500dd21
-    new: 036ce5c5319291cd29bd006dcc3bf6e8e91dfa38
+  - ref: refs/heads/master
+    old: c9e6c5abc9dad1d96f8d954ce4af0136d2e14722
+    new: c37e8cfb04f04627867f7cc90f654f7b133f4582
