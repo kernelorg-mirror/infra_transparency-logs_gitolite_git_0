@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 29 Sep 2020 14:28:32 -0000
-Message-Id: <160436114297.22617.10858324341363853890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Tue, 29 Sep 2020 14:30:24 -0000
+Message-Id: <160436114305.22617.2813516207476836994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: f0a043791d0e5cb31a1f0980703eea53ccca259f
-    new: 78ef55ba27c378ac3e6106230e18472fc48e6851
+  - ref: refs/heads/android-3.18-preview
+    old: baf19299fd4b48b6544fddac63fccd61c918262e
+    new: ea11576dc0c130f65b947f339c67ee55145a38da
