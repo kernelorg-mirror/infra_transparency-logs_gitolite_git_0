@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 29 Sep 2020 08:51:32 -0000
-Message-Id: <160436113610.22617.10415326748716211769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tsbogend/linux
+Date: Tue, 29 Sep 2020 08:53:41 -0000
+Message-Id: <160436113619.22617.16749888348664668815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: tsbogend
+repo: pub/scm/linux/kernel/git/tsbogend/linux
 changes:
-  - ref: refs/tags/devfreq-next-for-5.10
+  - ref: refs/remotes/tsbogend/wip
     old: 0000000000000000000000000000000000000000
-    new: f2fca0bd900f09fab4fcd136e0c040dbb7075450
+    new: a4e97284a609bfac30ee037c7909d2ee0f5016b9
