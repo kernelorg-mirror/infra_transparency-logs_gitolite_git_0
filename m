@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 29 Sep 2020 08:36:31 -0000
-Message-Id: <160436113550.22617.9898789566646145564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 29 Sep 2020 08:36:04 -0000
+Message-Id: <160436113562.22617.5368329880857033765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/v5.9-rc7
+  - ref: refs/heads/master
+    old: f8b20191f24161e79aeb695302842dc81c9d5f3b
+    new: fe46e8d68d91ce3494f900f0bbe16038f9fe799f
+  - ref: refs/tags/ath-202009290832
     old: 0000000000000000000000000000000000000000
-    new: 050e12cdf1da07b944898cf2e27472c3e8d1d185
+    new: fe46e8d68d91ce3494f900f0bbe16038f9fe799f
