@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 29 Sep 2020 10:43:26 -0000
-Message-Id: <160436113899.22617.16221238482250662190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 29 Sep 2020 10:44:23 -0000
+Message-Id: <160436113910.22617.14020917156249137346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/devfreq-testing-sysfs2
-    old: dfe0172e75d3560de6035da9514391a3e7b6cc2e
-    new: eb291911a911d6d493ae9769f2d01616b4f3c8d6
+  - ref: refs/heads/master
+    old: ab35743a0f42e94a58f3365177ca1e2eab38b3e1
+    new: a625b32e2c716723a28a49702a02c78274dd3bb6
