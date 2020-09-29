@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Tue, 29 Sep 2020 10:51:51 -0000
-Message-Id: <160436113946.22617.17866585825109971551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 29 Sep 2020 10:57:04 -0000
+Message-Id: <160436113956.22617.12099559028948960384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/usb-next
-    old: 6cf87e5edd9944e1d3b6efd966ea401effc304ee
-    new: 031f9664f8f9356cee662335bc56c93d16e75665
+  - ref: refs/heads/tty-testing
+    old: 988d0763361bb65690d60e2bc53a6b72777040c3
+    new: 58e49346672f738cf6eeb62009a5b0ae194374c4
