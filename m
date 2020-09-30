@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Wed, 30 Sep 2020 13:44:59 -0000
-Message-Id: <160436116194.22617.5627262179219714741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Wed, 30 Sep 2020 13:56:08 -0000
+Message-Id: <160436116203.22617.16506746875481512542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mraynal
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/nand/next
-    old: 796a2a4b6ba8658abcd6662b82ab03584f45175e
-    new: a1fb4e8120bde2a14cff2367e88525fd937e08f0
+  - ref: refs/heads/pending
+    old: fa11d1f523b6de53192d2072e78fc33e030d0299
+    new: 29b61ff6c78ec8365041c585e4d0ee7e45cb2535
