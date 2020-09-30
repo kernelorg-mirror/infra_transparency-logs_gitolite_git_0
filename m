@@ -1,64 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Wed, 30 Sep 2020 20:36:11 -0000
-Message-Id: <160436116839.22617.17169228270145671662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 30 Sep 2020 20:40:20 -0000
+Message-Id: <160436116850.22617.1759366870575631906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/v5.7
-    old: 0000000000000000000000000000000000000000
-    new: 6499c53216d11948deb2e39ccc9ca9824b8f38ab
-  - ref: refs/tags/v5.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 191ae8df7494029b5cc540b17fc4526e64ae7c38
-  - ref: refs/tags/v5.7-rc7
-    old: 0000000000000000000000000000000000000000
-    new: effde58ab3a6dc1211e9395066beba7e2c59d762
-  - ref: refs/tags/v5.8
-    old: 0000000000000000000000000000000000000000
-    new: 6ae53c863e5a0dd2621bb9ad6f94102fc1bb3376
-  - ref: refs/tags/v5.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 1eca23c384437f4208ccd940846c2920f69b731f
-  - ref: refs/tags/v5.8-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 770e1f41c77abae9307e63a70739ba1904b85044
-  - ref: refs/tags/v5.8-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b47cc0b6f2e3c7bb58280670e8fe4b250066c8a1
-  - ref: refs/tags/v5.8-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5d6c002b4f4bf2220e1bbf297571062c4deff969
-  - ref: refs/tags/v5.8-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 11a2b71ea939c343764c1acd733e10e455cb51e9
-  - ref: refs/tags/v5.8-rc6
-    old: 0000000000000000000000000000000000000000
-    new: e00a63f888eae9670eb3091a98e62a87caa64e1d
-  - ref: refs/tags/v5.8-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 629727c85a175b5dd28ce5fd9ae40ff3f5c0fcd6
-  - ref: refs/tags/v5.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2ce39e75455d7770efdf27acd4ff3346719cdfcd
-  - ref: refs/tags/v5.9-rc2
-    old: 0000000000000000000000000000000000000000
-    new: a7b66aa9df187c132a48990f82665b9d23ef64d5
-  - ref: refs/tags/v5.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 02d49d0a468efe1cd14a85b15501daf9bb4143ea
-  - ref: refs/tags/v5.9-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 58c26e62f075825dc598345e31f0afbcb1da48ef
-  - ref: refs/tags/v5.9-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 43b10d5a9053d0111bb547ea09abe5e102355d06
-  - ref: refs/tags/v5.9-rc6
-    old: 0000000000000000000000000000000000000000
-    new: df38e3687160a8a22016c8e41b481de779945364
+  - ref: refs/heads/hwmon-next
+    old: df885d912f678f45a867c4eb3f3a5b0ea17796f4
+    new: ba1a48575989dbba2782fad861c51d586dc20eb6
