@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Wed, 30 Sep 2020 01:39:52 -0000
-Message-Id: <160436115364.22617.4223687662546934358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 30 Sep 2020 01:51:48 -0000
+Message-Id: <160436115374.22617.6598434061812897911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/next
-    old: eb8b1a24ff23c8457ecac6894b9a93b2d99e5e0b
-    new: da582a259a16ba7e84c2b0641653b8e0a7831c31
+  - ref: refs/heads/urezki-pcount
+    old: 5f5f44ca646fa86f31cc66de8b647c8dba40a8a7
+    new: 6047305006ab5b3a632fe50cfb60147cf567f43e
+  - ref: refs/heads/urezki-pcount.2020.09.28g
+    old: 0000000000000000000000000000000000000000
+    new: 5f5f44ca646fa86f31cc66de8b647c8dba40a8a7
