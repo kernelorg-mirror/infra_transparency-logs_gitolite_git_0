@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Wed, 30 Sep 2020 18:11:37 -0000
-Message-Id: <160436116573.22617.7557995968334852279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Wed, 30 Sep 2020 18:13:44 -0000
+Message-Id: <160436116584.22617.9879379270468376948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
-  - ref: refs/heads/fixes
-    old: 1e555ccc72e010b03a722ee719841de3ea9663a0
-    new: aa9887608e77b835d51f05a54940380391cd4e21
+  - ref: refs/heads/master
+    old: 807b52d110afb05caacacc687c87efb67d3d261c
+    new: 602e40ca4b77e410c8307499a687910fd49a6328
