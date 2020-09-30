@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Wed, 30 Sep 2020 18:46:12 -0000
-Message-Id: <160436116623.22617.9569207166830241573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 30 Sep 2020 18:48:37 -0000
+Message-Id: <160436116633.22617.5118406333132333399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master
-    old: 4bb69c9a05dda23f4742e94c89c0d9d87ae8f462
-    new: ef7302d48970de40273c7bb6fa6ff84a013e6d6c
+  - ref: refs/heads/for-next
+    old: af9c08cf8062de3e7cc73a9c549a436e43fc89b9
+    new: 0000000000000000000000000000000000000000
