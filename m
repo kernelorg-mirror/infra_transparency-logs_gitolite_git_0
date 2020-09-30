@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 30 Sep 2020 01:51:48 -0000
-Message-Id: <160436115374.22617.6598434061812897911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Wed, 30 Sep 2020 03:29:52 -0000
+Message-Id: <160436115381.22617.4705535219844364871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: ostr
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/urezki-pcount
-    old: 5f5f44ca646fa86f31cc66de8b647c8dba40a8a7
-    new: 6047305006ab5b3a632fe50cfb60147cf567f43e
-  - ref: refs/heads/urezki-pcount.2020.09.28g
-    old: 0000000000000000000000000000000000000000
-    new: 5f5f44ca646fa86f31cc66de8b647c8dba40a8a7
+  - ref: refs/heads/linux-next
+    old: 9e2369c06c8a181478039258a4598c1ddd2cadfa
+    new: 93a71965f833e0c0fe2e41bb4afc0e49244cd230
