@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
-Date: Wed, 30 Sep 2020 19:40:48 -0000
-Message-Id: <160436116753.22617.3468831087362160749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 30 Sep 2020 19:46:31 -0000
+Message-Id: <160436116764.22617.15056341529539550054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
   - ref: refs/heads/master
-    old: 602e40ca4b77e410c8307499a687910fd49a6328
-    new: 3c3a2d742f98c003a3a73e042c6d591f5255af3f
+    old: d8f63a986054e5cded64528dfcc2b529fc22d8be
+    new: bbed82c0693af1e60edcd21db5b5e95327a59624
