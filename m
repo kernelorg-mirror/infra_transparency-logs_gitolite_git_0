@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Wed, 30 Sep 2020 09:30:21 -0000
-Message-Id: <160436115824.22617.13895713580849265649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
+Date: Wed, 30 Sep 2020 09:37:20 -0000
+Message-Id: <160436115833.22617.11913411816069805406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs-next
 changes:
-  - ref: refs/heads/seccomp_user_notif
-    old: 0000000000000000000000000000000000000000
-    new: d7124678071f98f88b25ad738e42f62285599971
+  - ref: refs/heads/master
+    old: 3fc826f121d89c5aa4afd7b3408b07e0ff59466b
+    new: 18cd9b00fffe416f8c17990519dd80f05b312617
