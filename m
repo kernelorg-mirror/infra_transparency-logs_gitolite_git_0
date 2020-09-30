@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 30 Sep 2020 09:58:35 -0000
-Message-Id: <160436115899.22617.3419025542734646625@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Wed, 30 Sep 2020 10:18:24 -0000
+Message-Id: <160436115908.22617.3003419611956480173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: gor
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/ib-for-each-clump
-    old: 110b746f94a167ace91e47b598bbaf1c3bb8870a
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/features
+    old: 2835c2ea95d50625108e47a459e1a47f6be836ce
+    new: 402e9228f7a6a90e4fad44b358350ae358f1bc3c
