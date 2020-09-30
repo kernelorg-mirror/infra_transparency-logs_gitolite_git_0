@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-leds
-Date: Wed, 30 Sep 2020 17:56:32 -0000
-Message-Id: <160436116552.22617.4564983675213696959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
+Date: Wed, 30 Sep 2020 18:08:02 -0000
+Message-Id: <160436116562.22617.11883199775533944599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-leds
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/xfstests-dev
 changes:
-  - ref: refs/heads/for-next
-    old: 1a351609f0bdd11e4490c2a07553e2b0d6987377
-    new: 8fd8f94235c2c925d80b2316e0ab2bdd00af9bae
+  - ref: refs/heads/master
+    old: 5ad1a3ee214ffe44378798e6913a4224f049a17d
+    new: 807b52d110afb05caacacc687c87efb67d3d261c
