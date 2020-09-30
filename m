@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 30 Sep 2020 15:14:00 -0000
-Message-Id: <160436116350.22617.10081957642764032803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
+Date: Wed, 30 Sep 2020 15:14:44 -0000
+Message-Id: <160436116359.22617.3854861119414826761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: joro
+repo: pub/scm/linux/kernel/git/joro/linux
 changes:
-  - ref: refs/heads/dm-5.10
-    old: 3a6434fb7a713f9735912aef297078eeda3e47b4
-    new: a486487aa9c9abe0250ed9196f0bd7794f77cbeb
+  - ref: refs/heads/sev-es-tip-updates
+    old: 457883b523bdb4454b90edb11f025c58bef63e63
+    new: ed70927a87153f18b6dcb197f3d547b3db6e4a0a
