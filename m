@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 30 Sep 2020 11:53:34 -0000
-Message-Id: <160436116039.22617.8614435770487235283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 30 Sep 2020 11:59:10 -0000
+Message-Id: <160436116048.22617.11076199590129556490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 5b94d6e476a1f2d845aeb2c197e8741984ee0967
-    new: 45337656752e41d924622d1d4d7a4f34eb594c8b
+  - ref: refs/heads/for-5.10
+    old: 71d5f4dc7baa7f1a0d69ef531af65b210b0bf04c
+    new: 6228cc8aed9e51afa56727b11001b37913e4dda6
