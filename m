@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
-Date: Wed, 30 Sep 2020 00:43:57 -0000
-Message-Id: <160436115311.22617.5421951052924265605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 30 Sep 2020 00:57:29 -0000
+Message-Id: <160436115321.22617.14502823520832894442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/f2fs-pending
-    old: ef0aef33fd94e5ff247e78ce250faab02b656906
-    new: 01f35d1ee7d001c54c0658bf03925074bdd944c2
+  - ref: refs/heads/master
+    old: ccc1d052eff9f3cfe59d201263903fe1d46c79a5
+    new: 02de58b24d2e1b2cf947d57205bd2221d897193c
