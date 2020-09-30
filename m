@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 30 Sep 2020 15:34:30 -0000
-Message-Id: <160436116409.22617.12040912499789904958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 30 Sep 2020 15:51:22 -0000
+Message-Id: <160436116416.22617.3927688708169138941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: b0efc216f577997bf563d76d51673ed79c3d5f71
-    new: 963ec27a10fa6dc700c0465e95965c0bf696a606
+  - ref: refs/heads/bleeding-edge
+    old: eb6335b68ce3fc85a93c4c6cd3bb6bc5ac490efe
+    new: 027a0d093137cac9655d241a1ace1b36ed1f455d
+  - ref: refs/heads/linux-next
+    old: eb6335b68ce3fc85a93c4c6cd3bb6bc5ac490efe
+    new: 027a0d093137cac9655d241a1ace1b36ed1f455d
+  - ref: refs/heads/testing
+    old: eb6335b68ce3fc85a93c4c6cd3bb6bc5ac490efe
+    new: 027a0d093137cac9655d241a1ace1b36ed1f455d
