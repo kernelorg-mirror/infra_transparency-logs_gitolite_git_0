@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/rbootd
-Date: Thu, 01 Oct 2020 20:02:06 -0000
-Message-Id: <160436120511.22617.12559680626254584656@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gustavoars/linux
+Date: Thu, 01 Oct 2020 20:12:15 -0000
+Message-Id: <160436120518.22617.15114646416010440437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/rbootd
+user: gustavoars
+repo: pub/scm/linux/kernel/git/gustavoars/linux
 changes:
-  - ref: refs/heads/next
+  - ref: refs/heads/testing/hid-hyperv
     old: 0000000000000000000000000000000000000000
-    new: 2533a55057a3d63b52f435ac0e8fcb92e3c40c97
+    new: 63f90c49db5f2766f8856c0cd3bcbe7aa7a13b91
