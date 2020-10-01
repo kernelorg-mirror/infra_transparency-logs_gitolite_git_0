@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 01 Oct 2020 09:26:15 -0000
-Message-Id: <160436119194.22617.2995275670422434920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 01 Oct 2020 09:27:48 -0000
+Message-Id: <160436119203.22617.1610774423588513217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for_next
-    old: 44ac6b829c4e173fdf6df18e6dd86aecf9a3dc99
-    new: c2bb80b8bdd04dfe32364b78b61b6a47f717af52
+  - ref: refs/tags/omap-for-v5.9/fixes-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 7dc065d44b68c1157bc924eeaf487b8dd0a67406
