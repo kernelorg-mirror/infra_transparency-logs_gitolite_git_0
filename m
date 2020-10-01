@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/dmaengine
-Date: Thu, 01 Oct 2020 16:48:53 -0000
-Message-Id: <160436120071.22617.6295137478304226500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/trace-cmd/trace-cmd
+Date: Thu, 01 Oct 2020 16:52:40 -0000
+Message-Id: <160436120081.22617.6452501471492626797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/dmaengine
+user: rostedt
+repo: pub/scm/utils/trace-cmd/trace-cmd
 changes:
-  - ref: refs/heads/next
-    old: a841592fb3a70bc3f3c2eaa2c1781479a52f76f9
-    new: 9b53c112cebdb05f2859621c3cb63e0a0f19a4f3
+  - ref: refs/heads/master
+    old: 5dd424eaaf4cb411c2f66cfba91958871dc12db6
+    new: 82fd916702db6b3c063db269fffd3691ee97223c
