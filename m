@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Thu, 01 Oct 2020 01:04:45 -0000
-Message-Id: <160436118787.22617.1011531942382376501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Thu, 01 Oct 2020 01:05:25 -0000
+Message-Id: <160436118794.22617.8854541062828891554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: davem
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/turbostat
-    old: e89ccdf50298e2f691d78e62d5fb4e63ccd51f58
-    new: f5471e056c49fa0a876ac5de782cbf9f40e57869
+  - ref: refs/heads/master
+    old: 11789fe7761b4821314d8be341b01ffc775b37a4
+    new: f2e834694b0d92187d889172da842e27829df371
