@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Thu, 01 Oct 2020 14:12:40 -0000
-Message-Id: <160436119770.22617.7828941271033288511@gitolite.kernel.org>
+Date: Thu, 01 Oct 2020 14:15:05 -0000
+Message-Id: <160436119781.22617.16074074327160778517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,42 +11,12 @@ service: git-receive-pack
 user: pavel
 repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/linux-4.4.y-cip-rt
-    old: efa1f47a03b0cc6aaf0de205f1e4379dbdeae0f7
-    new: 78fba2cb0d1a53e593417cbd63e20924f01be5e5
-  - ref: refs/tags/v4.19.143
+  - ref: refs/heads/linux-4.4.y-cip-rt-rebase
+    old: 5ae4a3ab68f9f191bf1c95157bfe7801546a4d9c
+    new: 99ed52922381781b72327c73d788513fd833a40e
+  - ref: refs/tags/v4.4.235-cip49-rt31-rebase
     old: 0000000000000000000000000000000000000000
-    new: 28e48a133599d1ff8d14c28525762ebc41dedeb5
-  - ref: refs/tags/v4.19.144
+    new: 11a54e26e311cb18666a57ede816822b5bf9a6fc
+  - ref: refs/tags/v4.4.235-rt206-rebase
     old: 0000000000000000000000000000000000000000
-    new: e74a4857458c8f80b5cafdb3c29e7afbd0f37fd7
-  - ref: refs/tags/v4.19.145
-    old: 0000000000000000000000000000000000000000
-    new: fa5dee114565009a601ddfd3811c047e2f09ec10
-  - ref: refs/tags/v4.19.146
-    old: 0000000000000000000000000000000000000000
-    new: 9f145568c92a27df959a0495877bcb0e1cc83383
-  - ref: refs/tags/v4.4.233
-    old: 0000000000000000000000000000000000000000
-    new: a5a50d16be472768ac6cbf10e9fbdb5a644bb310
-  - ref: refs/tags/v4.4.233-rt203
-    old: 0000000000000000000000000000000000000000
-    new: 0c7e440427d98f1f38e5bf4437e3c4f390607146
-  - ref: refs/tags/v4.4.234
-    old: 0000000000000000000000000000000000000000
-    new: 8e3bc0efc104c9bb79f7f36b92d81f409ff4d8e3
-  - ref: refs/tags/v4.4.234-rt204
-    old: 0000000000000000000000000000000000000000
-    new: d08c644b19b6f11f47a354e4f9c67518d7e0f0db
-  - ref: refs/tags/v4.4.234-rt205
-    old: 0000000000000000000000000000000000000000
-    new: aeca50e2894d72b94753a665fbdda848dbc6a9c9
-  - ref: refs/tags/v4.4.235
-    old: 0000000000000000000000000000000000000000
-    new: b3b2030e259a453df950e50a3f090e49875b5871
-  - ref: refs/tags/v4.4.235-cip49-rt31
-    old: 0000000000000000000000000000000000000000
-    new: 60b5e125ff4f067d39b4bade2316a3be0ec0b114
-  - ref: refs/tags/v4.4.235-rt206
-    old: 0000000000000000000000000000000000000000
-    new: 5b0707b0622c9ae674d320b1ea04a1ae70796fae
+    new: 9e82d41d9e8a1bc23ebd7221986d8abc3791497f
