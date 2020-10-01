@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Thu, 01 Oct 2020 10:42:36 -0000
-Message-Id: <160436119257.22617.14102906661646026147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Thu, 01 Oct 2020 11:03:45 -0000
+Message-Id: <160436119264.22617.2973514684670915917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
   - ref: refs/heads/master
-    old: ccc1d052eff9f3cfe59d201263903fe1d46c79a5
-    new: 60e720931556fc1034d0981460164dcf02697679
+    old: 1bdb669467100fac659951db589a67eb20435372
+    new: c3bb1b8547f5d073d4b63537a4557ab3d3cc2c01
