@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Thu, 01 Oct 2020 21:22:35 -0000
-Message-Id: <160436120683.22617.2278721918263298892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 01 Oct 2020 21:27:49 -0000
+Message-Id: <160436120694.22617.7135731631837339381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/next
-    old: da582a259a16ba7e84c2b0641653b8e0a7831c31
-    new: 55707d531af62bd87c1b7e8d66fd9798094f9b3b
+  - ref: refs/heads/for-5.10
+    old: 8e7875ae373a3690397c4e593629d3b9ad5ccf42
+    new: 601fd3a7d849cf8a5dbd3628b3c29af9e5377961
