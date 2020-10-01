@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Thu, 01 Oct 2020 15:06:04 -0000
-Message-Id: <160436119850.22617.5347679516642324487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 01 Oct 2020 15:09:13 -0000
+Message-Id: <160436119861.22617.17286245054804152099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: fc2b317db0bdc1a919d743293afaf52758fd0579
-    new: b8068e7373cc1592ff47e14ec18c2da52993cbb2
+  - ref: refs/heads/hwmon-next
+    old: ba1a48575989dbba2782fad861c51d586dc20eb6
+    new: fbd5d1e762935cb0d2e8a6a535573f22aa038c29
