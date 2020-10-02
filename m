@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 02 Oct 2020 07:45:52 -0000
-Message-Id: <160436121250.22617.12330569600984562591@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Fri, 02 Oct 2020 07:52:45 -0000
+Message-Id: <160436121260.22617.10371087075105182656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/master
-    old: 99b8adf3cd30dbcb441cdd7282f0c6f7ef1615f3
-    new: a5965c76cc959ca2ef099a6ca69de470205dc4e4
+  - ref: refs/tags/mmc-v5.9-rc4-3
+    old: 0000000000000000000000000000000000000000
+    new: 607b190967d778b6ec8ac8fcbe7c97cd5bd9b6ee
