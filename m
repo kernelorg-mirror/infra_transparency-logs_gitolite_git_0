@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 02 Oct 2020 20:52:41 -0000
-Message-Id: <160436123149.22617.375486777975672252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Fri, 02 Oct 2020 20:53:13 -0000
+Message-Id: <160436123159.22617.6225007766929177108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
-  - ref: refs/heads/genetlink-op-policy-export
-    old: 17810866ae42a800c46600e255e076cb6d2899f9
-    new: 4d5045adfe90c534dbf93f125c3d532ec47fe7c4
+  - ref: refs/heads/vdso
+    old: 377ae8e4e707b36850792ea6d7f3ce911aeba030
+    new: 1d4425a92259fd5c61a64559f6d4730f71a1dabb
