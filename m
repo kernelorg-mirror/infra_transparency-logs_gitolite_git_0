@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
-Date: Fri, 02 Oct 2020 11:46:03 -0000
-Message-Id: <160436121773.22617.4726772708488222874@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 02 Oct 2020 11:46:33 -0000
+Message-Id: <160436121784.22617.10716557857561687402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/pci
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/pci/iproc
-    old: eb7eacaa5b9e4f665bd08d416c8f88e63d2f123c
-    new: 0c3c87d2b270a179f1149df5b84a7f7ad3474bdb
+  - ref: refs/heads/usb-testing
+    old: 37d2a36394d954413a495da61da1b2a51ecd28ab
+    new: 9f76e198dd523eacc90a38cef706aa9ddc12bf11
