@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 02 Oct 2020 17:53:01 -0000
-Message-Id: <160436122507.22617.4710270071255113421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 02 Oct 2020 18:00:11 -0000
+Message-Id: <160436122515.22617.14467126412945251560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 75b6f2531bdcbf0ee659262e2328955996648aa4
+  - ref: refs/tags/mlx5-fixes-2020-09-30
+    old: 83eda426aeff77cbaef5d868bf1fa2b290041c0d
+    new: 9f0390a853b721098152c2d753ee95a4fab0e8ab
