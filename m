@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Fri, 02 Oct 2020 08:08:41 -0000
-Message-Id: <160436121271.22617.888177877944137306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Fri, 02 Oct 2020 08:16:08 -0000
+Message-Id: <160436121282.22617.9596677521432281256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/next
-    old: 1e560e69302ff557718d55f2375daf8fd8d0142d
-    new: 6329be161cb9ff954137c64575bd1773a9059bcd
+  - ref: refs/heads/linux-next
+    old: c9795f8fbb419c737cfdeb58e98523c3acd71a68
+    new: e9f4de1e4882631ab76876e2f8813a1641a32cfd
+  - ref: refs/heads/vhost
+    old: c9795f8fbb419c737cfdeb58e98523c3acd71a68
+    new: e9f4de1e4882631ab76876e2f8813a1641a32cfd
