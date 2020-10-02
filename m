@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/b4/b4
-Date: Fri, 02 Oct 2020 12:22:05 -0000
-Message-Id: <160436121856.22617.671686956361573571@gitolite.kernel.org>
+Date: Fri, 02 Oct 2020 12:22:12 -0000
+Message-Id: <160436121866.22617.9836335460211459252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mricon
 repo: pub/scm/utils/b4/b4
 changes:
-  - ref: refs/heads/master
-    old: c02e406e25c20ceacfd1937f6e63099fd471ff14
-    new: 2368a6a3fd32be60ecc9ae2d45e0f608c5b77545
+  - ref: refs/heads/stable-0.5.y
+    old: 30adcab2456c1a8b0e48db5c4b5b4fe50f84ca69
+    new: ab2ce66afa3d334933c5161fca74de433c0efdc4
