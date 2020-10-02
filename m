@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 02 Oct 2020 13:30:15 -0000
-Message-Id: <160436122087.22617.7537880554118350418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Fri, 02 Oct 2020 13:30:59 -0000
+Message-Id: <160436122095.22617.10883300529575234407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/for-linus
-    old: 7a2ba46f3693ec8fbd508c4e693692e85ac14ed6
-    new: 08befca40026136c14c3cd84f9e36c4cd20a358e
-  - ref: refs/heads/master
-    old: 3400944d0fc077df757c2b4ab2dd4f34557442f1
-    new: 95e6696e7d82d487ef6623f39023fff7116b56fd
+  - ref: refs/heads/pci/aardvark
+    old: fd0e01b3bc6230c5bbaceb25b365e87e2e364b20
+    new: 52193665e4e9db44170b4a7b3633fcf25ce6db02
