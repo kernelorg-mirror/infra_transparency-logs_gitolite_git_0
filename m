@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Fri, 02 Oct 2020 21:04:30 -0000
-Message-Id: <160436123212.22617.2859078919255580300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Fri, 02 Oct 2020 21:12:10 -0000
+Message-Id: <160436123220.22617.5707238323167695976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/tags/v1.18
+  - ref: refs/heads/efi
     old: 0000000000000000000000000000000000000000
-    new: ff0d35f5bc1bad8e96304443b12741059518e9ce
+    new: 4df486aa9538c94f59bc9fd6ad69a8c6ce1ba652
