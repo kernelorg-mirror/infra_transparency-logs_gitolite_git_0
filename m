@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 02 Oct 2020 18:54:10 -0000
-Message-Id: <160436122577.22617.16352278020424243179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Fri, 02 Oct 2020 18:56:25 -0000
+Message-Id: <160436122584.22617.13723477433161591847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/tags/scsi-fixes
-    old: ce1e38aef30517dc675f7a2f857622d887bff64c
-    new: 9cc3ee0ad84597dc98d3e0bac4a47596f7adb150
+  - ref: refs/heads/v5.10/testing
+    old: 9b471553b14b97a8985444988ade2f476d36f399
+    new: 2d46d8d715aeac4c241c842174670de0b575acbd
