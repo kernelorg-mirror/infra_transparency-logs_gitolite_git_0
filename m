@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
-Date: Fri, 02 Oct 2020 20:29:45 -0000
-Message-Id: <160436123088.22617.2724345654029781330@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Fri, 02 Oct 2020 20:36:41 -0000
+Message-Id: <160436123099.22617.1245846255441175556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/vdso
-    old: 8f18ebe0e010418a93695eccde149d289bd4f8de
-    new: 377ae8e4e707b36850792ea6d7f3ce911aeba030
+  - ref: refs/heads/master
+    old: b8068e7373cc1592ff47e14ec18c2da52993cbb2
+    new: c815d26689313d8d764166746576502622c5237a
