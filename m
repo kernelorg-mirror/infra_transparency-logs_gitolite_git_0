@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Sat, 03 Oct 2020 14:01:20 -0000
-Message-Id: <160436123829.22617.5663287797228540885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/marex/linux-2.6
+Date: Sat, 03 Oct 2020 14:18:51 -0000
+Message-Id: <160436123837.22617.10744881331335635471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: marex
+repo: pub/scm/linux/kernel/git/marex/linux-2.6
 changes:
-  - ref: refs/heads/usb-testing
-    old: 97b65223c18f131e18d662448381b727c04c2325
-    new: 21c949b21802341411937291fb04e153b3c8f471
+  - ref: refs/heads/fec-reset-v1
+    old: 0000000000000000000000000000000000000000
+    new: 48b68ff9d880bf418bbc5681ab41e340cfdebaba
