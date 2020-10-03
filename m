@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/rbootd
-Date: Sat, 03 Oct 2020 21:37:28 -0000
-Message-Id: <160436124284.22617.10621513797952102487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Sat, 03 Oct 2020 21:45:49 -0000
+Message-Id: <160436124294.22617.11618084991711031751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/rbootd
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/master
-    old: f072024c0ee4ccc238903e0da6daffd0503f68ae
-    new: d42ebf0c18b2c740034b9a702a9786d8f4a3d978
+  - ref: refs/heads/for-next
+    old: c07fa6c1631333f02750cf59f22b615d768b4d8f
+    new: 304bff2fb8e9ad0047c11ae0ef2ca6c3d74cd52b
