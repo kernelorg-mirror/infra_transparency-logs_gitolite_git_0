@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Sat, 03 Oct 2020 14:36:18 -0000
-Message-Id: <160436124026.22617.1534757016940992064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 03 Oct 2020 14:43:17 -0000
+Message-Id: <160436124037.22617.5385228856391094151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/linux-4.19.y-cip-rt
-    old: f15040b9d853b9cfbcdd4707d9be2593b42b000b
-    new: 1ab90a078b1ace4f991a58a21c0d281eedde6f2e
+  - ref: refs/heads/master
+    old: 4e16c318d5872d071b760f20e1d1f3e2db0c42c6
+    new: 045eda737550c446f99054eddb9177cf37bd555f
