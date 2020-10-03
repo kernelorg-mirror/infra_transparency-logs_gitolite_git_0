@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Sat, 03 Oct 2020 01:23:40 -0000
-Message-Id: <160436123518.22617.1851914211516213165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Sat, 03 Oct 2020 02:00:05 -0000
+Message-Id: <160436123529.22617.11899653980408419702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: b79c7f613e7adef2daec4dc59f3d10ca84072447
-    new: 195d567c310c86d31423a191bf031c6a86ba94bc
+  - ref: refs/heads/testing
+    old: 0e3dbe7a7b204c8c67bf008bef2fe3928e11ab72
+    new: 6f76b13647cbc50549cb093b3bb1a27af38a4177
