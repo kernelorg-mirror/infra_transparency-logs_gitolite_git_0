@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
-Date: Sat, 03 Oct 2020 03:07:45 -0000
-Message-Id: <160436123560.22617.15497891347792015283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Sat, 03 Oct 2020 03:26:01 -0000
+Message-Id: <160436123568.22617.3883815032295104244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 6f8889d2a46ee4bf9a707d471944c84a4ccb969e
-    new: 73831e1fdbe897929f30e4ded728a1a30e09e958
+  - ref: refs/tags/mkp-scsi-queue
+    old: 042b127922c343a6ddce61110b138be6c82d42a8
+    new: 3d54ac3d8284b4999d0a3acafb587148592ab217
