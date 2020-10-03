@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 03 Oct 2020 19:57:18 -0000
-Message-Id: <160436124178.22617.863961581628921389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/rbootd
+Date: Sat, 03 Oct 2020 19:58:41 -0000
+Message-Id: <160436124187.22617.863758989023497891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/rbootd
 changes:
-  - ref: refs/heads/master
-    old: d3d45f8220d60a0b2aaaacf8fb2be4e6ffd9008e
-    new: 22fbc037cd32e4e6771d2271b565806cfb8c134c
+  - ref: refs/heads/next
+    old: 528564d2664f75c7382964ba7e4556530e122ed4
+    new: 0000000000000000000000000000000000000000
