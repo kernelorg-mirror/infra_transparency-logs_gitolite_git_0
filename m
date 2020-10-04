@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 04 Oct 2020 15:55:02 -0000
-Message-Id: <160436124722.22617.17348337819359657162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
+Date: Sun, 04 Oct 2020 17:27:45 -0000
+Message-Id: <160436124728.22617.17037112261098073250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: palmer
+repo: pub/scm/linux/kernel/git/riscv/linux
 changes:
-  - ref: refs/heads/hwmon-next
-    old: dd6b5a7571dd077bad47b8c80b93cd002bd39638
-    new: 5b1a5f781e0de4e5dae47ca9dad17439b298e08a
+  - ref: refs/heads/for-next
+    old: de22d2107ced3cc5355cc9dbbd85e44183546bd5
+    new: e8d444d3e98c255f91d228984abc46cfdfaf48b4
