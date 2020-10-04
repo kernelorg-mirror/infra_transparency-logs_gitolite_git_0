@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sun, 04 Oct 2020 00:40:22 -0000
-Message-Id: <160436124384.22617.3313451346791711148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Sun, 04 Oct 2020 02:33:08 -0000
+Message-Id: <160436124392.22617.10597556881896393633@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/master
-    old: e275d49a69c0b8326a16a6e6c8f6d3c672114447
-    new: 456afe01b10085518406022c69cfd2b718d6eaf8
+  - ref: refs/heads/mediatek-mipitx-phy
+    old: 09e872d558ba6a7f4468c4e8cdf0cd5a99bfc175
+    new: 7903ca2fad4b156e17aeae60ecd6cdb8c69e5a98
