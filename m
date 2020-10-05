@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 05 Oct 2020 21:28:08 -0000
-Message-Id: <160436127284.22617.8220002059229078430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Mon, 05 Oct 2020 21:52:19 -0000
+Message-Id: <160436127294.22617.2902851007803178468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/heads/linux-rolling-stable
-    old: 0000000000000000000000000000000000000000
-    new: 926aef8010b6d138593ec3e20ca1fd04179517bc
+  - ref: refs/heads/master
+    old: 7538d45a318c8a4c67bcea82fc5868e4c27f664e
+    new: a79fa432f582f192474dccfebd9e60a38fbcce02
