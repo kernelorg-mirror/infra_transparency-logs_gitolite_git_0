@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 05 Oct 2020 16:50:02 -0000
-Message-Id: <160436126859.22617.17679327439835403477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/pgpkeys
+Date: Mon, 05 Oct 2020 16:52:02 -0000
+Message-Id: <160436126865.22617.9044469657283061020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: mricon
+repo: pub/scm/docs/kernel/pgpkeys
 changes:
-  - ref: refs/heads/for-5.10/block
-    old: 76cffccd606acffde1b91e8b029b39b5fd1a3117
-    new: cf785af19319f9fc0fc0c0604d259f1ef31b502f
-  - ref: refs/heads/for-next
-    old: 73f2e37b498a7cd96388390e6b7606f7f32d244e
-    new: 30636632d693e2c196aa5d0330248831b8465834
+  - ref: refs/heads/master
+    old: a6a85382357cb4041a7a4a431837933df7adfa7c
+    new: 67fd737fc50dd956b88be11afd107092270e1f60
