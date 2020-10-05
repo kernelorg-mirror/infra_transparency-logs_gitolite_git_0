@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Mon, 05 Oct 2020 22:59:32 -0000
-Message-Id: <160436127472.22617.2102790246918243502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
+Date: Mon, 05 Oct 2020 23:04:09 -0000
+Message-Id: <160436127479.22617.18379403546205117544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: vishal
+repo: pub/scm/utils/kernel/ndctl/ndctl
 changes:
-  - ref: refs/heads/pending-fixes
-    old: 64809246f17a1f95a92cc27612b3dedc8a719df2
-    new: 60941adad413d069e7f6eaac2ee2d27c589ba7be
+  - ref: refs/heads/pending
+    old: ea62d6d53bf6f806c4841e97a370201e18446860
+    new: b3e25c812236cfd025b1ee61c05bc0276d587da3
