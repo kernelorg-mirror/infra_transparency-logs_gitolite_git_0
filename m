@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Mon, 05 Oct 2020 19:27:58 -0000
-Message-Id: <160436127142.22617.5546602277664521407@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Mon, 05 Oct 2020 19:27:59 -0000
+Message-Id: <160436127149.22617.12920061084797573153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/x86/unify_stack_canary
-    old: f5a2dd07cd222bb674bd947f5d9c698ab50ccb88
-    new: 160dd5038c1e90ae0c4898c257b16da19b8a9998
+  - ref: refs/heads/integ
+    old: 81adec262c79cac517417e13b294ca4a9228df91
+    new: d4c3e44594f8e65e435bc0ccf345c6ffea9c6ea6
