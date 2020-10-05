@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 05 Oct 2020 10:04:41 -0000
-Message-Id: <160436125833.22617.14735668809393049012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Mon, 05 Oct 2020 10:32:56 -0000
+Message-Id: <160436125840.22617.18370925869588954392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/hack/tegrhacks
-    old: 7d4a6690eb1d08d678d25bd5d72ce77ab5d3b035
-    new: 2c11dedeb7ed52f8fcf7bdd1fabf31f930cabd53
+  - ref: refs/heads/core/isolation
+    old: 0000000000000000000000000000000000000000
+    new: d52271b6d5d02ead1916d65b013d11a7d90501b9
