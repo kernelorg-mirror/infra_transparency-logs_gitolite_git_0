@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Mon, 05 Oct 2020 15:15:28 -0000
-Message-Id: <160436126575.22617.1180673960286106056@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Mon, 05 Oct 2020 15:16:51 -0000
+Message-Id: <160436126586.22617.3410087732736638686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
-  - ref: refs/heads/maint
-    old: 21bad2b6797f387756af4480d338c0b877c86ba0
-    new: 3ab2fd4e23837750eb4f3d1a858b5d0dfa2b379e
+  - ref: refs/heads/master
+    old: 2e553a67b5b929797e02ac1bc4b5fb05b307cbcc
+    new: 4a2cb6974e9b0af732af3709a2b1c5b9bc95442c
