@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Mon, 05 Oct 2020 12:01:06 -0000
-Message-Id: <160436125999.22617.5542629249857787046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/pci
+Date: Mon, 05 Oct 2020 12:02:30 -0000
+Message-Id: <160436126009.22617.6557186249182367562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/pci
 changes:
-  - ref: refs/heads/master
-    old: b78a66c909c7150601e1b2a810b0e7c8f98d920c
-    new: 0b884ec99b889f675273afc61d0e19a2a87d947d
+  - ref: refs/heads/pci/meson
+    old: 38b2adc410fb50ee19633c0960cc9ca9a850e500
+    new: a98d2187efd9e6d554efb50e3ed3a2983d340fe5
