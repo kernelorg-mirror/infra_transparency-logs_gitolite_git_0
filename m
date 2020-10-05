@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
-Date: Mon, 05 Oct 2020 17:49:07 -0000
-Message-Id: <160436126975.22617.9081199031275311819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 05 Oct 2020 17:53:55 -0000
+Message-Id: <160436126981.22617.15376186010729414077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/xa_lock
-    old: 0000000000000000000000000000000000000000
-    new: a0f8bbe36a08149c024ea7b1b8017b31bee9cb76
+  - ref: refs/heads/for-5.10
+    old: 3f32131fbbbf86cf44487ce033b2b27380ec49fa
+    new: aef161f4f1b829e91c4aaaac75c2b8fcdbc033fc
