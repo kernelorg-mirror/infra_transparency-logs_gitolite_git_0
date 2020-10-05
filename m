@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 05 Oct 2020 09:38:19 -0000
-Message-Id: <160436125811.22617.16218657087499404483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 05 Oct 2020 09:39:48 -0000
+Message-Id: <160436125819.22617.2940262593709257088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: 59e0f7c1de77e871c3df8d7a1881abc01fa4b2a2
-    new: 44ac78271d9ae80c14509bcd20f257fe065ce819
+  - ref: refs/tags/sunxi-fixes-for-5.9-2
+    old: 0000000000000000000000000000000000000000
+    new: 613e6a5efbe3260d9feac371eeef312b2f25c215
