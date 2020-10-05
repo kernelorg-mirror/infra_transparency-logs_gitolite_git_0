@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-devel
-Date: Mon, 05 Oct 2020 08:10:15 -0000
-Message-Id: <160436125532.22617.16930863529136489488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Mon, 05 Oct 2020 08:13:46 -0000
+Message-Id: <160436125543.22617.12009462844388971529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-devel
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/master
-    old: 567345b5a1f61f1b039e64adba6205d1610f7fa1
-    new: a4e657ef1a0763fd0c5f014aee5b911595ab2ed2
+  - ref: refs/heads/usb-next
+    old: be4c5eb267ee73ef1d70c25c6d648625e96eb477
+    new: 924a9213358fb92fa3c3225d6d042aa058167405
