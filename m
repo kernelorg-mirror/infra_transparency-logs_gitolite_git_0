@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
-Date: Mon, 05 Oct 2020 07:22:08 -0000
-Message-Id: <160436125457.22617.17176839755827352721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 05 Oct 2020 07:35:03 -0000
+Message-Id: <160436125465.22617.3701380845438386389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs-next
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 18cd9b00fffe416f8c17990519dd80f05b312617
-    new: 10fdd6d80e4c21ad48f3860d723f5b3b5965477b
+  - ref: refs/heads/devfreq-testing-sysfs2
+    old: eb291911a911d6d493ae9769f2d01616b4f3c8d6
+    new: e7fe8d0cb7321a9cbc4f9594f86bf34f3edb207b
