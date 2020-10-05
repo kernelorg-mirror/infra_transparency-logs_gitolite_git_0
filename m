@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Mon, 05 Oct 2020 08:30:25 -0000
-Message-Id: <160436125701.22617.2594354340218755904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 05 Oct 2020 08:38:03 -0000
+Message-Id: <160436125711.22617.13182365715769632765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: 0f33ece60c7308569e1995ef78db71a32bc505d8
-    new: 431858e02d350d0dd751d352145d9460903eed63
+  - ref: refs/tags/sunxi-dt-for-5.10-3
+    old: 0000000000000000000000000000000000000000
+    new: 818c2e4ebafaed5a02fb0fd1f13e9cfdd0926dcf
