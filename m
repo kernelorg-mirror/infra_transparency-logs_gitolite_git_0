@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-leds
-Date: Mon, 05 Oct 2020 17:31:23 -0000
-Message-Id: <160436126914.22617.5740653587598563323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/pgpkeys
+Date: Mon, 05 Oct 2020 17:33:54 -0000
+Message-Id: <160436126926.22617.9447699395669424971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-leds
+user: mricon
+repo: pub/scm/docs/kernel/pgpkeys
 changes:
-  - ref: refs/heads/for-next
-    old: 8d9f18bb82dc9606c517cb2ef5164aee70d6644d
-    new: 4f69e17c87e90f9508f498fa4771a9b77db1174b
+  - ref: refs/heads/master
+    old: 67fd737fc50dd956b88be11afd107092270e1f60
+    new: b79efa3a0ff718cc1e06d3c2cb657dad275b327b
