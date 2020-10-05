@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
-Date: Mon, 05 Oct 2020 21:52:19 -0000
-Message-Id: <160436127294.22617.2902851007803178468@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Mon, 05 Oct 2020 21:52:52 -0000
+Message-Id: <160436127304.22617.4401682850786450856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/korg-helpers
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
-  - ref: refs/heads/master
-    old: 7538d45a318c8a4c67bcea82fc5868e4c27f664e
-    new: a79fa432f582f192474dccfebd9e60a38fbcce02
+  - ref: refs/heads/xa_lock
+    old: 0fecadfcaef1391e2ff3a442745ad3d8d68d2113
+    new: cef5256e50cd4719d4aa26a64944510c7778aa38
