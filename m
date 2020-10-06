@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Tue, 06 Oct 2020 18:05:55 -0000
-Message-Id: <160436128904.22617.2808427151298148399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
+Date: Tue, 06 Oct 2020 18:29:07 -0000
+Message-Id: <160436128911.22617.11053750738668317491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: vishal
+repo: pub/scm/utils/kernel/ndctl/ndctl
 changes:
-  - ref: refs/tags/arm64-fixes
-    old: 64f05c7d55250b13dcfce10e415bbe28e38a286d
-    new: ae2fa96f45da73f7b96d1bf808409777e37305fb
+  - ref: refs/heads/master
+    old: ea62d6d53bf6f806c4841e97a370201e18446860
+    new: a33a6d87f776dc27db942d97834ad5f89f591f49
