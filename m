@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Tue, 06 Oct 2020 13:11:34 -0000
-Message-Id: <160436128317.22617.1554480941880381518@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Tue, 06 Oct 2020 13:11:43 -0000
+Message-Id: <160436128324.22617.11847628767379338170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: mricon
+repo: pub/scm/docs/kernel/website
 changes:
-  - ref: refs/heads/asoc-5.9
-    old: 20441614d89867142060d3bcd79cc111d8ba7a8e
-    new: ebb11d1d9fe2d6b4a47755f7f09b2b631046e308
+  - ref: refs/tags/v2020-10-06-01
+    old: 0000000000000000000000000000000000000000
+    new: 87d1aeb52ec0b53367b4016e9c19fc6838f9d071
