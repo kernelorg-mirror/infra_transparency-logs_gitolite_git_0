@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Tue, 06 Oct 2020 06:13:17 -0000
-Message-Id: <160436127824.22617.9124107672392648487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 06 Oct 2020 06:37:32 -0000
+Message-Id: <160436127831.22617.6752188112697130541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/net-next-mlx5
-    old: 889618a2c44c4a7757e108df4e30c5045ad590ee
-    new: 7fc77661c1f4e061f9e1a79c5b4fc6e25a4201af
+  - ref: refs/heads/for-next-sti-new
+    old: 0000000000000000000000000000000000000000
+    new: 9b46cbaaee72241d20fc9c34cdcd46d3b41aee8a
