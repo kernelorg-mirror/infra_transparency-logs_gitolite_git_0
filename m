@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 06 Oct 2020 06:55:48 -0000
-Message-Id: <160436127844.22617.1697002466973545857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
+Date: Tue, 06 Oct 2020 07:14:52 -0000
+Message-Id: <160436127851.22617.11049430902420163875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: hansg
+repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
 changes:
-  - ref: refs/heads/auto-latest
-    old: 0f33ece60c7308569e1995ef78db71a32bc505d8
-    new: 6f7122ae48059b458385c6a750575faa6f4ef64d
-  - ref: refs/heads/master
-    old: 6f7122ae48059b458385c6a750575faa6f4ef64d
-    new: dc4d7783d8030ff1cfe63d7f6843fa216386af59
+  - ref: refs/heads/fixes
+    old: 0000000000000000000000000000000000000000
+    new: 10144f1f9ded995524af9f00fc004b7e9cbc712f
