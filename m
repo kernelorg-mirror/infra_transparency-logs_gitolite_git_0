@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 06 Oct 2020 16:33:59 -0000
-Message-Id: <160436128783.22617.18301818950424774302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 06 Oct 2020 16:38:11 -0000
+Message-Id: <160436128793.22617.17272229909419457161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/dev
-    old: d429a8e5aae53186cedb473439de6d59661f15c9
-    new: a0b07125449278f91eeb3581375053e25d18c2c7
+  - ref: refs/heads/master
+    old: 8283b5449222a5d041a8ebc3255e5c91b1e8332d
+    new: 40bbb86bdd1c743fae2c19ae0479e150bee87dc8
