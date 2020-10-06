@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
-Date: Tue, 06 Oct 2020 11:20:48 -0000
-Message-Id: <160436128123.22617.8877575049286601009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 06 Oct 2020 11:29:47 -0000
+Message-Id: <160436128132.22617.10176652410634579817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andy
-repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 720ef73d1a239e33c3ad8fac356b9b1348e68aaf
+  - ref: refs/heads/master
+    old: a61955ba1f15bf0a252a03a9abe54c1e02828c2e
+    new: eee886ba1d72d0a1bb5aa5946d85b6ccaf8c235e
