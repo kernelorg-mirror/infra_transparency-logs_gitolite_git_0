@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Tue, 06 Oct 2020 20:57:50 -0000
-Message-Id: <160436129266.22617.8628488007662032771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Tue, 06 Oct 2020 21:18:39 -0000
+Message-Id: <160436129273.22617.7256119383906498679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
   - ref: refs/heads/master
-    old: 4a098c724a11156fd1c4f66fb5d8eeca6be02775
-    new: 285fad8f39d46a5f0a0f9d194789978227558d1e
+    old: 4029f4e8e945e5c7c64ce3dae407b36c5f4c750c
+    new: 0d3e02a03bcad209abc97f038b5e61a0fc2b3fde
