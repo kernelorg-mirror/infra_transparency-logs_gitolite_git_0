@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 06 Oct 2020 16:22:11 -0000
-Message-Id: <160436128772.22617.2367186434346330482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 06 Oct 2020 16:33:59 -0000
+Message-Id: <160436128783.22617.18301818950424774302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-next
-    old: 7a64ed02ca2df68191fda98fa4f76c3cb68ae356
-    new: 5be478f9c24fbdf8162b8118b8da8cc685e2efb4
+  - ref: refs/heads/dev
+    old: d429a8e5aae53186cedb473439de6d59661f15c9
+    new: a0b07125449278f91eeb3581375053e25d18c2c7
