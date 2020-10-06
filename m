@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Tue, 06 Oct 2020 20:42:42 -0000
-Message-Id: <160436129246.22617.14145370817494024761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Tue, 06 Oct 2020 20:46:06 -0000
+Message-Id: <160436129252.22617.16167211633205147444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/next
-    old: c238dab514479c86f2794b853c4f3b6271c1e0d6
-    new: 7178c9af9c620d0ecb33dbf88073a56bd2f035d0
-  - ref: refs/heads/seen
-    old: 447929255a13d9b568d4a44a9b19f05903a80c5d
-    new: 2cb953c74ac2f8fd105599683c444b2d0fd6472f
+  - ref: refs/heads/testing
+    old: a00bb80d23d8272de9585c6424c1e908489e6a12
+    new: 6a89c9390e62e16ede591ae920b38e276207f1a4
+  - ref: refs/tags/linux-can-next-for-5.10-20201006
+    old: cd44c942d5521fc38e5e6a53b17374ac7323028c
+    new: 275d9aab117aa0cb73e6da9b8b4dd3e210341e76
