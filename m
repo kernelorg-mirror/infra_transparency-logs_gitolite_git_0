@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Tue, 06 Oct 2020 00:47:47 -0000
-Message-Id: <160436127600.22617.16710608741640287654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 06 Oct 2020 00:50:56 -0000
+Message-Id: <160436127610.22617.18113637667806598534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/format-check
-    old: 26c1006974fc82da758f5955af5a5450c276c992
-    new: efc02e9ee225d1327be004181da74f59f2aa2c11
+  - ref: refs/heads/ftrace/core
+    old: fdb46faeab2f3fa2b43a55059b33b8f98b2e1442
+    new: 1a0b112ed1247152685996b4e0edf2af9844ece4
