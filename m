@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Wed, 07 Oct 2020 08:17:27 -0000
-Message-Id: <160436129794.22617.6328064998745148846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/dmaengine
+Date: Wed, 07 Oct 2020 08:32:15 -0000
+Message-Id: <160436129801.22617.11678027697700603777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/dmaengine
 changes:
-  - ref: refs/heads/devel
-    old: a898833d8d517150e176e011955ebdd25d964be2
-    new: 66ba0b05375237a74b534a40160a4e9bef83cf2f
+  - ref: refs/heads/next
+    old: 7a40871da4a315a4110f5529deaaff9fca5e9aba
+    new: 116f00b305593b2f8a99ca27b4e929e3197b2a8e
+  - ref: refs/heads/topic/warn_fixes
+    old: 0000000000000000000000000000000000000000
+    new: 1baff9002b264c9106a5557dd3b8f3f4c293b9e6
