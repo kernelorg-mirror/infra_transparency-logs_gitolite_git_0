@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Wed, 07 Oct 2020 19:08:14 -0000
-Message-Id: <160436130649.22617.9119436712031522077@gitolite.kernel.org>
+Date: Wed, 07 Oct 2020 19:09:48 -0000
+Message-Id: <160436130657.22617.14146831620447265514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mricon
 repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/tags/v2.0.2
-    old: bc7805d431c1ee2bd83a6a3aa79e613ef118d64d
-    new: 23be418e36984c12d6a56059fb6dfae72263bc2a
+  - ref: refs/notes/signatures/tar
+    old: a3745794eba5e681f09c319c841d16430a4b95cb
+    new: 027ee9db03540fae07c40debe0766e340b5ff888
