@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tobin/leaks
-Date: Wed, 07 Oct 2020 23:02:40 -0000
-Message-Id: <160436130983.22617.2222366701520760706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 07 Oct 2020 23:17:39 -0000
+Message-Id: <160436130990.22617.9231582617098664423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tobin
-repo: pub/scm/linux/kernel/git/tobin/leaks
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/leaks-next
-    old: 9e98c678c2d6ae3a17cb2de55d17f69dddaa231b
-    new: bcf876870b95592b52519ed4aafcf9d95999bc9c
+  - ref: refs/heads/dev
+    old: 33847a34a2d261354a79b4a24d9d37222e8ec888
+    new: fd87eb470f6dfa18b3c810eb69778d6a6647befc
