@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 08 Oct 2020 07:42:58 -0000
-Message-Id: <160436131329.22617.7518381672810842364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 08 Oct 2020 07:43:27 -0000
+Message-Id: <160436131336.22617.11232221192212714340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/devfreq-testing-sysfs
-    old: a175e229cdcc53a5d36c4487c740b20b9bf40ff0
-    new: 3ff1d13a7ce1c34f99249451bd7a53ed0fdd5c91
+  - ref: refs/heads/usb-testing
+    old: 8dc4bd073663fa8aba2fae08b1c23ab41a2e97a2
+    new: 11121c2406c8cc0ee493644233fbdc7fe0598981
