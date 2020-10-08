@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Thu, 08 Oct 2020 15:01:20 -0000
-Message-Id: <160436131753.22617.1484215181401698881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Thu, 08 Oct 2020 15:06:25 -0000
+Message-Id: <160436131763.22617.8030098259232398341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfs-linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/iomap-5.10-merge
-    old: 3de825c1644a538e3f2917eedc50c9e3f55837d2
-    new: 6c58fbf7344f027175344b56865acd05dfc85c35
-  - ref: refs/heads/rt-growfs-fixes-5.10
-    old: 2eaff4b4f14ce549cf266fd858af54b8d05058a7
-    new: 755517c6848cad989cdfd481deb4c48152df3000
-  - ref: refs/tags/iomap-5.10-merge_2020-10-08
+  - ref: refs/heads/pending
+    old: ac3b43e97aa8d599b57caa5492837f5910149ea1
+    new: 0359498107fe1baad2b2393e84feef1f213bc848
+  - ref: refs/tags/iwlwifi-next-sent-for-review-2020-10-08-part1
     old: 0000000000000000000000000000000000000000
-    new: 8fb06835733b5563c31b3c082cae9082e34d610e
-  - ref: refs/tags/rt-growfs-fixes-5.10_2020-10-08
+    new: 5cc1809940d2cc26a6c1e116aac2a61e4f2d2fef
+  - ref: refs/tags/iwlwifi-next-sent-for-review-2020-10-08-part2
     old: 0000000000000000000000000000000000000000
-    new: 6ba75126dc8bcc4dcff03a42ce40bb3a8192319c
-  - ref: refs/tags/xfs-5.10-merge_2020-10-08
-    old: 0000000000000000000000000000000000000000
-    new: d24c7e7150898c753d743f489c42a2d8a3bb8974
+    new: 0359498107fe1baad2b2393e84feef1f213bc848
