@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 08 Oct 2020 05:43:04 -0000
-Message-Id: <160436131174.22617.3014235577701604854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 08 Oct 2020 06:19:47 -0000
+Message-Id: <160436131185.22617.7102951378693575715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: 9d4976ce7df09c4aa9dcc9c7967e18fa9a768ee0
-    new: 2650e82753beeb3f2e7a613be28ba8a1cbecd6b8
+  - ref: refs/heads/for-next/gcc-plugins
+    old: fffe3ae0ee84e25d2befe2ae59bc32aa2b6bc77b
+    new: 2ce6b0d4293b71b9bc3935fe2984b07fa6df882c
