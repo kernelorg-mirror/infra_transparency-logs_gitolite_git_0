@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 08 Oct 2020 01:59:49 -0000
-Message-Id: <160436131031.22617.14318380484209630740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 08 Oct 2020 03:19:01 -0000
+Message-Id: <160436131041.22617.17968808103145204643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 80348d8867c65e2c64ca78d82326e889550a24b6
-    new: 1e9259eca8fdf04b8d12ec093711a73cde19aed5
+  - ref: refs/heads/devfreq-testing
+    old: bca43da273110231b1d89ef20f80ae855c108392
+    new: 769ea35ab46e24255bf493f78a73329df0ca10b3
