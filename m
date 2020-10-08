@@ -1,25 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 08 Oct 2020 14:50:02 -0000
-Message-Id: <160436131742.22617.5315084087010088613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
+Date: Thu, 08 Oct 2020 15:01:20 -0000
+Message-Id: <160436131753.22617.1484215181401698881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/for-5.10/block
-    old: fe6f0cdc49263ae61cd3d33399662808c2398e86
-    new: 1da30f952a81718a9c3b651121a274b093f44932
-  - ref: refs/heads/for-5.10/io_uring
-    old: faf7b51c06973f947776af6c8f8a513475a2bfa1
-    new: ca6484cd308a671811bf39f3119e81966eb476e3
-  - ref: refs/heads/for-next
-    old: 7fad5df7ad8b9f8ad5539bdc4406688463faa889
-    new: 65e162674f67f30ccb1008b27443744942f6da2c
-  - ref: refs/heads/tif-task_work
-    old: 9297e8c5c18b5941ccd50a1d603cb3371c472c53
-    new: e669cd0a0a3e0581ad596b72cfcd1ba93d956ad1
+  - ref: refs/heads/iomap-5.10-merge
+    old: 3de825c1644a538e3f2917eedc50c9e3f55837d2
+    new: 6c58fbf7344f027175344b56865acd05dfc85c35
+  - ref: refs/heads/rt-growfs-fixes-5.10
+    old: 2eaff4b4f14ce549cf266fd858af54b8d05058a7
+    new: 755517c6848cad989cdfd481deb4c48152df3000
+  - ref: refs/tags/iomap-5.10-merge_2020-10-08
+    old: 0000000000000000000000000000000000000000
+    new: 8fb06835733b5563c31b3c082cae9082e34d610e
+  - ref: refs/tags/rt-growfs-fixes-5.10_2020-10-08
+    old: 0000000000000000000000000000000000000000
+    new: 6ba75126dc8bcc4dcff03a42ce40bb3a8192319c
+  - ref: refs/tags/xfs-5.10-merge_2020-10-08
+    old: 0000000000000000000000000000000000000000
+    new: d24c7e7150898c753d743f489c42a2d8a3bb8974
