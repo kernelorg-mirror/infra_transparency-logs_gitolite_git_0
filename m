@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Fri, 09 Oct 2020 15:38:31 -0000
-Message-Id: <160436133897.22617.10261749149613272849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Fri, 09 Oct 2020 15:39:31 -0000
+Message-Id: <160436133908.22617.2740299354348117040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/master
-    old: 1ba7c820275c3afe21b6fb70f4abe208ef67566c
-    new: 0c6896f449e857baf10371301fe28dfb125a3208
+  - ref: refs/heads/android-3.18-preview
+    old: 33900a8e35f953ae229d1feb11c7b78ffd7d4f83
+    new: 8d653892cffbac068a1cb0738438618b6816bff0
