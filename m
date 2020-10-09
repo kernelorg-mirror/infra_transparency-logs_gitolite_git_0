@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-stable
-Date: Fri, 09 Oct 2020 05:51:52 -0000
-Message-Id: <160436132758.22617.11484941308341589578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/linux
+Date: Fri, 09 Oct 2020 05:59:24 -0000
+Message-Id: <160436132767.22617.8607152297810477783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/iwamatsu/linux-stable
+user: ebiggers
+repo: pub/scm/linux/kernel/git/ebiggers/linux
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 241a9224205165babcfada77174533ac18d1bd23
-    new: e862f3dd07c8b4cd6da227fccffb3ec89eba8e51
+  - ref: refs/heads/f2fs-pending
+    old: 3cc0834a8296a9604094e1f56d5e4aedd5d1efe3
+    new: 374619fe6d26294273426f3a529cc0d336f368ed
