@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Fri, 09 Oct 2020 07:07:36 -0000
-Message-Id: <160436132911.22617.4342007263627244114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-stable
+Date: Fri, 09 Oct 2020 07:15:28 -0000
+Message-Id: <160436132921.22617.13814692858954570430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/iwamatsu/linux-stable
 changes:
-  - ref: refs/heads/testing/net-next-mlx5
-    old: 514cd6e0ee394c129a1707ef41f042cb65454ae5
-    new: b9d0795be358e7c43b1f1ca5f55f9b585b4233ad
+  - ref: refs/tags/iwamatsu/linux-4.4.y-20200926
+    old: 0000000000000000000000000000000000000000
+    new: f7c3b5a55227c2872b8cab22f0de709e168a9244
