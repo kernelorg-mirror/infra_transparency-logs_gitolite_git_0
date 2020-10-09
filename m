@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/song/md
-Date: Fri, 09 Oct 2020 05:40:11 -0000
-Message-Id: <160436132728.22617.15601629749370987980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-stable
+Date: Fri, 09 Oct 2020 05:40:46 -0000
+Message-Id: <160436132737.22617.6328501154697220788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: song
-repo: pub/scm/linux/kernel/git/song/md
+user: iwamatsu
+repo: pub/scm/linux/kernel/git/iwamatsu/linux-stable
 changes:
-  - ref: refs/heads/md-next
-    old: 03ee70c404b671674dc365870588e3bc3733735a
-    new: b44c018cdf748b96b676ba09fdbc5b34fc443ada
+  - ref: refs/heads/linux-4.19.y
+    old: e0589f6e5cdc82fb8089f01fa0686d40bcfa0fae
+    new: d7b57155724a481acc7ac67fe09fa01faae0f0a6
