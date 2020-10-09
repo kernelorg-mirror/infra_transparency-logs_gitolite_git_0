@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 09 Oct 2020 00:53:50 -0000
-Message-Id: <160436132504.22617.5783937957947683249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Fri, 09 Oct 2020 00:55:59 -0000
+Message-Id: <160436132515.22617.810124168547476486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
   - ref: refs/heads/master
-    old: d9fb8c507d42256034b457ec59347855bec9e569
-    new: de997e545df4d7c61f7fe7e7cd12650abff8642d
+    old: 73e0f143b73d80889124e209548ee46834c6b559
+    new: cbca977ea121d7483b0c2351b17dca08a21cb1ca
