@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 09 Oct 2020 19:34:32 -0000
-Message-Id: <160436134154.22617.17633546304525091059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Fri, 09 Oct 2020 20:02:59 -0000
+Message-Id: <160436134164.22617.795902834583465948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/master
-    old: 91bca7f7104c3e98b9d47c2b5e3622bf7a6a89e1
-    new: 9f0bb95eeeb4677fec92a17133d350430b33f027
+  - ref: refs/heads/ceph-testing
+    old: 52cfe076d1fa1a47a44bca3e1029a1ede32a8de6
+    new: 6368c031613997bc15463ca140f68e6103c9c194
