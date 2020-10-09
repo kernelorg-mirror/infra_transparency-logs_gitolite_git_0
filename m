@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 09 Oct 2020 14:42:36 -0000
-Message-Id: <160436133776.22617.7375959100162695548@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libtrace/libtraceevent
+Date: Fri, 09 Oct 2020 14:46:53 -0000
+Message-Id: <160436133786.22617.5515886155004895818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: rostedt
+repo: pub/scm/libs/libtrace/libtraceevent
 changes:
-  - ref: refs/heads/for-linus
-    old: 858daa2de66f16d3bd1a8f2b8f88714483f26fa5
-    new: 7ffe09eebf732f9c95623613fb706dada858c07d
-  - ref: refs/heads/for-next
-    old: ee5262c965c592d3bb16ccd2c7fd4a82c89de054
-    new: c890e30b069a2792a5a34e8510a7a437dd6f5b3d
+  - ref: refs/heads/libtraceevent
+    old: c3dade791b9dd5ea6ee95808eda3b1c8f3e14cc2
+    new: 664601aa3785df31153f6cbdeafa3b8c9e47b869
