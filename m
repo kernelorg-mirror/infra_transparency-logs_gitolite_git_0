@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Fri, 09 Oct 2020 06:27:08 -0000
-Message-Id: <160436132828.22617.4899246819277471529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 09 Oct 2020 06:29:40 -0000
+Message-Id: <160436132837.22617.5735562906669062597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/fixes
-    old: afd7f30886b0b445a4240a99020458a9772f2b89
-    new: 4243219141b67d7c2fdb2d8073c17c539b9263eb
+  - ref: refs/heads/testing/net-next-mlx5
+    old: 7d226c56b84e1519630ec6c20a08b65f7c2d12b0
+    new: f7f9e45eef6f43d586b9009fe10b27bfda2440b8
