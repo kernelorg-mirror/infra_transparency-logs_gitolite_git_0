@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwamatsu/linux-stable
-Date: Fri, 09 Oct 2020 04:13:18 -0000
-Message-Id: <160436132698.22617.5592380003333071853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Fri, 09 Oct 2020 04:33:18 -0000
+Message-Id: <160436132707.22617.14891257829588224593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/iwamatsu/linux-stable
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/linux-4.19.y
-    old: 796c03b9adee476e4b800de30dafb0715b92ea07
-    new: e0589f6e5cdc82fb8089f01fa0686d40bcfa0fae
+  - ref: refs/heads/dev
+    old: a8e716fa7f87d75aa7ec944fc4d61a51835c2a82
+    new: 7369daac4fb84b48d47f10ea5fd42eb6515437f8
