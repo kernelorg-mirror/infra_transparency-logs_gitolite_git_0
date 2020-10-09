@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
-Date: Fri, 09 Oct 2020 15:02:29 -0000
-Message-Id: <160436133830.22617.3757351003188093744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Fri, 09 Oct 2020 15:11:21 -0000
+Message-Id: <160436133837.22617.6140039432680382210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/zanussi/linux-trace
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/ftrace/dynstring-fixes-v1
-    old: 0000000000000000000000000000000000000000
-    new: 58a991068a6fb8c03aa0755dfd72c9b8e83ee536
+  - ref: refs/heads/master
+    old: 09b3ab8782e79e5ab13e0cd9fce8d27582f64d03
+    new: b7d96bca1f004b5f26ee51ea9c9749a28dac8316
