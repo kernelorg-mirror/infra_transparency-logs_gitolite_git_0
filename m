@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 09 Oct 2020 07:57:35 -0000
-Message-Id: <160436133210.22617.10156893790021728462@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 09 Oct 2020 08:02:49 -0000
+Message-Id: <160436133221.22617.13968818336917273410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: d6904ceb3ffee7590699db2b1f95089dbbec06f8
-    new: 80396d76da65fc8b82581c0260c25a6aa0a495a3
+  - ref: refs/heads/net-next-mlx5
+    old: f59c1e29a7d56d5195453146b74470b18ed65979
+    new: ac129519a93532100c1c27184db69c67ab454d35
