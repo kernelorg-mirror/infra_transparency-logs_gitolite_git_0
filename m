@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Sat, 10 Oct 2020 16:35:33 -0000
-Message-Id: <160436134811.22617.13434292449081756809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 10 Oct 2020 16:38:51 -0000
+Message-Id: <160436134822.22617.7954448026266236610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: c77fb07fae36a02c382b729f856d45dade88a581
-    new: 16573e7cb5ad6f94f1fd41153dfdf2aef85fe310
+  - ref: refs/heads/testing
+    old: 65d722f9c49638bcbd95f8ae970bbd4dda5c3d2f
+    new: 5b19ca2c78a0838976064c0347e46a2c859b541d
