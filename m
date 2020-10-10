@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ndctl/ndctl
-Date: Sat, 10 Oct 2020 05:27:18 -0000
-Message-Id: <160436134516.22617.12594312290453769566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 10 Oct 2020 06:53:29 -0000
+Message-Id: <160436134523.22617.13798370329287666029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/utils/kernel/ndctl/ndctl
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/v70.1
-    old: 0000000000000000000000000000000000000000
-    new: ef6a0281b2508ae862012ce705a2cce363c88437
+  - ref: refs/heads/staging-next
+    old: 76c3bdd67d27289b9e407113821eab2a70bbcca6
+    new: 41f0666f0f60997dea10e716df728f330525052e
