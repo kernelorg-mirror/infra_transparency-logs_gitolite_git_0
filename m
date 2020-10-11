@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Sun, 11 Oct 2020 20:00:24 -0000
-Message-Id: <160436135939.22617.14634427456398987872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rw/ubifs
+Date: Sun, 11 Oct 2020 20:06:11 -0000
+Message-Id: <160436135948.22617.15741945891969499160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: rw
+repo: pub/scm/linux/kernel/git/rw/ubifs
 changes:
-  - ref: refs/heads/master
-    old: 52b07e56af6414a1623901e18bf6a217ec33c11f
-    new: d1c362e1dd68a421cf9033404cf141a4ab734a5d
+  - ref: refs/heads/next
+    old: b30e2238b7ff0c3cbe27f7bf024d73e17842f5fc
+    new: e2a05cc7f8229e150243cdae40f2af9021d67a4a
