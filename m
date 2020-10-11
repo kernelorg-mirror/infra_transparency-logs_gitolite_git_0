@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Sun, 11 Oct 2020 19:53:43 -0000
-Message-Id: <160436135929.22617.7807680690661309439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Sun, 11 Oct 2020 20:00:24 -0000
+Message-Id: <160436135939.22617.14634427456398987872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mraynal
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/tags/nand/for-5.10
-    old: 0000000000000000000000000000000000000000
-    new: ef5e41c83d92ba03324af59026418139ddc482fe
+  - ref: refs/heads/master
+    old: 52b07e56af6414a1623901e18bf6a217ec33c11f
+    new: d1c362e1dd68a421cf9033404cf141a4ab734a5d
