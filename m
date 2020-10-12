@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Mon, 12 Oct 2020 22:29:52 -0000
-Message-Id: <160436138512.22617.8924064425992154765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 12 Oct 2020 22:32:51 -0000
+Message-Id: <160436138523.22617.7651999253323359861@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkubecek
-repo: pub/scm/network/ethtool/ethtool
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/next
-    old: 13164a2786ae2cff800927da4b716f5ad7df50d3
-    new: aef58b7ad1df812b49ef074041837a2108c62e2e
+  - ref: refs/heads/master
+    old: 1c6890707eb1438b0fb4e0a10d4afe48a217628b
+    new: 2646fb032f511862312ec8eb7f774aaededf310d
