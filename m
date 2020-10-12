@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Mon, 12 Oct 2020 15:57:36 -0000
-Message-Id: <160436137790.22617.4721380495154479543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 12 Oct 2020 16:05:53 -0000
+Message-Id: <160436137797.22617.5969038660830359578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
   - ref: refs/heads/master
-    old: b1dd3f12bbe8bc2ca3515b82b2363f8b3bd455ea
-    new: feec1b9edd37e7ceb190362b18397054fc5c8061
+    old: 6beb1792a233851a1ee0e555e9395909ed3ae7e9
+    new: a9863c90f5031a8fde56351f09fade3cec3ea4f0
+  - ref: refs/heads/rcu/next
+    old: 75c79a5dd72c1bb59f6bd6c5ec36f3a6516795cd
+    new: a9863c90f5031a8fde56351f09fade3cec3ea4f0
