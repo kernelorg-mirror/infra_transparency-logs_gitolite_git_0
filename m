@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Mon, 12 Oct 2020 06:28:58 -0000
-Message-Id: <160436136399.22617.6084543179943856680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 12 Oct 2020 06:40:27 -0000
+Message-Id: <160436136406.22617.8557485267995611336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/perf/inject-speedup-v4
-    old: 50985820f5d7128a7952d983a4820ad31b48b01b
-    new: 104579f5a03c1000749a1eaf95796c0ffeadb43d
+  - ref: refs/heads/debugfs_cleanup
+    old: a14cd9f8d188f8488d723e11095240710f368c4b
+    new: 504a7b9422191386279b76fbe221a99de1696f54
