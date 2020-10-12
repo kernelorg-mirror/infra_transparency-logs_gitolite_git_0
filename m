@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Mon, 12 Oct 2020 04:55:01 -0000
-Message-Id: <160436136319.22617.1276868520571393567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
+Date: Mon, 12 Oct 2020 05:06:12 -0000
+Message-Id: <160436136327.22617.7698879658532765112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-korg-remail
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 74fdd585bc81aa57f0cb1667abc4700e04b913f8
-    new: ff1876500128a430dc890cfb43b96b37b2ba768a
+  - ref: refs/heads/master
+    old: da690031a5d6d50a361e3f19f3eeabd086a6f20d
+    new: bbf5c979011a099af5dc76498918ed7df445635b
