@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 12 Oct 2020 15:53:49 -0000
-Message-Id: <160436137783.22617.3622507356817352188@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Mon, 12 Oct 2020 15:57:36 -0000
+Message-Id: <160436137790.22617.4721380495154479543@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/core-static_call-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 69e0ad37c9f32d5aa1beb02aab4ec0cd055be013
+  - ref: refs/heads/master
+    old: b1dd3f12bbe8bc2ca3515b82b2363f8b3bd455ea
+    new: feec1b9edd37e7ceb190362b18397054fc5c8061
