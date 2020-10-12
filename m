@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
-Date: Mon, 12 Oct 2020 23:41:43 -0000
-Message-Id: <160436138637.22617.3253107463174533117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 12 Oct 2020 23:49:41 -0000
+Message-Id: <160436138648.22617.7725095204148892030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chunkuang.hu
-repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/mediatek-decouple-sub-driver
-    old: 0000000000000000000000000000000000000000
-    new: 7b7b059a5681faf6336bafe8dec4a596aa870ed2
+  - ref: refs/heads/master
+    old: 2646fb032f511862312ec8eb7f774aaededf310d
+    new: 22230cd2c55bd27ee2c3a3def97c0d5577a75b82
