@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Mon, 12 Oct 2020 08:29:56 -0000
-Message-Id: <160436136655.22617.13505240407142649108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 12 Oct 2020 08:45:46 -0000
+Message-Id: <160436136666.22617.11058268929032790831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/for-next
-    old: d78092e4937de9ce55edcb4ee4c5e3c707be0190
-    new: 413daa1a3f4a50af7172a862f391867711e9bc04
+    old: 6d260f74083b69639ba72d7238efbf26835e64c4
+    new: 0000000000000000000000000000000000000000
