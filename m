@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
-Date: Mon, 12 Oct 2020 20:02:04 -0000
-Message-Id: <160436138323.22617.8598722995305620471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
+Date: Mon, 12 Oct 2020 20:07:12 -0000
+Message-Id: <160436138334.22617.440224297571155581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/linux
+user: zanussi
+repo: pub/scm/linux/kernel/git/zanussi/linux-trace
 changes:
-  - ref: refs/heads/android-3.18-preview
-    old: 19f0d3ef761baac74178808863e52a15d132509c
-    new: 0739a46611d229d5b9d3a8fd81c816565bd7f747
+  - ref: refs/heads/ftrace/dynstring-fixes-v2
+    old: 9c12e4f672ee2869f8efe06774541f60ede018f9
+    new: 0000000000000000000000000000000000000000
