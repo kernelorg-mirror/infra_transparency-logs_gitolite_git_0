@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 12 Oct 2020 22:12:02 -0000
-Message-Id: <160436138501.22617.2130019574391387467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Mon, 12 Oct 2020 22:29:52 -0000
+Message-Id: <160436138512.22617.8924064425992154765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: mkubecek
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/tags/seccomp-v5.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 95fe9e5b9857d261f6a17bd60cc108478d052d19
+  - ref: refs/heads/next
+    old: 13164a2786ae2cff800927da4b716f5ad7df50d3
+    new: aef58b7ad1df812b49ef074041837a2108c62e2e
