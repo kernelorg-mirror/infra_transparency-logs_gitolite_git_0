@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 12 Oct 2020 03:25:04 -0000
-Message-Id: <160436136292.22617.16465173866389872384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Mon, 12 Oct 2020 03:30:52 -0000
+Message-Id: <160436136301.22617.15862814605445347364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/kbuild
-    old: 7dfbea4c468cfbc7e1ceb619fe337e7582eb1d2d
-    new: 172aad81a882443eefe1bd860c4eddc81b14dd5b
+  - ref: refs/heads/linus
+    old: 1b0df11fde0f14a269a181b3b7f5122415bc5ed7
+    new: 3093e7c16e12d729c325adb3c53dde7308cefbd8
