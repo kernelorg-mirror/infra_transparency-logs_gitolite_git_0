@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 12 Oct 2020 10:33:10 -0000
-Message-Id: <160436136859.22617.1348991750536248044@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 12 Oct 2020 10:33:22 -0000
+Message-Id: <160436136870.22617.1445466851630372638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/core-debugobjects-2020-10-12
-    old: 0000000000000000000000000000000000000000
-    new: 584660692988d40291fcf133411f8f019dcccbe7
+  - ref: refs/heads/bleeding-edge
+    old: 4ae5e76f4c5d75baac0f3466ab0798c6d124a4bf
+    new: 91e0225c546b542d828011feef9fb155e18b7941
+  - ref: refs/heads/linux-next
+    old: 4ae5e76f4c5d75baac0f3466ab0798c6d124a4bf
+    new: 91e0225c546b542d828011feef9fb155e18b7941
+  - ref: refs/heads/testing
+    old: 4ae5e76f4c5d75baac0f3466ab0798c6d124a4bf
+    new: 91e0225c546b542d828011feef9fb155e18b7941
