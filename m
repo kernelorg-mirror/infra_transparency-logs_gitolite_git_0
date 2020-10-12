@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
-Date: Mon, 12 Oct 2020 20:07:33 -0000
-Message-Id: <160436138345.22617.5698700243387219146@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 12 Oct 2020 20:22:05 -0000
+Message-Id: <160436138356.22617.4725495923062538225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/zanussi/linux-trace
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/ftrace/dynstring-fixes-v2
+  - ref: refs/tags/for-5.10-tag
     old: 0000000000000000000000000000000000000000
-    new: 4f445625d0d6dc0656e550057aa784d56832b5f2
+    new: c43a6a9efa5c142d3f7be0d6acee32fa657d2acb
