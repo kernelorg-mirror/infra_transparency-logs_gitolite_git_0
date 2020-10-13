@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Tue, 13 Oct 2020 16:22:06 -0000
-Message-Id: <160436139391.22617.3421522443258034059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 13 Oct 2020 16:23:40 -0000
+Message-Id: <160436139401.22617.8971744495788686186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/memfd-secret/v7
-    old: 0000000000000000000000000000000000000000
-    new: 7be844797e5928184f1a29e4695636a1a47560f4
+  - ref: refs/heads/master
+    old: 865c50e1d279671728c2936cb7680eb89355eeea
+    new: dfef313e999058530396497fd41399c0a637c188
