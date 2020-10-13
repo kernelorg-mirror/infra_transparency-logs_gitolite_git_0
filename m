@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Tue, 13 Oct 2020 14:17:00 -0000
-Message-Id: <160436139178.22617.11907460221934087559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 13 Oct 2020 14:18:18 -0000
+Message-Id: <160436139189.22617.413832051331470208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/v5.4-rt
-    old: 89246321ea7f21ccceae9c8f4d286fcbb3422dbf
-    new: 3a90ddd935ff32dbbdf78721cfe776b71a35845f
+  - ref: refs/heads/vbus
+    old: 0000000000000000000000000000000000000000
+    new: 1a298c5054c7d6ffd7cb6bc7bb7bb6ce105f0e97
