@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Tue, 13 Oct 2020 02:52:51 -0000
-Message-Id: <160436138761.22617.13445144428692775143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Tue, 13 Oct 2020 02:54:34 -0000
+Message-Id: <160436138770.22617.4094858096609168381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
 changes:
-  - ref: refs/heads/for-next
-    old: 376dcfe3a4e5a5475a84e6b5f926066a8614f887
-    new: ccdf7fae3afaeaf0e5dd03311b86ffa56adf85ae
+  - ref: refs/heads/master
+    old: 7b9be800756f60bf5bb7baf39c7d221ecb877863
+    new: 865c50e1d279671728c2936cb7680eb89355eeea
