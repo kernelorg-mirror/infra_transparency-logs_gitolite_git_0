@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 13 Oct 2020 09:38:51 -0000
-Message-Id: <160436138990.22617.9445166384850535070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 13 Oct 2020 09:42:03 -0000
+Message-Id: <160436138997.22617.3213712936114834095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/tip/tip
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/x86_asm_for_v5.10
-    old: e1a31af0b9afa312c175105e9cfc8ec8c1795c23
-    new: 69aeb25150dfcc526152a7ef26033be03e090c7c
+  - ref: refs/tags/gpio-v5.10-1
+    old: 0000000000000000000000000000000000000000
+    new: cc272f3b9b4fa047ffcee39901600f2ee79cef0f
