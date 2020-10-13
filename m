@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 13 Oct 2020 16:39:40 -0000
-Message-Id: <160436139480.22617.959676180220726974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Tue, 13 Oct 2020 16:44:35 -0000
+Message-Id: <160436139489.22617.16299467109161852914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/for-next
-    old: 4d53c8279a20d63c4043c68e46face938e8ccf97
-    new: 65ae3e4e553fb1aae71abed2b605bb3daad2f15b
+  - ref: refs/heads/next-integrity-testing
+    old: bfa46be051c194a941641c128f5e6f315f1ec232
+    new: 1a6fef4c12f1b00150e2d2abcfde197ba7146731
