@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 13 Oct 2020 19:07:50 -0000
-Message-Id: <160436139633.22617.1906392434434761553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Tue, 13 Oct 2020 19:09:11 -0000
+Message-Id: <160436139643.22617.14509793623595923842@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: 60c52212520b905a1740d3c8815c34cc48471c5c
-    new: 8cf503ce5956e4c287e13d5c7761a03fbb4b54cc
+  - ref: refs/heads/misc-next
+    old: 2cdf113238b158021215b742156fc9c08566fb60
+    new: 2cbd1e5f4c89ec31910eb15e73d84d8218b483d4
