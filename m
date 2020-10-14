@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 14 Oct 2020 06:10:31 -0000
-Message-Id: <160436140176.22617.18061608823273197513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Wed, 14 Oct 2020 06:27:19 -0000
+Message-Id: <160436140186.22617.10402180586112357358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/auto-latest
-    old: f1fd159ac6fa12cc197caae397b36060f41cacef
-    new: 80f92ca9b86c71450f003d39956fca4327cc5586
-  - ref: refs/heads/master
-    old: 2c8a2700c3256eefe1e783a104b420af09424e54
-    new: 80f92ca9b86c71450f003d39956fca4327cc5586
+  - ref: refs/heads/dev
+    old: 088c2f3abb21f3c23a62d7809073daa77508b54e
+    new: d549d1fc363e098468706e99c786f2c2575a855a
