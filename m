@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 14 Oct 2020 09:52:42 -0000
-Message-Id: <160436140674.22617.6427903893658889021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 14 Oct 2020 09:55:56 -0000
+Message-Id: <160436140682.22617.13334757893245023793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/vsp1/pa-phase
-    old: 4c1824ee99b0770584595b7a45d242036a2b04f9
-    new: d2606552ddb7871f0dd703f3655dec6bd7482407
+  - ref: refs/heads/master
+    old: a4412a1d871289ba0361357ef8b8cbcdebd32128
+    new: ada7826433382b6312bc7b81785e50c204ce404c
