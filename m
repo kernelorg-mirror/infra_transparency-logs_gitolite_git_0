@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 14 Oct 2020 14:18:03 -0000
-Message-Id: <160436140914.22617.7310866358325691265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 14 Oct 2020 14:21:29 -0000
+Message-Id: <160436140925.22617.15773280689698829290@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/devicetree-for-5.10
-    old: 801d402a63f142708cd016169bd917ba23494238
-    new: 2bc26fc7eb56d84294af8ba10d574574f42824ca
+  - ref: refs/heads/master
+    old: eff2c33db294fb28b3a609075c9c925b20917c3a
+    new: 99e19601503f0694e166d34ead416dae90d15385
