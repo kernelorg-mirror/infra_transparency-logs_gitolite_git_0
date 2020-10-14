@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 14 Oct 2020 13:04:00 -0000
-Message-Id: <160436140801.22617.10848408302604678410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+Date: Wed, 14 Oct 2020 13:08:30 -0000
+Message-Id: <160436140811.22617.9624778035255861375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
 changes:
-  - ref: refs/heads/for-next/scmi
-    old: fd7c58ee3026a2121bf04cbaf19ac7e8d80fd37b
-    new: b2cd15549b1fad6b0725c7a5a89ec3d41723fe8f
+  - ref: refs/heads/master
+    old: 5ee1c7d65c26b90b796362ac1b5715435e2a1384
+    new: 4f41e9d6437d03e7ce9279076107dd08f46656f3
