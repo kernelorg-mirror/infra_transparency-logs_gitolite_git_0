@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Wed, 14 Oct 2020 09:44:03 -0000
-Message-Id: <160436140666.22617.15159200481711521036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 14 Oct 2020 09:52:42 -0000
+Message-Id: <160436140674.22617.6427903893658889021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/topic/field-bulk
-    old: ea470b82f205fc1b0b5276575da519bb7d86db25
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/vsp1/pa-phase
+    old: 4c1824ee99b0770584595b7a45d242036a2b04f9
+    new: d2606552ddb7871f0dd703f3655dec6bd7482407
