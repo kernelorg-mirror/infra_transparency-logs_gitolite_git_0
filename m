@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Wed, 14 Oct 2020 08:54:45 -0000
-Message-Id: <160436140629.22617.4250716659130330798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Wed, 14 Oct 2020 09:31:16 -0000
+Message-Id: <160436140637.22617.937876183466743502@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/master
-    old: db552da19c22ef44731f79b470d17425bb9a83fd
-    new: f2f5c62f7ece23627f2dac4a58f75ee3e085f051
+  - ref: refs/heads/android-3.18-preview
+    old: ce22085912ebbb1d1e66800928806d696d31ad55
+    new: 80be409dd0370066dd5ff513d52638e62b12409d
