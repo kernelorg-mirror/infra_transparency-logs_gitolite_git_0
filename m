@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 13 Oct 2020 23:58:45 -0000
-Message-Id: <160436139931.22617.8587899195192180051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andersson/remoteproc
+Date: Wed, 14 Oct 2020 00:00:09 -0000
+Message-Id: <160436139941.22617.559023863616463741@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: andersson
+repo: pub/scm/linux/kernel/git/andersson/remoteproc
 changes:
-  - ref: refs/heads/rgrp-glock-sharing
-    old: 862ef8e8b2c60680c63560044ebfd5e3cfe0bd16
-    new: 76ff664b97f2f80733e84d550a97b2b1e6359564
+  - ref: refs/heads/rproc-next
+    old: cb2d8d5b196c2e96e29343383c8c8d8db68b934e
+    new: ea47c6887b6d99e99e2cf8602384b6b7a17eaa23
