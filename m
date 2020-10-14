@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Wed, 14 Oct 2020 16:59:58 -0000
-Message-Id: <160436141108.22617.2276512517394483335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 14 Oct 2020 17:05:55 -0000
+Message-Id: <160436141115.22617.6293334069365206096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/clk-at91
-    old: cb783bbbcf54c36256006895c215e86c5e7266d8
-    new: c6968ac08d60d61c1f6d00b65a38b0e150688f98
+  - ref: refs/heads/x86/asm
+    old: 3e626682046e30282979f7d71e054cd4c00069a7
+    new: f75aef392f869018f78cfedf3c320a6b3fcfda6b
