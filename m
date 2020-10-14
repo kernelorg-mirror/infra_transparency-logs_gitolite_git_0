@@ -1,31 +1,49 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 14 Oct 2020 07:00:07 -0000
-Message-Id: <160436140238.22617.4894720284930938210@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 14 Oct 2020 07:20:03 -0000
+Message-Id: <160436140249.22617.7482847512739573209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-stable-queue
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/queue/4.14
-    old: 143a37943654a79742fab0222b8ef51b4d88c4d6
-    new: d0962d4fae4f1e67fe8342f76859cbf2704fd52e
-  - ref: refs/heads/queue/4.19
-    old: 269cfef6b42978d332ff8f0e889255658f133148
-    new: 846bdc33d46394a78291709ad5fa4d2858fdaf7c
-  - ref: refs/heads/queue/4.4
-    old: 1779016429f09282dae0f8283562019d1c56fb2c
-    new: bbac1b61da62b9bf3c383481e1f1999a57d054fe
-  - ref: refs/heads/queue/4.9
-    old: c912bbabd03341614249d61f5685cf564a640e69
-    new: 625b39c2de825f4eb2318cc5938d2d768ef3c66f
-  - ref: refs/heads/queue/5.4
-    old: 71d398be46654421becc8dd30d43be4129eed5df
-    new: bc0f2c26cb302873a714d442554a4a9d313e012a
-  - ref: refs/heads/queue/5.8
-    old: e6c999327e0b2cafa09454d792c63128dbe65d40
-    new: 3a0cc8089ec005dc601f4dccad70be476ea331f4
+  - ref: refs/heads/clk-bcm
+    old: 4ceb4b6bd286cef772061353b03e901bd7dd7a12
+    new: f6c992ca7dd4f49042eec61f3fb426c94d901675
+  - ref: refs/heads/clk-next
+    old: 426eab515007ae00678bfe7d835590ff6c21d736
+    new: 221f1f5dfa13c28b5d13dfcc438457ec8ce14597
+  - ref: refs/heads/clk-qcom
+    old: d46e5a39f9be9288f1ce2170c4c7f8098f4e7f68
+    new: 80a18f4a8567b73b95c03d96f4f566cbd54bc36b
+  - ref: refs/heads/clk-axi-clkgen
+    old: 0000000000000000000000000000000000000000
+    new: a3947209d380cfcbd081597954fe6ee254e9681f
+  - ref: refs/heads/clk-baikal
+    old: 0000000000000000000000000000000000000000
+    new: 9ba9ad8f5be0ff6af87ed23e4d872f4eb422b525
+  - ref: refs/heads/clk-const
+    old: 0000000000000000000000000000000000000000
+    new: 6487649ee8b81d6c3a4eb7f17505f7fe397fdca3
+  - ref: refs/heads/clk-ingenic
+    old: 0000000000000000000000000000000000000000
+    new: 1a3c4dd4e1633a4482df6dd030a365de6f26de2c
+  - ref: refs/heads/clk-mediatek
+    old: 0000000000000000000000000000000000000000
+    new: a68224832118b32b0fd0226f7626b051c442125e
+  - ref: refs/heads/clk-mmp2
+    old: 0000000000000000000000000000000000000000
+    new: 07c565b42a04f38c49c3b09f89917cdf282c4743
+  - ref: refs/heads/clk-prima2
+    old: 0000000000000000000000000000000000000000
+    new: eff06bd5e5f63b14ea1ad97fbb07bd41d92d323d
+  - ref: refs/heads/clk-qoriq
+    old: 0000000000000000000000000000000000000000
+    new: e9501b975a9efb499f2ecbe3374d433b25c5b4f4
+  - ref: refs/heads/clk-semicolon
+    old: 0000000000000000000000000000000000000000
+    new: 3270ee14557b583e9aa852d1bb413fc71ce1f0e0
