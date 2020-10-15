@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 15 Oct 2020 10:26:25 -0000
-Message-Id: <160436142096.22617.1561722954703953721@gitolite.kernel.org>
+Date: Thu, 15 Oct 2020 10:30:52 -0000
+Message-Id: <160436142107.22617.6513849238039451801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: ulfh
 repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
   - ref: refs/heads/fixes
-    old: 4243219141b67d7c2fdb2d8073c17c539b9263eb
-    new: 3e4fb4346c781068610d03c12b16c0cfb0fd24a3
+    old: 3e4fb4346c781068610d03c12b16c0cfb0fd24a3
+    new: b3e1ea16fb39fb6e1a1cf1dbdd6738531de3dc7d
