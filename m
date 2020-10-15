@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Thu, 15 Oct 2020 14:21:38 -0000
-Message-Id: <160436142373.22617.4891711793410591275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/infra/patchwork/procmail
+Date: Thu, 15 Oct 2020 15:05:41 -0000
+Message-Id: <160436142381.22617.12615683897481191894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: mricon
+repo: pub/scm/infra/patchwork/procmail
 changes:
-  - ref: refs/heads/for-next
-    old: ccdf7fae3afaeaf0e5dd03311b86ffa56adf85ae
-    new: e688c3db7ca69bea1872c5706aec6a7fdf89df17
+  - ref: refs/heads/master
+    old: 4518e892a586987ff843acb29b60d345cf533703
+    new: cf5b59ada6d7c16fff323779f090b2feba725179
