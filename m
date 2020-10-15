@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 15 Oct 2020 10:30:52 -0000
-Message-Id: <160436142107.22617.6513849238039451801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 15 Oct 2020 11:03:02 -0000
+Message-Id: <160436142115.22617.8710650429541364284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/fixes
-    old: 3e4fb4346c781068610d03c12b16c0cfb0fd24a3
-    new: b3e1ea16fb39fb6e1a1cf1dbdd6738531de3dc7d
+  - ref: refs/heads/debugfs_cleanup
+    old: 504a7b9422191386279b76fbe221a99de1696f54
+    new: 278eb821e97cb90f918863bc3d19c497300893f7
