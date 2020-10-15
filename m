@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 15 Oct 2020 18:44:13 -0000
-Message-Id: <160436142999.22617.16429364627441478009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
+Date: Thu, 15 Oct 2020 18:47:08 -0000
+Message-Id: <160436143009.22617.3312015699916841500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: jikos
+repo: pub/scm/linux/kernel/git/hid/hid
 changes:
-  - ref: refs/heads/master
-    old: 025584732ff965ecadc119a3e63cc7f435a3f72a
-    new: 4b6e3782e163bcc05ca2464647ce990af079feb7
+  - ref: refs/heads/for-5.10/i2c-hid
+    old: eafb2203626aedb599cc80aadcba533c917b53b0
+    new: 203c38fbe833abb47212db77004c05793b7220a3
+  - ref: refs/heads/for-linus
+    old: 35556bed836f8dc07ac55f69c8d17dce3e7f0e25
+    new: 3504e85cd8b1d18005f1867aa2a72bd48bd472fd
