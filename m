@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/spdx
-Date: Thu, 15 Oct 2020 06:00:17 -0000
-Message-Id: <160436141795.22617.5856843968791114414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Thu, 15 Oct 2020 06:00:38 -0000
+Message-Id: <160436141805.22617.6093739860720006841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/spdx
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/main
-    old: 856deb866d16e29bd65952e0289066f6078af773
-    new: 3e4fb4346c781068610d03c12b16c0cfb0fd24a3
+  - ref: refs/tags/tty-5.10-rc1
+    old: 17fc12d5076be720ba9daed663d7b3caaef21d70
+    new: 0000000000000000000000000000000000000000
