@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thermal/linux
-Date: Fri, 16 Oct 2020 08:30:34 -0000
-Message-Id: <160436144118.22617.14202030206248842539@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 16 Oct 2020 08:32:05 -0000
+Message-Id: <160436144126.22617.8064041245088310512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daniel.lezcano
-repo: pub/scm/linux/kernel/git/thermal/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/thermal-v5.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 29f8ae0f49b25321550d8864e0c8b4c880dd6818
+  - ref: refs/heads/irq/irqchip-next
+    old: 893a7cfb6b0bea650fafa43838d7f7f8f0f076bc
+    new: 7b05afb82acf475a13513f75dd053fcef5d498d8
