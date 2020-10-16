@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Fri, 16 Oct 2020 12:25:26 -0000
-Message-Id: <160436144402.22617.7593688237120076869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rw/uml
+Date: Fri, 16 Oct 2020 12:32:32 -0000
+Message-Id: <160436144410.22617.3832377256976966234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: rw
+repo: pub/scm/linux/kernel/git/rw/uml
 changes:
-  - ref: refs/heads/devel
-    old: 82a313407ec913c11e42b0759a716809d42edffc
-    new: 33533f1d99b53918d785901267d045f2964bfe5c
+  - ref: refs/tags/for-linus-5.10-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 1c5ad2d6282d11f3a0451acf1034216e1adf4379
