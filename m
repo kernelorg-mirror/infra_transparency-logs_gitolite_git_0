@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
-Date: Fri, 16 Oct 2020 16:48:05 -0000
-Message-Id: <160436144693.22617.5515586021039342228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 16 Oct 2020 16:54:32 -0000
+Message-Id: <160436144701.22617.15081419908603158746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jfern
-repo: pub/scm/linux/kernel/git/jfern/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/tags/sched/coresched/v8-debug-kernel-prot-patch
+  - ref: refs/heads/arm-aes-neonbs
     old: 0000000000000000000000000000000000000000
-    new: 3e49529b015854701b7dfd755cd40ee09d3eedeb
+    new: 1707dffd0b7654c79cc1fb76798d72dd574255ef
