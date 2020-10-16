@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 16 Oct 2020 16:54:32 -0000
-Message-Id: <160436144701.22617.15081419908603158746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/korg-helpers
+Date: Fri, 16 Oct 2020 17:11:28 -0000
+Message-Id: <160436144708.22617.1404115939263870569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/korg-helpers
 changes:
-  - ref: refs/heads/arm-aes-neonbs
-    old: 0000000000000000000000000000000000000000
-    new: 1707dffd0b7654c79cc1fb76798d72dd574255ef
+  - ref: refs/heads/master
+    old: 43b147ab65df7869f4dc91f2193ca91592ff4532
+    new: 1d54a8c8a09eacdc2ed1213afaa8639b7393b6ef
