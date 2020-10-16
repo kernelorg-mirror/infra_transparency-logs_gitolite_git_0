@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 16 Oct 2020 08:32:05 -0000
-Message-Id: <160436144126.22617.8064041245088310512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 16 Oct 2020 08:32:49 -0000
+Message-Id: <160436144135.22617.10869936880375686770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/irq/irqchip-next
-    old: 893a7cfb6b0bea650fafa43838d7f7f8f0f076bc
-    new: 7b05afb82acf475a13513f75dd053fcef5d498d8
+  - ref: refs/heads/staging-testing
+    old: 871375e875383fe51f96dc7ee9f65e90609a65f0
+    new: 2320710b1b02966d6b473e74014700533e718381
