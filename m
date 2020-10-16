@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Fri, 16 Oct 2020 12:08:19 -0000
-Message-Id: <160436144394.22617.2242937310878309708@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Fri, 16 Oct 2020 12:25:26 -0000
+Message-Id: <160436144402.22617.7593688237120076869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/tags/mtd/for-5.10
-    old: 0000000000000000000000000000000000000000
-    new: f2171e54b5300bd5fe347b6cacdf63d8ca79c536
+  - ref: refs/heads/devel
+    old: 82a313407ec913c11e42b0759a716809d42edffc
+    new: 33533f1d99b53918d785901267d045f2964bfe5c
