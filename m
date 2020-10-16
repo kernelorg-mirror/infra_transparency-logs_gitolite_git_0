@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 16 Oct 2020 13:38:48 -0000
-Message-Id: <160436144456.22617.2449719159840602161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 16 Oct 2020 13:40:29 -0000
+Message-Id: <160436144464.22617.5282808589686183802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/f31
-    old: aef9eae57f1e2804d0303e3a0908a218727eace4
-    new: da25b84e9096a1f9cfd6f60a7d09aa021a6dcc26
-  - ref: refs/tags/kernel-5.8.15-100.fc31
-    old: 0000000000000000000000000000000000000000
-    new: 7b269ec63c453acd5b545b408650abf8266a3a39
-  - ref: refs/tags/kernel-5.8.15-101.fc31
-    old: 0000000000000000000000000000000000000000
-    new: da25b84e9096a1f9cfd6f60a7d09aa021a6dcc26
+  - ref: refs/heads/afs-fixes
+    old: f25a7033ecb675101f8bc060a7c5fbe0c9076fd3
+    new: 7530d3eb3dcf1a30750e8e7f1f88b782b96b72b8
