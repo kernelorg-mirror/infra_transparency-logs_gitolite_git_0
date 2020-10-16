@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Fri, 16 Oct 2020 16:20:35 -0000
-Message-Id: <160436144648.22617.16686617499245595856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Fri, 16 Oct 2020 16:23:32 -0000
+Message-Id: <160436144658.22617.17091917454735197361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/rc0+1-seves
-    old: 0000000000000000000000000000000000000000
-    new: f5e6a3b2a917949f9e2cf1e7c589d83d1fadf1e5
+  - ref: refs/heads/master
+    old: b762b778ac793bb5c64f0dc483487184dea2af9f
+    new: b337c97a8da7389af542501cb70aba2815e6f4f6
