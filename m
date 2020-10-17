@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/riscv/linux
-Date: Sat, 17 Oct 2020 01:06:56 -0000
-Message-Id: <160436144964.22617.10365007031411632205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
+Date: Sat, 17 Oct 2020 05:26:51 -0000
+Message-Id: <160436144972.22617.902463960766955574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/riscv/linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
-  - ref: refs/tags/riscv-for-linus-5.10-mw0
+  - ref: refs/heads/wip/experimental_fuse
     old: 0000000000000000000000000000000000000000
-    new: 1a9e8d62e96ce82e800fc110a83da5e59d9c76a5
+    new: 53b7074bb6b75b97dae882704056810ca93c5041
