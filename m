@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sat, 17 Oct 2020 21:41:24 -0000
-Message-Id: <160436145983.22617.13705536666085711525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sat, 17 Oct 2020 21:50:01 -0000
+Message-Id: <160436145990.22617.3733014735102484186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-greg/4.19-1
-    old: e4819bbbec6f32de961c39cfcd208887cf27aac9
-    new: 44583a961769485cb2b5685aa886239b0d085b91
-  - ref: refs/heads/for-greg/4.9-1
-    old: b7793ca3c4a20a403a3fb7da587b1aaab2590f64
-    new: b8cc03723f3b0fd543f960e1e6f745366e84d7f8
-  - ref: refs/heads/for-greg/5.8-1
-    old: 2dd9be4e11c75a0ceb6e83cc4086163fb6104c9d
-    new: 644972ae695b8ba4218cf4391c1c4375473bb5f9
-  - ref: refs/heads/for-greg/5.9-1
-    old: 0bce00b18103abecf8b198d94650dae6885aa0ac
-    new: a79776a21ce70b704f94a4d3ba112345a8da0ac6
+  - ref: refs/heads/for-next
+    old: 182dd589fd089abe38c473e0b9e88edea63daa01
+    new: 092a4bae42399892a8f7ba3cca51ac9b2ead8117
+  - ref: refs/heads/arch-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 91989c707884ecc7cd537281ab1a4b8fb7219da3
