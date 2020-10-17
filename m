@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
-Date: Sat, 17 Oct 2020 14:10:02 -0000
-Message-Id: <160436145724.22617.14344708032105536054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 17 Oct 2020 14:44:02 -0000
+Message-Id: <160436145734.22617.2145419110378472218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bot-korg-remail
-repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 4a2cb6974e9b0af732af3709a2b1c5b9bc95442c
-    new: a0f8bbe36a08149c024ea7b1b8017b31bee9cb76
+  - ref: refs/heads/main
+    old: 9ff9b0d392ea08090cd1780fb196f36dbb586529
+    new: 071a0578b0ce0b0e543d1e38ee6926b9cc21c198
