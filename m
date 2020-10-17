@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 17 Oct 2020 19:50:02 -0000
-Message-Id: <160436145942.22617.1972635361557268166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlawall/linux
+Date: Sat, 17 Oct 2020 21:15:46 -0000
+Message-Id: <160436145954.22617.7711007699385732027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jlawall
+repo: pub/scm/linux/kernel/git/jlawall/linux
 changes:
-  - ref: refs/heads/for-next
-    old: c89a141dacd1c11f1090377672b4463d6d6f5c94
-    new: 182dd589fd089abe38c473e0b9e88edea63daa01
-  - ref: refs/heads/io_uring-5.10
-    old: 9169f085637af1b86ce353c7f6f54e35b4c029db
-    new: 324bcf54c449c7b5b7024c9fa4549fbaaae1935d
+  - ref: refs/heads/for-5.10
+    old: 82c2d81361ecd142a54e84a9da1e287113314a4f
+    new: edc05fe5559e9b79e64cfec3b960f6a913b73493
