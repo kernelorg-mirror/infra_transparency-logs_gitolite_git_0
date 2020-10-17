@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Sat, 17 Oct 2020 09:52:06 -0000
-Message-Id: <160436145451.22617.6549306808438593230@gitolite.kernel.org>
+Date: Sat, 17 Oct 2020 09:53:32 -0000
+Message-Id: <160436145458.22617.17045314692569557922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: xiang
 repo: pub/scm/linux/kernel/git/xiang/erofs-utils
 changes:
   - ref: refs/heads/wip/experimental_fuse
-    old: 53b7074bb6b75b97dae882704056810ca93c5041
-    new: dd17a62507a0a7e7265fedc0cd9f09181d485071
+    old: dd17a62507a0a7e7265fedc0cd9f09181d485071
+    new: 04426cd97b8e1b1be20e619ea14995729792554c
