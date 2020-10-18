@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Sun, 18 Oct 2020 14:39:05 -0000
-Message-Id: <160436146208.22617.12155473846182340190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse-dev
+Date: Sun, 18 Oct 2020 16:35:15 -0000
+Message-Id: <160436146215.22617.18371973581426984191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: lucvoo
+repo: pub/scm/devel/sparse/sparse-dev
 changes:
-  - ref: refs/heads/dev
-    old: 76f86a32ac6ff07a687743051e8fc04531e5a37d
-    new: 8d8282d4a35839e8a3c5c2e20ddcf860790880aa
+  - ref: refs/heads/master
+    old: 5111ba3b608513b1bb8db2c381abfad7340be242
+    new: 6746138ae86af0e850fd155b43a8a0b9c398d907
