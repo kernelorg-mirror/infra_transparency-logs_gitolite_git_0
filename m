@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sun, 18 Oct 2020 13:21:20 -0000
-Message-Id: <160436146201.22617.15487370584957185966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Sun, 18 Oct 2020 14:39:05 -0000
+Message-Id: <160436146208.22617.12155473846182340190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/heads/for-greg/4.14-1
-    old: fc473b91f5c9cf1d7f2cb2bfa7ae6bf8c522603a
-    new: 41d4be80571f5ceaf9488f1daeafec685be0fac9
+  - ref: refs/heads/dev
+    old: 76f86a32ac6ff07a687743051e8fc04531e5a37d
+    new: 8d8282d4a35839e8a3c5c2e20ddcf860790880aa
