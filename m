@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Sun, 18 Oct 2020 21:12:52 -0000
-Message-Id: <160436146386.22617.13891210045832738909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+Date: Sun, 18 Oct 2020 21:13:48 -0000
+Message-Id: <160436146393.22617.11519307493911471284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
 changes:
-  - ref: refs/tags/linux-kselftest-kunit-5.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 9642501014e5c3de300ed43bc7ea4a1431c6be0d
+  - ref: refs/heads/master
+    old: 865c50e1d279671728c2936cb7680eb89355eeea
+    new: d3b03163a328f8680119bf93c9534e0f018e2a0b
