@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 19 Oct 2020 16:04:19 -0000
-Message-Id: <160436147393.22617.10866733585851934667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 19 Oct 2020 16:12:20 -0000
+Message-Id: <160436147401.22617.13816803302058264236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: cebedc51f1c24b0f773d2486b8adca4aadd958a9
-    new: 2a58871c00f77abfc45935812e7e62a9d8a59a40
+  - ref: refs/heads/master
+    old: 549738f15da0e5a00275977623be199fbbf7df50
+    new: bbf5c979011a099af5dc76498918ed7df445635b
