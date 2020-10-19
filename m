@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 19 Oct 2020 09:33:36 -0000
-Message-Id: <160436146789.22617.3807221024878396466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/openocd-jz4730
+Date: Mon, 19 Oct 2020 09:35:29 -0000
+Message-Id: <160436146796.22617.7258663123046920935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/openocd-jz4730
 changes:
-  - ref: refs/heads/devel
-    old: 33533f1d99b53918d785901267d045f2964bfe5c
-    new: 33f376327ade67d30d6c92610d4ba87ffdef0d42
-  - ref: refs/heads/master
-    old: b5fc7a89e58bcc059a3d5e4db79c481fb437de59
-    new: 7cf726a59435301046250c42131554d9ccc566b8
-  - ref: refs/heads/next_master
-    old: f2fb1afc57304f9dd68c20a08270e287470af2eb
-    new: b2926c108f9fd225d3fe9ea73fb5c35f48735d20
+  - ref: refs/heads/lr/jz4730
+    old: 0000000000000000000000000000000000000000
+    new: 529deb01b2c92a8954b60d5c9594d72c1e32c3fa
