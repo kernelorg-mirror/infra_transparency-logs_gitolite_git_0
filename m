@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
-Date: Mon, 19 Oct 2020 15:29:57 -0000
-Message-Id: <160436147299.22617.14430731237834652936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 19 Oct 2020 15:33:54 -0000
+Message-Id: <160436147310.22617.7750459515958722360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chunkuang.hu
-repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/mediatek-decouple-sub-driver
-    old: fb62541ada8dc54a3c7f9cee4aff40e6cf5ca13e
-    new: 8f93ef8ca78276913d7e151436e3b77d19e89e52
+  - ref: refs/heads/f33
+    old: 9c5fcef9394fb4bfbb35c3828e1f8f90f83275d3
+    new: 2a6c39afddb7394992bba01a84ee84f7dc5b6dc0
+  - ref: refs/tags/kernel-5.8.16-300.fc33
+    old: 0000000000000000000000000000000000000000
+    new: 2a6c39afddb7394992bba01a84ee84f7dc5b6dc0
