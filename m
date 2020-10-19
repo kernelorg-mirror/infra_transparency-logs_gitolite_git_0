@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Mon, 19 Oct 2020 02:05:49 -0000
-Message-Id: <160436146589.22617.10994680742302544118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Mon, 19 Oct 2020 03:26:17 -0000
+Message-Id: <160436146599.22617.1994469342534911107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
-  - ref: refs/heads/for-linus
-    old: 5fc27b098dafb8e30794a9db0705074c7d766179
-    new: bb0bc0cfeabc0d6865865e8d3a601bea6711f951
+  - ref: refs/heads/master
+    old: 259c7f69c2f0d620d4583e6e5ddefc6d56fbd842
+    new: cd5c0119deb9898fbb6e133021ddf25c14f6adf8
