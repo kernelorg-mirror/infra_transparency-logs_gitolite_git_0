@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Mon, 19 Oct 2020 11:56:25 -0000
-Message-Id: <160436147025.22617.17944106537970813474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/linux
+Date: Mon, 19 Oct 2020 12:21:57 -0000
+Message-Id: <160436147032.22617.12382153547459471648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: lee
+repo: pub/scm/linux/kernel/git/lee/linux
 changes:
-  - ref: refs/heads/vbus
-    old: b648a1851aec18dacd2a469ba5f7b526d234c8eb
-    new: 66a915e496b7631e7e8e47faae3036affd455a2d
+  - ref: refs/heads/android-3.18-preview
+    old: 0fc8af93b7169ae7479044325c95826d9db5939f
+    new: f8518c639e676ad220b502a48e9ca17f43cdf820
