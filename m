@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 19 Oct 2020 09:50:47 -0000
-Message-Id: <160436146810.22617.9110045798937493525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Mon, 19 Oct 2020 09:52:26 -0000
+Message-Id: <160436146820.22617.8999604900366753590@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
-  - ref: refs/heads/kvm-arm64/el2-pc
-    old: e7125b2bd70285f70637865b17ad2ecd087ba0bf
-    new: 0f7b1a6fa05af01ee5e13b65dbf7e16e3a227aa5
+  - ref: refs/heads/master
+    old: c17d0c5566f5ec149e6e3f3c1ce41081ecc75474
+    new: 30cb61df2947fca2254353d3c3511be10671e5a5
