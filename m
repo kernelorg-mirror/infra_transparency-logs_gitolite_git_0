@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Mon, 19 Oct 2020 16:15:14 -0000
-Message-Id: <160436147423.22617.1473089293401228445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 19 Oct 2020 16:18:38 -0000
+Message-Id: <160436147431.22617.9787488248598401795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: f5434cf5fc5b567359e1b9207bbab24c6782cfbd
-    new: 2f38000256d63f77a36cc49040436ba8647d09af
+  - ref: refs/heads/f32
+    old: bfeac767e26d56c81afa7c62d25af5c0a47feb68
+    new: 5f4bae9ce3a4fbc871dfe7d40fd82622fb4366b8
+  - ref: refs/tags/kernel-5.8.16-200.fc32
+    old: 0000000000000000000000000000000000000000
+    new: 5f4bae9ce3a4fbc871dfe7d40fd82622fb4366b8
