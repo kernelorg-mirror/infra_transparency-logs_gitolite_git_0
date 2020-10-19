@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 19 Oct 2020 15:28:43 -0000
-Message-Id: <160436147290.22617.10637663152518064893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Mon, 19 Oct 2020 15:29:57 -0000
+Message-Id: <160436147299.22617.14430731237834652936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 549738f15da0e5a00275977623be199fbbf7df50
-    new: b7c11f48ff81faf54bbf2cf16840617e11a4d6a6
-  - ref: refs/heads/for-next
-    old: c6e70a6fd5ceff381059e600156d78c1b94b7c60
-    new: b7c11f48ff81faf54bbf2cf16840617e11a4d6a6
+  - ref: refs/heads/mediatek-decouple-sub-driver
+    old: fb62541ada8dc54a3c7f9cee4aff40e6cf5ca13e
+    new: 8f93ef8ca78276913d7e151436e3b77d19e89e52
