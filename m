@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Mon, 19 Oct 2020 14:44:50 -0000
-Message-Id: <160436147251.22617.11269601383686019164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Mon, 19 Oct 2020 14:53:09 -0000
+Message-Id: <160436147259.22617.3606406581862518647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
-  - ref: refs/heads/rewrite_invalid_context_at_stop_endpoint
-    old: a09f431166ed310e82b5ee4a03d493ec1d76d75a
-    new: eae681e2e11a3d370aedbafd618422b0f57c3600
+  - ref: refs/heads/master
+    old: 15e294a0babc4c3167575f669541453efdffc031
+    new: dfed1ea7863343b95c1133f3444705622987178f
