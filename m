@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Mon, 19 Oct 2020 10:07:37 -0000
-Message-Id: <160436146887.22617.4221163441299883296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 19 Oct 2020 10:10:17 -0000
+Message-Id: <160436146895.22617.15890485560833636111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 8771d5e1920d9998bd5739829a81c5f43e7d8f36
-    new: 4e2a37df1ba216e7f612af504ec4f07b6c2c2657
+  - ref: refs/heads/extcon-next
+    old: dbc888072a976c2a7f74ad2df1ca3e6894f96002
+    new: c0b0793450855741d86b50d515614fc35fd7ba50
