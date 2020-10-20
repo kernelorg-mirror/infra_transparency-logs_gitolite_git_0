@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 20 Oct 2020 18:19:53 -0000
-Message-Id: <160436149088.22617.9675375016161763010@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Tue, 20 Oct 2020 18:31:42 -0000
+Message-Id: <160436149095.22617.3713218181891403291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 2b557a7dc770b55002b5eb2736f62d2404eef845
-    new: 2009b7275864f941740d80e746a3de962c4e099e
+    old: 9c72d2f5462e70f93d3a9dc397cd1950ffd69634
+    new: 017d5f56df345130dc68e96abe62b9ffd1be7acd
