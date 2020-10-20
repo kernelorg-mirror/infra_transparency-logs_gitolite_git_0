@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 20 Oct 2020 18:54:48 -0000
-Message-Id: <160436149129.22617.6359172412400124330@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Tue, 20 Oct 2020 19:09:52 -0000
+Message-Id: <160436149140.22617.8935123108410651152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: agruen
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/queue-next
-    old: e2810c617daf977d3f053bd6aca836574eaf3664
-    new: 18c1b5f5d95df5f935100763f7ada620138e13ec
+  - ref: refs/heads/for-next
+    old: 3aa642e35143c2d759d118866256daefc9d1242b
+    new: cc4fd490c54770432b3d77205a4db14543023bac
