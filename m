@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Tue, 20 Oct 2020 21:58:07 -0000
-Message-Id: <160436149273.22617.1507718896820101068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 20 Oct 2020 22:00:11 -0000
+Message-Id: <160436149280.22617.9969082688743440352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/ch/sha256
-    old: 5254881ecdc53200cf97c9dd56e32a64a32d24f7
-    new: a4de0e810b69710c3b32f6d253d80d16dec09f36
+  - ref: refs/heads/master
+    old: 38525c6919e2f6b27c1855905f342a0def3cbdcf
+    new: c4d6fe7311762f2e03b3c27ad38df7c40c80cc93
