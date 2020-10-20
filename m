@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Tue, 20 Oct 2020 08:41:04 -0000
-Message-Id: <160436148139.22617.17084494597129439432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Tue, 20 Oct 2020 09:28:28 -0000
+Message-Id: <160436148150.22617.5527598676577488064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/memfd-secret/v7
-    old: 37c96240a54842a855c9c63db1b7804df68c7213
-    new: 8cdffb17ed7b577a04c7e83a92e196358074a901
+  - ref: refs/heads/testing
+    old: 7f82c0c944969f278e351f862fd2da87048001db
+    new: dc5767e625ef3c21ff85206824c56e3b91b791fc
