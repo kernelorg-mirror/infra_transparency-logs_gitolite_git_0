@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Tue, 20 Oct 2020 10:29:07 -0000
-Message-Id: <160436148197.22617.16307352027187755332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 20 Oct 2020 11:01:02 -0000
+Message-Id: <160436148205.22617.7187567848868190391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/misc-next-bad
-    old: 0000000000000000000000000000000000000000
-    new: f7712d50b9e99b69347db243afef8e1f09f1262d
+  - ref: refs/heads/auxbus
+    old: f9588db3dd551d6f6ea52c0c5de522de6d116283
+    new: 51ed0db261c42c09dde4034537acc8193fb972ec
