@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Tue, 20 Oct 2020 11:40:19 -0000
-Message-Id: <160436148435.22617.12043612534450253647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 20 Oct 2020 11:40:06 -0000
+Message-Id: <160436148445.22617.12923904249737046239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: 2d3e8c9424c9dc938188a34d38d01865809fa434
-    new: 41ed2b09edb0fd5bab86712ae45f15d158bf0e9b
+  - ref: refs/heads/main
+    old: 9ff9b0d392ea08090cd1780fb196f36dbb586529
+    new: 270315b8235e3d10c2e360cff56c2f9e0915a252
