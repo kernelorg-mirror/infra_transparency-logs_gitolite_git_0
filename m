@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Wed, 21 Oct 2020 14:13:29 -0000
-Message-Id: <160436150215.22617.12327852703654529542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Wed, 21 Oct 2020 14:16:34 -0000
+Message-Id: <160436150222.22617.1033905989095975173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/master
-    old: bbe85027ce8019c73ab99ad1c2603e2dcd1afa49
-    new: c4d6fe7311762f2e03b3c27ad38df7c40c80cc93
+  - ref: refs/heads/dma-test
+    old: c272464a848e189a81bd61959723fab39a11b8e4
+    new: 05529d59adb5d603d683c61309487a01ac7bcb7b
