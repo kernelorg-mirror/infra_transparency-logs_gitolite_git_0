@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux
-Date: Wed, 21 Oct 2020 07:29:38 -0000
-Message-Id: <160436149592.22617.1436807063978040333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jdelvare/staging
+Date: Wed, 21 Oct 2020 07:55:19 -0000
+Message-Id: <160436149600.22617.9334762209657194714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux
+user: jdelvare
+repo: pub/scm/linux/kernel/git/jdelvare/staging
 changes:
-  - ref: refs/heads/master
-    old: 7cf726a59435301046250c42131554d9ccc566b8
-    new: c4d6fe7311762f2e03b3c27ad38df7c40c80cc93
+  - ref: refs/heads/dmi-for-linus
+    old: f5152f4ded3ce6d332d5e4f9d7e325c3b81cae1b
+    new: a3d13a0a23ea20a83d7148279a0ab68cc9a5962c
