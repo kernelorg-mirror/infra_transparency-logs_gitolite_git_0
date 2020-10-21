@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Wed, 21 Oct 2020 16:53:11 -0000
-Message-Id: <160436150551.22617.12508757889662506688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Wed, 21 Oct 2020 16:58:03 -0000
+Message-Id: <160436150562.22617.16601733560607504757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/docs/reliable-stacktrace
-    old: 600b88a31ae2e99d0ee9fd777d2b1758a5fa6986
-    new: aa2dd1a634b2e123ec3895c2f467957993d1515e
+  - ref: refs/heads/master
+    old: feec1b9edd37e7ceb190362b18397054fc5c8061
+    new: d64b116bba7a93335da63ddf21fa62818998dbc7
