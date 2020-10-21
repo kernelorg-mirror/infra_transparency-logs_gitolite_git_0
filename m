@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Wed, 21 Oct 2020 11:14:50 -0000
-Message-Id: <160436149892.22617.2886474777383725515@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Wed, 21 Oct 2020 11:14:53 -0000
+Message-Id: <160436149903.22617.1541184319118368148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/sched/core
-    old: feff2e65efd8d84cf831668e182b2ce73c604bbb
-    new: b96cf7ae8f6d9ca82a2f89d89abac3d5d29c1621
+  - ref: refs/heads/master
+    old: 9360d5abddc41c0f7ec21d4846d14ab082a1b990
+    new: 040fd7f585c9b9fcf4475d294b3f5ddf78405297
