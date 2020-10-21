@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/schbench
-Date: Wed, 21 Oct 2020 17:51:15 -0000
-Message-Id: <160436150580.22617.1366147763963470676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
+Date: Wed, 21 Oct 2020 18:09:27 -0000
+Message-Id: <160436150590.22617.15197944962669847961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/schbench
+user: rppt
+repo: pub/scm/linux/kernel/git/rppt/linux
 changes:
-  - ref: refs/heads/master
-    old: 8d43844d9a9b85debf06520057eb154949cda9de
-    new: 1a424054bd42a0b7486c731fe71d727e267c9f7b
+  - ref: refs/heads/kmap_pages
+    old: 0000000000000000000000000000000000000000
+    new: 325bee8971ba145691a81594e9c8a32e1e55cd01
