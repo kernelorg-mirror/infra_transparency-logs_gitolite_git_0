@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 21 Oct 2020 14:20:00 -0000
-Message-Id: <160436150232.22617.8284859070215874567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Wed, 21 Oct 2020 14:49:33 -0000
+Message-Id: <160436150243.22617.7920478034521255400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/locks-next
-    old: 1ad5f100e3ba73fe75615f720fa721f039759ee6
-    new: c4d6fe7311762f2e03b3c27ad38df7c40c80cc93
+  - ref: refs/heads/linux-next
+    old: 65457c87de6646fa684c3f3e134b8291322d3f33
+    new: 88a0d60c6445f315fbcfff3db792021bb3a67b28
+  - ref: refs/heads/vhost
+    old: 65457c87de6646fa684c3f3e134b8291322d3f33
+    new: 88a0d60c6445f315fbcfff3db792021bb3a67b28
+  - ref: refs/tags/for_linus
+    old: 7060e1b5e5d015000fa808acc1ce81ba70c9a3e1
+    new: 1dbc44c405087d39dc446437032adc01256e664c
