@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 21 Oct 2020 13:09:25 -0000
-Message-Id: <160436150083.22617.2116752240722483420@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Wed, 21 Oct 2020 13:21:32 -0000
+Message-Id: <160436150094.22617.4278689850216132004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/scmi_dt_defconfig
-    old: 733decff4c952b068582a8d28cf3003ccf8bdbea
-    new: ea93c9fed6a5fc6056fc4cef5046fb2ea985ff11
+  - ref: refs/heads/for-linus-5.10b
+    old: 32118f97f41d26a2447118fa956715cb4bd1bdac
+    new: 4553350ffe53c29156c61df584425ccfaabb2980
