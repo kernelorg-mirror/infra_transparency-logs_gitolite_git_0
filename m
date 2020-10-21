@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
-Date: Wed, 21 Oct 2020 05:35:21 -0000
-Message-Id: <160436149507.22617.2239886630253731768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Wed, 21 Oct 2020 05:46:21 -0000
+Message-Id: <160436149516.22617.9689351868576482945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/master
-    old: d59e3b1f19414b03466c8849941a302a96ec04c7
-    new: 002e90097977a4d10c8d73c808bdd2f02bd7fad7
+  - ref: refs/heads/xfrm-pcpu-v1
+    old: 0000000000000000000000000000000000000000
+    new: 6d32a7bc3ead1c856a57501676709fc2be0ed8ae
