@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 21 Oct 2020 19:29:57 -0000
-Message-Id: <160436150640.22617.17221131872746026336@gitolite.kernel.org>
+Date: Wed, 21 Oct 2020 19:32:08 -0000
+Message-Id: <160436150651.22617.14601053648532225344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jlayton
 repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
   - ref: refs/heads/ceph-fscrypt-experimental
-    old: 965aca9b4b0cc1a5e5d49b6fa55fe1dc4e698532
-    new: d362950091618abf7cba05560da0287201ddbc02
+    old: d362950091618abf7cba05560da0287201ddbc02
+    new: df42a9921abec8e5a4ffc34f835e668d53f86fcd
