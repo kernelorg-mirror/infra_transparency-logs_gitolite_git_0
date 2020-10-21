@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Wed, 21 Oct 2020 14:16:34 -0000
-Message-Id: <160436150222.22617.1033905989095975173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Wed, 21 Oct 2020 14:20:00 -0000
+Message-Id: <160436150232.22617.8284859070215874567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/dma-test
-    old: c272464a848e189a81bd61959723fab39a11b8e4
-    new: 05529d59adb5d603d683c61309487a01ac7bcb7b
+  - ref: refs/heads/locks-next
+    old: 1ad5f100e3ba73fe75615f720fa721f039759ee6
+    new: c4d6fe7311762f2e03b3c27ad38df7c40c80cc93
