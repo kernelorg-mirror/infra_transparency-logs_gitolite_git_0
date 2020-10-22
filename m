@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usbutils
-Date: Thu, 22 Oct 2020 11:29:52 -0000
-Message-Id: <160436151629.22617.7788076742063779513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Thu, 22 Oct 2020 11:31:25 -0000
+Message-Id: <160436151637.22617.18417436574839337616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usbutils
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
   - ref: refs/heads/master
-    old: e3a98cd4870e46cefbfaa1c6f3142c70351aba02
-    new: eb50412e39897a5e65e519fa64d682a994c776a4
+    old: 002e90097977a4d10c8d73c808bdd2f02bd7fad7
+    new: ec5a4fe357372b704022e2bbdc22f38be4eac028
