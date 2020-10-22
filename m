@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Thu, 22 Oct 2020 15:48:01 -0000
-Message-Id: <160436151895.22617.8621816858536315267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Thu, 22 Oct 2020 16:20:26 -0000
+Message-Id: <160436151906.22617.15003810194800445816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/tags/pwm/for-5.10-rc1
+  - ref: refs/heads/kvm/vectors
     old: 0000000000000000000000000000000000000000
-    new: 2a7f4b68a885dea9ab012e772e69ec7c1b542e58
+    new: f198932b881b1aa92541d5242575466301366e1b
