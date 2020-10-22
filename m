@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Thu, 22 Oct 2020 17:22:37 -0000
-Message-Id: <160436152032.22617.11885786368869322727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Thu, 22 Oct 2020 17:38:14 -0000
+Message-Id: <160436152043.22617.2183038445346815653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/master
-    old: 31cc578ae2de19c748af06d859019dced68e325d
-    new: c77761c8a59405cb7aa44188b30fffe13fbdd02d
+  - ref: refs/heads/testing
+    old: b0de1e5cfecf5b9d9d0acb46600a88c46d37552d
+    new: a0d036e29514ad77ad5cd151b4752fdce7c8e4f4
