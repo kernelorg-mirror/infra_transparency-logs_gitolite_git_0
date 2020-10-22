@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
-Date: Thu, 22 Oct 2020 12:20:21 -0000
-Message-Id: <160436151710.22617.2011358657227294230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Thu, 22 Oct 2020 12:23:27 -0000
+Message-Id: <160436151717.22617.11909309067154478857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/linux
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/erofs-pending
-    old: f1f90bd27451cb2f158831cb9dcc4cd5c9189433
-    new: c7bd41dbdf636c10ae6e117d4b7df82a6fa5a25d
+  - ref: refs/heads/linux-4.19.y-cip
+    old: 362741bec4364e3ecfe0c787ae1ae2dca2a6269f
+    new: 596f3ddeada22bfc0b26fcb91d24eedc0de33444
