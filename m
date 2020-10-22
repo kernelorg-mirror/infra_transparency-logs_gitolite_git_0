@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Thu, 22 Oct 2020 07:21:05 -0000
-Message-Id: <160436151378.22617.3985682091698144493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/linux-firmware
+Date: Thu, 22 Oct 2020 08:09:33 -0000
+Message-Id: <160436151389.22617.12077673350466585093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/linux-firmware
 changes:
-  - ref: refs/heads/flexcan-yaml
+  - ref: refs/heads/ath10k-20201022
     old: 0000000000000000000000000000000000000000
-    new: 3c151392bcf493c4e5b2c88559dbb136fe304b9a
+    new: 60cb7a28a5dce0b7da88498ee752d30b692090ba
