@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
-Date: Fri, 23 Oct 2020 08:28:13 -0000
-Message-Id: <160436152868.22617.5810880012657493094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 23 Oct 2020 08:38:43 -0000
+Message-Id: <160436152877.22617.25417719300630633@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master
-    old: 280f8d5cd11503b5172951aa6280e79ec608ec1d
-    new: 428db10e87d81599a470a45395d72aa8358bb970
+  - ref: refs/heads/for-next
+    old: 6be01212167b65d54794c8315e88804a34a2f8e9
+    new: 0000000000000000000000000000000000000000
