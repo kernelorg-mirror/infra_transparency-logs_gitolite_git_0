@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Fri, 23 Oct 2020 17:58:42 -0000
-Message-Id: <160436153742.22617.6414430019562265126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Fri, 23 Oct 2020 18:13:59 -0000
+Message-Id: <160436153749.22617.14282390533121516580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/scratch-fileozDHvN
+  - ref: refs/heads/v5.10/fixes
     old: 0000000000000000000000000000000000000000
-    new: 6e5329c6e6032cd997400b43b8299f607a61883e
+    new: f7d933388f11f66e5af9e5663a17f26523fddd07
