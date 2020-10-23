@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Fri, 23 Oct 2020 11:24:16 -0000
-Message-Id: <160436153064.22617.17169247767431062865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
+Date: Fri, 23 Oct 2020 11:26:22 -0000
+Message-Id: <160436153075.22617.2689978987329376792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: rppt
+repo: pub/scm/linux/kernel/git/rppt/linux
 changes:
-  - ref: refs/heads/for-5.10/upstream-fixes
-    old: 3c785a06dee99501a17f8e8cf29b2b7e3f1e94ea
-    new: 652f3d00de523a17b0cebe7b90debccf13aa8c31
+  - ref: refs/heads/kmap_pages
+    old: b9a7aba9a61fb2659371ed17756338b977b0c389
+    new: 8a1d2c639ac804c83dfed9d7882741cc1804ac0b
