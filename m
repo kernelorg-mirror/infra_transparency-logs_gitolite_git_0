@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Fri, 23 Oct 2020 12:14:01 -0000
-Message-Id: <160436153225.22617.2188239463536058902@gitolite.kernel.org>
+Date: Fri, 23 Oct 2020 12:14:27 -0000
+Message-Id: <160436153235.22617.18105612524983937624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jwboyer
 repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/master
-    old: 58d41d0facca2478d3e45f6321224361519aee96
-    new: dae4b4cd084102cd49c37aa8b579b208028ab025
+  - ref: refs/notes/signatures/tar
+    old: da4aec2840dfff1c91760d511f9303e9b7c06eaf
+    new: 0b3da73c4dd7cbafbb2c0ceeaf66fb49a5b53304
