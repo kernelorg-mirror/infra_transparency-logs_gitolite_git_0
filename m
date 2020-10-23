@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Fri, 23 Oct 2020 07:12:35 -0000
-Message-Id: <160436152807.22617.18308929112197953877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Fri, 23 Oct 2020 07:44:55 -0000
+Message-Id: <160436152815.22617.17106407687159509987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
-  - ref: refs/heads/testing
-    old: 7fe94612dd4cfcd35fe0ec87745fb31ad2be71f8
-    new: a779d91314ca7208b7feb3ad817b62904397c56d
+  - ref: refs/heads/master
+    old: ca05e73ce6b8422fe73be70ac17812d41e86ba4a
+    new: 22eed6e502a1a028f70f1fca59314b1ff72ced7a
