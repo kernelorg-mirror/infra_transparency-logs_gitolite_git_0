@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 23 Oct 2020 19:11:34 -0000
-Message-Id: <160436153902.22617.7566024538973139249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-mmp-doc
+Date: Fri, 23 Oct 2020 19:23:37 -0000
+Message-Id: <160436153913.22617.9858252981752150976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-mmp-doc
 changes:
   - ref: refs/heads/master
-    old: 0adc313c4f20639f7e235b8d6719d96a2024cf91
-    new: 3cb12d27ff655e57e8efe3486dca2a22f4e30578
+    old: fd115681268a7621a6e9b4cf05c1ce57416c61bb
+    new: f257cf5e03d75f4a39526e2e1fee7232111f9eba
