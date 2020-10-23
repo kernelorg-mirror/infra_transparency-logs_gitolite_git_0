@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Fri, 23 Oct 2020 21:10:54 -0000
-Message-Id: <160436154085.22617.4223585759385185727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 23 Oct 2020 21:13:19 -0000
+Message-Id: <160436154096.22617.16394193492353750734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/warnings-5.10
-    old: 615aebf38433a96a4b449c9ff1965aa345f3a7e6
-    new: a5b795d34f2c9332f74d0651380ed496ce639834
+  - ref: refs/heads/mlx5-vdpa
+    old: 635eb679bcf04030d64ba3f64b682ba8710435df
+    new: 81ecba1e953d47d2a0e87977e27bd496905ceed5
