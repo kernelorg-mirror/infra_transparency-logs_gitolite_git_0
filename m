@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
-Date: Fri, 23 Oct 2020 20:14:31 -0000
-Message-Id: <160436154002.22617.12752893450990266735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
+Date: Fri, 23 Oct 2020 20:23:45 -0000
+Message-Id: <160436154012.22617.454956780246928495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zanussi
-repo: pub/scm/linux/kernel/git/zanussi/linux-trace
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/hook-test
 changes:
-  - ref: refs/heads/ftrace/synth-fixes-v2
-    old: 0000000000000000000000000000000000000000
-    new: f95137cad41e4d738302964e7b78443fff1f5802
+  - ref: refs/heads/main
+    old: aa0848c0f881d1d3056cbfdbe46cba7aaf1ac8be
+    new: b5e23f0915408c44cda9a9c8236fe469a35dd9d4
