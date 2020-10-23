@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Fri, 23 Oct 2020 12:14:27 -0000
-Message-Id: <160436153235.22617.18105612524983937624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Fri, 23 Oct 2020 12:24:50 -0000
+Message-Id: <160436153243.22617.39718688541218900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/notes/signatures/tar
-    old: da4aec2840dfff1c91760d511f9303e9b7c06eaf
-    new: 0b3da73c4dd7cbafbb2c0ceeaf66fb49a5b53304
+  - ref: refs/heads/fixes
+    old: b3e1ea16fb39fb6e1a1cf1dbdd6738531de3dc7d
+    new: 0add6e9b88d0632a25323aaf4987dbacb0e4ae64
