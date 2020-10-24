@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
-Date: Sat, 24 Oct 2020 23:46:00 -0000
-Message-Id: <160436155313.22617.4343289436153055051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Sat, 24 Oct 2020 23:50:26 -0000
+Message-Id: <160436155323.22617.10214042239385204524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chunkuang.hu
-repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/mediatek-decouple-sub-driver
-    old: c29d4c575267177c834d12989ae4ce26d5df8d41
-    new: 10f108f14892fcb0c471e09012835bb31c48fa5a
+  - ref: refs/heads/master
+    old: cd8c8b51c7bd9265273a5b95c5c3e1325841c1c7
+    new: 6a8f14d82fb7f308f0c2d3c65178d6f3352b9fcf
