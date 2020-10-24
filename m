@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 24 Oct 2020 18:10:45 -0000
-Message-Id: <160436155218.22617.3049010525408197010@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/prandom
+Date: Sat, 24 Oct 2020 18:23:09 -0000
+Message-Id: <160436155229.22617.13957378856200421092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: wtarreau
+repo: pub/scm/linux/kernel/git/wtarreau/prandom
 changes:
-  - ref: refs/heads/master
-    old: 45fe605832c8c0c962bfaf2581c6489b39abfe10
-    new: b6f96e75ae121ead54da3f58c545d68184079f90
+  - ref: refs/tags/20201024-v4-5.10
+    old: 2f39139251348dea1333c771991c57bd7f764808
+    new: 4c2e86e4e694d53256b37a788f493c0c8f512d55
