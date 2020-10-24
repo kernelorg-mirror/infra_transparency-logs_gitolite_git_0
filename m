@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
-Date: Sat, 24 Oct 2020 23:37:26 -0000
-Message-Id: <160436155302.22617.17167382329956466504@gitolite.kernel.org>
+Date: Sat, 24 Oct 2020 23:46:00 -0000
+Message-Id: <160436155313.22617.4343289436153055051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: chunkuang.hu
 repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
   - ref: refs/heads/mediatek-decouple-sub-driver
-    old: 69dfbc0e36c445c6e9f04d1bcb16c58f24bebbc8
-    new: c29d4c575267177c834d12989ae4ce26d5df8d41
+    old: c29d4c575267177c834d12989ae4ce26d5df8d41
+    new: 10f108f14892fcb0c471e09012835bb31c48fa5a
