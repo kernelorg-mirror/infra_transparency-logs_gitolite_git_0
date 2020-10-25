@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sun, 25 Oct 2020 13:09:46 -0000
-Message-Id: <160436155882.22617.1692707729510050520@gitolite.kernel.org>
+Date: Sun, 25 Oct 2020 13:10:03 -0000
+Message-Id: <160436155892.22617.11417821785138683314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: mtk
 repo: pub/scm/docs/man-pages/man-pages
 changes:
   - ref: refs/heads/seccomp_user_notif
-    old: 8e19a3e289077c74209ba74b6cb8579012200783
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 71101158fe330af5a26552447a0bb433b69e15b7
