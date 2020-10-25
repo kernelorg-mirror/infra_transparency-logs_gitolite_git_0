@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 25 Oct 2020 22:22:44 -0000
-Message-Id: <160436156349.22617.11663107078146475352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Sun, 25 Oct 2020 22:42:36 -0000
+Message-Id: <160436156357.22617.8103498390191024962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/kvm-arm64/host-hvc-table
-    old: 11afa32aa6428eabaee75bea8bcc57dea39fa135
-    new: f46aba03d174061c671ecc1d1835a1accbc91e45
+  - ref: refs/heads/kasan
+    old: 85bb6d9cc6fe561109b3485ebb7d1fb678812f85
+    new: fda12cf0cac9b317d7e72e336a2216239dd4085c
+  - ref: refs/heads/master
+    old: d76913908102044f14381df865bb74df17a538cb
+    new: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
