@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 25 Oct 2020 22:18:38 -0000
-Message-Id: <160436156341.22617.8217534682701375802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sun, 25 Oct 2020 22:22:44 -0000
+Message-Id: <160436156349.22617.11663107078146475352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 33def8498fdde180023444b08e12b72a9efed41d
-    new: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
-  - ref: refs/tags/v5.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8ccd3b86485397172cf41d07ede9c26fc8bf9d88
+  - ref: refs/heads/kvm-arm64/host-hvc-table
+    old: 11afa32aa6428eabaee75bea8bcc57dea39fa135
+    new: f46aba03d174061c671ecc1d1835a1accbc91e45
