@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Sun, 25 Oct 2020 22:42:36 -0000
-Message-Id: <160436156357.22617.8103498390191024962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
+Date: Sun, 25 Oct 2020 22:55:54 -0000
+Message-Id: <160436156368.22617.6715183438624070318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: chunkuang.hu
+repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
 changes:
-  - ref: refs/heads/kasan
-    old: 85bb6d9cc6fe561109b3485ebb7d1fb678812f85
-    new: fda12cf0cac9b317d7e72e336a2216239dd4085c
-  - ref: refs/heads/master
-    old: d76913908102044f14381df865bb74df17a538cb
-    new: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
+  - ref: refs/heads/mediatek-decouple-sub-driver
+    old: 9215b641d101797391887b871b5a728eaee40b56
+    new: c809953cd27f759f6d77808aa87c181f0bff042f
