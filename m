@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Sun, 25 Oct 2020 14:55:51 -0000
-Message-Id: <160436156025.22617.7447323237552905862@gitolite.kernel.org>
+Date: Sun, 25 Oct 2020 14:56:18 -0000
+Message-Id: <160436156036.22617.11397203475010501907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/kasan
-    old: 44a35947b69434f2edcdc6a748125a11f3b2888a
-    new: 85bb6d9cc6fe561109b3485ebb7d1fb678812f85
+  - ref: refs/heads/master
+    old: 7eac66d0456fe12a462e5c14c68e97c7460989da
+    new: d76913908102044f14381df865bb74df17a538cb
