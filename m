@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Mon, 26 Oct 2020 23:43:58 -0000
-Message-Id: <160436160632.22617.11986638865750163252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 26 Oct 2020 23:44:26 -0000
+Message-Id: <160436160642.22617.5929316680508629565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
   - ref: refs/heads/for-linus
-    old: 3493d90df3aaef8b8494724c11bdf9066e56c7d2
-    new: 780f88b04704264a12a2ca36819dafc43885f677
+    old: dc3afaa95f47a46bb0797649599cb9f79f3bc87e
+    new: 2d05bb732dc85ab5d6d8a411bfc3de6c5c951465
   - ref: refs/heads/for-next
-    old: 3493d90df3aaef8b8494724c11bdf9066e56c7d2
-    new: f243af4d473ba590a043a4ee878df983d523014f
+    old: dc3afaa95f47a46bb0797649599cb9f79f3bc87e
+    new: 4a65ab4941e73b31573a48e58e5d269f2730fcf3
