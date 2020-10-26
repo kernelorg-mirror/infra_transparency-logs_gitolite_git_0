@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 26 Oct 2020 17:58:50 -0000
-Message-Id: <160436159401.22617.6549726931491382794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
+Date: Mon, 26 Oct 2020 17:59:02 -0000
+Message-Id: <160436159412.22617.9394223526984219183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: mricon
+repo: pub/scm/linux/kernel/git/mricon/hook-test
 changes:
-  - ref: refs/heads/char-misc-next
-    old: 270315b8235e3d10c2e360cff56c2f9e0915a252
-    new: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
+  - ref: refs/heads/main
+    old: 97a156d3c8f5713b8f87ea59526404ba837418a7
+    new: e5b08ce3124adec75ad54c8e2e05f57dfb86ff1d
