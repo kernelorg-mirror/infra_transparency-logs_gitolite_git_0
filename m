@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
-Date: Mon, 26 Oct 2020 17:49:35 -0000
-Message-Id: <160436159359.22617.3040658343502960260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 26 Oct 2020 17:51:15 -0000
+Message-Id: <160436159369.22617.1755020676826550760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/linux/kernel/git/mricon/hook-test
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/main
-    old: 9ee0e4ca5f19f82ea3fe683985dbda0fae602a61
-    new: 97a156d3c8f5713b8f87ea59526404ba837418a7
+  - ref: refs/heads/master
+    old: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
+    new: 41ba50b0572e90ed3d24fe4def54567e9050bc47
