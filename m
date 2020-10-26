@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Mon, 26 Oct 2020 13:59:08 -0000
-Message-Id: <160436158319.22617.5097103998225164373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xiang/linux
+Date: Mon, 26 Oct 2020 14:00:59 -0000
+Message-Id: <160436158330.22617.15939928305962675647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: xiang
+repo: pub/scm/linux/kernel/git/xiang/linux
 changes:
-  - ref: refs/heads/for-next/fixes
-    old: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
-    new: 0fa97e9403c767a4af63cfb5a3badbbe69426085
+  - ref: refs/heads/xfs/shrink_lastag
+    old: 7460d117ff7db1114da17a33c98110b371bc647d
+    new: 967e7445685f8d4acb1a72693b28ef84bc7f5104
