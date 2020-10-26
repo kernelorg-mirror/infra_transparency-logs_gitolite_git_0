@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsaenz/linux-rpi
-Date: Mon, 26 Oct 2020 18:17:40 -0000
-Message-Id: <160436159556.22617.15638911551260381616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 26 Oct 2020 18:35:13 -0000
+Message-Id: <160436159563.22617.5134119818378796700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsaenz
-repo: pub/scm/linux/kernel/git/nsaenz/linux-rpi
+user: sashal
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/arm64-zones
-    old: 08face91d2bded3bec5a50862189e4197334d95f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 6b829876828f3fd99a8f63d801f065994c9765cd
+    new: dc001abc7743bea515ac5e3324495725831fcb94
