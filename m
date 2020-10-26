@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 26 Oct 2020 02:54:40 -0000
-Message-Id: <160436156664.22617.188407668279478406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 26 Oct 2020 02:58:24 -0000
+Message-Id: <160436156671.22617.5254431223658935987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/for-greg/5.8-0
-    old: c7aaf4c2572e57a648ebca028461c78315f35f12
-    new: 3051d759df4fdcb2868928f6286d855f950652be
-  - ref: refs/heads/for-greg/5.9-0
-    old: d3fc8ea5f59a188a77e987f3757aa1d6ce0ba9fd
-    new: 88293029bea93c1490ea544c8dd81cdc827523e5
+  - ref: refs/heads/devfreq-testing-sysfs
+    old: 39383545c0e470caa41717dcde9b208a2436a4d3
+    new: 0000000000000000000000000000000000000000
