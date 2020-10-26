@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
-Date: Mon, 26 Oct 2020 20:19:59 -0000
-Message-Id: <160436159897.22617.8223764888294046409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 26 Oct 2020 20:28:18 -0000
+Message-Id: <160436159904.22617.1826751064446587678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/for-next
-    old: e2bcad676c6bb36af4c1cec197ff1b89fb70af64
-    new: 1b322cb9bb5cb05e7b3ef70baa22280004e9cc96
+  - ref: refs/heads/for-5.11
+    old: 0000000000000000000000000000000000000000
+    new: 01c77cae836a998c4f69fa6349b31121bdaffd0c
