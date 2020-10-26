@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 26 Oct 2020 12:48:33 -0000
-Message-Id: <160436158130.22617.10795030177890648001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Mon, 26 Oct 2020 12:52:16 -0000
+Message-Id: <160436158138.22617.15849973308603387249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/x86/cleanups
-    old: 900ffe39fec908e0aa26a30612e43ebc7140db79
-    new: 8d71d2bf6efec3032208958c483a247f529ffb16
+  - ref: refs/heads/net-next
+    old: 46c6dd19ba3a874c7462fd59fa63896f8524de1c
+    new: ee0ee6e3ee515b5eaaf087b9218995f7a09ef377
