@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rppt/linux
-Date: Mon, 26 Oct 2020 14:42:44 -0000
-Message-Id: <160436158459.22617.1275804229445578934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zanussi/linux-trace
+Date: Mon, 26 Oct 2020 14:44:52 -0000
+Message-Id: <160436158468.22617.18323266559279593413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rppt
-repo: pub/scm/linux/kernel/git/rppt/linux
+user: zanussi
+repo: pub/scm/linux/kernel/git/zanussi/linux-trace
 changes:
-  - ref: refs/heads/memory-models/rm-discontig/v0
+  - ref: refs/heads/ftrace/synth-fixes-v3
     old: 0000000000000000000000000000000000000000
-    new: 1a8247cccf74d4a8e9fa8474f7dc00d6d2744252
+    new: dbdd7328ad185ff6df53dc8cbdd2d71e5bcc2775
