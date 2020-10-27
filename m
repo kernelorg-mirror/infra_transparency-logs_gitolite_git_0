@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Tue, 27 Oct 2020 15:01:47 -0000
-Message-Id: <160436161988.22617.8148733845489928234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Tue, 27 Oct 2020 15:02:21 -0000
+Message-Id: <160436161994.22617.2408760017431677858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/scratch-v12_20201027_cychiang_add_documentation_and_machine_driver_for_sc7180_sound_card
-    old: 0000000000000000000000000000000000000000
-    new: 9e3ecb5b16818abd0bc5f3997cf4d641a710f837
+  - ref: refs/heads/core/isolation-v2
+    old: 79ef9a911551a4f700b057ed794c223bd3a97d7b
+    new: 79f60f3dd0e0aea8b17c825371d8697444ae5faf
