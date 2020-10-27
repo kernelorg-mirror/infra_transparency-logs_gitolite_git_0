@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/phy/linux-phy
-Date: Tue, 27 Oct 2020 04:07:13 -0000
-Message-Id: <160436160988.22617.7661609743821281879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
+Date: Tue, 27 Oct 2020 04:08:57 -0000
+Message-Id: <160436160996.22617.3565379158562240802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,16 +9,16 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: vkoul
-repo: pub/scm/linux/kernel/git/phy/linux-phy
+repo: pub/scm/linux/kernel/git/vkoul/soundwire
 changes:
   - ref: refs/heads/fixes
-    old: 850280156f6421a404f2351bee07a0e7bedfd4c6
+    old: 3fbbf2148a406b3e350fe91e6fdd78eb42ecad24
     new: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
   - ref: refs/heads/master
     old: 9123e3a74ec7b934a4a099e98af6a61c2f80bbf5
     new: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
   - ref: refs/heads/next
-    old: 60f5a24c11f7fa0c8c74018cfd4c25a3f432fdaf
+    old: 0173f525b2c1b02a51784e2119d434593235aed1
     new: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
   - ref: refs/tags/v5.10-rc1
     old: 0000000000000000000000000000000000000000
