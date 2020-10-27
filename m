@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 27 Oct 2020 12:27:31 -0000
-Message-Id: <160436161628.22617.15335878799674768475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
+Date: Tue, 27 Oct 2020 12:31:04 -0000
+Message-Id: <160436161635.22617.5014894283743745068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
 changes:
-  - ref: refs/heads/staging-testing
-    old: 34557e233cf86cc3d7a0ec1519b2add434d950f5
-    new: af702094a63e8d56f125f473461fe3b620fba1fd
+  - ref: refs/heads/memctrl-next
+    old: e2bcad676c6bb36af4c1cec197ff1b89fb70af64
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mem-ctrl-next
+    old: 0000000000000000000000000000000000000000
+    new: e2bcad676c6bb36af4c1cec197ff1b89fb70af64
