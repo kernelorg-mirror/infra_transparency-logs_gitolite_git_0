@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
-Date: Tue, 27 Oct 2020 18:39:10 -0000
-Message-Id: <160436162407.22617.18266393382557809730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 27 Oct 2020 18:43:14 -0000
+Message-Id: <160436162417.22617.10933889275966246872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/misc
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/scratch-v12_20201027_cychiang_add_documentation_and_machine_driver_for_sc7180_sound_card
-    old: 0000000000000000000000000000000000000000
-    new: 9e3ecb5b16818abd0bc5f3997cf4d641a710f837
+  - ref: refs/heads/master
+    old: 4111ac76756def09f763b52b5dc9789f1cb21ec4
+    new: 30d41ce662e970cf37148b8f3c3f8c0ca03d8696
