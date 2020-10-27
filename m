@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 27 Oct 2020 14:59:06 -0000
-Message-Id: <160436161981.22617.7917446738483175566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
+Date: Tue, 27 Oct 2020 15:01:47 -0000
+Message-Id: <160436161988.22617.8148733845489928234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/misc
 changes:
-  - ref: refs/heads/master
-    old: f769d8f1b30bfec563ba7dccedb405e5931d2433
-    new: 01912a427abaadd71f6417773f34f9e6c6fecabd
+  - ref: refs/heads/scratch-v12_20201027_cychiang_add_documentation_and_machine_driver_for_sc7180_sound_card
+    old: 0000000000000000000000000000000000000000
+    new: 9e3ecb5b16818abd0bc5f3997cf4d641a710f837
