@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
-Date: Tue, 27 Oct 2020 15:20:29 -0000
-Message-Id: <160436162058.22617.7923407206618400897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 27 Oct 2020 15:24:40 -0000
+Message-Id: <160436162068.22617.8480436705003026997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs-next
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: c2568c8c9e636a56abf31da4b28b65d3ded02524
-    new: 3cb12d27ff655e57e8efe3486dca2a22f4e30578
+  - ref: refs/heads/kvm-arm64/el2-pc
+    old: 10d08f866802342366bde1e5c793a097ce70fc16
+    new: 5b11ab4811ea6f3d7306f3cb07dfaad6ddcc1b2d
