@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Tue, 27 Oct 2020 03:53:57 -0000
-Message-Id: <160436160965.22617.5050402636513495493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Tue, 27 Oct 2020 03:54:22 -0000
+Message-Id: <160436160973.22617.9600591842677089731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lucvoo
-repo: pub/scm/devel/sparse/sparse
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/master
-    old: c09e8239027fea6999bb3b64c157fc2133769444
-    new: 0d6bb7e115657c42e43861536073a345a0c3945b
+  - ref: refs/heads/for-usb-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 34c0c968d11a1665fc1b5c106d8946b098f7457c
