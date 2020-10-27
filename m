@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Tue, 27 Oct 2020 11:53:42 -0000
-Message-Id: <160436161517.22617.10984062540979439367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 27 Oct 2020 11:59:28 -0000
+Message-Id: <160436161528.22617.17875358798141078934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 040fd7f585c9b9fcf4475d294b3f5ddf78405297
-    new: 863e6f0f2cc08592a18239824e7604f955c74134
+  - ref: refs/heads/testing/fixes
+    old: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
+    new: 129aa9734559a17990ee933351c7b6956f1dba62
