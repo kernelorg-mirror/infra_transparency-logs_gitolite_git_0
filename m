@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 27 Oct 2020 12:33:39 -0000
-Message-Id: <160436161657.22617.17101790149747153202@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/b4/b4
+Date: Tue, 27 Oct 2020 12:50:47 -0000
+Message-Id: <160436161669.22617.3076016245472010905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: mricon
+repo: pub/scm/utils/b4/b4
 changes:
-  - ref: refs/tags/devicetree-fixes-for-5.10-1
-    old: 0000000000000000000000000000000000000000
-    new: 4f8c7f0cfd76f1cd0aacd518483a132da659bd3b
+  - ref: refs/heads/master
+    old: 86de8218b74e2b304071c66ba325485300f0451b
+    new: 1b4913f371f5296292abbc608d0bbfe172cb6739
