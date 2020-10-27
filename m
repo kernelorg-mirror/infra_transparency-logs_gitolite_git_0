@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 27 Oct 2020 13:52:00 -0000
-Message-Id: <160436161835.22617.434638965893906791@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 27 Oct 2020 13:53:47 -0000
+Message-Id: <160436161843.22617.10363899727990878763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 631337cee30cb6388bedd58f000e07c41b983349
-    new: 14948ad6ecd669a9f56a8281a48f9b0fb87eb399
+  - ref: refs/heads/linux-4.19.y
+    old: de1113f5bef4c3c965ecabddaa304898a2239ef8
+    new: 8919185062d40d0559c701be480cc8fa547291ed
