@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 27 Oct 2020 16:46:23 -0000
-Message-Id: <160436162232.22617.3619859823923249010@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Tue, 27 Oct 2020 16:46:30 -0000
+Message-Id: <160436162243.22617.6992659588511734135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
   - ref: refs/heads/master
-    old: 8573214f585a80a1cbe3f1068d35323a5c2eb787
-    new: 900d5640557a682acf9a2167224e5e330e4342c5
+    old: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
+    new: 4525c8781ec0701ce824e8bd379ae1b129e26568
