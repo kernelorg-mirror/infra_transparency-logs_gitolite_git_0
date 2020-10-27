@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 27 Oct 2020 14:14:24 -0000
-Message-Id: <160436161948.22617.5396500325512420378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Tue, 27 Oct 2020 14:37:49 -0000
+Message-Id: <160436161957.22617.6001564215453362524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
-  - ref: refs/heads/next-fixes
-    old: 6782e12643149c14005ac86872f2a3e6f7cfc0ae
-    new: 45d8f990a77f25bf17e9e3de25be9933e1d10498
+  - ref: refs/heads/master
+    old: 9db2b89d0b62e1ecd98635961fa621e4275fd72a
+    new: e304d0719f4783951564a4ade9bab7f22cfeb5c9
