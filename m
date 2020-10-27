@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 27 Oct 2020 21:35:44 -0000
-Message-Id: <160436162770.22617.16463062492362664763@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Tue, 27 Oct 2020 21:35:51 -0000
+Message-Id: <160436162781.22617.11318639815261945373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 20bf26f86b1aa5ad8bcb67a67f13316a95069c2e
-    new: f65e0a09d70bf40b20c921f603f230b0b9127e68
+  - ref: refs/heads/v5.10_socfpga_reset_fix
+    old: 0000000000000000000000000000000000000000
+    new: 2e7fffa64d1ec2ecb8bc368ec37e5ae2ac8cc6a1
