@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
-Date: Tue, 27 Oct 2020 16:24:00 -0000
-Message-Id: <160436162162.22617.9111375172651187356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Tue, 27 Oct 2020 16:25:01 -0000
+Message-Id: <160436162171.22617.16786730130538458339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hansg
-repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
-  - ref: refs/heads/review-hans
-    old: 411269babe8374b7777a0f154a2ad27c3c6dc218
-    new: 56afb8d48017cbc5216ce3923f11d65683a8e0b6
+  - ref: refs/heads/asm-generic-cleanup
+    old: 6f6573a4044adefbd07f1bd951a2041150e888d7
+    new: 195a3232156a74b2e11e9b4168755c6d6ef044ab
+  - ref: refs/heads/asm-generic-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 0bcd0a2be8c9ef39d84d167ff85359a49f7be175
