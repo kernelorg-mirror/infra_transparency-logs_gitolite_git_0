@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
-Date: Tue, 27 Oct 2020 11:53:26 -0000
-Message-Id: <160436161507.22617.7221154993462040457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Tue, 27 Oct 2020 11:53:42 -0000
+Message-Id: <160436161517.22617.10984062540979439367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hansg
-repo: pub/scm/linux/kernel/git/pdx86/platform-drivers-x86
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/review-hans
-    old: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
-    new: 411269babe8374b7777a0f154a2ad27c3c6dc218
+  - ref: refs/heads/master
+    old: 040fd7f585c9b9fcf4475d294b3f5ddf78405297
+    new: 863e6f0f2cc08592a18239824e7604f955c74134
