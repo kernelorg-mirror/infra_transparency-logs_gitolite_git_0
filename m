@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
-Date: Tue, 27 Oct 2020 19:54:21 -0000
-Message-Id: <160436162504.22617.8745378381409650634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/misc
+Date: Tue, 27 Oct 2020 19:57:35 -0000
+Message-Id: <160436162515.22617.8491359322317663432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux-mem-ctrl
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/misc
 changes:
-  - ref: refs/heads/for-v5.11/tegra-mc
-    old: 78e4ea785c0737c906f4830c79d21dc6cb928f68
-    new: 65abc8ef57009b95fcded5136aed8ccaff46b903
+  - ref: refs/heads/scratch-v12_20201027_cychiang_add_documentation_and_machine_driver_for_sc7180_sound_card
+    old: 9e3ecb5b16818abd0bc5f3997cf4d641a710f837
+    new: 0000000000000000000000000000000000000000
