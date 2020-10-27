@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Tue, 27 Oct 2020 05:41:02 -0000
-Message-Id: <160436161075.22617.15435420333528557656@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Tue, 27 Oct 2020 05:44:36 -0000
+Message-Id: <160436161082.22617.8532997157779745853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
-  - ref: refs/tags/v4.19.152-cip37-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 344d64fbcbeb123eb545fcd4ac16ee45d2e1b646
+  - ref: refs/heads/master
+    old: da382524499d4b68aa2f9b0bb8f0df3925d18a27
+    new: 427f997140f91892e1a2cc7e3384a3a24685c87f
