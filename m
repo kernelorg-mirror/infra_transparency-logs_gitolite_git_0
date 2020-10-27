@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Tue, 27 Oct 2020 07:26:15 -0000
-Message-Id: <160436161156.22617.7195214107179863529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 27 Oct 2020 07:48:58 -0000
+Message-Id: <160436161164.22617.1319957921955521371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/perf/cgroup-multiply-v6
-    old: 0000000000000000000000000000000000000000
-    new: 1fb5b2a4d84940bf2de0b1ca8465eb521d7f308f
+  - ref: refs/heads/for-linus
+    old: 2a6eca16f376f6b83aaf73c57f0b6547907a5ed3
+    new: f15cfca818d756dd1c9492530091dfd583359db3
+  - ref: refs/heads/master
+    old: b550e5e6e0136f350b6e1c59dd242db330462e5f
+    new: 04606d7ac6b59198d1baa48e54230e87508179ec
