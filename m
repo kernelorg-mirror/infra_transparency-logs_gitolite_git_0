@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Wed, 28 Oct 2020 19:17:31 -0000
-Message-Id: <160436164493.22617.12252096496748541150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 28 Oct 2020 19:18:58 -0000
+Message-Id: <160436164504.22617.2679564598412761304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/arm-p2v-v2
-    old: 9443076e4330a14ae2c6114307668b98a8293b77
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/arm-p2v-for-v5.11
-    old: 4571a3811feb7dffd3f516482ac9c42cd00c9a16
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-kernelci
+    old: f91a14e2878a6bfcdef60852176ef09a196c4c5f
+    new: aaac3733171fca948c4fb66b78257620e3885339
