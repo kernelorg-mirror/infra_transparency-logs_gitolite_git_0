@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
-Date: Wed, 28 Oct 2020 13:17:44 -0000
-Message-Id: <160436163821.22617.9350952657137715988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 28 Oct 2020 13:33:45 -0000
+Message-Id: <160436163832.22617.10212995223815581041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: 093d420c2cb052f7c37a138ba24e077da4ebde5f
-    new: b475ad03a6cc31a514bd3ac81bf49a9b9c8a4f78
+  - ref: refs/heads/wip/jgg-for-next
+    old: b67ffe884bdd54aacabf48363861ef8901e6e12d
+    new: ecd811dcabc76e3c9c32711e2ab6dd1ac8f579e5
