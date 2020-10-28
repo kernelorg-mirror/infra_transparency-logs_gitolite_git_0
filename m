@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
-Date: Wed, 28 Oct 2020 20:30:05 -0000
-Message-Id: <160436164650.22617.9358478841657403247@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 28 Oct 2020 20:34:18 -0000
+Message-Id: <160436164660.22617.8817463930684812470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/at91/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/at91-defconfig
-    old: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
-    new: fb533fc76d341ab73fc7e3cec0ab012bd2881ca7
+  - ref: refs/heads/ftrace/core
+    old: 761a8c58db6bc884994b28cd6d9707b467d680c1
+    new: 16ed33562ba04707d1f9bd8903cb7b410fcaaa5f
