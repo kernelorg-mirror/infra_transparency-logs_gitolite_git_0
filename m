@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 28 Oct 2020 21:21:34 -0000
-Message-Id: <160436164852.22617.7589397937001856896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Wed, 28 Oct 2020 21:49:13 -0000
+Message-Id: <160436164863.22617.4555426384436299720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 2d05bb732dc85ab5d6d8a411bfc3de6c5c951465
-    new: c432bf3e3d8273de7a9495fa909275737952c5ea
   - ref: refs/heads/for-next
-    old: 4a65ab4941e73b31573a48e58e5d269f2730fcf3
-    new: 62966abe7834f92a3ca113d56f982c51244702c7
+    old: 72dd3b01bacb2a76e4f6762ce6fc30cac346b8f4
+    new: e9d548a7dab0c75e7bc7426367f23d55c10f9885
+  - ref: refs/heads/next/dt
+    old: d35cdc833bf415d855261ebe2c4a6349f882b265
+    new: b04544ac0d1f2a51e0f3234045343aa741d64e7b
+  - ref: refs/heads/next/dt64
+    old: e8ea5764bdb144847a44de6113dba8d1ab19179e
+    new: 29a7bb71a833e092d0012597a00a15ca84837f0b
