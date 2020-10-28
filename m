@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 28 Oct 2020 10:20:31 -0000
-Message-Id: <160436163417.22617.1748929545491163501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Wed, 28 Oct 2020 10:29:29 -0000
+Message-Id: <160436163429.22617.1809853871659248385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
-  - ref: refs/heads/next
-    old: d7084def54b62b003544cf8d65df030d4abac5ac
-    new: 3f750cf13f8237a8351634eb0911bba84cb04385
+  - ref: refs/heads/master
+    old: 54ff10429693cc4ab22a1b4020dcc36f37a245ce
+    new: 85e590758fea238c447e8d11f77183cf88b59669
