@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Wed, 28 Oct 2020 17:14:46 -0000
-Message-Id: <160436164230.22617.16860065965913825222@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/linux
+Date: Wed, 28 Oct 2020 17:31:33 -0000
+Message-Id: <160436164237.22617.14275626262902176049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vigneshr
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: tyhicks
+repo: pub/scm/linux/kernel/git/tyhicks/linux
 changes:
-  - ref: refs/heads/mtd/fixes
-    old: 3aee8a3a88fa533b74fb75640ca23001358e5476
-    new: 324f78dfb442b82365548b657ec4e6974c677502
+  - ref: refs/heads/tpm/bin-bios-measurements-debug
+    old: 0000000000000000000000000000000000000000
+    new: d57f1c2219fdfa4f855b73329e4a98a3b306489e
