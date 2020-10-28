@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 28 Oct 2020 18:53:56 -0000
-Message-Id: <160436164387.22617.4229964613916940115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/at91/linux
+Date: Wed, 28 Oct 2020 18:55:24 -0000
+Message-Id: <160436164398.22617.9439166009503420946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: abelloni
+repo: pub/scm/linux/kernel/git/at91/linux
 changes:
-  - ref: refs/heads/for-next.bob2
-    old: 0000000000000000000000000000000000000000
-    new: 43bf8d1b24ec1ee01f3d28bfbbef178201488ff2
+  - ref: refs/heads/at91-dt
+    old: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
+    new: 997ebd64df39f3916c37ca67a6eff58e79a13c73
