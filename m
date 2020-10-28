@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Wed, 28 Oct 2020 20:10:10 -0000
-Message-Id: <160436164587.22617.10232213936347505709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
+Date: Wed, 28 Oct 2020 20:15:24 -0000
+Message-Id: <160436164598.22617.12730850533869203888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/wireguard-linux
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: 9b9aa653d694aeb6725cf4651c9b41713f200165
-    new: 327aefc2441639a236e35f15a74688279149c2ae
+  - ref: refs/heads/stable
+    old: d6535dca28859d8d9ef80894eb287b2ac35a32e8
+    new: 1a4c693f0ea9295a58b3c82b872ed966650531d9
