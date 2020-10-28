@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Wed, 28 Oct 2020 06:11:35 -0000
-Message-Id: <160436163206.22617.648308892823448579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 28 Oct 2020 06:20:44 -0000
+Message-Id: <160436163213.22617.119164675128381731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/v5.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8ccd3b86485397172cf41d07ede9c26fc8bf9d88
+  - ref: refs/heads/master
+    old: b6a968bca720fe0866927e2fb1db174d28702db1
+    new: 820e13fbd4f21e6dadbd4d49b054cad137bea628
