@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Wed, 28 Oct 2020 14:46:15 -0000
-Message-Id: <160436163943.22617.13981561690858713398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 28 Oct 2020 14:49:53 -0000
+Message-Id: <160436163954.22617.7892211030423649318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/stm32-dt-for-v5.10-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 728a7e225ad807b4b4de3be3fb653424199f8a76
+  - ref: refs/heads/locking/urgent
+    old: f8e48a3dca060e80f672d398d181db1298fbc86c
+    new: 921c7ebd1337d1a46783d7e15a850e12aed2eaa0
