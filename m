@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
-Date: Wed, 28 Oct 2020 13:15:46 -0000
-Message-Id: <160436163811.22617.8964666655761569634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-sgx
+Date: Wed, 28 Oct 2020 13:17:44 -0000
+Message-Id: <160436163821.22617.9350952657137715988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: legion
-repo: pub/scm/linux/kernel/git/legion/kbd
+user: jarkko
+repo: pub/scm/linux/kernel/git/jarkko/linux-sgx
 changes:
   - ref: refs/heads/master
-    old: 495bd664c3b8000acfd1fd2bdd19c7b6f295d5fd
-    new: b9cbb05038e01a7c4b3899589c591734e643a281
+    old: 093d420c2cb052f7c37a138ba24e077da4ebde5f
+    new: b475ad03a6cc31a514bd3ac81bf49a9b9c8a4f78
