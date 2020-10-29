@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
-Date: Thu, 29 Oct 2020 15:44:40 -0000
-Message-Id: <160436166810.22617.17365451284797424843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
+Date: Thu, 29 Oct 2020 15:49:48 -0000
+Message-Id: <160436166817.22617.12655414997391559900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiggers
-repo: pub/scm/linux/kernel/git/ebiggers/fsverity-utils
+user: matthias.bgg
+repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
-  - ref: refs/heads/master
-    old: b561e4a28ca496a024f0228265547bae7f9b8fca
-    new: 7370b163e7df6959ed87ff967c89b13da4ebce5c
+  - ref: refs/heads/v5.10-next/dts64
+    old: 40fe44cab01cb93e124db5d9a9cc290e1ac3f14e
+    new: f6fa7a78d96efc1b6f6017b2fbd30c03b9e1775c
