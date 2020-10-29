@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 29 Oct 2020 18:32:35 -0000
-Message-Id: <160436167177.22617.9199821262096537680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 29 Oct 2020 18:35:13 -0000
+Message-Id: <160436167185.22617.15034268265277656450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/kvm-arm64/el2-pc
-    old: 658c13b3e68de0a9db959598df38be7b83d9db5b
-    new: 58c2a3ae73dcb94417e72b6d5a506193c5f767f4
+  - ref: refs/heads/bleeding-edge
+    old: 94f1c0a7f7ae68910faa5d150660b8b0da34a1bc
+    new: 5e00eb5f62091ac1f78776b876efe2a09a9263a2
+  - ref: refs/heads/linux-next
+    old: c0300fd595bb14b0f13400d75380859f1558bcac
+    new: 5e00eb5f62091ac1f78776b876efe2a09a9263a2
+  - ref: refs/heads/testing
+    old: c0300fd595bb14b0f13400d75380859f1558bcac
+    new: 5e00eb5f62091ac1f78776b876efe2a09a9263a2
