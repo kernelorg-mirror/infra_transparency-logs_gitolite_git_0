@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Thu, 29 Oct 2020 22:01:49 -0000
-Message-Id: <160436167642.22617.14435916898406552209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Thu, 29 Oct 2020 22:05:33 -0000
+Message-Id: <160436167654.22617.6318500076194477967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: 70a62fce262854c4aabaa47e46e82fce9f3f3938
-    new: f12da77e3aac777cbb3041b7588d5c9e5bddffd2
-  - ref: refs/heads/vhost
-    old: 70a62fce262854c4aabaa47e46e82fce9f3f3938
-    new: f12da77e3aac777cbb3041b7588d5c9e5bddffd2
+  - ref: refs/heads/testing/net-next
+    old: abed1f57da3497a9eafbdbf683be4d46bd6078dd
+    new: 1c29d9899081d090cbe2aab128e527354af7f343
