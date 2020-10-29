@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Thu, 29 Oct 2020 21:03:41 -0000
-Message-Id: <160436167459.22617.17583538723720329542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 29 Oct 2020 21:05:36 -0000
+Message-Id: <160436167469.22617.1679593551786368222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: kuba
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/tags/wimax-staging
-    old: 0000000000000000000000000000000000000000
-    new: 53019c1df828a266c971798ef75a8ba36ff1d087
+  - ref: refs/tags/net-5.10-rc2
+    old: c13acb8a81cc8c502d5490c8134eea521c413c86
+    new: 0000000000000000000000000000000000000000
