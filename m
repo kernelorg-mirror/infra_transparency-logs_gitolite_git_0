@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/soc/soc
-Date: Thu, 29 Oct 2020 21:26:13 -0000
-Message-Id: <160436167551.22617.15562666679760540967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Thu, 29 Oct 2020 21:34:33 -0000
+Message-Id: <160436167563.22617.2241393769345375388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/soc/soc
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 60c877b9d001b07033c9e350bdbb1b45bbf9c06c
-    new: 36ab3c32cafc42bf3886b20c5933ef4a72145105
+  - ref: refs/heads/for-kernelci
+    old: e8a2b2dfc8b826789fc2d0d46b3c9d7ca5a05a1c
+    new: 3d313071d56958fbc0cd57270c2c2701661021e4
