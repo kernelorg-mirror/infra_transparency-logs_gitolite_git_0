@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Thu, 29 Oct 2020 14:24:55 -0000
-Message-Id: <160436166702.22617.3850829955968592605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Thu, 29 Oct 2020 14:34:14 -0000
+Message-Id: <160436166713.22617.1019188206536942003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/master
-    old: e5e1a4bc916d29958c3b587354293738fcb984d7
-    new: 0698ac66e01019528f0db4191ae3aaf9978e67da
+  - ref: refs/heads/review-andy
+    old: 630bff2324f447ec152517de66e2a6adc413c073
+    new: bd53be6d76831fbeda98bc65076cb48ca980ac72
