@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hid/hid
-Date: Thu, 29 Oct 2020 11:50:30 -0000
-Message-Id: <160436166161.22617.11990823933886558472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/srini/nvmem
+Date: Thu, 29 Oct 2020 12:06:40 -0000
+Message-Id: <160436166170.22617.18131002385720380552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/hid/hid
+user: srini
+repo: pub/scm/linux/kernel/git/srini/nvmem
 changes:
-  - ref: refs/heads/for-5.10/upstream-fixes
-    old: 1811977cb11354aef8cbd13e35ff50db716728a4
-    new: 5c7e02a896689407555b3a10d6ed87369c70916e
   - ref: refs/heads/for-next
-    old: f5795950202d1da56468736e0eb35397d3b766c3
-    new: aae3f05c3fd24a101c57bcea9f901fd669c23e8b
+    old: d9dc6001196e268449b3be4d955f2aefc338324c
+    new: e08d1de1c075167bd8832ba5a9fdf422a9567f9d
