@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Thu, 29 Oct 2020 09:39:22 -0000
-Message-Id: <160436165793.22617.12019167841444707476@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
+Date: Thu, 29 Oct 2020 10:00:49 -0000
+Message-Id: <160436165800.22617.16867993920154990757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: legion
+repo: pub/scm/linux/kernel/git/legion/kbd
 changes:
-  - ref: refs/heads/gpio/for-next
-    old: 11b3de087a1cae288f2cf345457bc7a7f97c7aa3
-    new: 43ddebdd096638ef8cd2ec41d6acca3400069171
+  - ref: refs/heads/master
+    old: b9cbb05038e01a7c4b3899589c591734e643a281
+    new: 029da3e6501cfd11519eff87be3ac0f55f0bfb15
