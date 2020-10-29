@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Thu, 29 Oct 2020 17:06:25 -0000
-Message-Id: <160436167076.22617.2182501824588978906@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/morse/linux
+Date: Thu, 29 Oct 2020 17:13:13 -0000
+Message-Id: <160436167086.22617.5437091966127140671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: morse
+repo: pub/scm/linux/kernel/git/morse/linux
 changes:
-  - ref: refs/heads/auxbus
-    old: 74ecb7bf3943e7b77354acfe1b257c6fd5abdb55
-    new: 1b00940073c3dfa716ecf2c440135e15a225d28e
+  - ref: refs/heads/mpam/resctrl_merge_cdp/v1
+    old: 0000000000000000000000000000000000000000
+    new: e0c1639ccf91b5ccc7aeb559fcf403c60309d895
