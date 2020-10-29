@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Thu, 29 Oct 2020 13:20:18 -0000
-Message-Id: <160436166563.22617.6050693808348470051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Thu, 29 Oct 2020 13:24:12 -0000
+Message-Id: <160436166574.22617.3212459410337028622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/linux-rolling-lts
-    old: d99ea0acd55518241395bf9272d7588fc8665f98
-    new: 5e40ad1208d0df35c7128c2284270156470e1194
-  - ref: refs/heads/linux-rolling-stable
-    old: e43c4cf7c4d1e7d98467fe8d201990ce5ead516f
-    new: f34689f7ef182f22a1bf3d4d919c8e61c11879ca
+  - ref: refs/heads/for-next
+    old: c348abca14dc51890bc07ce8f63538dea6d0bc3c
+    new: 03dec17c36a7376423bff60edbaf42df5d91af53
