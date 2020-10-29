@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
-Date: Thu, 29 Oct 2020 16:37:59 -0000
-Message-Id: <160436166905.22617.9952065418608130093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/coresight/linux
+Date: Thu, 29 Oct 2020 16:38:43 -0000
+Message-Id: <160436166916.22617.11291118385096875793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jarkko
-repo: pub/scm/linux/kernel/git/jarkko/linux-tpmdd
+user: mjp
+repo: pub/scm/linux/kernel/git/coresight/linux
 changes:
   - ref: refs/heads/next
-    old: d3b03163a328f8680119bf93c9534e0f018e2a0b
-    new: fb342e8868ed4aba7c79a28bd088340e9ce4bda8
+    old: 18c8424e83e24bd238a3bcd958955f27243f1b5c
+    new: 780f5175ddbeb2c80e890bd02aff687b7ae6afb6
