@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Thu, 29 Oct 2020 10:03:58 -0000
-Message-Id: <160436165931.22617.16978465742003487531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/intel
+Date: Thu, 29 Oct 2020 10:04:06 -0000
+Message-Id: <160436165939.22617.16502624795533936428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: andy
+repo: pub/scm/linux/kernel/git/pinctrl/intel
 changes:
-  - ref: refs/heads/master
-    old: 6f72faf4a32303c8bdc6491186b79391e9cf0c7e
-    new: 6ff35ab842ff1cd347b3999ca6938491d7398ddd
+  - ref: refs/tags/v5.10-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 8ccd3b86485397172cf41d07ede9c26fc8bf9d88
+  - ref: refs/tags/v5.9
+    old: 0000000000000000000000000000000000000000
+    new: 0ed79c602730cb0e73f78dcd503aca452f0d414b
+  - ref: refs/tags/v5.9-rc6
+    old: 0000000000000000000000000000000000000000
+    new: df38e3687160a8a22016c8e41b481de779945364
+  - ref: refs/tags/v5.9-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 050e12cdf1da07b944898cf2e27472c3e8d1d185
+  - ref: refs/tags/v5.9-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 11c2a51a0844833eee4356f86cf4555eafaf010b
