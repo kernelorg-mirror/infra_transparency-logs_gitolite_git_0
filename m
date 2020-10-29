@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 29 Oct 2020 22:12:51 -0000
-Message-Id: <160436167686.22617.17580211426046028835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djiang/linux
+Date: Thu, 29 Oct 2020 22:14:09 -0000
+Message-Id: <160436167697.22617.6621426011214340093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: djiang
+repo: pub/scm/linux/kernel/git/djiang/linux
 changes:
-  - ref: refs/heads/dev
-    old: 76b43ef30dc30f8d5f9ac91ccd562159995f5879
-    new: 48763c74dab8db05995029eb8deedc2bb80ba78e
+  - ref: refs/heads/for-vinod
+    old: 020f59258558ace9c4af11acd2f53ebddcd72d93
+    new: 026c77bde0332fb5c1eb90ef3c82243a2ec91c02
