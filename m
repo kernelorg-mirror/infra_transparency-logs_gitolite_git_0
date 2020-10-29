@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jfern/linux
-Date: Thu, 29 Oct 2020 16:52:03 -0000
-Message-Id: <160436167057.22617.12231643911718459380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Thu, 29 Oct 2020 16:56:23 -0000
+Message-Id: <160436167067.22617.1538325095577847322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jfern
-repo: pub/scm/linux/kernel/git/jfern/linux
+user: kuba
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/tags/peter-fi-v8
-    old: 0000000000000000000000000000000000000000
-    new: 6469fd5b6bcd0eb1e054307aa4b54bc9e937346d
+  - ref: refs/heads/master
+    old: 51467431200b91682b89d31317e35dcbca1469ce
+    new: ceb1eb2fb609c88363e06618b8d4bbf7815a4e03
