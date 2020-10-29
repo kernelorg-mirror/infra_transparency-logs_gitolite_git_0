@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chunkuang.hu/linux
-Date: Thu, 29 Oct 2020 15:18:19 -0000
-Message-Id: <160436166772.22617.16693896338880956047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 29 Oct 2020 15:21:59 -0000
+Message-Id: <160436166779.22617.15165671646491153891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chunkuang.hu
-repo: pub/scm/linux/kernel/git/chunkuang.hu/linux
+user: bgix
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/mediatek-mipitx-phy
-    old: 52af6240cfee7e93e49f8e952343a817d7d96c18
-    new: 9347c7933a4bffd35361da91b062f73a7574eae9
+  - ref: refs/heads/master
+    old: c954096a11fd51873fb0dd9e099e9cbb1317cf12
+    new: 76c8c7a531d9137d4cb641656c56e4b4aaeff5e6
