@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Fri, 30 Oct 2020 10:39:01 -0000
-Message-Id: <160436168279.22617.2487235421682238868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Fri, 30 Oct 2020 10:41:48 -0000
+Message-Id: <160436168287.22617.14085838282189223104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/for-next
-    old: 1f35c2c8497a10bd419cbeca50a8e25851e4b996
-    new: 545732b5c31a29d73177c50765332ea529c6b8a6
+  - ref: refs/heads/pci
+    old: 97b51307a895a19ffcb488a627439a27c1bd660b
+    new: 505287dfd896af49f89942f73bfc34087cc143f3
