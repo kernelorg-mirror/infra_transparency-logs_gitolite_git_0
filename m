@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Fri, 30 Oct 2020 16:55:22 -0000
-Message-Id: <160436169199.22617.13889709265863196880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
+Date: Fri, 30 Oct 2020 16:58:10 -0000
+Message-Id: <160436169207.22617.326786606916413294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: kuba
+repo: pub/scm/linux/kernel/git/netdev/net
 changes:
-  - ref: refs/heads/rewrite_invalid_context_at_stop_endpoint
-    old: 9875ec1568ea6318cd41e2e02b15d6bccf17010f
-    new: 6413e02661522b67117787fd05a46d93bbfcde69
+  - ref: refs/heads/master
+    old: d6a076d68c6b5d6a5800f3990a513facb7016dea
+    new: 2b94f5266c8452c01291f3b0370fcad28a357746
