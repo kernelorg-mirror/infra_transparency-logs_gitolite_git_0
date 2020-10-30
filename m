@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
-Date: Fri, 30 Oct 2020 17:27:09 -0000
-Message-Id: <160436169239.22617.17343685429621746794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 30 Oct 2020 17:38:32 -0000
+Message-Id: <160436169246.22617.5402841516577704418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mraynal
-repo: pub/scm/linux/kernel/git/mtd/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/nand/next
-    old: 88e315d12fbb50c0bd12549bb04a051a4b4bc744
-    new: 3ebbdef13f82d7ea1b9fcaa1792461bc6b6fb02c
+  - ref: refs/heads/mlx5-vdpa
+    old: a2f1e0d5f7299cd6a09b1d47a6701f2db868e991
+    new: 51a09b39d01794b70d5fb3d36ef6bceaccecf706
