@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tglx/devel
-Date: Fri, 30 Oct 2020 16:49:57 -0000
-Message-Id: <160436169191.22617.8934582548672713978@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Fri, 30 Oct 2020 16:55:22 -0000
+Message-Id: <160436169199.22617.13889709265863196880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tglx/devel
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/highmem
-    old: 7e011f84aa888bfdb1e7c45c26178627de18bcce
-    new: 88c8bac54d3cbd3232119201ee17270c93ccf948
+  - ref: refs/heads/rewrite_invalid_context_at_stop_endpoint
+    old: 9875ec1568ea6318cd41e2e02b15d6bccf17010f
+    new: 6413e02661522b67117787fd05a46d93bbfcde69
