@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Fri, 30 Oct 2020 10:21:32 -0000
-Message-Id: <160436168238.22617.14669478349275072075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
+Date: Fri, 30 Oct 2020 10:25:11 -0000
+Message-Id: <160436168245.22617.13262972890052270789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: pavel
+repo: pub/scm/linux/kernel/git/cip/linux-cip
 changes:
-  - ref: refs/heads/pci
-    old: 6ca4144024e72eafc265c0ac727c7e4411d0d445
-    new: 97b51307a895a19ffcb488a627439a27c1bd660b
+  - ref: refs/heads/linux-4.19.y-cip
+    old: 6dbf6c14540a8a35584b4414d02f3e08294c6c36
+    new: 396f85941bbd33b298978aab6ecdec0e425e10d6
