@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net
-Date: Fri, 30 Oct 2020 15:26:01 -0000
-Message-Id: <160436168818.22617.3637776724846243919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Fri, 30 Oct 2020 15:34:51 -0000
+Message-Id: <160436168825.22617.13970734422142439458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/netdev/net
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/master
-    old: 9e7c5b396e98eed859d3dd1ab235912a296faab5
-    new: 1e6114f51f9d4090390fcec2f5d67d8cc8dc4bfc
+  - ref: refs/heads/arm-kill-set_fs-8
+    old: 0000000000000000000000000000000000000000
+    new: 463efb01071a06330dd2557de7c0f49fcb38ca59
