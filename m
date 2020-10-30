@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-ak78xx
-Date: Fri, 30 Oct 2020 00:57:10 -0000
-Message-Id: <160436167800.22617.7046255752429202407@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Fri, 30 Oct 2020 02:23:11 -0000
+Message-Id: <160436167811.22617.14100088729388776005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lkundrak
-repo: pub/scm/linux/kernel/git/lkundrak/linux-ak78xx
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/linux-2.6.32.9-ak
-    old: 0000000000000000000000000000000000000000
-    new: 93f26bbdbd3d070880b0a7b949333bfb975e04cb
+  - ref: refs/tags/mkp-scsi-fixes
+    old: feeb6bab0ac669bf7384c882210f46ab16313fa6
+    new: 9fd4b9431a3f414183e9c311c228cdeef27c4e79
