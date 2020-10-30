@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 30 Oct 2020 21:00:19 -0000
-Message-Id: <160436169632.22617.7620325561440951534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Fri, 30 Oct 2020 21:00:53 -0000
+Message-Id: <160436169640.22617.5652891813731184536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
+  - ref: refs/heads/asm-generic
+    old: f7d84136a37b1bfe29d7c09ec9e4d6d51316ebb4
+    new: 78d127fd689200ff1d62d1f24f6be8dd68250764
+  - ref: refs/heads/asm-generic-timers
+    old: 9e49c5debd62585e5b2097a625d18425d6ce513b
+    new: 0774a6ed294b963dc76df2d8342ab86d030759ec
   - ref: refs/heads/master
-    old: 09b5678c778f389d911a8ca80c42ca4dcd349043
-    new: 400490ac2ce56774cc941e99d637400a2d042537
+    old: f7d84136a37b1bfe29d7c09ec9e4d6d51316ebb4
+    new: 78d127fd689200ff1d62d1f24f6be8dd68250764
