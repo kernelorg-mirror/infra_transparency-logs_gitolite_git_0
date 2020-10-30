@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 30 Oct 2020 17:12:21 -0000
-Message-Id: <160436169215.22617.4747364379882848110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 30 Oct 2020 17:19:46 -0000
+Message-Id: <160436169223.22617.518334088207162061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: 8911097fbfb322d234be8b4441ebd5c2ac53f1a4
-    new: be1c7eae8c7dfc84b826ca7796d90f36d4abf58a
+  - ref: refs/tags/scsi-fixes
+    old: 9cc3ee0ad84597dc98d3e0bac4a47596f7adb150
+    new: 32638f3dd240d8a0331efd18b787f0cd8cf8db8c
