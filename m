@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 30 Oct 2020 00:46:43 -0000
-Message-Id: <160436167777.22617.14736402016990133661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lkundrak/linux-jz47xx
+Date: Fri, 30 Oct 2020 00:48:23 -0000
+Message-Id: <160436167789.22617.14146451860997807944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: lkundrak
+repo: pub/scm/linux/kernel/git/lkundrak/linux-jz47xx
 changes:
-  - ref: refs/heads/master
-    old: a443c408d6acf6381859c35f676ac6bfea222f52
-    new: b31e89b6f29bf505792c41af135af893a85b5569
+  - ref: refs/heads/linux-2.6.31.3-jz
+    old: 0000000000000000000000000000000000000000
+    new: e2d1d2a430218b3052c2081c26efabaf9c79f9d7
