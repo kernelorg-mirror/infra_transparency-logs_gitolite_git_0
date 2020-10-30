@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Fri, 30 Oct 2020 07:31:20 -0000
-Message-Id: <160436168038.22617.588783669705064179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mani/mhi
+Date: Fri, 30 Oct 2020 07:40:40 -0000
+Message-Id: <160436168046.22617.90549692293993789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: mani
+repo: pub/scm/linux/kernel/git/mani/mhi
 changes:
-  - ref: refs/heads/char-misc-next
-    old: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
-    new: 3f7566f4947834db9b36aeb8b308e91448ba74fc
+  - ref: refs/heads/mhi-next
+    old: 298edb32160f6ae0595ec05a1cc4fdd1d4d8db18
+    new: 3650b228f83adda7e5ee532e2b90429c03f7b9ec
