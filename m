@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
-Date: Fri, 30 Oct 2020 21:32:44 -0000
-Message-Id: <160436169677.22617.4203414102618819663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Fri, 30 Oct 2020 21:36:27 -0000
+Message-Id: <160436169683.22617.2653446059484719154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kuba
-repo: pub/scm/linux/kernel/git/netdev/net-next
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/master
-    old: 85bec4bc9198ba233afc830742437847b167b887
-    new: 1fb74191988fd1cc340c4b2fdaf4c47d2a7d1d17
+  - ref: refs/heads/ch/for-jason
+    old: fe99c76ee477f91d6d983486491603109c7b2599
+    new: b1739247b17524460282f63fa240b3f34501e000
