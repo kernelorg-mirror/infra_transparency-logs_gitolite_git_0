@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cip/linux-cip
-Date: Fri, 30 Oct 2020 20:55:33 -0000
-Message-Id: <160436169624.22617.5345779072781197792@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/netdev/net-next
+Date: Fri, 30 Oct 2020 21:00:19 -0000
+Message-Id: <160436169632.22617.7620325561440951534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: iwamatsu
-repo: pub/scm/linux/kernel/git/cip/linux-cip
+user: kuba
+repo: pub/scm/linux/kernel/git/netdev/net-next
 changes:
-  - ref: refs/heads/linux-4.19.y-cip
-    old: 396f85941bbd33b298978aab6ecdec0e425e10d6
-    new: c7954f0a6e90c886fbdffca61a97c9c5b4c38e6c
+  - ref: refs/heads/master
+    old: 09b5678c778f389d911a8ca80c42ca4dcd349043
+    new: 400490ac2ce56774cc941e99d637400a2d042537
