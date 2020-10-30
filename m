@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 30 Oct 2020 17:19:46 -0000
-Message-Id: <160436169223.22617.518334088207162061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtd/linux
+Date: Fri, 30 Oct 2020 17:25:56 -0000
+Message-Id: <160436169231.22617.15183930485453409110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: mraynal
+repo: pub/scm/linux/kernel/git/mtd/linux
 changes:
-  - ref: refs/tags/scsi-fixes
-    old: 9cc3ee0ad84597dc98d3e0bac4a47596f7adb150
-    new: 32638f3dd240d8a0331efd18b787f0cd8cf8db8c
+  - ref: refs/heads/mtd/fixes
+    old: 324f78dfb442b82365548b657ec4e6974c677502
+    new: 9efac6ce7f621c405d49a091e3e367be4250a27a
