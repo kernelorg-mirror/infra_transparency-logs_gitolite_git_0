@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 30 Oct 2020 15:50:02 -0000
-Message-Id: <160436168838.22617.7082187193322683050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Fri, 30 Oct 2020 15:52:55 -0000
+Message-Id: <160436168845.22617.9652548072677481843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
-  - ref: refs/heads/for-5.11/io_uring
-    old: 07fbbe51f00b0089e109edf67090afc2e5beee7d
-    new: da17e0f6fd16e0056a12658b66ea2702d74ce2bb
-  - ref: refs/heads/for-next
-    old: 0dae148b7cfad6cbb7e7892eed5024769f655751
-    new: 0fd2ff7eea7fdb06386a2a7de76c10f2d1a722ff
+  - ref: refs/tags/asm-generic-fixes-5.10
+    old: 0000000000000000000000000000000000000000
+    new: 692c2345f9f2e95c76072700c590ed9eaa6f87c8
