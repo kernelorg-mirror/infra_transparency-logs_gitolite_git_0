@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xiang/erofs-utils
-Date: Sat, 31 Oct 2020 04:07:47 -0000
-Message-Id: <160436169956.22617.8219007699388900749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Sat, 31 Oct 2020 04:27:42 -0000
+Message-Id: <160436169967.22617.4031160343491667468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: xiang
-repo: pub/scm/linux/kernel/git/xiang/erofs-utils
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/experimental
-    old: f21f9951157e3c9d195989ceeb1be49a42333a8f
-    new: b5d3691567263e8a706f760f9a9e01cad246b4de
+  - ref: refs/heads/seen
+    old: a9d55956b709c9360828022eda3ab6f4d06c32d2
+    new: 4141ae219919d2e29f3939983be8501770f247a3
