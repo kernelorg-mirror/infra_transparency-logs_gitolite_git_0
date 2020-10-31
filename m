@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Sat, 31 Oct 2020 11:55:46 -0000
-Message-Id: <160436170530.22617.13483890062198942636@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 31 Oct 2020 12:47:01 -0000
+Message-Id: <160436170539.22617.565930756332181221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/samsung-fixes-5.10
+  - ref: refs/heads/kvm-arm64/ectoplasmic-residue
     old: 0000000000000000000000000000000000000000
-    new: ad104d63ba7283c13fd84c87a1f79add4427cf2e
+    new: 2b9202538365bacc0abd01142800234ea1bc5bde
